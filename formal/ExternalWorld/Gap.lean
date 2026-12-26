@@ -11,6 +11,7 @@ Written by the session that drafted the entry. The method session changed
 three names to match `Trace.lean` (`LocalInTime`, `responsive_needs_retention`,
 `RepsRetain`), and adjusted three proofs after `LocalInTime` was weakened to
 allow the rule to differ from moment to moment. Nothing else was changed.
+The entry's session added `gap_needs_outer_on` after the second audit.
 
 Proposed by the entry thread after the relay result, for claim
 `external-world-c19` and problem `external-world-p12`.
@@ -31,7 +32,10 @@ and it allows the limiting case in which, in one of the two histories, there
 is nothing besides my representations and that absence marks the fact.
 Knowledge of the past appears only through `Responsive`, which is a condition
 over every pair of histories of the system. Determinism and discrete moments
-are assumed, as in `Trace.lean`.
+are assumed, as in `Trace.lean`. In the three models that show a condition
+cannot be dropped, the second component has a single possible condition.
+That is forced, because those theorems say that the second component never
+differs between two histories, the starting moment included.
 -/
 
 namespace Scandal.ExternalWorld.Gap
@@ -177,6 +181,25 @@ theorem sleeper :
   · intro h
     exact Bool.noConfusion (Option.some.inj h)
 
+/-- The gap theorem for a class of relevant alternatives. The entry states
+responsiveness as a counterfactual: had the fact been otherwise, the judgment
+would have been otherwise. That concerns the alternatives that count as
+relevant and not every starting state. The theorem holds in that form: if the
+judgment is responsive among the histories in the class `C`, and two histories
+in `C` are alike in my representations at moment `j` and differ in the fact,
+then at `j` they differ in the second component. -/
+theorem gap_needs_outer_on {M E : Type} (d : Dynamics (M × E))
+    (hLocal : LocalInTime d) (C F J : M × E → Prop) (k : Nat)
+    (hResp : ResponsiveOn d C F J k) (j : Nat) (hjk : j ≤ k) (a b : M × E)
+    (ha : C a) (hb : C b)
+    (hSame : (d.state a j).1 = (d.state b j).1) (hFa : F a) (hFb : ¬ F b) :
+    (d.state a j).2 ≠ (d.state b j).2 := by
+  intro hRest
+  have hEq : d.state a j = d.state b j := Prod.ext hSame hRest
+  exact hFb
+    ((responsive_needs_retention_on d hLocal C F J k hResp j hjk a b ha hb
+      hEq).mp hFa)
+
 end Scandal.ExternalWorld.Gap
 
 /-! ## Axiom report -/
@@ -193,3 +216,5 @@ open Scandal.ExternalWorld.Gap in
 #print axioms responsiveness_needed_for_gap
 open Scandal.ExternalWorld.Gap in
 #print axioms sleeper
+open Scandal.ExternalWorld.Gap in
+#print axioms gap_needs_outer_on

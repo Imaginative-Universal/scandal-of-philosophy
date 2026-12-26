@@ -17,24 +17,29 @@ Condition (3) is stated as: the relation "is depended on by" is
 well-founded, which rules out both circles and series that never end.
 
 The theorem is short: (1) and (2) make every fact depend on some fact, and a
-well-founded relation on a non-empty domain cannot be like that. Four models
+well-founded relation on a non-empty domain cannot be like that. Five models
 show that each condition can be given up while the others are kept, and that
-(3) can be given up in two ways. `endless_series_from_any_fact` shows that,
+(2) and (3) can each be given up in two ways. `endless_series_from_any_fact` shows that,
 given (1) and (2), a series of dependences that never ends starts from every
 fact. Such a series either returns to a fact it has passed, which is a
 circle, or never does, which is a regress.
 
 What the file does not show. "Holds relative to" is an arbitrary relation, so
 nothing here says what such dependence is, or whether mutual dependence is
-objectionable. The model for giving up (2) is the position that there is no
-fact about which vocabulary is in use. Declining to speak of dependence at
-all, which the entry attributes to Rorty, rejects the relation itself and is
-not modeled. Whether any author holds the three conditions is a textual
-question.
+objectionable. Condition (2) can be given up for one vocabulary or for all.
+The position that no vocabulary's being in use is a fact, which the entry
+finds in Kripke's skeptic, is the second, and in it nothing depends on
+anything. Declining to speak of dependence at all, which the entry attributes
+to Rorty, rejects the relation itself and is not modeled. The file does not
+show that these are the only ways out. Each vocabulary has at most one fact
+of its being in use. Whether any author holds the three conditions is a
+textual question.
 
 A blind audit on December 26, 2026 found that two of the first version's
 models had no dependence in them at all and that condition (2) was stronger
-than needed. This version answers both.
+than needed. A third audit the same day found that the model then offered
+for the skeptic's position contained a fact of use. This version answers all
+three.
 -/
 
 namespace Scandal.LanguageAndTruth.Dependence
@@ -130,13 +135,17 @@ def partialUse : Bool → Option Bool
   | false => some true
   | true => none
 
-/-- Second way out: for some vocabulary there is no fact of its being in use.
-There are two facts and two vocabularies. The first fact holds relative to
-the first vocabulary, whose being in use is the second fact. The second fact
-holds relative to the second vocabulary, and there is no fact of that
-vocabulary's being in use. Conditions (1) and (3) hold, and the first fact
-depends on the second. -/
-theorem no_fact_of_use_exit :
+/-- Second way out, partial form: for some vocabulary that a fact holds
+relative to, there is no fact of its being in use. There are two facts and
+two vocabularies. The first fact holds relative to the first vocabulary,
+whose being in use is the second fact. The second fact holds relative to the
+second vocabulary, and there is no fact of that vocabulary's being in use.
+Conditions (1) and (3) hold, and the first fact depends on the second.
+
+This is not the position that no vocabulary's being in use is a fact. In the
+model one vocabulary's being in use is a fact. For that position see
+`no_use_facts_exit`. -/
+theorem some_use_not_a_fact_exit :
     ∃ S : Setting, S.EveryFactRelative ∧ S.Grounded ∧ ¬ S.UseIsFact ∧
       ∃ x y, S.DependsOn x y := by
   refine ⟨{ Fact := Bool, Vocabulary := Bool, RelativeTo := fun x v => v = x,
@@ -159,6 +168,33 @@ theorem no_fact_of_use_exit :
   · intro h2
     have ⟨y, hy⟩ := h2 true true rfl
     cases hy
+
+/-- Without facts of use nothing depends on anything. -/
+theorem no_use_facts_no_dependence (S : Setting)
+    (h : ∀ v, S.useFact v = none) : ∀ x y, ¬ S.DependsOn x y :=
+  fun _ y ⟨v, _, hv⟩ => by
+    have h' : (none : Option S.Fact) = some y := (h v).symm.trans hv
+    cases h'
+
+/-- Second way out, global form: no vocabulary's being in use is a fact. The
+entry finds this conclusion in Kripke's skeptic. There is one fact, it holds
+relative to the one vocabulary, and that vocabulary's being in use is not a
+fact. Conditions (1) and (3) hold and (2) fails. No fact depends on any
+fact, so (3) holds for want of instances, and by the theorem above that is
+forced. -/
+theorem no_use_facts_exit :
+    ∃ S : Setting, S.EveryFactRelative ∧ S.Grounded ∧ ¬ S.UseIsFact ∧
+      (∀ v, S.useFact v = none) ∧ ∃ _x : S.Fact, True := by
+  refine ⟨{ Fact := Unit, Vocabulary := Unit, RelativeTo := fun _ _ => True,
+            useFact := fun _ => none }, fun _ => ⟨(), trivial⟩, ?_, ?_,
+          fun _ => rfl, ⟨(), trivial⟩⟩
+  · refine ⟨fun a => Acc.intro a (fun y ⟨_, _, hy⟩ => ?_)⟩
+    have h' : (none : Option Unit) = some y := hy
+    cases h'
+  · intro h2
+    have ⟨y, hy⟩ := h2 () () trivial
+    have h' : (none : Option Unit) = some y := hy
+    cases h'
 
 /-- Third way out, a circle. One fact and one vocabulary. The fact holds
 relative to the vocabulary, and the vocabulary's being in use is that same
@@ -205,7 +241,11 @@ open Scandal.LanguageAndTruth.Dependence in
 open Scandal.LanguageAndTruth.Dependence in
 #print axioms exception_exit
 open Scandal.LanguageAndTruth.Dependence in
-#print axioms no_fact_of_use_exit
+#print axioms some_use_not_a_fact_exit
+open Scandal.LanguageAndTruth.Dependence in
+#print axioms no_use_facts_no_dependence
+open Scandal.LanguageAndTruth.Dependence in
+#print axioms no_use_facts_exit
 open Scandal.LanguageAndTruth.Dependence in
 #print axioms circle_exit
 open Scandal.LanguageAndTruth.Dependence in

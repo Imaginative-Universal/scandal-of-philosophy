@@ -5,8 +5,10 @@ import Fitch
 
 Companion to `Fitch.lean`. Entry: `truth` (claim `truth-c1`).
 
-Two models. Each keeps knowability for every proposition and one of the two
-premises about `K`, lacks the other, and has a truth that is not known.
+Three models. Each of the first two keeps knowability for every proposition
+and one of the two premises about `K`, lacks the other, and has a truth that
+is not known. The third shows that factivity in the actual situation alone is
+not enough.
 
 What this shows and what it does not. Neither premise can be deleted
 outright. It is not shown that either is the weakest premise that would do.
@@ -122,6 +124,41 @@ theorem distribution_needed :
       have e : True = (true = false) := congrFun h2 true
       exact Bool.noConfusion (e ▸ trivial : true = false)
 
+/-- Factivity in the actual situation alone is not enough. Two situations,
+of which `false` is taken as actual. In the actual situation a proposition is
+known exactly when it holds in both situations. In the other situation a
+proposition counts as known whenever it holds in at least one situation. The
+operator distributes in both situations and is factive in the actual one.
+Every truth is knowable, because it counts as known in the other situation.
+The proposition true in the actual situation alone is true there and not
+known there.
+
+So the premise that knowledge is factive has to cover the possible
+situations in which a truth would come to be known. -/
+theorem factivity_everywhere_needed :
+    ∃ K : Proposition Bool → Proposition Bool,
+      Distrib K ∧ Knowable (fun _ _ => True) K ∧
+      (∀ p, K p false → p false) ∧
+      ¬ (∀ p : Proposition Bool, p false → K p false) := by
+  refine ⟨fun p w => (w = false ∧ ∀ v, p v) ∨ (w = true ∧ ∃ v, p v),
+    ?_, ?_, ?_, ?_⟩
+  · intro p q w h
+    cases h with
+    | inl h => exact ⟨Or.inl ⟨h.1, fun v => (h.2 v).1⟩, Or.inl ⟨h.1, fun v => (h.2 v).2⟩⟩
+    | inr h =>
+      let ⟨v, hv⟩ := h.2
+      exact ⟨Or.inr ⟨h.1, v, hv.1⟩, Or.inr ⟨h.1, v, hv.2⟩⟩
+  · intro p w hp
+    exact ⟨true, trivial, Or.inr ⟨rfl, w, hp⟩⟩
+  · intro p h
+    cases h with
+    | inl h => exact h.2 false
+    | inr h => exact Bool.noConfusion h.1
+  · intro hAll
+    cases hAll (fun x => x = false) rfl with
+    | inl h => exact Bool.noConfusion (h.2 true)
+    | inr h => exact Bool.noConfusion h.1
+
 end Scandal.FitchPremises
 
 /-! ## Axiom report -/
@@ -132,3 +169,5 @@ open Scandal.FitchPremises in
 #print axioms factivity_needed
 open Scandal.FitchPremises in
 #print axioms distribution_needed
+open Scandal.FitchPremises in
+#print axioms factivity_everywhere_needed

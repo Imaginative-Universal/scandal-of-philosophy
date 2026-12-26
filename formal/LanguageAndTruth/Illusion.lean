@@ -237,8 +237,12 @@ theorem nothing_held_leaves_no_way_things_are (fr : Frame)
   fun w hw => let ⟨s, hs, _⟩ := hNo w hw; hNone ⟨s, hs⟩
 
 /-- The fifth way out is consistent. In this frame nothing is held true and
-nothing is a way things are, so every one of the other four conditions holds
-vacuously. The theorem above shows that this is forced. -/
+nothing is a way things are, so the other four conditions hold for want of
+instances. For clause (c), clause (a), and the condition that there is one
+way things are, the theorem above shows that this is forced. For the
+condition that a sentence does not fall short of what it articulates it is
+not forced: that condition ranges over all ways, and a third audit confirmed
+a model in which it has instances. -/
 theorem nothing_held_exit :
     ∃ fr : Frame, fr.TruthIsIllusion ∧ fr.NoRealityApartFromHeld ∧ fr.Fit ∧ fr.OneWay ∧
       ¬ fr.SomethingHeld :=

@@ -34,7 +34,9 @@ was a correctness condition on later verdicts, that one model was
 degenerate, and that the last theorem did not mention the premise it was
 named for. A second audit the same day found that the cost theorem assumed
 more than the entry's claim and that the replacement model was still
-degenerate. This version answers both.
+degenerate. A third audit found that the condition on later verdicts still
+covered verdicts on sentences that were never accepted, which the entry's
+claim does not. This version answers all three.
 -/
 
 namespace Scandal.LanguageAndTruth.Acceptance
@@ -123,11 +125,13 @@ def Revises : Prop :=
   ∃ t t' s, t < t' ∧ P.Accepts t s ∧ ¬ P.Accepts t' s ∧
     P.Accepts t' (P.wasNotTrue t s)
 
-/-- Later verdicts on earlier times mean what they say: if it is true at a
-later time that `s` was not true at an earlier time `t`, then `s` was not
-true at `t`. -/
+/-- Later verdicts on what was accepted earlier mean what they say: if `s`
+was accepted at a time `t`, and it is true at a later time that `s` was not
+true at `t`, then `s` was not true at `t`. Nothing is required of verdicts on
+sentences that were not accepted at the earlier time. -/
 def VerdictsFactive : Prop :=
-  ∀ t t' s, t < t' → P.TrueAt t' (P.wasNotTrue t s) → ¬ P.TrueAt t s
+  ∀ t t' s, t < t' → P.Accepts t s → P.TrueAt t' (P.wasNotTrue t s) →
+    ¬ P.TrueAt t s
 
 end Practice
 
@@ -144,7 +148,7 @@ theorem revises_gives_self_correction (P : Practice) (h : P.Revises) :
 
 /-- The cost theorem (`c17`). No practice satisfies all three: whatever it
 accepts at a time is true at that time; it corrects itself; and its later
-verdicts on earlier times mean what they say.
+verdicts on what it accepted earlier mean what they say.
 
 The first condition is weaker than the reduction of truth to acceptance, so
 the theorem applies to any view on which present acceptance is enough for
@@ -152,7 +156,7 @@ truth. -/
 theorem self_correction_cost (P : Practice) (hA : P.AcceptedIsTrue)
     (hS : P.SelfCorrects) (hV : P.VerdictsFactive) : False :=
   let ⟨t, t', s, hlt, hAcc, hLater⟩ := hS
-  hV t t' s hlt (hA t' (P.wasNotTrue t s) hLater) (hA t s hAcc)
+  hV t t' s hlt hAcc (hA t' (P.wasNotTrue t s) hLater) (hA t s hAcc)
 
 /-- A companion result for truth that does not vary with time. If such truth
 holds of the same sentences as acceptance at every time, then what is
@@ -201,7 +205,7 @@ theorem realist_exit :
   ⟨{ Sentence := Sent, Accepts := revises, TrueAt := fun _ s => realTrue s,
      wasNotTrue := Sent.wasNot },
    ⟨0, 1, Sent.base, revises_corrects_itself⟩,
-   fun _ _ _ _ h => h,
+   fun _ _ _ _ _ h => h,
    fun hA => hA 0 Sent.base (Or.inl ⟨rfl, rfl⟩)⟩
 
 /-- Second way out: deny that later verdicts mean what they say. Truth at a
@@ -215,15 +219,20 @@ theorem relativist_exit :
      wasNotTrue := Sent.wasNot },
    fun _ _ => Iff.rfl,
    ⟨0, 1, Sent.base, revises_corrects_itself⟩,
-   fun hV => hV 0 1 Sent.base Nat.zero_lt_one (Or.inr ⟨Nat.zero_lt_one, rfl⟩)
-     (Or.inl ⟨rfl, rfl⟩)⟩
+   fun hV => hV 0 1 Sent.base Nat.zero_lt_one (Or.inl ⟨rfl, rfl⟩)
+     (Or.inr ⟨Nat.zero_lt_one, rfl⟩) (Or.inl ⟨rfl, rfl⟩)⟩
 
 /-- Third way out: deny that the practice corrects itself. Truth at a time is
 acceptance at that time and later verdicts mean what they say. At time 0 the
 practice accepts nothing. From time 1 on it accepts that the base sentence
 was not true at time 0. So what it accepts changes, and it accepts a verdict
 on an earlier time, but the verdict concerns a sentence it never accepted.
-That last feature is what it is for a practice not to correct itself. -/
+That last feature is what it is for a practice not to correct itself.
+
+The condition on verdicts holds here for want of instances, and that is
+forced. If truth is acceptance and a sentence accepted earlier had a true
+verdict against it later, the practice would accept that verdict and so
+correct itself. -/
 theorem unrevising_exit :
     ∃ P : Practice, P.Reduction ∧ P.VerdictsFactive ∧ ¬ P.SelfCorrects ∧
       ∃ s, ¬ P.Accepts 0 (P.wasNotTrue 0 s) ∧ P.Accepts 1 (P.wasNotTrue 0 s) := by
@@ -231,7 +240,7 @@ theorem unrevising_exit :
             Accepts := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
             TrueAt := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
             wasNotTrue := Sent.wasNot }, fun _ _ => Iff.rfl, ?_, ?_, ?_⟩
-  · intro t t' s _ hLater hAcc
+  · intro t t' s _ _ hLater hAcc
     have h2 : Sent.wasNot t s = Sent.wasNot 0 Sent.base := hLater.2
     cases h2
     exact Nat.lt_irrefl 0 hAcc.1
@@ -264,7 +273,7 @@ theorem long_run_reduction_is_consistent :
   refine ⟨{ Sentence := Sent,
             Accepts := fun n s => (n = 0 ∧ s = Sent.base) ∨ (0 < n ∧ realTrue s),
             TrueAt := fun _ s => realTrue s, wasNotTrue := Sent.wasNot },
-          ?_, ?_, fun _ _ _ _ h => h, ?_⟩
+          ?_, ?_, fun _ _ _ _ _ h => h, ?_⟩
   · intro _ s
     exact ⟨fun h => ⟨1, fun _ hm => Or.inr ⟨Nat.lt_of_lt_of_le Nat.zero_lt_one hm, h⟩⟩,
       fun ⟨n, hn⟩ =>
@@ -325,7 +334,11 @@ theorem fixed_by_something_said_iff (said : World → Record)
 said, then any reading of "discourse" on which truth is fixed by discourse is
 a reading on which discourse is not settled by what is said. This is one
 direction of the theorem above. Its premise, that truth is not fixed by what
-is said, is assumed and not proved. -/
+is said, is assumed and not proved.
+
+Some feature always fixes truth, namely the whole situation, so the theorem
+never lacks instances. For the same reason it says nothing about what the
+feature is: nothing here ties it to practice or to inquiry. -/
 theorem discourse_dilemma (said : World → Record)
     (IsTrue : World → Sentence → Prop) (hNot : ¬ FixedBy IsTrue said)
     {α : Type} (disc : World → α) (hFix : FixedBy IsTrue disc) :

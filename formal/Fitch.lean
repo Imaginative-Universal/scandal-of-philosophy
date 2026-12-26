@@ -37,6 +37,12 @@ Limits.
   unrestricted class it does not need excluded middle, by item 3. Whether an
   intuitionist is committed to knowability for arbitrary sets of situations
   is not settled here.
+- Factivity and distribution are required in every situation, and not only
+  in the actual one. `FitchPremises.lean` has a model in which they hold in
+  the actual situation, every truth is knowable, and an actual truth is
+  unknown (`factivity_everywhere_needed`).
+- In the model for item 2, knowability is met because the late stage knows
+  every truth in the class. No partial knower is modeled.
 - Because a proposition is a set of situations, two propositions true in the
   same situations are one proposition. Distribution then makes `K` closed
   under entailment: if `p` entails `q`, then `p` is the same set as "p and q",
