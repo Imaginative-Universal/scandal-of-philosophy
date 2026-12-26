@@ -1,0 +1,292 @@
+# Terms that the entries share. The first use of a term in each numbered section of an entry
+# becomes a link to "home", the section that treats it best, with "gloss" as a rollover note.
+# The /terms/ page lists them all. The entries themselves need no markup. The README explains the rest.
+#
+# term   the name on the /terms/ page
+# match  optional: regular expressions for the words to look for. Without it, the term and its plural.
+# home   slug#section
+# also   optional: other sections that treat the term, listed on the /terms/ page
+# gloss  one or two sentences that agree with what the home section says
+# not_in optional: entries where the words mean something else
+
+- term: ancestral statement
+  match: ["ancestrality", "ancestral (?:statement|past|time)s?", "objection from ancestral(?:ity| time)"]
+  home: transcendental-idealism#meillassoux
+  also: [language-and-truth#ancestrality]
+  gloss: "Meillassoux's name for a statement about a time before there were any minds, such as the date at which the earth formed. He uses such statements against philosophies on which objects exist only in relation to a subject."
+- term: apperception
+  match: ["(?:pure |transcendental |unity of )?apperception(?! engine)"]
+  home: self-knowledge#inner-sense
+  also: [transcendental-idealism#subject, consciousness#mill]
+  gloss: "In Kant, the \"I think\" that must be able to accompany any representation that counts as mine. It differs from inner sense, through which the mind is aware of its states as they follow one another in time."
+- term: arbitrariness of the sign
+  match: ["arbitrariness(?: of (?:the )?signs?)?"]
+  home: structuralism#sign
+  also: [structuralism#arbitrary-systems]
+  gloss: "Saussure's first principle: nothing in an idea calls for the particular sound that a language joins to it."
+- term: assemblage
+  home: deleuze-guattari#content-expression
+  gloss: "In Deleuze and Guattari, an arrangement of bodies, actions, and statements that work together. It is what gives a statement its effect."
+- term: avowal
+  home: self-knowledge#avowals
+  gloss: "A first-person utterance such as \"I am in pain\" taken as an expression of the state, and not as a report of something the speaker has observed."
+- term: brain in a vat
+  match: ["brains? in (?:a|the) vat", "brains in vats"]
+  home: semantic-externalism#vat
+  also: [external-world#structure, phenomenology#vat]
+  gloss: "A brain kept alive and fed by a computer the impulses that a body in an ordinary world would supply. Putnam argued that lifelong brains in a vat could not truly think that this is what they are."
+- term: Chinese room
+  home: functionalism#chinese-room
+  also: [consciousness#chinese-room, grounding-problem#symbols-to-vectors]
+  gloss: "Searle's thought experiment: someone who knows no Chinese follows rules for matching Chinese symbols and so answers questions in Chinese without understanding any of them."
+- term: conceptual role
+  match: ["conceptual role", "inferentialis(?:m|ts?)"]
+  home: grounding-problem#conceptual-role
+  gloss: "The relations of a concept to other internal states or expressions. Some theories hold that its meaning lies largely in these relations."
+- term: conceptual scheme
+  home: semantic-externalism#scheme
+  gloss: "A way of organizing experience or reality that is supposed to differ between languages or periods. Davidson argued that no clear sense can be given to schemes that differ completely."
+- term: correlationism
+  match: ["correlationis(?:m|ts?)"]
+  home: transcendental-idealism#meillassoux
+  also: [language-and-truth#ancestrality]
+  gloss: "Meillassoux's name for the view that we have access only to the correlation between thinking and being, and never to either one apart from the other."
+- term: correspondence account of truth
+  match: ["correspondence (?:theory|account)(?: of truth)?"]
+  home: truth#correspondence
+  gloss: "The account on which a statement is true when it agrees with the way things are."
+- term: Dasein
+  home: phenomenology#dasein
+  gloss: "Heidegger's name for the kind of being that each of us is. Its basic state is being in the world, in the sense of being familiar with it and occupied with it."
+- term: deflationism
+  match: ["deflationis(?:m|ts?)", "deflationary (?:account|theory|view)s?"]
+  home: truth#deflationism
+  gloss: "The view that to call a statement true says no more than the statement itself says, so that truth has no deeper nature for a theory to discover."
+- term: différance
+  home: language-and-truth#derrida
+  gloss: "Derrida's coinage, from the French for both \"differ\" and \"defer.\" No meaning is present in itself, since each depends on its differences from others."
+- term: distributional hypothesis
+  match: ["distributional (?:hypothesis|linguistics|semantics|structure)"]
+  home: structuralism#harris
+  also: [structuralism#firth]
+  gloss: "The idea that words which occur in similar surroundings have similar meanings. It goes back to Harris and Firth, and vector models of language are built on it."
+- term: division of linguistic labor
+  home: semantic-externalism#division
+  gloss: "Putnam's observation that a speaker can refer to elms, or to gold, without being able to identify them, because others in the community can."
+- term: epoché
+  match: ["epoché"]
+  home: phenomenology#epoche
+  gloss: "Husserl's suspension of the ordinary assumption that the world exists. The world remains in view as it presents itself, and its existence is no longer used as a premise."
+- term: explanatory gap
+  home: consciousness#gap
+  also: [soul-before-descartes#gap-conditional]
+  gloss: "The fact that nothing follows by reasoning alone from a physical description of a brain about what, if anything, appears to the creature whose brain it is."
+- term: functionalism
+  match: ["(?:computational )?functionalis(?:m|ts?)"]
+  home: functionalism#origins
+  also: [functionalism#varieties, functionalism#family]
+  gloss: "The view that a mental state is defined by what brings it about and what it brings about, and not by what it is made of."
+- term: global workspace theory
+  match: ["global workspace(?: theory)?"]
+  home: consciousness#theories
+  also: [functionalism#coarser-grain]
+  gloss: "The theory that a content is conscious when it is broadcast to the many specialized systems of the brain."
+- term: Gödel's incompleteness theorems
+  match: ["(?:Gödel['’]s )?incompleteness theorems?", "Gödel['’]s theorems?"]
+  home: functionalism#godel
+  also: [consciousness#penrose]
+  gloss: "Gödel proved in 1931 that any consistent formal system strong enough for arithmetic leaves some arithmetical truths unproved, its own consistency among them. Lucas and Penrose argued from this that minds are not machines."
+- term: grounding problem
+  match: ["(?:symbol )?grounding problem"]
+  home: grounding-problem#problem
+  gloss: "The question of how the symbols or states of a system come to be about things, and not only related to one another."
+- term: hallucination
+  match: ["hallucinations?(?= (?:in|of|by) (?:language )?models?)", "language models['’]? hallucinat\\w+"]
+  home: truth#hallucination
+  also: [language-and-truth#truth-and-hallucination]
+  gloss: "A false statement produced by a language model that is fluent, confident, and specific."
+- term: hard problem of consciousness
+  match: ["hard problem(?: of consciousness)?(?! solving)"]
+  home: consciousness#hard-problem
+  gloss: "Chalmers's name for the question why physical processing should be accompanied by experience at all, as opposed to how it performs its functions."
+- term: higher-order theories
+  match: ["higher-order (?:theor(?:y|ies)|accounts?|thoughts?)"]
+  home: consciousness#theories
+  also: [soul-before-descartes#reflexivity-recurs]
+  gloss: "Theories on which a mental state is conscious when the subject has a further state that represents it."
+- term: hinge proposition
+  match: ["hinge (?:proposition|commitment)s?", "hinges"]
+  home: external-world#wittgenstein
+  also: [transcendental-arguments#entitlement]
+  gloss: "In Wittgenstein's last notes, something exempt from doubt that our questions and doubts depend on, as a door depends on its hinges."
+- term: idle talk
+  home: phenomenology#idle-talk
+  also: [historicism#assertion]
+  gloss: "Heidegger's term for speech that passes on what has been said without the speaker's having access to what it is about. He did not mean it disparagingly."
+- term: illusionism about consciousness
+  match: ["illusionis(?:m|ts?)"]
+  home: consciousness#illusionism
+  gloss: "The view that experience only seems to have qualitative features. What exists is a system of introspection that misdescribes our states as having them."
+- term: inner sense
+  home: self-knowledge#inner-sense
+  gloss: "In Kant, the sense through which the mind is aware of its own states as they succeed one another in time."
+  not_in: [soul-before-descartes]
+- term: integrated information theory
+  home: consciousness#theories
+  also: [functionalism#finer-grain]
+  gloss: "The theory that experience is the integrated causal structure of a physical system, so that running the right program does not suffice for it."
+- term: intentionality
+  match: ["(?<!collective )(?<!shared )(?<!derived )intentionality"]
+  home: consciousness#logical-investigations
+  also: [phenomenology#in-person]
+  gloss: "Directedness: the feature by which a thought, a perception, or a desire has something as its object."
+- term: langue and parole
+  match: ["\\blangue\\b"]
+  home: structuralism#social
+  also: [structuralism#langue-and-corpus]
+  gloss: "Saussure's distinction between a language (langue), the system of signs that a community has in common, and speaking (parole), the individual acts that draw on it."
+- term: lifeworld
+  match: ["life-?world"]
+  home: phenomenology#lifeworld
+  also: [consciousness#life-world]
+  gloss: "Husserl's name for the world of everyday experience, which the sciences presuppose and never replace."
+- term: linguistic idealism
+  match: ["linguistic idealis(?:m|ts?)"]
+  home: language-and-truth#formulations
+  also: [social-construction#global, transcendental-idealism#three-theses]
+  gloss: "The view that what there is, or what is true, depends on language. The name covers several claims of different strength."
+- term: linguistic relativity
+  home: language-and-thought#relativity
+  gloss: "The hypothesis, associated with Sapir and Whorf, that speakers of different languages think differently where their languages differ."
+- term: linguistic turn
+  home: linguistic-turn#subject
+  gloss: "The movement in philosophy that gave language the functions Kant had assigned to the knowing subject."
+- term: looping effect
+  match: ["looping (?:effect|kind)s?"]
+  home: social-construction#hacking
+  also: [social-construction#looping-assessed]
+  gloss: "Hacking's name for the cycle in which people change because of how they are classified, and the classification is then revised to fit them."
+- term: model collapse
+  home: grounding-problem#model-collapse
+  also: [language-and-truth#outside-the-text]
+  gloss: "The loss of information that results when language models are trained, over several generations, on text that earlier models produced."
+- term: multiple realizability
+  match: ["multipl(?:e realizability|y realiz(?:ed|able))"]
+  home: functionalism#multiple-realizability
+  gloss: "Putnam's point that one kind of mental state, such as pain, may be produced by quite different physical states in different creatures."
+- term: Myth of Jones
+  home: self-knowledge#jones
+  gloss: "Sellars's story of a community that first posits thoughts as a theory of one another's behavior and then learns to report its own thoughts directly."
+- term: Myth of the Given
+  home: self-knowledge#looks
+  gloss: "Sellars's name for the belief that knowledge rests on items which are known without presupposing any other knowledge."
+- term: order-word
+  home: deleuze-guattari#order-words
+  gloss: "Deleuze and Guattari's term (mot d'ordre) for the elementary unit of language, on the view that language is made first to be obeyed and only secondarily to inform."
+- term: performative contradiction
+  match: ["performative (?:self-)?contradictions?"]
+  home: truth#performative-contradiction
+  gloss: "A conflict between what is said and what is presupposed in saying it. Apel and Habermas used the notion against those who deny truth."
+- term: priority thesis
+  match: ["priority thesis"]
+  home: external-world#priority
+  also: [self-knowledge#senses]
+  gloss: "The view that a person can have determinate knowledge of their own states while everything outside them remains in question. The skeptic's argument assumes it."
+  not_in: [deleuze-guattari]
+- term: private language argument
+  home: self-knowledge#private-language
+  gloss: "Wittgenstein's argument that there could be no language whose words refer to what only the speaker can know, because nothing would distinguish using such a word correctly from seeming to."
+- term: psychologism about logic
+  match: ["psychologism"]
+  home: truth#augustine-to-husserl
+  gloss: "The view that the laws of logic are laws of how human beings think. Frege and Husserl argued against it."
+  not_in: [functionalism]
+- term: qualia
+  home: functionalism#liberalism-chauvinism
+  also: [consciousness#nagel]
+  gloss: "The qualitative features of experience, such as how pain feels or how red looks."
+- term: reflexivity problem
+  home: soul-before-descartes#reflexivity-recurs
+  also: [consciousness#self-illumination]
+  gloss: "The question of how someone is aware of their own perceiving: by a further act, or by the perceiving itself."
+- term: Refutation of Idealism
+  home: external-world#refutation
+  also: [transcendental-idealism#more-than-appearances, self-knowledge#refutation, transcendental-arguments#refutation]
+  gloss: "Kant's argument, added in 1787, that awareness of one's own existence in time is possible only if there are objects in space outside oneself."
+- term: regime of truth
+  match: ["r[eé]gimes? of truth"]
+  home: language-and-truth#foucault
+  also: [truth#acceptance]
+  gloss: "Foucault's term for the kinds of discourse that a society accepts and makes function as true, and for the institutions that support them."
+- term: rhizome
+  match: ["rhizom(?:e|es|atic)"]
+  home: deleuze-guattari#principles
+  gloss: "Deleuze and Guattari's image, from the spreading roots of plants such as ginger, for a structure without a center in which any point can be connected to any other."
+- term: rule-following
+  match: ["rule-following", "following a rule"]
+  home: self-knowledge#rule-following
+  also: [social-construction#finitism]
+  gloss: "Wittgenstein's problem of what makes one continuation of a rule correct, given that any rule can be interpreted in more than one way."
+- term: self-refutation
+  match: ["self-refut(?:ation|ing)"]
+  home: truth#grades
+  also: [language-and-truth#self-refutation, historicism#self-refutation]
+  gloss: "The failure of a claim that is undermined by its own content, or by the act of asserting it. The three grades of the argument prove different things."
+- term: semantic externalism
+  match: ["(?:semantic|content) externalism", "externalism about (?:content|meaning)", "externalist"]
+  home: semantic-externalism#varieties
+  gloss: "The view that what a word or thought is about depends in part on relations to things outside the speaker, and not only on the speaker's inner states."
+- term: status function
+  home: social-construction#searle
+  gloss: "In Searle, a function that a thing has only because people collectively accept that it has a certain status, as with money."
+- term: stochastic parrot
+  home: grounding-problem#octopus
+  gloss: "Bender and colleagues' description of a language model as a system that strings linguistic forms together without any reference to meaning."
+- term: teleosemantics
+  match: ["teleosemantic(?:s| theor(?:y|ies)| accounts?)"]
+  home: grounding-problem#teleosemantics
+  gloss: "Theories on which a state represents a condition when evolution or learning has shaped the system to use the state in ways that succeed because of its relation to that condition."
+- term: thing in itself
+  match: ["things? in (?:itself|themselves)"]
+  home: transcendental-idealism#two-aspect
+  also: [transcendental-idealism#interpretations]
+  gloss: "In Kant, a thing considered apart from the conditions under which we can know it. Interpreters disagree about whether it is a second kind of object or the same object considered in another way."
+- term: trace argument
+  home: external-world#something
+  also: [phenomenology#trace]
+  gloss: "This encyclopedia's weakened form of Kant's proof: if I know anything of my own past, then something other than my present representations exists."
+- term: transcendental argument
+  home: transcendental-arguments#schema
+  gloss: "An argument that starts from something the skeptic accepts, such as having experience, and claims that something else is a necessary condition of it."
+- term: transcendental idealism
+  match: ["transcendental idealis(?:m|ts?)"]
+  home: transcendental-idealism#statements
+  gloss: "Kant's doctrine that the objects of experience are appearances and not things in themselves, and that space and time are forms of our sensibility."
+- term: triangulation
+  home: semantic-externalism#triangulation
+  gloss: "Davidson's argument that a creature's thoughts have a definite object only when a second creature responds both to the first and to the same surroundings."
+- term: triviality arguments
+  match: ["triviality arguments?"]
+  home: functionalism#triviality
+  gloss: "Arguments that almost any physical system can be described as running almost any program, so that merely running one cannot make a mind."
+- term: Twin Earth
+  home: semantic-externalism#twin-earth
+  gloss: "Putnam's story of a planet like ours whose \"water\" is a different substance. Two speakers alike in every inner respect can thus mean different things by one word."
+- term: verificationism
+  match: ["verificationis(?:m|ts?)", "verification principle"]
+  home: transcendental-arguments#verificationism
+  gloss: "The principle that we can understand a claim only if we are able to tell, at least sometimes, whether it holds."
+- term: word embedding
+  match: ["(?:word )?embeddings", "word vectors?"]
+  home: structuralism#value-as-position
+  also: [structuralism#embeddings]
+  gloss: "The representation of a word as a list of numbers, a vector, whose content lies only in its position relative to the vectors of other words."
+- term: world model
+  match: ["(?:internal )?world models?"]
+  home: grounding-problem#toy-worlds
+  also: [external-world#llm-world-models]
+  gloss: "An internal representation of the situation that generates the data a system is trained on, such as the board behind a list of moves."
+- term: zombie
+  match: ["(?:philosophical )?zombies?"]
+  home: consciousness#hard-problem
+  gloss: "In philosophy, a creature physically identical to a human being but without experience. Chalmers argued that such a creature is conceivable."

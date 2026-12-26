@@ -15,10 +15,16 @@ collections:
   entries:
     output: true
     permalink: /entries/:name/
+  # Reports that attack the claims of entries. They are laid out like entries.
+  tests:
+    output: true
+    permalink: /tests/:name/
 
 defaults:
   - scope: { path: "", type: entries }
     values: { layout: entry }
+  - scope: { path: "", type: tests }
+    values: { layout: entry, kind: test }
   - scope: { path: "", type: pages }
     values: { layout: page }
 

@@ -1,0 +1,19 @@
+name = "scandal"
+defaultTargets = ["Proofs"]
+
+[[lean_lib]]
+name = "Proofs"
+# Every proof file is listed here. A file that is not listed is not checked.
+roots = [
+  "Fitch",
+  "FitchPremises",
+  "Nihilism",
+  "TranscendentalArguments",
+  "TranscendentalArgumentsClassical",
+  "ExternalWorld.Trace",
+  "ExternalWorld.Gap",
+  "ExternalWorld.OrderedRelay",
+  "LanguageAndTruth.Acceptance",
+  "LanguageAndTruth.Illusion",
+  "LanguageAndTruth.Dependence",
+]

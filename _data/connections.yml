@@ -1,0 +1,153 @@
+# Pairs of sections that illuminate each other. Each section gets a "See also" line that leads to
+# the other and prints "why", so one item here makes a link in both directions.
+#
+# between  two sections, each written slug#section
+# why      one or two sentences that make sense at both ends and say what the reader gains
+#
+# Leave a pair out if one section already links to the other in its text. The site lists those
+# links at the far end by itself. `ruby scripts/suggest_links.rb` proposes pairs that may be
+# missing here. To stop it from proposing a pair again, add the pair to "declined".
+connections:
+- between: [external-world#refutation, self-knowledge#refutation]
+  why: "The same proof of Kant's, read in one place for what it says about things outside us and in the other for what it says about knowledge of oneself."
+- between: [external-world#refutation, transcendental-idealism#b-edition]
+  why: "Kant's new proof of 1787 came with a change in what he meant by calling bodies representations."
+- between: [external-world#fourth-paralogism, transcendental-idealism#statements]
+  why: "Kant's first answer to the skeptic depends on his doctrine of appearances, which he defines in the same chapter."
+- between: [external-world#persistent, consciousness#pre-reflective]
+  why: "Kant argues that a sequence of passing states cannot fix its own order in time. Husserl's account of hearing a melody describes how each moment of awareness holds on to the one before."
+- between: [external-world#doubt, self-knowledge#skeptic]
+  why: "The skeptic's argument stated from both sides: what it says about the world, and what it assumes about knowledge of one's own mind."
+- between: [external-world#stroud, transcendental-arguments#stroud-1968]
+  why: "Stroud's objection as it applies to Kant's proof, and as he first made it against Strawson."
+- between: [external-world#strawson, transcendental-arguments#revival]
+  why: "Strawson's argument from the reidentification of things, seen as a reply to the skeptic and as the return of a form of argument."
+- between: [external-world#externalism, transcendental-arguments#externalism]
+  why: "Whether the dependence of thought on the world can carry an argument from what we think to what there is."
+- between: [external-world#moore, quaestio-external-world#n4]
+  why: "Moore held up his hands and called it a proof. The disputation asks whether knowing that one has hands is enough to prove anything to someone who doubts it."
+- between: [external-world#wittgenstein, transcendental-arguments#entitlement]
+  why: "Both sections ask whether a certainty that no one can do without is thereby shown to be true."
+- between: [external-world#llm-world-models, structuralism#world-in-vectors]
+  why: "Evidence that text alone carries information about places and things, taken as an inference to the world in one entry and as a property of word vectors in the other."
+- between: [external-world#llm-inner, self-knowledge#model-assessment]
+  why: "How far a language model can report its own states, and what that says about the order of inner and outer knowledge."
+- between: [transcendental-arguments#diagnosis, phenomenology#reply-to-kant]
+  why: "McDowell and Heidegger both answer the skeptic by removing an assumption, and neither offers a proof."
+- between: [transcendental-arguments#ancestors, truth#protagoras]
+  why: "Plato's argument that Protagoras refutes himself is an early case of showing that a denial relies on what it denies."
+- between: [transcendental-idealism#meillassoux, social-construction#backdating]
+  why: "Two versions of one question about the past: whether a fact can depend on people who came later. One concerns the age of the earth, the other the bacillus in the mummy of Ramses II."
+- between: [transcendental-idealism#instantiation, linguistic-turn#doublet]
+  why: "Meillassoux and Foucault each object that whatever is supposed to make objects possible, whether a mind or a language, is itself one of the things in the world."
+- between: [transcendental-idealism#three-theses, social-construction#global]
+  why: "The claim that everything is made by language or by society, divided in one entry by its relation to Kant and in the other by the kinds of dependence it could mean."
+- between: [transcendental-idealism#metacritique, linguistic-turn#hamann]
+  why: "Hamann was the first to object that Kant had left out language. The other section follows the proposal that grew from the objection."
+- between: [transcendental-idealism#truth, truth#illusion-correspondence]
+  why: "Both entries find that truth can be called an illusion only by someone who keeps the thing in itself as the standard."
+- between: [phenomenology#fifth-meditation, semantic-externalism#triangulation]
+  why: "Husserl and Davidson, by unrelated routes, both make an objective world depend on there being a second subject."
+- between: [phenomenology#idle-talk, historicism#assertion]
+  why: "Heidegger's concept of idle talk, set out in one entry and applied to language models in the other."
+- between: [phenomenology#idle-talk, deleuze-guattari#hearsay]
+  why: "Heidegger's idle talk and Deleuze and Guattari's hearsay both describe speech that hands on what the speaker has never seen. Each fits a model trained only on text."
+- between: [phenomenology#entities-and-being, historicism#truth]
+  why: "Heidegger says that being, and truth, depend on Dasein, and denies in both cases that things do."
+- between: [phenomenology#resistance, language-and-truth#resistance]
+  why: "Dilthey found the reality of the world in what resists our will. The failure of Lysenko's harvests shows things resisting what a whole society was made to say."
+- between: [phenomenology#body, consciousness#body]
+  why: "Merleau-Ponty's account of the body, used in one entry against doubt about the world and in the other to say what experience requires."
+- between: [consciousness#aristotle, soul-before-descartes#perceiving-that-we-perceive]
+  why: "Aristotle's question how we perceive that we see, in outline and then in detail."
+- between: [consciousness#self-illumination, soul-before-descartes#dignaga]
+  why: "The Indian debate about whether awareness is aware of itself, in outline and then argument by argument."
+- between: [consciousness#hard-problem, soul-before-descartes#carvaka]
+  why: "The Indian materialists held that consciousness arises from matter as the power to intoxicate arises from ingredients that lack it. The hard problem asks whether any explanation of that kind could succeed."
+- between: [consciousness#which-subject, self-knowledge#candidates]
+  why: "When a language model says \"I,\" what might the word refer to, and which of the candidates could have experiences?"
+- between: [consciousness#testimony, self-knowledge#reports-without-access]
+  why: "Models describe their experience fluently, and they describe their own arithmetic fluently and wrongly. The second finding bears on how much weight the first can have."
+- between: [consciousness#logical-investigations, self-knowledge#no-inner-object]
+  why: "Husserl looked for the ego and could not find it, as Hume had. The other section asks what \"I\" refers to if nothing of the kind is found."
+- between: [consciousness#theories, functionalism#coarser-grain]
+  why: "The scientific theories of consciousness, and what each implies about how much of the brain's organization matters."
+- between: [consciousness#underdetermination, functionalism#grain-test]
+  why: "One entry argues that experiment cannot tell us which level of organization matters for experience. The other tests that argument and reports what it had to change."
+- between: [functionalism#triviality, grounding-problem#permutation]
+  why: "Two uses of one point about structure. If a pattern can be mapped onto almost anything, then having the pattern does not settle which program a system runs or what its words refer to."
+- between: [functionalism#abstraction, grounding-problem#toy-worlds]
+  why: "Researchers have found a model of a game board inside a neural network. The question of what it takes for a network to implement an algorithm bears on what such findings show."
+- between: [functionalism#disjunction, truth#paradoxes]
+  why: "Theorems of Gödel and of Tarski are often asked to settle large questions about minds and languages. Each section says how much less the theorem proves."
+- between: [grounding-problem#truth-probes, truth#truthfulness]
+  why: "Evidence that a model's internal states can differ from what it says, and why that matters for whether a model could be sincere."
+- between: [grounding-problem#model-collapse, social-construction#machine-looping]
+  why: "What happens when the output of models becomes their training data: one section follows the loss of information, the other the effect on the people described."
+- between: [semantic-externalism#consensus, truth#agreement]
+  why: "Whether the agreement of a community can fix what its words mean, and whether it can fix what is true."
+- between: [semantic-externalism#veridical, truth#language-presupposes-truth]
+  why: "Davidson's argument that most of what anyone believes must be true, and what it implies for the idea that a shared language makes truth an illusion."
+- between: [semantic-externalism#scheme, historicism#conditions]
+  why: "Davidson and Gadamer agree on one point: a difference between two ways of thinking can be recognized only by someone who finds something the same in both."
+- between: [self-knowledge#rule-following, social-construction#finitism]
+  why: "Two readings of Wittgenstein on rules, and whether the agreement of a community can be all there is to following a rule correctly."
+- between: [self-knowledge#no-inner-object, linguistic-turn#nietzsche]
+  why: "Whether the \"I\" of \"I think\" names something, or is supplied by grammar, as Nietzsche said."
+- between: [self-knowledge#cartesian-order, soul-before-descartes#avicenna]
+  why: "Avicenna's flying man is aware of himself while aware of no body, six centuries before Descartes argued that the mind is better known than the body."
+- between: [self-knowledge#choice-blindness, language-and-thought#inner-speech]
+  why: "The view that people know their own thoughts by interpreting themselves, first through experiments on choice and then through the words people hear in their heads."
+- between: [self-knowledge#looks, deleuze-guattari#justification]
+  why: "Sellars and Deleuze both give up the idea that knowledge rests on a foundation. They disagree about what holds it together without one."
+- between: [language-and-truth#foucault, truth#acceptance]
+  why: "Foucault's regime of truth, set out as part of post-structuralism and then examined for what follows about truth itself."
+- between: [language-and-truth#social-reality, social-construction#searle]
+  why: "Money and marriage exist because people treat them as existing. The other section gives Searle's account of how."
+- between: [language-and-truth#saussure, structuralism#texts-on-referent]
+  why: "What later writers took from Saussure, and what the texts of his lectures say about words and things."
+- between: [language-and-thought#relativity, linguistic-turn#humboldt]
+  why: "Humboldt held that each language contains a view of the world. The other section reports what experiments since the 1980s have found."
+- between: [language-and-thought#direction, structuralism#value]
+  why: "Saussure's point that sheep and mouton differ in value, and the evidence on why languages nonetheless divide many things in similar ways."
+- between: [language-and-thought#error, truth#levels]
+  why: "Animals and infants register that things are not as they were taken to be. That is evidence that the difference between being true and being held true is older than language."
+- between: [linguistic-turn#gadamer, language-and-truth#strongest-version]
+  why: "Gadamer on language, as part of the history of the turn and as the source of one of the two strongest forms of the thesis that language is the ground of what there is."
+- between: [linguistic-turn#gadamer, historicism#prejudice]
+  why: "Gadamer's account of what an interpreter brings to a text, as part of the history of the turn to language and as an objection to this encyclopedia's method."
+- between: [linguistic-turn#apel-habermas, truth#performative-contradiction]
+  why: "Apel and Habermas put a community of speakers in the place of Kant's subject. Their argument that no one can coherently deny truth is examined in the other section."
+- between: [historicism#self-refutation, truth#grades]
+  why: "The charge that historicism refutes itself, and the distinctions needed to say how much such a charge can prove."
+- between: [social-construction#standing, truth#hallucination]
+  why: "Only a court can make a ruling, however well a model imitates the wording. The citations that a chatbot invented for a legal brief show the difference."
+- between: [social-construction#performativity, truth#euthyphro]
+  why: "A self-fulfilling prophecy becomes true because it is believed. The other section asks when opinion makes something so and when it only reports it."
+- between: [deleuze-guattari#compliance, truth#language-presupposes-truth]
+  why: "Two arguments that a use of language apparently indifferent to truth, whether giving orders or keeping up a shared convention, depends on some statements being true."
+- between: [external-world#llm-predicament, grounding-problem#octopus]
+  why: "The story of an octopus that learns to answer messages without knowing what they are about, compared in one entry with the skeptic's picture of us and weighed in the other as an argument about language models."
+- between: [external-world#appearance, transcendental-idealism#difficulties]
+  why: "The complaint that Kant proves only a world of appearances depends on what an appearance is, and the readings of Kant differ on that."
+- between: [self-knowledge#inner-sense, transcendental-idealism#subject]
+  why: "Kant's two selves, the one that I observe and the one that thinks: what the distinction does for knowledge of oneself, and what it does for his idealism."
+- between: [semantic-externalism#vat-objections, transcendental-arguments#externalism]
+  why: "How far facts about what our words mean can be used against the skeptic, taken objection by objection and as a general form of argument."
+- between: [semantic-externalism#division, language-and-truth#reference]
+  why: "Putnam's point that we rely on others to fix what our words refer to, and its use against the claim that meaning is a system of differences."
+- between: [grounding-problem#convergence, language-and-truth#outside-the-text]
+  why: "Models trained separately, on different languages or on images, come to similar representations. The other section asks whether that shows them to have a common source outside language."
+- between: [consciousness#stoics, soul-before-descartes#stoics]
+  why: "The Stoic view that an animal perceives itself from birth, in outline and then with the texts."
+- between: [consciousness#medieval, soul-before-descartes#aquinas]
+  why: "Medieval authors divided sensing from understanding, not body from experience. Aquinas is the fullest case."
+- between: [consciousness#nagel, functionalism#origins]
+  why: "How functionalism replaced behaviorism and the identity theory, and why some thought that it left experience out."
+- between: [historicism#disclosure, linguistic-turn#heidegger]
+  why: "Whether Heidegger made truth depend on language, and Lafont's argument that he did."
+- between: [deleuze-guattari#syntax, structuralism#chomsky-shannon]
+  why: "Chomsky argued that statistics could not capture grammar. One section follows the argument from Shannon onward, and the other takes up the sentence trees that later appeared inside language models."
+
+# Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
+declined: []

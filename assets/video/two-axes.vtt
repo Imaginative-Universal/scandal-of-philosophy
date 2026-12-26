@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00:02.800 --> 00:00:07.910
+Ferdinand de Saussure said that a word
+is related to other words in two ways.
+
+00:00:07.910 --> 00:00:10.790
+Take the sentence “She poured the tea.”
+
+00:00:10.790 --> 00:00:13.570
+The words stand in a row,
+and each one gets part
+
+00:00:13.570 --> 00:00:16.750
+of its value from the words
+before it and after it.
+
+00:00:16.750 --> 00:00:20.300
+These relations hold among
+words that are present together.
+
+00:00:20.300 --> 00:00:22.560
+Now look at the last place in the row.
+
+00:00:22.560 --> 00:00:27.080
+“Tea” is there, but “coffee” could
+have been, or “milk,” or “water.”
+
+00:00:27.080 --> 00:00:29.490
+These words are absent from the sentence.
+
+00:00:29.490 --> 00:00:33.170
+They are related to “tea” because
+they could take its place.
+
+00:00:33.170 --> 00:00:36.000
+So a word has a position on two axes.
+
+00:00:36.000 --> 00:00:37.590
+One runs along the sentence,
+
+00:00:37.590 --> 00:00:41.940
+and the other runs through the words
+that might have been chosen instead.
+
+00:00:41.940 --> 00:00:46.630
+Roman Jakobson later described all
+speech as the work of two operations,
+
+00:00:46.630 --> 00:00:50.010
+selecting a word and
+combining it with the others.
+
+00:00:50.010 --> 00:00:52.310
+The essay points out that
+a language model works
+
+00:00:52.310 --> 00:00:55.480
+by carrying out these
+two operations in turn.
+
+00:00:55.480 --> 00:00:58.900
+It begins with a row of words,
+or pieces of words.
+
+00:00:58.900 --> 00:01:01.000
+Inside the model, the numbers that stand
+
+00:01:01.000 --> 00:01:04.880
+for each word are adjusted according
+to the other words in the row.
+
+00:01:04.880 --> 00:01:07.090
+This is the first axis.
+
+00:01:07.090 --> 00:01:10.950
+Then the model gives a probability
+to everything in its vocabulary,
+
+00:01:10.950 --> 00:01:13.140
+as a candidate for the next place.
+
+00:01:13.140 --> 00:01:17.770
+That is a list of absent words,
+ranked by how well each of them would fit.
+
+00:01:17.770 --> 00:01:19.960
+This is the second axis.
+
+00:01:19.960 --> 00:01:22.870
+One word is drawn from the
+list and added to the row,
+
+00:01:22.870 --> 00:01:25.250
+and the whole cycle starts again.
+
+00:01:25.250 --> 00:01:29.050
+Saussure did not foresee this,
+and the comparison has limits.
+
+00:01:29.050 --> 00:01:32.320
+For him, a sign joins
+a sound to a concept,
+
+00:01:32.320 --> 00:01:36.250
+and the pieces of text in a model
+have no concept attached to them.
+
+00:01:36.250 --> 00:01:39.520
+For him, two signs are
+either distinct or not,
+
+00:01:39.520 --> 00:01:42.460
+while in a model everything
+is a matter of degree.
+
+00:01:42.460 --> 00:01:45.420
+And he thought of speaking
+as the act of a person,
+
+00:01:45.420 --> 00:01:49.020
+and nobody agrees about who is
+speaking when a model writes.
+
+00:01:49.020 --> 00:01:51.680
+Still, the two kinds of
+relation that he described
+
+00:01:51.680 --> 00:01:56.190
+in his lectures turn out to be enough
+to organize a machine that writes.

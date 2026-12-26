@@ -64,3 +64,87 @@
   section: two-uses
   title: "The rainbow and the rain"
   caption: "Kant's two meanings of “appearance.”"
+
+- name: language-trilemma
+  entry: linguistic-turn
+  section: trilemma
+  title: "Three claims about language"
+  caption: "Why language cannot be public, set the conditions for all objects, and come before everything we learn about them."
+
+- name: arbitrary-signs
+  entry: structuralism
+  section: arbitrary-systems
+  title: "Arbitrary signs, fixed relations"
+  caption: "The number words have arbitrary sounds, but no language laid down the order they stand in."
+
+- name: two-axes
+  entry: structuralism
+  section: two-axes
+  title: "Two ways that words are related"
+  caption: "Saussure's two kinds of relation, and how a language model uses both to write a sentence."
+
+- name: testing-the-world
+  entry: quaestio-external-world
+  section: three-senses
+  title: "A test for the external world"
+  caption: "What a doubter can find out by asking for the factors of a number, and the three questions that stay open."
+
+- name: problems-with-dates
+  entry: historicism
+  section: independent
+  title: "Do philosophical problems have dates?"
+  caption: "A problem arises for anyone who holds certain commitments. The commitments have a history, and the link to the problem does not."
+
+- name: reply-trilemma
+  entry: phenomenology
+  section: trilemma
+  title: "Three things to want from a reply to the skeptic"
+  caption: "A reply can be neutral, reach the table, or show that the table is independent of us, but it cannot do all three."
+
+- name: hammer-in-the-vat
+  entry: phenomenology
+  section: vat
+  title: "A hammer in a simulation"
+  caption: "If a hammer is what it is through its place in a network of uses, a person in a simulation can have a real one."
+
+- name: tree-and-rhizome
+  entry: deleuze-guattari
+  section: tree-theses
+  title: "What a tree claims"
+  caption: "The picture of knowledge as a tree makes four claims, and each can be given up without the others. The history of life is the example."
+
+- name: order-in-a-web
+  entry: deleuze-guattari
+  section: reply
+  title: "Order in a web of reasons"
+  caption: "However tangled a set of claims is, the groups that depend on each other fall into an order, unless every claim depends on every other."
+
+- name: rock-computer
+  entry: functionalism
+  section: constraints
+  title: "Does a rock run programs?"
+  caption: "Putnam's and Searle's argument that anything can be said to run any program, and what the reply requires."
+
+- name: merging-neurons
+  entry: functionalism
+  section: replacement
+  title: "Replacing neurons one at a time"
+  caption: "Two series of small replacements that keep behavior the same, and what they show about judgment."
+
+- name: heat-and-feeling
+  entry: consciousness
+  section: gap
+  title: "Where the explanatory gap comes from"
+  caption: "How physics set appearances aside, and why that leaves a gap about experience."
+
+- name: seven-claims
+  entry: consciousness
+  section: cost-map
+  title: "Seven claims about experience"
+  caption: "Seven claims that cannot all be true, and which one each position gives up."
+
+- name: where-the-line-falls
+  entry: soul-before-descartes
+  section: lines
+  title: "Where the line has been drawn"
+  caption: "What Aristotle, Plato, Descartes, the Sāṃkhya school, and philosophers today have held is not bodily."

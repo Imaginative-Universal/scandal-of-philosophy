@@ -52,6 +52,30 @@ To link to another entry, use its slug: `[transcendental idealism](transcendenta
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## Links between entries
+
+A writer links to another entry in the text, as described above. `_plugins/crosslinks.rb` adds the rest when the site is built, so the entries need no markup:
+
+- **Terms.** `_data/terms.yml` lists terms with a short explanation and the section that treats each one best. In every numbered section of an entry, the first use of a term links to that section, with the explanation as a rollover note. Headings, quotations, tables, notes, and bibliographies are left alone. The `/terms/` page lists all the terms and the entries that use them.
+- **Connected sections.** `_data/connections.yml` lists pairs of sections that illuminate each other, with a sentence that says why. Both sections end with a "See also" line that leads to the other.
+- **Links back.** When a writer links to a section, that section lists the place the link came from, under "Linked from". An older entry thus leads to a newer one that cites it, without being edited.
+
+A term or pair may name an entry that does not exist yet. It takes effect when the entry is added.
+
+After adding or revising an entry, run `ruby scripts/suggest_links.rb <slug>`. It proposes pairs of sections that share much vocabulary and are not linked, names phrases that may deserve to be terms, and lists the entry's sections that nothing connects to the rest. Without a slug it reports on the whole site, and every push to `main` puts that report in the summary of the workflow run. The proposals need a reader's judgment. Add a pair only if you can write a reason that helps someone at either end, and put a pair that you reject under `declined` so that it is not proposed again. A shared topic is not enough of a reason.
+
+`ruby scripts/suggest_links.rb --check` finds terms and pairs that name a section their entry does not have, as happens when a section's id is changed. The publishing workflow runs it and stops if there are any.
+
+## The map
+
+The page at `/map/` draws the philosophers, claims, premises, objections, open problems, and positions of every entry, and what connects them. It is rebuilt from the entries each time the site is built, so a new or revised entry appears on it without extra work.
+
+- `_plugins/rhizome.rb` gathers the data from the entries and writes `assets/rhizome.json` into the built site. It reads the front matter, and from the prose it takes sentences that name philosophers or link to another entry. Someone is on the map if an entry lists a position for them, or if they are in a bibliography as the sole author of a work and the prose names them at least eight times.
+- `_data/rhizome.yml` holds a short label for each claim and entry, for when the map has no room for the full text. After adding or rewording a claim, run `ruby _plugins/rhizome.rb > /dev/null`. It prints each claim that needs a label, or whose label was written for an earlier wording, with the fingerprint to put in `for`. Until then the map shows the claim's opening words.
+- `assets/map.js` arranges and draws it. The comments in `around()` and `between()` say what is shown inside each kind of thing and each kind of connection.
+
+Two things improve what the map can show about an entry: a `reply` on a position, which names the philosopher answered ("Rejects Strawson"), and `depends_on` for claims.
+
 ## Results and open problems
 
 An entry can list the claims it makes in its own voice under `claims`, and the questions it leaves open under `problems`:
@@ -68,6 +92,7 @@ claims:
     logic: classical          # optional
     depends_on: [truth-c2]    # optional
     proof: formal/Fitch.lean  # optional
+    other_reading: "..."      # level 3: the reading on which the contradiction disappears, and why it is rejected
     objections: ["An objection not yet answered."]  # optional
     withdrawn: true           # optional
 problems:
@@ -81,7 +106,11 @@ problems:
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
 
+A `proof` path must name a file on `main`. While the claim is `claimed`, the link reads "Lean file"; from `checked` on, it reads "Formal proof". [formal/README.md](formal/README.md) describes the proofs and how they are audited.
+
 `ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
+
+`python3 scripts/ledger_counts.py` counts the claims, their links of dependence, and the links between entries. The entry on Deleuze and Guattari reports these figures as of December 26, 2026.
 
 ## Videos
 
@@ -117,6 +146,26 @@ The sections have the ids `question`, `affirmative`, `negative`, `determination`
 
 The kinds are `.objection`, `.reply`, `.rejoinder`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
 
+Write the first words of each turn as `**Objection (negative).**`, `**Reply (affirmative).**` and so on. The site colors them by side: blue for the affirmative, red for the negative.
+
+These pages have a look of their own, taken from scholastic manuscripts: red headings, red and blue initials with penwork in the margin, paragraph marks, and ruled lines. The styles are under "Disputed questions" in `assets/style.css`, and any entry with `format: quaestio` gets them.
+
+## Tests
+
+A test is a report that attacks the claims of entries. It goes in `_tests/`, is laid out like an entry, and appears at `/tests/<slug>/` and on the `/tests/` page. Its front matter is:
+
+```
+title: "Tests from Continental Positions, Part 1"
+slug: continental-tests-1
+status: draft
+date: 2026-12-26
+kind: test
+tested: [external-world, language-and-truth]    # entries attacked; each links to the report
+tested_from: [phenomenology, historicism]       # entries whose positions are used
+```
+
+It needs a section `{#summary}` with the verdicts and a section `{#sources}`, which says what was checked and is shown without a number. Claim ids in the text, such as `external-world-c19`, become links. In the ledger or text of an entry, a reference such as `continental-tests-1#traces` becomes a link to that section.
+
 ## Previewing on your own computer
 
 Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
@@ -124,10 +173,13 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 ## Where things are
 
 - `_config.yml`: site name and description
-- `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
+- `index.html`, `contents.html`, `books.html`, `terms.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
-- `assets/fonts/`: Source Serif 4 and Source Sans 3, under the SIL Open Font License
+- `_plugins/crosslinks.rb`: links between entries, from `_data/terms.yml` and `_data/connections.yml`
+- `_plugins/gloss.rb`: rollover notes that explain page references to Kant (A369, B274–279), Aristotle (425b12) and Plato (171a); entries need no markup
+- `_plugins/references.rb`: links claim ids in tests, and references to tests
+- `assets/fonts/`: Source Serif 4 and Source Sans 3, with Texturina and Uncial Antiqua for the disputed questions, under the SIL Open Font License
 
 ## Sources not yet checked
 
