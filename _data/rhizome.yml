@@ -1,0 +1,211 @@
+# Short labels for the map at /map/. The map shows a label when there is no room for the full
+# text and always shows the full claim when a reader zooms in or selects it.
+#
+# "for" is a fingerprint of the claim that the label was written for. When an entry rewords a
+# claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
+# opening words until someone has checked the label and updated "for".
+entries:
+  external-world: The External World
+  grounding-problem: The Grounding Problem
+  language-and-thought: Language and Thought
+  language-and-truth: Language, Reality, and Truth
+  linguistic-turn: The Linguistic Turn
+  quaestio-external-world: Can the External World Be Proved?
+  self-knowledge: Self-Knowledge
+  semantic-externalism: Semantic Externalism
+  social-construction: Social Construction
+  structuralism: Saussure and Structuralism
+  transcendental-arguments: Transcendental Arguments
+  transcendental-idealism: Transcendental Idealism
+  truth: Truth
+claims:
+  external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
+  external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
+  external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
+  external-world-c4: { for: "b300a8", label: "If I know my own past, something outside my representations persists" }
+  external-world-c5: { for: "d7a233", label: "A belief in a trace cannot stand in for the trace" }
+  external-world-c6: { for: "86c04f", label: "The remaining skeptic knows only the present moment" }
+  external-world-c7: { for: "59533f", label: "The trace argument does not show that what persists is in space" }
+  external-world-c8: { for: "bb9781", label: "Demon, vat, and simulation are disputes about what the world is" }
+  external-world-c9: { for: "724d80", label: "Realism without Kant's premise about space" }
+  external-world-c10: { for: "da228a", label: "No one can prove without circularity that the traces are reliable" }
+  external-world-c11: { for: "586239", label: "A language model is not a brain in a vat" }
+  external-world-c12: { for: "176a4d", label: "A trace yields the structure of its source and nothing more" }
+  external-world-c13: { for: "88412d", label: "A model without a clock cannot tell when it is" }
+  external-world-c14: { for: "9697b5", label: "Fluency and coherence are no test of what is actual" }
+  external-world-c15: { for: "375199", label: "Having a world means finding things again by one's own route" }
+  external-world-c16: { for: "7835e9", label: "A model's self-reports are interpretation, less reliable than its world knowledge" }
+  external-world-c17: { for: "0a6825", label: "Command of a language is not enough for having a world" }
+  external-world-c18: { for: "d7cc46", label: "A relay of momentary states could carry the past" }
+  external-world-c19: { for: "43df22", label: "Whatever carried my past was not something I was aware of" }
+  external-world-c20: { for: "a89804", label: "Stroud's substitution fails against the revised trace argument" }
+  grounding-problem-c1: { for: "bd4155", label: "'Grounding' names four different relations" }
+  grounding-problem-c2: { for: "162f5a", label: "A model's words inherit their reference from us" }
+  grounding-problem-c3: { for: "536fac", label: "Putnam's case against the machine conflicts with his own view of reference" }
+  grounding-problem-c4: { for: "c6325a", label: "A text-trained model cannot originate reference by acquaintance outside its context" }
+  grounding-problem-c5: { for: "fbb2da", label: "Some model states represent the subject of a text, not the text" }
+  grounding-problem-c6: { for: "d6c394", label: "Predicting many authors gives reason to represent the world itself" }
+  grounding-problem-c7: { for: "e3fc01", label: "Structure plus inheritance is enough to be about a particular thing" }
+  grounding-problem-c8: { for: "005d9b", label: "A text-trained model is not grounded as a speaker is" }
+  grounding-problem-c9: { for: "429d7c", label: "Generators that learn only from each other lose their information" }
+  grounding-problem-c10: { for: "3c7707", label: "A language model is the reverse of the brain in a vat" }
+  grounding-problem-c11: { for: "5d2e6d", label: "Differences carry sense, but signs are not a closed system" }
+  language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
+  language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
+  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
+  language-and-thought-c4: { for: "f8fc71", label: "Beyond number, a particular language has only small effects on thought" }
+  language-and-thought-c5: { for: "d574b8", label: "Comparing speakers cannot show that they live in different worlds" }
+  language-and-thought-c6: { for: "c5797e", label: "Experience as such does not depend on language" }
+  language-and-thought-c7: { for: "8c9cd3", label: "The language that could constitute thought is not the communal one" }
+  language-and-thought-c8: { for: "d1df35", label: "Infants and animals can already be wrong about the world" }
+  language-and-thought-c9: { for: "54ece4", label: "Surprise in infants refutes Davidson's premise about belief" }
+  language-and-thought-c10: { for: "810173", label: "Language models show language without thought's usual tie to it" }
+  language-and-thought-c11: { for: "796baf", label: "Learning a first language takes abilities that are not linguistic" }
+  language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
+  language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so'" }
+  language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion" }
+  language-and-truth-c4: { for: "53a66d", label: "Foucault's doublet objection applies to language too" }
+  language-and-truth-c5: { for: "854538", label: "Conscious thought is not made of language" }
+  language-and-truth-c6: { for: "29ad94", label: "Functioning as true is not being true: Lysenko" }
+  language-and-truth-c7: { for: "b2e5c5", label: "Language constitutes institutions, not brute facts" }
+  language-and-truth-c8: { for: "f3d564", label: "Differences among signs are enough for fluency, given text from speakers" }
+  language-and-truth-c9: { for: "1e801f", label: "Bender against her critics repeats Searle against Derrida" }
+  language-and-truth-c10: { for: "31169b", label: "Something outside each language constrains how it divides things" }
+  language-and-truth-c11: { for: "77e7cc", label: "Signs trained on their own output degrade" }
+  language-and-truth-c12: { for: "ecc682", label: "Fabrications refute fluency as an account of truth, and no more" }
+  language-and-truth-c13: { for: "384a2e", label: "No one sense of 'discourse' supports both claims about truth" }
+  language-and-truth-c14: { for: "eaa3ea", label: "Modeling text well requires separating the facts from the speaker" }
+  language-and-truth-c15: { for: "b4233a", label: "Training on language alone can produce an 'I'" }
+  language-and-truth-c16: { for: "a33c41", label: "Language is how a community keeps what it has learned, not the ground of reality" }
+  language-and-truth-c17: { for: "53fec2", label: "A practice that corrects itself cannot make its verdicts true" }
+  language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience" }
+  language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
+  language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are" }
+  language-and-truth-c21: { for: "9a1ded", label: "What survives of linguistic idealism is a view of the concept of truth" }
+  linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
+  linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
+  linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }
+  linguistic-turn-c4: { for: "4488d4", label: "The turn's best arguments show that minds depend on language, not that objects do" }
+  linguistic-turn-c5: { for: "70e5dc", label: "If speakers can be wrong about meanings, things help set the standard" }
+  linguistic-turn-c6: { for: "14d275", label: "If language confers identity, languages can have no history" }
+  linguistic-turn-c7: { for: "8daae3", label: "'Subject or language?' runs several questions together" }
+  linguistic-turn-c8: { for: "6b4769", label: "A language model has the language without receptivity, record, or commitment" }
+  linguistic-turn-c9: { for: "afd8f8", label: "Tools, records, and character supply three separable capacities" }
+  quaestio-external-world-c1: { for: "da6e7e", label: "'The external world' has meant three different things" }
+  quaestio-external-world-c2: { for: "ac23b2", label: "No test tells against a rival that predicts the same experience" }
+  quaestio-external-world-c3: { for: "3477c8", label: "Kant asks about independence, not about being alone" }
+  quaestio-external-world-c4: { for: "c5283b", label: "A recurring agreement needs a source: the amended proof is valid" }
+  quaestio-external-world-c5: { for: "489615", label: "The doubter's choices and the replies are not independent" }
+  quaestio-external-world-c6: { for: "914b40", label: "Trusting a calculation does not commit one to sources" }
+  quaestio-external-world-c7: { for: "f651ed", label: "No experience shows that its source is someone else" }
+  quaestio-external-world-c8: { for: "77af82", label: "A proof from perception cannot answer this doubter" }
+  quaestio-external-world-c9: { for: "b39784", label: "Reflection alone cannot show what consciousness depends on" }
+  self-knowledge-c1: { for: "e20c4f", label: "The skeptic needs three senses of priority together" }
+  self-knowledge-c2: { for: "72f2c0", label: "Knowing one's own states requires representing outer things" }
+  self-knowledge-c3: { for: "6b5cbf", label: "Any meaningful sign must be learnable by another person" }
+  self-knowledge-c4: { for: "995f74", label: "No private language does not mean an actual community is needed" }
+  self-knowledge-c5: { for: "abe9fe", label: "The private language argument excludes correctness by agreement" }
+  self-knowledge-c6: { for: "e1d7b3", label: "'No private language' does not make sensations linguistic" }
+  self-knowledge-c7: { for: "fb2f6d", label: "If words made sensations, fluent models would feel" }
+  self-knowledge-c8: { for: "ddf298", label: "A self-report has two parts: a concept and a causal link" }
+  self-knowledge-c9: { for: "2126e7", label: "One test of self-awareness serves both people and models" }
+  self-knowledge-c10: { for: "3f20c5", label: "No current account makes knowledge of the world wait on self-knowledge" }
+  self-knowledge-c11: { for: "579914", label: "Externalism leaves first-person authority standing" }
+  self-knowledge-c12: { for: "dbe112", label: "Secure self-knowledge is narrow and needs no special access" }
+  self-knowledge-c13: { for: "352169", label: "Self-knowledge is part of knowledge of the world" }
+  self-knowledge-c14: { for: "32e2c7", label: "Training splits the two stages of Sellars's myth" }
+  self-knowledge-c15: { for: "e59388", label: "Models have some couplings to their states and no general introspection" }
+  self-knowledge-c16: { for: "c137d6", label: "A model's 'I' does three jobs, done by three things" }
+  self-knowledge-c17: { for: "f9d5e0", label: "A model can be wrong about which words were its own" }
+  semantic-externalism-c1: { for: "9cb2e8", label: "What words are true of is not fixed inside the speaker" }
+  semantic-externalism-c2: { for: "21496b", label: "Triangulation is two theses, and only one was refuted" }
+  semantic-externalism-c3: { for: "e65b6d", label: "Global skepticism assumes that content is internal" }
+  semantic-externalism-c4: { for: "f85494", label: "Fixed concepts, familiar thoughts, total error: no view keeps all three" }
+  semantic-externalism-c5: { for: "f5f811", label: "Externalism turns doubt about the world into doubt about content" }
+  semantic-externalism-c6: { for: "b6c0ad", label: "What survives is ignorance of the ultimate nature of things" }
+  semantic-externalism-c7: { for: "ecdf5d", label: "The skeptic can no longer claim to argue from no theory" }
+  semantic-externalism-c8: { for: "c630ca", label: "A communal language already grants an external world" }
+  semantic-externalism-c9: { for: "ae283b", label: "From differences among signs, nothing follows about truth" }
+  semantic-externalism-c10: { for: "558574", label: "Agreement is not necessary for reference" }
+  semantic-externalism-c11: { for: "a26e81", label: "Agreement is not sufficient for reference: phlogiston" }
+  semantic-externalism-c12: { for: "f4abaa", label: "The community ties the word, the world settles to what" }
+  semantic-externalism-c13: { for: "f6f6af", label: "Communication requires a common world" }
+  semantic-externalism-c14: { for: "8d3e3b", label: "'Only more language fixes meaning' cannot be meant if true" }
+  semantic-externalism-c15: { for: "750c4a", label: "Permutation arguments leave truth untouched" }
+  semantic-externalism-c16: { for: "c56546", label: "No actual culture can be cited as an alternative scheme" }
+  semantic-externalism-c17: { for: "00dee0", label: "Contact through words alone can inherit reference" }
+  semantic-externalism-c18: { for: "82164b", label: "A system trained on text is no counterexample to a common world" }
+  semantic-externalism-c19: { for: "1bde76", label: "Agreement settles what a sentence means, not whether it is true" }
+  social-construction-c1: { for: "ccd428", label: "'Constructed' covers four different relations" }
+  social-construction-c2: { for: "394bf5", label: "If practice makes the fact, practice settles it" }
+  social-construction-c3: { for: "e396d3", label: "A community can be wrong about its own institutions" }
+  social-construction-c4: { for: "1f8f5f", label: "Looping effects are causes" }
+  social-construction-c5: { for: "8e7dd1", label: "The checked accounts of Ramses II report no tuberculosis" }
+  social-construction-c6: { for: "0b96ec", label: "Backdating holds for statuses, not for bacilli" }
+  social-construction-c7: { for: "603264", label: "Establishing a result does not make what it says" }
+  social-construction-c8: { for: "9ea8c9", label: "Boghossian's objection from time fails" }
+  social-construction-c9: { for: "82218a", label: "Not every fact can be constituted by a practice" }
+  social-construction-c10: { for: "02682b", label: "A communal language presupposes other speakers and their signs" }
+  social-construction-c11: { for: "a38c9c", label: "Finitism still needs one fact that practice does not make" }
+  social-construction-c12: { for: "657d42", label: "Critique requires that a community can be mistaken" }
+  social-construction-c13: { for: "997e2e", label: "A training corpus is part practice, part testimony" }
+  social-construction-c14: { for: "317c97", label: "Models are most reliable about facts of common usage" }
+  social-construction-c15: { for: "948c69", label: "The Othello board is a fact made by rules" }
+  social-construction-c16: { for: "922bf0", label: "Words constitute nothing without standing" }
+  social-construction-c17: { for: "5e7ab3", label: "Models change usage at least as a cause" }
+  structuralism-c1: { for: "980edc", label: "Saussure leaves things out of the sign and does not deny them" }
+  structuralism-c2: { for: "e3df5f", label: "The nebula passage proves less than it seems to" }
+  structuralism-c3: { for: "c883d2", label: "Arbitrary signs can form a constrained system: numerals" }
+  structuralism-c4: { for: "b877bd", label: "If use depends on things, value is not closed" }
+  structuralism-c5: { for: "c9b5c9", label: "Word vectors have three independent sources" }
+  structuralism-c6: { for: "875778", label: "The values of signs can be recovered from distribution alone" }
+  structuralism-c7: { for: "b8ef13", label: "Vectors from text carry facts that no sentence states" }
+  structuralism-c8: { for: "d25faa", label: "A transformer works along Saussure's two axes" }
+  structuralism-c9: { for: "cbc4ac", label: "Nothing about truth follows from value alone" }
+  structuralism-c10: { for: "0d0fe6", label: "A model learns ways of speaking, not one shared copy" }
+  transcendental-arguments-c1: { for: "1289b9", label: "An argument from experience proves only what all its possible sources share" }
+  transcendental-arguments-c2: { for: "2b1cdd", label: "Stroud and Kant draw the same limit" }
+  transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
+  transcendental-arguments-c4: { for: "db7c97", label: "Stroud's weakening move needs support of its own" }
+  transcendental-arguments-c5: { for: "603b89", label: "'Belief would be enough' assumes a theory of content" }
+  transcendental-arguments-c6: { for: "d008da", label: "The move fails for whatever cannot be falsely believed" }
+  transcendental-arguments-c7: { for: "65b0d3", label: "'Some belief is false' cannot be a false belief" }
+  transcendental-arguments-c8: { for: "7f0cb3", label: "The move cannot touch the step from an achievement" }
+  transcendental-arguments-c9: { for: "0168a4", label: "A modest argument rules out both denial and suspense" }
+  transcendental-arguments-c10: { for: "42aaaf", label: "Every argument for doubt needs a premise about us" }
+  transcendental-arguments-c11: { for: "a2b7b1", label: "As a proof of things apart from experience, the Refutation is invalid" }
+  transcendental-arguments-c12: { for: "ebdaca", label: "As an argument about self-knowledge, the Refutation escapes Stroud" }
+  transcendental-arguments-c13: { for: "c959d3", label: "The trace argument is exposed only at its first premise" }
+  transcendental-arguments-c14: { for: "1b0bfd", label: "That there is something besides my states cannot be merely believed" }
+  transcendental-arguments-c15: { for: "895e17", label: "A model cannot tell a world from a program by coherence" }
+  transcendental-arguments-c16: { for: "5c3251", label: "For an achievement, belief in its condition is not enough" }
+  transcendental-arguments-c17: { for: "18b3f4", label: "Either something is out there, or I do not know my own past" }
+  transcendental-idealism-c1: { for: "cac4a4", label: "A transcendental dependence is formal and has no date" }
+  transcendental-idealism-c2: { for: "69bc09", label: "The Refutation excludes the phenomenalist reading of Kant" }
+  transcendental-idealism-c3: { for: "46cae5", label: "The Refutation does not show that things are spatial in themselves" }
+  transcendental-idealism-c4: { for: "bc3be6", label: "Something exists that we did not make, of unknown nature" }
+  transcendental-idealism-c5: { for: "71e324", label: "The demon and the vat do not compete with bodies in space" }
+  transcendental-idealism-c6: { for: "41630e", label: "In the place of the categories, language would ground objectivity" }
+  transcendental-idealism-c7: { for: "d1df01", label: "Making objects depend on a community's language is empirical idealism" }
+  transcendental-idealism-c8: { for: "6e823e", label: "Access through language does not make language what exists" }
+  transcendental-idealism-c9: { for: "02b51b", label: "A language with speakers presupposes lasting things" }
+  transcendental-idealism-c10: { for: "c4131e", label: "'Truth is an illusion' does not follow from idealism" }
+  transcendental-idealism-c11: { for: "b75ffc", label: "For Kant, statements about the time before life are literally true" }
+  transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together" }
+  transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date" }
+  transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
+  truth-c1: { for: "3947a9", label: "If every truth can be accepted, every truth is accepted" }
+  truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
+  truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
+  truth-c4: { for: "cfb1a7", label: "'Nothing is true' entails everything" }
+  truth-c5: { for: "732ad9", label: "Self-refutation proves less than its users hoped" }
+  truth-c6: { for: "5ce815", label: "What is not asserted cannot be a premise" }
+  truth-c7: { for: "533252", label: "Being true, being a candidate, and being held true are three things" }
+  truth-c8: { for: "0024b0", label: "Truth as acceptance fails wherever people correct themselves" }
+  truth-c9: { for: "ddde00", label: "If language grounds all facts, language itself must be real" }
+  truth-c10: { for: "2dc985", label: "Language as ultimate being and truth as illusion cannot both hold" }
+  truth-c11: { for: "f650aa", label: "Sharing a language requires mostly saying what is so" }
+  truth-c12: { for: "b8b18e", label: "What truth is worth remains a real question" }
+  truth-c13: { for: "99070e", label: "Even a system with only text needs seeming right to differ from being right" }
+  truth-c14: { for: "a1b504", label: "Acceptable to everyone and false: the invented citations" }
+  truth-c15: { for: "a03493", label: "Calling sycophancy a defect rejects truth as acceptance" }
