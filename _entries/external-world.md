@@ -150,19 +150,18 @@ claims:
       - "The skeptic can retreat at K from knowing to seeming to know, as Descartes's meditator does in the Second Meditation, so the argument yields a disjunction and not a proof from what the doubter grants."
       - "T asks for one thing that persists. The reason given for T, that knowledge of the past must be responsive to it, requires only that the past be carried at each moment, and a relay of momentary states would do that (external-world-c18)."
   - id: external-world-c5
-    claim: "Stroud's substitution of a belief in a trace, or a representation of persisting things, for the trace in premise T is not available against the trace argument, and no verification principle is used in it."
+    claim: "Replacing the trace in premise T with a belief in a trace, or with a representation of persisting things, does not block the argument, and no verification principle is used in it."
     level: 1
     status: claimed
+    withdrawn: true
     premises:
-      - "Premise K reports knowledge, and knowing a past fact requires a present judgment that is responsive to the fact."
-      - "A belief in a trace does not make a judgment responsive to the past."
       - "A belief or representation is a present occurrence, so premise F applies to it."
       - "T is a condition on knowledge of the past, not a principle linking meaning to verification."
     section: something
-    depends_on: [external-world-c4, transcendental-arguments-c8]
+    depends_on: [external-world-c4, transcendental-arguments-c16]
     objections:
       - "Stroud could reply that T does the work he assigns to a verification principle, since it connects what I can know with what must exist."
-      - "If the substitution is allowed, the conclusion does not follow. The claim therefore rests on the responsiveness condition, which is the externalist condition already listed as an objection to external-world-c4."
+      - "Withdrawn as worded. If a premise about a belief in a trace is put in place of T, the conclusion does not follow, so the replacement does block the argument. What the entry holds is stated in external-world-c20."
   - id: external-world-c6
     claim: "A skeptic who denies premise K is left with a solipsism of the present moment, and that position cannot be reached by reasoning."
     level: 3
@@ -306,6 +305,7 @@ claims:
     objections:
       - "If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, then a relay is a persisting thing and T is true of it."
       - "Kant's own ground for persistence is the First Analogy, not the responsiveness condition, and the claim leaves that argument untouched."
+      - "In a relay the content that is handed on is the same at every step. A critic may say that this content is what persists, although it is not a thing of the kind the Refutation requires."
   - id: external-world-c19
     claim: "If I know a fact about my own past, and at some moment in between my representations were the same whichever way the fact stood, then at that moment the fact was carried by something that is not one of the representations I was aware of, whether or not any one thing lasts."
     level: 1
@@ -316,20 +316,35 @@ claims:
       - "L: nothing acts across a gap in time. How things stand at each moment is fixed by how they stood the moment before."
       - "G: at some moment between the past fact and my present judgment, the representations I was aware of were the same whichever way the fact stood. Dreamless sleep is the plainest case."
     section: something
-    depends_on: [transcendental-arguments-c8]
+    depends_on: [transcendental-arguments-c16]
     objections:
       - "R is an externalist condition on knowledge. A skeptic who holds that knowledge needs only grounds available to reflection can reject it."
       - "L is rejected by a view on which the past acts on the present directly. Russell's mnemic causation (1921) is an example."
       - "G is rejected by a view on which every state of mine carries my whole past in features I do not notice. The entry replies that Leibniz's unnoticed perceptions are not representations in the sense of G, and a defender of the view may deny that the reply is more than verbal."
       - "Strictly, the conclusion is that the two pasts differ at that moment in what there is besides my representations. This allows a limiting case in which, on my actual past, there is nothing else and the absence marks the fact."
       - "The reasoning assumes discrete moments and that each course of events is fixed by how it starts. The case of chance has not been worked out."
+      - "The formal statement divides the state of things into two parts by label only. Nothing in it marks the first part as representations of which I am aware, so the reading of the gap premise is not itself checked."
+  - id: external-world-c20
+    claim: "Stroud's substitution of a belief in a trace, or a representation of persisting things, for the trace is not available against the trace argument in the form of external-world-c19, and no verification principle is used in that argument."
+    level: 1
+    status: claimed
+    premises:
+      - "R: knowing a past fact requires a present judgment that is responsive to it. What a belief says, that there is a trace, does not make a judgment responsive."
+      - "A belief or representation of which I am aware is one of my representations, so by premise G it was the same at the moment in question whichever way the fact stood."
+      - "R is a condition on knowledge of the past, not a principle linking meaning to verification."
+    section: something
+    depends_on: [external-world-c19, transcendental-arguments-c16]
+    objections:
+      - "Stroud could reply that R does the work he assigns to a verification principle, since it connects what I can know with what must exist."
+      - "The claim rests on R. A skeptic for whom knowledge needs only grounds available to reflection rejects R, and against that skeptic the substitution stands."
+      - "A belief is a state, and a state that depended on the past could itself settle the fact. The claim excludes this only for beliefs of which I am aware, through premise G."
 problems:
   - id: external-world-p1
     question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
     kind: theorem
     test: "A Lean file that derives the conclusion from K, T and F, together with a model showing that the conclusion fails when T is replaced by the weakened premise."
     bears_on: [external-world-c4, external-world-c5]
-    status: open
+    status: claimed
   - id: external-world-p2
     question: "Does Kant mean the first premise of the Refutation of Idealism as knowledge of the order of one's past states, or only as how that order seems?"
     kind: textual
@@ -340,14 +355,14 @@ problems:
     question: "Does Stroud, in 1968 or 1999, consider an argument whose premise is knowledge of one's own past, and what does he say blocks it?"
     kind: textual
     test: "A quotation in which Stroud addresses such a premise, or a showing that every argument he discusses starts from experience or belief alone."
-    bears_on: [external-world-c5]
+    bears_on: [external-world-c20]
     status: open
   - id: external-world-p4
     question: "Are there consistent models of K, T and F in which the trace is not spatial, and in which the trace is part of the subject?"
     kind: theorem
     test: "One explicit model for each case, checked in Lean against the formal statement of the premises."
     bears_on: [external-world-c7]
-    status: open
+    status: claimed
   - id: external-world-p5
     question: "Can it be proved from stated definitions of proof, memory, and trace that no subject can establish the reliability of its traces without using a trace?"
     kind: theorem
@@ -640,15 +655,15 @@ On the strict reading the argument can be put as follows.
 3. (F) Nothing among my representations is a trace. Each representation is an occurrence. A memory-impression is a present occurrence that purports to derive from a past one, so it presupposes a trace and cannot be one.
 4. Therefore something exists that is not one of my representations, that persists, and that stands in lawful relations to them.
 
-Stroud's substitution is not available against this argument. To replace the trace with a *belief* that there is a trace, or with a *representation* of persisting things, is to offer one more present occurrence, and premise F already covers it. This is the point of Kant's emendation: every ground of determination found in me is a representation and requires something distinct from it. If the substitution were allowed, the conclusion would not follow, so the reply depends on the reason for disallowing it. The reason is that premise K reports knowledge, and knowing a past fact requires that the present judgment be *responsive* to it: had the fact been otherwise, the judgment would have been otherwise. A belief that there is a trace does not make a judgment responsive to anything. The argument therefore uses no verification principle. It uses a condition on knowledge of the past, which many theories of knowledge accept in some form. A skeptic who holds that knowledge requires only grounds available to reflection may reject the condition, and that reply is considered [below](#remains). The entry on [transcendental arguments](transcendental-arguments#weakening) reaches the same verdict on the inference: because the premise reports an achievement, knowing, Stroud's move cannot be applied to the step from premise to conclusion and has to be applied to the premise.
+Stroud's substitution is not available against this argument. To replace the trace with a *belief* that there is a trace, or with a *representation* of persisting things, is to offer one more present occurrence, and premise F already covers it. This is the point of Kant's emendation: every ground of determination found in me is a representation and requires something distinct from it. If the substitution were allowed, the conclusion would not follow, so the reply depends on the reason for disallowing it. The reason is that premise K reports knowledge, and knowing a past fact requires that the present judgment be *responsive* to it: had the fact been otherwise, the judgment would have been otherwise. What a belief says, that there is a trace, does nothing to make a judgment responsive. A belief could do so only as a state that itself depended on the past, and it would then be a candidate for the trace and no substitute for one. The argument therefore uses no verification principle. It uses a condition on knowledge of the past, which many theories of knowledge accept in some form. A skeptic who holds that knowledge requires only grounds available to reflection may reject the condition, and that reply is considered [below](#remains). The entry on [transcendental arguments](transcendental-arguments#weakening) states the general point. Where a premise reports an achievement, such as knowing, and the conclusion states a condition of the achievement, believing the conclusion is not enough for the premise. A skeptic who makes Stroud's move must therefore either deny that the conclusion states a condition of knowing or make the move against the premise, and grant only that it seems to me that I know.
 
 The skeptic can still refuse premise K, and is then committed to a solipsism of the present moment, on which I know nothing of my own past, including the earlier steps of whatever argument I am now completing. Nothing here refutes that position. It is, however, more radical than the doubt Kant called a scandal, which left self-knowledge intact, and no one could arrive at it by reasoning, since reasoning takes time and relies on what was established a moment ago. The argument therefore does not compel a skeptic who is willing to take that position. To that extent it is less than the proof Kant's preface asked for, which was to start from what the doubter grants ([transcendental arguments](transcendental-arguments#refutation)).
 
-*Premise T asks for too much.* The reason given for T is the responsiveness condition, and that condition supports less than T says. The weakness came to light when the argument was being prepared for a formal check. Suppose that nothing acts across a gap in time, so that how things stand at each moment is fixed by how they stood the moment before. If two possible pasts left things exactly alike at some later moment, everything after that moment would be alike as well, including my present judgment, and the judgment would not be responsive to the difference between them. So at every moment between a past fact and my knowledge of it the fact must be *carried*, which is to say that how things stand at that moment must depend on it. Nothing in this reasoning requires that what carries the fact at one moment be the same thing as what carries it at the next. In a *relay*, each state lasts a moment and fixes its successor, and the past is handed on although nothing lasts.
+*Premise T asks for too much.* The reason given for T is the responsiveness condition, and that condition supports less than T says. The weakness came to light when the argument was being prepared for a formal check. Suppose that nothing acts across a gap in time, so that how things stand at each moment is fixed by how they stood the moment before. If two possible pasts left things exactly alike at some later moment, everything after that moment would be alike as well, including my present judgment, and the judgment would not be responsive to the difference between them. So at every moment between a past fact and my knowledge of it the fact must be *carried*, which is to say that how things stand at that moment must depend on it. Nothing in this reasoning requires that what carries the fact at one moment be the same thing as what carries it at the next. In a *relay*, each state lasts a moment and fixes its successor, and the past is handed on although no one thing lasts.
 
 Kant describes a relay himself. In the Third Paralogism he imagines a series of substances, each of which passes its whole state, together with the consciousness of it, to the next, as one elastic ball passes its motion to another. The last substance would be conscious of the states of all the earlier ones as its own (A363–364 n.). Kant uses the example against the inference from my consciousness of my identity through time to a soul that persists. It tells equally against an inference from my knowledge of my past to one persisting thing outside the soul. Kant's own ground for persistence is the argument of the First Analogy that time cannot be perceived by itself ([section 3](#persistent)), and the present argument was meant to do without that ground.
 
-Whether a relay contains a persisting thing depends on what persistence is taken to be. If a thing persists only when one and the same thing exists at different moments, nothing in a relay persists, and premise T is false of it. If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, the relay is itself a persisting thing, and T is true of it. An argument about the external world should not have to settle that question, and the argument can be restated so that it does not. In the restatement, "my representations" are taken as the skeptical argument of [section 2](#doubt) takes them: they are the states of which I am immediately aware.
+Whether a relay contains a persisting thing depends on what persistence is taken to be. If a thing persists only when one and the same thing exists at different moments, nothing in a relay persists, and premise T is false of it. If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, the relay is itself a persisting thing, and T is true of it. It may also be said that what persists in a relay is the content handed on, which stays the same while its bearers change. A content is not a thing of the kind the Refutation requires, which is matter (B278), but the reply shows again that the verdict on T depends on what is allowed to count as persisting. An argument about the external world should not have to settle that question, and the argument can be restated so that it does not. In the restatement, "my representations" are taken as the skeptical argument of [section 2](#doubt) takes them: they are the states of which I am immediately aware.
 
 1. (K) I know something of the temporal order of my own past states.
 2. (R) Knowing a past fact requires a present judgment that is responsive to it.
@@ -656,11 +671,11 @@ Whether a relay contains a persisting thing depends on what persistence is taken
 4. (G) At some moment between the past fact and my present judgment, my representations were the same whichever way the fact stood.
 5. Therefore, at that moment, the fact was carried by something that is not one of my representations.
 
-The step to 5 is the reasoning already given. By G there are two possible pasts, differing in the fact, that leave my representations exactly alike at some moment. If they left everything else alike at that moment too, then by L they would leave my present judgment alike, and by R that judgment would not be knowledge.
+The step to 5 is the reasoning already given. By G there are two possible pasts, differing in the fact, that leave my representations exactly alike at some moment. If they left everything else alike at that moment too, then by L they would leave my present judgment alike, and by R that judgment would not be knowledge. Stroud's substitution fares no better against this form. A belief that something carried the fact is one of the representations I am aware of, and by G those were the same, at the moment in question, whichever way the fact stood.
 
 Premise G does the work that F did in the first form. F said that no representation persists. G says that the series of my representations does not carry my past through every moment. The plainest case is dreamless sleep: I wake knowing what I did the day before, and during the night I was aware of nothing. There are waking cases as well. I can say now what I ate this morning, although for most of the day nothing I was aware of would have been different had I eaten something else. Some facts are carried by representations alone, as when I keep a telephone number in mind by repeating it, but little of what I know of my past is kept in that way.
 
-Each premise can be refused, and each refusal is a position that someone has held or could hold. Refusing K leads to the solipsism of the present moment already described. Refusing R is the internalist reply. Refusing L means holding that the past acts on the present directly. Russell entertained such a view under the name of mnemic causation, on which a past experience is itself part of the cause of a present memory, with no intermediary (Russell 1921: Lecture IV). Refusing G means holding that each of my states carries everything I will later know of my past. Leibniz accepted that consequence for his monads, whose states follow one another by an inner law and are not acted on from outside. Every present state of a monad is "naturally a consequence of its preceding state," and so, since we are conscious of our perceptions on waking from a stupor, "we must have had perceptions immediately before we awoke, although we were not at all conscious of them; for one perception can in a natural way come only from another perception" (*Monadology* §§22–23, trans. Latta). Leibniz reasons here as the restated argument does: where only perceptions are available to carry the past, and nothing acts across a gap, perceptions must carry it through sleep. But perceptions of which I am "not at all conscious" are not representations in the sense of premise G. I know of them only by inference from what my memory requires, which is how the skeptical argument says I know of outer things. Leibniz's position therefore grants the conclusion and adds an account of what the carrier is, and that account belongs to the Nature question.
+Each premise can be refused, and each refusal is a position that someone has held or could hold. Refusing K leads to the solipsism of the present moment already described. Refusing R is the internalist reply, and it has a cost for the skeptic in particular. Whoever holds that seeming to remember, together with truth, is enough for knowing the past owes a reason why seeming to perceive, together with truth, is not enough for knowing things in space. Refusing L means holding that the past acts on the present directly. Russell entertained such a view under the name of mnemic causation, on which a past experience is itself part of the cause of a present memory, with no intermediary (Russell 1921: Lecture IV). Refusing G means holding that each of my states carries everything I will later know of my past. Leibniz accepted that consequence for his monads, whose states follow one another by an inner law and are not acted on from outside. Every present state of a monad is "naturally a consequence of its preceding state," and so, since we are conscious of our perceptions on waking from a stupor, "we must have had perceptions immediately before we awoke, although we were not at all conscious of them; for one perception can in a natural way come only from another perception" (*Monadology* §§22–23, trans. Latta). Leibniz reasons here as the restated argument does: where only perceptions are available to carry the past, and nothing acts across a gap, perceptions must carry it through sleep. But perceptions of which I am "not at all conscious" are not representations in the sense of premise G. I know of them only by inference from what my memory requires, which is how the skeptical argument says I know of outer things. Leibniz's position therefore grants the conclusion and adds an account of what the carrier is, and that account belongs to the Nature question.
 
 The reasoning leaves one further possibility open. Strictly, the conclusion is that the two pasts differ, at the moment in question, in what there is besides my representations. That would be so if on one of them there were nothing besides my representations and the absence itself marked the fact, as the absence of puddles marks the fact that it did not rain. For this possibility to save the hypothesis that only my representations exist, my actual past would have to be, in every particular I can recall, the one past that leaves nothing behind.
 
