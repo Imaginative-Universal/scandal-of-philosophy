@@ -5,6 +5,6 @@ permalink: /contents/
 {% assign list = site.entries | sort: "title" %}
 <ul class="az">
 {% for e in list %}
-<li><a href="{{ e.url | relative_url }}">{{ e.title }}</a>{% capture a %}{% include authors.html entry=e %}{% endcapture %}{% assign a = a | strip %}{% if a != "" %} ({{ a }}){% endif %} {% include status.html status=e.status format=e.format %}</li>
+<li><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a>{% capture a %}{% include authors.html entry=e %}{% endcapture %}{% assign a = a | strip %}{% if a != "" %} ({{ a }}){% endif %} {% include status.html status=e.status format=e.format %}</li>
 {% endfor %}
 </ul>

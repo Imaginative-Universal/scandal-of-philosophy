@@ -79,7 +79,7 @@ Footnotes are lifted out of the text and shown under "Notes".
 </nav>
 <main id="main">
 <article>
-  <h1>{{ page.title }}</h1>
+  <h1>{{ page.title | smartify }}</h1>
   <p class="dates">
   {%- if page.status == "placeholder" -%}Not yet published
   {%- elsif page.status == "draft" -%}Draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}
@@ -92,8 +92,8 @@ Footnotes are lifted out of the text and shown under "Notes".
   {% if quaestio %}{% include quaestio.html %}{% endif %}
   <div class="preamble">{{ preamble }}</div>
   {% assign companion = site.entries | where: "slug", page.companion | first %}
-  {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title }}</a></p>{% endif %}
-  {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title }}</a></p>{% endif %}{% endfor %}
+  {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title | smartify }}</a></p>{% endif %}
+  {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></p>{% endif %}{% endfor %}
   {% if has_sections %}
   <nav class="toc" id="contents" aria-label="Entry contents"><ul>
     {{ toc }}
@@ -107,12 +107,12 @@ Footnotes are lifted out of the text and shown under "Notes".
   <section class="back">
     <h2 id="academic-tools">Academic Tools</h2>
     <p>How to cite this entry:</p>
-    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
+    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
   </section>
   {% if has_related %}
   <section class="back">
     <h2 id="related-entries">Related Entries</h2>
-    <p>{% assign first = true %}{% for slug in page.related %}{% assign match = site.entries | where: "slug", slug | first %}{% if match %}{% unless first %} | {% endunless %}<a href="{{ match.url | relative_url }}">{{ match.title }}</a>{% assign first = false %}{% endif %}{% endfor %}</p>
+    <p>{% assign first = true %}{% for slug in page.related %}{% assign match = site.entries | where: "slug", slug | first %}{% if match %}{% unless first %} | {% endunless %}<a href="{{ match.url | relative_url }}">{{ match.title | smartify }}</a>{% assign first = false %}{% endif %}{% endfor %}</p>
   </section>
   {% endif %}
   {% if authors != "" %}<p class="byline">{{ authors }}</p>{% endif %}

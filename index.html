@@ -19,8 +19,8 @@ layout: default
     {% assign list = site.entries | sort: "title" %}
     {% for e in list %}
     <article class="item">
-      <h3><a href="{{ e.url | relative_url }}">{{ e.title }}</a> {% include status.html status=e.status format=e.format %}</h3>
-      <p>{{ e.summary }}</p>
+      <h3><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a> {% include status.html status=e.status format=e.format %}</h3>
+      <p>{{ e.summary | smartify }}</p>
     </article>
     {% endfor %}
   </section>

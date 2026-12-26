@@ -9,13 +9,13 @@ permalink: /books/
 {% assign seen = "|" %}
 <ul class="positions">
 {% for p in all %}
-{% capture key %}|{{ p.author }}/{{ p.work }}|{% endcapture %}
+{% capture key %}|{{ p.author }}/{{ p.work | smartify }}|{% endcapture %}
 {% unless seen contains key %}
 {% assign seen = seen | append: key %}
-<li><span class="year">{% include year.html year=p.year %}</span><div><p class="work">{{ p.author }}, <em>{{ p.work }}</em></p>
+<li><span class="year">{% include year.html year=p.year %}</span><div><p class="work">{{ p.author }}, <em>{{ p.work | smartify }}</em></p>
 {% for e in site.entries %}{% for q in e.positions %}{% if q.author == p.author and q.work == p.work %}
-<p class="stance">{{ q.stance }}</p>
-<p class="more">In <a href="{{ e.url | relative_url }}{% if q.section %}#{{ q.section }}{% endif %}">{{ e.title }}</a></p>
+<p class="stance">{{ q.stance | smartify }}</p>
+<p class="more">In <a href="{{ e.url | relative_url }}{% if q.section %}#{{ q.section }}{% endif %}">{{ e.title | smartify }}</a></p>
 {% endif %}{% endfor %}{% endfor %}</div></li>
 {% endunless %}
 {% endfor %}

@@ -3,6 +3,6 @@
 <ul class="positions">
 {%- assign rows = include.list | sort: "year" -%}
 {%- for p in rows -%}
-<li><span class="year">{% include year.html year=p.year %}</span><div><p class="work">{{ p.author }}, <em>{{ p.work }}</em></p><p class="stance">{{ p.stance }}</p>{% if p.reply or p.section %}<p class="more">{% if p.reply %}{{ p.reply }}. {% endif %}{% if p.section %}<a href="#{{ p.section }}">Discussed here</a>{% endif %}</p>{% endif %}</div></li>
+<li><span class="year">{% include year.html year=p.year %}</span><div><p class="work">{{ p.author }}, <em>{{ p.work | smartify }}</em></p><p class="stance">{{ p.stance | smartify }}</p>{% if p.reply or p.section %}<p class="more">{% if p.reply %}{{ p.reply | smartify }}. {% endif %}{% if p.section %}<a href="#{{ p.section }}">Discussed here</a>{% endif %}</p>{% endif %}</div></li>
 {%- endfor -%}
 </ul></section>
