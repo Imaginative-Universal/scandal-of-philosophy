@@ -1,50 +1,99 @@
+import Fitch
+
 /-!
-# Fitch's paradox: each premise about `K` is needed
+# Fitch's argument: neither premise about `K` can be dropped
 
-Companion to `Fitch.lean`. Two small counter-models, machine-checked. Each
-keeps knowability and one of the two premises about `K`, drops the other, and
-shows that "every truth is known" then fails. So neither premise is idle.
+Companion to `Fitch.lean`. Entry: `truth` (claim `truth-c1`).
 
-Ladder level: counter-model.
+Two models. Each keeps knowability for every proposition and one of the two
+premises about `K`, lacks the other, and has a truth that is not known.
+
+What this shows and what it does not. Neither premise can be deleted
+outright. It is not shown that either is the weakest premise that would do.
+Fitch's argument uses factivity only to get that "p, and p is not known" is
+never known, and a weaker premise with that consequence would serve. Both
+models have two situations and take every situation to be possible from
+every other.
 -/
 
 namespace Scandal.FitchPremises
 
-abbrev Proposition (W : Type) := W → Prop
+open Scandal.Fitch (Proposition Knowledge)
 
 variable {W : Type}
 
+/-- Factivity, stated for a bare operator. -/
 def Factive (K : Proposition W → Proposition W) : Prop :=
   ∀ p w, K p w → p w
 
+/-- Distribution, stated for a bare operator. -/
 def Distrib (K : Proposition W → Proposition W) : Prop :=
   ∀ p q w, K (fun x => p x ∧ q x) w → K p w ∧ K q w
 
+/-- Knowability for every proposition, stated for a bare operator. -/
 def Knowable (R : W → W → Prop) (K : Proposition W → Proposition W) : Prop :=
   ∀ p w, p w → ∃ v, R w v ∧ K p v
 
+/-- Every truth is known. -/
 def AllKnown (K : Proposition W → Proposition W) : Prop :=
   ∀ p w, p w → K p w
 
-/-- Without factivity the conclusion fails. Two situations; in one of them
-everything counts as "known", in the other nothing does. -/
+/-- The operator of a `Knowledge` in `Fitch.lean` is factive and distributes,
+and the two definitions of knowability agree when the class of propositions
+is unrestricted. This ties the definitions here to those in `Fitch.lean`. -/
+theorem agrees_with_fitch (R : W → W → Prop) (k : Knowledge W) :
+    Factive k.K ∧ Distrib k.K ∧
+    (Knowable R k.K ↔ Scandal.Fitch.Knowable R k (fun _ => True)) ∧
+    (AllKnown k.K ↔ Scandal.Fitch.AllKnown k (fun _ => True)) :=
+  ⟨k.factive, k.distrib,
+   ⟨fun h p _ w hp => h p w hp, fun h p w hp => h p trivial w hp⟩,
+   ⟨fun h p _ w hp => h p w hp, fun h p w hp => h p trivial w hp⟩⟩
+
+/-- Factivity cannot be dropped. Two situations. In each one, a proposition
+counts as known exactly when it is true in the other situation. The operator
+distributes, never counts both a proposition and its negation as known, and
+every truth is knowable, because it counts as known in the other situation.
+It is not factive, and a truth is not known where it is true. -/
 theorem factivity_needed :
     ∃ K : Proposition Bool → Proposition Bool,
-      Distrib K ∧ Knowable (fun _ _ => True) K ∧ ¬ AllKnown K := by
-  refine ⟨fun _ w => w = true, ?_, ?_, ?_⟩
+      Distrib K ∧ Knowable (fun _ _ => True) K ∧ ¬ Factive K ∧ ¬ AllKnown K ∧
+      (∀ p w, ¬ (K p w ∧ K (fun x => ¬ p x) w)) := by
+  refine ⟨fun p w => p (!w), ?_, ?_, ?_, ?_, ?_⟩
   · intro p q w h
-    exact ⟨h, h⟩
-  · intro p w _
-    exact ⟨true, trivial, rfl⟩
+    exact h
+  · intro p w hp
+    refine ⟨!w, trivial, ?_⟩
+    show p (!(!w))
+    cases w <;> exact hp
   · intro h
-    exact absurd (h (fun _ => True) false trivial) (by decide)
+    have hf : false = true := h (fun x => x = true) false rfl
+    exact Bool.noConfusion hf
+  · intro h
+    have hk : (!true) = true := h (fun x => x = true) true rfl
+    exact Bool.noConfusion hk
+  · intro p w h
+    exact h.2 h.1
 
-/-- Without distribution the conclusion fails. Two situations; in the first,
-only one particular truth is known; in the second, every truth is known. -/
+/-- Distribution cannot be dropped. Two situations. In the situation `true`
+every truth is known. In the situation `false` exactly one proposition is
+known: the proposition true in that situation alone. The operator is factive
+and every truth is knowable. It does not distribute, and a truth of the
+situation `false` is not known there. The knower in that situation knows the
+strongest truth about it and nothing that follows from that truth, which is
+how distribution fails. -/
 theorem distribution_needed :
     ∃ K : Proposition Bool → Proposition Bool,
-      Factive K ∧ Knowable (fun _ _ => True) K ∧ ¬ AllKnown K := by
-  refine ⟨fun p w => p w ∧ (w = true ∨ p = fun x => x = false), ?_, ?_, ?_⟩
+      Factive K ∧ Knowable (fun _ _ => True) K ∧ ¬ Distrib K ∧ ¬ AllKnown K := by
+  have hNotAll : ¬ AllKnown
+      (fun (p : Proposition Bool) w => p w ∧ (w = true ∨ p = fun x => x = false)) := by
+    intro h
+    have hk := h (fun _ => True) false trivial
+    cases hk.2 with
+    | inl h1 => exact Bool.noConfusion h1
+    | inr h2 =>
+      have e : True = (true = false) := congrFun h2 true
+      exact Bool.noConfusion (e ▸ trivial : true = false)
+  refine ⟨fun p w => p w ∧ (w = true ∨ p = fun x => x = false), ?_, ?_, ?_, hNotAll⟩
   · intro p w h
     exact h.1
   · intro p w hp
@@ -60,16 +109,26 @@ theorem distribution_needed :
       funext x
       cases x with
       | false => exact propext ⟨fun _ => rfl, fun _ => hpf⟩
-      | true => exact propext ⟨fun h => absurd h ht, fun h => absurd h (by decide)⟩
-  · intro h
-    have hk := h (fun _ => True) false trivial
+      | true => exact propext ⟨fun h => absurd h ht, fun h => Bool.noConfusion h⟩
+  · intro hDist
+    have hConj : (fun x : Bool => True ∧ x = false) = (fun x => x = false) := by
+      funext x
+      exact propext ⟨fun h => h.2, fun h => ⟨trivial, h⟩⟩
+    have hk := (hDist (fun _ => True) (fun x => x = false) false
+      ⟨⟨trivial, rfl⟩, Or.inr hConj⟩).1
     cases hk.2 with
-    | inl h1 => exact absurd h1 (by decide)
+    | inl h1 => exact Bool.noConfusion h1
     | inr h2 =>
       have e : True = (true = false) := congrFun h2 true
-      exact absurd (e ▸ trivial : true = false) (by decide)
-
-#print axioms factivity_needed
-#print axioms distribution_needed
+      exact Bool.noConfusion (e ▸ trivial : true = false)
 
 end Scandal.FitchPremises
+
+/-! ## Axiom report -/
+
+open Scandal.FitchPremises in
+#print axioms agrees_with_fitch
+open Scandal.FitchPremises in
+#print axioms factivity_needed
+open Scandal.FitchPremises in
+#print axioms distribution_needed

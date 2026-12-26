@@ -7,8 +7,11 @@ name = "Proofs"
 roots = [
   "Fitch",
   "FitchPremises",
+  "Nihilism",
   "TranscendentalArguments",
   "ExternalWorld.Trace",
+  "ExternalWorld.Gap",
   "LanguageAndTruth.Acceptance",
   "LanguageAndTruth.Illusion",
+  "LanguageAndTruth.Dependence",
 ]

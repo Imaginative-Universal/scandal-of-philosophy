@@ -1,5 +1,6 @@
 # Checks the Lean proofs in formal/. It runs when a proof file or this file changes.
 # A claim on the site may say `status: checked` and point to a proof only if this passes.
+# Passing is not enough: the statements must also be audited. See formal/AUDIT.md.
 name: Check proofs
 
 on:

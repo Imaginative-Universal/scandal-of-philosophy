@@ -2,24 +2,37 @@
 
 This folder holds the machine-checked proofs that the encyclopedia's entries cite. Each file is written in Lean 4 and uses only the core language, with no libraries. An entry points to a file from a claim in its front matter, for example `proof: formal/Fitch.lean`.
 
+No claim on the site has the status "checked" yet. Lean accepts every file here, and that is the first of three conditions. The second is an audit of what the formal statements say, described below and recorded in `AUDIT.md`. The third is that the quotations a claim relies on are matched against their sources.
+
 ## What is here
 
 | File | Entry | Claims and problems | What Lean checks |
 | --- | --- | --- | --- |
-| `Fitch.lean` | `truth` | To be assigned by the entry | Fitch's knowability argument: if every truth can be known, and knowledge is factive and distributes over conjunction, then every truth is known. A weaker form is proved without classical logic. |
-| `FitchPremises.lean` | `truth` | To be assigned by the entry | Two models showing that the argument fails if either premise about knowledge is dropped. |
-| `ExternalWorld/Trace.lean` | `external-world` | `external-world-c4`, `c5`, `c7`, `c10`; `p1`, `p4`, `p5` | The trace argument is valid and needs each of its three premises. It fails when the trace is replaced by a belief in a trace. The trace need not be spatial and may be part of the subject. A second part derives a weaker form of the trace premise from two conditions, responsiveness and locality in time, and gives a model in which those conditions hold and nothing persists. |
-| `LanguageAndTruth/Acceptance.lean` | `language-and-truth` | `language-and-truth-c12`, `c13`; `p2` | The hallucination argument is valid, and its first premise follows from the reduction of truth to acceptability only when both use the same notion of acceptability. A practice cannot reduce truth to acceptance at a time, correct itself, and have stable retrospective verdicts, and each pair of these is consistent. A reduction of truth to acceptance in the long run survives the argument. The dilemma about "discourse" follows from a premise about two worlds, and fails without it. |
-| `LanguageAndTruth/Illusion.lean` | `language-and-truth` | `language-and-truth-c2`; `p3` | "Truth is an illusion" and "there is no reality apart from language" are inconsistent given three further premises. Three ways out are consistent, one of which the entry does not list. On a deflationary view of truth, "nothing is true" refutes itself, and the remaining reading leaves ordinary truths true. |
-| `TranscendentalArguments.lean` | `transcendental-arguments` | `transcendental-arguments-c1`, `c4`, `c6`, `c7` | What a valid transcendental argument can and cannot conclude, when Stroud's weakening move is available, and a form of the argument that a thesis identifying truth with belief cannot be believed to be false. Written by the session that drafted that entry. |
+| `Fitch.lean` | `truth` | `truth-c1` | Fitch's knowability argument for a stated class of propositions. If the class contains "p, and p is not known" for each member p, knowability for the class gives that no truth in it is unknown, and with excluded middle that every truth in it is known. A model shows that the condition on the class cannot simply be deleted. For the class of all sets of situations the conclusion follows by a shorter route, without excluded middle. |
+| `FitchPremises.lean` | `truth` | `truth-c1` | Two models. Each keeps knowability and one of the two premises about knowledge, lacks the other, and has an unknown truth. |
+| `Nihilism.lean` | `truth` | `truth-c4`; `truth-p2` | "Nothing is true" is inconsistent with the principle that whatever is so is true, and consistent without it. In the three-valued logic LP with a fully transparent truth predicate, it holds only where every statement is both true and false. Written by the session that drafted the entry. |
+| `ExternalWorld/Trace.lean` | `external-world` | `external-world-c4`, `c7`, `c18`; `p1`, `p4`, `p11` | The trace argument with its terms uninterpreted: it is valid, and no premise can simply be deleted. Under locality in time, a judgment that settles a past fact requires the total state to determine that fact at every moment in between. A relay model in which a judgment is correct about a past fact and no thing exists at two moments. |
+| `ExternalWorld/Gap.lean` | `external-world` | `external-world-c19`; `p12` | If two histories are alike in one component of the state at some moment and unlike in a past fact, and a later judgment settles the fact under locality in time, they differ in the other component at that moment. Models show that none of the three conditions can simply be deleted. Written by the session that drafted the entry. |
+| `LanguageAndTruth/Acceptance.lean` | `language-and-truth` | `language-and-truth-c12`, `c13`, `c17`; `p2` | The core of the hallucination argument, and the condition under which its first premise binds a defender. No practice can have all of these: what it accepts is true, it corrects itself, and its later verdicts on earlier times are correct. Each pair is consistent. One reading of the dilemma about "discourse". |
+| `LanguageAndTruth/Illusion.lean` | `language-and-truth`, `truth` | `language-and-truth-c2`; bears on `truth-c10` | Five conditions cannot hold together, among them "every sentence held true falls short of some way things are" and "every way things are is articulated by a sentence held true". For each there is a model in which it fails and the rest hold. With the weaker "articulated by some sentence" the five are consistent. |
+| `LanguageAndTruth/Dependence.lean` | `language-and-truth` | `language-and-truth-c19`; `p11` | Three conditions on facts and vocabularies cannot hold together: every fact holds relative to a vocabulary, a vocabulary's being in use is a fact, and dependence is well-founded. Four models, one for each way out. |
+| `TranscendentalArguments.lean` | `transcendental-arguments` | `transcendental-arguments-c1`, `c4`, `c6`, `c7`; `p1` | What a valid argument from premises about experience can conclude, when Stroud's weakening move is available, and a form of the result that a thesis identifying truth with belief cannot be believed to be false. Written by the session that drafted the entry. |
+
+Each file opens with a comment that says how its formal terms are to be read and what the file does not show. Read that comment before citing a result.
 
 ## What a checked proof shows
 
-Lean confirms that each theorem follows from the premises written in its statement, and that each model satisfies the conditions claimed for it. Every file ends with `#print axioms` lines, so the build log records which results use classical logic and which do not.
+Lean confirms that each theorem follows from the premises written in its statement, and that each model satisfies the conditions claimed for it. Every file ends with `#print axioms` lines, so the build log records which proofs use classical logic or the axiom of choice. A proof that uses excluded middle does not show that the result needs it.
 
-Lean does not check that the premises are true, that the formal terms mean what the entry's words mean, or that any author holds the position formalized. Each file opens with a note on how its terms are to be read. A model of the kind used here shows that a set of conditions is consistent. It does not show that the situation it describes is a serious philosophical position.
+Lean does not check that the premises are true, that the formal terms mean what the entry's words mean, or that any author holds the position formalized. A model of the kind used here shows that a list of formal conditions is consistent. It does not show that the situation it describes is a serious philosophical position. A model that shows a premise "cannot be dropped" shows only that the premise cannot simply be deleted. A weaker premise might still do.
 
-A claim on the site moves from "claimed" to "checked" when its proof is in this folder and passes, and when the quotations it relies on have been matched against their sources.
+## The statement audit
+
+Lean accepting a proof says nothing about whether the theorem is the claim. The first versions of six of these files were accepted by Lean, and an audit then found that several statements said less than the reports written about them, or something else.
+
+In an audit, the comments are stripped from the files and a model that has seen neither the entries nor the author's reports translates every definition and theorem back into plain English. It flags statements that are trivial, vacuous, or satisfied by degenerate models. Only then is it given the entries' claims, and it compares the two.
+
+`AUDIT.md` records each audit: who ran it, on which version, what it found, and what changed. The auditors' own texts are in `audit/`. Both audits so far were run by a model from the same company as the model that wrote the proofs, and neither counts as the independent check by another company's model that the project's method calls for.
 
 ## Checking the proofs yourself
 
@@ -35,8 +48,9 @@ The first command fails if a proof file is missing from `lakefile.toml`, or if a
 ## Adding a proof
 
 1. Put the file in this folder, or in a subfolder named for the entry.
-2. Open it with a comment that names the entry, the claims and problems it bears on, and the reading of each formal term.
+2. Open it with a comment that names the entry, the claims and problems it bears on, the reading of each formal term, and what the file does not show.
 3. State every premise in the theorem itself. Do not add axioms.
 4. End the file with a `#print axioms` line for each main result.
 5. Add the module to `roots` in `lakefile.toml`.
-6. Merge the file before an entry points to it, because the site's check rejects a `proof` path that is not in the repository.
+6. Have the statements audited, and record the audit in `AUDIT.md`.
+7. Merge the file before an entry points to it, because the site's check rejects a `proof` path that is not in the repository.

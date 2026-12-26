@@ -2,7 +2,8 @@
 # Truth and acceptance
 
 Entry: `language-and-truth`, section "Truth and hallucination". Claims
-`language-and-truth-c12` and `c13`. Problem `language-and-truth-p2`.
+`language-and-truth-c12`, `c13`, and `c17`. Problem `language-and-truth-p2`.
+Core Lean 4, no libraries.
 
 The entry argues against clause (c) of linguistic idealism, read as the
 thesis that truth is nothing over and above discursive acceptability:
@@ -12,16 +13,28 @@ thesis that truth is nothing over and above discursive acceptability:
 2. The fabrications of language models are discursively acceptable and false.
 3. So truth is something over and above discursive acceptability.
 
-Part 1 checks the argument as stated and answers `p2`. Part 2 takes
-acceptability as acceptance at a time and states what a defender of the
-reduction then has to give up. Part 3 shows that the argument does not reach
-a reduction of truth to acceptance in the long run. Part 4 states the dilemma
-of `c13` and the premise it needs.
+Part 1 states the argument. Its results are immediate, and they are recorded
+because they locate the one premise that does any work. Part 2 takes
+acceptability as acceptance at a time and proves that three conditions on a
+practice cannot hold together. Part 3 shows that the three conditions are
+consistent when acceptance at a time is replaced by acceptance in the long
+run. Part 4 shows what the dilemma of `c13` comes to.
 
-Reading of the formal terms. `IsTrue`, `Acceptable`, `Accepts` and the other
-predicates are arbitrary: nothing is assumed about them beyond the premises
-listed in each theorem. Whether any author holds these premises is a textual
-question and is not checked here.
+Reading of the formal terms. "Identifying truth with a property" means here
+only that the two hold of the same sentences. `IsTrue`, `Acceptable`,
+`Accepts`, and the other predicates are arbitrary: nothing is assumed about
+them beyond the premises listed in each theorem. The models have one basic
+sentence and are meant to show consistency, not to resemble a real practice.
+Whether any author holds these premises is a textual question and is not
+checked here.
+
+An earlier version was audited blind on December 26, 2026. The audit found
+that self-correction had no order of time, that a condition named "stable"
+was a correctness condition on later verdicts, that one model was
+degenerate, and that the last theorem did not mention the premise it was
+named for. A second audit the same day found that the cost theorem assumed
+more than the entry's claim and that the replacement model was still
+degenerate. This version answers both.
 -/
 
 namespace Scandal.LanguageAndTruth.Acceptance
@@ -32,9 +45,10 @@ section Stated
 
 variable {Sentence : Type}
 
-/-- The argument is valid. Premise 1 needs no separate assumption: when
-"acceptable" names the same property in both premises, it follows from the
-reduction itself. The only premise is premise 2. -/
+/-- The argument is valid, and immediately so: an acceptable sentence that is
+not true is a counterexample to "true exactly when acceptable". When
+"acceptable" names the same property in both premises, premise 1 needs no
+separate assumption, and the only premise is premise 2. -/
 theorem hallucination_argument (IsTrue Acceptable : Sentence → Prop)
     (h2 : ∃ s, Acceptable s ∧ ¬ IsTrue s) :
     ¬ ∀ s, IsTrue s ↔ Acceptable s :=
@@ -42,137 +56,190 @@ theorem hallucination_argument (IsTrue Acceptable : Sentence → Prop)
     let ⟨s, hAcc, hNot⟩ := h2
     hNot ((hRed s).mpr hAcc)
 
-/-- `p2`. Suppose a defender of clause (c) identifies truth with a property
-`D` of sentences. Premise 1, stated for a notion `A` of acceptability, then
-holds exactly when every sentence acceptable in the sense `A` has `D`. So the
-definition of "discursively acceptable" under which premise 1 follows from
-clause (c) is the defender's own `D`, or anything that entails it. -/
+/-- `p2`. Suppose a defender of clause (c) holds that truth and a property `D`
+hold of the same sentences. Premise 1, stated for a notion `A` of
+acceptability, then holds exactly when every sentence acceptable in the sense
+`A` has `D`. This is the replacement of one predicate by another with the
+same extension. -/
 theorem premise_one_exactly (IsTrue D A : Sentence → Prop)
     (hc : ∀ s, IsTrue s ↔ D s) :
     (∀ s, A s → IsTrue s) ↔ (∀ s, A s → D s) :=
   ⟨fun h s hA => (hc s).mp (h s hA), fun h s hA => (hc s).mpr (h s hA)⟩
 
-end Stated
+/-- Under the same supposition, a sentence that is acceptable in the sense `A`
+and not true is exactly a sentence that is acceptable in the sense `A` and
+lacks `D`. So premise 2, stated for `A`, tells against the defender only if
+`A` is the defender's `D` or entails it. If `A` is fluency and `D` is
+something stricter, premise 2 says that some fluent sentences lack `D`, which
+the defender already holds. -/
+theorem acceptable_falsehood_iff (IsTrue D A : Sentence → Prop)
+    (hc : ∀ s, IsTrue s ↔ D s) :
+    (∃ s, A s ∧ ¬ IsTrue s) ↔ (∃ s, A s ∧ ¬ D s) :=
+  ⟨fun ⟨s, hA, hN⟩ => ⟨s, hA, fun hD => hN ((hc s).mpr hD)⟩,
+   fun ⟨s, hA, hN⟩ => ⟨s, hA, fun hT => hN ((hc s).mp hT)⟩⟩
 
-/-- With any other notion of acceptability the argument does not refute the
-defender. In this model truth is identified with `D`, some sentence is
-acceptable in the sense `A` and is not true, and the identification of truth
-with `D` still holds. Fluency is such an `A` if the defender's `D` is
-something stricter. -/
-theorem other_notion_does_not_refute :
-    ∃ (IsTrue D A : Bool → Prop),
-      (∀ s, IsTrue s ↔ D s) ∧ (∃ s, A s ∧ ¬ IsTrue s) :=
-  ⟨fun s => s = true, fun s => s = true, fun _ => True,
-   fun _ => Iff.rfl, ⟨false, trivial, fun h => Bool.noConfusion h⟩⟩
+end Stated
 
 /-! ## Part 2. Acceptance at a time
 
 Take the defender's `D` to be acceptance in the practice at a time. Premise 2
 then says that the fabricated citations were accepted and were not true, and
-the defender, for whom "not true" means "not accepted," will reject it. The
-practice supplies a version of premise 2 that the defender cannot reject in
-the same way: it later accepted that the citations had not been true.
+the defender, for whom "not true" means "not accepted", will reject it. The
+practice supplies a premise the defender cannot reject in the same way: it
+later accepted that the citations had not been true.
 -/
 
-/-- A practice of assertion over time. -/
+/-- A practice of assertion. Times are the natural numbers. -/
 structure Practice where
-  Time : Type
   Sentence : Type
   /-- `s` is accepted in the practice at time `t`. -/
-  Accepts : Time → Sentence → Prop
+  Accepts : Nat → Sentence → Prop
   /-- `s` is true as evaluated at time `t`. -/
-  TrueAt : Time → Sentence → Prop
-  /-- The sentence saying that `s` was not true at `t`. -/
-  wasNotTrue : Time → Sentence → Sentence
+  TrueAt : Nat → Sentence → Prop
+  /-- The sentence saying that `s` was not true at `t`. Nothing is assumed
+  about it here. The condition `VerdictsFactive` below is what gives it that
+  meaning. -/
+  wasNotTrue : Nat → Sentence → Sentence
 
 namespace Practice
 
 variable (P : Practice)
 
-/-- Truth at a time is acceptance at that time. -/
+/-- Whatever is accepted at a time is true at that time. -/
+def AcceptedIsTrue : Prop := ∀ t s, P.Accepts t s → P.TrueAt t s
+
+/-- Truth at a time is acceptance at that time: the two hold of the same
+sentences. -/
 def Reduction : Prop := ∀ t s, P.TrueAt t s ↔ P.Accepts t s
 
-/-- The practice corrects itself: something accepted at one time is accepted
-at another time not to have been true at the first. -/
+/-- The practice corrects itself: a sentence is accepted at one time, and at
+a later time the practice accepts that it was not true at the earlier time. -/
 def SelfCorrects : Prop :=
-  ∃ t t' s, P.Accepts t s ∧ P.Accepts t' (P.wasNotTrue t s)
+  ∃ t t' s, t < t' ∧ P.Accepts t s ∧ P.Accepts t' (P.wasNotTrue t s)
 
-/-- Retrospective verdicts mean what they say: if it is true at any time that
-`s` was not true at `t`, then `s` was not true at `t`. -/
-def Stable : Prop :=
-  ∀ t t' s, P.TrueAt t' (P.wasNotTrue t s) → ¬ P.TrueAt t s
+/-- A stronger condition used in the models: the practice corrects itself and
+also no longer accepts the sentence at the later time. -/
+def Revises : Prop :=
+  ∃ t t' s, t < t' ∧ P.Accepts t s ∧ ¬ P.Accepts t' s ∧
+    P.Accepts t' (P.wasNotTrue t s)
+
+/-- Later verdicts on earlier times mean what they say: if it is true at a
+later time that `s` was not true at an earlier time `t`, then `s` was not
+true at `t`. -/
+def VerdictsFactive : Prop :=
+  ∀ t t' s, t < t' → P.TrueAt t' (P.wasNotTrue t s) → ¬ P.TrueAt t s
 
 end Practice
 
-/-- The cost theorem. No practice satisfies the reduction, corrects itself,
-and has retrospective verdicts that mean what they say. -/
-theorem self_correction_cost (P : Practice) (hR : P.Reduction)
-    (hS : P.SelfCorrects) (hB : P.Stable) : False :=
-  let ⟨t, t', s, hAcc, hLater⟩ := hS
-  hB t t' s ((hR t' (P.wasNotTrue t s)).mpr hLater) ((hR t s).mpr hAcc)
+/-- The reduction gives the weaker condition that the cost theorem uses. -/
+theorem reduction_gives_accepted_is_true (P : Practice) (hR : P.Reduction) :
+    P.AcceptedIsTrue :=
+  fun t s h => (hR t s).mpr h
+
+/-- A practice that revises corrects itself. -/
+theorem revises_gives_self_correction (P : Practice) (h : P.Revises) :
+    P.SelfCorrects :=
+  let ⟨t, t', s, hlt, hAcc, _, hLater⟩ := h
+  ⟨t, t', s, hlt, hAcc, hLater⟩
+
+/-- The cost theorem (`c17`). No practice satisfies all three: whatever it
+accepts at a time is true at that time; it corrects itself; and its later
+verdicts on earlier times mean what they say.
+
+The first condition is weaker than the reduction of truth to acceptance, so
+the theorem applies to any view on which present acceptance is enough for
+truth. -/
+theorem self_correction_cost (P : Practice) (hA : P.AcceptedIsTrue)
+    (hS : P.SelfCorrects) (hV : P.VerdictsFactive) : False :=
+  let ⟨t, t', s, hlt, hAcc, hLater⟩ := hS
+  hV t t' s hlt (hA t' (P.wasNotTrue t s) hLater) (hA t s hAcc)
 
 /-- A companion result for truth that does not vary with time. If such truth
-is the same as acceptance at every time, what is accepted never changes. -/
-theorem timeless_reduction_forbids_revision {Time Sentence : Type}
-    (IsTrue : Sentence → Prop) (Accepts : Time → Sentence → Prop)
+holds of the same sentences as acceptance at every time, then what is
+accepted never changes. This rules out every change in what is accepted,
+including coming to accept something new. -/
+theorem timeless_reduction_forbids_change {Sentence : Type}
+    (IsTrue : Sentence → Prop) (Accepts : Nat → Sentence → Prop)
     (hR : ∀ t s, IsTrue s ↔ Accepts t s) :
     ∀ t t' s, Accepts t s ↔ Accepts t' s :=
   fun t t' s => (hR t s).symm.trans (hR t' s)
 
 /-- Sentences for the models: a base sentence, and for each time and sentence
 the sentence saying that it was not true at that time. -/
-inductive Sent (Time : Type) where
-  | base : Sent Time
-  | wasNot : Time → Sent Time → Sent Time
+inductive Sent where
+  | base : Sent
+  | wasNot : Nat → Sent → Sent
 
-/-- Truth in the realist models. The base sentence is not true. A
-retrospective verdict is true exactly when the sentence it concerns is not. -/
-def realTrue {Time : Type} : Sent Time → Prop
+/-- Truth that does not vary with time. The base sentence is not true. A
+retrospective verdict is true exactly when the sentence it concerns is not.
+The time in the verdict is ignored, which is right for truth that does not
+vary with time. -/
+def realTrue : Sent → Prop
   | .base => False
   | .wasNot _ s => ¬ realTrue s
 
-/-- A practice with two times. The base sentence is accepted at the earlier
-time `false`. At the later time `true` the practice accepts that the base
-sentence was not true at the earlier time. -/
-def revises (t : Bool) (s : Sent Bool) : Prop :=
-  (t = false ∧ s = Sent.base) ∨ (t = true ∧ s = Sent.wasNot false Sent.base)
+/-- A practice that changes its mind. The base sentence is accepted at time 0
+and at no later time. From time 1 on the practice accepts that the base
+sentence was not true at time 0, and accepts nothing else. -/
+def revises (t : Nat) (s : Sent) : Prop :=
+  (t = 0 ∧ s = Sent.base) ∨ (0 < t ∧ s = Sent.wasNot 0 Sent.base)
 
-/-- The realist exit: give up the reduction. The practice corrects itself and
-its verdicts are stable, and truth is not acceptance. -/
-theorem realist_exit : ∃ P : Practice, P.SelfCorrects ∧ P.Stable ∧ ¬ P.Reduction :=
-  ⟨{ Time := Bool, Sentence := Sent Bool, Accepts := revises,
-     TrueAt := fun _ s => realTrue s, wasNotTrue := Sent.wasNot },
-   ⟨false, true, Sent.base, Or.inl ⟨rfl, rfl⟩, Or.inr ⟨rfl, rfl⟩⟩,
-   fun _ _ _ h => h,
-   fun hR => (hR false Sent.base).mpr (Or.inl ⟨rfl, rfl⟩)⟩
+theorem revises_corrects_itself :
+    0 < 1 ∧ revises 0 Sent.base ∧ ¬ revises 1 Sent.base ∧
+      revises 1 (Sent.wasNot 0 Sent.base) := by
+  refine ⟨Nat.zero_lt_one, Or.inl ⟨rfl, rfl⟩, ?_, Or.inr ⟨Nat.zero_lt_one, rfl⟩⟩
+  intro h
+  cases h with
+  | inl h => exact Nat.succ_ne_zero 0 h.1
+  | inr h => cases h.2
 
-/-- The relativist exit: give up stability. Truth is acceptance and the
-practice corrects itself, and the later verdict "it was not true then" is
-true later although the sentence was true then. This is the reply that a
-later regime of truth has replaced an earlier one. -/
-theorem relativist_exit : ∃ P : Practice, P.Reduction ∧ P.SelfCorrects ∧ ¬ P.Stable :=
-  ⟨{ Time := Bool, Sentence := Sent Bool, Accepts := revises,
-     TrueAt := revises, wasNotTrue := Sent.wasNot },
+/-- First way out: deny that what is accepted is true. The practice revises
+and its verdicts mean what they say. Truth does not vary with time, and the
+base sentence was accepted at time 0 without being true. -/
+theorem realist_exit :
+    ∃ P : Practice, P.Revises ∧ P.VerdictsFactive ∧ ¬ P.AcceptedIsTrue :=
+  ⟨{ Sentence := Sent, Accepts := revises, TrueAt := fun _ s => realTrue s,
+     wasNotTrue := Sent.wasNot },
+   ⟨0, 1, Sent.base, revises_corrects_itself⟩,
+   fun _ _ _ _ h => h,
+   fun hA => hA 0 Sent.base (Or.inl ⟨rfl, rfl⟩)⟩
+
+/-- Second way out: deny that later verdicts mean what they say. Truth at a
+time is acceptance at that time and the practice revises. The verdict "it was
+not true at time 0" is true at time 1, although the sentence was true at
+time 0. This is the reply that a later regime of truth has replaced an
+earlier one. -/
+theorem relativist_exit :
+    ∃ P : Practice, P.Reduction ∧ P.Revises ∧ ¬ P.VerdictsFactive :=
+  ⟨{ Sentence := Sent, Accepts := revises, TrueAt := revises,
+     wasNotTrue := Sent.wasNot },
    fun _ _ => Iff.rfl,
-   ⟨false, true, Sent.base, Or.inl ⟨rfl, rfl⟩, Or.inr ⟨rfl, rfl⟩⟩,
-   fun hB => hB false true Sent.base (Or.inr ⟨rfl, rfl⟩) (Or.inl ⟨rfl, rfl⟩)⟩
+   ⟨0, 1, Sent.base, revises_corrects_itself⟩,
+   fun hV => hV 0 1 Sent.base Nat.zero_lt_one (Or.inr ⟨Nat.zero_lt_one, rfl⟩)
+     (Or.inl ⟨rfl, rfl⟩)⟩
 
-/-- The third exit: deny that the practice corrects itself. Truth is
-acceptance and verdicts are stable, and the practice never accepts that
-something it accepted was not true. -/
-theorem unrevising_exit : ∃ P : Practice, P.Reduction ∧ P.Stable ∧ ¬ P.SelfCorrects := by
-  refine ⟨{ Time := Bool, Sentence := Sent Bool, Accepts := fun _ s => s = Sent.base,
-            TrueAt := fun _ s => s = Sent.base, wasNotTrue := Sent.wasNot }, ?_, ?_, ?_⟩
-  · intro _ _
-    exact Iff.rfl
-  · intro t _ s h
-    have h' : Sent.wasNot t s = Sent.base := h
-    cases h'
-  · intro hS
-    match hS with
-    | ⟨t, _, s, _, h⟩ =>
-      have h' : Sent.wasNot t s = Sent.base := h
-      cases h'
+/-- Third way out: deny that the practice corrects itself. Truth at a time is
+acceptance at that time and later verdicts mean what they say. At time 0 the
+practice accepts nothing. From time 1 on it accepts that the base sentence
+was not true at time 0. So what it accepts changes, and it accepts a verdict
+on an earlier time, but the verdict concerns a sentence it never accepted.
+That last feature is what it is for a practice not to correct itself. -/
+theorem unrevising_exit :
+    ∃ P : Practice, P.Reduction ∧ P.VerdictsFactive ∧ ¬ P.SelfCorrects ∧
+      ∃ s, ¬ P.Accepts 0 (P.wasNotTrue 0 s) ∧ P.Accepts 1 (P.wasNotTrue 0 s) := by
+  refine ⟨{ Sentence := Sent,
+            Accepts := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
+            TrueAt := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
+            wasNotTrue := Sent.wasNot }, fun _ _ => Iff.rfl, ?_, ?_, ?_⟩
+  · intro t t' s _ hLater hAcc
+    have h2 : Sent.wasNot t s = Sent.wasNot 0 Sent.base := hLater.2
+    cases h2
+    exact Nat.lt_irrefl 0 hAcc.1
+  · intro ⟨t, t', s, _, hAcc, hLater⟩
+    have h2 : Sent.wasNot t s = Sent.wasNot 0 Sent.base := hLater.2
+    cases h2
+    exact Nat.lt_irrefl 0 hAcc.1
+  · exact ⟨Sent.base, fun h => Nat.lt_irrefl 0 h.1, Nat.zero_lt_one, rfl⟩
 
 /-! ## Part 3. Acceptance in the long run -/
 
@@ -181,27 +248,37 @@ def EventuallyAccepted {Sentence : Type} (Accepts : Nat → Sentence → Prop)
     (s : Sentence) : Prop :=
   ∃ n, ∀ m, n ≤ m → Accepts m s
 
-/-- The argument does not reach a reduction of truth to acceptance in the
-long run. In this model truth is the same as being accepted from some moment
-on. A sentence is accepted at moment 0 and is not true, the practice accepts
-at moment 1 that it was not true, and retrospective verdicts are stable. A
-view of Peirce's kind is therefore untouched by `c12`, and the question
-passes to the second horn of `c13`. -/
-theorem long_run_reduction_survives :
-    ∃ (Accepts : Nat → Sent Nat → Prop) (IsTrue : Sent Nat → Prop),
-      (∀ s, IsTrue s ↔ EventuallyAccepted Accepts s) ∧
-      (∃ s, Accepts 0 s ∧ ¬ IsTrue s ∧ Accepts 1 (Sent.wasNot 0 s)) ∧
-      (∀ t s, IsTrue (Sent.wasNot t s) → ¬ IsTrue s) :=
-  ⟨fun n s => (n = 0 ∧ s = Sent.base) ∨ (0 < n ∧ realTrue s), realTrue,
-   fun _ =>
-     ⟨fun h => ⟨1, fun _ hm => Or.inr ⟨Nat.lt_of_lt_of_le Nat.zero_lt_one hm, h⟩⟩,
+/-- The cost theorem does not reach acceptance in the long run. In this
+practice a sentence is true exactly when it is accepted from some moment on.
+The practice revises, its later verdicts mean what they say, and the base
+sentence was accepted at time 0 without being true.
+
+The model shows consistency and nothing more. It is built from the side of
+truth: from time 1 on the practice accepts exactly the sentences that are
+true in the sense of `realTrue`. It gives no reason to think that truth is
+constituted by what is accepted in the long run. -/
+theorem long_run_reduction_is_consistent :
+    ∃ P : Practice,
+      (∀ t s, P.TrueAt t s ↔ EventuallyAccepted P.Accepts s) ∧
+      P.Revises ∧ P.VerdictsFactive ∧ ¬ P.AcceptedIsTrue := by
+  refine ⟨{ Sentence := Sent,
+            Accepts := fun n s => (n = 0 ∧ s = Sent.base) ∨ (0 < n ∧ realTrue s),
+            TrueAt := fun _ s => realTrue s, wasNotTrue := Sent.wasNot },
+          ?_, ?_, fun _ _ _ _ h => h, ?_⟩
+  · intro _ s
+    exact ⟨fun h => ⟨1, fun _ hm => Or.inr ⟨Nat.lt_of_lt_of_le Nat.zero_lt_one hm, h⟩⟩,
       fun ⟨n, hn⟩ =>
         match hn (n + 1) (Nat.le_succ n) with
         | Or.inl h => absurd h.1 (Nat.succ_ne_zero n)
-        | Or.inr h => h.2⟩,
-   ⟨Sent.base, Or.inl ⟨rfl, rfl⟩, fun h => h,
-    Or.inr ⟨Nat.zero_lt_one, fun h => h⟩⟩,
-   fun _ _ h => h⟩
+        | Or.inr h => h.2⟩
+  · refine ⟨0, 1, Sent.base, Nat.zero_lt_one, Or.inl ⟨rfl, rfl⟩, ?_,
+      Or.inr ⟨Nat.zero_lt_one, fun h => h⟩⟩
+    intro h
+    cases h with
+    | inl h => exact Nat.succ_ne_zero 0 h.1
+    | inr h => exact h.2
+  · intro hA
+    exact hA 0 Sent.base (Or.inl ⟨rfl, rfl⟩)
 
 /-! ## Part 4. The dilemma about "discourse"
 
@@ -215,41 +292,58 @@ section Dilemma
 
 variable {World Record Sentence : Type}
 
-/-- Truth is an effect of `disc`: worlds alike in `disc` are alike in what is
+/-- Truth is fixed by `disc`: worlds alike in `disc` are alike in what is
 true. -/
 def FixedBy {α : Type} (IsTrue : World → Sentence → Prop) (disc : World → α) : Prop :=
   ∀ w w' s, disc w = disc w' → (IsTrue w s ↔ IsTrue w' s)
 
-/-- `disc` is linguistic: it is settled by what is said. -/
+/-- `disc` is settled by what is said: it is a function of what is said. -/
 def SettledBySaid {α : Type} (said : World → Record) (disc : World → α) : Prop :=
   ∃ f : Record → α, ∀ w, disc w = f (said w)
 
-/-- The dilemma. Suppose two worlds agree in everything said and differ in
-whether some sentence is true. Then any reading of "discourse" on which truth
-is an effect of discourse is a reading on which discourse is not settled by
-what is said. -/
-theorem discourse_dilemma (said : World → Record) (IsTrue : World → Sentence → Prop)
-    (hPair : ∃ w w' s, said w = said w' ∧ IsTrue w s ∧ ¬ IsTrue w' s)
-    {α : Type} (disc : World → α) (hEff : FixedBy IsTrue disc) :
+/-- What the dilemma comes to, on one reading of its terms. Read "truth is an
+effect of discourse" as: truth is fixed by discourse, in the sense that worlds
+alike in discourse are alike in what is true. Read "discourse is linguistic"
+as: discourse is a function of what is said. Then truth is fixed by some
+feature that is a function of what is said exactly when truth is fixed by
+what is said. So on this reading the claim of `c13`, that no reading of
+"discourse" does both jobs, comes to the claim that truth is not fixed by
+what is said, and against someone who holds that it is, the dilemma adds
+nothing. The entry's words "effect" and "ground" may mean more than this
+reading gives them, and its premises about looking and measuring have no
+counterpart here. -/
+theorem fixed_by_something_said_iff (said : World → Record)
+    (IsTrue : World → Sentence → Prop) :
+    (∃ (α : Type) (disc : World → α),
+        FixedBy IsTrue disc ∧ SettledBySaid said disc) ↔
+      FixedBy IsTrue said :=
+  ⟨fun ⟨_, disc, hFix, f, hf⟩ w w' s hSame =>
+     hFix w w' s (by rw [hf w, hf w', hSame]),
+   fun h => ⟨Record, said, h, fun r => r, fun _ => rfl⟩⟩
+
+/-- The dilemma in the form the entry gives. If truth is not fixed by what is
+said, then any reading of "discourse" on which truth is fixed by discourse is
+a reading on which discourse is not settled by what is said. This is one
+direction of the theorem above. Its premise, that truth is not fixed by what
+is said, is assumed and not proved. -/
+theorem discourse_dilemma (said : World → Record)
+    (IsTrue : World → Sentence → Prop) (hNot : ¬ FixedBy IsTrue said)
+    {α : Type} (disc : World → α) (hFix : FixedBy IsTrue disc) :
     ¬ SettledBySaid said disc :=
-  fun ⟨f, hf⟩ =>
-    let ⟨w, w', s, hSame, hT, hNot⟩ := hPair
-    have h : disc w = disc w' := by rw [hf w, hf w', hSame]
-    hNot ((hEff w w' s h).mp hT)
+  fun hSet => hNot ((fixed_by_something_said_iff said IsTrue).mp ⟨α, disc, hFix, hSet⟩)
+
+/-- The premise of the dilemma follows from a pair of worlds that agree in
+everything said and differ in whether some sentence is true. The entry's
+case for such a pair is `c12`. -/
+theorem two_worlds_refute_fixed_by_said (said : World → Record)
+    (IsTrue : World → Sentence → Prop)
+    (hPair : ∃ w w' s, said w = said w' ∧ IsTrue w s ∧ ¬ IsTrue w' s) :
+    ¬ FixedBy IsTrue said :=
+  fun hFix =>
+    let ⟨w, w', s, hSame, hT, hN⟩ := hPair
+    hN ((hFix w w' s hSame).mp hT)
 
 end Dilemma
-
-/-- The two-world premise is needed. In this model no two worlds agree in
-what is said and differ in what is true, truth is an effect of what is said,
-and what is said is trivially settled by what is said. A defender of clause
-(c) who also holds clause (a), that there is no way things are apart from
-what is articulated, will deny the two-world premise. -/
-theorem two_world_premise_is_needed :
-    ∃ (said : Bool → Bool) (IsTrue : Bool → Unit → Prop),
-      FixedBy IsTrue said ∧ SettledBySaid said said :=
-  ⟨id, fun w _ => w = true,
-   fun w w' _ (h : w = w') => by rw [h],
-   ⟨id, fun _ => rfl⟩⟩
 
 end Scandal.LanguageAndTruth.Acceptance
 
@@ -260,11 +354,15 @@ open Scandal.LanguageAndTruth.Acceptance in
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms premise_one_exactly
 open Scandal.LanguageAndTruth.Acceptance in
-#print axioms other_notion_does_not_refute
+#print axioms acceptable_falsehood_iff
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms reduction_gives_accepted_is_true
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms revises_gives_self_correction
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms self_correction_cost
 open Scandal.LanguageAndTruth.Acceptance in
-#print axioms timeless_reduction_forbids_revision
+#print axioms timeless_reduction_forbids_change
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms realist_exit
 open Scandal.LanguageAndTruth.Acceptance in
@@ -272,8 +370,10 @@ open Scandal.LanguageAndTruth.Acceptance in
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms unrevising_exit
 open Scandal.LanguageAndTruth.Acceptance in
-#print axioms long_run_reduction_survives
+#print axioms long_run_reduction_is_consistent
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms fixed_by_something_said_iff
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms discourse_dilemma
 open Scandal.LanguageAndTruth.Acceptance in
-#print axioms two_world_premise_is_needed
+#print axioms two_worlds_refute_fixed_by_said
