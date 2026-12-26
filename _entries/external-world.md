@@ -92,6 +92,251 @@ positions:
     stance: "Words carry their histories, so a model's words may refer."
     reply: Rejects Bender and Koller
     section: llm-predicament
+claims:
+  - id: external-world-c1
+    claim: "The classical skeptical arguments about the external world (Kant's Fourth Paralogism form, the closure argument and the underdetermination argument) each need the priority thesis: that I have evidence about my own states whose content is fixed however the world is."
+    level: 1
+    status: claimed
+    premises:
+      - "The Fourth Paralogism form says outer things are inferred from inner states that are known first (Kant, A366–367)."
+      - "The closure and underdetermination arguments say my evidence would be the same in the ordinary world and in the skeptical scenario."
+      - "Evidence that is the same in both scenarios is evidence whose content does not depend on which scenario obtains."
+    section: doubt
+    objections:
+      - "A closure argument might be run on knowledge alone, with no claim that the evidence is the same in both scenarios."
+  - id: external-world-c2
+    claim: "The priority thesis is false: no subject has determinate knowledge of the contents and order of its own states while everything outside those states remains in question."
+    level: 1
+    status: claimed
+    premises:
+      - "At least one of these arguments is sound: Kant's from time-determination, Wittgenstein's from rule-following, Sellars's from the conditions of reporting how things look, Putnam's and Davidson's from the conditions of content."
+      - "The arguments have different premises, so the failure of one does not bring down the others."
+    section: priority
+    objections:
+      - "Each of the arguments is disputed on its own, and agreement among disputed arguments is not a proof."
+      - "The independence of the arguments from one another has been asserted here and not shown."
+  - id: external-world-c3
+    claim: "Stroud's objection does not reach the denial of the priority thesis: if self-knowledge requires even the belief in outer things, the skeptic's position of full self-knowledge with all outer belief suspended cannot be occupied."
+    level: 3
+    status: claimed
+    premises:
+      - "Stroud: a transcendental argument shows at most that we must believe the world to be a certain way."
+      - "The skeptical argument asks me to keep my knowledge of my inner states while suspending every belief about outer things."
+    section: priority
+    depends_on: [external-world-c1]
+    objections:
+      - "A position that cannot be occupied might still be true. This shows the doubt cannot be held, not that its content is false."
+  - id: external-world-c4
+    claim: "If I know something of the temporal order of my own past states, then something exists that is not one of my representations, that persists, and that stands in lawful relations to them."
+    level: 1
+    status: claimed
+    premises:
+      - "K: I know something of the temporal order of my own past states."
+      - "T: knowledge of a past order requires a trace, something that persisted in the meantime and whose present condition depends lawfully on what happened."
+      - "F: no representation of mine is a trace, since each representation is an occurrence, and a memory-impression is a present occurrence that presupposes a trace."
+    section: something
+    objections:
+      - "T is an externalist condition on knowledge. A skeptic who holds that knowledge needs only grounds available to reflection can reject it."
+      - "F assumes that representations are occurrences and never standing states. A standing belief or disposition might be counted as a persisting representation."
+  - id: external-world-c5
+    claim: "Replacing the trace in premise T with a belief in a trace, or with a representation of persisting things, does not block the argument, and no verification principle is used in it."
+    level: 1
+    status: claimed
+    premises:
+      - "A belief or representation is a present occurrence, so premise F applies to it."
+      - "T is a condition on knowledge of the past, not a principle linking meaning to verification."
+    section: something
+    depends_on: [external-world-c4]
+    objections:
+      - "Stroud could reply that T does the work he assigns to a verification principle, since it connects what I can know with what must exist."
+  - id: external-world-c6
+    claim: "A skeptic who denies premise K is left with a solipsism of the present moment, and that position cannot be reached by reasoning."
+    level: 3
+    status: claimed
+    premises:
+      - "Reasoning takes time."
+      - "Whoever accepts a conclusion on the strength of premises relies on knowing that she has just considered those premises."
+    section: something
+    depends_on: [external-world-c4]
+    objections:
+      - "The skeptic may offer the argument as a reductio of our own standards without claiming to have reasoned to her position."
+  - id: external-world-c7
+    claim: "The conclusion of the trace argument does not show that the persisting thing is spatial, and does not show that it is distinct from the subject in every sense of 'the subject'."
+    level: 2
+    status: claimed
+    premises:
+      - "A case in which the trace is a persisting process with no spatial properties satisfies K, T and F."
+      - "A case in which the trace is part of the subject, such as a brain, and is not given to the subject as a representation satisfies K, T and F."
+    section: something
+    depends_on: [external-world-c4]
+  - id: external-world-c8
+    claim: "The evil demon, the brain in a vat, the simulation and Berkeley's world sustained by God all satisfy the conclusion of the trace argument, so they dispute what the world is and not whether anything exists beyond my representations."
+    level: 5
+    status: claimed
+    premises:
+      - "In each scenario something distinct from my representations persists and constrains them lawfully: a demon, a vat and its computer, a simulating machine, a divine mind."
+    section: structure
+    depends_on: [external-world-c4]
+    objections:
+      - "A scenario in which my representations simply occur, with nothing producing them, is not covered. It is excluded only by premise K."
+  - id: external-world-c9
+    claim: "Realism about the things we perceive, together with reserve about their ultimate nature, follows from the trace argument and a structuralist account of content, without Kant's premise that space is a form of our sensibility."
+    level: 1
+    status: claimed
+    premises:
+      - "Structuralism (Chalmers): an ordinary belief about a thing is made true by whatever has the right pattern of causal relations to other things and to experience."
+      - "The conclusion of the trace argument."
+    section: structure
+    depends_on: [external-world-c4, external-world-c8]
+    objections:
+      - "Some concepts, perhaps the concept of space, may not be structural. If so, beliefs about spatial things would be false in a simulation."
+      - "The externalist arguments of Putnam and Davidson give only weak support to the structuralist premise, by Chalmers's own judgment."
+  - id: external-world-c10
+    claim: "No subject can both know its own past and prove, without circularity, that the traces on which that knowledge rests are reliable."
+    level: 4
+    status: claimed
+    premises:
+      - "Any proof is carried out over time and relies on memory of its earlier steps."
+      - "Memory relies on traces."
+    section: remains
+    depends_on: [external-world-c4]
+    objections:
+      - "Calling trust in one's traces a hinge describes the lack of a proof and may not excuse it."
+  - id: external-world-c11
+    claim: "A language model trained on text is not in the position of Putnam's brain in a vat, because its inputs were produced by a community that was in contact with what the words refer to."
+    level: 1
+    status: claimed
+    premises:
+      - "Externalism (Putnam, Kripke): what a word refers to depends on the history of its use, not on what an individual user can perceive."
+      - "Putnam's vat is fed by machinery that has no relation to the things the brain's words seem to be about."
+      - "A model's training text was written by speakers who were dealing with those things."
+    section: llm-predicament
+    objections:
+      - "Whether a model's use of a word continues the community's chain of use, as a human learner's does, is the open question in Mandelkern and Linzen 2024."
+  - id: external-world-c12
+    claim: "A system given nothing but a trace can recover much of the structure of what produced the trace, and it recovers structure only."
+    level: 6
+    status: claimed
+    premises:
+      - "Li et al. 2023: a sequence model trained on Othello moves forms a representation of the board that its predictions causally depend on."
+      - "Gurnee and Tegmark 2024: places and dates can be read off language models' internal states by linear probes."
+      - "Vafa et al. 2024: world models recovered in this way can be far less coherent than performance suggests."
+    section: llm-world-models
+    objections:
+      - "The claim that only structure is recovered is an interpretation of these experiments. None of them tested it directly."
+  - id: external-world-c13
+    claim: "A language model with fixed parameters and no clock cannot determine its own position in time from its own states, and the order of its states within an exchange is fixed by a persisting record distinct from each of them."
+    level: 1
+    status: claimed
+    premises:
+      - "A trained model's parameters do not change with the passage of time."
+      - "A model of the standard kind computes each step from the whole of the preceding text."
+    section: llm-time
+    objections:
+      - "This shows that outer things are needed for ordering a system's states. It does not show that they are enough for consciousness of one's existence in time."
+  - id: external-world-c14
+    claim: "Neither fluency nor internal coherence can serve a system as its test of what is actual; only connection with something presently given can."
+    level: 1
+    status: claimed
+    premises:
+      - "Kant: what is connected with an actual perception according to empirical laws is actual (A218/B266, A376)."
+      - "A dream or an invented report can be fluent and coherent."
+    section: llm-imagination
+  - id: external-world-c15
+    claim: "A system has an external world to the extent that it can re-identify persisting things along a route partly of its own choosing, and so can tell the order of its own states from the order of the things it meets; sensory embodiment is not the condition."
+    level: 5
+    status: claimed
+    premises:
+      - "Kant's Second Analogy: experience of an objective world requires distinguishing an order that belongs to my perceiving from an order that belongs to the object (A190–193/B235–238)."
+      - "Strawson: objectivity requires re-identifying things that exist unperceived, within a framework of places and routes."
+      - "A domain of persisting things with routes through it need not be physical space."
+    section: llm-objectivity
+    objections:
+      - "The condition may be necessary for having a world and not sufficient."
+      - "A text predictor represents worlds of persisting things in what it reads. The line between representing a world and having one needs a sharper statement."
+  - id: external-world-c16
+    claim: "A language model's reports about its own states are empirical self-interpretation built from the same outer material as its knowledge of the world, and are less reliable than that knowledge."
+    level: 6
+    status: claimed
+    premises:
+      - "Lindsey et al. 2025: a model described the schoolbook method of addition while computing the sum by other means."
+      - "Lindsey 2025: models detected artificially induced internal states in about a fifth of trials under the best conditions."
+      - "Nisbett and Wilson 1977: people's reports of their own mental processes are often reconstructions from general knowledge."
+    section: llm-inner
+    objections:
+      - "The experiments concern a few models and tasks, and the reliability of self-report may change with training."
+  - id: external-world-c17
+    claim: "Command of a community's language is not sufficient for having an external world, so a text-only language model is a case in which the Kantian and the linguistic accounts of objectivity come apart."
+    level: 2
+    status: claimed
+    premises:
+      - "The criterion of external-world-c15."
+      - "A bare text predictor has the community's language and meets nothing twice."
+    section: llm-us
+    depends_on: [external-world-c15]
+    objections:
+      - "The criterion is Kantian in origin, so using it against the linguistic account may beg the question."
+problems:
+  - id: external-world-p1
+    question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
+    kind: theorem
+    test: "A Lean file that derives the conclusion from K, T and F, together with a model showing that the conclusion fails when T is replaced by the weakened premise."
+    bears_on: [external-world-c4, external-world-c5]
+    status: open
+  - id: external-world-p2
+    question: "Does Kant mean the first premise of the Refutation of Idealism as knowledge of the order of one's past states, or only as how that order seems?"
+    kind: textual
+    test: "Passages from B275–279, Bxxxix–xli and the notes of 1788–1790 (R 5653–5654, R 6311–6317) that state or exclude each reading."
+    bears_on: [external-world-c4]
+    status: open
+  - id: external-world-p3
+    question: "Does Stroud, in 1968 or 1999, consider an argument whose premise is knowledge of one's own past, and what does he say blocks it?"
+    kind: textual
+    test: "A quotation in which Stroud addresses such a premise, or a showing that every argument he discusses starts from experience or belief alone."
+    bears_on: [external-world-c5]
+    status: open
+  - id: external-world-p4
+    question: "Are there consistent models of K, T and F in which the trace is not spatial, and in which the trace is part of the subject?"
+    kind: theorem
+    test: "One explicit model for each case, checked in Lean against the formal statement of the premises."
+    bears_on: [external-world-c7]
+    status: open
+  - id: external-world-p5
+    question: "Can it be proved from stated definitions of proof, memory and trace that no subject can establish the reliability of its traces without using a trace?"
+    kind: theorem
+    test: "A Lean proof of the impossibility from the definitions, or a model in which a subject does establish it."
+    bears_on: [external-world-c10]
+    status: open
+  - id: external-world-p6
+    question: "Do the arguments of Kant, Wittgenstein, Sellars, Putnam and Davidson against the priority thesis rest on premises that are independent of one another?"
+    kind: textual
+    test: "For each argument, its premises with citations, and a table showing which premises are shared."
+    bears_on: [external-world-c2]
+    status: open
+  - id: external-world-p7
+    question: "Does a sequence model trained on a trace recover the structure of its source and nothing that distinguishes sources with the same structure?"
+    kind: experiment
+    test: "Train the same architecture on Othello transcripts from two generators that agree in the structure of legal play and differ in every other respect. The learned board representations should match up to a linear map."
+    bears_on: [external-world-c12]
+    status: open
+  - id: external-world-p8
+    question: "Is a language model's estimate of the present date fixed wholly by its training data and by what it is given at run time?"
+    kind: experiment
+    test: "Ask a model for the date with no date or tool available, at several real dates. The answers should not vary with the real date. Then supply a date and check that the model adopts it."
+    bears_on: [external-world-c13]
+    status: open
+  - id: external-world-p9
+    question: "Do systems that act in a persisting environment represent the difference between changes they caused and changes they did not?"
+    kind: experiment
+    test: "Place an agent built on a language model in an environment where matched changes are made by the agent and by an outside process. Its internal states or its reports must separate the two above chance, and a text-only control given the same transcript must not."
+    bears_on: [external-world-c15, external-world-c17]
+    status: open
+  - id: external-world-p10
+    question: "Does the accuracy of a model's reports about its own states improve as its coupling with a persisting environment becomes richer?"
+    kind: experiment
+    test: "Measure the same model's accuracy at detecting induced internal states, or at predicting its own behavior, with and without persistent memory and the ability to act over many steps."
+    bears_on: [external-world-c16]
+    status: open
 ---
 
 In a footnote added to the preface of the second edition of the *Critique of Pure Reason* (1787), Immanuel Kant wrote that it "still remains a scandal to philosophy and to human reason in general" that the existence of things outside us "must be accepted merely on faith," and that anyone who doubts it cannot be answered "by any satisfactory proof" (Bxxxix n., trans. Kemp Smith). Kant believed that the new edition removed the scandal. Few of his readers have agreed that it did. Several of the most influential philosophers since have argued that the scandal lies elsewhere, in the expectation that a proof should be given at all.
@@ -455,15 +700,6 @@ Three consequences concern human knowers.
 *Language.* After Kant, two views developed about what plays the part of the persisting, public thing that makes determinate thought possible. On one, descending from Kant, it is a spatial world of bodies. On the other, associated with Wittgenstein and in a different way with Davidson, it is the practice of a linguistic community. In human life the two never come apart. In a language model they do. The model has the community's language in a quantity no human being could absorb, and of the spatial world, at first hand, it has nothing. It is therefore a test case. If a linguistic inheritance were sufficient for having a world, such a system would have one already. The argument of [this section](#llm-objectivity) is that it is not sufficient, and that what is missing is position and re-identification.
 
 The same case bears on the stronger thesis that language is the final reality behind both the world and the mind. A corpus has the structure it has because its writers were dealing with something. The Othello transcripts have their structure because of the board. That models recover spatial and temporal structure from text suggests that language is a trace of a world, and is not self-standing. The defender of the stronger thesis has a reply, which is that the "world" so recovered is itself articulated by our practices of measurement and description. That dispute is the subject of the entry on [language and truth](language-and-truth).
-
-## Open questions {#open}
-
-1. Can the premise that time-determination requires something persistent and distinct from one's representations be established a priori, as Kant held? Or is it a very general empirical truth about how memory and timekeeping work?
-2. Is the structuralist account of the content of ordinary beliefs correct? In particular, is the concept of space structural?
-3. The argument of [section 6](#something) relies on a condition on knowledge that a subject cannot verify to be satisfied without circularity. Is the appeal to hinge commitments at that point principled?
-4. Must the framework in which things are re-identified be spatial, or will any ordered domain with persistence and routes serve? Can a linguistic community alone supply it?
-5. Are the conditions for having a world also conditions for consciousness of oneself in time, as the Refutation implies, or only for a functional analogue of it?
-6. Do systems that act and observe come to represent the difference between changes they cause and changes they do not, and does their self-knowledge improve as their coupling with a persisting environment becomes richer? These questions can be investigated experimentally.
 
 ## Bibliography
 
