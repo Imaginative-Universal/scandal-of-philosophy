@@ -323,7 +323,7 @@ claims:
       - "G is rejected by a view on which every state of mine carries my whole past in features I do not notice. The entry replies that Leibniz's unnoticed perceptions are not representations in the sense of G, and a defender of the view may deny that the reply is more than verbal."
       - "Strictly, the conclusion is that the two pasts differ at that moment in what there is besides my representations. This allows a limiting case in which, on my actual past, there is nothing else and the absence marks the fact."
       - "The reasoning assumes discrete moments and that each course of events is fixed by how it starts. The case of chance has not been worked out."
-      - "The formal statement divides the state of things into two parts by label only. Nothing in it marks the first part as representations of which I am aware, so the reading of the gap premise is not itself checked."
+      - "The formal statement divides the state of things into two parts by label only, with nothing left over. Nothing in it marks the first part as representations of which I am aware, so the reading of the gap premise is not itself checked."
   - id: external-world-c20
     claim: "Stroud's substitution of a belief in a trace, or a representation of persisting things, for the trace is not available against the trace argument in the form of external-world-c19, and no verification principle is used in that argument."
     level: 1
