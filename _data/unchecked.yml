@@ -142,3 +142,22 @@ language-and-thought:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
     - "A correction to Martinovic et al. 2020, published in 2026, could not be read. If it changes the finding, the account of color in the section on linguistic relativity needs revision."
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge."
+
+truth:
+  as_of: 2026-12-26
+  quotations:
+    - "Wittgenstein, *Philosophical Investigations* §241, quoted in full, and *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
+    - "Nietzsche, *Beyond Good and Evil* §§4 and 22; *On the Genealogy of Morals* III.24; and all but the first sentence of the “true world” passage in *Twilight of the Idols*."
+    - "Davidson 1974, p. 20, and 1986, pp. 310 and 314; Putnam 1981, p. 55; Kuhn 1962, p. 94; Ramsey 1927, p. 157."
+    - "James 1907, “in the long run and on the whole of course”; Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false”; Heidegger 1927, “the most primordial phenomenon of truth.”"
+    - "Derrida 1988, the end of the sentence quoted and its page; Foucault 1984a, “blackmail.”"
+    - "Page and section numbers from memory: Habermas 1983 and 1985, Kripke 1982, Husserl 1900, Austin 1962, Ryle 1954, Boghossian 2006, Nagel 1997, Clark 1990 (except chapters 4 and 5), Burnyeat 1976b, Sextus, and the line numbers in Plato and Aristotle."
+  secondhand:
+    - "Kant, A58/B82; Frege 1893 and 1918; Peirce 1878; James 1907, “is only the expedient in the way of our thinking”; Rorty 1979, p. 176; Burnyeat 1976b."
+    - "The ladder and the purgative in Sextus, as reported in Sienkiewicz 2022. Williams’s two virtues of truth are quoted from the publisher’s description of the book, as the entry says."
+  works: "About sixty standard works were listed from general knowledge. The least certain details are in Vlastos 1956 (edition); Russell 1910; Neurath 1932–33 (pages of the translation); Kölbel 2011 and Young 2001 (pages); Fraser 1981 (issue and pages); Foucault 1984a (pages); Frege 1893 (pages of the translation); and Sienkiewicz 2022 (pages not found)."
+  notes:
+    - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
+    - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
+    - "The proofs mentioned in the sections on deflationism and on ideal agreement were accepted by Lean, but the files are not yet in the public repository, and no one outside the project has confirmed that the formal statements say what the entry says."
+    - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
