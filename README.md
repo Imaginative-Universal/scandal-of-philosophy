@@ -20,7 +20,7 @@ summary: One or two sentences for the home page.
 status: draft                 # placeholder, draft or published
 first_published: 2027-01-15
 last_revised: 2027-01-15
-authors: [Name One, Name Two] # leave [] for none
+authors: []                   # entries are credited to the project, so leave this empty
 related: [language-and-truth] # slugs of other entries
 positions:                    # optional: what each work holds, as a short claim in its own voice
   - author: Heidegger

@@ -2,6 +2,9 @@
 title: Scandal of Philosophy
 description: An encyclopedia of open philosophical questions, read again in the light of large language models.
 
+# Shown at the top of every entry.
+disclosure: Drafted with Claude, an AI model made by Anthropic.
+
 # Leave these empty. GitHub Pages fills them in for the repository.
 url: ""
 baseurl: ""

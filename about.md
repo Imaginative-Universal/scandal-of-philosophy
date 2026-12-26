@@ -9,6 +9,10 @@ It begins with two questions. The first is what Kant called the scandal of philo
 
 Both questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, and whether anything beyond language is needed to mean something or to know it.
 
+## Who writes the entries
+
+The entries are drafted with Claude, an AI model made by Anthropic. No person is named as their author, and each entry says how it was made. An AI model can misquote a text or misstate an argument, so check a quotation or citation against its source before relying on it.
+
 ## How an entry is laid out
 
 An entry opens with a short preamble, followed by its table of contents and numbered sections. It closes with a table of positions, a bibliography, notes, a citation, and links to related entries. The layout follows the conventions of the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/), with which this project has no connection.

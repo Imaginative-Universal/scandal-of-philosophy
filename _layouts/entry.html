@@ -82,6 +82,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   {%- elsif page.status == "draft" -%}Draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}
   {%- else -%}First published {{ page.first_published | date: "%B %-d, %Y" }}{% if page.last_revised and page.last_revised != page.first_published %}; revised {{ page.last_revised | date: "%B %-d, %Y" }}{% endif %}
   {%- endif -%}
+  {% if site.disclosure %}<br>{{ site.disclosure | escape }}{% endif %}
   </p>
   {% if page.status == "placeholder" %}<p class="notice">This is placeholder text that shows the layout. The real entry is being written.</p>
   {% elsif page.status == "draft" %}<p class="notice">This entry is a draft. Its argument, quotations and citations may still change.</p>{% endif %}
