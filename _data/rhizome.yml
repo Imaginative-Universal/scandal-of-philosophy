@@ -20,6 +20,7 @@ entries:
   truth: Truth
   historicism: Historicism
   phenomenology: Phenomenology
+  deleuze-guattari: Deleuze and Guattari
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
@@ -240,3 +241,19 @@ claims:
   phenomenology-c14: { for: "c538aa", label: "Having a world means things can fail for a system pursuing ends" }
   phenomenology-c15: { for: "c704cc", label: "For entities Heidegger's verdict needs a further premise" }
   phenomenology-c16: { for: "e71856", label: "Being depends on Dasein only as intelligibility, which is no idealism" }
+  deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
+  deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
+  deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
+  deleuze-guattari-c4: { for: "331d39", label: "Five fields gave up the tree and reached one result" }
+  deleuze-guattari-c5: { for: "e9b5ef", label: "Deleuze and Guattari reject the 'imperialism of language'" }
+  deleuze-guattari-c6: { for: "72353b", label: "An order has conditions of success, and those are conditions of truth" }
+  deleuze-guattari-c7: { for: "ba06f5", label: "A text-only model has hearsay, and its statements effect nothing alone" }
+  deleuze-guattari-c8: { for: "56c8f7", label: "Recorded dependence is the least of what connects the entries" }
+  deleuze-guattari-c9: { for: "3126b9", label: "Claims joined by dependence lack order only if each depends on all" }
+  deleuze-guattari-c10: { for: "55eafa", label: "Reasons as links, asymmetric reasons, and no order cannot all hold" }
+  deleuze-guattari-c11: { for: "9e0d8a", label: "The case against ordered argument conflicts with their own text" }
+  deleuze-guattari-c12: { for: "5e0027", label: "Trilemmas are results about a problem's form, like Abel's and Galois's" }
+  deleuze-guattari-c13: { for: "aeb905", label: "Agreement among models may be repetition of what all were told" }
+  deleuze-guattari-c14: { for: "4eff59", label: "A diagram is a map only if its use changes the entries" }
+  deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
+  deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }

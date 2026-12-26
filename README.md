@@ -95,6 +95,8 @@ A `proof` path must name a file on `main`. While the claim is `claimed`, the lin
 
 `ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
 
+`python3 scripts/ledger_counts.py` counts the claims, their links of dependence, and the links between entries. The entry on Deleuze and Guattari reports these figures as of December 26, 2026.
+
 ## Videos
 
 A video goes on its own line in an entry, with a blank line before and after:

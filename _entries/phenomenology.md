@@ -715,7 +715,7 @@ The most instructive exchange for this entry took place over the film *The Matri
 
 ### The reply begs the question {#question-begging}
 
-The first objection is the one the [external world](external-world#heidegger) entry makes: as an argument against the skeptic, Heidegger's reply assumes what was to be proved. The skeptic asks whether anything exists besides his own states. Heidegger answers that the one who asks is being-in-the-world. If that description is true, the skeptic's possibility is excluded, and whether the description is true is what the skeptic doubts.
+The first objection is the usual one, and the [external world](external-world#heidegger) entry reports it: as an argument against the skeptic, Heidegger's reply assumes what was to be proved. The skeptic asks whether anything exists besides his own states. Heidegger answers that the one who asks is being-in-the-world. If that description is true, the skeptic's possibility is excluded, and whether the description is true is what the skeptic doubts.
 
 Heidegger's defenders give three answers. The first is that the charge mistakes the kind of reply it is. The reply is not a proof from the skeptic's premises to the falsity of his conclusion. It disputes the premises, and in particular the description of the starting point as a subject with inner states. A dispute over premises cannot beg the question in favor of either side, and the skeptic's description has no more right to stand as the default than Heidegger's has. This is the force of the question about the "higher court" ([section 4](#dasein)).
 
@@ -827,7 +827,7 @@ Heidegger's complaint that in Kant's proof "time carries the burden" has a diffe
 
 *Whether the first assumption can be refuted from the skeptic's side.* The entry's central claim depends on the repaired Refutation of the external world entry, and the formal work recorded there establishes a weaker statement than the claim as worded. If no neutral refutation of the first assumption succeeds, the dispute between Heidegger and the skeptic is a standoff of descriptions.
 
-*Others.* None of the replies shows that anyone else exists. Being-with, the look, and the pairing of bodies are structures or experiences of mine. This entry has argued that the question is more central than the external world entry made it, and has nothing to add toward answering it.
+*Others.* None of the replies shows that anyone else exists. Being-with, the look, and the pairing of bodies are structures or experiences of mine. This entry has argued that it is the principal question left open, and has nothing to add toward answering it.
 
 *The bridging premise.* That a world is disclosed only together with entities is stated in *Being and Time* and supported by description. Whether Heidegger has an argument for it from premises a skeptic would accept is a question about texts, including the lectures on logic of 1925–26, where McManus (2013) finds more argument than this entry has credited. It is listed as an open problem.
 
@@ -837,7 +837,7 @@ Heidegger's complaint that in Kant's proof "time carries the burden" has a diffe
 
 ### Verdict {#verdict}
 
-Heidegger's reply to Kant is stronger than the external world entry allowed and weaker than Heidegger claimed. It is not a failed proof of Kant's conclusion. It is a denial of the premise that made a proof seem necessary, joined to a description of what we are that leaves no room for the premise, and the trilemma shows that no reply with his conclusion could have argued neutrally. He was right that being in the world is not believed or presupposed on any ground, and right, in a way his readers were slow to notice, that the everyday things in a world are what they are used as, whatever they are made of. He was wrong that the premise cannot or need not be refuted on its own terms. Kant's Refutation, repaired, does that, and it is the one proof the matter required.
+Heidegger's reply to Kant is stronger than the usual complaint against it allows and weaker than Heidegger claimed. It is not a failed proof of Kant's conclusion. It is a denial of the premise that made a proof seem necessary, joined to a description of what we are that leaves no room for the premise, and the trilemma shows that no reply with his conclusion could have argued neutrally. He was right that being in the world is not believed or presupposed on any ground, and right, in a way his readers were slow to notice, that the everyday things in a world are what they are used as, whatever they are made of. He was wrong that the premise cannot or need not be refuted on its own terms. Kant's Refutation, repaired, does that, and it is the one proof the matter required.
 
 Husserl's reply is the only one of the three that keeps the skeptic's starting point, and it does so by giving up the third assumption. Either transcendental consciousness is nothing in the world, and the relation between it and the human being who philosophizes is the paradox he named, or it is something in the world, and the objection from ancestral time applies. Merleau-Ponty supplies what the other two lack, an account of who the asker is. The body he describes is also what the argument from memory requires and could not name.
 
