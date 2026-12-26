@@ -82,6 +82,15 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .video figcaption { font: 1rem/1.45 var(--sans); color: var(--soft); margin-top: .6rem; }
 .video strong { color: var(--ink); font-weight: 600; }
 
+/* Rollover notes on references, added by _plugins/gloss.rb. */
+.gloss { position: relative; white-space: nowrap; }
+.gloss > [role=button] { cursor: help; text-decoration: underline dotted; text-underline-offset: .2em; text-decoration-thickness: 1.5px; }
+.gloss > [role=tooltip] { position: absolute; z-index: 2; left: 0; top: 100%; width: min(23rem, calc(100vw - 2rem)); padding: .8rem 1rem; display: none;
+  white-space: normal; text-align: left; font: normal 400 1rem/1.45 var(--sans); color: #fff; background: var(--deep); border-radius: 3px; }
+.gloss:hover > [role=tooltip], .gloss:focus-within > [role=tooltip] { display: block; }
+.gloss.up > [role=tooltip] { top: auto; bottom: 100%; }
+.gloss.shut > [role=tooltip] { display: none; }
+
 /* Disputed questions (format: quaestio). The accents are those of a scholastic manuscript: headings
    in red, initials and paragraph marks in red and blue with penwork in the other color, and the
    ruled lines of the page. Blue belongs to the affirmative side and red to the negative. */
@@ -180,7 +189,8 @@ img { max-width: 100%; height: auto; }
   .rejoinder { margin-left: 1.8rem; }
 }
 @media print {
-  .video video { display: none; }
+  .video video, .gloss > [role=tooltip] { display: none; }
+  .gloss > [role=button] { text-decoration: none; }
   .masthead, .side, .foot, .skip { display: none; }
   .entry { display: block; }
   body { font-size: 11pt; }
