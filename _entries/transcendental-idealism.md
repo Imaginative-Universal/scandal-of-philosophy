@@ -752,7 +752,7 @@ The entry on the external world treats large language models at length ([section
 - Kant, I., 1781/1787, *Kritik der reinen Vernunft*, Riga: Hartknoch. Standard translation: *Critique of Pure Reason*, trans. and ed. P. Guyer and A. W. Wood, Cambridge: Cambridge University Press, 1998.
 - Kant, I., 1783, *Prolegomena to Any Future Metaphysics*, trans. P. Carus, Chicago: Open Court, 1902.
 - Kant, I., 1790, *Critique of Judgement*, trans. J. H. Bernard, second edition, London: Macmillan, 1914.
-- Kant, I., 2005, *Notes and Fragments*, ed. P. Guyer, trans. C. Bowman, P. Guyer and F. Rauscher, Cambridge: Cambridge University Press.
+- Kant, I., 2005, *Notes and Fragments*, ed. P. Guyer, trans. C. Bowman, P. Guyer, and F. Rauscher, Cambridge: Cambridge University Press.
 
 **Other works.**
 
@@ -765,7 +765,7 @@ The entry on the external world treats large language models at length ([section
 - Bird, G., 1962, *Kant's Theory of Knowledge*, London: Routledge and Kegan Paul.
 - Brassier, R., 2007, *Nihil Unbound: Enlightenment and Extinction*, Basingstoke: Palgrave Macmillan.
 - Braver, L., 2007, *A Thing of This World: A History of Continental Anti-Realism*, Evanston: Northwestern University Press.
-- Brown, N., 2011, "The Speculative and the Specific: On Hallward and Meillassoux," in L. Bryant, N. Srnicek and G. Harman (eds.), *The Speculative Turn: Continental Materialism and Realism*, Melbourne: re.press, 142–163.
+- Brown, N., 2011, "The Speculative and the Specific: On Hallward and Meillassoux," in L. Bryant, N. Srnicek, and G. Harman (eds.), *The Speculative Turn: Continental Materialism and Realism*, Melbourne: re.press, 142–163.
 - Caranti, L., 2007, *Kant and the Scandal of Philosophy: The Kantian Critique of Cartesian Scepticism*, Toronto: University of Toronto Press.
 - Chalmers, D. J., 2005, "The Matrix as Metaphysics," in C. Grau (ed.), *Philosophers Explore the Matrix*, Oxford: Oxford University Press, 132–176.
 - Chignell, A., 2010, "Causal Refutations of Idealism," *The Philosophical Quarterly*, 60(240): 487–507.
@@ -775,7 +775,7 @@ The entry on the external world treats large language models at length ([section
 - Derrida, J., 1967, *De la grammatologie*, Paris: Minuit. Translated as *Of Grammatology* by G. C. Spivak, Baltimore: Johns Hopkins University Press, 1976.
 - Derrida, J., 1988, *Limited Inc*, Evanston: Northwestern University Press.
 - Dicker, G., 2008, "Kant's Refutation of Idealism," *Noûs*, 42(1): 80–108.
-- Feder, J. G. H., and C. Garve, 1782, review of the *Critique of Pure Reason*, *Zugabe zu den Göttingischen Anzeigen von gelehrten Sachen*, 19 January 1782: 40–48. Translated in B. Sassen (ed.), *Kant's Early Critics: The Empiricist Critique of the Theoretical Philosophy*, Cambridge: Cambridge University Press, 2000, 53–58.
+- Feder, J. G. H., and C. Garve, 1782, review of the *Critique of Pure Reason*, *Zugabe zu den Göttingischen Anzeigen von gelehrten Sachen*, January 19, 1782: 40–48. Translated in B. Sassen (ed.), *Kant's Early Critics: The Empiricist Critique of the Theoretical Philosophy*, Cambridge: Cambridge University Press, 2000, 53–58.
 - Fitch, F. B., 1963, "A Logical Analysis of Some Value Concepts," *The Journal of Symbolic Logic*, 28(2): 135–142.
 - Foucault, M., 1966, *Les Mots et les choses*, Paris: Gallimard. Translated as *The Order of Things: An Archaeology of the Human Sciences*, New York: Pantheon, 1970.
 - Friedman, M., 2001, *Dynamics of Reason*, Stanford: CSLI Publications.
