@@ -90,3 +90,18 @@ method:
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
+
+transcendental-arguments:
+  as_of: 2026-12-26
+  quotations:
+    - "Davidson 1983 [2001: 146], “belief is in its nature veridical.” Two attempts to find a readable copy failed."
+    - "Kant, A158/B197. The wording was matched against an article that quotes it, and not against the published translation."
+    - "Several quotations from Strawson, Stroud, Kant’s Preface, Wittgenstein, and Putnam were matched only against another author’s quotation of them, and not against the original."
+    - "Page numbers from memory: Stroud 1968, pp. 245–247; Strawson 1966, Part Two, ch. 2; Strawson 1985, ch. 1; Stroud 1984, ch. 4; Guyer 1987, Part IV; Kant A366–367; the line numbers in Aristotle."
+    - "Page numbers taken from an encyclopedia and not checked against the books: Stroud 1999a, p. 168; Strawson 1985, pp. 21–23; Cassam 1987, pp. 356–357; Glock 2003, pp. 38–39; Sacks 2000, pp. 276–285."
+    - "Page numbers in Wright 2004, seen only in a summary of the paper."
+  works: "Aristotle (the 1908 edition); Descartes 1641 (the Cambridge translation); Heidegger 1927; Horgan and Tienson 2002 (pages); Langton 1998; Plato (page references); Williams 1991; the page ranges of Davidson 1983 and Stroud 1999b."
+  notes:
+    - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
+    - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
+    - "The logical steps mentioned in note 4 were checked in Lean, but the file is not yet in the public repository."
