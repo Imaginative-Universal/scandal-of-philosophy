@@ -211,8 +211,11 @@ the fact been otherwise, the judgment would have been otherwise.
 
 This is weaker than correctness. A judgment that is wrong in every history is
 responsive too, and if the fact is the same in every history then every
-judgment is responsive to it. The theorems below assume only responsiveness,
-so they hold for correct judgments as well. -/
+judgment is responsive to it. With excluded middle those are the only other
+cases (`responsive_classification`, at the end of this file), so
+responsiveness adds to correctness only the judgment that is always wrong
+and the fact that never varies. The theorems below assume only
+responsiveness, so they hold for correct judgments as well. -/
 def Responsive (d : Dynamics State) (F J : State → Prop) (k : Nat) : Prop :=
   ∀ a b, (J (d.state a k) ↔ J (d.state b k)) → (F a ↔ F b)
 
@@ -463,6 +466,58 @@ theorem relay_reading (a : Nat × Bool) (Rep : Nat → Prop) :
     fun hT => let ⟨x, hx⟩ := hT hK; hNoTrace x hx,
     fun ⟨x, _, hP, hL⟩ => hNoTrace x ⟨hP, hL⟩⟩
 
+/-- What responsiveness comes to. A judgment is responsive to a fact exactly
+when the fact is the same in every history, or the judgment is correct, or
+the denial of the judgment is correct. The statement is from the first audit
+by another company's model, whose proof did not compile. The proof is by the
+session that keeps these files, and it uses excluded middle. -/
+theorem responsive_classification (d : Dynamics State) (F J : State → Prop)
+    (k : Nat) :
+    Responsive d F J k ↔
+      ((∀ a b, F a ↔ F b) ∨ Correct d F J k ∨
+        Correct d F (fun s => ¬ J s) k) := by
+  constructor
+  · intro hR
+    by_cases hconst : ∀ a b, F a ↔ F b
+    · exact Or.inl hconst
+    · have ⟨a0, hrest⟩ := Classical.not_forall.mp hconst
+      have ⟨b0, hab⟩ := Classical.not_forall.mp hrest
+      have key : ∃ a1 b1, F a1 ∧ ¬ F b1 := by
+        by_cases ha : F a0
+        · exact ⟨a0, b0, ha, fun hb => hab ⟨fun _ => hb, fun _ => ha⟩⟩
+        · by_cases hb : F b0
+          · exact ⟨b0, a0, hb, ha⟩
+          · exact (hab ⟨fun h => (ha h).elim, fun h => (hb h).elim⟩).elim
+      obtain ⟨a1, b1, ha1, hb1⟩ := key
+      by_cases hJ : J (d.state a1 k)
+      · refine Or.inr (Or.inl ?_)
+        intro c
+        constructor
+        · intro hc
+          exact (hR c a1 ⟨fun _ => hJ, fun _ => hc⟩).mpr ha1
+        · intro hFc
+          apply Classical.byContradiction
+          intro hnc
+          have hJb : ¬ J (d.state b1 k) := fun hjb =>
+            hb1 ((hR a1 b1 ⟨fun _ => hjb, fun _ => hJ⟩).mp ha1)
+          exact hb1 ((hR c b1 ⟨fun h => (hnc h).elim, fun h => (hJb h).elim⟩).mp hFc)
+      · refine Or.inr (Or.inr ?_)
+        intro c
+        constructor
+        · intro hnc
+          exact (hR c a1 ⟨fun h => (hnc h).elim, fun h => (hJ h).elim⟩).mpr ha1
+        · intro hFc hc
+          have hJb : J (d.state b1 k) := Classical.byContradiction fun hnjb =>
+            hb1 ((hR a1 b1 ⟨fun h => (hJ h).elim, fun h => (hnjb h).elim⟩).mp ha1)
+          exact hb1 ((hR c b1 ⟨fun _ => hJb, fun _ => hc⟩).mp hFc)
+  · rintro (hc | hc | hc)
+    · intro a b _; exact hc a b
+    · intro a b h; exact (hc a).symm.trans (h.trans (hc b))
+    · intro a b h
+      have h' : (¬ J (d.state a k)) ↔ (¬ J (d.state b k)) :=
+        ⟨fun hn hj => hn (h.mpr hj), fun hn hj => hn (h.mp hj)⟩
+      exact (hc a).symm.trans (h'.trans (hc b))
+
 end Scandal.ExternalWorld.Trace
 
 /-! ## Axiom report
@@ -502,3 +557,5 @@ open Scandal.ExternalWorld.Trace in
 #print axioms relay_content_is_constant
 open Scandal.ExternalWorld.Trace in
 #print axioms relay_reading
+open Scandal.ExternalWorld.Trace in
+#print axioms responsive_classification

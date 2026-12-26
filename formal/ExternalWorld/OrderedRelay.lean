@@ -49,8 +49,13 @@ checks are in `formal/audit/audit-4-probes.md`.
    `n + 2` reads the log at depths `n + 1` and `n`, so it uses how much time
    has passed, and the state does not record that: the starting number and
    the starting log are arbitrary. The audit proved that no single judgment
-   is correct at every moment from 2 on. The relay of `Trace.lean` has one
-   judgment for all moments.
+   is correct at every moment from 2 on. The first audit by another
+   company's model sharpened this: no single judgment is correct at moments
+   2 and 3 together, and none is even responsive to the fact at both
+   (`no_single_correct_order_judgment` and
+   `no_single_responsive_order_judgment`, at the end of this file). So the
+   subject of this model has to be told how many steps have passed. The
+   relay of `Trace.lean` has one judgment for all moments.
 3. In this model the earlier entries of the log recur in every later log,
    and someone may say that those entries are what persists. The recurrence
    is a feature of this model and is not forced by the retention theorem.
@@ -392,6 +397,59 @@ theorem flipping_relay_nothing_persists (a : OState) (x : Nat) :
   have hn' : x = a.1 + n := hn.trans (fcounter_at a n)
   exact hne (Nat.add_left_cancel (hm'.symm.trans hn'))
 
+/-! ## No judgment works at two moments
+
+The two statements are from the first audit by another company's model. Its
+proofs did not compile. The proofs here are by the session that keeps these
+files. Two histories with opposite facts reach the same state, one after two
+steps and the other after three. -/
+
+/-- No one judgment on states is correct about the order of the first two
+experiences both at moment 2 and at moment 3. -/
+theorem no_single_correct_order_judgment :
+    ¬ ∃ J : OState → Prop,
+      Correct odyn OrderFact J 2 ∧ Correct odyn OrderFact J 3 := by
+  intro ⟨J, h2, h3⟩
+  have e : odyn.state (1, [true, false], [false]) 2
+      = odyn.state (0, [false, true, false], []) 3 := rfl
+  have hJa : J (odyn.state (1, [true, false], [false]) 2) := (h2 _).2 ⟨rfl, rfl⟩
+  rw [e] at hJa
+  have hFb : OrderFact (0, [false, true, false], []) := (h3 _).1 hJa
+  exact Bool.noConfusion hFb.1
+
+/-- Of three propositions, two are equivalent. Uses excluded middle. -/
+theorem two_of_three_agree (P Q R : Prop) (h1 : ¬ (P ↔ Q)) (h2 : ¬ (P ↔ R))
+    (h3 : ¬ (Q ↔ R)) : False := by
+  by_cases p : P <;> by_cases q : Q <;> by_cases r : R
+  all_goals first
+    | exact h1 ⟨fun _ => q, fun _ => p⟩
+    | exact h2 ⟨fun _ => r, fun _ => p⟩
+    | exact h3 ⟨fun _ => r, fun _ => q⟩
+    | exact h1 ⟨fun hp => (p hp).elim, fun hq => (q hq).elim⟩
+    | exact h2 ⟨fun hp => (p hp).elim, fun hr => (r hr).elim⟩
+    | exact h3 ⟨fun hq => (q hq).elim, fun hr => (r hr).elim⟩
+
+/-- No one judgment on states is even responsive to that order both at
+moment 2 and at moment 3. -/
+theorem no_single_responsive_order_judgment :
+    ¬ ∃ J : OState → Prop,
+      Responsive odyn OrderFact J 2 ∧ Responsive odyn OrderFact J 3 := by
+  intro ⟨J, h2, h3⟩
+  have hFa : OrderFact (1, [true, false], [false]) := ⟨rfl, rfl⟩
+  have hFx : ¬ OrderFact (1, [false, false], [false]) := fun h => Bool.noConfusion h.1
+  have hFb : ¬ OrderFact (0, [false, true, false], []) := fun h => Bool.noConfusion h.1
+  have hFy : ¬ OrderFact (0, [false, false, false], []) := fun h => Bool.noConfusion h.1
+  have hFc : OrderFact (0, [true, false, false], []) := ⟨rfl, rfl⟩
+  have e1 : odyn.state (1, [true, false], [false]) 2
+      = odyn.state (0, [false, true, false], []) 3 := rfl
+  have e2 : odyn.state (1, [false, false], [false]) 2
+      = odyn.state (0, [false, false, false], []) 3 := rfl
+  have n1 := fun h => hFx ((h2 (1, [true, false], [false]) (1, [false, false], [false]) h).mp hFa)
+  have n2 := fun h => hFb ((h3 (0, [false, true, false], []) (0, [true, false, false], []) h).mpr hFc)
+  have n3 := fun h => hFy ((h3 (0, [false, false, false], []) (0, [true, false, false], []) h).mpr hFc)
+  rw [e1, e2] at n1
+  exact two_of_three_agree _ _ _ n1 n2 n3
+
 end Scandal.ExternalWorld.OrderedRelay
 
 /-! ## Axiom report -/
@@ -408,3 +466,7 @@ open Scandal.ExternalWorld.OrderedRelay in
 #print axioms flipping_ordered_relay
 open Scandal.ExternalWorld.OrderedRelay in
 #print axioms flipping_relay_nothing_persists
+open Scandal.ExternalWorld.OrderedRelay in
+#print axioms no_single_correct_order_judgment
+open Scandal.ExternalWorld.OrderedRelay in
+#print axioms no_single_responsive_order_judgment
