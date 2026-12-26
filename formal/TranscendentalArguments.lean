@@ -196,6 +196,7 @@ theorem peritrope {A : Type} (Bel : A → Proposition W → Proposition W) (w : 
 #print axioms valid_excludes_weakening
 #print axioms valid_iff_no_weakening
 #print axioms weakening_possible_for_some
+#print axioms conditionOfBelief_cannot_be_falsely_believed
 #print axioms no_weakening_of_cannot_be_falsely_believed
 #print axioms weakening_fails_iff
 #print axioms no_weakening_for_condition_of_belief
