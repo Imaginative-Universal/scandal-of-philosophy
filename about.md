@@ -34,6 +34,8 @@ Some claims have been restated in the formal language of Lean, a program that ch
 
 Many quotations and references have been matched against their sources, and some have not. The page [Sources not yet checked]({{ "/sources/" | relative_url }}) lists the ones that have not, entry by entry.
 
+Some claims have been attacked from positions that the entries did not start from. The reports, with a verdict on each claim, are on the [Tests]({{ "/tests/" | relative_url }}) page.
+
 ## How an entry is laid out
 
 An entry opens with a short preamble, followed by its table of contents and numbered sections. It closes with {% if show_ledger %}its results and open problems, {% endif %}a table of positions, a bibliography, notes, a citation, and links to related entries. The layout follows the conventions of the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/), with which this project has no connection.

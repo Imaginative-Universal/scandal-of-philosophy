@@ -1,0 +1,1 @@
+{%- for slug in include.slugs -%}{%- assign e = site.entries | where: "slug", slug | first -%}{% unless forloop.first %}, {% endunless %}<a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a>{%- endfor -%}

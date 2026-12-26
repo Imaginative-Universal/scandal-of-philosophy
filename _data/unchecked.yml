@@ -113,7 +113,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once, apart from a part that was added after the audit. Both are in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. One proof added at the last audit’s suggestion has been checked by Lean only, and no person outside the project has reviewed the files."
 
 social-construction:
   as_of: 2026-12-26
@@ -164,7 +164,7 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "Four audits by a second Anthropic model found faults in the project’s Lean files, which are in the public repository, or in the reports on them. The latest corrections have passed Lean and have not been audited. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim links no proof file and rests on the published proof. A second formal version that uses only the stated premises has been written and is not yet audited."
     - "One theorem in the project’s Lean file on this subject (`lp_false_only_truth_capture_suffices` in `formal/Nihilism.lean`) is empty, because its two conditions cannot both hold. An audit by a model from another company found this. The theorem is to be replaced, and the entry no longer relies on it."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
     - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
