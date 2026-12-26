@@ -459,16 +459,48 @@ theorem em_of_error_cannot_be_falsely_believed_consistent
 
 /-- The ceiling of claim c1 for the negative form of validity. If the premise
 holds in every situation of a family and the conclusion fails in one of them,
-then it is not the case that there is no counterexample. No axioms. -/
+then it is not the case that there is no counterexample. No axioms. Only the
+situation in which the conclusion fails is used: that the premise holds in
+the others plays no part in the proof (audit 7). -/
 theorem not_noCounterexample_of_fails_in_a_source
     {W ι : Type} {src : ι → W} {P Q : Proposition W}
     (hP : ∀ i, P (src i)) (i : ι) (hQ : ¬ Q (src i)) :
     ¬ NoCounterexample P Q :=
   fun hnc => hnc ⟨src i, hP i, hQ⟩
 
+/-- The other half of claim c1 for the negative form of validity, without
+axioms. If the premise holds in every situation of a family and there is no
+counterexample, then the conclusion is not false in any of them. This is
+less than saying that the conclusion holds in each. -/
+theorem noCounterexample_conclusion_not_false_in_any_source
+    {W ι : Type} {src : ι → W} {P Q : Proposition W}
+    (hP : ∀ i, P (src i)) (h : NoCounterexample P Q) (i : ι) :
+    ¬ ¬ Q (src i) :=
+  fun hQ => h ⟨src i, hP i, hQ⟩
+
+/-- That the conclusion holds in each situation of the family, and is not
+merely not false there, is equivalent, when asserted for all cases, to the
+rule that what is not false is true. So with validity in the ledger's
+negative wording, "an argument establishes at most what is common to every
+source" needs that classical rule. Without it the argument establishes at
+most what is not false in any source. With the positive form of validity
+the step needs no such rule
+(`valid_conclusion_holds_in_every_source` in `TranscendentalArguments.lean`).
+The statement is the outside auditor's (audit 7). No axioms. -/
+theorem common_to_every_source_iff_dne :
+    (∀ (W ι : Type) (src : ι → W) (P Q : Proposition W),
+      (∀ i, P (src i)) → NoCounterexample P Q → ∀ i, Q (src i)) ↔
+    (∀ R : Prop, ¬ ¬ R → R) :=
+  ⟨fun h R hR => h Unit Unit (fun _ => ()) (fun _ => True) (fun _ => R)
+      (fun _ => trivial) (fun ⟨_, _, hn⟩ => hR hn) (),
+   fun dne _ _ src _ Q hP h i =>
+    dne (Q (src i)) (fun hQ => h ⟨src i, hP i, hQ⟩)⟩
+
 #print axioms believer_believes_impossible
 #print axioms error_cannot_be_falsely_believed_of_consistent_unit
 #print axioms em_of_error_cannot_be_falsely_believed_consistent
 #print axioms not_noCounterexample_of_fails_in_a_source
+#print axioms noCounterexample_conclusion_not_false_in_any_source
+#print axioms common_to_every_source_iff_dne
 
 end Scandal.TranscendentalArgumentsClassical
