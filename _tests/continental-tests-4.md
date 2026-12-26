@@ -22,7 +22,7 @@ No claim fails, and three statements in the body of the entries need narrowing. 
 |---|---|---|
 | language-and-thought-c1: dependence on language is of six kinds | Survives, with a kind to add | Merleau-Ponty's thesis that a thought becomes determinate, and known to its thinker, in being formulated is none of the six. The entry's evidence refutes the strong form and leaves a weak form that language-and-thought-p9 would test. |
 | The sentence in the section on the tradition that Whorf "gave a version of the idea that invited empirical test" | Needs narrowing | Gadamer denies Whorf's conclusion. The experiments test Whorf, and Gadamer shares the conclusion of language-and-thought-c5. |
-| language-and-thought-c6, language-and-thought-c8, language-and-thought-c11 | Survive, with allies | Merleau-Ponty, Nietzsche, and Heidegger each assert one of them. |
+| language-and-thought-c6, language-and-thought-c8, language-and-thought-c11 | Survive, with allies | Merleau-Ponty asserts the first and the third, and the early Heidegger the second. Nietzsche agrees about thought and ties reflective consciousness to communication. |
 | language-and-thought-c7: no reading makes the constituting language communal | Survives | Gadamer's distinction between world and environment is the nearest thing to a fifth reading, and language-and-thought-c8 answers it. |
 | linguistic-turn-c4: the arguments against the philosophy of consciousness have the form of the Refutation | Survives, and covers one case more | Derrida's argument against Husserl, which the entry omits, has that form. |
 | linguistic-turn-c6: the strong reading contradicts the historicism it began from | Survives as a conditional | Foucault and Gadamer do not hold the thesis refuted. Humboldt and the later Heidegger hold it only on readings the entry reports as disputed. Foucault's text supplies the reading the ledger asks for. |
@@ -76,11 +76,11 @@ The author who says that speech accomplishes thought also sets a limit to the de
 
 Two of the entry's claims are asserted here. That experience as such does not depend on language (language-and-thought-c6) is the tacit cogito. That learning a first language requires capacities that are not linguistic (language-and-thought-c11) is the argument of the second sentence: a language can be learned and translated only by a consciousness that is not confined to it. The passage also counts against the thesis that the main entry on language examines, since Merleau-Ponty says that language is not "of external origin, in the sociologist's sense." Merleau-Ponty later criticized the tacit cogito in working notes published after his death. This report did not read them, and the criticism is noted among the [limits](#limits).
 
-Nietzsche is an ally of language-and-thought-c6 from another direction. In the section of *The Gay Science* that the second round used, he holds that "the thinking that rises to consciousness is only the smallest part of all this—the most superficial and worst part—for only this conscious thinking takes the form of words, which is to say signs of communication" (§354). On his account most thinking is not in words, and what language shapes is the part of mental life that we can report. That is the entry's distinction between a capacity and our evidence for it.
+Nietzsche is an ally on thought, and on consciousness he holds something the entry must keep apart from its own claim. In the section of *The Gay Science* that the second round used, he holds that "the thinking that rises to consciousness is only the smallest part of all this—the most superficial and worst part—for only this conscious thinking takes the form of words, which is to say signs of communication" (§354). On his account most thinking is not in words, which agrees with language-and-thought-c2. The same section ties consciousness, in his sense of thinking that knows itself, to the need to communicate: "the development of language and the development of consciousness (not of reason but merely of the way reason enters consciousness) go hand in hand." That is a dependence of reflective awareness on language. The entry separates reflective awareness from experience as such, so Nietzsche does not contradict language-and-thought-c6, and he does not support it. This was pointed out when the entry was revised from this report, and an earlier version of this paragraph called him an ally of that claim.
 
 Heidegger is an ally of language-and-thought-c8, the claim that the contrast between how things are and how they are taken to be is older than linguistic practice. In *Being and Time* the assertion is a derivative form of interpretation: "Assertion is not a free-floating kind of behaviour which, in its own right, might be capable of disclosing entities in general in a primary way: on the contrary it always maintains itself on the basis of Being-in-the-world" (SZ 156). Things are already taken as something in dealing with them, before anything is said, as the [third round](continental-tests-3#as-structure) reported from SZ 158. Heidegger does not extend this to animals, and the later Heidegger reverses the order, so the support is from the early work only.
 
-**Verdict.** language-and-thought-c6, language-and-thought-c8, and language-and-thought-c11 survive, each with an ally whom the entry's section on the tradition could name. That section lists Heidegger and Gadamer among those who make thought depend on language. On these three points Merleau-Ponty, Nietzsche, and the early Heidegger hold the entry's view.
+**Verdict.** language-and-thought-c6, language-and-thought-c8, and language-and-thought-c11 survive, each with an ally whom the entry's section on the tradition could name. That section lists Heidegger and Gadamer among those who make thought depend on language. On these three points Merleau-Ponty and the early Heidegger hold the entry's view, and Nietzsche holds it for thought.
 
 ### Claims that survive unchanged {#thought-survive}
 
@@ -288,13 +288,13 @@ soul-before-descartes-c1 and soul-before-descartes-c3 were examined by the entry
 
 ## Proposed changes to the ledgers {#changes}
 
-The entry threads own their ledgers. These are proposals.
+Each entry decides for itself what to change in its ledger. These are proposals.
 
 **language-and-thought**
 
 - Section `kinds` and language-and-thought-c1: widen evidential dependence to thinkers' own knowledge of what they think, and add a seventh kind, articulative dependence, with Merleau-Ponty (*Phenomenology of Perception* 177–178) as its source. Add to the claim's objections that the strong form is refuted by language-and-thought-c2 and that the weak form is what language-and-thought-p9 tests.
 - Section `tradition`: separate Gadamer from Whorf (*Truth and Method* 444) and say that language-and-thought-c4 tests Whorf and language-and-thought-c7 and language-and-thought-c8 address Gadamer (441).
-- language-and-thought-c6 and language-and-thought-c11: add Merleau-Ponty's tacit cogito (402–403) as a premise or a note. language-and-thought-c6: add Nietzsche, *The Gay Science* §354. language-and-thought-c8: add Heidegger, SZ 156.
+- language-and-thought-c6 and language-and-thought-c11: add Merleau-Ponty's tacit cogito (402–403) as a premise or a note. language-and-thought-c2: add Nietzsche, *The Gay Science* §354, on thought, and note under language-and-thought-c6 that the same section ties reflective consciousness to communication. language-and-thought-c8: add Heidegger, SZ 156.
 - language-and-thought-c7: add to the objection about a fifth reading that Gadamer's distinction of world from environment is a candidate, answered by language-and-thought-c8 and language-and-truth-c27.
 
 **linguistic-turn**
