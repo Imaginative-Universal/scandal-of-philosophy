@@ -153,12 +153,54 @@ What changed after it:
 - `ExternalWorld/OrderedRelay.lean`, `ExternalWorld/Trace.lean`, `FitchPremises.lean`, `LanguageAndTruth/Acceptance.lean`, and `TranscendentalArgumentsClassical.lean`: the comments that the findings concern were corrected or extended.
 - `README.md` was corrected, and the sessions that wrote the entries were sent the verdicts on their claims.
 
+## Audit 6
+
+- **Date.** December 26, 2026.
+- **Auditor.** Four fresh sessions of Claude Opus 5.6 (Anthropic), two for each file. This is a **same-company check**. No model of another company has read either file.
+- **Version audited.** Two new files that were in no commit when audited. `FitchSentential.lean` was written by the session that wrote the entry `truth`, after Audit 5 judged that `Fitch.lean` assumes more than `truth-c1` lists. Before the audit the author of this record added six statements to it: the forms of the result for one situation, a model with two situations, and models for the premises about distribution, factivity, and knowability. `ExternalWorld/FreshStart.lean` was written by the session that wrote the entry `external-world`, as a proposal in answer to Audit 5's finding about `ExternalWorld/OrderedRelay.lean`. For that file `ExternalWorld/Trace.lean` and `ExternalWorld/OrderedRelay.lean` were supplied without comments, for their definitions, and were not audited again.
+- **Auditor's texts.** `audit/audit-6-back-translation.md` and `audit/audit-6-comparison.md`. The Lean the auditors wrote is in `audit/audit-6-probes.md`.
+- **How it differed from the procedure.** Each file was revised between the blind reading and the comparison, so the comparison was made by a second session and covered some statements that no blind reader had seen. That session was given the revised file without comments first, was told which statements were new, and wrote its own statement of each before it opened the comments.
+
+The blind readings found no theorem that is vacuous or false to its own statement. In `FitchSentential.lean`, of 17 theorems, the auditor labeled five as models that show less than their statements suggest. In `ExternalWorld/FreshStart.lean`, of 9 theorems, it labeled none so. The serious finding and the more important of the others:
+
+1. `FitchSentential.lean`, `distribution_without_closure`: the model was offered to show that distribution can hold where acceptance is not closed under entailment, and distribution held in it only because its subject accepted no conjunction. This was the serious finding. The theorem was the entry session's.
+2. The same file: in `knowability_needed` the subject accepted nothing, so factivity and distribution held for want of cases. That theorem was the entry session's. In the model with two situations each situation was possible relative to itself only, which makes knowability the same statement as the conclusion, and in `factivity_needed` the subject accepted every sentence in one situation and none in the other. Those two were added by the author of this record.
+3. The same file: under the three premises acceptance and truth coincide, so every model of the premises has a subject who accepts, of each sentence, either it or its negation. The file did not say so.
+4. `ExternalWorld/FreshStart.lean`: "no numbered thing exists at two moments" concerns the number of a state, which the judgment does not read. If entries of the log are counted as things, the entries that the judgment reads exist at every later moment.
+5. The same file: whether a history began with an empty log cannot be read from a state alone. Two histories, one fresh and one not, reach the same state with opposite facts.
+6. The same file: the judgment fits one rule for handing the record on. The auditor proved that no judgment is correct under both of the file's relays, even on fresh starts.
+
+What changed after the blind readings:
+
+- `FitchSentential.lean`: the three weak models were replaced, two by the auditor's models and one by a model already in the file that the auditor pointed to. The model with two situations now has every situation possible relative to every situation. Six statements from the auditor's Lean were added: `collapse`, `factivity_at_follows`, `fitch_instance`, `premises_have_a_model_irreflexive`, `restricted_knowability_insufficient`, and `double_negation_holds_alike`.
+- `ExternalWorld/FreshStart.lean`: seven statements from the auditor's Lean were added, among them `freshness_not_in_state`, `no_judgment_serves_both_rules`, `log_item_persists`, and `labels_are_free`, and the statements of the two models for `external-world-p4` were made stronger as the auditor proposed.
+
+The comparisons:
+
+7. `truth-c1`: **matches**. `fitch_at` proves the claim on any reading of its premises, and `fitch` proves it if knowability is taken of every situation. The auditor's answer to whether a reader who follows a pointer from the claim to the file finds a proof of the claim as worded was yes. It asked that the pointer name `fitch_at`, because the claim's premise about knowability does not say "in every possible situation" and `fitch` assumes that. It noted that the claim's premises do not say that sentences about acceptance are among the truths meant, on which the argument turns, and that "to accept a conjunction is to accept each conjunct" reads as an equivalence where the theorem needs one direction.
+8. Of 57 comments in `FitchSentential.lean`, the auditor judged 47 accurate. Four said more than their theorems, four said less in a way that hides something, and two were unclear. The more important: the comment on `Knowable` could be read as a rival principle on which what is accepted is a fact about the first situation; and the file did not say that under all three premises acceptance is closed under entailment here too, or that knowability fails in the model of part 5.
+9. One sentence of the entry `truth` goes beyond the theorem. The entry says that given the premises the distance between what is true and what any community has accepted disappears. The theorem identifies truth with the acceptance that the premises are about, which in the entry's argument is ideal acceptance.
+10. `external-world-c18`: **no proof of the claim**. The file answers part of the claim's last objection and proves, for the ordered relay, the last clause of its third. `external-world-p4`: the stated test is met for the premises as formalized, with space and the subject as free labels and K stipulated. `external-world-p11`: neither half of the test is met, because whether anything persists in the relay depends on what is counted as a thing, and the second definition of persistence is not stated in any file.
+11. Of 32 comments in `ExternalWorld/FreshStart.lean`, the auditor judged 16 accurate. Ten said more than their theorems, four said less, and two were unclear. The more important: one paragraph read as if a single judgment were correct in both relays; the header named the claim without saying that the file does not prove it; and the file did not say that on fresh starts the length of the log is the moment, so that the assumption of a fresh start supplies what being told the moment supplied.
+
+What changed after the comparisons:
+
+- Both files: the comments were corrected, mostly in the auditors' wording.
+- `FitchSentential.lean`: `closure_from_premises` and `fitch_any_language` were added from the second auditor's Lean. `distribution_needed` and `factivity_needed` now state that every situation is possible relative to every situation, and `distribution_without_closure` now states that knowability fails in its model.
+- The sessions that wrote the two entries were sent items 7, 9, and 10.
+
+Other statements that the auditors proved are in `audit/audit-6-probes.md` and not in a proof file.
+
+Under the rule in force since Audit 5, an audit by the author's company does not count toward the status "checked". `truth-c1` stays "claimed", and the session that wrote the entry has said that it will add no pointer to `FitchSentential.lean` before another company's model has audited the file.
+
 ## What has not been audited
 
 The auditor of Audit 5 read every statement that was in the files at merge commit `bd9f301`, including all those that the same-company audits had not read. It did not read any comment. So the comments corrected after Audit 4 have still been checked by nobody but their authors, and so have the reports, the table in `README.md`, and the passage of the method essay that reports results from `Fitch.lean` and `FitchPremises.lean`.
 
 The twenty theorems added after Audit 5 have been checked by Lean. The auditor saw the statements of three of them, in `Nihilism.lean`, before its comparison. Fifteen of the others state what the auditor itself asked to have run. The remaining two are a small lemma used by one of those and a one-line remark about the believer of `TranscendentalArgumentsClassical.lean`. None of their comments has been read by anyone but the author of this record.
 
-Each audit so far has found something to correct. The second audit counted five serious findings, the third two, the fourth one, and the fifth three, by each auditor's own ranking. In the third and the fourth, the serious findings concerned sentences in reports and comments and not the theorems. The fifth found a theorem that showed nothing, among those added after the fourth. So an audit by another company's model found a kind of defect that four audits by the author's company had not been in a position to find, and it disagreed with them about two of the five claims they had judged to match.
+Each audit so far has found something to correct. The second audit counted five serious findings, the third two, the fourth one, the fifth three, and the sixth one, by each auditor's own ranking. In the third and the fourth, the serious findings concerned sentences in reports and comments and not the theorems. The fifth found a theorem that showed nothing, among those added after the fourth. So an audit by another company's model found a kind of defect that four audits by the author's company had not been in a position to find, and it disagreed with them about two of the five claims they had judged to match.
+
+The two files of Audit 6 have been read only by models of the author's company. The statements added to them after the comparisons, and every comment corrected after the comparisons, have been read by nobody but the author of this record.
 
 On the second of the three conditions for the status "checked", an audit by another company's model has now judged that the formal statements match five claims: `truth-c4`, `language-and-truth-c17`, and `transcendental-arguments-c4`, `-c6` and `-c7`. For the first two the earlier audits agree. For the other three no other audit has compared the statements now cited. The comparison was made from the auditor's own reading of the files and not from the files. Whether a claim meets the third condition, that its quotations are matched, is for the session that wrote its entry to confirm.
