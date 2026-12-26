@@ -273,7 +273,7 @@ This entry tests the priority thesis and takes a side. It sets out Kant's argume
 
 First, the priority thesis fails in every sense that a skeptic about the external world needs. What survives is a narrow first-person authority, which is real but cannot serve as a foundation. Second, the private language argument shows that the standards of correctness for any word, including words for sensations, must be public in the sense of being available in principle to others. It does not show that sensations are made by language, and its central premise counts against the view that a community's agreement is what makes a judgment true. Third, a self-report has two components which the tradition ran together: a public concept, and a causal coupling between the state and the report. Language models are the first systems in which the two can be pulled apart and measured against an independent record, and the results so far fit Sellars's account much better than they fit Descartes's.
 
-The entry belongs with two others. [The Scandal of the External World](external-world) takes up the problem on which the first conclusion bears. [Language, Reality, and Truth](language-and-truth) takes up the claim that language is the ground of both mind and world, on which the second conclusion bears.[^1]
+The entry belongs with two others. [The External World: Kant's Scandal of Philosophy](external-world) takes up the problem on which the first conclusion bears. [Language, Reality, and Truth](language-and-truth) takes up the claim that language is the ground of both mind and world, on which the second conclusion bears.[^1]
 
 ## The priority thesis {#priority-thesis}
 
