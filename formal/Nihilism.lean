@@ -23,11 +23,17 @@ as `a`.
 
 Part 3 asks how much of that transparency is needed. One rule is enough:
 whenever "it is not true that `a`" is assertible, so is "not `a`". The
-material conditionals between `a` and "it is true that `a`" are not enough.
+material conditionals between `a` and "it is true that `a`" are not enough
+when statements of the form "it is true that `a`" may be both true and false.
+When every such statement is false only, one of those conditionals is enough.
+The fourth audit added, in Lean of its own that is not in this file, that
+under nihilism the one rule is equivalent to every statement's being
+assertible, so it names no premise independent of the conclusion.
 
 Ladder level of these results: validity certificate (Part 1, `nihilism_*`,
-Part 2, and `lp_one_rule_suffices`) and counter-model (`capture_needed`,
-`lp_no_explosion`, `lp_material_conditionals_not_enough`). The
+Part 2, `lp_one_rule_suffices`, and `lp_false_only_truth_capture_suffices`)
+and counter-model (`capture_needed`, `lp_no_explosion`,
+`lp_material_conditionals_not_enough`). The
 trusted base is the reading above. Whether any philosopher holds the premises
 is a separate question, not settled by this file.
 -/
@@ -237,6 +243,27 @@ theorem lp_material_conditionals_not_enough :
   · intro h
     exact h
 
+/-- The valuation above counts every statement of the form "it is true that
+`a`" as both true and false, so that the nihilist asserts of each statement
+both that it is not true and that it is true. Some departure of that kind is
+needed. If every such statement is false only, the material conditional from
+`a` to "it is true that `a`" is enough by itself: every statement is then
+both true and false. The theorem does not show that every truth attribution
+has to be both true and false for the valuation above to work. (The second
+half of this comment was reworded by the session that keeps the proofs.) -/
+theorem lp_false_only_truth_capture_suffices (M : Valuation)
+    (strict : ∀ a, M.v (.tr a) = .f)
+    (capture : ∀ a, ((M.v a).imp (M.v (.tr a))).des) : ∀ c, M.v c = .b := by
+  intro c
+  have h1 := capture c
+  have h2 := capture (.not c)
+  rw [strict c] at h1
+  rw [strict (.not c), M.v_not] at h2
+  cases hv : M.v c with
+  | t => rw [hv] at h1; exact h1.elim
+  | b => rfl
+  | f => rw [hv] at h2; exact h2.elim
+
 #print axioms nihilism_inconsistent
 #print axioms nihilism_refutes_both
 #print axioms nihilism_entails_everything
@@ -248,5 +275,6 @@ theorem lp_material_conditionals_not_enough :
 #print axioms lp_one_rule_suffices
 #print axioms transparency_gives_rule
 #print axioms lp_material_conditionals_not_enough
+#print axioms lp_false_only_truth_capture_suffices
 
 end Scandal.Nihilism

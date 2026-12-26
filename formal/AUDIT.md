@@ -112,7 +112,7 @@ The auditor's results cited in items 3, 4, and 5 are in its own Lean and not in 
 
 ## What has not been audited
 
-The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, every comment corrected after that audit, including those of `OrderedRelay.lean`, and the last part of that file, which holds the relay with a changing record. The opening comment of `TranscendentalArgumentsClassical.lean` was not put before the auditor, as explained above.
+The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, every comment corrected after that audit, including those of `OrderedRelay.lean`, the last part of that file, which holds the relay with a changing record, and `lp_false_only_truth_capture_suffices`, which the session that wrote `Nihilism.lean` added after the audit. The opening comment of `TranscendentalArgumentsClassical.lean` was not put before the auditor, as explained above.
 
 Each audit so far has found something to correct. The second audit counted five serious findings, the third two, and the fourth one. In the third and the fourth, the serious findings concerned sentences in reports and comments and not the theorems. That is some evidence that the files are converging on what they should say. It is not evidence that they have arrived.
 
