@@ -22,6 +22,7 @@ entries:
   phenomenology: Phenomenology
   deleuze-guattari: Deleuze and Guattari
   functionalism: Minds and Machines
+  consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
@@ -271,6 +272,26 @@ claims:
   functionalism-c10: { for: "9cfcef", label: "Lucas and Penrose need a mind that knows its own soundness" }
   functionalism-c11: { for: "5fcffb", label: "A fallible prover with a proof checker is Turing's reply to Gödel made concrete" }
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
+  consciousness-c1: { for: "708872", label: "Explanation, distribution, and the meta-question are three problems" }
+  consciousness-c2: { for: "b60885", label: "In antiquity the gap was raised only against atomism (withdrawn)" }
+  consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
+  consciousness-c3: { for: "ba7331", label: "Husserl separated in 1901 the three concepts that analytic philosophy separated after 1970" }
+  consciousness-c4: { for: "65a6e2", label: "The explanatory gap comes from how physics was built and is no evidence about what experience is" }
+  consciousness-c5: { for: "b508e7", label: "Illusionists and phenomenologists both deny qualia as inner objects" }
+  consciousness-c6: { for: "3fe3de", label: "The zombie and Mary arguments need revelation, and the evidence is against it" }
+  consciousness-c7: { for: "c94349", label: "Seven claims about experience cannot all be true, and each position denies one" }
+  consciousness-c8: { for: "b52ca0", label: "At any level, a view allows experience to vary or grants it to every realization" }
+  consciousness-c9: { for: "4717ec", label: "Penrose gives no reason to think reports of experience cannot be computed" }
+  consciousness-c10: { for: "53f9cb", label: "The replacement argument reaches copies of brains and not language models" }
+  consciousness-c11: { for: "519a69", label: "Experiment alone cannot fix the grain on which experience depends" }
+  consciousness-c12: { for: "dca351", label: "Without revelation, 'conscious' may have no determinate extension until a grain is chosen" }
+  consciousness-c13: { for: "c2b790", label: "Derrida shows self-awareness is spread over time, and not that it is made of signs" }
+  consciousness-c14: { for: "6d3d51", label: "What a model says about its own experience is no evidence either way" }
+  consciousness-c15: { for: "074101", label: "Theories of consciousness assess different candidate subjects in a language model" }
+  consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
+  consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
+  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against" }
+  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
   soul-before-descartes-c3: { for: "2640d4", label: "The hard problem is the ancient objection to atomism, and it depends on a premise about matter" }
