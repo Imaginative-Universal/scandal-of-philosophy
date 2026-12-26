@@ -44,13 +44,13 @@ self-knowledge:
   quotations:
     - "Wittgenstein, *Philosophical Investigations* §§261 and 270."
     - "Wittgenstein, *Zettel* §§429–431."
-    - "Sellars, “Empiricism and the Philosophy of Mind,” part of the sentence from §29."
+    - "Sellars, “Empiricism and the Philosophy of Mind,” part of the sentence from §29, and the words “need it have?” and “applauding” from §59."
     - "Hume, *Treatise* 1.4.2.7, the second half of the sentence."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
     - "Wittgenstein, *Philosophical Investigations* §§199, 201, 202, 241, 242, 243, 257, 281, and 580 and Part II, section i; *Zettel* §541; and *The Blue Book*, p. 67."
-    - "Sellars, “Empiricism and the Philosophy of Mind,” §59."
+    - "Sellars, “Empiricism and the Philosophy of Mind,” the rest of the quotations from §59."
     - "Descartes, Second Meditation; Evans 1982, p. 225; Ryle 1949, chapter 6."
   works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
@@ -113,7 +113,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once. That audit found that the companion file does not show that the entry’s claims, as worded, need classical logic. Neither is yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once, apart from a part that was added after the audit. Neither is yet in the public repository."
 
 social-construction:
   as_of: 2026-12-26
