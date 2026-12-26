@@ -18,7 +18,8 @@ entries:
   transcendental-arguments: Transcendental Arguments
   transcendental-idealism: Transcendental Idealism
   truth: Truth
-  historicism: Historicism and the Great Questions
+  historicism: Historicism
+  phenomenology: Phenomenology
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
@@ -223,3 +224,19 @@ claims:
   historicism-c11: { for: "0d3f75", label: "Machine origin does not make a text idle talk; what readers do decides" }
   historicism-c12: { for: "d54f61", label: "A seventh explanation of non-convergence: the questions change" }
   historicism-c13: { for: "2f3b9e", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
+  phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
+  phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
+  phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
+  phenomenology-c4: { for: "091e09", label: "Heidegger's diagnosis and Kant's proof need each other" }
+  phenomenology-c5: { for: "91d3cd", label: "No reply is neutral, reaches the things we deal with, and keeps them independent" }
+  phenomenology-c6: { for: "f4b390", label: "Heidegger's account of equipment gives the vat verdict on its own premise" }
+  phenomenology-c7: { for: "28b7bf", label: "Lived space survives in the vat; the space of physics is another question" }
+  phenomenology-c8: { for: "f698e6", label: "Each phenomenological reply secures a structure and leaves a fact open" }
+  phenomenology-c9: { for: "197b39", label: "The trace argument refutes a picture of the subject, and the body carries the past" }
+  phenomenology-c10: { for: "cf46c1", label: "A bare language model is the worldless subject Heidegger called a construct" }
+  phenomenology-c11: { for: "db3318", label: "Dreyfus was wrong about each system and may be right about the source" }
+  phenomenology-c12: { for: "5cb9c5", label: "A bare model's output is idle talk by construction" }
+  phenomenology-c13: { for: "27f57f", label: "A bare model has text in person and everything else only emptily" }
+  phenomenology-c14: { for: "c538aa", label: "Having a world means things can fail for a system pursuing ends" }
+  phenomenology-c15: { for: "c704cc", label: "For entities Heidegger's verdict needs a further premise" }
+  phenomenology-c16: { for: "e71856", label: "Being depends on Dasein only as intelligibility, which is no idealism" }
