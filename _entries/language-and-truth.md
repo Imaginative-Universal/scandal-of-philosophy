@@ -265,7 +265,7 @@ claims:
       - "A perspectivist gives up the premise that there is only one way things are. The entry answers that what is left is a difference between vocabularies in which nobody is deceived, and it has not shown that perspectivism is false."
       - "A reader of Derrida gives up the premise that a statement does not fall short of what it articulates. The entry answers that this concerns one conception of truth and leaves ordinary truths true, and it has not examined the position at length."
       - "With clause (a) in a weaker form, on which any sentence of the language may do the articulating, there is no conflict: everything held true could fall short of what a sentence nobody accepts would state. The entry counts that position as a skepticism, and it has not shown that no defender of the thesis holds only the weaker form."
-      - "The formal statement of this argument has passed Lean, and its audit by the method thread is not finished."
+      - "The formal statement of this argument has passed Lean. No audit has yet compared it with the claim as now worded, so the claim cites no proof file."
   - id: language-and-truth-c3
     claim: "The argument from mediation, carried to its conclusion, removes the contrast between a language and something that the language forms, so it cannot establish that language is the ground of reality."
     level: 3
@@ -448,10 +448,11 @@ claims:
     premises:
       - "If a later verdict that an earlier statement was not true when it was accepted is itself true, and means what it says, then the earlier statement was not true at the earlier time."
     section: truth-and-hallucination
+    proof: formal/LanguageAndTruth/Acceptance.lean
     objections:
       - "A relativist keeps the first two and reads the later verdict as true now and false then. The entry states what that reading costs, which is that no community can be said to have found out that it was wrong, and it has not shown that the cost cannot be borne."
       - "It has not been shown which defenders of a discourse theory of truth accept that later verdicts mean what they say (language-and-truth-p10)."
-      - "A formal statement that matches this wording has passed Lean, and its audit by the method thread is not finished."
+      - "The method thread's fourth audit found that the formal statement matches this wording. The condition on verdicts was afterward put in a narrower form that the auditor wrote, and that change has not been audited."
   - id: language-and-truth-c18
     claim: "Read as the claim that language makes the conscious mind, clause (b) is true of a few capacities, of which exact number and the explicit understanding of false belief are the clear cases, and false of experience and of the basic capacities for thought."
     level: 6
@@ -482,11 +483,12 @@ claims:
       - language-and-truth-c4
       - social-construction-c9
       - truth-c9
+    proof: formal/LanguageAndTruth/Dependence.lean
     objections:
       - "Rorty declines to state the claim about articulation as a claim of dependence. The entry answers that the thesis that language is the ultimate being behind reality needs the dependence, and it has not shown that Rorty's own position is false."
       - "A coherentist accepts mutual dependence between language and world and denies that it is vicious. The entry answers that mutual dependence gives up the word 'ultimate', and it has not argued that mutual dependence is false."
       - "A defender can mean by 'language' what any language must have, which is not an item in the world. The entry answers that a language in that sense is not communal or cultural (see linguistic-turn-c2), and it has not argued against that position."
-      - "A formal statement has passed Lean, and its audit by the method thread is not finished. It does not model Rorty's refusal to speak of dependence (language-and-truth-p11)."
+      - "Two audits by the method thread found that the formal statement covers this claim, on the reading that its first condition is weaker than the claim's. The file does not model Rorty's refusal to speak of dependence, and it does not show that the ways out listed in the entry are the only ones (language-and-truth-p11)."
   - id: language-and-truth-c20
     claim: "An account on which 'true' cautions that a later and better audience might not accept a statement cannot keep all three of the following: 'better' is explained without the notion of how things are or of evidence about it; there is a reason to defer to the better audience; and the caution says more than that opinion may change."
     level: 4

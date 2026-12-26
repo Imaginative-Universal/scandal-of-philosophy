@@ -91,6 +91,8 @@ problems:
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
 
+A `proof` path must name a file on `main`. While the claim is `claimed`, the link reads "Lean file"; from `checked` on, it reads "Formal proof". [formal/README.md](formal/README.md) describes the proofs and how they are audited.
+
 `ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
 
 ## Videos

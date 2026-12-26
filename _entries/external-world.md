@@ -305,6 +305,7 @@ claims:
       - "Persistence is read as one and the same thing existing at different moments."
     section: something
     depends_on: [external-world-c4]
+    proof: formal/ExternalWorld/Trace.lean
     objections:
       - "If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, then a relay is a persisting thing and T is true of it."
       - "Kant's own ground for persistence is the First Analogy, not the responsiveness condition, and the claim leaves that argument untouched."
