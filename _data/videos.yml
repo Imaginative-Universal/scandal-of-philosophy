@@ -64,3 +64,27 @@
   section: two-uses
   title: "The rainbow and the rain"
   caption: "Kant's two meanings of “appearance.”"
+
+- name: language-trilemma
+  entry: linguistic-turn
+  section: trilemma
+  title: "Three claims about language"
+  caption: "Why language cannot be public, set the conditions for all objects, and come before everything we learn about them."
+
+- name: arbitrary-signs
+  entry: structuralism
+  section: arbitrary-systems
+  title: "Arbitrary signs, fixed relations"
+  caption: "The number words have arbitrary sounds, but no language laid down the order they stand in."
+
+- name: two-axes
+  entry: structuralism
+  section: two-axes
+  title: "Two ways that words are related"
+  caption: "Saussure's two kinds of relation, and how a language model uses both to write a sentence."
+
+- name: testing-the-world
+  entry: quaestio-external-world
+  section: three-senses
+  title: "A test for the external world"
+  caption: "What a doubter can find out by asking for the factors of a number, and the three questions that stay open."

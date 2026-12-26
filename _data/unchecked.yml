@@ -166,7 +166,7 @@ truth:
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
     - "Four audits by a second Anthropic model found faults in the project’s Lean files, which are in the public repository, or in the reports on them. The latest corrections have passed Lean and have not been audited. The first claim, on Fitch’s argument, therefore rests on the published proof."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
-    - "The proof mentioned in the section on deflationism was accepted by Lean. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
+    - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
