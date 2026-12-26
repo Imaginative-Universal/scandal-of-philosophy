@@ -104,8 +104,11 @@ structure Practice where
   /-- `s` is true as evaluated at time `t`. -/
   TrueAt : Nat → Sentence → Prop
   /-- The sentence saying that `s` was not true at `t`. Nothing is assumed
-  about it here. The condition `VerdictsFactive` below is what gives it that
-  meaning. -/
+  about it here. The condition `VerdictsFactive` below is the only thing
+  that ties it to that meaning, and it does so only for verdicts that the
+  practice accepts on sentences it accepted earlier. In a practice that
+  never corrects itself the operator can be anything
+  (`verdicts_condition_with_idle_operator`). -/
   wasNotTrue : Nat → Sentence → Sentence
 
 namespace Practice
@@ -380,6 +383,26 @@ theorem two_worlds_refute_fixed_by_said (said : World → Record)
 
 end Dilemma
 
+/-- A limit of the condition on verdicts, stated by the first audit from
+another company's model, whose proof is used here. The condition can hold of
+a practice whose operator is idle. In this practice `wasNotTrue t s` is `s`
+itself, truth at a time is acceptance at that time, and the one sentence is
+accepted and true at time 0 and at no other time. The condition on verdicts
+holds because the practice never corrects itself. So the condition does not
+by itself make the operator mean "was not true", and
+`no_self_correction_gives_verdicts` should not be read as saying that the
+verdicts of a practice that never corrects itself are reliable. -/
+theorem verdicts_condition_with_idle_operator :
+    ∃ P : Practice,
+      (∀ t s, P.wasNotTrue t s = s) ∧ P.Reduction ∧ P.VerdictsFactive ∧
+      (∃ s, P.Accepts 0 s ∧ P.TrueAt 0 s) := by
+  refine ⟨{ Sentence := Unit, Accepts := fun t _ => t = 0, TrueAt := fun t _ => t = 0,
+            wasNotTrue := fun _ s => s }, fun _ _ => rfl, fun _ _ => Iff.rfl, ?_, ⟨(), rfl, rfl⟩⟩
+  apply no_self_correction_gives_verdicts
+  rintro ⟨t, t', _, htt', ht0, ht'0⟩
+  subst ht0; subst ht'0
+  exact Nat.lt_irrefl 0 htt'
+
 end Scandal.LanguageAndTruth.Acceptance
 
 /-! ## Axiom report -/
@@ -416,3 +439,5 @@ open Scandal.LanguageAndTruth.Acceptance in
 #print axioms discourse_dilemma
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms two_worlds_refute_fixed_by_said
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms verdicts_condition_with_idle_operator
