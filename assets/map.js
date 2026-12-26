@@ -645,6 +645,8 @@
     }
   }
 
+  // Where an entry's name may go, as shares of its own size, nearest first.
+  const NEARBY = [0, 0.15, -0.15, 0.35, -0.35, 0.6, -0.6].flatMap((x) => [0, 1, -1, 1.8, -1.8].map((y) => [x, y])).sort((a, b) => Math.hypot(a[0] * 3, a[1]) - Math.hypot(b[0] * 3, b[1]));
   function draw() {
     spots = []; words = []; taken = [];
     ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
@@ -656,11 +658,11 @@
     words.sort((a, b) => b.big - a.big).forEach((w) => {
       ctx.font = `${w.st.weight} ${w.f}px ${w.st.font}`;
       const half = Math.max(...w.lines.map((l) => ctx.measureText(l).width)) / 2 + 3, tall = w.f * 0.6 * w.lines.length;
-      // An entry's name moves up or down to find room; a philosopher's waits for a closer view.
-      for (const shift of w.big === 999 ? [0, 1, -1, 1.8, -1.8] : [0]) {
-        const y = w.y + shift * tall, box = [w.x - half, y - tall, w.x + half, y + tall];
+      // An entry's name moves up, down or sideways to find room; a philosopher's waits for a closer view.
+      for (const [aside, shift] of w.big === 999 ? NEARBY : [[0, 0]]) {
+        const x = w.x + aside * half, y = w.y + shift * tall, box = [x - half, y - tall, x + half, y + tall];
         if (taken.some((b) => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) continue;
-        taken.push(box); write({ f: w.f, lines: w.lines, q: 1 }, w.x, y, 1, w.st, w.alpha, w.ground);
+        taken.push(box); write({ f: w.f, lines: w.lines, q: 1 }, x, y, 1, w.st, w.alpha, w.ground);
         break;
       }
     });

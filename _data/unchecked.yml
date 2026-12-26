@@ -236,7 +236,7 @@ historicism:
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
     - "Burnyeat 1982, Anscombe 1958, Frede 2011, Tugendhat 1967, Lafont 2000, MacIntyre 1977, and Dreyfus 1992 are described from general knowledge and were not opened. Stoljar 2017 is known only through reviews."
-    - "The cases from Aristotle, his Latin successors, Dignāga, Galen, and Plotinus, and the finding about Galileo and Descartes, are taken from the entries on the soul before Descartes and on consciousness. Their threads confirmed the wording, and none of those texts was read for this entry."
+    - "The cases from Aristotle, his Latin successors, Dignāga, Galen, Plotinus, Proclus, Śaṅkara, Augustine, and Avicenna, the remark on the English translation of Aquinas, and the finding about Galileo and Descartes, are taken from the entries on the soul before Descartes and on consciousness. The wording was confirmed against those entries, and none of those texts was read for this entry."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."
 
@@ -299,3 +299,31 @@ functionalism:
     - "Most one- or two-sentence accounts of other authors rest on general knowledge, and some on abstracts, among them those of Bechtel and Mundale, Godfrey-Smith 2009, Nieder et al., Schrimpf et al., Shevlin, Méloux et al., Chandaria et al., and Campero et al."
     - "The last sixth of Hoel 2025 was not read."
     - "The search for earlier statements of the merging series was a handful of web queries and a reading of one chapter of Chalmers, so “not found” is weak evidence that it is new."
+soul-before-descartes:
+  as_of: 2026-12-26
+  quotations:
+    - "The commentary ascribed to Philoponus, In De Anima 464–465: \"more recent interpreters,\" \"I perceived,\" \"I reasoned,\" \"I desired.\""
+    - "Cicero, Academica 2.20 and 2.76: the \"inner touch,\" and the section numbers."
+    - "Democritus: \"by convention.\""
+    - "Matson 1966: the page number 92 for the sentence quoted (the sentence itself was matched)."
+    - "Lucretius: the exact line numbers of the passages quoted from Bailey's translation (the wording was matched)."
+    - "Dharmakīrti, Pramāṇaviniścaya 1.54: the English is the entry's paraphrase of a line matched only in Sanskrit."
+  secondhand:
+    - "Burnyeat 1992: 22 and 26: \"the effect on the organ is the awareness, no more and no less\"; \"To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation\"; \"junk it.\""
+    - "Rorty 1979: 50: \"The novelty was the notion of a single inner space.\""
+    - "Galileo 1623 [1957: 274]: \"all these qualities would be wiped away and annihilated.\""
+    - "Avicenna, Taʿlīqāt: \"Self-awareness is essential to the soul, it is not acquired from outside\" (as translated in Black 2008)."
+    - "Avicenna, the flying man: the four quoted phrases (as translated in Alwishah 2013)."
+    - "Olivi: \"quasi tactual\" and \"I never apprehend my acts ... except by apprehending myself seeing, hearing, thinking\" (as translated in Brower-Toland 2013)."
+    - "Chatton: \"experiences something in a two-fold way\" (as translated in Brower-Toland 2012)."
+    - "Hierocles I.38–39: \"an animal, immediately after birth, has perception of itself\" (from the outline in Ramelli 2009)."
+    - "Mādhava, Cowell and Gough: \"intelligence is produced, just as the inebriating power is developed from the mixing of certain ingredients\" (page not found)."
+    - "Śāntarakṣita, verse 2000, Jha: \"When the cognition is produced, it is produced as differentiated from all 'unconscious' forms\" (from a web copy of the translation)."
+  works: "Not matched against a record: Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
+  notes:
+    - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything is quoted from the translations listed."
+    - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
+    - "King 2007 could not be opened. The account of his argument follows the usual report of it."
+    - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
+    - "The one-sentence descriptions of most of the modern studies rest on general knowledge of the work. The source log lists which were opened."
+    - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
