@@ -166,3 +166,21 @@ truth:
     - "The formal version of Fitch’s argument failed an audit and is being rewritten, so the first claim rests on the published proof."
     - "The proof mentioned in the section on deflationism was accepted by Lean, but the file is not yet in the public repository, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
+
+linguistic-turn:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, A51/B75, “Thoughts without content are empty,” and *Anthropology* 7:192, “speaking with oneself.”"
+    - "Wittgenstein, *Tractatus* 5.632 and 6.13, and the paraphrases of 6.54 and of *Philosophical Investigations* §§198, 202, 242, and 265."
+    - "Quine 1951, “no statement is immune to revision”; Stenius 1960, “transcendental lingualism”; the paraphrase of Kuhn 2000, p. 264."
+    - "Paraphrases of Frege, *Foundations* §62, of Dummett on when the linguistic turn began, and of the first two “purifications” in Hamann’s essay."
+    - "Page and section numbers only, with the wording checked: Humboldt §§8 and 9; Rorty 2007, p. 160."
+  secondhand:
+    - "Gadamer, *Truth and Method*, p. 474; Heidegger 1927, p. 161, and 1947, “Language is the house of being”; Davidson 1986, p. 446; Dummett 1993, p. 128; McDowell 1994, pp. 125–126; Putnam 1981, pp. xi and 52; Wittgenstein, *Philosophical Investigations* §§201, 241, 258, 371, and 373."
+    - "Hamann’s letter to Herder and the sentence on “reason’s misunderstanding with itself,” Humboldt on “a Thou that corresponds to the I,” and Bergmann’s description of the method are quoted from encyclopedia articles or a handbook chapter, as the entry says."
+  works: "Kant 1783 and 1798 (translations); Bennett 1966; Carnap 1950; Davidson 1974 and 1986; Dummett 1993; Foucault 1966; Frege 1884; Friedman 2001 (partly); Gadamer 1960; Habermas 1985 and 1999; Hacker 1972; Hamann 2007; Heidegger 1927, 1947, and 1971; Herder 1772 (translation); Humboldt 1836; Kinnaman (author of the article); Kripke 1980 and 1982; Kuhn 1962 and 2000; McDowell 1994; Nietzsche 1886 and 1889; Peirce 1868 (volume and pages); Putnam 1981; Quine 1936; Reichenbach 1920; Rorty 1967; Saussure 1916; Searle 1995; Sellars 1956; Steinbauer 1999 (title); Stenius 1960; Stroud 1968; Wittgenstein 1921 and 1953; the last pages of Bergmann 1960 and Lear 1982."
+  notes:
+    - "Fazi 2024 was confirmed to exist and was not read. Fazi 2025 and Denson 2025 were read only as abstracts."
+    - "What the entry says about Lafont’s 1999 book as a whole rests on general knowledge. The phrases quoted come from her later summary of a companion book."
+    - "Most one- or two-sentence accounts of what an author holds rest on general knowledge, among them those of Apel, Carnap, Friedman, Habermas, Kuhn, Reichenbach, Sellars, and Williams."
+    - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
