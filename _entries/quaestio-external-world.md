@@ -24,7 +24,7 @@ sides:
 determination:
   by: "Claude Fable 5.2, in a separate session that argued neither side"
   status: proposed
-  verdict: "Not proved here in any of three senses of 'external'; not provable by tests of experience alone; not shown to be unprovable, since each sense lacks one premise that experience cannot supply."
+  verdict: "Not proved here in any of three senses of \"external\"; not provable by tests of experience alone; not shown to be unprovable, since each sense lacks one premise that experience cannot supply."
 positions:
   - author: Descartes
     work: Meditations on First Philosophy
@@ -133,7 +133,7 @@ claims:
       - "A mind that existed alone with an unconscious part would satisfy independence. This is the wider solipsism that Schwitzgebel and Moore (2015) set aside."
       - "On this ruling, recovering a forgotten name would prove an external thing, given the premise about recurring agreement (the negative against A2; the affirmative accepted the consequence)."
       - "The fourth premise was first stated in the last round, and the negative had no turn in which to reply."
-      - "Kant's theorem asks for objects in space, which is more than independence, so the ruling settles what 'outside us' excludes and not what Kant thought he had proved."
+      - "Kant's theorem asks for objects in space, which is more than independence, so the ruling settles what \"outside us\" excludes and not what Kant thought he had proved."
   - id: quaestio-external-world-c4
     claim: "A1 as amended is valid: from the doubter's choices, the replies that appear, his checked multiplication, and the premise that an agreement which recurs however he varies his choice has something that sustains it, it follows that something exists which he is not aware of and which does not depend on his experience or thought."
     level: 1
@@ -594,26 +594,26 @@ How far the result can be trusted is limited by the way the exchange went. The a
 
 - Armstrong, D. M., 2004, *Truth and Truthmakers*, Cambridge: Cambridge University Press.
 - Berkeley, George, 1710, *A Treatise concerning the Principles of Human Knowledge*, Dublin: Jeremy Pepyat. Cited by section.
-- Chalmers, David J., 2018, "Structuralism as a Response to Skepticism", *Journal of Philosophy*, 115(12): 625–660.
+- Chalmers, David J., 2018, "Structuralism as a Response to Skepticism," *Journal of Philosophy*, 115(12): 625–660.
 - Descartes, René, 1984–85, *The Philosophical Writings of Descartes*, vols. 1–2, J. Cottingham, R. Stoothoff, and D. Murdoch (trans.), Cambridge: Cambridge University Press. Cited by volume and page of *Oeuvres de Descartes*, C. Adam and P. Tannery (eds.), Paris: Vrin (AT).
 - Deutsch, David, 1997, *The Fabric of Reality*, London: Allen Lane.
 - Euclid, *The Thirteen Books of Euclid's Elements*, T. L. Heath (trans.), 2nd edition, Cambridge: Cambridge University Press, 1926.
-- Fumerton, Richard, 2014, "The Challenge of Refuting Skepticism", in M. Steup, J. Turri, and E. Sosa (eds.), *Contemporary Debates in Epistemology*, 2nd edition, Malden, MA: Wiley-Blackwell, ch. 5.
-- Goldwasser, Shafi, Silvio Micali, and Charles Rackoff, 1989, "The Knowledge Complexity of Interactive Proof Systems", *SIAM Journal on Computing*, 18(1): 186–208.
+- Fumerton, Richard, 2014, "The Challenge of Refuting Skepticism," in M. Steup, J. Turri, and E. Sosa (eds.), *Contemporary Debates in Epistemology*, 2nd edition, Malden, MA: Wiley-Blackwell, ch. 5.
+- Goldwasser, Shafi, Silvio Micali, and Charles Rackoff, 1989, "The Knowledge Complexity of Interactive Proof Systems," *SIAM Journal on Computing*, 18(1): 186–208.
 - Hume, David, 1739–40, *A Treatise of Human Nature*, London: John Noon. Cited by book, part, section, and paragraph (T).
-- Juels, Ari and Burton S. Kaliski Jr., 2007, "PORs: Proofs of Retrievability for Large Files", in *Proceedings of the 14th ACM Conference on Computer and Communications Security*, New York: ACM, 584–597.
+- Juels, Ari and Burton S. Kaliski Jr., 2007, "PORs: Proofs of Retrievability for Large Files," in *Proceedings of the 14th ACM Conference on Computer and Communications Security*, New York: ACM, 584–597.
 - Kant, Immanuel, 1781/1787, *Critique of Pure Reason*, N. Kemp Smith (trans.), London: Macmillan, 1929. Cited by A/B pagination.
 - Kant, Immanuel, 1781/1787, *Critique of Pure Reason*, P. Guyer and A. W. Wood (trans. and eds.), Cambridge: Cambridge University Press, 1998.
-- Marshall, Colin, 2019, "Kant's (Non-Question-Begging) Refutation of Cartesian Scepticism", *Kantian Review*, 24(1): 77–101.
-- McDowell, John, 2008, "The Disjunctive Conception of Experience as Material for a Transcendental Argument", in A. Haddock and F. Macpherson (eds.), *Disjunctivism: Perception, Action, Knowledge*, Oxford: Oxford University Press, 376–389.
-- Moore, G. E., 1939, "Proof of an External World", *Proceedings of the British Academy*, 25: 273–300.
+- Marshall, Colin, 2019, "Kant's (Non-Question-Begging) Refutation of Cartesian Scepticism," *Kantian Review*, 24(1): 77–101.
+- McDowell, John, 2008, "The Disjunctive Conception of Experience as Material for a Transcendental Argument," in A. Haddock and F. Macpherson (eds.), *Disjunctivism: Perception, Action, Knowledge*, Oxford: Oxford University Press, 376–389.
+- Moore, G. E., 1939, "Proof of an External World," *Proceedings of the British Academy*, 25: 273–300.
 - Putnam, Hilary, 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
 - Reichenbach, Hans, 1956, *The Direction of Time*, M. Reichenbach (ed.), Berkeley and Los Angeles: University of California Press.
-- Schwitzgebel, Eric and Alan T. Moore, 2015, "Experimental Evidence for the Existence of an External World", *Journal of the American Philosophical Association*, 1(3): 564–582.
-- Shieber, Stuart M., 2007, "The Turing Test as Interactive Proof", *Noûs*, 41(4): 686–713.
-- Stroud, Barry, 1968, "Transcendental Arguments", *Journal of Philosophy*, 65(9): 241–256.
+- Schwitzgebel, Eric and Alan T. Moore, 2015, "Experimental Evidence for the Existence of an External World," *Journal of the American Philosophical Association*, 1(3): 564–582.
+- Shieber, Stuart M., 2007, "The Turing Test as Interactive Proof," *Noûs*, 41(4): 686–713.
+- Stroud, Barry, 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
 - van Fraassen, Bas C., 1980, *The Scientific Image*, Oxford: Clarendon Press.
-- Vogel, Jonathan, 1990, "Cartesian Skepticism and Inference to the Best Explanation", *Journal of Philosophy*, 87(11): 658–666.
-- Vogel, Jonathan, 2014, "The Refutation of Skepticism", in M. Steup, J. Turri, and E. Sosa (eds.), *Contemporary Debates in Epistemology*, 2nd edition, Malden, MA: Wiley-Blackwell, ch. 5.
+- Vogel, Jonathan, 1990, "Cartesian Skepticism and Inference to the Best Explanation," *Journal of Philosophy*, 87(11): 658–666.
+- Vogel, Jonathan, 2014, "The Refutation of Skepticism," in M. Steup, J. Turri, and E. Sosa (eds.), *Contemporary Debates in Epistemology*, 2nd edition, Malden, MA: Wiley-Blackwell, ch. 5.
 - Wittgenstein, Ludwig, 1969, *On Certainty*, G. E. M. Anscombe and G. H. von Wright (eds.), D. Paul and G. E. M. Anscombe (trans.), Oxford: Blackwell (OC).
-- Wright, Crispin, 2002, "(Anti-)Sceptics Simple and Subtle: G. E. Moore and John McDowell", *Philosophy and Phenomenological Research*, 65(2): 330–348.
+- Wright, Crispin, 2002, "(Anti-)Sceptics Simple and Subtle: G. E. Moore and John McDowell," *Philosophy and Phenomenological Research*, 65(2): 330–348.
