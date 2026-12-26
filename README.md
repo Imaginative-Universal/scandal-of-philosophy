@@ -79,6 +79,8 @@ problems:
     bears_on: [truth-c1]      # optional
 ```
 
+Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
+
 `ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
 
 ## Videos
