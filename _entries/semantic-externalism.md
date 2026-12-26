@@ -466,7 +466,7 @@ Putnam's answer is that the supposition "cannot possibly be true, because it is,
 
 > So, if we are brains in a vat, then "We are brains in a vat" is false. So it is (necessarily) false. (1981: 15)
 
-The argument has been reconstructed in several ways (Brueckner 1986, 1992; Tymoczko 1989; Wright 1992; Warfield 1998; McKinsey 2018 surveys them). The simplest version has two premises:
+The argument has been reconstructed in several ways (Brueckner 1986, 1992; Tymoczko 1989; Wright 1992; Warfield 1998; McKinsey 2018 and Ebbs 2025 survey them). The simplest version has two premises:
 
 1. If I am a lifelong brain in a vat, my word "tree" does not refer to trees.
 2. My word "tree" refers to trees.
@@ -754,9 +754,10 @@ Fourth, such a system is not a counterexample to T1. The text it learns from was
 ## Other Internet Resources
 
 - Chalmers, D. J., "[The Matrix as Metaphysics](https://consc.net/papers/matrix.html)," the author's online text of Chalmers 2005.
+- Ebbs, G., 2025, "[Content Externalism and Skepticism](https://plato.stanford.edu/entries/skepticism-content-externalism/)," *Stanford Encyclopedia of Philosophy*.
 - Hickey, L. P., "[The Brain in a Vat Argument](https://iep.utm.edu/brain-in-a-vat-argument/)," *Internet Encyclopedia of Philosophy*.
 - Malpas, J., "[Donald Davidson](https://plato.stanford.edu/entries/davidson/)," *Stanford Encyclopedia of Philosophy*.
-- McKinsey, M., 2018, "[Skepticism and Content Externalism](https://plato.stanford.edu/entries/skepticism-content-externalism/)," *Stanford Encyclopedia of Philosophy*.
+- McKinsey, M., 2018, "[Skepticism and Content Externalism](https://plato.stanford.edu/archives/fall2018/entries/skepticism-content-externalism/)," *Stanford Encyclopedia of Philosophy*, Fall 2018 edition. Ebbs 2025 has replaced this entry at its original address.
 
 [^1]: Putnam later gave up the account of truth as idealized rational acceptability that the 1981 book defends, while keeping semantic externalism (Putnam 1994). The vat argument depends on the causal constraint on reference and not on that account of truth.
 
