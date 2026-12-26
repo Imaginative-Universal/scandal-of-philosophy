@@ -11,6 +11,7 @@ related:
   - language-and-truth
   - transcendental-arguments
   - linguistic-turn
+  - phenomenology
 positions:
   - author: Kant
     work: Critique of Pure Reason
@@ -40,6 +41,17 @@ positions:
     year: 1909
     stance: "The earth existed before any sentient being, so matter comes first."
     section: precedents
+  - author: Husserl
+    work: Cartesian Meditations
+    year: 1931
+    stance: "A world of things in themselves cannot be kept open even as a limiting concept."
+    reply: Rejects Kant
+    section: keep
+  - author: Merleau-Ponty
+    work: Phenomenology of Perception
+    year: 1945
+    stance: "Laplace's nebula is not behind us but in front of us in the cultural world."
+    section: codicil
   - author: Strawson
     work: The Bounds of Sense
     year: 1966
@@ -96,6 +108,7 @@ claims:
     objections:
       - "Kant writes that if the thinking subject were taken away the whole corporeal world would fall away (A383; compare A42/B59). The entry reads such sentences as statements about abstraction. A phenomenalist reader takes them literally and rejects the third mark."
       - "The three marks are drawn from Kant's own doctrine, so the test may restate that doctrine and may not be an independent standard for what counts as transcendental."
+      - "Deleuze holds that conditions of all possible experience are too wide to explain any actual experience, and asks for conditions of real experience that are 'no broader than the conditioned' (*Bergsonism*, pp. 23, 27). This rejects the second mark as a requirement on philosophy. It does not dispute that the marks state Kant's sense of the word (continental-tests-3#real-conditions)."
   - id: transcendental-idealism-c2
     claim: "If the Refutation of Idealism is sound, the persisting thing it requires is neither one of the subject's representations nor a construction out of them, so the phenomenalist reading of Kant's appearances is excluded."
     level: 1
@@ -141,7 +154,9 @@ claims:
       - "In each scenario the hidden ground produces outer experience that is connected throughout by laws."
     section: skeptic
     depends_on: [external-world-c8]
+    withdrawn: true
     objections:
+      - "Withdrawn on December 26, 2026, and replaced by transcendental-idealism-c15. 'In Kant's terms' was too strong. A vat or a computer is a thing in a space and time that some experience could present, and Kant's things in themselves are not, so the scenarios resemble his transcendental ground in one respect only (continental-tests-3#remainder)."
       - "A scenario in which the deception is recent, or in which experience has no lawful ground, is not covered."
       - "The premise that 'body' refers to the empirical object and not to its ground is Kant's. A philosopher who holds that our words for bodies aim at things as they are in themselves denies it, and the reply then depends on a theory of reference such as Putnam's or Chalmers's."
   - id: transcendental-idealism-c6
@@ -192,7 +207,7 @@ claims:
     depends_on: [external-world-c4]
     objections:
       - "The first horn rests on the Refutation of Idealism, and so on its disputed step from the need for a representation of something persisting to the need for a persisting thing."
-      - "The argument shows that a communal language is not prior to the framework of persisting things. It does not exclude a view on which the language and the framework are equally basic and neither grounds the other."
+      - "The argument shows that a communal language is not prior to the framework of persisting things. It does not exclude a view on which the language and the framework are equally basic and neither grounds the other. Gadamer holds a view of that kind (*Truth and Method*, p. 440). It escapes the argument and gives up the thesis that language is the ground of the world (continental-tests-2#mutual)."
   - id: transcendental-idealism-c10
     claim: "The thesis that truth is an illusion does not follow from any idealism about the conditions of knowledge; it needs the further premise that truth is agreement with things as they are in themselves."
     level: 2
@@ -241,9 +256,10 @@ claims:
       - "Each accepts the scientific dating of events before that time. Schopenhauer states both commitments and calls the result an antinomy (*The World as Will and Representation*, vol. 1, §7)."
       - "Nothing can be the condition of the time in which it came to be."
     section: sorting
+    other_reading: "Three readings remove the contradiction. On Schopenhauer's own, time belongs to representation only, so the condition is a subject that is not in time and not the first eye. On Merleau-Ponty's weaker reading, what depends on bodily existence is the understanding of a statement about the remote past and not what there was (*Phenomenology of Perception*, p. 432). On the phenomenalist's, statements about the remote past are counterfactuals about experience. The entry accepts the first two as coherent and holds that, so read, the positions no longer make objects depend on anything with a date, so that the claim does not reach them and the sentences which say that the world 'was not before' the first eye, or that the nebula is 'in front of us in the cultural world,' have to be given up. It rejects the third with Meillassoux, because a counterfactual about a witness presupposes the givenness whose origin is in question. (continental-tests-3#nebula)"
     objections:
-      - "Schopenhauer accepts the contradiction and resolves it by the ideality of time. The entry does not examine his resolution."
-      - "A phenomenalist can analyze statements about the remote past as counterfactuals about experience. The entry endorses Meillassoux's rejection of that analysis and adds no argument of its own."
+      - "The entry does not examine in detail whether Schopenhauer's appeal to the ideality of time is consistent with the rest of his account of the first eye."
+      - "Against the phenomenalist's counterfactual analysis the entry endorses Meillassoux's argument and adds none of its own."
   - id: transcendental-idealism-c14
     claim: "Kant's claim to know that things in themselves are not in space and time should be replaced by agnosticism, and the distinction of levels, empirical realism, the formality of the knower's contribution, and the diagnosis of skepticism do not depend on that claim."
     level: 1
@@ -259,6 +275,22 @@ claims:
       - "Kant's resolution of the antinomies and his defense of freedom use the strong claim. The entry does not show that they can be had without it."
       - "Allison holds that the non-spatiality of things in themselves follows from what it is to consider a thing apart from the conditions of sensibility. The entry answers that this makes the denial trivial and leaves the realist's position open, and defenders of Allison dispute the answer."
       - "The second premise rests on the general verdict of commentators. The entry does not examine the proofs of the Antinomy."
+  - id: transcendental-idealism-c15
+    claim: "The evil demon, the brain in a vat, and the simulation describe a ground of outer experience that is not what our words for bodies refer to, so they do not compete with the judgment that there are bodies in space; they resemble Kant's transcendental ground in that respect only, because a vat or a computer, unlike a thing in itself, is a thing in a space and time that some experience could present."
+    level: 5
+    status: claimed
+    premises:
+      - "Kant: something outside us in the transcendental sense may be the cause of our outer intuitions, but it is not the object we mean by the representations of matter and of bodily things (A372)."
+      - "Kant: whatever is connected with a perception according to empirical laws is actual (A218/B266; A493/B521)."
+      - "In each scenario the hidden ground produces outer experience that is connected throughout by laws, and no route through the subject's space leads to the ground."
+      - "Kant: a thing in itself is not an object of our sensible intuition, and the notion has a positive sense only for a non-sensible intuition that is not ours (B307)."
+      - "A vat or a computer could be presented in the experience of its builders, or of the subject after release."
+    section: skeptic
+    depends_on: [external-world-c8]
+    objections:
+      - "A scenario in which the deception is recent, or in which experience has no lawful ground, is not covered."
+      - "The premise that 'body' refers to the empirical object and not to its ground is Kant's. A philosopher who holds that our words for bodies aim at things as they are in themselves denies it, and the reply then depends on a theory of reference such as Putnam's or Chalmers's."
+      - "For Kant space is one, so a spatial vat that lies in no region of the subject's space has no clear place in his scheme. The entry says that on his doctrine it would count as a part of nature that the subject's experience does not reach, and it has not defended that reading of Kant (continental-tests-3#remainder)."
 problems:
   - id: transcendental-idealism-p1
     question: "Do any of the notes Kant wrote on the Refutation of Idealism after 1787 (R 5653–5654, R 6311–6317) say that the persisting thing is a thing in itself, or that it is independent of the forms of sensibility?"
@@ -515,11 +547,13 @@ The answer to the question, then, is that the Refutation proves the existence of
 
 Barry Stroud objected that an argument from the conditions of experience can show only how we must think or how things must seem, and that it reaches a conclusion about the world only with the help of a verification principle or of idealism (Stroud 1968). Kant uses the second help openly. His principle is that "the conditions of the possibility of experience in general are at the same time conditions of the possibility of the objects of experience" (A158/B197). Objects of experience are appearances, so what experience requires, they must satisfy. The Refutation's conclusion is therefore exactly as strong as empirical realism. The general question whether arguments of this type can do without that help belongs to the entry on [transcendental arguments](transcendental-arguments).
 
-The Refutation removes one kind of doubt and leaves another. A doubt of the first kind says that outer experience as a whole might be the work of my own imagination. The Refutation is aimed at this doubt and, if it is sound, removes it. A doubt of the second kind says that outer experience might have a ground wholly unlike what I suppose: a deceiving spirit, a vat and its machinery, or a simulation. Kant's two senses of "outside us" tell us what to say about these. Each describes something that would be outside us in the transcendental sense and would be the unknown cause of outer intuition, and of such a cause Kant says that "this is not the object we mean by the representations of matter and of bodily things" (A372). The hypothesis that such a ground exists does not compete with the judgment that there are hands and tables, because that judgment was never about the ground.
+The Refutation removes one kind of doubt and leaves another. A doubt of the first kind says that outer experience as a whole might be the work of my own imagination. The Refutation is aimed at this doubt and, if it is sound, removes it. A doubt of the second kind says that outer experience might have a ground wholly unlike what I suppose: a deceiving spirit, a vat and its machinery, or a simulation. Kant's two senses of "outside us" tell us what to say about these. Each describes a hidden cause of outer intuition that is not among the things to be met with in the subject's space, and of a cause that is outside us in more than the empirical sense Kant says that "this is not the object we mean by the representations of matter and of bodily things" (A372). The hypothesis that such a ground exists does not compete with the judgment that there are hands and tables, because that judgment was never about the ground.
 
-*The entry therefore holds that the deception scenarios of the second kind are, in Kant's terms, hypotheses about things in themselves.* They are not hypotheses on which there is no external world. Hilary Putnam and David Chalmers reached the same verdict from the theory of reference: a lifelong brain in a vat speaks truly of the things it calls hands, and the simulation hypothesis is a metaphysical hypothesis about what those things are made of, not a skeptical one (Putnam 1981: ch. 1; Chalmers 2005). Chalmers notes the Kantian parallel in passing (2005: n. 11). Eric Schwitzgebel runs the comparison the other way and uses a simulation to show how a doctrine like Kant's could be true: space would be the form in which the simulated beings are given their world and no feature of what underlies it (Schwitzgebel 2019).
+*The entry therefore holds that the deception scenarios of the second kind stand to the judgment that there are bodies as Kant's transcendental ground does. They are hypotheses about what underlies the empirical world, and they are not hypotheses on which there is no external world.* Hilary Putnam and David Chalmers reached the same verdict from the theory of reference: a lifelong brain in a vat speaks truly of the things it calls hands, and the simulation hypothesis is a metaphysical hypothesis about what those things are made of, not a skeptical one (Putnam 1981: ch. 1; Chalmers 2005). Chalmers notes the Kantian parallel in passing (2005: n. 11). Eric Schwitzgebel runs the comparison the other way and uses a simulation to show how a doctrine like Kant's could be true: space would be the form in which the simulated beings are given their world and no feature of what underlies it (Schwitzgebel 2019).
 
-The entry on the external world reaches a similar result by a different route ([section 6 of that entry](external-world#structure)). It differs from Kant on one point. It treats the nature of the underlying reality as open to inquiry, where Kant held that it cannot be known and that it is not spatial. [Section 7](#assessment) agrees with that entry against Kant.
+The parallel with Kant holds in one respect and fails in another, as a test of this entry from the phenomenological tradition pointed out ([report](continental-tests-3#remainder)). The ground that these scenarios describe shares with Kant's thing in itself the feature just cited: it is not what the subject's words for bodies refer to, and no route through the subject's space leads to it. It lacks a second feature, because a vat or a computer is a thing in some space and time, and some experience could present it, whether the experience of those who built it or that of the subject after release. Kant's things in themselves could be presented in no sensible experience, and he allowed the notion a positive sense only for a non-sensible intuition "which is not ours, and whose possibility we cannot even comprehend" (B307). On Kant's own doctrine, then, the vat hypothesis is not a hypothesis about things in themselves, because it gives the ground a place in space. A vat would have to count for him as a part of nature that the subject's experience does not reach. The hypothesis becomes one about the ground of appearances only when the Restriction is given up and the question whether that ground is spatial is treated as open. The demon, a spirit with no place in space, is nearer to Kant's case than the other two.
+
+The entry on the external world reaches a similar result by a different route ([section 6 of that entry](external-world#structure)), and it differs from Kant on the point just made. It treats the nature of the underlying reality as open to inquiry, where Kant held that it cannot be known and that it is not spatial. [Section 7](#assessment) agrees with that entry against Kant.
 
 ## Language in place of the categories {#language}
 
@@ -555,7 +589,7 @@ G. E. M. Anscombe's test for linguistic idealism was to ask, of a given thing or
 
 *The wrong stem.* In Kant's doctrine the ideality of objects comes from sensibility. It is because space and time are forms of our intuition that objects in them are appearances. The categories have a different function, which is to make a representation objective. An object, Kant says, is that which prevents our cognitions from being determined "at random or arbitrarily" (A104), and the categories are the rules by which a manifold of perceptions is referred to an object, so that I can judge that the body is heavy and not merely that I feel a weight when I lift it (B142). It is true that Kant also says the understanding gives nature its lawfulness: "the order and regularity in the appearances that we call nature we ourselves bring into them" (A125). But this concerns the form of a nature in general, and the function of that form is to make the difference between how things seem and how they are.
 
-A doctrine that puts language strictly in the place of the categories should therefore make language the source of objectivity: the system of public rules that makes judgments answerable to something other than the speaker's impressions. That is the role language has in Apel's community of communication, and in Wittgenstein's argument that a sign needs a public standard of correct use. The constitution thesis and the ultimacy thesis do something else. They make language a source of limitation, a screen between the speaker and what there is, and that is the role sensibility has in Kant. The slogan describes one substitution, and the strong theses carry out another.
+A doctrine that puts language strictly in the place of the categories should therefore make language the source of objectivity: the system of public rules that makes judgments answerable to something other than the speaker's impressions. That is the role language has in Apel's community of communication, and in Wittgenstein's argument that a sign needs a public standard of correct use. Gadamer, who did as much as anyone to put language in that place, draws the same consequence: "the verbal world in which we live is not a barrier that prevents knowledge of being-in-itself but fundamentally embraces everything in which our insight can be enlarged and deepened" (Gadamer 1960 [2004: 444]). The constitution thesis and the ultimacy thesis do something else. They make language a source of limitation, a screen between the speaker and what there is, and that is the role sensibility has in Kant. The slogan describes one substitution, and the strong theses carry out another.
 
 *Formality.* Kant's idealism is formal. The subject contributes form, and the matter of experience is given through a separate, receptive faculty. The condition thesis can respect this, since it concerns the forms of judgment. The stronger theses cannot, because a natural language is not a form only. It comes with a vocabulary and a stock of inherited belief, and if nothing is given except through it, then matter as well as form is assigned to language. An idealism that assigns both to the side of the subject is no longer formal in Kant's sense, and so it lacks what he took to distinguish his own position from Berkeley's.
 
@@ -659,6 +693,8 @@ The difference between the two ways of speaking matters, he goes on, only when a
 
 This answers the first half of the objection. An ancestral statement is true, on Kant's account, in exactly the way any empirical statement is true, and the events it describes are as real as the fossil that is the evidence for them. Meillassoux's reconstruction of the idealist's answer, as a counterfactual about what a witness would have seen, is not Kant's answer, since Kant's criterion never mentions a witness.
 
+It would be wrong to conclude that nobody holds what Meillassoux attacks, because Merleau-Ponty asserts the qualification in so many words. Asked what it means to say that the world existed before any human consciousness, he answers that every word of such a statement presupposes our pre-scientific experience of the world, and he concludes: "Laplace's nebula is not behind us, at our remote beginnings, but in front of us in the cultural world" (Merleau-Ponty 1945 [1962: 432]). The marks of [section 2](#criterion) show what has happened in the passage. Its premise is invariant: every statement, about the nebula or about the table in front of me, presupposes experience in the same way, and a qualification that is the same for every statement adds nothing to any of them. Its conclusion singles out the nebula and moves it from the past into the present of a culture, which is a claim about when and where something is. That is the first of the two crossings described in [section 2](#crossing). Merleau-Ponty also says, in the same place, that his thesis is "not indeed that the world is constituted by consciousness, but on the contrary that consciousness always finds itself already at work in the world." On that weaker reading the thesis concerns what is needed to understand the word "nebula," and it is compatible with the literal truth of the astronomer's statement. The sentence about Laplace's nebula then has to be given up or taken as a figure of speech ([test report](continental-tests-3#nebula)).
+
 Critics of Meillassoux have made versions of this point. Peter Hallward objects that correlationism as Meillassoux defines it "is in reality an epistemological theory," for which there is little difference in principle between thinking an event of yesterday and thinking one of six billion years ago (Hallward 2008; Nathan Brown replies in Brown 2011). James O'Shea argues that Kant's empirical realism rests on possible experience, which is an objective notion and does not require actual or imagined perceivers (O'Shea 2018). Toby Lovat gives a book-length Kantian reply on the basis of Allison's reading (Lovat 2018). Dan Zahavi and Harald Wiltsche answer on behalf of phenomenology (Zahavi 2016; Wiltsche 2017). Ray Brassier, who accepts the attack on correlationism, objects that resting it on ancestral time concedes too much, since it suggests that only what precedes us escapes the correlation (Brassier 2007: ch. 3).
 
 What the first half of the objection does defeat is the phenomenalist version of the doctrine. If bodies are constructions out of the states of perceivers, then before there were perceivers there was nothing to construct them from, and the statement that the earth formed must be exchanged for a statement about what experiences would have occurred. That exchange is the one Meillassoux describes, and his complaint about it is just. This is a further reason for the choice made in [section 3](#difficulties).
@@ -703,6 +739,8 @@ The second concerns the Antinomy. Kant's treatment of the past as a regress from
 
 *Humility.* What we know of things, we know through their relations to us and to each other. Whether they have a further nature, and what it is, cannot be settled from experience. This is the defensible content of the doctrine that we do not know things in themselves (Langton 1998; Allais 2015).
 
+Two things can be meant by a further nature, and they should be kept apart ([section 4](#skeptic)). One is whatever realizes the order we know, such as the machinery of a simulation, and ignorance of that kind could in principle be removed. The other is a nature that no experience could present, and Husserl held that the supposition of such a nature is empty. Phenomenology, he wrote, is not "a Kantian idealism, which believes it can keep open, at least as a limiting concept, the possibility of a world of things in themselves" (Husserl 1931 [1960: 86]), and his reason was that being which lies "outside the universe of possible consciousness, possible knowledge, possible evidence" is "nonsensical" (1960: 84). The objection rests on the premise that what there is cannot outrun what could be evident to some consciousness. A realist is not bound to grant that premise, which is one of the bridges examined in the entry on [transcendental arguments](transcendental-arguments#bridges), and so the objection does not refute humility. It is recorded here because it is the main reason given in the phenomenological tradition for rejecting what this entry keeps.
+
 ### What to give up {#give-up}
 
 The Restriction, in the strong form in which Kant held it, should be given up. Kant claims to know that things in themselves are not in space and time. There are four reasons to withdraw the claim.
@@ -729,7 +767,7 @@ The results section of this entry lists problems that a proof, an experiment, or
 
 *Affection.* If the category of cause may not be used beyond experience, the relation between a thing and its appearance needs some other statement. Jacobi's dilemma has had many answers, and none is generally accepted. The readings preferred in [section 3](#difficulties) make the relation that of a thing to its own relational or manifest properties, which avoids a causal relation between two things, but they still speak of things affecting us.
 
-*The forms and the organism.* Kant held that the relation between the subject of the forms and the animal that has experiences cannot be explained. Lorenz explained it and gave up the idealism. Meillassoux's instantiation reply leaves the question whether there is a third course, and this entry has not answered it.
+*The forms and the organism.* Kant held that the relation between the subject of the forms and the animal that has experiences cannot be explained. Lorenz explained it and gave up the idealism. Meillassoux's instantiation reply leaves the question whether there is a third course, and this entry has not answered it. A test of the entry examined the three best-known attempts in the continental tradition ([report](continental-tests-3#third-course)). Sartre, and after him Deleuze and Guattari, drop the subject and make the transcendental field impersonal (Sartre 1936 [1957]; Deleuze and Guattari 1991 [1994]). Heidegger puts Dasein in the subject's place, and the entry on [phenomenology](phenomenology) finds that his thesis passes the test of [section 2](#criterion) only if what depends on Dasein is the intelligibility of entities and not the entities. Merleau-Ponty makes the subject the living body ([section 6](#codicil)). The report finds that each attempt either gives up the dependence of objects on the condition or accepts a condition with a date. If that is right, a third course needs a condition that is neither unknown nor dated and on which objects still depend, and none of these supplies one.
 
 *Revisable forms.* If the framework that a physical theory presupposes can be revised as physics develops, something must distinguish a transcendental condition from a very general empirical truth. The marks of [section 2](#criterion) say when a claim of dependence is transcendental. They do not say which conditions, if any, are fixed for every possible experience.
 
@@ -773,6 +811,7 @@ The entry on the external world treats large language models at length ([section
 - Clark, M., 1990, *Nietzsche on Truth and Philosophy*, Cambridge: Cambridge University Press.
 - D'Agostino, P., 2023, "Kant's Transcendental Theory of Universal Grammar. The Cognitive Foundation of the Structure of Language," *Kant Yearbook*, 15(1): 1–24.
 - Davidson, D., 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20.
+- Deleuze, G., and F. Guattari, 1991, *Qu'est-ce que la philosophie?*, Paris: Minuit. Translated as *What Is Philosophy?* by H. Tomlinson and G. Burchell, New York: Columbia University Press, 1994.
 - Derrida, J., 1967, *De la grammatologie*, Paris: Minuit. Translated as *Of Grammatology* by G. C. Spivak, Baltimore: Johns Hopkins University Press, 1976.
 - Derrida, J., 1988, *Limited Inc*, Evanston: Northwestern University Press.
 - Dicker, G., 2008, "Kant's Refutation of Idealism," *Noûs*, 42(1): 80–108.
@@ -780,11 +819,13 @@ The entry on the external world treats large language models at length ([section
 - Fitch, F. B., 1963, "A Logical Analysis of Some Value Concepts," *The Journal of Symbolic Logic*, 28(2): 135–142.
 - Foucault, M., 1966, *Les Mots et les choses*, Paris: Gallimard. Translated as *The Order of Things: An Archaeology of the Human Sciences*, New York: Pantheon, 1970.
 - Friedman, M., 2001, *Dynamics of Reason*, Stanford: CSLI Publications.
+- Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London: Continuum, 2004.
 - Griffith-Dickson, G., 2022, "Johann Georg Hamann," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/hamann/>.
 - Guyer, P., 1987, *Kant and the Claims of Knowledge*, Cambridge: Cambridge University Press.
 - Hallward, P., 2008, "Anything is Possible," *Radical Philosophy*, 152: 51–57.
 - Hamann, J. G., 1784, "Metakritik über den Purismum der Vernunft," first published 1800. Translated as "Metacritique on the Purism of Reason" in *Writings on Philosophy and Language*, ed. and trans. K. Haynes, Cambridge: Cambridge University Press, 2007.
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
+- Husserl, E., 1931, *Cartesian Meditations: An Introduction to Phenomenology*, trans. D. Cairns, The Hague: Nijhoff, 1960.
 - Husserl, E., 1936, *The Crisis of European Sciences and Transcendental Phenomenology*, trans. D. Carr, Evanston: Northwestern University Press, 1970.
 - Jacobi, F. H., 1787, *David Hume über den Glauben, oder Idealismus und Realismus. Ein Gespräch*, Breslau: Loewe. Translated in *The Main Philosophical Writings and the Novel Allwill*, ed. and trans. G. di Giovanni, Montreal and Kingston: McGill-Queen's University Press, 1994.
 - Jauernig, A., 2021, *The World According to Kant: Appearances and Things in Themselves in Critical Idealism*, Oxford: Oxford University Press.
@@ -795,11 +836,13 @@ The entry on the external world treats large language models at length ([section
 - Lovat, T., 2018, *Back to the Great Outdoors? A Kantian Reply to Meillassoux's Argument*, PhD thesis, University of Brighton.
 - Malabou, C., 2014, *Avant demain. Épigenèse et rationalité*, Paris: Presses Universitaires de France. Translated as *Before Tomorrow: Epigenesis and Rationality* by C. Shread, Cambridge: Polity, 2016.
 - Meillassoux, Q., 2006, *Après la finitude. Essai sur la nécessité de la contingence*, Paris: Seuil. Translated as *After Finitude: An Essay on the Necessity of Contingency* by R. Brassier, London: Continuum, 2008.
+- Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962.
 - Moore, A. W., 1997, *Points of View*, Oxford: Clarendon Press.
 - Nietzsche, F., 1873, "On Truth and Lies in a Nonmoral Sense," in *Philosophy and Truth: Selections from Nietzsche's Notebooks of the Early 1870's*, ed. and trans. D. Breazeale, Atlantic Highlands, NJ: Humanities Press, 1979, 79–97.
 - O'Shea, J. R., 2018, "After Kant, Sellars, and Meillassoux: Back to Empirical Realism?," in F. Gironi (ed.), *The Legacy of Kant in Sellars and Meillassoux: Analytic and Continental Kantianism*, New York: Routledge, 21–40.
 - Prauss, G., 1974, *Kant und das Problem der Dinge an sich*, Bonn: Bouvier.
 - Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
+- Sartre, J.-P., 1936, "La Transcendance de l'ego." Translated as *The Transcendence of the Ego* by F. Williams and R. Kirkpatrick, New York: Noonday, 1957.
 - Schopenhauer, A., 1818, *Die Welt als Wille und Vorstellung*, Leipzig: Brockhaus. Translated as *The World as Will and Idea* by R. B. Haldane and J. Kemp, vol. 1, London: Trübner, 1883.
 - Schwitzgebel, E., 2019, "Kant Meets Cyberpunk," *Disputatio*, 11(55): 411–435.
 - Stang, N. F., 2016, "Kant's Transcendental Idealism," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/kant-transcendental-idealism/>.
