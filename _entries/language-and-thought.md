@@ -78,6 +78,11 @@ positions:
     year: 1991
     stance: "Human consciousness is a virtual machine installed by culture."
     section: consciousness-theories
+  - author: Brandom
+    work: Making It Explicit
+    year: 1994
+    stance: "Sapience is taking part in giving and asking for reasons."
+    section: case
   - author: Carruthers
     work: "Language, Thought and Consciousness"
     year: 1996
@@ -244,7 +249,7 @@ claims:
       - "If a contrast is found in creatures without language, linguistic practice does not produce it."
     section: error
     objections:
-      - "A follower of Davidson can deny that these states have truth conditions, on the ground that nothing fixes their content finely enough. The reply that the argument needs only correctness conditions of some grain is stated in the entry and is not defended at length."
+      - "A follower of Davidson can deny that these states have truth conditions, on the ground that nothing fixes their content finely enough. The entry replies that a coarse content can still be correct or incorrect. It does not show what kind of dependence on language fine-grained content has (language-and-thought-p9)."
       - "The marks that separate a representing state from the setting of a thermostat are given as a list. The entry offers no criterion that says why those marks are sufficient."
       - "It may be replied that the thesis that truth is an illusion concerns the concept of truth and not the fact of error. In that case this claim leaves the thesis standing, and language-and-thought-c9 bears on it instead."
   - id: language-and-thought-c9
@@ -335,6 +340,12 @@ problems:
     test: "For each author, a passage that states the dependence claimed in terms that fix which of the six kinds it is."
     bears_on: [language-and-thought-c1]
     status: open
+  - id: language-and-thought-p9
+    question: "Do adults with severe aphasia still distinguish thoughts that differ only in the description under which their object is thought of?"
+    kind: experiment
+    test: "A nonverbal false-belief task in which an object has two identities and an agent knows it under only one of them, given to patients who fail tests of sentence comprehension. Success shows that content as fine as a description survives the loss of language. Failure, together with success on standard false-belief tasks, shows that such content is carried by language."
+    bears_on: [language-and-thought-c2, language-and-thought-c8]
+    status: open
 ---
 
 Does a creature need a language in order to think? Does it need one in order to be conscious? A long line of philosophers has answered yes to the first question, and some have answered yes to both. Saussure wrote that thought without language is "a vague, uncharted nebula." Sellars held that all awareness of kinds and facts "is a linguistic affair." Davidson argued that a creature that cannot interpret speech has no beliefs. The thesis examined in the entry on [language and truth](language-and-truth), that language is the ground of consciousness as well as of reality, needs the answer to be yes in the strongest sense: thinking and experiencing would have to consist in the use of a communal system of signs.
@@ -343,7 +354,7 @@ For most of their history these were questions for argument alone, and they are 
 
 This entry reports that evidence and argues for a verdict on it. The verdict has four parts. First, language is not the medium of thought. Adults whose language has been destroyed still reason about causes, numbers, logic, and other minds, and the language system of healthy adults shows little activity while they do the same. Second, on the best evidence available, consciousness does not depend on language either. Third, a public language is nonetheless needed to *acquire* a short list of capacities, among them exact number and the explicit understanding that a belief can be false, and these capacities then survive the loss of language. The entry calls this the ladder pattern, after a ladder that is needed for a climb and can be taken away once the climb is made. Fourth, language is the channel through which most of what any person thinks about arrives, which is a different and more ordinary kind of dependence.
 
-The classification of [section 1.2](#kinds), the tests of [section 1.3](#tests), and the whole of [section 7](#assessment) are this entry's own proposals. They are marked where they occur, and they are offered for criticism. The reliability of introspection, including what inner speech tells a person about their own mind, is treated in the entry on [self-knowledge](self-knowledge). What the words of a language model mean, if anything, is treated in the entry on the [grounding problem](grounding-problem).
+The classification of [section 1.3](#kinds), the tests of [section 1.4](#tests), and the whole of [section 7](#assessment) are this entry's own proposals. They are marked where they occur, and they are offered for criticism. The reliability of introspection, including what inner speech tells a person about their own mind, is treated in the entry on [self-knowledge](self-knowledge). What the words of a language model mean, if anything, is treated in the entry on the [grounding problem](grounding-problem).
 
 ## The claim that thought needs language {#claim}
 
@@ -368,6 +379,26 @@ The fourth tradition is psychological. Vygotsky (1934) proposed that thought and
 Opposed to all of these is the older view that words are the outward signs of thoughts that exist without them (Locke 1690: III.ii). Its modern form is the hypothesis of a language of thought, an inner code that is not any spoken language. Fodor (1975) argued that learning a first language is itself a feat of thinking, which therefore cannot depend on the language being learned. Pinker (1994) popularized the view. Its current empirical statement is the claim of Fedorenko, Piantadosi, and Gibson (2024) that language is "primarily a tool for communication rather than thought."
 
 Chomsky's position does not fit this division. He has long held that language is primarily an instrument of thought and only secondarily a means of communication (Berwick and Chomsky 2016), and the reply to Fedorenko and her colleagues from that quarter restates the position (Watumull 2024). But language in Chomsky's sense is a computational system inside the individual and not a communal institution. The two parties therefore do not divide as the parties to the dispute over linguistic idealism do, a point taken up in [section 7.3](#dilemma).
+
+### The case for dependence {#case}
+
+The claim rests on several arguments, and the later sections answer each of them at the place indicated.
+
+*The argument from content.* To ascribe a thought is to ascribe it under a description, and two descriptions of the same thing give two thoughts. A man who believes that the cat went up the oak tree need not believe that it went up the oldest tree in the garden, although they are the same tree. In a speaker, what he would say and assent to settles which of these he believes. In a dog nothing does, because its barking at the foot of the tree fits either description, and many others, equally well. Davidson (1975; 1982) concluded that where there is no speech there is nothing fine enough to be the content of a belief, and he added that a single belief has content only among many others, about cats and trees and what climbing is, which a dog cannot be shown to have. The reply is in [section 7.4](#error).
+
+*The argument from error.* A belief is a state that can be false, so a believer must be able to be wrong. Davidson (1982) held that a creature can be wrong, as distinct from merely failing to get what it wants, only if it has the idea of a truth that is independent of what it takes to be so. He held further that a creature can come by that idea only through sharing a world with another creature whose responses it can compare with its own, and that this requires communication. Wittgenstein's remarks on following a rule were taken to show something similar: where there is no public standard, whatever seems right is right, and so nothing is (see the entry on [self-knowledge](self-knowledge#private-language)). The reply is also in [section 7.4](#error).
+
+*The argument from reasons.* An experience can justify a belief only if it presents the world as being some way, which is to say only if it already has the form of a judgment that things are thus and so. That form is conceptual, and on this view concepts come with a first language. A creature without language then has sensitivity to its surroundings, and does not have experience that could be a reason for anything. This is the argument of Sellars (1956) and McDowell (1994), and Brandom (1994) draws from it a sharp line between sentience, which animals share, and sapience, which only participants in the practice of giving and asking for reasons have. The reply is in [section 7.3](#dilemma).
+
+*The argument from the vehicle.* Some thoughts seem to need a medium that pictures and maps cannot supply. An image can show a cat on a mat. It is hard to see how an image could show that there is no cat, that every cat is mortal, that the cat might have been elsewhere, or that someone believes there is a cat. Sentences do all of this easily. If thoughts involving negation, generality, and possibility occur at all, the argument runs, they occur in sentences, and the same is said of thoughts about thoughts (Bermúdez 2003). The reply is in sections [2](#loss) and [7.2](#ladder).
+
+*The argument from introspection.* Many people find, when they attend to their own thinking, a voice that speaks in sentences. The reply is in [section 4.1](#inner-speech).
+
+*The argument from human difference.* Human beings differ from every other animal in the range of what they can think about, and they differ also in having language. Children deprived of language are deprived of much else. The simplest explanation of these facts together is that language makes the difference (Macphail 1998; Penn et al. 2008). The reply is in sections [7.2](#ladder) and [7.5](#communal).
+
+*The structuralist argument.* The concepts of one language do not match those of another. Where French has *mouton*, English has *sheep* for the animal and *mutton* for the meat (Saussure 1916 [1959: 115–116]). If concepts existed before words, the argument goes, languages would be alternative sets of labels for one stock of ideas and would translate exactly. They do not, so the concepts are made by each language's system of contrasts. The reply is in [section 4.3](#direction).
+
+Several of these arguments are a priori, and an experiment does not refute an a priori argument directly. What evidence can do is show that a premise is false of actual creatures, or that the argument establishes one of the weaker kinds of dependence distinguished in the next section.
 
 ### Six kinds of dependence {#kinds}
 
@@ -429,7 +460,7 @@ Fedorenko and Varley (2016) review the earlier part of this record. The composer
 
 There is contrary evidence. Baldo and colleagues found that left-hemisphere stroke patients with aphasia did worse than patients without it on the Wisconsin Card Sorting Test, in which the sorting rule must be discovered and then abandoned when it changes, and on a picture-sequencing task. Performance tracked the severity of the comprehension deficit, and healthy adults did worse on problems of the same kind when they were made to repeat syllables aloud (Baldo et al. 2005; 2015). Lupyan and Mirman (2013) found that patients with naming difficulties were disproportionately impaired at picking out the members of categories defined by a single feature, such as things that are yellow, as against categories defined by many, such as animals. Langland-Hassan and colleagues (2021) found that people with aphasia were slower and less accurate on a wordless test of abstract thought, and that their response times grew with the abstractness of the item.
 
-These findings are real, and they have three features in common: the impairments are partial, they are graded with the severity of the language deficit, and they are concentrated in tasks in which healthy people also help themselves by putting a rule or a category into words. That is the pattern predicted for augmentative dependence in the table of [section 1.3](#tests), and it is not the pattern predicted for constitutive dependence. The contrary findings are also open to doubt on two counts. A stroke large enough to cause severe aphasia often damages neighboring tissue that serves general problem solving, so that a deficit in reasoning may reflect the damage to that tissue and not the loss of language (Fedorenko and Varley 2016). The finding on single-feature categories, for its part, did not hold up well when it was tested again: in a first group of eleven people with aphasia there was no selective deficit, and in a second group of five with severe naming problems three showed it and two, whose naming was no better, did not (Benn et al. 2023).
+These findings are real, and they have three features in common: the impairments are partial, they are graded with the severity of the language deficit, and they are concentrated in tasks in which healthy people also help themselves by putting a rule or a category into words. That is the pattern predicted for augmentative dependence in the table of [section 1.4](#tests), and it is not the pattern predicted for constitutive dependence. The contrary findings are also open to doubt on two counts. A stroke large enough to cause severe aphasia often damages neighboring tissue that serves general problem solving, so that a deficit in reasoning may reflect the damage to that tissue and not the loss of language (Fedorenko and Varley 2016). The finding on single-feature categories, for its part, did not hold up well when it was tested again: in a first group of eleven people with aphasia there was no selective deficit, and in a second group of five with severe naming problems three showed it and two, whose naming was no better, did not (Benn et al. 2023).
 
 ### The language network {#network}
 
@@ -537,11 +568,13 @@ If language shaped thought deeply, speakers of different languages should think 
 
 *Number* is the exception, and it has already been met in [section 3.3](#language-deprivation). A language without a counting sequence leaves its speakers without exact large numbers. The case differs from the others because a counting sequence is a device for generating exact quantities, where a color word describes a quality that is already perceived. In this a counting sequence is closer to a notation or a technology than to a vocabulary (Frank et al. 2008).
 
-Outside number, the pattern is that of the third row of the table in [section 1.3](#tests). The effects are differences of speed, salience, and habit. Where interference has been tried it often removes them, which means that they arise from the use of words during the task and not from a difference in what is seen. Reviews by researchers sympathetic to Whorf and by researchers skeptical of him now describe much the same intermediate position (Wolff and Holmes 2011; Gleitman and Papafragou 2012; Lupyan et al. 2020).
+Outside number, the pattern is that of the third row of the table in [section 1.4](#tests). The effects are differences of speed, salience, and habit. Where interference has been tried it often removes them, which means that they arise from the use of words during the task and not from a difference in what is seen. Reviews by researchers sympathetic to Whorf and by researchers skeptical of him now describe much the same intermediate position (Wolff and Holmes 2011; Gleitman and Papafragou 2012; Lupyan et al. 2020).
 
 ### Why vocabularies divide things as they do {#direction}
 
 Whorf's claim was not only that languages differ but that the differences are imposed on a world which, without them, is a "kaleidoscopic flux." Saussure's claim was that nothing is distinct before language. The evidence on why vocabularies divide things as they do counts against both.
+
+That vocabularies differ, as *mouton* differs from *sheep* and *mutton*, shows that the meaning of a word is fixed in part by the other words of its language. It does not show that the distinction between an animal and its meat is made by the words, and a speaker of French draws that distinction as easily as a speaker of English does. The structuralist argument needs the further premise that speakers can distinguish only what their vocabulary distinguishes, and the experiments of [section 4.2](#relativity) were tests of that premise.
 
 Color vocabularies vary, but they vary within narrow limits, and the limits have an explanation. The color terms of the 110 languages of the World Color Survey partition the space of perceivable colors in ways that are close to optimal, in the sense that colors in the same category are as similar to one another, and as different from those in other categories, as the shape of human color perception allows (Regier et al. 2007). The systems are also close to the best possible compromise between having few terms and communicating precisely (Zaslavsky et al. 2018), and the parts of color space that receive the most precise terms are those of the objects people most need to talk about (Gibson et al. 2017). Perception and practical need therefore shape the vocabulary, and the infants of [section 3.1](#infants), who have the main divisions before they have any words, are further evidence that the dependence runs in that direction.
 
@@ -579,7 +612,7 @@ The step from markers to experience in creatures that have never reported anythi
 
 ## The reverse case: language models {#language-models}
 
-*This section applies the classification of [section 1.2](#kinds) to large language models. Apart from its reports of published work, it is the entry's own.*
+*This section applies the classification of [section 1.3](#kinds) to large language models. Apart from its reports of published work, it is the entry's own.*
 
 A large language model is trained to predict text, and in the versions that concern this section its training data are wholly or mainly text. It is in one respect the reverse of the person with aphasia, who has everything except language. Mahowald and colleagues (2024) distinguish *formal* linguistic competence, the command of the rules and regularities of a language, from *functional* competence, the use of language to reason, to keep track of a situation, and to act in the world, and argue that the first is supported in the brain by the language network and the second by other systems. Models, they argue, acquired formal competence at a level close to human, while their functional competence remained uneven. A study of models during training supports the division. As training proceeds, a model's internal activity comes to resemble activity in the human language network, and the resemblance tracks the growth of formal competence. It then levels off, while the model's performance on tasks of reasoning and world knowledge goes on improving (AlKhamissi et al. 2025).
 
@@ -597,7 +630,7 @@ Three conclusions follow. First, command of linguistic form and the other capaci
 
 ### The findings in one table {#scorecard}
 
-The table gathers the findings of sections [2](#loss) to [5](#consciousness) under the four tests of [section 1.3](#tests).
+The table gathers the findings of sections [2](#loss) to [5](#consciousness) under the four tests of [section 1.4](#tests).
 
 | Capacity | After loss of language | Without ever acquiring one | With language occupied | Kind of dependence |
 | --- | --- | --- | --- | --- |
@@ -627,6 +660,8 @@ Acquiring these capacities through language itself requires capacities that are 
 
 The pattern also provides a test of the position of Bermúdez (2003). He accepts that creatures without language think, and argues that they cannot think *about thoughts*, because a thought can be made an object of thought only when it has a vehicle that can be held before the mind, and only a sentence of a public language is such a vehicle. The deprivation evidence supports him as far as development goes. But a patient with severely impaired grammar who passes a test of second-order false belief (Apperly et al. 2006) is thinking about a thought about a thought, and it is hard to see what sentences he could be using. On the present evidence the dependence of thoughts about thoughts on language is developmental too.
 
+The wider argument from the vehicle is answered only in part. Patients who cannot form sentences still reason about beliefs, and they still induce rules, which requires framing a general hypothesis. No study described in this entry tests whether such patients still think thoughts that involve negation or possibility as such, and the infant evidence leaves open whether reasoning by exclusion appears before a child's first words for negation ([section 3.1](#infants)).
+
 ### The dilemma of generalization {#dilemma}
 
 The thesis that concerns the entry on [language and truth](language-and-truth), in the part that bears on the mind, is that language, a communal and cultural formation, is the ultimate being behind consciousness. A weaker thesis is that of mediation: there is no experience that is not already articulated by signs. Both face a dilemma about what "language" and "signs" mean.
@@ -637,7 +672,7 @@ Suppose instead that "language" is widened to cover any system of marks that dif
 
 The dilemma is therefore this: read so that the language is communal, the thesis is false of the mind, and read so that it is true of the mind, the language in question is not communal.
 
-A third reading is definitional. On this reading, which has its source in Sellars, to think is to occupy a position in a social practice of giving and asking for reasons, so that "thought" is by definition what participants in such practices have. Infants, animals, and homesigners then do not think, whatever they do, and the thesis holds. The reading has two disadvantages. It makes the thesis true by the choice of a definition, so that it no longer explains anything about the creatures the definition excludes, whose problem-solving remains to be accounted for under another name. And it must say something about S.A., who cannot give or ask for a reason in words, and who solves new problems that he was never taught. To count him as a thinker on the strength of his past is to concede that what he now does, he does without the practice.
+A third reading is definitional. On this reading, which has its source in Sellars, to think is to occupy a position in a social practice of giving and asking for reasons, so that "thought" is by definition what participants in such practices have. Infants, animals, and homesigners then do not think, whatever they do, and the thesis holds. The reading has two disadvantages. It makes the thesis true by the choice of a definition, so that it no longer explains anything about the creatures the definition excludes, whose problem-solving remains to be accounted for under another name. And it must say something about S.A., who cannot give or ask for a reason in words, and who solves new problems that he was never taught. To count him as a thinker on the strength of his past is to concede that what he now does, he does without the practice. The premise that only speakers respond to reasons is also open to question, if the chimpanzees of [section 3.2](#animals), who keep a choice against weaker evidence and give it up to stronger, are responding to the strength of reasons.
 
 A fourth reading retreats from constitution to formation: the adult mind was formed by a public language, even if it no longer operates by means of one. This is developmental dependence, and the evidence supports it for the capacities of [section 7.2](#ladder) and for the reflective self ([section 7.5](#communal)). It fails as a general thesis for two reasons. The capacities that infants and animals show without a language, among them the perception of objects, the tracking of quantity, and the anticipation of what others will do, are not formed by one. And a thesis on which language is one of the things that form a mind, together with perception, action, and shared attention, no longer makes language the being behind consciousness.
 
@@ -652,6 +687,8 @@ The principal method of infancy research, described in [section 3.1](#infants), 
 What is *not* older than language, on the evidence of [section 3.3](#language-deprivation), is the explicit grasp of this. To pass a test of false belief is to understand that a representation can be at odds with the facts, and that a person will act on the representation. That understanding appears to need a language to develop, and specifically the vocabulary and grammar for saying what someone thinks.
 
 This yields a divided verdict on Davidson's argument. His second step, that the concept of belief requires language, receives empirical support, in a developmental form that he did not intend. His first step, that having beliefs requires having the concept of belief, is the one that the evidence refutes. Davidson rested that step on the claim that belief requires the capacity for surprise, and that surprise requires awareness of a contrast between what one believed and what is so (1982). Infants and animals show the behavioral and physiological marks of surprise. Either they have what Davidson said surprise requires, in which case it does not need language, or surprise does not require it, in which case his argument for the first step is lost. Roskies (2015) and Bermúdez (2003) have pressed versions of this point. What the developmental evidence adds is an account of what language contributes instead: it contributes the concept of belief, and with it the concept of truth as something a belief may lack.
+
+The argument from content remains. It is true that nothing in a dog's behavior decides between the oak tree and the oldest tree in the garden, but it does not follow that the dog believes nothing. What follows is that the content of a state in a creature without language is coarser than the content of a sentence, being fixed as finely as the creature's own discriminations and no more finely. Experiments are designed to find that grain. After infants were found to look longer at one doll where there should have been two, further studies asked whether they had been tracking the number of objects or the total amount of stuff, and the answer has differed from one kind of display to another (Carey 2009). A coarse content can still be correct or incorrect, as a map can be wrong about where the river is without describing the river in one way and not another (Camp 2009; Rescorla 2009). Thoughts as finely divided as sentences may well need language, and that is a real contribution of language to thought. The evidence in this entry does not show which kind of dependence it is, because no study described here has asked whether a person with severe aphasia still distinguishes two thoughts that differ only in how their object is described.
 
 It follows that language does not create the difference between how things are represented and how they are, since creatures without language get things wrong and correct themselves. Language makes the difference something a creature can think about, so that a speaker can represent her own beliefs and other people's as true or false. An account on which truth is made by linguistic practice has the dependence the wrong way around: the practice of calling things true and false is a way of keeping track of something that was already happening.
 
@@ -706,6 +743,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Birch, Jonathan, 2024, *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*, Oxford: Oxford University Press.
 - Boroditsky, Lera, 2001, "Does Language Shape Thought? Mandarin and English Speakers' Conceptions of Time," *Cognitive Psychology*, 43(1): 1–22. doi:10.1006/cogp.2001.0748
 - Boysen, Sarah T., Gary G. Berntson, Mary B. Hannan, and John T. Cacioppo, 1996, "Quantity-Based Interference and Symbolic Representations in Chimpanzees (*Pan troglodytes*)," *Journal of Experimental Psychology: Animal Behavior Processes*, 22(1): 76–86. doi:10.1037/0097-7403.22.1.76
+- Brandom, Robert B., 1994, *Making It Explicit: Reasoning, Representing, and Discursive Commitment*, Cambridge, MA: Harvard University Press.
 - Brown, Angela M., Delwin T. Lindsey, and Kevin M. Guckes, 2011, "Color Names, Color Categories, and Color-Cued Visual Search: Sometimes, Color Perception Is Not Categorical," *Journal of Vision*, 11(12): article 2. doi:10.1167/11.12.2
 - Burge, Tyler, 1979, "Individualism and the Mental," *Midwest Studies in Philosophy*, 4: 73–121. doi:10.1111/j.1475-4975.1979.tb00374.x
 - Butterworth, Brian, Robert Reeve, Fiona Reynolds, and Delyth Lloyd, 2008, "Numerical Thought with and Without Words: Evidence from Indigenous Australian Children," *Proceedings of the National Academy of Sciences*, 105(35): 13179–13184. doi:10.1073/pnas.0806045105
