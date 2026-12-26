@@ -108,7 +108,7 @@ claims:
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
-  linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }
+  linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
   linguistic-turn-c4: { for: "4488d4", label: "The turn's best arguments show that minds depend on language, not that objects do" }
   linguistic-turn-c5: { for: "70e5dc", label: "If speakers can be wrong about meanings, things help set the standard" }
   linguistic-turn-c6: { for: "14d275", label: "If language confers identity, languages can have no history" }
