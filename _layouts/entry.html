@@ -6,7 +6,8 @@ Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
 The results and open problems and the table of positions, if the entry has them, go before the Bibliography.
 An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
-and so on from their ids.
+and so on from their ids. Its arguments and exchanges carry the class of the side that speaks,
+side-a or side-n, and its main parts have the Latin formula of a scholastic question above the title.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
 {%- assign unnumbered = "bibliography,other-internet-resources" | split: "," -%}
@@ -62,15 +63,23 @@ Footnotes are lifted out of the text and shown under "Notes".
       {%- assign srest = sub | remove_first: sskip -%}
       {%- capture sublabel -%}{% if quaestio %}{% if id == "affirmative" or id == "negative" %}{{ sid | upcase }}. {% endif %}{% else %}{{ n }}.{{ m }} {% endif %}{%- endcapture -%}
       {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ sublabel }}{{ stitle }}</a></li>{%- endcapture -%}
-      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ sublabel }}{{ stitle }}</h3>{{ srest }}{% include section-video.html section=sid %}{%- endcapture -%}
+      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}"{% if quaestio %}{% if id == "affirmative" %} class="side-a"{% elsif id == "negative" %} class="side-n"{% endif %}{% endif %}>{{ sublabel }}{{ stitle }}</h3>{{ srest }}{% include section-video.html section=sid %}{%- endcapture -%}
     {%- endfor -%}
     {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ label }}{{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
-    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}
+    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{% if quaestio %}{% case id %}{% when "affirmative" %}<span lang="la">Videtur quod sic</span>{% when "negative" %}<span lang="la">Videtur quod non</span>{% when "determination" %}<span lang="la">Respondeo</span>{% endcase %}{% endif %}{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
+{%- if quaestio -%}
+  {%- assign turns = "Objection,Reply,Rejoinder" | split: "," -%}
+  {%- for turn in turns -%}
+    {%- capture a -%}<strong>{{ turn }} (affirmative){%- endcapture -%}{%- capture a2 -%}<strong class="para side-a">{{ turn }} (affirmative){%- endcapture -%}
+    {%- capture b -%}<strong>{{ turn }} (negative){%- endcapture -%}{%- capture b2 -%}<strong class="para side-n">{{ turn }} (negative){%- endcapture -%}
+    {%- assign body = body | replace: a, a2 | replace: b, b2 -%}
+  {%- endfor -%}
+{%- endif -%}
 {%- capture authors -%}{%- include authors.html entry=page -%}{%- endcapture -%}
 {%- assign authors = authors | strip -%}
-<div class="wrap entry">
+<div class="wrap entry{% if quaestio %} quaestio{% endif %}">
 <nav class="side" aria-label="{{ noun_cap }} navigation">
   <p>{{ noun_cap }} navigation</p>
   <ul>
@@ -86,6 +95,7 @@ Footnotes are lifted out of the text and shown under "Notes".
 </nav>
 <main id="main">
 <article>
+  {% if quaestio %}<p class="incipit" lang="la">Quaestio disputata</p>{% endif %}
   <h1>{{ page.title | smartify }}</h1>
   <p class="dates">
   {%- if page.status == "placeholder" -%}Not yet published
@@ -123,6 +133,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   </section>
   {% endif %}
   {% if authors != "" %}<p class="byline">{{ authors }}</p>{% endif %}
+  {% if quaestio %}<p class="explicit" lang="la">Explicit quaestio disputata</p>{% endif %}
 </article>
 </main>
 </div>

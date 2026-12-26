@@ -132,6 +132,10 @@ The sections have the ids `question`, `affirmative`, `negative`, `determination`
 
 The kinds are `.objection`, `.reply`, `.rejoinder`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
 
+Write the first words of each turn as `**Objection (negative).**`, `**Reply (affirmative).**` and so on. The site colors them by side: blue for the affirmative, red for the negative.
+
+These pages have a look of their own, taken from scholastic manuscripts: red headings, red and blue initials with penwork in the margin, paragraph marks, and ruled lines. The styles are under "Disputed questions" in `assets/style.css`, and any entry with `format: quaestio` gets them.
+
 ## Previewing on your own computer
 
 Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
@@ -142,7 +146,7 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
-- `assets/fonts/`: Source Serif 4 and Source Sans 3, under the SIL Open Font License
+- `assets/fonts/`: Source Serif 4 and Source Sans 3, with Texturina and Uncial Antiqua for the disputed questions, under the SIL Open Font License
 
 ## Sources not yet checked
 
