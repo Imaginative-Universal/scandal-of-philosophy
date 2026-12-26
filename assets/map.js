@@ -765,7 +765,7 @@
     if (isLink(key)) { const [a, b] = ends(key), it = find(a); return it && it.key !== b ? alone(key, it) : null; }
     const t = T(key);
     if (!t) return null;
-    if (t.kind === 'person') { const e = [...entriesOf(t.id)][0]; return (e && down(world, E(e), key)) || alone(key, world); }
+    if (t.kind === 'person') { const e = [...entriesOf(t.id)][0] || data.passages.find((x) => x.p.includes(t.id))?.e; return e ? down(world, E(e), key) || alone(key, down(world, E(e))) : null; }
     if (t.kind === 'claim' || t.kind === 'problem') return down(world, E(t.entry), key) || (t.bears?.length && down(world, E(t.entry), t.bears.find((b) => T(b).entry === t.entry), key)) || alone(key, down(world, E(t.entry)));
     if (t.claim) return down(world, E(t.entry), t.claim, key);
     if (t.person) { const p = find(P(t.person)); return down(p, key) || alone(key, p); }
