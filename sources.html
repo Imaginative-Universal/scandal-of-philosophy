@@ -3,7 +3,7 @@ title: Sources not yet checked
 permalink: /sources/
 ---
 <p>The entries are written with a log of which quotations and references were matched against a copy of the source. This page lists what was not, so that you know where to look before relying on a passage. A claim cannot be marked “checked” while a quotation it relies on is listed here.</p>
-<p>For an entry with a log, quotations that are not listed were matched against a copy of the text, a scan, or a reliable work that quotes it. Often only the quoted words were compared, and not the passage around them.</p>
+<p>For an entry with a log, quotations that are not listed here were found in a copy of the text or a scan of it. Often only the quoted words were compared, and not the passage around them. Quotations that were found only in another author’s work are listed separately, because a mistake in that work would have been copied. An entry without that separate list may still contain some, because its log did not keep the two apart.</p>
 {% assign list = site.entries | sort: "title" %}
 {% for e in list %}{% if e.status != "placeholder" %}
 {% include unchecked.html e=e %}

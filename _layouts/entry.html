@@ -51,7 +51,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {%- assign subs = rest | split: "<h3 " -%}
     {%- assign m = 0 -%}
     {%- assign subtoc = "" -%}
-    {%- assign newrest = subs[0] -%}
+    {%- capture newrest -%}{{ subs[0] }}{% include section-video.html section=id %}{%- endcapture -%}
     {%- for sub in subs offset: 1 -%}
       {%- assign m = m | plus: 1 -%}
       {%- assign shead = sub | split: "</h3>" | first -%}
@@ -62,7 +62,7 @@ Footnotes are lifted out of the text and shown under "Notes".
       {%- assign srest = sub | remove_first: sskip -%}
       {%- capture sublabel -%}{% if quaestio %}{% if id == "affirmative" or id == "negative" %}{{ sid | upcase }}. {% endif %}{% else %}{{ n }}.{{ m }} {% endif %}{%- endcapture -%}
       {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ sublabel }}{{ stitle }}</a></li>{%- endcapture -%}
-      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ sublabel }}{{ stitle }}</h3>{{ srest }}{%- endcapture -%}
+      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ sublabel }}{{ stitle }}</h3>{{ srest }}{% include section-video.html section=sid %}{%- endcapture -%}
     {%- endfor -%}
     {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ label }}{{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
     {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}

@@ -1,0 +1,42 @@
+# Videos shown at the end of a section of an entry. "entry" is its slug, "section" is the id of the heading.
+# The files are assets/video/<name>.mp4, .vtt (captions), and .jpg (still).
+- name: kant-refutation
+  entry: external-world
+  section: refutation
+  title: "Kant's Refutation of Idealism"
+  caption: "Why Kant thought that knowing my own mind takes a world outside it, and Stroud's reply."
+- name: twin-earth
+  entry: semantic-externalism
+  section: twin-earth
+  title: "Twin Earth"
+  caption: "Two people who are alike inside can mean different things by \"water.\""
+- name: brain-in-a-vat
+  entry: semantic-externalism
+  section: vat
+  title: "The brain in a vat"
+  caption: "Why a lifelong brain in a vat could not truly think that it is one."
+- name: shuffled-words
+  entry: grounding-problem
+  section: permutation
+  title: "The shuffled dictionary"
+  caption: "How the things words stand for can be shuffled without changing which sentences are true."
+- name: othello-network
+  entry: grounding-problem
+  section: toy-worlds
+  title: "The network that found the board"
+  caption: "A network given only lists of moves came to represent the Othello board."
+- name: meaning-from-differences
+  entry: language-and-truth
+  section: differential-meaning
+  title: "Meaning from differences"
+  caption: "From Saussure's differences to the lists of numbers in a language model."
+- name: private-diary
+  entry: self-knowledge
+  section: diarist
+  title: "The private diary"
+  caption: "Wittgenstein's diarist, who has no way to be wrong about the sign \"S.\""
+- name: limit-of-proof
+  entry: transcendental-arguments
+  section: ceiling
+  title: "How much can philosophy prove?"
+  caption: "Why an argument from experience proves only what every possible source of it shares."
