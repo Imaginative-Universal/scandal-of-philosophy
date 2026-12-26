@@ -41,6 +41,7 @@ language-and-truth:
     - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
     - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
     - "So do most of the accounts in the section that states the arguments at full strength, among them those of Quine, Putnam, Goodman, Kripke, Boghossian, Sellars, Davidson, Dennett, and Lewis."
+    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean. Their audit is not finished, and no claim is marked as checked."
     - "No single author holds all the claims in the section on the strongest version. The entry put it together from Rorty, Putnam, and Goodman."
 self-knowledge:
   as_of: 2026-12-26
@@ -99,6 +100,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
+    - "Both audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the second have passed Lean and have not been audited."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -114,7 +116,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The file was revised after an audit within the project, the revised version is being audited again, and it is not yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The project’s Lean files have been audited twice by a second Anthropic model and corrected each time. The latest corrections have not been audited, and the files are not yet in the public repository."
 
 social-construction:
   as_of: 2026-12-26
@@ -147,6 +149,7 @@ language-and-thought:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
     - "A correction to Martinovic et al. 2020, published in 2026, could not be read. If it changes the finding, the account of color in the section on linguistic relativity needs revision."
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge. The seven arguments in the section on the case for dependence are the entry’s own statements of views held by others."
+    - "Saussure 1993 was quoted from selections published online, not from the book."
 
 truth:
   as_of: 2026-12-26
@@ -164,8 +167,8 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "The formal version of Fitch’s argument failed an audit and is being rewritten, so the first claim rests on the published proof."
-    - "The proof mentioned in the section on deflationism was accepted by Lean, but the file is not yet in the public repository, and no one outside the project has confirmed that the formal statement says what the entry says."
+    - "Two audits by a second Anthropic model found faults in the project’s Lean files. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "The proof mentioned in the section on deflationism was accepted by Lean, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
@@ -184,5 +187,27 @@ linguistic-turn:
     - "Fazi 2024 was confirmed to exist and was not read. Fazi 2025 and Denson 2025 were read only as abstracts."
     - "What the entry says about Lafont’s 1999 book as a whole rests on general knowledge. The phrases quoted come from her later summary of a companion book."
     - "Most one- or two-sentence accounts of what an author holds rest on general knowledge, among them those of Apel, Carnap, Friedman, Habermas, Kuhn, Reichenbach, Sellars, and Williams."
+    - "Ricoeur’s description of structuralism as a Kantianism without a transcendental subject, and Lévi-Strauss’s acceptance of it, are paraphrased from memory. The bibliographic records for both were not matched."
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
+structuralism:
+  as_of: 2026-12-26
+  quotations:
+    - "Saussure, *Course in General Linguistics*, p. 80, “a system of pure values which are determined by nothing except the momentary arrangement of its terms,” and the paraphrase of the same page on linguistic and economic value, on which the argument against autonomy partly relies."
+    - "Saussure, *Course*, p. 232, “the true and unique object of linguistics is language studied in and for itself,” and the report that the editors wrote the sentence (Godel 1957, pp. 119 and 181)."
+    - "Paraphrases of the *Course*, pp. 88–89 (chess), 161 (analogy), and 168 (nothing enters a language without being tried in speaking)."
+    - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
+    - "Bloomfield 1933, p. 140, “the statement of meanings is therefore the weak point in language-study.”"
+    - "The page in Ogden and Richards 1923. The wording was checked against a later edition."
+    - "Underwood 2023, “the empirical triumph of theory,” taken over from the entry on language, reality, and truth."
+  secondhand:
+    - "Saussure’s manuscripts on the names of visible things (2006, pp. 70–71) and the French phrase “le fond du langage n’est pas constitué de noms” (2002, p. 230)."
+    - "Benveniste 1971, p. 44, on “a third term,” and p. 110, on leaving “the domain of language as a system of signs.” For the second, only the French original was matched, and the English wording and page are open."
+    - "Hjelmslev 1961, “like one and the same handful of sand.” The page number is open."
+    - "Ricoeur’s phrase “a transcendental philosophy without a transcendental subject,” matched in an encyclopedia article. The essay and page were not seen."
+  works: "Bengio et al. 2003; Benveniste 1971 (pages of the two essays); Bloomfield 1933; Devitt and Sterelny 1999; Godel 1957; Jakobson 1956; Levy and Goldberg 2014 (publication details); Mikolov, Chen, et al. 2013; Mikolov, Yih, and Zweig 2013; Ogden and Richards 1923; Saussure 1959, 1967–1974, and 2002; Trier 1931; Underwood 2023; Vaswani et al. 2017; Weatherby 2025; Weinreich, Labov, and Herzog 1968 (pages). Fifteen other books were confirmed only through published reviews of them."
+  notes:
+    - "The page numbers for most quotations from the *Course* come from standard citations and course readers. The wording was matched against an anthology with its own page numbers."
+    - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
+    - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
+    - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
