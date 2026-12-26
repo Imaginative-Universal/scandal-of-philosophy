@@ -17,6 +17,7 @@ related:
   - social-construction
   - linguistic-turn
   - structuralism
+  - deleuze-guattari
 positions:
   - author: Kant
     work: Critique of Pure Reason
@@ -265,7 +266,7 @@ claims:
       - "A perspectivist gives up the premise that there is only one way things are. The entry answers that what is left is a difference between vocabularies in which nobody is deceived, and it has not shown that perspectivism is false."
       - "A reader of Derrida gives up the premise that a statement does not fall short of what it articulates. The entry answers that this concerns one conception of truth and leaves ordinary truths true, and it has not examined the position at length."
       - "With clause (a) in a weaker form, on which any sentence of the language may do the articulating, there is no conflict: everything held true could fall short of what a sentence nobody accepts would state. The entry counts that position as a skepticism, and it has not shown that no defender of the thesis holds only the weaker form."
-      - "The formal statement of this argument has passed Lean, and its audit by the method thread is not finished."
+      - "The formal statement of this argument has passed Lean. No audit has yet compared it with the claim as now worded, so the claim cites no proof file."
   - id: language-and-truth-c3
     claim: "The argument from mediation, carried to its conclusion, removes the contrast between a language and something that the language forms, so it cannot establish that language is the ground of reality."
     level: 3
@@ -448,10 +449,11 @@ claims:
     premises:
       - "If a later verdict that an earlier statement was not true when it was accepted is itself true, and means what it says, then the earlier statement was not true at the earlier time."
     section: truth-and-hallucination
+    proof: formal/LanguageAndTruth/Acceptance.lean
     objections:
       - "A relativist keeps the first two and reads the later verdict as true now and false then. The entry states what that reading costs, which is that no community can be said to have found out that it was wrong, and it has not shown that the cost cannot be borne."
       - "It has not been shown which defenders of a discourse theory of truth accept that later verdicts mean what they say (language-and-truth-p10)."
-      - "A formal statement that matches this wording has passed Lean, and its audit by the method thread is not finished."
+      - "The method thread's fourth audit found that the formal statement matches this wording. The condition on verdicts was afterward put in a narrower form that the auditor wrote, and that change has not been audited."
   - id: language-and-truth-c18
     claim: "Read as the claim that language makes the conscious mind, clause (b) is true of a few capacities, of which exact number and the explicit understanding of false belief are the clear cases, and false of experience and of the basic capacities for thought."
     level: 6
@@ -482,11 +484,12 @@ claims:
       - language-and-truth-c4
       - social-construction-c9
       - truth-c9
+    proof: formal/LanguageAndTruth/Dependence.lean
     objections:
       - "Rorty declines to state the claim about articulation as a claim of dependence. The entry answers that the thesis that language is the ultimate being behind reality needs the dependence, and it has not shown that Rorty's own position is false."
       - "A coherentist accepts mutual dependence between language and world and denies that it is vicious. The entry answers that mutual dependence gives up the word 'ultimate', and it has not argued that mutual dependence is false."
       - "A defender can mean by 'language' what any language must have, which is not an item in the world. The entry answers that a language in that sense is not communal or cultural (see linguistic-turn-c2), and it has not argued against that position."
-      - "A formal statement has passed Lean, and its audit by the method thread is not finished. It does not model Rorty's refusal to speak of dependence (language-and-truth-p11)."
+      - "Two audits by the method thread found that the formal statement covers this claim, on the reading that its first condition is weaker than the claim's. The file does not model Rorty's refusal to speak of dependence, and it does not show that the ways out listed in the entry are the only ones (language-and-truth-p11)."
   - id: language-and-truth-c20
     claim: "An account on which 'true' cautions that a later and better audience might not accept a statement cannot keep all three of the following: 'better' is explained without the notion of how things are or of evidence about it; there is a reason to defer to the better audience; and the caution says more than that opinion may change."
     level: 4
@@ -689,7 +692,7 @@ The period was not of one mind, and some of its best-known formulas are weaker t
 
 Baudrillard came nearest to clause (c). His essay on simulation opens with an epigraph that he attributed, falsely, to Ecclesiastes: "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none." In an age of models and media, he wrote, "it is the map that precedes the territory," and simulation is "the generation by models of a real without origin or reality: a hyperreal" (1988 [1981]: 166).
 
-Deleuze and Guattari, usually counted as post-structuralists, opposed the primacy given to the signifier and treated language as one arrangement among others, inseparable from bodies and from power (1987 [1980]: plateaus 4 and 5). Later critics were sharper. Barad opened a much-cited paper with the sentence "Language has been granted too much power" (2003: 801). Meillassoux coined "correlationism" for "the idea according to which we only ever have access to the correlation between thinking and being, and never to either term considered apart from the other" (2008 [2006]: 5), and counted the philosophies of language among its chief twentieth-century forms.
+Deleuze and Guattari, usually counted as post-structuralists, opposed the primacy given to the signifier and treated language as one arrangement among others, inseparable from bodies and from power (1987 [1980]: plateaus 4 and 5). To find signs at every level of reality, they wrote, "lays the groundwork for or reinforces the imperialism of language" (65). The verdict against clause (a) was thus also reached within French theory (the entry on [Deleuze and Guattari](deleuze-guattari#six-theses) gives their position on each of the six theses). Later critics were sharper. Barad opened a much-cited paper with the sentence "Language has been granted too much power" (2003: 801). Meillassoux coined "correlationism" for "the idea according to which we only ever have access to the correlation between thinking and being, and never to either term considered apart from the other" (2008 [2006]: 5), and counted the philosophies of language among its chief twentieth-century forms.
 
 Thesis 6, then, is a position that no major author of the period held in full. It was assembled, largely in the Anglophone reception that Jameson's title *The Prison-House of Language* (1972) came to stand for, from Saussure's nebula read radically, Derrida's sentence without his glosses, Foucault's regime of truth without his stipulation, Lacan's world of words, and Nietzsche's early essay. That is a finding about the history, and it does not dispose of the thesis, which has real arguments in its favor and deserves to be assessed on them.
 
@@ -967,7 +970,7 @@ First, meaning takes three terms: speakers, a community, and a world they share.
 
 Second, the structure of a language has more than one source. Its signs are arbitrary, and its system is constrained by the world and by the kind of creature that speaks it, which is why a system trained on signs alone recovers so much of the world.
 
-Third, what language contributes, and nothing else does, is accumulation and inheritance. Each of us knows nearly everything we know by testimony, and reference and knowledge are held by the community across generations. A language model is the limiting case, a speaker that has everything it has by inheritance: its abilities show how much can be inherited, and its characteristic failures show what inheritance alone does not supply.
+Third, what language contributes, and nothing else does, is accumulation and inheritance. Each of us knows nearly everything we know by testimony, and reference and knowledge are held by the community across generations. A language model is the limiting case, a speaker that has everything it has by inheritance: its abilities show how much can be inherited, and its characteristic failures show what inheritance alone does not supply. Inheritance is not only the passing on of information. What is inherited comes as what one is expected to say, and it is passed on because it was received, whether or not anyone checked it, which is why a community hands on falsehoods as reliably as truths (the entry on [Deleuze and Guattari](deleuze-guattari#compliance) makes this correction).
 
 Fourth, truth is the norm that marks the answerability of what is said to what it is said about. It is not an illusion, since we cannot describe our own practice of correcting ourselves, or our machines, without it. Our access to it always runs through fallible and power-laden procedures, which is Foucault's lesson, and which is the reason that checking matters.
 

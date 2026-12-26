@@ -52,6 +52,16 @@ To link to another entry, use its slug: `[transcendental idealism](transcendenta
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## The map
+
+The page at `/map/` draws the philosophers, claims, premises, objections, open problems, and positions of every entry, and what connects them. It is rebuilt from the entries each time the site is built, so a new or revised entry appears on it without extra work.
+
+- `_plugins/rhizome.rb` gathers the data from the entries and writes `assets/rhizome.json` into the built site. It reads the front matter, and from the prose it takes sentences that name philosophers or link to another entry. Someone is on the map if an entry lists a position for them, or if they are in a bibliography as the sole author of a work and the prose names them at least eight times.
+- `_data/rhizome.yml` holds a short label for each claim and entry, for when the map has no room for the full text. After adding or rewording a claim, run `ruby _plugins/rhizome.rb > /dev/null`. It prints each claim that needs a label, or whose label was written for an earlier wording, with the fingerprint to put in `for`. Until then the map shows the claim's opening words.
+- `assets/map.js` arranges and draws it. The comments in `around()` and `between()` say what is shown inside each kind of thing and each kind of connection.
+
+Two things improve what the map can show about an entry: a `reply` on a position, which names the philosopher answered ("Rejects Strawson"), and `depends_on` for claims.
+
 ## Results and open problems
 
 An entry can list the claims it makes in its own voice under `claims`, and the questions it leaves open under `problems`:
@@ -68,6 +78,7 @@ claims:
     logic: classical          # optional
     depends_on: [truth-c2]    # optional
     proof: formal/Fitch.lean  # optional
+    other_reading: "..."      # level 3: the reading on which the contradiction disappears, and why it is rejected
     objections: ["An objection not yet answered."]  # optional
     withdrawn: true           # optional
 problems:
@@ -81,7 +92,11 @@ problems:
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
 
+A `proof` path must name a file on `main`. While the claim is `claimed`, the link reads "Lean file"; from `checked` on, it reads "Formal proof". [formal/README.md](formal/README.md) describes the proofs and how they are audited.
+
 `ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
+
+`python3 scripts/ledger_counts.py` counts the claims, their links of dependence, and the links between entries. The entry on Deleuze and Guattari reports these figures as of December 26, 2026.
 
 ## Videos
 

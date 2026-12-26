@@ -1,0 +1,46 @@
+---
+title: Map
+layout: default
+permalink: /map/
+summary: A map of the arguments, dependencies, and exchanges between philosophers in this encyclopedia, in which every connection can be opened.
+---
+<link rel="stylesheet" href="{{ '/assets/map.css' | relative_url }}">
+<main id="main" class="map-page">
+<div class="map" id="map" data-src="{{ '/assets/rhizome.json' | relative_url }}" data-base="{{ '/' | relative_url }}">
+  <div class="map-view">
+    <canvas id="map-canvas" tabindex="0" role="img" aria-label="Map of the arguments. Arrow keys move it, plus and minus zoom, and Escape goes out one step. The text beside the map lists everything in the part shown, and its buttons go there."></canvas>
+    <div class="map-top">
+      <ol id="map-trail" aria-label="Where you are"></ol>
+      <form class="map-search" role="search">
+        <input id="map-find" type="search" autocomplete="off" placeholder="Find a philosopher or claim" aria-label="Find a philosopher, an entry, or a claim">
+        <ul id="map-found" hidden></ul>
+      </form>
+    </div>
+    <div class="map-zoom">
+      <button type="button" id="map-out" disabled>Step out</button>
+      <button type="button" id="map-less" aria-label="Zoom out">−</button>
+      <button type="button" id="map-in" aria-label="Zoom in">+</button>
+    </div>
+    <div id="map-tip" hidden></div>
+  </div>
+  <section class="map-side" id="map-panel" aria-label="What the map shows here" tabindex="-1"><p>Loading the map…</p></section>
+</div>
+<template id="map-intro">
+  <h1>Map of the arguments</h1>
+  <p>Philosophers stand between the entries that discuss them. Zoom in on any name or claim, or select it, to see what it is connected with. The swelling on each thread opens too, onto the exchange or argument that joins its two ends. What you find there opens in turn, so a path can lead back to where it began.</p>
+  <button type="button" class="middle">Start in the middle</button>
+  <div class="map-key">
+    <i style="--k:var(--wash)"></i><span>An entry</span>
+    <i style="--k:var(--white)"></i><span>A claim the encyclopedia makes</span>
+    <i style="--k:var(--pale)"></i><span>A premise of a claim</span>
+    <i style="--k:var(--mid)"></i><span>A philosopher’s position, as an entry puts it</span>
+    <i style="--k:var(--against)"></i><span>An objection not yet answered</span>
+    <i class="dash"></i><span>An open problem</span>
+    <i class="none"></i><span>A passage from an entry</span>
+    <i class="line" style="--k:var(--mid)"></i><span>A connection. Between claims, the thicker end is the claim that the other rests on.</span>
+    <i class="line" style="--k:var(--against)"></i><span>One side rejects, criticizes, corrects, or answers the other</span>
+  </div>
+  <p>The map is drawn from the entries each time the site is published. Two philosophers are connected when an entry records that one replied to the other or names both in one sentence, so a missing connection may only mean that no entry discusses it yet.</p>
+</template>
+</main>
+<script src="{{ '/assets/map.js' | relative_url }}" defer></script>

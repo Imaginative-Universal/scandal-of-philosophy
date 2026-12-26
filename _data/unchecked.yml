@@ -113,7 +113,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once, apart from a part that was added after the audit. Neither is yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once, apart from a part that was added after the audit. Both are in the public repository."
 
 social-construction:
   as_of: 2026-12-26
@@ -164,9 +164,9 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "Four audits by a second Anthropic model found faults in the project’s Lean files or in the reports on them. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "Four audits by a second Anthropic model found faults in the project’s Lean files, which are in the public repository, or in the reports on them. The latest corrections have passed Lean and have not been audited. The first claim, on Fitch’s argument, therefore rests on the published proof."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
-    - "The proof mentioned in the section on deflationism was accepted by Lean. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
+    - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
@@ -217,3 +217,85 @@ quaestio-external-world:
     - "The one-line descriptions of Stroud, McDowell, Wright, Vogel, Putnam, Deutsch, van Fraassen, Berkeley, and parts of Descartes rest on general knowledge of their work."
     - "Schwitzgebel and Moore 2015 was read in a manuscript of 2014, and Chalmers 2018 in an online version. The published texts were not read."
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
+
+historicism:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
+    - "Collingwood 1939: no page fixed, and the description of his example of the *Republic* and *Leviathan*."
+    - "Pages of the Strauss and Gadamer letters (1978), estimated from position in a scan without page numbers."
+    - "German page numbers of *Being and Time*, read from recognized margins; pages of *Truth and Method* near page breaks."
+  secondhand:
+    - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998"
+    - "Skinner 1969, p. 50"
+    - "Rorty 1979, p. 3"
+    - "Habermas 1985 [1987: 140]"
+    - "Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss)"
+    - "Kant, A vii, up to “it is not.”"
+  works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
+  notes:
+    - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
+    - "Burnyeat 1982, Anscombe 1958, Frede 2011, Tugendhat 1967, Lafont 2000, MacIntyre 1977, and Dreyfus 1992 are described from general knowledge and were not opened. Stoljar 2017 is known only through reviews."
+    - "The cases from Aristotle, his Latin successors, Dignāga, Galen, and Plotinus, and the finding about Galileo and Descartes, are taken from the entries on the soul before Descartes and on consciousness. Their threads confirmed the wording, and none of those texts was read for this entry."
+    - "The four arXiv papers on language models were read as abstracts or in part."
+    - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."
+
+phenomenology:
+  as_of: 2026-12-26
+  quotations:
+    - "Husserl, *Crisis* §53: the wording of the title, apart from “paradox of human subjectivity”"
+    - "Heidegger, “My Way to Phenomenology”: the page number 76"
+    - "Merleau-Ponty, *The Visible and the Invisible*, pp. 5 and 6: the page numbers of two sentences matched only in search excerpts of the book"
+    - "The label “appendix to §§11 and 20” for the passage in Husserl’s Fifth Investigation"
+    - "Kant, B276 and B278–279, which are paraphrased from memory"
+  secondhand:
+    - "Husserl, *Cartesian Meditations* §41, the sentence ending “is nonsensical”"
+    - "Husserl, *Crisis* §37, the passage beginning “the world is pregiven to us”"
+    - "Merleau-Ponty, *The Visible and the Invisible*, p. 3, two phrases"
+  works: "The first editions and English translations of Heidegger, Husserl, Merleau-Ponty, Sartre, and Levinas, apart from the translations read in scans; Carnap 1950; Chalmers 2022; Dilthey 1890; Dreyfus 1972, 1991, and 1992; Frankfurt 2005; Grau 2005; Haugeland 1998; Kant; Lafont 2000; McDowell 1982, 1994, and the first publication of McDowell 2006; Moore 1939; Scheler 1926; Schutz 1957 and its translation; Taylor 1987; Williams 1991; Wittgenstein 1969; Zahavi 2017; the end pages of Haugeland 1979 and Stroud 1968; the Stanford Encyclopedia addresses under Other Internet Resources."
+  notes:
+    - "Accounts of how other writers read Husserl and Heidegger, and of what Dilthey, Scheler, Schutz, Levinas, Taylor, McDowell, Williams, Cavell, Chalmers, and Meillassoux argued, rest on general knowledge."
+    - "Husserl’s account of empty and fulfilled intentions and Dreyfus’s work of 1972 and 1991 are also described from general knowledge."
+    - "The case of Schneider and Wertheimer’s mirror experiment are given as Merleau-Ponty reports them."
+    - "Fuchs 2024, Gouveia and Morujão 2024, Hicks, Humphries, and Slater 2024, Lemelin 2025, and Martin and Williams 2025 were read in abstract only."
+
+deleuze-guattari:
+  as_of: 2026-12-26
+  quotations:
+    - "Deleuze, *Difference and Repetition*, p. xvii, “the most necessary and the most concrete,” and p. 159, “a solution always has the truth it deserves according to the problem to which it is a response.”"
+    - "Deleuze, *Difference and Repetition*, pp. 158 and 180: the page numbers, the opening words “We are led to believe that,” and the closing words “than the Copernican.” The rest was matched only in search excerpts of the book."
+    - "Deleuze, *Difference and Repetition*, pp. 139, 153, 167, and about 179–182, which are paraphrased from memory."
+    - "Descartes, preface to the French edition of the *Principles*, in the Cambridge translation, p. 186."
+    - "D’Alembert, *Preliminary Discourse*: the page numbers 46–49."
+    - "Kant, A832–833/B860–861, which is paraphrased from memory."
+    - "The French word behind “observation of orders” in *A Thousand Plateaus*, p. 76."
+  secondhand:
+    - "Nelson 1974, p. DM45, and 1987, p. DM31"
+    - "Badiou 1997 [2000: 11], “not to liberate the multiple but to submit thinking to a renewed concept of the One”; the page number is from memory"
+    - "Eco 1984 and 2014, paraphrased as Paolucci 2021 reports them. The example of *two-footed* is a standard one and was not found in the pages of Eco that were read."
+  works: "Adler 1952; Austin 1962; Bacon 1605; Badiou 2000; Benveniste 1971 (pages 49–54 are a guess); Boltanski and Chiapello 2005; Chomsky 1957; d’Alembert 1995; Darwin 1859; Deleuze 1992 and 1994; the publication details of the four books by Deleuze and Guattari; Descartes 1985; Diderot 1755; Foucault 1977; Hjelmslev 1961; Kant 1998; Labov 1972; Moulthrop 1994 (pages); Nelson 1974 and 1987; Porphyry 2003; Ruyer 1958; Searle 1995; Sellars 1956; Sokal and Bricmont 1998; Vaswani et al. 2017; Weizman 2007. Alexander 1965, Berners-Lee 1989, Ducrot 1972, and Galbraith 1975 were checked in part."
+  notes:
+    - "The history of the tree of knowledge (Porphyry, Llull, Bacon, the *Encyclopédie*, the *Syntopicon*) and the lives and publications of Deleuze and Guattari rest on general knowledge."
+    - "Barabási and Albert 1999, Hewitt and Liang 2019, Linzen and Baroni 2021, O’Malley, Martin, and Dupré 2010, Paolucci 2025, and Gray 2026 were read in abstract only."
+    - "Galloway, Boltanski and Chiapello, Weizman, Sokal and Bricmont, Moulthrop, Fodor and Pylyshyn, Elman, Vaswani et al., Neurath, Quine, Sosa, and Deleuze’s “Postscript” are described from general knowledge, as are the commentaries by Holland, Adkins, Lecercle, and DeLanda."
+    - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
+    - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
+    - "No search was made for earlier statements of the entry’s own arguments."
+
+functionalism:
+  as_of: 2026-12-26
+  quotations:
+    - "Block 1978: the three quotations were matched only in search excerpts of reprints, and pages 279 and 281 are from memory."
+    - "Searle 1980 and Putnam 1967 (in the 1975 reprint): the page numbers."
+    - "Penrose 1994, “Human mathematicians are not using a knowably sound algorithm,” matched only in a search excerpt; pages 12 and 76 and sections 3.16 and 3.23 are from memory."
+  secondhand:
+    - "Turing 1947, “if a machine is expected to be infallible, it cannot also be intelligent”"
+    - "Gödel in Wang 1974, p. 324, seen only as a search excerpt without the words that lead into it"
+    - "Block 2023, pp. 455–457, known only through a post by Schwitzgebel"
+  works: "Armstrong 1968; Block 1978 and 2023; Chalmers 1995a, 1995b, and 1996a; Dehaene and Naccache 2026; Dennett 1987 and 1991; Feferman 1995; Fodor 1974; Geiger et al. 2025; Gödel 1931 and 1951; Hameroff and Penrose 2014; Leibniz 1898; Lewis 1972 and 1980; Lodge 2014; Lycan 1987; Marr 1982; Nagel 1974; Penrose 1989, 1994, and 1996; Putnam 1960, 1967, 1975, and 1988; Ryle 1949; Searle 1980, 1984, and 1992; Shagrir 2022; Shieber 2014; Thompson 2007; Turing 1936, 1939, 1947, and 1950; Wang 1974."
+  notes:
+    - "The theorems of Reinhardt and Carlson, and Koellner’s use of them, are stated from memory. Only the abstract of Koellner’s papers was seen."
+    - "The sentence on Block 1980 is a reconstruction from memory. Maudlin’s Olympia and Searle’s later premises are also described from memory."
+    - "Most one- or two-sentence accounts of other authors rest on general knowledge, and some on abstracts, among them those of Bechtel and Mundale, Godfrey-Smith 2009, Nieder et al., Schrimpf et al., Shevlin, Méloux et al., Chandaria et al., and Campero et al."
+    - "The last sixth of Hoel 2025 was not read."
+    - "The search for earlier statements of the merging series was a handful of web queries and a reading of one chapter of Chalmers, so “not found” is weak evidence that it is new."

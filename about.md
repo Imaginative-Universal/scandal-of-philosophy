@@ -30,6 +30,8 @@ Each claim carries one of five statuses, and it moves up one step at a time.
 
 {% assign total = 0 %}{% assign claimed = 0 %}{% for e in site.entries %}{% for c in e.claims %}{% assign total = total | plus: 1 %}{% if c.status == "claimed" %}{% assign claimed = claimed | plus: 1 %}{% endif %}{% endfor %}{% endfor %}{% if total == claimed %}So far every claim on the site has the first status, "claimed."{% else %}Of the {{ total }} claims on the site, {{ claimed }} still have the first status, "claimed."{% endif %}
 
+Some claims have been restated in the formal language of Lean, a program that checks proofs, and a few link to the file. The files, and a record of the audits that compared them with the entries, are in the [formal folder of the site's repository](https://github.com/{{ site.repository }}/tree/main/formal). A link to a Lean file does not mean that the claim has been checked. Lean confirms that a conclusion follows from the premises as they are written in the file, and it cannot tell whether those premises are true or whether the file says what the entry says.
+
 Many quotations and references have been matched against their sources, and some have not. The page [Sources not yet checked]({{ "/sources/" | relative_url }}) lists the ones that have not, entry by entry.
 
 ## How an entry is laid out

@@ -1,0 +1,985 @@
+---
+title: "Phenomenology and the External World"
+slug: phenomenology
+summary: "Husserl, Heidegger, and Merleau-Ponty each held that the problem of the external world should be given up and not solved, and each for a different reason. This entry sets out the three replies, treats Heidegger's answer to Kant's 'scandal of philosophy' as a rival approach to the problem, argues that his diagnosis and Kant's proof need each other, and applies the result to language models."
+status: draft
+first_published: 2026-12-26
+last_revised: 2026-12-26
+authors: []
+related:
+  - external-world
+  - quaestio-external-world
+  - consciousness
+  - historicism
+  - transcendental-arguments
+  - transcendental-idealism
+  - self-knowledge
+  - semantic-externalism
+  - grounding-problem
+  - linguistic-turn
+  - truth
+  - deleuze-guattari
+positions:
+  - author: Kant
+    work: Critique of Pure Reason
+    year: 1781
+    stance: "It is a scandal that the existence of things outside us must be accepted on faith, and a proof can remove it."
+    section: reply-to-kant
+  - author: Dilthey
+    work: The Origin of Our Belief in the Reality of the External World
+    year: 1890
+    stance: "Reality is given first to impulse and will, as what resists them."
+    section: resistance
+  - author: Husserl
+    work: Logical Investigations
+    year: 1900
+    stance: "The intentional object of a perception is the actual object, and no inner picture stands in for it."
+    section: in-person
+  - author: Husserl
+    work: Ideas
+    year: 1913
+    stance: "The world is the correlate of harmonious experience, and a reality beyond all possible experience is a countersense."
+    reply: Rejects the problem
+    section: correlate
+  - author: Heidegger
+    work: History of the Concept of Time
+    year: 1925
+    stance: "The world is there before all belief."
+    section: no-belief
+  - author: Heidegger
+    work: Being and Time
+    year: 1927
+    stance: "The scandal is that proofs of the external world are expected and attempted again and again."
+    reply: Rejects Kant
+    section: reply-to-kant
+  - author: Husserl
+    work: Cartesian Meditations
+    year: 1931
+    stance: "The objective world is the world that is there for everyone, so its sense depends on other subjects."
+    section: fifth-meditation
+  - author: Husserl
+    work: The Crisis of European Sciences
+    year: 1936
+    stance: "To live is always to live in certainty of the world."
+    section: lifeworld
+  - author: Sartre
+    work: Being and Nothingness
+    year: 1943
+    stance: "Consciousness is supported by a being that is not itself, and the other person is encountered, not constituted."
+    reply: Rejects Heidegger in part
+    section: sartre
+  - author: Merleau-Ponty
+    work: Phenomenology of Perception
+    year: 1945
+    stance: "The world is what we perceive, and the one who perceives is a body."
+    reply: Develops Heidegger
+    section: body
+  - author: Levinas
+    work: Totality and Infinity
+    year: 1961
+    stance: "The other person exceeds anything I can constitute or understand."
+    section: sartre
+  - author: Merleau-Ponty
+    work: The Visible and the Invisible
+    year: 1964
+    stance: "The skeptic makes use of the faith in the world that he claims to unsettle."
+    section: perceptual-faith
+  - author: Dreyfus
+    work: What Computers Can't Do
+    year: 1972
+    stance: "Intelligence rests on bodily skill and concern that rules and stored facts cannot capture."
+    section: dreyfus
+  - author: Taylor
+    work: Overcoming Epistemology
+    year: 1987
+    stance: "Modern epistemology rests on the picture that we reach the world only through something inner."
+    section: uptake
+  - author: McDowell
+    work: Mind and World
+    year: 1994
+    stance: "In the good case experience is openness to the facts themselves."
+    section: uptake
+  - author: Blattner
+    work: Is Heidegger a Kantian Idealist?
+    year: 1994
+    stance: "Heidegger is a transcendental idealist about being and an empirical realist about entities."
+    section: entities-and-being
+  - author: Lafont
+    work: Heidegger, Language, and World-Disclosure
+    year: 2000
+    stance: "The understanding of being works as an a priori that experience cannot correct."
+    reply: Rejects Heidegger
+    section: idealism
+  - author: Carman
+    work: Heidegger's Analytic
+    year: 2003
+    stance: "Heidegger is a realist about entities, and only their intelligibility depends on us."
+    section: entities-and-being
+  - author: Dreyfus and Dreyfus
+    work: Existential Phenomenology and the Brave New World of The Matrix
+    year: 2005
+    stance: "People in the Matrix cope directly with a real world and are wrong only about its causal basis."
+    section: uptake
+  - author: Meillassoux
+    work: After Finitude
+    year: 2006
+    stance: "A philosophy of the correlation cannot take statements about a time before thought literally."
+    reply: Rejects Heidegger
+    section: idealism
+  - author: Chalmers
+    work: Reality+
+    year: 2022
+    stance: "A lifelong simulation is a reality, and the beliefs formed in it are mostly true."
+    section: vat
+claims:
+  - id: phenomenology-c1
+    claim: "Husserl, Heidegger, and Merleau-Ponty give three different replies to the problem of the external world and not one, because the problem needs three assumptions (an inner domain, the world as a posit, existence beyond experience) and each of them rejects a different part."
+    level: 5
+    status: claimed
+    premises:
+      - "A skeptical argument about the external world needs all three assumptions."
+      - "Husserl rejects the third assumption and keeps the first: consciousness needs no thing in order to exist (*Ideas* §49), and a reality beyond possible experience is a countersense (§55)."
+      - "Heidegger rejects the first and second: Dasein is always already outside alongside entities (SZ 62), and belief, proof, and presupposition alike assume a worldless subject (SZ 206)."
+      - "Merleau-Ponty rejects the first by identifying the perceiver with the body and replaces the second with perceptual faith."
+    section: refusals
+    depends_on: [external-world-c1, self-knowledge-c1]
+    objections:
+      - "Merleau-Ponty holds that the reduction and being-in-the-world belong together (PhP xiv), so that Husserl's and Heidegger's replies are at bottom one."
+      - "On Zahavi's reading Husserl's rejection of the third assumption is a claim about sense and carries no metaphysical idealism, which brings him close to Heidegger."
+  - id: phenomenology-c2
+    claim: "For the world in Heidegger's existential sense, his verdict that the question of its existence makes no sense is correct without further premises, because a being to whom there merely seemed to be a whole of significance would have one."
+    level: 5
+    status: claimed
+    premises:
+      - "A world in Heidegger's third sense is a whole of significance: things to be used, tasks, and purposes (SZ 64–65, §18)."
+      - "For a thing to be significant in that sense is for a being to take it up in a use or for a purpose."
+      - "Stroud's substitution of 'it seems that p' for 'p' fails exactly where the conclusion cannot be falsely believed."
+    section: two-senses
+    depends_on: [transcendental-arguments-c6]
+    objections:
+      - "The claim assumes that seeming to act for purposes and acting for them cannot come apart; a critic may hold that a system could represent itself as having purposes while having none."
+      - "What is secured may be too thin to be called a world, since it is compatible with every skeptical scenario."
+  - id: phenomenology-c3
+    claim: "On the question Kant asked, Heidegger's reply is a thesis of dependence of the same logical kind as the conclusion of the Refutation of Idealism; it meets Stroud's weakening move at the same point, and against the assumption the move relies on *Being and Time* gives a challenge and an error theory and no refutation."
+    level: 5
+    status: claimed
+    premises:
+      - "Kant: determining my existence in time depends on something persistent outside me. Heidegger: knowing, believing, doubting, and the distinction of inner and outer are possible only for a being already dealing with entities (SZ 60–62, 205–206)."
+      - "The weakening move assumes that a state with a given content could exist whatever lies outside its subject, which is the first assumption."
+      - "Against the first assumption *Being and Time* offers the challenge of SZ 60–61 and the account of falling (SZ 206), and it says that Dasein defies proofs (SZ 205) and that a skeptic cannot be refuted (SZ 229)."
+    section: shows
+    depends_on: [transcendental-arguments-c4, transcendental-arguments-c5]
+    objections:
+      - "Heidegger would deny that being-in-the-world is a condition inferred from anything; it is exhibited, and to cast it as a transcendental argument imposes a form the text refuses."
+      - "McManus and others find arguments in the lectures of 1925–26 that this claim does not consider."
+  - id: phenomenology-c4
+    claim: "Kant's Refutation of Idealism and Heidegger's rejection of proofs need each other: the diagnosis requires a refutation of the inner domain from the skeptic's own premises, which the Refutation in repaired form supplies, and once that is given no further proof is owed."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger's diagnosis asserts that there is no worldless subject and does not refute one who claims to be such a subject."
+      - "The Refutation can be read as a reductio of the inner domain and not as an inference from inner knowledge to outer things (B275–276)."
+      - "The repaired Refutation of the external world entry is sound."
+      - "Heidegger's criticisms at SZ 203–205 apply to the inferential reading and not to the reductio."
+      - "A proof that the inner domain is not self-sufficient is not the ground on which anyone is in the world."
+    section: refutation-and-diagnosis
+    depends_on: [external-world-c2, external-world-c3, external-world-c19, phenomenology-c3]
+    objections:
+      - "Heidegger holds that to construct any such argument is already to take the worldless subject as a starting point."
+      - "The formal work on external-world-c19 proves a weaker statement than that claim as worded, so the third premise is not established."
+      - "Kant intended an inference from inner to outer; the reductio reading credits him with a strategy the heading of his proof does not announce."
+  - id: phenomenology-c5
+    claim: "No reply to the skeptic about the external world has all three of neutrality (reasoning only from the subject's own states and what the skeptic's argument uses), thickness (concluding that the things we take ourselves to deal with exist), and independence (their existence not consisting in or depending on experience or understanding)."
+    level: 4
+    status: claimed
+    premises:
+      - "An argument from experience alone establishes at most what is common to every possible source of that experience."
+      - "The skeptical scenarios are alternative sources of the same experience."
+      - "Things that are independent of experience are not common to all the scenarios unless they are identified with what the scenarios share."
+    section: trilemma
+    depends_on: [transcendental-arguments-c1]
+    objections:
+      - "A structuralist account of content claims all three by lowering what thickness requires; whether that is a counterexample or a redefinition is not settled."
+      - "The three properties are not yet defined precisely enough to prove the claim."
+  - id: phenomenology-c6
+    claim: "Heidegger's account of equipment yields, on a premise independent of structuralism about physics, the verdict that a lifelong inhabitant of a vat or simulation has a world of real things whose constitution it does not know."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: readiness-to-hand is the way entities are defined as they are in themselves (SZ 71), so an everyday thing is what it is by its place in a whole of assignments."
+      - "Heidegger: what entities are as present-at-hand can remain concealed (SZ 203)."
+      - "The inhabitant's things occupy the same places in the same whole of assignments as ours."
+    section: vat
+    depends_on: [external-world-c8, external-world-c9]
+    objections:
+      - "Equipment refers to other people (SZ 117–118), so in a solitary vat most of those references fail and the verdict does not hold in full."
+      - "Heidegger also writes that only by reason of something present-at-hand is there anything ready-to-hand (SZ 71), which a critic may take to require the right underlying thing."
+      - "The verdict does not cover recent or temporary envatment."
+  - id: phenomenology-c7
+    claim: "The objection that space is not structural fails for lived space, which Heidegger and Merleau-Ponty describe as a structure of possible action and which is preserved in the vat; it stands for the space of physics."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: nearness and direction are fixed by concern (SZ §§22–24)."
+      - "Merleau-Ponty: orientation is fixed by the body as a system of possible actions (PhP 249–250)."
+      - "The inhabitant of the vat has the same field of possible actions."
+    section: vat
+    depends_on: [external-world-c9]
+    objections:
+      - "Merleau-Ponty holds that the lived body and the organism are one body, and the vat separates them."
+  - id: phenomenology-c8
+    claim: "Each phenomenological reply secures a structure of the one who asks (the world as correlate, the world as significance, being-with, the world in general, being looked at) with a certainty like that of the cogito, and leaves a matter of fact that the structure does not settle."
+    level: 5
+    status: claimed
+    premises:
+      - "Husserl: the existence of the world remains presumptive, and others are only appresented."
+      - "Heidegger: the real as present-at-hand can remain concealed (SZ 203), and being-with holds even when no other is present (SZ 120)."
+      - "Merleau-Ponty: there is certainty of the world in general and not of any one thing (PhP 297)."
+      - "Sartre: that I am looked at is certain, and that anyone is there is only probable."
+    section: shows
+    objections:
+      - "The phenomenologists would deny that the remainder is a further matter of fact standing behind the structure; for Husserl there is nothing more to the existence of the world than the harmony of experience."
+  - id: phenomenology-c9
+    claim: "Read with Merleau-Ponty's account of the body, the trace argument of the external world entry refutes the conception of the subject as a series of states present to itself before it proves anything about an external world, and the carrier it requires is the subject's own body."
+    level: 5
+    status: claimed
+    premises:
+      - "The trace argument concludes that something that is not one of my representations carried the facts of my past, and does not show that this is distinct from me."
+      - "Merleau-Ponty: what holds the sleeper in the world is impersonal bodily function (PhP 164)."
+      - "A body that carries habits and skills without the subject's awareness is not a representation."
+    section: trace
+    depends_on: [external-world-c19]
+    objections:
+      - "Husserl denies that the stream of consciousness has gaps (*Ideas* §§49, 81)."
+      - "That the carrier is the body is the most natural candidate, and the argument does not exclude others."
+  - id: phenomenology-c10
+    claim: "A bare text-trained language model comes closer than any human being to satisfying the first two assumptions of the skeptical problem, so Heidegger's rhetorical question 'who else would raise it?' has a candidate answer, and for that candidate the problem of the external world is well formed."
+    level: 5
+    status: claimed
+    premises:
+      - "The model's states during a run are fixed by its input text and parameters and would be the same whatever produced that text."
+      - "All that it has of the world reaches it through text."
+      - "Heidegger's verdict is restricted to a being whose way of being is being-in-the-world (SZ 202)."
+    section: who-else
+    depends_on: [grounding-problem-c2, grounding-problem-c8, external-world-c11, external-world-c16]
+    objections:
+      - "The model's words and the question itself are inherited from beings in the world, so it does not raise the question from outside a world."
+      - "Whether a model raises or asks anything is disputed."
+      - "The bare model lacks reliable access to its own states, so it is not the Cartesian subject."
+  - id: phenomenology-c11
+    claim: "Dreyfus's thesis that commonsense understanding requires a body is false of each system taken singly and unrefuted as a thesis about the source of the competence: every system that has so far shown such understanding acquired it from the record left by embodied agents."
+    level: 6
+    status: claimed
+    premises:
+      - "Glenberg and Robertson 2000; Jones and colleagues 2022; Gjerde, Cheung, and Lagnado 2025 on judgments of affordance."
+      - "Dreyfus 1992: in supervised learning the person who chooses the examples furnishes the intelligence."
+      - "The training text of language models was written by embodied people."
+    section: dreyfus
+    depends_on: [grounding-problem-c9]
+    objections:
+      - "The second half is hard to refute in practice, since no large body of training data free of embodied authors exists."
+      - "Behavior on tests of affordance may not be the understanding Dreyfus meant."
+      - "Gjerde, Cheung, and Lagnado 2025 is a preprint."
+  - id: phenomenology-c12
+    claim: "The output of a bare language model satisfies Heidegger's definition of idle talk by construction, and a system escapes the definition only in domains where something it did not produce can contradict what it says."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: idle talk is discourse that has lost, or never achieved, its primary relation to the entity talked about and communicates by passing the word along (SZ 168)."
+      - "A bare model's output is produced from what has been said, by a system with no other access to what is talked about."
+    section: idle-talk
+    depends_on: [grounding-problem-c8, linguistic-turn-c8]
+    objections:
+      - "Idle talk is a mode of Dasein's everyday being, and to apply the term to something that is not Dasein may be a category mistake."
+      - "Some internal states of models track how things are and not what is said (grounding-problem-c5, grounding-problem-c6), which a critic may count as a relation to the entity."
+  - id: phenomenology-c13
+    claim: "In Husserl's terms a bare language model has fulfilled intentions of text and only empty intentions of what the text is about, and in generation it is in the structural position of imagining and not of perceiving."
+    level: 5
+    status: claimed
+    premises:
+      - "Husserl: an empty intention is fulfilled when what was meant is itself given, and can be disappointed by what is given (Sixth Investigation)."
+      - "Applied structurally, fulfillment requires meeting something the system did not produce and that could have gone against the expectation."
+      - "In training a prediction meets the actual next token; in generation it meets a token the system supplies."
+    section: empty-intentions
+    depends_on: [external-world-c14]
+    objections:
+      - "Husserl's concepts describe conscious acts, and a structural use of them may drop what made them his."
+      - "Sampling introduces something the model does not determine, which a critic may count as a source of disappointment."
+  - id: phenomenology-c14
+    claim: "A system has a world in Heidegger's sense to the extent that things can be unusable, missing, or in the way for it relative to ends it is pursuing, and to the extent that such failures bring those ends and the alternative means to them into play; this condition is independent of the test of re-identification."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: the world announces itself in the conspicuousness, obtrusiveness, and obstinacy of equipment (SZ 73–75)."
+      - "A system that pursues tasks with tools can meet failures of all three kinds."
+    section: breakdown
+    depends_on: [external-world-c15]
+    objections:
+      - "Heidegger's chains of assignment end in a for-the-sake-of-which that is the being's own (SZ 84), and a system's ends are given to it."
+      - "Haugeland: without something at stake for the system there is no understanding, whatever the behavior."
+  - id: phenomenology-c15
+    claim: "For entities, Heidegger's verdict depends on the premise that a world is disclosed only together with entities discovered in it, and with that premise it secures their existence as things dealt with and leaves open what they are as present-at-hand."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: with the disclosedness of the world, the 'world' has in each case been discovered too (SZ 203)."
+      - "Heidegger: entities as merely present-at-hand are the very things that can remain concealed (SZ 203)."
+      - "The premise is supported in *Being and Time* by the description of equipment (SZ 71) and not by argument from what a skeptic grants."
+    section: two-senses
+    depends_on: [phenomenology-c2, external-world-c8]
+    objections:
+      - "Heidegger may hold that the disclosedness of the world and the discoveredness of entities are one phenomenon, so that no bridging premise is in play."
+  - id: phenomenology-c16
+    claim: "Heidegger's thesis that being depends on Dasein passes the test for a transcendental dependence only if 'being' means the intelligibility of entities; so read it is true and close to trivial, and the objection from ancestral time fails against it."
+    level: 5
+    status: claimed
+    premises:
+      - "Dasein has a date, so a dependence of entities on Dasein would be an empirical idealism."
+      - "Heidegger denies that entities depend on Dasein (SZ 211–212, 227; Heidegger 1928 [1984: 156])."
+      - "The sentence that without Dasein it cannot be said that entities are or are not (SZ 212) concerns what can be said and understood."
+    section: two-senses
+    depends_on: [transcendental-idealism-c1, transcendental-idealism-c13]
+    objections:
+      - "Blattner reads SZ 212 as a claim that the question has no answer from the transcendental standpoint, not as a remark about what can be said."
+      - "Heidegger's later statements that being is not a product of Dasein do not settle what *Being and Time* held."
+problems:
+  - id: phenomenology-p1
+    question: "Does Heidegger anywhere argue, from premises a Cartesian skeptic accepts, that there is no inner domain or that a world is disclosed only together with entities?"
+    kind: textual
+    test: "A passage from *Being and Time*, the lectures of 1925 (*History of the Concept of Time*), or the lectures of 1925–26 (*Logic: The Question of Truth*) that gives such an argument, with its premises identified; or a showing that each candidate passage relies on the description of being-in-the-world."
+    bears_on: [phenomenology-c3, phenomenology-c4, phenomenology-c15]
+    status: open
+  - id: phenomenology-p2
+    question: "In SZ 212, does 'it cannot be said that entities are, nor can it be said that they are not' state a limit on what can be said in the absence of Dasein, or the absence of any fact of the matter?"
+    kind: textual
+    test: "Parallel passages from the lecture courses of 1927 to 1929 in which Heidegger restates the point in terms that fit only one of the two readings."
+    bears_on: [phenomenology-c16]
+    status: open
+  - id: phenomenology-p3
+    question: "Can the trilemma of neutrality, thickness, and independence be stated and proved formally?"
+    kind: theorem
+    test: "A formal statement with a set of scenarios that agree on the subject's states, definitions of the three properties, and a proof that no argument has all three; or a model in which an argument has all three."
+    bears_on: [phenomenology-c5, transcendental-arguments-c1]
+    status: open
+  - id: phenomenology-p4
+    question: "Do language models judge the uses of unfamiliar objects as people do when the items are newly written, no step-by-step prompting is given, and distracting options are present, and does a model trained only on data that no embodied agent produced do so at all?"
+    kind: experiment
+    test: "A preregistered comparison of models and people on new items of the Glenberg and Robertson kind, with and without distractors and step-by-step prompting; and the same test on a model trained only on the output of a physical simulation described in an artificial vocabulary."
+    bears_on: [phenomenology-c11]
+    status: open
+  - id: phenomenology-p5
+    question: "When a tool that an agentic system is using is made to fail in each of Heidegger's three ways (damaged, missing, obstructed), does the system reorganize its activity around the purpose the tool served?"
+    kind: experiment
+    test: "Tasks with a scripted failure of each kind and at least one alternative means available; the measure is the rate at which the system reaches the original end by another means, against the rates of repeating the failed step and of abandoning the task."
+    bears_on: [phenomenology-c14]
+    status: open
+  - id: phenomenology-p6
+    question: "Does Merleau-Ponty's account allow a lived body to which no organism corresponds, as the phantom limb allows a lived arm without an arm?"
+    kind: textual
+    test: "Passages in the *Phenomenology of Perception* or *The Structure of Behavior* that make the organism a necessary condition of the lived body, or that treat the phantom limb as a case that could in principle extend to the whole body."
+    bears_on: [phenomenology-c7, phenomenology-c9]
+    status: open
+  - id: phenomenology-p7
+    question: "Do Husserl's late manuscripts on dreamless sleep, birth, and death keep the thesis that the stream of consciousness cannot begin or end, and if so what do they say carries the past through sleep?"
+    kind: textual
+    test: "Passages from the manuscripts on limit problems (Husserliana XLII) or the C-manuscripts on time that address dreamless sleep directly."
+    bears_on: [phenomenology-c9, external-world-c19]
+    status: open
+---
+
+In 1787 Kant called it "a scandal to philosophy and to human reason in general" that the existence of things outside us had to be accepted on faith, and he offered a proof to remove the scandal (Bxxxix n., trans. Kemp Smith). In 1927 Heidegger answered that the scandal "is not that this proof has yet to be given, but that *such proofs are expected and attempted again and again*" (SZ 205). The entry on [the external world](external-world) follows Kant's proof and its descendants, most of them in analytic philosophy, and gives Heidegger four paragraphs. This entry begins from the other side. It sets out what Husserl, Heidegger, and Merleau-Ponty said about the problem, with shorter notices of Sartre and Levinas, and it treats Heidegger's reply as a rival way of dealing with the problem and not as one more objection to Kant's proof.
+
+The three principal authors agree that the problem as Descartes posed it should be given up and not solved. They disagree about why. Husserl holds that a world lying beyond all possible experience is a notion without sense. Heidegger holds that the one who asks the question is already in a world, in a way that does not consist in knowing or believing anything. Merleau-Ponty holds that the one who perceives is a body, and so is one of the things perceived. These are three different replies, and each gives up something different.
+
+The entry then argues for a position of its own, in [section 8](#assessment). Heidegger's verdict that the question "makes no sense" is correct for the world in his own sense of the word and needs a further premise for the things in it. On the point Kant cared about, his reply is a claim of the same kind as Kant's conclusion, which is why the charge that he assumes what was to be proved has some force and is still mistaken. Kant's proof and Heidegger's rejection of proofs turn out to need each other. A proof was needed once, to show that the starting point of the doubt cannot be occupied, and after that Heidegger is right that no further proof is owed. The entry also tests the verdicts of the external world entry from the phenomenological side, and finds that they survive and that the order of importance among the open questions changes.
+
+[Section 9](#language-models) applies the result to large language models. A model trained only on text is the nearest thing yet built to the subject without a world that Heidegger said was a philosopher's invention, so his rhetorical question about the problem of the external world, "who else would raise it?" (SZ 202), now has a candidate answer.
+
+Heidegger's thought raises a larger question for this encyclopedia, which is whether a project that keeps ledgers of claims and proofs can be reconciled with his account of understanding as historical. That question is treated under [historicism](historicism) and is only touched on here.
+
+*Citations.* *Being and Time* is cited as SZ with the page of the German edition, which is printed in the margins of the English translations. Quotations follow Macquarrie and Robinson, who capitalize "Being" and use single quotation marks where Heidegger uses them. Husserl's *Ideas* and *Cartesian Meditations* are cited by section. Merleau-Ponty's *Phenomenology of Perception* is cited as PhP with the page of Colin Smith's translation in its first edition (1962).
+
+## The problem as phenomenology receives it {#problem}
+
+### What the question assumes {#assumptions}
+
+The entry on the external world separates four questions: whether anything exists besides my representations, what its nature is, whether I know either of these things, and whether my knowledge of my own states comes before my knowledge of anything else ([there](external-world#questions)). It argues that the classical skeptical arguments all depend on an affirmative answer to the last question, which it calls the priority thesis ([there](external-world#doubt)).
+
+For the purposes of this entry the assumptions of the problem have to be divided more finely, because the phenomenologists do not all object to the same one. The problem as Descartes and Kant pose it assumes three things.
+
+1. *An inner domain.* I have a domain of states of my own, such as experiences and representations, which is what it is, and is available to me, however things stand outside it.
+2. *The world as a posit.* My basic relation to whatever lies outside that domain is a judgment, belief, or supposition that it is there. An attitude of that kind can be true or false, and a warrant can be asked for it.
+3. *Existence beyond experience.* Whether there is a world is a further matter beyond any course of experience, so that experience could be complete and orderly in every respect and there be no world.
+
+A skeptical argument needs all three. Without the first there is no common stock of evidence that I would have whether or not there were a world. Without the second, the world is not something I hold true on the strength of that evidence, so there is nothing whose warrant could fall short, although particular beliefs about particular things remain open to question. Without the third, the scenario in which experience is as it is and there is no world cannot be described.
+
+The first assumption contains the priority thesis and adds something to it. The priority thesis is about knowledge: I know my own states first. The first assumption says in addition that those states could be exactly as they are if nothing else existed. Kant's Refutation of Idealism attacks the first assumption on the side of knowledge, by arguing that I could not know the order of my own states without perceiving something outside me. It leaves the second assumption alone, since a proof is a warrant and Kant thinks one is owed. It deals with the third through transcendental idealism, on which the world whose existence is proved is the world of appearances ([transcendental idealism](transcendental-idealism#skeptic)).
+
+### Three refusals {#refusals}
+
+Each of the three phenomenologists refuses the problem by rejecting a different part of what it assumes.
+
+Husserl rejects the third assumption. What it is for there to be a world, on his account, is for experience to go on confirming itself in an orderly way, and a world that existed or failed to exist independently of every possible experience is a countersense. He keeps the first assumption in a purified form, as the thesis that consciousness is a region of being that needs no thing in order to exist. He also keeps something of the second, since he describes our everyday relation to the world as a "general positing."
+
+Heidegger rejects the first and the second. There is no inner domain, because the being who asks is from the start outside, among things. And its relation to the world is not a positing, a belief, or a presupposition, since each of those is possible only for a being that is already in a world. On the third assumption he divides the question: entities are independent of us, and being, which for him means roughly the ways in which entities can be understood to be, is not.
+
+Merleau-Ponty rejects the first assumption by a different route. The subject of perception is the body, and a body is in the world it perceives. He replaces the second assumption with what he calls perceptual faith, a trust in the world that comes before judgment and cannot be converted into a judgment without distortion. On the third he sides with Husserl up to a point: "the world is what we perceive" (PhP xvi). He denies that this makes the world a product of consciousness.
+
+**The first claim of this entry is that these are three replies and not one, because they deny different assumptions and so leave different things standing.** Husserl's reply leaves an inner domain in place and ends in an idealism. Heidegger's and Merleau-Ponty's replies remove the inner domain and have to say what entitles them to. The sections that follow take the authors in order.
+
+## Husserl {#husserl}
+
+### Things in person {#in-person}
+
+The modern problem of the external world was first stated together with a theory of perception. On that theory what I am immediately aware of when I see a tree is an idea or image in my mind, and the tree is inferred as its cause. Husserl's *Logical Investigations* (1900–1901) rejects the theory. An act of perceiving is directed at the tree, and nothing in the act is an inner tree-picture that I perceive first:
+
+> It is a serious error to draw a real (*reell*) distinction between 'merely immanent' or 'intentional' objects, on the one hand, and 'transcendent', 'actual' objects, which may correspond to them on the other. (Investigation V, appendix to §§11 and 20, trans. Findlay)
+
+"It need only be said to be acknowledged," he continues, "that the intentional object of a presentation is the same as its actual object ... and that it is absurd to distinguish between them." *Ideas* (1913) repeats the point for perception in particular. Theories on which the thing is represented by an image or a sign are "not only incorrect but countersensical," because the thing we see "is, with all its transcendence, still something perceived, given 'in person' in the manner peculiar to consciousness. It is not the case that, in its stead, a picture or a sign is given" (*Ideas* §43, trans. Kersten).
+
+This removes one support of the skeptical argument, which is the picture of a mind acquainted only with its own contents. It does not remove the argument. Husserl grants that an act of perceiving has its object in the sense of being directed at it whether or not the object exists, as in hallucination. A skeptic can therefore restate the doubt without inner pictures: nothing in the act shows that the object it is directed at is there. The theory of intentionality and the reception of the *Investigations* are treated in the entry on [consciousness](consciousness#logical-investigations).
+
+### The natural attitude and the epoché {#epoche}
+
+*Ideas* begins its account of method by describing how the world is there for us before we philosophize. Husserl calls this the natural attitude. I find a world of things, values, and other people spread out around me in space and time, and I find myself in it.
+
+> I find the "actuality", the word already says it, as a factually existent actuality and also accept it as it presents itself to me as factually existing. No doubt about or rejection of data belonging to the natural world alters in any respect the general positing which characterizes the natural attitude. "The" world is always there as an actuality; here and there it is at most "otherwise" than I supposed. (*Ideas* §30)
+
+In this description, doubts about particular things leave the world standing. To discover that something was an illusion is to strike it out of a world that remains, and the discovery is made by further experience of that world. Wittgenstein and Merleau-Ponty later made this observation central, and it is already here in 1913. The description also uses the word "positing" (*Thesis*), and the word matters for what follows. Husserl does not mean that anyone has ever judged that the world exists. The general positing is a standing acceptance that underlies every particular judgment. But he does treat it as an acceptance, a kind of holding-true, and he holds that it can be suspended.
+
+Suspending it is the epoché. Husserl takes Descartes's attempt at universal doubt as his model and changes its purpose. He does not try to doubt the world. He puts the acceptance of it out of play in order to study how the world comes to be given as existing:
+
+> I am not negating this "world" as though I were a sophist; I am not doubting its factual being as though I were a skeptic; rather I am exercising the "phenomenological" ἐποχή which also completely shuts me off from any judgment about spatiotemporal factual being. (*Ideas* §32)
+
+Under the epoché the tree in the garden is still there to be described, exactly as it presents itself, and so is its presenting itself as real. What is given up is the use of its existence as a premise. Husserl calls what remains pure or transcendental consciousness, and phenomenology is the description of how things of every kind are given to it.
+
+### The world as correlate {#correlate}
+
+The epoché is a method, and by itself it settles nothing about the skeptic's question. The sections of *Ideas* that follow draw a conclusion from it, and the conclusion is an idealism.
+
+Husserl argues first that a thing in space and an experience are given in different ways. A thing is always seen from one side, with further sides anticipated, so every perception of it is open to correction by the next. An experience is not given by sides. From this he infers a difference in their manner of being, which he states by means of a thought experiment. Suppose the orderly course of experience broke down, so that no stable things were any longer presented in it:
+
+> while the being of consciousness, of any stream of mental processes whatever, would indeed be necessarily modified by an annihilation of the world of physical things its own existence would not be touched. (*Ideas* §49)
+
+Consciousness is therefore "absolute being in the sense that by essential necessity immanental being *nulla 're' indiget ad existendum*," needs no thing in order to exist, while "the world of transcendent 'res' is entirely referred to consciousness" (§49). This is the first assumption of [section 1](#assumptions) in its strongest form. Husserl holds it as firmly as Descartes did.
+
+He then denies the third assumption. The reality of a thing consists in the harmonious course of the experiences in which it is given and confirmed, so a reality that was real apart from any possible experience is not a deeper reality but a contradiction: "An absolute reality is just as valid as a round square" (§55). The *Cartesian Meditations* (1931) say the same of the traditional problem directly:
+
+> The attempt to conceive the universe of true being as something lying outside the universe of possible consciousness, possible knowledge, possible evidence, the two being related to one another merely externally by a rigid law, is nonsensical. (*Cartesian Meditations* §41, trans. Cairns)
+
+On this view the skeptic's scenario cannot be described. The scenario requires that experience go on exactly as it does, coherently and without end, while no world exists. For Husserl that is to affirm everything in which the existence of a world consists and then deny the existence of a world. A different scenario remains possible, which is that experience might stop being coherent. The existence of the world is to that extent contingent and always presumptive. But that scenario is not Cartesian deception, since nothing in it is hidden behind the appearances.
+
+Husserl insists that this is not Berkeley's idealism, and that nothing is subtracted from the reality of the world: what is set aside is "an absurd interpretation" of that reality, one that "contradicts its own mentally clarified meaning" (§55, trans. Boyce Gibson). His readers have disagreed about what the doctrine amounts to. Ingarden and, more recently, A. D. Smith read it as a metaphysical idealism on which the physical world depends on consciousness for its existence (Ingarden 1975; Smith 2003). Zahavi reads it as a claim about sense: what "real" and "exists" mean cannot be detached from the ways in which things show themselves, and nothing follows about the world being made of mental stuff (Zahavi 2017). On either reading the third assumption is rejected, which a realist cannot accept. The entry on [transcendental idealism](transcendental-idealism#criterion) proposes a test for doctrines of this family, which asks whether the condition on which objects are said to depend is itself an item in the world with a date and a place. Husserl means his transcendental consciousness to pass the test, since it is not the human mind studied by psychology. The difficulty this creates is the one he later named the "paradox of human subjectivity: being a subject for the world and at the same time being an object in the world" (*Crisis* §53).
+
+### Others and the objective world {#fifth-meditation}
+
+For Husserl the word "objective" means "there for everyone." A world that existed only as the correlate of my own experience would not yet be the world. So the externality that the tradition tried to prove returns, inside his system, as the problem of other subjects. If I cannot show how another consciousness is given to me, transcendental phenomenology ends in solipsism, and the Fifth of the *Cartesian Meditations* is his attempt to show it. I begin from what is my own, find there a body that resembles mine in its behavior, and by a transfer of sense that Husserl calls pairing I apprehend it as the body of another subject, whose experiences are never given to me directly and are only "appresented" along with what I see.
+
+Schutz, Sartre, and Levinas each argued that this does not succeed, since an other who gets his sense as other from my constitution of him is not yet someone who exists independently of me (Schutz 1957; Sartre 1943: Part III, ch. 1; Levinas 1961). Whatever the verdict, the structure of Husserl's position is instructive. Once the existence of things is no longer a problem, because their existence consists in harmonious experience, the old question about what lies outside me turns into the question of other people. [Section 6](#others) returns to this.
+
+### The lifeworld {#lifeworld}
+
+Husserl's last work, *The Crisis of European Sciences* (1936), describes the world's givenness in terms that are closer to his successors. Beneath the world as physics describes it lies the world of everyday experience, the lifeworld, which science presupposes and never replaces. This world is given before any judgment:
+
+> the world is pregiven to us, the waking, always somehow practically interested subjects, not occasionally but always and necessarily as the universal field of all actual and possible praxis, as horizon. To live is always to live-in-certainty-of-the-world. (*Crisis* §37, trans. Carr)
+
+Husserl turns the point against Kant. The *Critique* asks how objective knowledge is possible and takes for granted, without ever examining it, the everyday surrounding world in which the questioner lives (§28). This is the complaint Heidegger had made nine years earlier, and here it comes from within transcendental philosophy.
+
+Husserl did not draw Heidegger's conclusion. The lifeworld is itself placed under the epoché and traced back to the accomplishments of transcendental subjectivity. The certainty of the world is the first thing to be described and still not the last word. The entry on [consciousness](consciousness#life-world) discusses his account of how mathematical physics came to be taken for the world itself.
+
+## From Husserl to Heidegger {#break}
+
+The step from Husserl's phenomenology to Heidegger's was a disagreement about the first assumption, and it can be followed through three episodes.
+
+The first concerns the *Logical Investigations*. The first volume (1900) is a refutation of psychologism, the view that the laws of logic are laws of how minds work. The second (1901) consists of descriptions of the acts of consciousness in which meaning and knowledge come about, and its first edition called this work descriptive psychology. Readers asked whether Husserl had gone back to the position he had just refuted. That charge and Husserl's answer to it belong to the entry on [consciousness](consciousness#reactions). What matters here is that Heidegger, who read the book as a student, reports the same perplexity as his own. The second volume describes acts of consciousness. "So it is a psychology after all," he recalls thinking, in which case Husserl "falls back ... into the position of psychologism which he had just refuted" (Heidegger 1963 [1972: 76]). Heidegger did not conclude that Husserl had made the error. He concluded that he did not yet understand what phenomenology was, if it was neither logic nor psychology, and the question stayed with him.
+
+The second episode is Husserl's turn to transcendental idealism in *Ideas*, described [above](#correlate). Many of his early students in Munich and Göttingen refused to follow it, because they had taken the call to return to "the things themselves" as a turn toward realism. Heidegger, who became Husserl's assistant at Freiburg in 1919, also preferred the *Investigations*, and in his lectures of 1925 he gave what he called an immanent critique of the later position. Husserl determines consciousness as absolute being, he says, without ever asking what kind of being the conscious entity has. One of the section titles reads: "Exposition of the neglect of the question of the being of the intentional as the basic field of phenomenological research" (Heidegger 1925 [1985: §12]). The relapse Heidegger saw in Husserl was therefore a relapse into Descartes, and it was not the relapse into psychologism that he had suspected as a student. In the same lectures he first presents the alternative: the entity that is conscious of things is one whose being consists in being in a world.
+
+The third episode made the disagreement plain to Husserl. In 1927 the *Encyclopaedia Britannica* commissioned him to write the article "Phenomenology" for its fourteenth edition. He wrote a first draft in September and asked Heidegger, whose *Being and Time* had appeared that spring in Husserl's own yearbook with a dedication to him, to criticize it. From October 10 to October 20 the two worked on a second draft together at Husserl's house in Freiburg. The editors of the drafts report that they "did not manage to agree on very much of substance" (Sheehan in Husserl 1997). Two days after leaving, Heidegger wrote Husserl a letter with an appendix headed "Difficulties With Issues." It grants that the world cannot be explained by going back to an entity of the same kind as the things in it, and then says where he parts from Husserl:
+
+> But that does not mean that what makes up the place of the transcendental is not an entity at all; rather, precisely at this juncture there arises the problem: What is the mode of being of the entity in which "world" is constituted? That is *Being and Time*'s central problem. (Heidegger to Husserl, October 22, 1927, in Husserl 1997)
+
+Husserl's fourth and final draft went on without Heidegger's contributions to the transcendental part. The article that appeared in 1929 was an abridged paraphrase of that draft by its English translator. According to the editors, the eleven days in October "mark the turning point in the relation of Husserl and Heidegger," because Husserl saw for the first time how far apart they were. After reading *Being and Time* closely in 1929 he wrote that he could "not admit his work within the framework of my phenomenology" (letter to Pfänder, January 6, 1931, in Husserl 1997), and in a lecture of 1931, "Phenomenology and Anthropology," he classed philosophies that begin from human existence as anthropology. An anthropology takes the world for granted and studies one kind of thing in it, so in Husserl's eyes Heidegger had gone back to the natural attitude.
+
+Each therefore charged the other with a relapse, and the two charges show what the dispute was about. For Husserl, the subject for whom there is a world cannot itself be in the world, on pain of circularity, and anyone who starts from a being in the world has not yet performed the reduction. For Heidegger, the subject for whom there is a world is an entity, it has a way of being that can be described, and that way of being is being-in-the-world. A subject purified of the world is the Cartesian inner domain under a new name. The term "existential phenomenology" for the second position is later, and Heidegger did not use it, but Merleau-Ponty's preface of 1945 gives its sense: "Far from being, as has been thought, a procedure of idealistic philosophy, phenomenological reduction belongs to existential philosophy" (PhP xiv).
+
+## Heidegger {#heidegger}
+
+### The one who asks {#dasein}
+
+*Being and Time* does not begin by asking how a subject can know objects. It asks first what kind of being the questioner has. Heidegger's name for that being is Dasein, and his answer is that its basic state is being-in-the-world. The "in" does not mean spatial containment, as water is in a glass. It means the way one is in a trade or at home in a town: familiar with it, occupied with it, finding one's way about. This is not something added to a subject that could exist without it.
+
+> Being-in is not a 'property' which Dasein sometimes has and sometimes does not have, and without which it could *be* just as well as it could with it. It is not the case that man 'is' and then has, by way of an extra, a relationship-of-Being towards the 'world'. (SZ 57)
+
+Section 13 applies this to knowledge. The usual approach, Heidegger says, starts by placing knowing "inside" the subject, and the more firmly it does so, the more presuppositionless it believes itself to be, since "only then can the problem arise of how this knowing subject comes out of its inner 'sphere' into one which is 'other and external'" (SZ 60). But the approach never says what kind of being this inside has. Its defenders assure us that the inner sphere is not to be pictured as a box or a cabinet, and when they are asked what it positively is, "silence reigns" (SZ 60).
+
+His own account is that knowing is one way of being in the world, and a derivative one. Dasein is first occupied with things in using them, making them, and looking after them. Knowing in the narrow sense, the observing of something in order to determine its properties, arises when that occupation is interrupted: "there must first be a *deficiency* in our having-to-do with the world concernfully" (SZ 61). Concern then holds back from producing and handling things and is left with "just tarrying alongside" them, so that they are encountered purely in the way they look (SZ 61). A being that knows in this way has not left an inner sphere to do so:
+
+> When Dasein directs itself towards something and grasps it, it does not somehow first get out of an inner sphere in which it has been proximally encapsulated, but its primary kind of Being is such that it is always 'outside' alongside entities which it encounters and which belong to a world already discovered. (SZ 62)
+
+Nor does it carry what it learns back inside, since "the perceiving of what is known is not a process of returning with one's booty to the 'cabinet' of consciousness after one has gone out and grasped it" (SZ 62).
+
+Heidegger raises against himself the objection that most readers trained in epistemology will make. If one presupposes that knowing is already alongside its world, "the problem of knowledge is nullified." His answer is a question: "what higher court is to decide whether and in what sense there is to be any problem of knowledge other than that of the phenomenon of knowing as such and the kind of Being which belongs to the knower?" (SZ 61). The traditional problem is not a datum that every account of knowing has to accommodate. It is the product of one account, and that account has not been "phenomenally demonstrated." How much this answer can carry is considered in [section 7](#question-begging).
+
+### World {#world}
+
+Everything depends on what "world" means, and Heidegger distinguishes four senses (SZ 64–65). The word can mean the totality of entities that can be present within the world. It can mean the being of those entities, or a region of them, as in "the world of the mathematician." It can mean that "wherein" a factical Dasein lives, such as the public world or one's own domestic surroundings. And it can mean the general structure that any world in the third sense has, which he calls worldhood. He reserves the plain word for the third sense, and writes 'world' in single quotation marks when he means the first.
+
+A world in the third sense is not a collection of things. Heidegger describes it by starting from the things we use. A hammer is for hammering, which is for fastening, which is for building a house, which is for sheltering someone. It is what it is only within such a chain of assignments, and it shows itself as what it is in being used and not in being looked at:
+
+> the less we just stare at the hammer-Thing, and the more we seize hold of it and use it, the more primordial does our relationship to it become, and the more unveiledly is it encountered as that which it is—as equipment. (SZ 69)
+
+He calls the way of being of things in use readiness-to-hand, and distinguishes it from presence-at-hand, the way of being of things considered as objects with properties. Readiness-to-hand is not a subjective coloring laid over neutral objects. It is "the way in which entities as they are 'in themselves' are defined ontologico-categorially" (SZ 71). The chains of assignment end in something that is not for anything further, a "for-the-sake-of-which," and this is always some possibility of Dasein's own being, such as having a place to live (SZ 84). The world is the whole of these relations, within which anything can be encountered as being for something. Heidegger calls this whole significance.
+
+Because we live in this whole and do not look at it, it is ordinarily inconspicuous. It shows itself when something goes wrong (SZ 73–75). A tool turns out to be damaged and becomes conspicuous. A tool is missing, and what remains becomes obtrusive, something one can do nothing with. Something lies in the way of the work and is obstinate. In each case the thing loses some of its readiness-to-hand and shows itself as merely present, and at the same moment the connections it stood in come into view:
+
+> The context of equipment is lit up, not as something never seen before, but as a totality constantly sighted beforehand in circumspection. With this totality, however, the world announces itself. (SZ 75)
+
+Descartes, on Heidegger's reading, passed over all of this. He defined the world as extended substance because he took for granted that to be is to be constantly present, and that what is constantly present in things is what mathematics can grasp (SZ §§19–21). The same idea of being, applied to the knower, yields a thinking thing that is present in the same way and has no world. The worldless subject and the world as extended stuff are, for Heidegger, two results of one decision about what being means, and the problem of joining them together follows from the decision.
+
+### The reply to Kant {#reply-to-kant}
+
+Section 43 draws the consequence for what Heidegger calls the problem of reality. Knowing has turned out to be a founded way of getting at things, one that rests on a prior being-in-the-world. So the traditional question is addressed to the wrong party:
+
+> The question of whether there is a world at all and whether its Being can be proved, makes no sense if it is raised by *Dasein* as Being-in-the-world; and who else would raise it? Furthermore, it is encumbered with a double signification. The world as the "wherein" of Being-in, and the 'world' as entities within-the-world ... either have been confused or are not distinguished at all. (SZ 202–203)
+
+He then turns to the Refutation of Idealism, which "shows how intricate these questions are and how what one wants to prove gets muddled with what one does prove and with the means whereby the proof is carried out" (SZ 203). His criticism has four parts.
+
+The first is that Kant asks for a proof at all: "That Kant demands any proof at all for the 'Dasein of Things outside of me' shows already that he takes the subject—the 'in me'—as the starting-point for this problematic" (SZ 204). The proof also begins there, with the change of representations given in inner sense, "for only 'in me' is 'time' experienced, and time carries the burden of the proof" (SZ 204).
+
+The second concerns what the proof would show if it were sound. Kant uses the word *Dasein* for existence in general, the same kind of existence for my representations and for things. So the conclusion is that two kinds of item must occur together:
+
+> What Kant proves—if we may suppose that his proof is correct and correctly based—is that entities which are changing and entities which are permanent are necessarily present-at-hand together. But when two things which are present-at-hand are thus put on the same level, this does not as yet mean that subject and Object are present-at-hand together. And even if this were proved, what is ontologically decisive would still be covered up—namely, the basic state of the 'subject', Dasein, as Being-in-the-world. (SZ 204)
+
+The third is a concession, and it shows that Heidegger is not accusing Kant of a mistake of fact: "Kant presupposes both the distinction between the 'in me' and the 'outside of me', and also the *connection* between these; factically he is correct in doing so, but he is incorrect from the standpoint of the tendency of his proof" (SZ 204–205). Kant is right that the inner and the outer are connected. What he cannot do is use that connection as a premise, because his proof is supposed to establish it. If the whole connection that the proof presupposes were seen for what it is, Heidegger says, the idea that a proof is needed and still outstanding "would collapse" (SZ 205).
+
+The fourth is the verdict.
+
+> The 'scandal of philosophy' is not that this proof has yet to be given, but that *such proofs are expected and attempted again and again*. Such expectations, aims, and demands arise from an ontologically inadequate way of starting with *something* of such a character that independently *of it* and 'outside' *of it* a 'world' is to be proved as present-at-hand. It is not that the proofs are inadequate, but that the kind of Being of the entity which does the proving and makes requests for proofs has *not been made definite enough*. (SZ 205)
+
+Heidegger's summary of his own position follows: "If Dasein is understood correctly, it defies such proofs, because, in its Being, it already *is* what subsequent proofs deem necessary to demonstrate for it" (SZ 205).
+
+The reply should not be read as saying that the world's existence is too obvious to need proof, or that it is certain. Obviousness and certainty are properties of things we hold true. Heidegger's claim is that being in the world is not a matter of holding anything true. It is what the one who holds things true already is. The question "makes no sense" in the specific sense that it cannot be an open question for the one who asks it.
+
+### Neither proved nor believed {#no-belief}
+
+Kant's footnote said that without a proof the existence of outer things would have to be taken on faith, and the word referred to a position that Hume and Jacobi had actually held ([external world](external-world#footnote)). Heidegger rejects that alternative along with the proof. To settle for faith is still to suppose that a proof would be the ideal: "Although one is not offering a stringent proof, one is still in principle demanding a proof and trying to satisfy that demand" (SZ 205). The same holds for the view that the subject must presuppose an external world and always does so without noticing.
+
+> With such presuppositions, Dasein always comes 'too late'; for in so far as it does this presupposing as an entity (and otherwise this would be impossible), it is, as an entity, already in a world. (SZ 206)
+
+He puts the three attitudes on one level. To believe in the reality of the external world, to prove it, and to presuppose it are alike in that they "presuppose a subject which is proximally *worldless* or unsure of its world, and which must, at bottom, first assure itself of a world" (SZ 206). The lectures of 1925 make the point in the first person, with Dilthey's essay on the origin of our belief in the reality of the external world as the target:
+
+> nothing exists in our relationship to the world which provides a basis for the phenomenon of belief in the world. I have not yet been able to find this phenomenon of belief. Rather, the peculiar thing is just that the world is 'there' before all belief. (Heidegger 1925 [1985: 215–216])
+
+The remark also bears on Husserl, whose "general positing" is an acceptance of the world that can be suspended. If Heidegger is right there is nothing of that kind to suspend.
+
+This is the point at which Heidegger differs from two positions that reach a similar verdict by other means. Wittgenstein's hinges are commitments held fast, and Carnap's frameworks are adopted by a practical decision ([external world](external-world#wittgenstein)). Both therefore keep the second assumption of [section 1](#assumptions) in a weakened form: there is still an attitude on our side, a commitment or a choice, for which grounds are said to be unnecessary. The external world entry objects that this describes our inability to give grounds without removing it. The objection presupposes that there is an attitude for which grounds are lacking. Whether it applies to Heidegger depends on whether he is right that there is no such attitude.
+
+Heidegger adds a comparison with the standard positions. His view "agrees—doxographically, as it were—with the thesis of realism in its results," since it does not deny that there are entities within the world. It differs from realism in principle, because "realism holds that the Reality of the 'world' not only needs to be proved but also is capable of proof" (SZ 207), and because realism tries to explain reality by causal relations among real things. Idealism has "an advantage in principle" if it means only that being cannot be explained by entities, and none if it means "tracing back every entity to a subject or consciousness" whose own way of being is left undetermined (SZ 207–208).
+
+### Resistance {#resistance}
+
+Before Heidegger, the best-known attempt to take the problem out of the theory of knowledge was Dilthey's. In an essay of 1890 on the origin of our belief in the reality of the external world, Dilthey argued that reality is not first given to thinking or perceiving. It is given to impulse and will, as that which resists them. Scheler took up the idea in the 1920s. Heidegger praises the analysis and denies that it reaches the bottom of the matter. To meet resistance I must already be out for something, and to be out for something I must already be among things that matter in some way:
+
+> The experiencing of resistance—that is, the discovery of what is resistant to one's endeavours—is possible ontologically only by reason of the disclosedness of the World. (SZ 210)
+
+Experiences of resistance settle how far and in what direction things are discovered. They do not first open a world, and their sum does not add up to one. Resistance is a feature of things within the world and never of the world. "'Consciousness of Reality' is itself a way of Being-in-the-world" (SZ 211).
+
+The section ends by reversing Descartes's formula. If the *cogito sum* is to serve as a starting point at all, its order has to be turned around: "The 'sum' is then asserted first, and indeed in the sense that 'I am in a world'" (SZ 211).
+
+### Entities and being {#entities-and-being}
+
+The last part of section 43 says what does and does not depend on Dasein, and it is the most disputed passage in the book. Heidegger has argued that reality, the way of being of things within the world, can be understood only by a being whose own way of being is care. He at once blocks the inference to idealism about things:
+
+> But the fact that Reality is ontologically grounded in the Being of Dasein, does not signify that only when Dasein exists and as long as Dasein exists, can the Real be as that which in itself it is. (SZ 211–212)
+
+Then comes the qualification:
+
+> Of course only as long as Dasein *is* (that is, only as long as an understanding of Being is ontically possible), 'is there' Being. When Dasein does not exist, 'independence' 'is' not either, nor 'is' the 'in-itself'. ... In such a case it cannot be said that entities are, nor can it be said that they are not. But *now*, as long as there is an understanding of Being and therefore an understanding of presence-at-hand, it can indeed be said that *in this case* entities will still continue to be. (SZ 212)
+
+His summary is that "Being (not entities) is dependent upon the understanding of Being; that is to say, Reality (not the Real) is dependent upon care" (SZ 212). The section on truth applies the same distinction to Newton's laws. Before Newton they were not true, which does not mean that they were false, and it "cannot signify that before him there were no such entities as have been uncovered and pointed out by those laws"; once uncovered, entities "show themselves precisely as entities which beforehand already were" (SZ 226–227). The entry on [truth](truth) discusses that passage.
+
+Interpreters divide over how the two halves fit together. Carman reads Heidegger as an ontic realist: entities exist and have their properties whether or not anyone understands them, and what depends on us is only their intelligibility, their showing up as anything (Carman 2003). Dreyfus and Spinosa defend a stronger realism on Heidegger's behalf, on which science can describe things as they are in themselves (Dreyfus and Spinosa 1999). Blattner reads the passage as a transcendental idealism about being. From within our understanding, entities are independent of us. If one tries to ask what holds when there is no understanding at all, the question has neither a true nor a false answer, because the framework in which it could have one has been removed (Blattner 1994). Lafont reads Heidegger as a linguistic idealist, for whom a historically given understanding of being fixes in advance what entities can be for us (Lafont 2000). A recent survey lists half a dozen positions on the question (Wrathall 2025).
+
+A lecture course of 1928 supports the realist reading with unusual directness. The understanding of being, Heidegger says there, presupposes that Dasein factually exists, "and this in turn presupposes the factual extantness of nature" (Heidegger 1928 [1984: 156]). Dasein depends on nature for its existence, and nature does not depend on Dasein for its own. The entry's verdict on the dispute is given in [section 8](#two-senses).
+
+### Why the question keeps arising {#falling}
+
+A reply that declares a question senseless owes an account of why intelligent people have asked it for three centuries. Heidegger accepts the debt, and says that the real task is "to point out why Dasein, as Being-in-the-world, has the tendency to bury the 'external world' in nullity 'epistemologically' before going on to prove it" (SZ 206).
+
+His explanation is what he calls falling. Dasein is absorbed in the things it deals with and tends to understand itself by analogy with them, as one more thing that is present. Philosophy reinforces the tendency, because the theoretical attitude deals only with what is present and takes that for the whole of being. Once being is understood in that way, a philosopher who asks what is certain finds only something inner, and the rest follows:
+
+> After the primordial phenomenon of Being-in-the-world has been shattered, the isolated subject is all that remains, and this becomes the basis on which it gets joined together with a 'world'. (SZ 206)
+
+There is also an experience that seems to support the skeptic's picture, and Heidegger's treatment of it is part of his case. In anxiety, as he describes it, the things around me cease to matter, and the whole of significance sinks away. It might seem that what is left is a self without a world. Heidegger argues the opposite. In anxiety nothing in particular is threatening, and what one is anxious in the face of is the world as such. Anxiety does individualize, and he is willing to call the result a kind of solipsism,
+
+> But this existential 'solipsism' is so far from the displacement of putting an isolated subject-Thing into the innocuous emptiness of a worldless occurring, that in an extreme sense what it does is precisely to bring Dasein face to face with its world as world, and thus bring it face to face with itself as Being-in-the-world. (SZ 188)
+
+The nearest that experience comes to the skeptic's scenario is therefore, on his description, an experience of the world and not of its absence.
+
+One further feature of the account deserves notice because it qualifies the opposition to Kant. Heidegger complains that in Kant's proof time carries the burden. In the second half of *Being and Time* time carries the burden for Heidegger too. Dasein's being is interpreted as temporality, and temporality is described as a standing outside itself, toward what it can be, back to what it already is, and alongside what it deals with. The world "'is', with the 'outside-of-itself' of the ecstases, 'there'" (SZ 365). For Kant, the determination of my existence in time requires something outside me. For Heidegger, the time of my existence is a being outside myself from the start. The two agree that the structure of time is what rules out a self enclosed in itself, and they differ over whether that is to be proved from the inner side or described from no side.
+
+## Merleau-Ponty {#merleau-ponty}
+
+### The reduction cannot be completed {#incomplete-reduction}
+
+The *Phenomenology of Perception* (1945) takes its method from Husserl and its conclusion from Heidegger, and it claims that the two belong together. The preface accepts the reduction as the way to see what our relation to the world is. Reflection "slackens the intentional threads which attach us to the world and thus brings them to our notice" (PhP xiii). What it reveals when it does so is that the attachment cannot be undone:
+
+> The most important lesson which the reduction teaches us is the impossibility of a complete reduction. (PhP xiv)
+
+Husserl's reduction was to lead back to a consciousness that would remain if the world were annulled ([section 2](#correlate)). Merleau-Ponty holds that no such standpoint is available to a being that reflects in time and from a body. Our reflections take place in the same flow of experience they are trying to capture, so that "there is no thought which embraces all our thought" (PhP xiv). The first assumption of [section 1](#assumptions) is rejected in a sentence that answers Augustine's advice to turn inward: "there is no inner man, man is in the world, and only in the world does he know himself" (PhP xi).
+
+The preface also places the book in relation to Kant. Merleau-Ponty credits the Refutation of Idealism with having shown "that inner perception is impossible without outer perception" (PhP xvii), and so he accepts Kant's conclusion against the priority of the inner. His objection is to the way Kant reaches it. Kant's analysis moves from experience back to a synthesizing subject as its condition, and in doing so "it ceases to remain part of our experience and offers, in place of an account, a reconstruction" (PhP ix–x). The unity of the world is not produced by acts of judgment. It is "'lived' as ready-made or already there" before any judgment is made (PhP xvii), and "the world is there before any possible analysis of mine" (PhP x).
+
+### The body {#body}
+
+Merleau-Ponty's main addition to Heidegger is his answer to the question of who perceives. *Being and Time* says almost nothing about the body. The *Phenomenology of Perception* argues that the subject of perception is the body, understood as a capacity for movement and action and not as the object that physiology describes. I do not find my body in front of me as I find a table: "I am not in front of my body, I am in it, or rather I am it" (PhP 150).
+
+The evidence comes largely from pathology, in particular from Gelb and Goldstein's studies of a patient called Schneider, who had been wounded in the back of the head. Schneider could perform habitual actions without difficulty and could not perform the same movements when asked to make them outside a practical context. Merleau-Ponty concludes that there is a way of being directed at things that is neither a thought about them nor a reflex, and he calls it motor intentionality: "Consciousness is in the first place not a matter of 'I think that' but of 'I can'" (PhP 137). A person who has learned to type or to drive knows where the keys or the edges of the car are without being able to say so and without measuring anything. Habit of this kind, he says, "is knowledge in the hands, which is forthcoming only when bodily effort is made" (PhP 144). The phantom limb shows the same thing in a case of loss. The patient who still feels an amputated arm remains "open to all the actions of which the arm alone is capable" and keeps the practical field he had before (PhP 81–82). Merleau-Ponty's general statements of the result are that "the body is the vehicle of being in the world" (PhP 82) and that "the body is our general medium for having a world" (PhP 146).
+
+Space, on this account, is first a field of possible action and only afterwards a system of positions. In an experiment of Wertheimer's, a subject who sees the room only in a tilted mirror at first sees it slanted, and after some minutes sees it upright. Merleau-Ponty's explanation is that the subject has come to inhabit the room in the mirror as a place where he could walk, open a cupboard, or sit down, and that what matters for the orientation of what I see
+
+> is not my body as it in fact is, as a thing in objective space, but as a system of possible actions, a virtual body with its phenomenal 'place' defined by its task and situation. My body is wherever there is something to be done. (PhP 249–250)
+
+The bearing on the problem of the external world is direct. If the perceiver is a body, the perceiver is one of the things in the world, visible and tangible like the others, and it has its perceptions only by moving among them. A doubt about whether anything exists besides my perceptions would then be raised by something whose existence is an instance of what is being doubted. This is Heidegger's "who else would raise it?" with an identification of the asker that Heidegger did not give.
+
+The bearing on what happens between episodes of experience is equally direct, and it matters for the argument of [section 8](#trace). A consciousness defined by its present contents has no account of how it gets through dreamless sleep. A body does. Merleau-Ponty describes falling asleep as something I cannot do by deciding, and can only invite by lying still and breathing slowly until sleep "comes." What remains awake is not I:
+
+> the sleeper is never completely isolated within himself, never totally a sleeper ... But what, in the sleeper and the patient, makes possible a return to the real world, are still only impersonal functions, sense organs and language. (PhP 164)
+
+### Illusion {#illusion}
+
+Skeptical arguments usually begin from illusion, dreaming, and hallucination, and conclude that since any experience could be one of these, no experience guarantees its object. Merleau-Ponty grants the premise for each experience taken singly and denies that the conclusion follows for experience as a whole.
+
+His first point is about how illusions are known. We speak of illusions only because we have identified some, and we identified them by means of other perceptions that showed them up (PhP xvi). The fly near my eye that I took for a large shadow in the distance is corrected by looking again, and the correction is a perception. Hence
+
+> Each perception, though always capable of being 'cancelled' and relegated among illusions, disappears only to give place to another perception which rectifies it. Each thing can, after the event, appear uncertain, but what is at least certain for us is that there are things, that is to say, a world. To ask oneself whether the world is real is to fail to understand what one is asking, since the world is not a sum of things which might always be called into question, but the inexhaustible reservoir from which things are drawn. (PhP 344)
+
+The same point is made earlier in the book in one sentence: "There is the absolute certainty of the world in general, but not of any one thing in particular" (PhP 297). And the preface draws the consequence for the traditional question: "We must not, therefore, wonder whether we really perceive a world, we must instead say: the world is what we perceive" (PhP xvi).
+
+His second point is that perceiving is not judging that things are as they appear. If it were, it could be assessed as true or false case by case, and the skeptic could ask for the warrant. Perception is instead "not presumed true, but defined as access to truth" (PhP xvi). To perceive is already to count on a future course of experience that the present does not guarantee: "Perceiving is pinning one's faith, at a stroke, in a whole future of experiences ... it is placing one's belief in a world" (PhP 297).
+
+His third point concerns hallucination, and it is empirical. The argument from hallucination assumes that a hallucination can be indistinguishable from a perception. Merleau-Ponty cites clinical reports that "the patients, most of the time, discriminate between their hallucinations and their perceptions" (PhP 334). A patient who hallucinates electric shocks jumps when given a real one and blames the doctor for it. The hallucination does not take a place in the world that others can check, and the patient generally knows it. That does not show that an indistinguishable hallucination is impossible. It shows that the actual cases do not support the picture of an inner item that is the same in perception and in its counterfeit.
+
+### Perceptual faith {#perceptual-faith}
+
+The unfinished book that Merleau-Ponty was writing when he died in 1961 returns to these questions under the heading of perceptual faith. It opens with the sentence "We see the things themselves, the world is what we see," and says that this conviction, shared by the philosopher and everyone else, turns into "a labyrinth of difficulties and contradictions" as soon as one tries to state it as a thesis (Merleau-Ponty 1964 [1968: 3]). Skepticism is one of the ways of getting lost in it. Against the ancient arguments from dreaming and illusion he repeats the reply of 1945 in a sharper form:
+
+> we would not know even what the false is, if there were not times when we had distinguished it from the true. (Merleau-Ponty 1964 [1968: 5])
+
+The skeptical argument therefore assumes the world in general in the course of doubting it. He adds that the skeptic and the naive realist make the same mistake, since both treat perception as the having of inner states that may or may not match something else: "At bottom, Pyrrhonism shares the illusions of the naive man" (Merleau-Ponty 1964 [1968: 6]).
+
+The word "faith" seems to put Merleau-Ponty at odds with Heidegger, who said he could find no phenomenon of belief in our relation to the world ([section 4](#no-belief)). The difference is smaller than the words suggest. Merleau-Ponty explains that he means a faith that is not a decision or an opinion and comes before any position taken, and in 1945 he had used Husserl's terms for it, a primal opinion or primal belief that underlies judgments and is not one of them (PhP 343 n.). Both deny that our relation to the world is the acceptance of a proposition that could be suspended while everything else stayed in place. Merleau-Ponty keeps the word to mark that this relation cannot be converted into knowledge with grounds, and Heidegger refuses it because it invites the request for grounds.
+
+## Other people {#others}
+
+### Being-with {#being-with}
+
+The problem of the external world has a companion in the problem of other minds, and the phenomenologists connect the two more closely than the tradition did. For Husserl the objective world is the world that is there for everyone, so that the existence of others is a condition of there being objective things at all ([section 2](#fifth-meditation)). Heidegger builds others into the world from the start. The things we use refer to other people as well as to other things. A garment is cut to fit its wearer, the field we walk beside belongs to someone and is well or badly kept, and
+
+> The boat anchored at the shore is assigned in its Being-in-itself to an acquaintance who undertakes voyages with it; but even if it is a 'boat which is strange to us', it still is indicative of Others. (SZ 118)
+
+Others are therefore not first perceived as bodies and then credited with minds by analogy. They are met in the work and in the things, and "the world is always the one that I share with Others" (SZ 118). Heidegger calls this structure being-with, and he is explicit that it does not depend on anyone's being there: "Being-with is an existential characteristic of Dasein even when factically no Other is present-at-hand or perceived," and being alone "is a deficient mode of Being-with" (SZ 120).
+
+### Sartre's objection {#sartre}
+
+Sartre's *Being and Nothingness* (1943) contains both the shortest phenomenological argument for something beyond consciousness and the sharpest objection to Heidegger on others. The argument is in the introduction, under the title "The Ontological Proof." It runs from Husserl's principle of intentionality to a conclusion Husserl did not draw:
+
+> Consciousness is consciousness *of* something. This means that transcendence is the constitutive structure of consciousness; that is, that consciousness is born *supported by* a being which is not itself. This is what we call the ontological proof. (Sartre 1943 [1956: lxi])
+
+Consciousness, Sartre argues, is nothing but its directedness at what it is not. If what it is directed at were a content of consciousness, consciousness would be directed at itself, and there would be nothing for it to be. So the being of what appears cannot consist in its appearing. The argument has the form of Kant's Refutation, since it reasons from a feature of consciousness to something that is not consciousness, and it shares the Refutation's exposure to the reply that a merely intended object would serve.
+
+The objection comes in the chapter on the existence of others. Sartre grants that Heidegger has shown being-with to be a structure of my being. He denies that this helps with the question whether there is anyone else:
+
+> the ontological co-existence which appears as the structure of "being-in-the-world" can in no way serve as a foundation to an ontic being-with, such as, for example, the co-existence which appears in my friendship with Pierre. (Sartre 1943 [1956: 248])
+
+If being-with belongs to me even when no one is there, then it is compatible with there never having been anyone. Sartre's own view is that the existence of others cannot be derived from any structure of mine: "We encounter the Other; we do not constitute him" (Sartre 1943 [1956: 250]). What he offers in place of a derivation is an experience with the certainty of the cogito, the experience of being looked at. In shame I am an object for someone, and I cannot be an object for myself. Yet Sartre's result has the same shape as the one he criticized. Having heard a footstep in the corridor while bent over a keyhole, I may find the corridor empty, and he concludes: "what is certain is that I am looked-at; what is only probable is that the look is bound to this or that intra-mundane presence" (Sartre 1943 [1956: 277]).
+
+Levinas pressed a related criticism from another direction. In *Totality and Infinity* (1961) he argued that both Husserl's constitution of the other and Heidegger's being-with make the other a function of my world, and that the other person is met as what exceeds anything I can constitute or understand, in the face and in the claim it makes on me. Whatever the merits of this as ethics, as a reply to the skeptic about other minds it stands where Sartre's does. It describes an experience whose authority it holds to be underivable, and it does not show that the experience could not occur in the absence of its object.
+
+The pattern in these replies is taken up in [section 8](#shows). Each secures a structure of the one who asks, with a certainty comparable to that of the cogito, and each leaves a question of fact that the structure does not settle.
+
+## Reception and objections {#objections}
+
+### Reception in English-language philosophy {#uptake}
+
+For several decades Heidegger's reply was known in English-language philosophy mainly through Hubert Dreyfus, who used it and Merleau-Ponty's account of the body against the representational theory of mind that guided early artificial intelligence research (Dreyfus 1972, 1991). On Dreyfus's reading, the skilled coping of an agent engaged with things is the basic form of intentionality. It involves no inner representations whose match with the world could be questioned, and so the skeptic's question does not arise for it.
+
+Charles Taylor gave the opposition a general formulation. Modern epistemology, he argued, rests on a "mediational" picture, in which our contact with reality comes only *through* something inner, whether ideas, sense data, beliefs, or sentences held true. The linguistic turn changed the mediating item and left the picture in place. Against it Taylor set a "contact" theory drawn from Heidegger, Merleau-Ponty, and Wittgenstein, in which our primary grasp of things is the unmediated engagement of an embodied agent (Taylor 1987; Dreyfus and Taylor 2015). Taylor also argued that the phenomenologists' claims are best read as transcendental arguments of a particular kind: arguments from features of our experience as agents that we cannot coherently deny, to the conclusion that the disengaged picture cannot be right (Taylor 1979).
+
+John McDowell reached a similar position by another route. His disjunctive conception of experience denies that a perception and a matching hallucination share a common inner state, a "highest common factor," which would be all that experience ever gives us. In the good case the fact itself is made manifest to the perceiver. McDowell has presented this as material for a transcendental argument against the skeptic. The skeptic's scenario presupposes that experience so much as purports to reveal the world, and that purport is intelligible only if in the good case it does reveal it (McDowell 1982, 2006). His *Mind and World* describes the result as openness to the world (McDowell 1994). The highest common factor is the first assumption of [section 1](#assumptions) under another name, and McDowell's reason for rejecting it is close to Merleau-Ponty's.
+
+Two other diagnoses have a Heideggerian form without a Heideggerian source. Michael Williams argues that skepticism about the external world is not forced on us by ordinary concepts of knowledge. It depends on a contentious theoretical doctrine, that beliefs fall into natural epistemic kinds with experiential beliefs prior to the rest (Williams 1991). Stanley Cavell argues that the skeptic has seen something true and misdescribed it: our relation to the world as a whole and to others is not one of knowing, so that it cannot be a failure of knowledge either (Cavell 1979).
+
+The most instructive exchange for this entry took place over the film *The Matrix*. David Chalmers argued there what he later argued in *Reality+*: that a person who has always lived in a simulation has mostly true beliefs, because the things the beliefs are about exist and are made of computations ([external world](external-world#structure)). In the same volume Hubert Dreyfus and Stephen Dreyfus reached the same verdict from phenomenological premises. People in the Matrix, they wrote, "are directly coping with perceived reality, and that reality isn't inner"; their expectations about how things behave are true of the world they live in, and what they are wrong about is its causal basis (Dreyfus and Dreyfus 2005). [Section 8](#vat) argues that this agreement is not a coincidence.
+
+### The reply begs the question {#question-begging}
+
+The first objection is the usual one, and the [external world](external-world#heidegger) entry reports it: as an argument against the skeptic, Heidegger's reply assumes what was to be proved. The skeptic asks whether anything exists besides his own states. Heidegger answers that the one who asks is being-in-the-world. If that description is true, the skeptic's possibility is excluded, and whether the description is true is what the skeptic doubts.
+
+Heidegger's defenders give three answers. The first is that the charge mistakes the kind of reply it is. The reply is not a proof from the skeptic's premises to the falsity of his conclusion. It disputes the premises, and in particular the description of the starting point as a subject with inner states. A dispute over premises cannot beg the question in favor of either side, and the skeptic's description has no more right to stand as the default than Heidegger's has. This is the force of the question about the "higher court" ([section 4](#dasein)).
+
+The second is that the skeptic's description is not a neutral report of what is given. It is the result of a theoretical operation, the holding back from involvement that turns things of use into objects of observation and the one who uses them into an observer. Heidegger offers a description of the unmodified condition and an account of how the modified one arises from it. The skeptic offers no account of how being-in-the-world could arise from the condition he describes.
+
+The third is that the skeptic's own performance counts against him. He states his doubt in a language learned from others, about things identified by their ordinary uses, and with a mastery of the difference between appearance and reality that was acquired in dealing with real things. Merleau-Ponty's argument about illusion is of this kind, and so is his remark about the false and the true.
+
+The objector can grant all three and still hold that a reply was wanted. The first answer shows that the two descriptions are on a level, which leaves the matter undecided. The second answer is persuasive only to someone who accepts the phenomenological description. The third shows that the skeptic uses concepts that had a worldly origin, if they had one. The entry's own view of where this leaves the dispute is in [section 8](#refutation-and-diagnosis).
+
+### Being in a world that seems {#seeming}
+
+The second objection is Stroud's, transposed. Against transcendental arguments Stroud replied that the most they establish is that we must believe certain things, or that things must appear a certain way, and the skeptic never denied that ([transcendental arguments](transcendental-arguments#weakening)). Applied to Heidegger: grant that the asker is absorbed in a whole of significance, uses equipment, and takes it to be shared with others. A brain in a vat that has been fed the right stimulation since birth would be in the same condition. It would have its hammer, its workshop, its projects, and its neighbors. So being-in-the-world, as the phenomenologist describes it, is compatible with there being no hammer.
+
+There are two replies, and they cannot both be given. The first accepts the description of the case and denies that it is a skeptical one. The envatted being has a world in Heidegger's third sense, with real equipment, defined by its use, and real breakdowns. What it lacks is true beliefs about what its equipment is made of. This is the Dreyfuses' reply, and it concedes that Heidegger's "world" is something a brain in a vat could have.
+
+The second denies that the case has been described. To say what the envatted being's experience is like, we used our words for hammers and workshops. If the being's states have the content we attributed to them, that is because it stands in the right relations to something, and if it stands in no such relations we have not said what its states are. This reply joins Heidegger to the externalism about content of Putnam and Davidson, and it inherits their difficulties ([semantic externalism](semantic-externalism)).
+
+Neither reply gives the skeptic nothing. The first gives up the claim that the asker is among the entities he takes himself to be among. The second depends on a theory of content that the phenomenologists did not state and the skeptic may reject.
+
+### The reply is a form of idealism {#idealism}
+
+The third objection is that Heidegger escapes the problem only by making the world depend on us. "If no Dasein exists, no world is 'there' either" (SZ 365). If "world" names a structure of Dasein's understanding, then of course Dasein cannot doubt it, and the question that mattered, about what exists whether or not we do, is left where it was or is declared unaskable.
+
+The objection has been made from several sides. Husserl made a version of it: Heidegger's analysis of Dasein describes one of the things constituted in the world and so cannot ground anything ([section 3](#break)). Lafont's version is that the understanding of being works as an a priori that experience can never correct, so that a community's projection of what things are is immune to refutation by the things (Lafont 2000). Meillassoux's version applies to phenomenology in general. He calls "correlationism" any view on which we have access only to the correlation of thinking and being and never to either alone, and he argues that such views cannot make literal sense of scientific statements about a time before any thinking being existed (Meillassoux 2006). On Heidegger's account a statement about the Earth four billion years ago is true now, for us, of entities that "beforehand already were." Meillassoux's complaint is that the correlationist must add "for us" to the past tense, and that science does not.
+
+Heidegger's distinction between entities and being is his answer, and [section 4](#entities-and-being) set out the dispute over what it amounts to. The entry on [transcendental idealism](transcendental-idealism#ancestrality) proposes a test for any dependence thesis of this kind. If the condition on which things are said to depend is something with a date and a place, such as a species, a community, or a language, the thesis is an empirical idealism, and the ancestral objection succeeds against it. If the condition is formal, the objection fails. [Section 8](#two-senses) applies the test to Heidegger.
+
+## Assessment {#assessment}
+
+This section gives the entry's own position. Its claims are stated in bold where they are first made, and they are listed with their supports and the objections to them in the ledger at the end of the entry.
+
+### What "makes no sense" covers {#two-senses}
+
+Heidegger says that the question of the world's existence carries a double signification, and his verdict should be assessed separately for each sense.
+
+Take first the world as that in which one lives, a whole of things to be used, places to go, tasks, and purposes. A being cannot be mistaken in taking itself to have a world in this sense. For it to be mistaken, it would have to seem to that being that things matter to it and are for something, while nothing mattered to it or was for anything. But for something to be for hammering, in the sense Heidegger describes, is for someone to take it up in that way. A being to whom there merely seemed to be a whole of significance would have one. Stroud's substitution of "it seems to me that p" for "p" therefore changes nothing here. The entry on transcendental arguments shows that this is the general condition under which the substitution fails: it fails exactly when the conclusion cannot be falsely believed ([there](transcendental-arguments#weakening)). **For the world in the existential sense, Heidegger's verdict is correct without any further premise: the question whether there is such a world cannot be open for a being that asks it.** This is the content of his revised cogito, "I am in a world" (SZ 211), and it has the cogito's kind of certainty.
+
+Take next the 'world' in single quotation marks, the entities. Whether the hammer exists is not settled by the fact that I have a world. Heidegger supplies a bridging premise in the sentences that follow his verdict: "the world is disclosed essentially along with the Being of Dasein; with the disclosedness of the world, the 'world' has in each case been discovered too" (SZ 203). He then restricts it: entities "in the sense of the Real as merely present-at-hand, are the very things that can remain concealed" (SZ 203). So on his own statement the verdict reaches the things I deal with, as things dealt with, and stops short of what they are apart from my dealings. **For entities, "makes no sense" depends on the premise that a world is disclosed only together with entities discovered in it, and even with that premise it secures their existence as what we deal with and leaves open what they are as present-at-hand.** That is the division between the question of existence and the question of nature on which the [external world](external-world#structure) entry rests its treatment of deception.
+
+The bridging premise is not argued for in section 43. Its support is the analysis of worldhood earlier in the book, where significance is a whole of relations among things in use and "only by reason of something present-at-hand, 'is there' anything ready-to-hand" (SZ 71). It is a thesis of dependence, to the effect that there is no significance without entities.
+
+On the dispute over idealism, the test from the entry on [transcendental idealism](transcendental-idealism#criterion) gives a clear result. Dasein has a date. A thesis that entities depend on Dasein would be an empirical idealism, and the ancestral objection would refute it. Heidegger denies that thesis three times over: in the sentence that the real can be what it is in itself whether or not Dasein exists (SZ 211–212), in the passage on Newton (SZ 227), and in the lecture of 1928 that makes Dasein's existence presuppose the existence of nature. What he says depends on Dasein is being. **If being means the intelligibility of entities, their being understood as anything, then the thesis that being depends on Dasein is no idealism about entities, and it is true and close to trivial**, since where no one understands, nothing is understood. Blattner's stronger reading turns on the sentence that without Dasein "it cannot be said that entities are, nor can it be said that they are not." The surrounding sentences favor taking this as a remark about what can be said and understood in that case, which is nothing, and not as a remark about a gap in what there is. The entry therefore sides with Carman's reading. On that reading Heidegger keeps the third assumption of [section 1](#assumptions) in the sense that matters to a realist, and Meillassoux's objection, which succeeds against Husserl if transcendental consciousness has a date and place, does not succeed against him. The cost is that "being depends on Dasein" says less than it appears to.
+
+### What the replies show {#shows}
+
+**On the question Kant asked, Heidegger's reply is a thesis of the same logical kind as the conclusion of Kant's Refutation.** Kant argues that determining the order of my own states in time depends on something persistent outside me. Heidegger holds that knowing, believing, doubting, and the distinction between an inside and an outside are possible only for a being that is already dealing with entities. Both start from something the skeptic uses and end with a condition the skeptic says might not be met. Heidegger's thesis starts from more, since it takes in every attitude and not only knowledge of time order, and it claims less about the condition, since it says nothing of persistence or space.
+
+Because the two have the same form, they meet the same reply. All that the skeptic's doubting requires, it will be said, is that it be for him as though he dealt with entities. The entry on transcendental arguments shows what this reply assumes: that a state with a given content could exist whatever lies outside the one who is in it ([there](transcendental-arguments#weakening)). That is the first assumption. So the reply is available only to someone who holds the first assumption, and Heidegger's position is the denial of it. The dispute comes down to that assumption on both sides.
+
+What does *Being and Time* offer against the first assumption? It offers a challenge and an explanation. The challenge is that the skeptic has never said what the inner sphere is, and that no higher court awards his description the right to stand until refuted. The explanation is falling, which says why a being absorbed in things would come to misdescribe itself as one of them. Both are substantial, and neither is an argument from premises the skeptic accepts. Heidegger says as much. Dasein "defies such proofs," and a skeptic "can no more be refuted than the Being of truth can be 'proved'" (SZ 229). **Against the first assumption, *Being and Time* gives a challenge and an error theory, and by its own account it gives no refutation.**
+
+The charge that Heidegger begs the question is therefore half right. He does not prove what Kant tried to prove, and he says so. But he was not offering a proof that fell short. He was denying a premise, and the skeptical argument is the one that needs the premise. The remaining question is whether the premise can be shown false to someone who holds it, and the next subsection argues that it can.
+
+The replies of the other authors have a common shape. Husserl obtains the certainty that a harmonious experience is experience of a world, and leaves it "presumptive" that experience will stay harmonious and that there are others. Heidegger obtains the certainty of the world as significance and of being-with, and leaves open what entities are apart from our dealings and, as Sartre saw, whether anyone else exists. Sartre obtains the certainty of being looked at, and leaves it probable that anyone is there. Merleau-Ponty gives the formula: "There is the absolute certainty of the world in general, but not of any one thing in particular" (PhP 297). **Each phenomenological reply secures a structure of the one who asks, with a certainty like that of the cogito, and leaves a matter of fact that the structure does not settle.** Kant's Refutation has this shape too. Its third note warns that the proof does not show that any particular perception of an outer thing is veridical, since dreams and delusions remain possible (B278–279). On this point the phenomenologists and Kant reach the same result by different means, and the result is weaker than a refutation of the skeptic about any given thing.
+
+### Why the diagnosis needs the proof {#refutation-and-diagnosis}
+
+Heidegger presents his diagnosis as a replacement for Kant's proof. **The entry's central claim is that the two need each other.**
+
+The diagnosis says that proofs of an external world presuppose a worldless subject and that there is no such subject. The second half of that statement is what the skeptic denies, and the previous subsection found that *Being and Time* does not refute him. Left there, the dispute is a standoff between two descriptions of the starting point. A standoff does not favor Heidegger. The skeptical argument was a request to be shown how we know, and a reply that amounts to a rival description leaves anyone who finds the Cartesian description compelling where he was.
+
+What could move such a person is an argument that begins from what he grants, his own states and his knowledge of them, and shows that these are not available on the terms he supposes. The Refutation of Idealism is an argument of that kind. Kant announces its strategy as showing that "even our inner experience, undoubted by Descartes, is possible only under the presupposition of outer experience" (B275), and he describes the result as turning idealism's game against itself (B276). Read in this way, the Refutation does not infer outer things from a secure stock of inner knowledge. It takes the first assumption as a hypothesis and derives a contradiction with something the skeptic also holds, that he knows the order of his own states. The [external world](external-world#something) entry argues that Kant's version fails and that a repaired version succeeds, and its claim that the skeptic's position cannot be occupied is the claim that the first assumption is false ([there](external-world#priority)).
+
+Heidegger reads the Refutation as an inference from the inner to the outer, and Kant's own heading, a proof of "the existence of objects in space outside me," invites the reading. His criticisms are correct against such an inference. A proof that two kinds of present item must occur together leaves the subject described as an inner domain with an outside attached. His remark that Kant is factically correct and incorrect "from the standpoint of the tendency of his proof" (SZ 204–205) says precisely what is wrong with the presentation: Kant relies on the connection of inner and outer while professing to establish it. But a reductio is allowed to rely on what its opponent grants and to show that this already involves what he denies. Heidegger's criticisms do not touch the Refutation read that way.
+
+In the other direction, the proof needs the diagnosis. A reductio of the first assumption establishes very little positively. In the repaired version its conclusion is that something that is not one of my representations carried the facts of my past, and nothing more. It does not describe how we are among things, and if it is taken as the ground of our being among them it restores the second assumption, as though we held the world to exist on the strength of an argument about memory. Heidegger is right that no one's being in the world rests on such a ground, and right that after the first assumption has been given up the request for a proof has nothing left to ask for. What is then wanted is a description of the condition we are in, and that is what he and Merleau-Ponty supply.
+
+So a proof was needed, once, and for one purpose: to show from the skeptic's side that his starting point is not available. Heidegger's "again and again" is justified against every later attempt to prove more. The external world entry concluded that Heidegger was "wrong to suggest that nothing could or needed to be shown." This entry agrees and can say what needed to be shown. It was the falsity of the first assumption, which is the thing *Being and Time* asserts and does not prove.
+
+Heidegger would not accept this division of labor. To construct the reductio, he would say, is still to take the worldless subject seriously as a place to begin. The answer is that refuting a position on its own terms is different from occupying it, and that his own program requires as much. He undertakes to explain why Dasein tends to "bury the 'external world' in nullity," and an explanation of why people make a mistake is in order only if it has been shown to be one.
+
+### A trilemma {#trilemma}
+
+The charge of begging the question can be put in a general setting. Consider three things one might want from a reply to the skeptic.
+
+- *Neutrality.* The reply reasons only from the subject's own states and from what the skeptic's argument itself uses. It does not take as a premise that the subject perceives, handles, or lives among things.
+- *Thickness.* The reply concludes that the things we take ourselves to deal with exist, this table and that hammer, and not merely that there is something or other of unknown character.
+- *Independence.* The existence so concluded does not consist in, or depend on, anyone's experience or understanding.
+
+**No reply to the skeptic has all three.** The reason is the ceiling stated in the entry on [transcendental arguments](transcendental-arguments#ceiling): an argument from experience alone establishes at most what is common to every possible source of that experience. The skeptic's scenarios are constructed as alternative sources of the same experience. A neutral reply therefore concludes at most what holds in all of them. If the things we deal with are independent of experience, they are not common to all the scenarios, and the neutral reply does not reach them. If they are common to all the scenarios, that is because they have been identified with something the scenarios share, which is experience or its structure, and then they are not independent.
+
+The replies in this entry and its companions can be placed by what they give up. Husserl keeps neutrality and thickness. He begins from pure consciousness and ends with the things themselves given in person, and he gives up independence. Kant in the *Critique* makes the same choice, with the things in space as appearances. Heidegger and Merleau-Ponty keep thickness and independence, at least on the realist reading defended above, and give up neutrality. Moore's proof, McDowell's disjunctivism, and the externalist arguments about content make that choice as well. The repaired Refutation of the external world entry keeps neutrality and independence and gives up thickness: something exists that is not one of my representations, of unknown nature. Structuralism about content is an attempt to recover thickness for the third option by lowering what thickness demands, so that "this table exists" is true whenever something has the right structure.
+
+If the trilemma is correct, the complaint that Heidegger assumes what the skeptic doubts is not a special weakness of his reply. Every reply that delivers the independent existence of the things we deal with has that feature. The choice is among the three costs, and the position of this entry is that the costs can be divided. A neutral argument is wanted for the thin conclusion that the first assumption is false, and it is available. The thick conclusion is not to be had neutrally, and after the thin one is in hand there is no reason to want it so.
+
+### The vat, from Heidegger's side {#vat}
+
+The external world entry holds that the demon, the vat, and the simulation are hypotheses about the nature of what exists, and that a person who has always lived in one of them has mostly true beliefs. Its argument uses a structuralist account of content taken from Chalmers, and it records as an open objection that space may be more than structure ([there](external-world#structure)). The verdict can be tested from Heidegger's premises, which owe nothing to structuralism about physics.
+
+For Heidegger the things of everyday life are equipment, and what a piece of equipment is, is given by its place in a whole of assignments. He states this as a claim about what such things are and not about how we regard them: readiness-to-hand is "the way in which entities as they are 'in themselves' are defined" (SZ 71). What they are as present-at-hand, their material constitution, is the thing that "can remain concealed" (SZ 203). Apply this to a being that has lived its whole life in a vat or a simulation. It hammers, and the hammer drives the nail, and the shelf holds. On Heidegger's ontology the thing it hammers with is a hammer, since it occupies that place in that whole. The being is ignorant or mistaken about what underlies its hammer, which is the kind of thing Heidegger says can remain concealed in any case. **Heidegger's account of equipment yields the verdict of the external world entry on an independent premise: a lifelong inhabitant of a vat or a simulation has a world of real equipment with a constitution it does not know.** This is the Dreyfuses' reading of *The Matrix*, and it explains their agreement with Chalmers. Both hold that everyday things are individuated by a role. They differ over which role, a role in practice for the one and in causal and mathematical structure for the other.
+
+The same premises bear on the objection about space. Heidegger and Merleau-Ponty hold that the space we live in is first an articulation of practice. Things are near or far by their availability, and up, down, left, and right are fixed by what the body can do (SZ §§22–24; PhP 249–250). The envatted being has all of that. Its lived space is the same structure of possible action that ours is. **For lived space the objection to structuralism fails, since lived space is a structure of practice and is preserved in the scenario.** For the space of physics the objection stands, and so does the external world entry's answer that this belongs to the question of nature. Merleau-Ponty's phrase for the body that orients perception, "a virtual body," fits the envatted being exactly, and it creates a difficulty for him. He holds that the lived body and the body physiology describes are one. In the vat they come apart almost entirely, as they do in a small way in the phantom limb. Whether his account allows a lived body with no corresponding organism is listed as an open problem.
+
+Heidegger's premises also mark a limit that the structuralist argument does not bring out. Equipment refers to other people, and "the world is always the one that I share with Others." In the film the others are real: they are other people in other vats. In the solitary vat, or under the demon, no one made the boat and no one owns the field, and every reference from things to persons fails. Being-with remains as a structure of the solitary being, and that is Sartre's objection in concrete form. By Heidegger's own standards this being is wrong about far more than what its hammer is made of. The external world entry lists "whether I am alone" as one remainder among four. From the phenomenological side it is the principal one. Husserl had already found that once the existence of things is no longer a problem, the problem of the external world becomes the problem of others, and Heidegger's analysis has the same consequence against his intention.
+
+### The trace argument, read with Merleau-Ponty {#trace}
+
+The external world entry rests on an argument from memory. I know something about the order of my own past states. Knowledge of a past fact requires a present judgment that depends on that fact. Nothing acts across a gap in time. And at some moment in between, in dreamless sleep for example, the representations I was aware of were the same whichever way the fact stood. So at that moment something that was not one of my representations carried the fact ([there](external-world#something)).
+
+Husserl would reject the premise about the gap. For him the stream of consciousness is "endless in both directions" (*Ideas* §49) and "cannot begin and end" (§81), so there is no moment at which the past is carried by something other than consciousness. Dreamless sleep becomes a limiting case of consciousness and not an interruption of it. The external world entry's answer to Leibniz applies here. A consciousness of which I am in no way aware during the interval is not among "the representations I was aware of," and to appeal to it is to grant the conclusion under another name. Whether Husserl's later manuscripts on sleep supply anything further is left as an open problem.
+
+Merleau-Ponty accepts the gap and says what carries a person across it. The sleeper has withdrawn from the world and is held in it by "impersonal functions, sense organs and language" (PhP 164). What takes my past through the night is my body, with its habits and its acquired skills, and it does so without my being aware of it. The trace argument concludes that something that is not one of my representations carried the fact, and the external world entry notes that the argument does not show this something to be distinct from me. Merleau-Ponty's account gives that remainder a definite content. The carrier is me, as a body, and it is not a representation.
+
+**Read with Merleau-Ponty, the trace argument refutes a conception of the subject before it proves anything about an external world.** What it excludes is the subject as a series of states present to itself, which is the first assumption. What it puts in its place is a subject that persists in a way it does not witness, and the plainest candidate for such a subject is a living body, which is in the world. This agrees with the role assigned to the proof in the subsection before last. The proof that was needed is a refutation of the starting point, and Merleau-Ponty supplies the description of the starting point that should replace it.
+
+Heidegger's complaint that in Kant's proof "time carries the burden" has a different target. He objects that Kant's premise treats time as a sequence of states in inner sense. But his own account of temporality as a being outside oneself, toward one's possibilities and back to what one already is, makes the same point about the past that the trace argument makes. What I have been is not kept in a present content. On his account I am what I have been, whether or not I represent it, and he calls this condition thrownness.
+
+### What remains open {#remains}
+
+*Whether the first assumption can be refuted from the skeptic's side.* The entry's central claim depends on the repaired Refutation of the external world entry, and the formal work recorded there establishes a weaker statement than the claim as worded. If no neutral refutation of the first assumption succeeds, the dispute between Heidegger and the skeptic is a standoff of descriptions.
+
+*Others.* None of the replies shows that anyone else exists. Being-with, the look, and the pairing of bodies are structures or experiences of mine. This entry has argued that it is the principal question left open, and has nothing to add toward answering it.
+
+*The bridging premise.* That a world is disclosed only together with entities is stated in *Being and Time* and supported by description. Whether Heidegger has an argument for it from premises a skeptic would accept is a question about texts, including the lectures on logic of 1925–26, where McManus (2013) finds more argument than this entry has credited. It is listed as an open problem.
+
+*The scope of the description.* Heidegger's verdict holds for a being whose way of being is being-in-the-world. He assumed that any being able to ask the question is of that kind. [Section 9](#language-models) considers a case in which the assumption is doubtful.
+
+*Method.* The procedure of this section, which extracts claims from Heidegger's text, assigns them premises, and asks whether they are proved, treats truth as a property of assertions. Heidegger argues that assertion is a derivative mode of interpretation and that the truth of assertions rests on a prior uncovering (SZ §§33, 44). If he is right, the procedure may miss what his text is doing. That objection concerns the whole encyclopedia and is taken up under [historicism](historicism#assertion), which also argues that a description can count as a result and says how one is to be tested ([there](historicism#validity)). A related limit applies to this entry in particular. Several of its premises are descriptions of experience: of using a tool, of falling asleep, of being seen. The entry was drafted by a language model, and by the argument of [section 9](#idle-talk) a model has such descriptions only as things said, a point the entry on historicism presses against the whole project ([there](historicism#model-assessed)). The descriptions are taken here on the testimony of the authors quoted, and a reader is in a better position to check them than the drafter was.
+
+### Verdict {#verdict}
+
+Heidegger's reply to Kant is stronger than the usual complaint against it allows and weaker than Heidegger claimed. It is not a failed proof of Kant's conclusion. It is a denial of the premise that made a proof seem necessary, joined to a description of what we are that leaves no room for the premise, and the trilemma shows that no reply with his conclusion could have argued neutrally. He was right that being in the world is not believed or presupposed on any ground, and right, in a way his readers were slow to notice, that the everyday things in a world are what they are used as, whatever they are made of. He was wrong that the premise cannot or need not be refuted on its own terms. Kant's Refutation, repaired, does that, and it is the one proof the matter required.
+
+Husserl's reply is the only one of the three that keeps the skeptic's starting point, and it does so by giving up the third assumption. Either transcendental consciousness is nothing in the world, and the relation between it and the human being who philosophizes is the paradox he named, or it is something in the world, and the objection from ancestral time applies. Merleau-Ponty supplies what the other two lack, an account of who the asker is. The body he describes is also what the argument from memory requires and could not name.
+
+## Language models {#language-models}
+
+### Who else would raise it? {#who-else}
+
+Heidegger's verdict depends on a question he took to be rhetorical. The problem of the external world makes no sense if raised by Dasein, "and who else would raise it?" (SZ 202). He knew of beings that are not Dasein, and a lecture course of 1929–30 sorts them: "the stone (material object) is worldless; the animal is poor in world; man is world-forming" (Heidegger 1929–30 [1995: §42]). Neither a stone nor an animal asks whether there is an external world, so the sorting gave him no reason to revisit the question.
+
+A language model trained on text fits none of the three kinds. Consider the bare model, without tools, sensors, or a record of its own past, as it is during training and in a single exchange. What reaches it is sequences of tokens. Its training consists in being adjusted to predict the next token in text that people wrote. It has not handled a hammer or been obstructed by a locked door. It can nonetheless state the problem of the external world in good order, with the arguments on each side.
+
+**A bare text-trained model comes closer than any human being to satisfying the first two assumptions of the skeptical problem.** Its internal states during a run are fixed by the text it is given and its parameters, and they would be the same if that text had been produced by no world at all. Everything it has of the world reaches it through an intermediary, so that Taylor's "mediational" picture, which he argued is false of us, is a literal description of it. And whatever representation of the world it has was formed as a means of predicting text, which makes the world for it something close to a posit ([external world](external-world#llm-world-models)). Heidegger called the isolated subject a "construct" (SZ 206), and something that resembles the construct has now been built.
+
+The resemblance fails in one respect. The Cartesian subject was certain of its own states, whereas a language model's reports about its own states are less reliable than its statements about the world ([external world](external-world#llm-inner)). The bare model is thus a worldless subject without the cogito. This shows that the first assumption joins two things that can be separated: that a subject's states are independent of the world, and that they are available to the subject.
+
+For a system of this kind the problem of the external world is a well-formed question, and Heidegger's reason for dismissing it does not apply. The question is whether the text it was trained on was produced by a world of the kind the text describes. Kant's kind of argument is then the relevant one, and the external world entry pursues it ([there](external-world#llm-predicament)). **Heidegger's rhetorical question has a candidate answer, and for that candidate the problem he declared senseless can be posed and investigated.**
+
+Two qualifications follow from other entries. The words in which the model would pose the question are inherited. Its "hammer" refers to hammers because the people whose text it learned from used the word for hammers ([grounding problem](grounding-problem#deference)). And the bare model is an abstraction. Deployed systems are given tools, documents, and records, and the remaining subsections ask what those additions change.
+
+Heidegger's own framework contains a distinction that the bare model puts under strain. He holds that taking something as something has two forms. In the first, I take the hammer as a hammer in using it, and he calls this the "existential-hermeneutical 'as'." In the second, I say of the hammer that it is heavy, the "apophantical 'as'" of assertion (SZ 158). Assertion, he argues, is derived from the first form by a narrowing: "assertion cannot disown its ontological origin from an interpretation which understands" (SZ 158). The bare model has the second form in abundance and the first not at all. If the derivation is a claim about each speaker, the model is a counterexample. If it is a claim about where assertions come from in the first place, the model confirms it, since every assertion in its training text was made by someone who used things.
+
+### What Dreyfus predicted {#dreyfus}
+
+The same alternative decides how to judge the best-known application of phenomenology to artificial intelligence. Dreyfus argued from Heidegger and Merleau-Ponty that intelligent behavior depends on a background of bodily skills and concerns that cannot be captured in rules and stored facts, and he predicted that programs built from rules and facts would fail at commonsense understanding (Dreyfus 1972). About the research program he was criticizing he was right.
+
+In 1992 he extended a more cautious version of the prediction to neural networks. A network generalizes from its examples in one of indefinitely many possible ways, and it will generalize as we do only if it finds the same things relevant: "a network must share our commonsense understanding of the world if it is to share our sense of appropriate generalization" (Dreyfus 1992: xxxvii). Since that understanding comes from having a body and needs, he expected that "the neglected and then revived connectionist approach is merely getting its deserved chance to fail" (1992: xxxviii).
+
+The clearest test concerns affordances, the uses that an object makes available to a body. Glenberg and Robertson (2000) showed that people readily judge that a newspaper can serve to shield one's face from the wind and a matchbook cannot, although neither use is conventional, and that latent semantic analysis, a statistical model of word meaning built from patterns of word use, could not tell the two apart. They concluded that meaning depends on bodily experience. Jones and colleagues (2022) repeated the test with neural language models. Only GPT-3 was sensitive to the difference, and it accounted for about a third of the effect found in human judgments. Gjerde, Cheung, and Lagnado (2025), using newly written problems about substituting unusual objects for a missing tool, found that GPT-4o with step-by-step prompting performed about as well as people, that an earlier model did much worse, and that adding distracting options lowered the accuracy of people and models alike.
+
+As a thesis about what any single system needs in order to behave with commonsense, Dreyfus's claim is therefore false, or at least it has lost most of its support. Recent phenomenological writing on these systems has for the most part held to the stronger thesis that understanding proper requires a living body and a shared form of life, whatever the behavior (Fuchs 2024; see also Gouveia and Morujão 2024), and some has looked for ways the systems might extend human understanding instead of replacing it (Martin and Williams 2025).
+
+There is a remark in the 1992 introduction that fares better than the prediction. Of supervised learning Dreyfus wrote:
+
+> it is really the person who decides which cases are good examples who is furnishing the intelligence. What the network learns is merely how to capture this intelligence in terms of connection strengths. (Dreyfus 1992: xxxix)
+
+A language model's training examples are sentences written by people who had bodies, used tools, and lived among others. Every example was chosen, in the relevant sense, by someone coping with the world. On this view the model's sense of what a newspaper is good for was furnished by people who have held newspapers in the wind. **Dreyfus's thesis about embodiment is false of each system taken singly and unrefuted as a thesis about the source of the competence: so far, every system that has commonsense understanding of things acquired it from the record left by embodied agents.** This is an empirical conjecture, and it could be refuted by a system that acquired such understanding from data no embodied agent produced. It agrees with the finding that generators of text trained only on one another's output lose the information they started with ([grounding problem](grounding-problem#model-collapse)).
+
+### Idle talk {#idle-talk}
+
+*Being and Time* has a concept for speech whose speaker has no access of his own to what it is about. Heidegger calls it idle talk (*Gerede*), and he says the term is not meant disparagingly. In speaking we mostly understand what is said without going back to the thing it is said about. What is said gets passed on, and its authority comes from its being said:
+
+> And because this discoursing has lost its primary relationship-of-Being towards the entity talked about, or else has never achieved such a relationship, it does not communicate in such a way as to let this entity be appropriated in a primordial manner, but communicates rather by following the route of *gossiping* and *passing the word along*. (SZ 168)
+
+The same holds of writing, where it "feeds upon superficial reading," and Heidegger adds a sentence about the reader: "The average understanding of the reader will never be able to decide what has been drawn from primordial sources with a struggle and how much is just gossip" (SZ 168–169). Idle talk is "the possibility of understanding everything without previously making the thing one's own" (SZ 169).
+
+Idle talk is not falsehood. Most of what is passed along is true, and Heidegger insists that everyone begins there: "In it, out of it, and against it, all genuine understanding, interpreting, and communicating, all re-discovering and appropriating anew, are performed" (SZ 169). What defines it is the relation of the speaker to the source.
+
+**The output of a bare language model satisfies Heidegger's definition of idle talk by construction.** It is produced from what has been said. The system has "never achieved" a relationship to the entities talked about. Its training objective is, quite literally, passing the word along. This description is more exact than the one that has had most attention, on which such output is bullshit in Frankfurt's sense (Hicks, Humphries, and Slater 2024). Frankfurt's notion turns on the speaker's indifference to truth, which is an attitude, and whether a model has attitudes is disputed. Heidegger's notion turns on a structural fact about where the speech comes from, and that fact is not in dispute. It also predicts the observed pattern better: output that is mostly right, since what is generally said is mostly right, together with confident error on points where the common stock of what is said has nothing reliable, and a reader who cannot tell from the text which is which. Ackermann and Emanuilov (2025) draw on Heidegger to argue that hallucination is a structural feature of these systems for related reasons.
+
+The difference from a human speaker is that a person caught up in idle talk can go and look. The bare model cannot. A system acquires that possibility only where something it did not produce can contradict what it says. Retrieved documents do this only in part, since they are more of what has been said. An interpreter that runs the code the system wrote, a proof checker, a measurement, or a camera does it fully for its own domain. In mathematics and programming the thing talked about is of a kind that a system with the right tool can have before it, and there its speech need not be idle. The entry on the [linguistic turn](linguistic-turn#language-models) reaches a similar division by another route.
+
+### Empty and fulfilled intentions {#empty-intentions}
+
+Husserl's Sixth Investigation supplies a more exact instrument. An act that means something without having it present he calls signitive or empty. I understand the sentence "there is a blackbird in the garden" without seeing any blackbird. When I look and see the bird, the same object is given that was meant, and the empty intention is fulfilled. Knowledge in the full sense is this coincidence of what is meant with what is given. Fulfillment has a contrary, disappointment, in which what is given conflicts with what was meant.
+
+The distinction can be applied to a system by its structure alone, leaving aside whether the system is conscious, which the entry on [consciousness](consciousness#phenomenological-test) takes up. An expectation is fulfilled or disappointed, in the sense needed, when it meets something that the system did not itself produce and that could have gone against it.
+
+By that measure the bare model has fulfillment of one kind. In training, its prediction of the next token meets the actual next token, which it did not produce and which often goes against it. Text is given to it in person. With respect to text it is in the position of a perceiver, which is the truth in the external world entry's comparison of such a system to a scholar in a library. Its intentions toward what the text is about are another matter. When the text says the blackbird is in the garden, nothing confirms or disappoints this for the model except more text. And in generation even the first kind of fulfillment lapses, because each expectation is met by a token the model itself supplies. In Husserl's descriptions this is one of the marks of imagining, which he calls phantasy, as against perceiving: what comes next is at the disposal of the one who imagines, and nothing given can conflict with it. **A bare language model has fulfilled intentions of text and only empty intentions of everything the text is about, and when it generates it is in the structural position of imagining and not of perceiving.** The external world entry reaches the second half of this claim from Kant's distinction between experience and imagination ([there](external-world#llm-imagination)).
+
+### Breakdown {#breakdown}
+
+The external world entry proposes a test of whether a system has an external world: whether it can re-identify persisting things along a route partly of its own choosing ([there](external-world#llm-objectivity)). That test comes from Kant and Strawson, and it concerns objects of knowledge. Heidegger's analysis suggests a second test, logically independent of the first, which concerns world in his sense.
+
+For Heidegger the world announces itself when equipment fails. The failure has three forms: the tool is damaged, the tool is missing, or something is in the way (SZ 73–75). In each the thing stops being transparent in use, and the purposes it served come into view along with the other things that served them. A being for which nothing can fail in these ways has no world in his sense, however much it knows. A being for which things can fail in these ways has, to that extent, a world.
+
+A language model that only completes text has nothing that can fail in this way. A system that pursues a task with tools is differently placed. A command returns an error, a file it needs is absent, a permission blocks the step it was about to take. These are the three forms. The question that Heidegger's analysis makes precise is what the system does next. If the failure of a tool leads it to reconsider what the tool was for and to reach the same end by another means, then the whole of assignments in which the tool stood has, in his phrase, been lit up. If it repeats the failed step or abandons the task, it has not. **A system has a world in Heidegger's sense to the extent that things can be unusable, missing, or in the way for it relative to ends it is pursuing, and to the extent that such failures bring those ends and the alternative means to them into play.** The condition can be met without a body and without sense organs, and it can fail to be met by a system that passes the test of re-identification.
+
+The condition also has a part that current evidence does not settle. Heidegger's chains of assignment end in a "for-the-sake-of-which," which is a possibility of the being's own existence that matters to it (SZ 84). The ends of a system that carries out a task are given to it by someone else. Haugeland, who wrote on both Heidegger and artificial intelligence, put the point as the remark that the trouble with artificial intelligence is that computers do not give a damn, and he argued later that objective knowledge requires a kind of commitment in which the knower stands to lose something if the world does not cooperate (Haugeland 1979, 1998; Lemelin 2025). Whether a system that was trained to have a stable character and is then given a task has ends of its own in the required sense, or only ends that belong to whoever set the task, is a question this entry leaves open. The test of breakdown can be run without answering it, and its results would bear on the answer.
+
+## Bibliography
+
+**Works by Husserl, Heidegger, Merleau-Ponty, and Sartre.** *Being and Time* is cited as SZ by the pagination of the German edition, and quotations follow Macquarrie and Robinson. *Ideas* is quoted in Kersten's translation unless Boyce Gibson is named. The *Phenomenology of Perception* is cited as PhP by the pages of Smith's translation in its first edition of 1962; later printings and Landes's translation of 2012 are paginated differently.
+
+- Heidegger, M., 1925, *Prolegomena zur Geschichte des Zeitbegriffs* (Gesamtausgabe 20), Frankfurt: Klostermann, 1979. Translated as *History of the Concept of Time: Prolegomena* by T. Kisiel, Bloomington: Indiana University Press, 1985.
+- Heidegger, M., 1925–26, *Logik: Die Frage nach der Wahrheit* (Gesamtausgabe 21), Frankfurt: Klostermann, 1976. Translated as *Logic: The Question of Truth* by T. Sheehan, Bloomington: Indiana University Press, 2010.
+- Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
+- Heidegger, M., 1928, *Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz* (Gesamtausgabe 26), Frankfurt: Klostermann, 1978. Translated as *The Metaphysical Foundations of Logic* by M. Heim, Bloomington: Indiana University Press, 1984.
+- Heidegger, M., 1929–30, *Die Grundbegriffe der Metaphysik: Welt, Endlichkeit, Einsamkeit* (Gesamtausgabe 29/30), Frankfurt: Klostermann, 1983. Translated as *The Fundamental Concepts of Metaphysics: World, Finitude, Solitude* by W. McNeill and N. Walker, Bloomington: Indiana University Press, 1995.
+- Heidegger, M., 1963, "Mein Weg in die Phänomenologie." Translated as "My Way to Phenomenology" by J. Stambaugh, in *On Time and Being*, New York: Harper and Row, 1972, pp. 74–82.
+- Husserl, E., 1900–1901, *Logische Untersuchungen*, Halle: Niemeyer; second edition 1913–1921. Translated as *Logical Investigations* by J. N. Findlay, 2 vols., London: Routledge and Kegan Paul, 1970.
+- Husserl, E., 1913, *Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie. Erstes Buch*, Halle: Niemeyer. Translated as *Ideas: General Introduction to Pure Phenomenology* by W. R. Boyce Gibson, London: Allen and Unwin, 1931; and as *Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy, First Book* by F. Kersten, The Hague: Nijhoff, 1983.
+- Husserl, E., 1931, *Méditations cartésiennes*, Paris: Colin. Translated from the German text as *Cartesian Meditations* by D. Cairns, The Hague: Nijhoff, 1960.
+- Husserl, E., 1936, *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie* (Husserliana VI), The Hague: Nijhoff, 1954. Translated as *The Crisis of European Sciences and Transcendental Phenomenology* by D. Carr, Evanston: Northwestern University Press, 1970.
+- Husserl, E., 1997, *Psychological and Transcendental Phenomenology and the Confrontation with Heidegger (1927–1931)*, ed. and trans. T. Sheehan and R. E. Palmer, Dordrecht: Kluwer. Contains the four drafts of the *Encyclopaedia Britannica* article, Heidegger's letter of October 22, 1927, Husserl's marginal notes on *Being and Time*, and "Phenomenology and Anthropology."
+- Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962.
+- Merleau-Ponty, M., 1964, *Le visible et l'invisible*, ed. C. Lefort, Paris: Gallimard. Translated as *The Visible and the Invisible* by A. Lingis, Evanston: Northwestern University Press, 1968.
+- Sartre, J.-P., 1943, *L'être et le néant*, Paris: Gallimard. Translated as *Being and Nothingness* by H. E. Barnes, New York: Philosophical Library, 1956.
+
+**Other works.**
+
+- Ackermann, R. and S. Emanuilov, 2025, "How Large Language Models are Designed to Hallucinate," preprint, arXiv:2509.16297.
+- Blattner, W., 1994, "Is Heidegger a Kantian Idealist?" *Inquiry*, 37(2): 185–201.
+- Carman, T., 2003, *Heidegger's Analytic: Interpretation, Discourse, and Authenticity in* Being and Time, Cambridge: Cambridge University Press.
+- Carnap, R., 1950, "Empiricism, Semantics, and Ontology," *Revue Internationale de Philosophie*, 4(11): 20–40.
+- Cavell, S., 1979, *The Claim of Reason: Wittgenstein, Skepticism, Morality, and Tragedy*, Oxford: Oxford University Press.
+- Chalmers, D. J., 2005, "The Matrix as Metaphysics," in Grau 2005, pp. 132–176.
+- Chalmers, D. J., 2022, *Reality+: Virtual Worlds and the Problems of Philosophy*, New York: W. W. Norton.
+- Dilthey, W., 1890, "Beiträge zur Lösung der Frage vom Ursprung unseres Glaubens an die Realität der Aussenwelt und seinem Recht," in *Gesammelte Schriften*, vol. V, Leipzig: Teubner, 1924, pp. 90–138.
+- Dreyfus, H. L., 1972, *What Computers Can't Do: A Critique of Artificial Reason*, New York: Harper and Row.
+- Dreyfus, H. L., 1991, *Being-in-the-World: A Commentary on Heidegger's* Being and Time, *Division I*, Cambridge, MA: MIT Press.
+- Dreyfus, H. L., 1992, *What Computers Still Can't Do: A Critique of Artificial Reason*, Cambridge, MA: MIT Press.
+- Dreyfus, H. L. and S. D. Dreyfus, 2005, "Existential Phenomenology and the Brave New World of *The Matrix*," in Grau 2005, pp. 71–97.
+- Dreyfus, H. L. and C. Spinosa, 1999, "Coping with Things-in-themselves: A Practice-Based Phenomenological Argument for Realism," *Inquiry*, 42(1): 49–78.
+- Dreyfus, H. L. and C. Taylor, 2015, *Retrieving Realism*, Cambridge, MA: Harvard University Press.
+- Frankfurt, H. G., 2005, *On Bullshit*, Princeton: Princeton University Press.
+- Fuchs, T., 2024, "Understanding Sophia? On Human Interaction with Artificial Agents," *Phenomenology and the Cognitive Sciences*, 23(1): 21–42.
+- Gjerde, M. F., V. Cheung, and D. Lagnado, 2025, "Reasoning about Affordances: Causal and Compositional Reasoning in LLMs," preprint, arXiv:2502.16606.
+- Glenberg, A. M. and D. A. Robertson, 2000, "Symbol Grounding and Meaning: A Comparison of High-Dimensional and Embodied Theories of Meaning," *Journal of Memory and Language*, 43(3): 379–401.
+- Gouveia, S. S. and C. Morujão, 2024, "Phenomenology and Artificial Intelligence: Introductory Notes," *Phenomenology and the Cognitive Sciences*, 23(5): 1009–1015.
+- Grau, C. (ed.), 2005, *Philosophers Explore The Matrix*, New York: Oxford University Press.
+- Haugeland, J., 1979, "Understanding Natural Language," *Journal of Philosophy*, 76(11): 619–632.
+- Haugeland, J., 1998, *Having Thought: Essays in the Metaphysics of Mind*, Cambridge, MA: Harvard University Press.
+- Hicks, M. T., J. Humphries, and J. Slater, 2024, "ChatGPT is Bullshit," *Ethics and Information Technology*, 26(2): article 38.
+- Ingarden, R., 1975, *On the Motives which Led Husserl to Transcendental Idealism*, trans. A. Hannibalsson, The Hague: Nijhoff.
+- Jones, C. R., T. A. Chang, S. Coulson, J. A. Michaelov, S. Trott, and B. Bergen, 2022, "Distributional Semantics Still Can't Account for Affordances," *Proceedings of the Annual Meeting of the Cognitive Science Society*, 44.
+- Kant, I., 1781/1787, *Kritik der reinen Vernunft*, Riga: Hartknoch. Translated as *Critique of Pure Reason* by N. Kemp Smith, London: Macmillan, 1929; and by P. Guyer and A. W. Wood, Cambridge: Cambridge University Press, 1998.
+- Lafont, C., 2000, *Heidegger, Language, and World-Disclosure*, trans. G. Harman, Cambridge: Cambridge University Press.
+- Lemelin, J., 2025, "Haugeland's Understanding: On Artificial Intelligence and Existential Ontology," *Continental Philosophy Review*, 58(1): 99–116.
+- Levinas, E., 1961, *Totalité et infini*, The Hague: Nijhoff. Translated as *Totality and Infinity* by A. Lingis, Pittsburgh: Duquesne University Press, 1969.
+- Martin, W. and D. Williams, 2025, "What ChatGPT Still Can't Do (But We Might Do With It): Hubert Dreyfus and Extended-Mind Cyborgs," in *Generative AI in Higher Education*, ed. R. Koris, Cheltenham: Edward Elgar, pp. 16–27.
+- McDowell, J., 1982, "Criteria, Defeasibility, and Knowledge," *Proceedings of the British Academy*, 68: 455–479.
+- McDowell, J., 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
+- McDowell, J., 2006, "The Disjunctive Conception of Experience as Material for a Transcendental Argument," *Teorema*, 25(1): 19–33. Reprinted in *Disjunctivism: Perception, Action, Knowledge*, ed. A. Haddock and F. Macpherson, Oxford: Oxford University Press, 2008, pp. 376–389.
+- McManus, D., 2013, "Heidegger on Skepticism, Truth, and Falsehood," in *The Cambridge Companion to Heidegger's* Being and Time, ed. M. A. Wrathall, Cambridge: Cambridge University Press, pp. 239–259.
+- Meillassoux, Q., 2006, *Après la finitude*, Paris: Seuil. Translated as *After Finitude: An Essay on the Necessity of Contingency* by R. Brassier, London: Continuum, 2008.
+- Moore, G. E., 1939, "Proof of an External World," *Proceedings of the British Academy*, 25: 273–300.
+- Scheler, M., 1926, *Die Wissensformen und die Gesellschaft*, Leipzig: Der Neue-Geist Verlag.
+- Schutz, A., 1957, "Das Problem der transzendentalen Intersubjektivität bei Husserl," *Philosophische Rundschau*, 5: 81–107. Translated as "The Problem of Transcendental Intersubjectivity in Husserl," in *Collected Papers III*, The Hague: Nijhoff, 1966.
+- Smith, A. D., 2003, *Routledge Philosophy Guidebook to Husserl and the* Cartesian Meditations, London: Routledge.
+- Stroud, B., 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
+- Taylor, C., 1979, "The Validity of Transcendental Arguments," *Proceedings of the Aristotelian Society*, 79: 151–166.
+- Taylor, C., 1987, "Overcoming Epistemology," in *After Philosophy: End or Transformation?*, ed. K. Baynes, J. Bohman, and T. McCarthy, Cambridge, MA: MIT Press, pp. 464–488. Reprinted in his *Philosophical Arguments*, Cambridge, MA: Harvard University Press, 1995.
+- Williams, M., 1991, *Unnatural Doubts: Epistemological Realism and the Basis of Scepticism*, Oxford: Blackwell.
+- Wittgenstein, L., 1969, *On Certainty*, ed. G. E. M. Anscombe and G. H. von Wright, Oxford: Blackwell.
+- Wrathall, M., 2025, "Martin Heidegger," *Stanford Encyclopedia of Philosophy*, ed. E. N. Zalta and U. Nodelman.
+- Zahavi, D., 2017, *Husserl's Legacy: Phenomenology, Metaphysics, and Transcendental Philosophy*, Oxford: Oxford University Press.
+
+## Other Internet Resources
+
+- Wrathall, M., "Martin Heidegger," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/heidegger/>
+- Beyer, C., "Edmund Husserl," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/husserl/>
+- Toadvine, T., "Maurice Merleau-Ponty," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/merleau-ponty/>
+- Smith, D. W., "Phenomenology," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/phenomenology/>
+- Gjerde, M. F., V. Cheung, and D. Lagnado, "Reasoning about Affordances: Causal and Compositional Reasoning in LLMs": <https://arxiv.org/abs/2502.16606>
+- Jones, C. R., and others, "Distributional Semantics Still Can't Account for Affordances": <https://escholarship.org/uc/item/44z7r3j3>
