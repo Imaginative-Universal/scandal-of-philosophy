@@ -271,6 +271,7 @@ historicism:
     - "Collingwood 1939: no page fixed, and the description of his example of the *Republic* and *Leviathan*."
     - "Pages of the Strauss and Gadamer letters (1978), estimated from position in a scan without page numbers."
     - "German page numbers of *Being and Time*, read from recognized margins; pages of *Truth and Method* near page breaks."
+    - "Heidegger 1938 [1977: 127], “truth is first defined as the certainty of representing”: the page number only."
   secondhand:
     - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998"
     - "Skinner 1969, p. 50"
@@ -357,6 +358,7 @@ soul-before-descartes:
     - "Matson 1966: the page number 92 for the sentence quoted (the sentence itself was matched)."
     - "Lucretius: the exact line numbers of the passages quoted from Bailey's translation (the wording was matched)."
     - "Dharmakīrti, Pramāṇaviniścaya 1.54: the English is the entry's paraphrase of a line matched only in Sanskrit."
+    - "Heidegger 1977: 127: the page number for \"truth is first defined as the certainty of representing\" (the sentence itself was matched)."
   secondhand:
     - "Burnyeat 1992: 22 and 26: \"the effect on the organ is the awareness, no more and no less\"; \"To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation\"; \"junk it.\""
     - "Rorty 1979: 50: \"The novelty was the notion of a single inner space.\""
@@ -368,13 +370,14 @@ soul-before-descartes:
     - "Hierocles I.38–39: \"an animal, immediately after birth, has perception of itself\" (from the outline in Ramelli 2009)."
     - "Mādhava, Cowell and Gough: \"intelligence is produced, just as the inebriating power is developed from the mixing of certain ingredients\" (page not found)."
     - "Śāntarakṣita, verse 2000, Jha: \"When the cognition is produced, it is produced as differentiated from all 'unconscious' forms\" (from a web copy of the translation)."
-  works: "Not matched against a record: Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
+  works: "Not matched against a record: Heidegger 1977; Sartre 1956; Deleuze and Guattari 1987; Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
   notes:
     - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything is quoted from the translations listed."
     - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
     - "King 2007 could not be opened. The account of his argument follows the usual report of it."
     - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
     - "The one-sentence descriptions of most of the modern studies rest on general knowledge of the work. The source log lists which were opened."
+    - "Sextus on the Cyrenaic criterion (Against the Professors 7.191) and on the four incorporeals (10.218) is paraphrased from wording seen only where later books quote it. Sartre, Brentano, and Husserl are reported from other entries and from a test of this entry, and were not read."
     - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
 consciousness:
   as_of: 2026-12-26

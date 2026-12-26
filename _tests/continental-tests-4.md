@@ -258,7 +258,7 @@ The entry's fourth claim says that Descartes joined four positions that had been
 
 Heidegger's thesis is about a fifth thing, which is not on the list. In "The Age of the World Picture" he writes: "We first arrive at science as research when and only when truth has been transformed into the certainty of representation. What it is to be is for the first time defined as the objectiveness of representing, and truth is first defined as the certainty of representing, in the metaphysics of Descartes." The word subject, he says, translates a Greek word for what underlies, and in that meaning it "has first of all no special relationship to man and none at all to the I." What is new in Descartes is that man becomes "that being upon which all that is, is grounded as regards the manner of its Being and its truth." On this account the change is in what counts as knowing. Once only what is certain counts as known, the acts of which a subject is aware become the first objects of knowledge, because they are what the subject is certain of, and awareness becomes the mark of a domain.
 
-This gives the entry a reason for the combination and a test of Heidegger's claim. The test is whether any author before Descartes makes the certainty of one's own states the measure of what counts as known and builds knowledge of other things on it. The entry's own evidence suggests that none does. The Cyrenaics held that people can grasp only their own affections, and the entry reports that they drew no conclusion from this about what undergoes the affections. Augustine used the certainty of his own acts against the skeptics and to show that the mind is not a body, which is the third of the four. He did not make that certainty the standard of truth, which he placed above the mind. The last statement is from general knowledge. If the test comes out as it appears to, Heidegger's "first" is correct for the fifth element even though it is false for each of the four.
+This gives the entry a reason for the combination and a test of Heidegger's claim. The test has two halves: whether any author before Descartes makes the certainty of one's own states the measure of what counts as known, and whether that author builds knowledge of other things on it. The entry's evidence suggests that none does both. The Cyrenaics meet the first half. In Sextus's report they held that the affections alone are apprehended and made them the criterion of truth (*Against the Professors* 7.191), a point that the entry added when it was revised from this report, and they built no knowledge of anything else on them. Augustine starts from the certainty of his own acts, against the skeptics and to show that the mind is not a body, which is the third of the four. He did not make that certainty the standard of truth, which he placed above the mind. The last statement is from general knowledge. If the test comes out as it appears to, Heidegger's "first" is correct for the fifth element taken whole, with the Cyrenaics and Augustine as partial precedents, even though it is false for each of the four.
 
 **Verdict.** soul-before-descartes-c4 survives. The entry should add the fifth element as an objection or a premise, say that it explains why awareness became the criterion, and narrow the sentence that qualifies Heidegger's thesis, since his thesis concerns the element that had not been held before. The third open problem, which asks whether any author before 1600 defines the mind by awareness, could ask this question beside it.
 
@@ -270,7 +270,7 @@ The Stoic position that Deleuze and Guattari revive is a third, and it is about 
 
 The position bears on the entry's fifth claim, which says that no one can hold together Aquinas's thesis that understanding is not the operation of a body, the sufficiency of competent use as evidence of understanding, and the thesis that a language model is nothing over and above a physical process (soul-before-descartes-c5). Aquinas argues from what understanding is of. Its objects are universal and so not bodily, and he infers that the operation is not bodily. The Stoic view accepts that what is understood or said is not a body and denies the inference: a body does the understanding and the saying, and what is said is attributed to bodies without being one. A materialist about language models who took this position would give up the first of the three statements and keep its premise. Such a materialist would then owe an account of how something incorporeal is attributed to a physical process, which was the unsolved question in the Stoic theory and is close to the question the entry's first objection raises through Ross and Feser.
 
-**Verdict.** soul-before-descartes-c7 survives as a claim about the mind. The section on where the line falls should record the third dispute, about the immateriality of what is said, and the section on machines should give the Stoic position as a fourth way of responding to soul-before-descartes-c5. The Stoic doctrine is reported from Deleuze and Guattari and from general knowledge of the ancient sources, which were not checked.
+**Verdict.** soul-before-descartes-c7 survives as a claim about the mind. The section on where the line falls should record the third dispute, about the immateriality of what is said, and the section on machines should give the Stoic position as a way of denying the first statement of soul-before-descartes-c5 that keeps its premise. The Stoic doctrine is reported from Deleuze and Guattari and from general knowledge of the ancient sources, which were not checked.
 
 ### The regress in a later setting {#regress}
 
@@ -329,7 +329,7 @@ The entry threads own their ledgers. These are proposals.
 **soul-before-descartes**
 
 - soul-before-descartes-c4: add Heidegger's fifth element and the test for it. Section `perennial`: narrow the sentence that qualifies Heidegger's thesis.
-- Section `lines`: add the Stoic dispute about what is said. Section `machines`: add the Stoic position as a response to soul-before-descartes-c5.
+- Section `lines`: add the Stoic dispute about what is said. Section `machines`: add the Stoic position as a way of denying the first statement of soul-before-descartes-c5.
 - Section `reflexivity-recurs`: add Sartre, *Being and Nothingness* lii–liii.
 
 ## Limits of this test {#limits}
@@ -361,7 +361,7 @@ The finding about extent rests on an example, a brain supplied with recorded sig
 
 **Second hand**
 
-- Lupyan and Mirman 2013, Whorf 1956, Benacerraf 1967, Block 1978, Austin 1962, and the ancient and medieval authors: as quoted or reported in the entries tested.
+- Lupyan and Mirman 2013, Whorf 1956, Benacerraf 1967, Block 1978, Austin 1962, and the ancient and medieval authors, Sextus on the Cyrenaic criterion among them: as quoted or reported in the entries tested.
 - Peirce's definition of the sign: as quoted by Derrida.
 - The Stoic distinction between bodies and what statements express: as reported by Deleuze and Guattari.
 
