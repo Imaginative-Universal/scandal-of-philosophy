@@ -5,7 +5,7 @@
 external-world:
   as_of: 2026-12-26
   quotations:
-    - "Heidegger, *Being and Time*, p. 249 of the Macquarrie and Robinson translation, on the “scandal of philosophy.” Part of the sentence was found on a personal website, and the rest and the page number are open."
+    - "Heidegger, *Being and Time*, p. 249 of the Macquarrie and Robinson translation, on the “scandal of philosophy.” Most of the sentence and the page were matched only in books that quote it, and its opening words are open."
   works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Leibniz 1714 (publication details of the translation); McDowell 1994; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
@@ -25,38 +25,40 @@ language-and-truth:
   as_of: 2026-12-26
   quotations:
     - "Kant, *Critique of Pure Reason*, Bxxxix, on the scandal of philosophy."
-    - "Heidegger, *Being and Time*, p. 249."
-    - "Gadamer, *Truth and Method*, p. 474."
-    - "Davidson 1974, p. 16; Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486."
-    - "Paraphrases of Derrida 1988, p. 146; Quine 1969, p. 49; and Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
+    - "Heidegger, *Being and Time*, p. 249, the opening words of the sentence."
+    - "Page numbers only, with the wording found: Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486; Quine 1969, p. 49."
+    - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
     - "Wittgenstein, *Tractatus* 1.1, 5.6, and 5.64, and *Philosophical Investigations* §§7 and 43."
     - "Sellars, “Empiricism and the Philosophy of Mind,” §29. The passage was found, and part of its wording was not compared."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
-    - "Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
     - "Lévi-Strauss, p. 11. One paper cites p. 10 of the same edition for the discussion."
     - "Page numbers only, with the wording checked: Saussure; Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
+  secondhand:
+    - "Heidegger, *Being and Time*, p. 249, the rest of the sentence; Gadamer, *Truth and Method*, p. 474; Derrida 1988, p. 146; Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
   works: "Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; the page ranges for Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
   notes:
     - "Gunkel 2025 and Weatherby 2025 are described from an abstract, a review, an interview, and a news summary. The full texts were not read."
     - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
     - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
     - "So do most of the accounts in the section that states the arguments at full strength, among them those of Quine, Putnam, Goodman, Kripke, Boghossian, Sellars, Davidson, Dennett, and Lewis."
+    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model. The corrections made after the last audit have not been audited, and no claim is marked as checked."
     - "No single author holds all the claims in the section on the strongest version. The entry put it together from Rorty, Putnam, and Goodman."
 self-knowledge:
   as_of: 2026-12-26
   quotations:
-    - "Wittgenstein, *Philosophical Investigations* §§241, 261, and 270, the second half of the quotation from §202, and the second sentence and page number of the quotation from Part II, section i."
-    - "Wittgenstein, *Zettel* §§429–431 and 545, and *The Blue Book*, p. 67."
+    - "Wittgenstein, *Philosophical Investigations* §§261 and 270."
+    - "Wittgenstein, *Zettel* §§429–431."
     - "Sellars, “Empiricism and the Philosophy of Mind,” part of the sentence from §29."
-    - "Descartes, Second Meditation; Hume, *Treatise* 1.4.2.7, the second half of the sentence; Kripke 1982, p. 89."
+    - "Hume, *Treatise* 1.4.2.7, the second half of the sentence; the page number of Kripke 1982, p. 89."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
-    - "Wittgenstein, *Philosophical Investigations* §§199, 201, 242, 243, 257, 281, and 580, the first sentences of the quotations from §202 and Part II, section i, and *Zettel* §541."
+    - "Wittgenstein, *Philosophical Investigations* §§199, 201, 202, 241, 242, 243, 257, 281, and 580 and Part II, section i; *Zettel* §541; and *The Blue Book*, p. 67."
     - "Sellars, “Empiricism and the Philosophy of Mind,” §59."
-    - "Evans 1982, p. 225; Ryle 1949, chapter 6 (the opening words)."
-  works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1987 (first page) and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
+    - "Descartes, Second Meditation; Evans 1982, p. 225; Ryle 1949, chapter 6."
+  works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
+    - "Davidson 1984, p. 111, was checked only through another author’s quotation of it. The description of the picture that Davidson 1987 rejects is a paraphrase made from notes on the article."
     - "Gopnik and Astington 1988 was checked against its abstract only."
     - "Chalmers 2026 could not be opened. Its view is taken from Beckmann and Butlin 2026 and an online discussion."
     - "Gopnik 1993 and Petitmengin et al. 2013 are described from memory."
@@ -78,13 +80,13 @@ semantic-externalism:
 transcendental-idealism:
   as_of: 2026-12-26
   quotations:
-    - "Foucault, *The Order of Things*, p. 318. Two attempts to check it failed."
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
     - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
     - "Meillassoux, *After Finitude*, the page ranges for his two replies."
     - "The two published translations compared in note 4, reported from Lovat 2018."
     - "Page numbers only, with the wording checked: the A and B pages of the *Critique of Pure Reason*, the Academy pages of the *Prolegomena* and the *Critique of Judgment*, and Heidegger, *Being and Time*, p. 269."
   secondhand:
+    - "Foucault, *The Order of Things*, p. 318, “a strange empirico-transcendental doublet.”"
     - "Meillassoux, *After Finitude*."
   works: "Allais 2015; Allison 1983 and 2004; Anscombe 1976; Apel 1973; Bader 2012 (pages); Bird 1962; Brassier 2007; Braver 2007; Brown 2011; Caranti 2007; Chalmers 2005; Clark 1990; Davidson 1974; Derrida 1967 and 1988; Feder and Garve 1782; Foucault 1966; Friedman 2001; Hamann 1784; Heidegger 1927; Husserl 1936; Jacobi 1787; Jauernig 2021; Kant 1755, 1998, and 2005; Langton 1998; Lear 1984 (last page); Lenin 1909 (volume); Lorenz 1941; Malabou 2014; Meillassoux 2006; Moore 1997; Nietzsche 1873; Prauss 1974; Putnam 1981; Strawson 1966; Stroud 1968 (last page); Trendelenburg 1862; Van Cleve 1999; Wiltsche 2017 (volume and pages); Wittgenstein 1953."
   notes:
@@ -99,6 +101,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
+    - "All four audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the fourth have passed Lean and have not been audited."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -114,16 +117,16 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The file was revised after an audit within the project, the revised version is being audited again, and it is not yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once. That audit found that the companion file does not show that the entry’s claims, as worded, need classical logic. Neither is yet in the public repository."
 
 social-construction:
   as_of: 2026-12-26
   quotations:
     - "Anscombe 1981 [1976: 116], the English wording of the question. It is from memory and agrees with French translations of it."
-    - "Page numbers from memory: Searle 1995, pp. 1, 28, 33–34, 52–53, and 155; Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Foucault 1970, p. 318; Hacking’s list on p. 1 of *The Social Construction of What?*"
+    - "Page numbers from memory: Searle 1995, pp. 1, 28, 33–34, 52–53, and 155; Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Hacking’s list on p. 1 of *The Social Construction of What?*"
     - "Page numbers in Latour 2000 were read from a scan and not from the printed volume."
   secondhand:
-    - "Many quotations from Hacking 1995 and 1999, Haslanger 2003, Searle 1995 and 2010, Boghossian 2006, Latour 1987, 1998, and 1999, Latour and Woolgar 1979, Bloor 1991, Rorty, Berger and Luckmann, Merton, and Rawls. A few of these were matched only in a search result."
+    - "Many quotations from Hacking 1995 and 1999, Haslanger 2003, Searle 1995 and 2010, Boghossian 2006, Latour 1987, 1998, and 1999, Latour and Woolgar 1979, Bloor 1991, Rorty, Berger and Luckmann, Merton, Rawls, and Foucault 1970, p. 318. A few of these were matched only in a search result."
     - "Barnes 1983 was read only through Schyfter 2009, and the phrases quoted are Schyfter’s."
   works: "Anscombe 1958; Austin 1962; Balout and Roubet 1985; Barnes 1983 (pages); Berger and Luckmann 1966; Bloor 1997 and 2016 (editors and series); Chhem, Schmit, and Fauré 2004; Desroches-Noblecourt 1996 (title); Foucault 1970; Geach 1969; Guala 2016; Hacking 1995 (pages); Haslanger 2003 (pages) and 2012; Kripke 1982; Latour 1987, 1998, and 1999; Latour and Woolgar 1979; Li et al. 2023; Locke; Merton 1948; Putnam 1975; Quine 1936; Rawls 1971; Rorty 1989 and 1998; Saleem and Hawass 2014 (volume and pages); Saussure; Searle 1995, 2009, and 2010; Thomas and Thomas 1928; Tsou 2007; Wittgenstein 1953; Zink et al. 2003 (list of authors); the cycling union’s press release."
   notes:
@@ -137,16 +140,17 @@ language-and-thought:
   quotations:
     - "Wittgenstein, *Philosophical Investigations* §§32 and 329, and the paraphrase of §342."
     - "Saussure 1916 [1959: 115–116], the example of *mouton*, *sheep*, and *mutton*."
-    - "Humboldt 1836 [1988: 54]; Gadamer 1960, “Being that can be understood is language.”"
+    - "Humboldt 1836 [1988: 54]."
     - "Dennett 1991, “virtual machine” and “center of narrative gravity.”"
     - "Derrida 1967 [1976: 9], paraphrased from memory. One of the entry’s main claims relies on this passage."
   secondhand:
-    - "Saussure 1916 [1959: 111–112]; Whorf 1956, p. 213; Sellars 1956, §29."
+    - "Saussure 1916 [1959: 111–112]; Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
   works: "Benveniste 1958 (including pages); Brandom 1994; Davidson 1975; Dennett 1991, 1994, and 1996; Derrida 1967; Fodor 1975; Gadamer 1960; Heidegger 1947; Humboldt 1836; Keller 1903 and 1908 (publishers); Lacan 1973; Locke 1690; Pinker 1994; Saussure 1916; Schaller 1991; Sellars 1956; Taylor 2008; Vygotsky 1934; Whorf 1956; Wittgenstein 1953; the last pages of James 1892 and Malcolm 1972; the page ranges of Mickan et al. 2014 and Spelke 2003."
   notes:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
     - "A correction to Martinovic et al. 2020, published in 2026, could not be read. If it changes the finding, the account of color in the section on linguistic relativity needs revision."
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge. The seven arguments in the section on the case for dependence are the entry’s own statements of views held by others."
+    - "Saussure 1993 was quoted from selections published online, not from the book."
 
 truth:
   as_of: 2026-12-26
@@ -164,8 +168,9 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "The formal version of Fitch’s argument failed an audit and is being rewritten, so the first claim rests on the published proof."
-    - "The proof mentioned in the section on deflationism was accepted by Lean, but the file is not yet in the public repository, and no one outside the project has confirmed that the formal statement says what the entry says."
+    - "Four audits by a second Anthropic model found faults in the project’s Lean files or in the reports on them. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
+    - "The proof mentioned in the section on deflationism was accepted by Lean. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
@@ -184,17 +189,14 @@ linguistic-turn:
     - "Fazi 2024 was confirmed to exist and was not read. Fazi 2025 and Denson 2025 were read only as abstracts."
     - "What the entry says about Lafont’s 1999 book as a whole rests on general knowledge. The phrases quoted come from her later summary of a companion book."
     - "Most one- or two-sentence accounts of what an author holds rest on general knowledge, among them those of Apel, Carnap, Friedman, Habermas, Kuhn, Reichenbach, Sellars, and Williams."
+    - "Ricoeur’s description of structuralism as a Kantianism without a transcendental subject, and Lévi-Strauss’s acceptance of it, are paraphrased from memory. The bibliographic records for both were not matched."
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
 structuralism:
   as_of: 2026-12-26
   quotations:
-    - "Saussure, *Course in General Linguistics*, p. 80, “a system of pure values which are determined by nothing except the momentary arrangement of its terms,” and the paraphrase of the same page on linguistic and economic value, on which the argument against autonomy partly relies."
-    - "Saussure, *Course*, p. 232, “the true and unique object of linguistics is language studied in and for itself,” and the report that the editors wrote the sentence (Godel 1957, pp. 119 and 181)."
-    - "Paraphrases of the *Course*, pp. 88–89 (chess), 161 (analogy), and 168 (nothing enters a language without being tried in speaking)."
+    - "The report that the editors of the *Course* wrote its last sentence, and that the notes contain nothing like it (Godel 1957, pp. 119 and 181)."
     - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
-    - "Bloomfield 1933, p. 140, “the statement of meanings is therefore the weak point in language-study.”"
-    - "The page in Ogden and Richards 1923. The wording was checked against a later edition."
     - "Underwood 2023, “the empirical triumph of theory,” taken over from the entry on language, reality, and truth."
   secondhand:
     - "Saussure’s manuscripts on the names of visible things (2006, pp. 70–71) and the French phrase “le fond du langage n’est pas constitué de noms” (2002, p. 230)."
@@ -203,7 +205,19 @@ structuralism:
     - "Ricoeur’s phrase “a transcendental philosophy without a transcendental subject,” matched in an encyclopedia article. The essay and page were not seen."
   works: "Bengio et al. 2003; Benveniste 1971 (pages of the two essays); Bloomfield 1933; Devitt and Sterelny 1999; Godel 1957; Jakobson 1956; Levy and Goldberg 2014 (publication details); Mikolov, Chen, et al. 2013; Mikolov, Yih, and Zweig 2013; Ogden and Richards 1923; Saussure 1959, 1967–1974, and 2002; Trier 1931; Underwood 2023; Vaswani et al. 2017; Weatherby 2025; Weinreich, Labov, and Herzog 1968 (pages). Fifteen other books were confirmed only through published reviews of them."
   notes:
-    - "The page numbers for most quotations from the *Course* come from standard citations and course readers. The wording was matched against an anthology with its own page numbers."
     - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
     - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
     - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
+quaestio-external-world:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, B275, “only through a thing outside me and not through the mere representation of a thing outside me,” and B276–7 n., “immediately distinguish,” in Kemp Smith’s translation. No readable copy of these pages was found."
+    - "Page and section numbers from memory, most with the content checked in a copy that does not show them: the A and B pages of the *Critique of Pure Reason*; Descartes, AT VII 39, 69–70, 77, 141, 160, and 246–7, and AT X 370; Wittgenstein, *On Certainty* §§105 and 342; Berkeley, *Principles* §§26 and 29."
+  secondhand:
+    - "Reichenbach 1956, p. 157, the page on which the principle is stated."
+  works: "Berkeley 1710; Descartes (the Cambridge translation); Deutsch 1997; Euclid (Heath’s edition); Goldwasser, Micali, and Rackoff 1989 (journal details); Hume 1739–40 (publisher); McDowell 2008 (pages); van Fraassen 1980; Wright 2002 (volume and pages); the page ranges of Vogel 2014 and Fumerton 2014."
+  notes:
+    - "Each side labeled some of its steps as new. Nobody has checked those labels against the literature."
+    - "The one-line descriptions of Stroud, McDowell, Wright, Vogel, Putnam, Deutsch, van Fraassen, Berkeley, and parts of Descartes rest on general knowledge of their work."
+    - "Schwitzgebel and Moore 2015 was read in a manuscript of 2014, and Chalmers 2018 in an online version. The published texts were not read."
+    - "The two sides and the proposed determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."

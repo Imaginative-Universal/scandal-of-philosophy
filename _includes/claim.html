@@ -5,7 +5,7 @@
 <p class="more">{% if c.withdrawn %}<span class="state">Withdrawn</span>{% else %}<span class="state">{{ c.status | capitalize }}</span>{% endif %} · {{ kinds[c.level] }} · {% if include.entry %}In <a href="{{ include.entry.url | relative_url }}#{{ c.id }}">{{ include.entry.title | smartify }}</a>{% else %}<a href="#{{ c.section }}">Argued here</a>{% endif %} · {{ c.id }}</p>
 {% unless include.entry %}
 {% if c.premises.size > 0 %}<p class="label">Premises</p><ul>{% for p in c.premises %}<li>{% include md.html text=p %}</li>{% endfor %}</ul>{% endif %}
-{% if c.objections.size > 0 %}<p class="label">Objections not yet answered</p><ul>{% for o in c.objections %}<li>{% include md.html text=o %}</li>{% endfor %}</ul>{% endif %}
+{% if c.objections.size > 0 %}<p class="label">{% if c.withdrawn %}Objections, and why it was withdrawn{% else %}Objections not yet answered{% endif %}</p><ul>{% for o in c.objections %}<li>{% include md.html text=o %}</li>{% endfor %}</ul>{% endif %}
 {% if c.logic and c.logic != "informal" or c.proof or c.depends_on.size > 0 %}<p class="more">{% if c.logic and c.logic != "informal" %}{{ c.logic | capitalize }} logic. {% endif %}{% if c.proof %}<a href="https://github.com/{{ site.repository }}/blob/main/{{ c.proof }}">Formal proof</a>. {% endif %}{% if c.depends_on.size > 0 %}Uses {% include ledger_refs.html refs=c.depends_on %}.{% endif %}</p>{% endif %}
 {% endunless %}
 </li>
