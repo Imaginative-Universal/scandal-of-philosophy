@@ -474,6 +474,7 @@ claims:
     level: 4
     status: claimed
     premises:
+      - "There is at least one fact."
       - "If every fact holds only relative to some vocabulary's being in use, and a vocabulary's being in use is a fact, then that fact holds relative to some vocabulary's being in use."
       - "A series in which each member holds relative to the next either returns to an earlier member or never ends."
     section: strongest-examined

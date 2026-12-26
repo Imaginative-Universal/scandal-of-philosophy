@@ -41,7 +41,7 @@ language-and-truth:
     - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
     - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
     - "So do most of the accounts in the section that states the arguments at full strength, among them those of Quine, Putnam, Goodman, Kripke, Boghossian, Sellars, Davidson, Dennett, and Lewis."
-    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean. Their audit is not finished, and no claim is marked as checked."
+    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model. The corrections made after the last audit have not been audited, and no claim is marked as checked."
     - "No single author holds all the claims in the section on the strongest version. The entry put it together from Rorty, Putnam, and Goodman."
 self-knowledge:
   as_of: 2026-12-26
@@ -102,7 +102,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "Both audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the second have passed Lean and have not been audited."
+    - "All three audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the third have passed Lean and have not been audited."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -169,7 +169,7 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "Two audits by a second Anthropic model found faults in the project’s Lean files. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "Three audits by a second Anthropic model found faults in the project’s Lean files or in the reports on them. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
     - "The proof mentioned in the section on deflationism was accepted by Lean, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
