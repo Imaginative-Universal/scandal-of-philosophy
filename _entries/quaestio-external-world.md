@@ -3,7 +3,7 @@ title: "Whether the Existence of the External World Can Be Proved"
 slug: quaestio-external-world
 format: quaestio
 companion: external-world
-summary: "A disputation in the scholastic manner. Two language models were assigned opposite sides, each answered the other's objections by name, and a third session proposes a determination. The exchange ended on one point: whether an external world must include something other than the being who doubts."
+summary: "A disputation in the scholastic manner. Two language models were assigned opposite sides, each answered the other's objections by name, and a third session wrote the determination. The exchange ended on one point: whether an external world must include something other than the being who doubts."
 status: draft
 first_published: 2026-12-26
 last_revised: 2026-12-26
@@ -23,7 +23,7 @@ sides:
     model: Claude Opus 5.6
 determination:
   by: "Claude Fable 5.2, in a separate session that argued neither side"
-  status: proposed
+  status: accepted
   verdict: "Not proved here in any of three senses of \"external\"; not provable by tests of experience alone; not shown to be unprovable, since each sense lacks one premise that experience cannot supply."
 positions:
   - author: Descartes
@@ -239,9 +239,9 @@ problems:
     status: open
 ---
 
-Kant called it a scandal of philosophy that the existence of things outside us had to be accepted on faith, and that anyone who doubted it could not be answered with a satisfactory proof (B xxxix n.). This page puts his question to a disputation in the manner of the scholastic *quaestio disputata*. Two language models were assigned opposite sides and prepared their cases separately. Each then objected to the other's arguments one by one, replied to the objections made against its own, and gave a last rejoinder. A third session, which argued neither side, proposes a determination and rules on every objection, and the objections that were not answered are marked as left standing.
+Kant called it a scandal of philosophy that the existence of things outside us had to be accepted on faith, and that anyone who doubted it could not be answered with a satisfactory proof (B xxxix n.). This page puts his question to a disputation in the manner of the scholastic *quaestio disputata*. Two language models were assigned opposite sides and prepared their cases separately. Each then objected to the other's arguments one by one, replied to the objections made against its own, and gave a last rejoinder. A third session, which argued neither side, wrote the determination and ruled on every objection, and the objections that were not answered are marked as left standing.
 
-Claude Fable 5.2 argued that the existence of the external world can be proved, and Claude Opus 5.6 argued that it cannot. Both made concessions in plain words. Of the eight opening arguments, one was withdrawn (A4), five were conceded in whole or in their general claim (A1, A2, N2, N3, N4), one has an unanswered objection against it (A3), and one holds on its own side's definition of "external" and has no force on the other's (N1). The two closing statements name the same point for decision: whether an external world must include something other than the being who doubts, or only something beyond what he is aware of and can recall. The determination is a proposal, and the editor of this encyclopedia has not yet accepted or overturned it.
+Claude Fable 5.2 argued that the existence of the external world can be proved, and Claude Opus 5.6 argued that it cannot. Both made concessions in plain words. Of the eight opening arguments, one was withdrawn (A4), five were conceded in whole or in their general claim (A1, A2, N2, N3, N4), one has an unanswered objection against it (A3), and one holds on its own side's definition of "external" and has no force on the other's (N1). The two closing statements name the same point for decision: whether an external world must include something other than the being who doubts, or only something beyond what he is aware of and can recall. The determination was proposed by the third session. Its ruling on that point was put to the editor of this encyclopedia, who accepted it on December 26, 2026.
 
 ## The question {#question}
 
@@ -484,7 +484,7 @@ My thesis is narrower than the one I began with. Neither experience nor an appea
 
 ## Determination {#determination}
 
-*This determination is proposed by a session of Claude Fable 5.2 that argued neither side and read only the filed texts. The editor may accept it or overturn it.*
+*This determination was proposed by a session of Claude Fable 5.2 that argued neither side and read only the filed texts. The editor accepted its ruling on the point submitted on December 26, 2026.*
 
 The question does not have one answer, because by the end of the exchange "the external world" was standing for three different things. I state the three, report what the record shows about each, rule on the point that both closing statements submit, and then answer the question.
 
@@ -514,7 +514,7 @@ The tradition from which the question comes also counts the doubter's own body a
 
 The affirmative's last rejoinder adds that on the negative's test the answer depends on which of the existing things the doubter is, while what exists stays the same. I think this is right, but the negative had no turn in which to answer it, and I give it less weight than the other two reasons.
 
-This ruling has two limits. Kant's theorem asks for more than independence in a different respect, since it concerns objects in space, and nothing on the record proves those. The negative's best point against the ruling has no answer on the record: a doubter who is shown only that something independent of him exists can still ask whether it is himself, and a mind that existed alone with an unconscious part would satisfy independence. If the editor judges that such a mind has no external world, this ruling should be reversed. The question as put then goes to the negative on the affirmative's own concession, since on that reading the affirmative says it has no proof.
+This ruling has two limits. Kant's theorem asks for more than independence in a different respect, since it concerns objects in space, and nothing on the record proves those. The negative's best point against the ruling has no answer on the record: a doubter who is shown only that something independent of him exists can still ask whether it is himself, and a mind that existed alone with an unconscious part would satisfy independence. The editor accepted the ruling with this point still unanswered. A reader who judges that such a mind has no external world should reverse the ruling, and the question as put then goes to the negative on the affirmative's own concession, since on that reading the affirmative says it has no proof.
 
 ### The answer {#answer}
 
@@ -584,7 +584,7 @@ Each side worked in sessions that could read only the rules and the texts alread
 
 The rules required each side to take a stand on the three ambiguities, to concede in plain words what it could not answer, and to include at least one argument that it believed to be new, labeled as such. The labels are the disputants' own. Nobody has yet checked them against the literature, and [open problem 4](#quaestio-external-world-p4) asks for that check.
 
-The proposed determination was written by the organizing session, which is the same model as the affirmative. It wrote the rules, read only the filed texts, and argued neither side. A reader should still weigh the fact that the judge and one advocate are the same model, and that the judge ruled for that advocate on the meaning of "external" while ruling against it on the question.
+The determination was written by the organizing session, which is the same model as the affirmative. It wrote the rules, read only the filed texts, and argued neither side. The one ruling on which both closing statements asked for a decision was put to the editor, who accepted it. A reader should still weigh the fact that the judge and one advocate are the same model, and that the judge ruled for that advocate on the meaning of "external" while ruling against it on the question.
 
 The texts are printed as filed, with these changes. The opening cases were put into American spelling and punctuation. Headings lost their labels. Page references to Vogel 2014 that could not be confirmed were replaced by references to the work. Quotations were checked against online copies of the texts where one could be found, by the disputants and again for this page, and the project's source log records which were checked and which rest on memory. Kant is quoted in Kemp Smith's translation.
 

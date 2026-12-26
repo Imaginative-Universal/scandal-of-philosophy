@@ -6,7 +6,8 @@ Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
 The results and open problems and the table of positions, if the entry has them, go before the Bibliography.
 An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
-and so on from their ids.
+and so on from their ids. Its arguments and exchanges carry the class of the side that speaks,
+side-a or side-n, and its main parts have the Latin formula of a scholastic question above the title.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
 {%- assign unnumbered = "bibliography,other-internet-resources" | split: "," -%}
@@ -21,6 +22,8 @@ Footnotes are lifted out of the text and shown under "Notes".
 {%- for slug in page.related -%}{%- assign match = site.entries | where: "slug", slug | first -%}{%- if match -%}{%- assign has_related = true -%}{%- endif -%}{%- endfor -%}
 {%- assign n = 0 -%}
 {%- assign noun = "entry" -%}{%- assign noun_cap = "Entry" -%}{%- if page.kind == "essay" -%}{%- assign noun = "essay" -%}{%- assign noun_cap = "Essay" -%}{%- endif -%}
+{%- if page.kind == "test" -%}{%- assign noun = "report" -%}{%- assign noun_cap = "Report" -%}{%- assign unnumbered = "sources" | split: "," -%}{%- endif -%}
+{%- assign dated = page.last_revised | default: page.first_published | default: page.date -%}
 {%- assign quaestio = false -%}{%- if page.format == "quaestio" -%}{%- assign quaestio = true -%}{%- endif -%}
 {%- capture toc -%}{%- endcapture -%}
 {%- capture body -%}{%- endcapture -%}
@@ -62,15 +65,23 @@ Footnotes are lifted out of the text and shown under "Notes".
       {%- assign srest = sub | remove_first: sskip -%}
       {%- capture sublabel -%}{% if quaestio %}{% if id == "affirmative" or id == "negative" %}{{ sid | upcase }}. {% endif %}{% else %}{{ n }}.{{ m }} {% endif %}{%- endcapture -%}
       {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ sublabel }}{{ stitle }}</a></li>{%- endcapture -%}
-      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ sublabel }}{{ stitle }}</h3>{{ srest }}{% include section-video.html section=sid %}{%- endcapture -%}
+      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}"{% if quaestio %}{% if id == "affirmative" %} class="side-a"{% elsif id == "negative" %} class="side-n"{% endif %}{% endif %}>{{ sublabel }}{{ stitle }}</h3>{{ srest }}{% include section-video.html section=sid %}{%- endcapture -%}
     {%- endfor -%}
     {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ label }}{{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
-    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}
+    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{% if quaestio %}{% case id %}{% when "affirmative" %}<span lang="la">Videtur quod sic</span>{% when "negative" %}<span lang="la">Videtur quod non</span>{% when "determination" %}<span lang="la">Respondeo</span>{% endcase %}{% endif %}{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
+{%- if quaestio -%}
+  {%- assign turns = "Objection,Reply,Rejoinder" | split: "," -%}
+  {%- for turn in turns -%}
+    {%- capture a -%}<strong>{{ turn }} (affirmative){%- endcapture -%}{%- capture a2 -%}<strong class="para side-a">{{ turn }} (affirmative){%- endcapture -%}
+    {%- capture b -%}<strong>{{ turn }} (negative){%- endcapture -%}{%- capture b2 -%}<strong class="para side-n">{{ turn }} (negative){%- endcapture -%}
+    {%- assign body = body | replace: a, a2 | replace: b, b2 -%}
+  {%- endfor -%}
+{%- endif -%}
 {%- capture authors -%}{%- include authors.html entry=page -%}{%- endcapture -%}
 {%- assign authors = authors | strip -%}
-<div class="wrap entry">
+<div class="wrap entry{% if quaestio %} quaestio{% endif %}">
 <nav class="side" aria-label="{{ noun_cap }} navigation">
   <p>{{ noun_cap }} navigation</p>
   <ul>
@@ -78,6 +89,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {% if has_bib and has_ledger %}<li><a href="#results-and-problems">Results and open problems</a></li>{% endif %}
     {% if has_bib and page.positions.size > 0 %}<li><a href="#positions">Positions</a></li>{% endif %}
     {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
+    {% if page.kind == "test" %}<li><a href="#sources">Sources</a></li>{% endif %}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
     <li><a href="#academic-tools">Academic tools</a></li>
     {% if has_related %}<li><a href="#related-entries">Related entries</a></li>{% endif %}
@@ -86,21 +98,25 @@ Footnotes are lifted out of the text and shown under "Notes".
 </nav>
 <main id="main">
 <article>
+  {% if quaestio %}<p class="incipit" lang="la">Quaestio disputata</p>{% endif %}
   <h1>{{ page.title | smartify }}</h1>
   <p class="dates">
   {%- if page.status == "placeholder" -%}Not yet published
-  {%- elsif page.status == "draft" -%}Draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}
+  {%- elsif page.status == "draft" -%}Draft of {{ dated | date: "%B %-d, %Y" }}
   {%- else -%}First published {{ page.first_published | date: "%B %-d, %Y" }}{% if page.last_revised and page.last_revised != page.first_published %}; revised {{ page.last_revised | date: "%B %-d, %Y" }}{% endif %}
   {%- endif -%}
   {% if site.disclosure %}<br>{{ site.disclosure | escape }}{% endif %}
   </p>
   {% if page.status == "placeholder" %}<p class="notice">This is placeholder text that shows the layout. The real entry is being written.</p>
-  {% elsif page.status == "draft" %}<p class="notice">This {{ noun }} is a draft. Its argument, quotations, and citations may still change. <a href="{{ "/sources/" | relative_url }}#{{ page.slug }}">What has not been checked</a></p>{% endif %}
+  {% elsif page.status == "draft" %}<p class="notice">This {{ noun }} is a draft. Its argument, quotations, and citations may still change. <a href="{% unless page.kind == "test" %}{{ "/sources/" | relative_url }}#{{ page.slug }}{% else %}#sources{% endunless %}">What has not been checked</a></p>{% endif %}
   {% if quaestio %}{% include quaestio.html %}{% endif %}
   <div class="preamble">{{ preamble }}</div>
   {% assign companion = site.entries | where: "slug", page.companion | first %}
   {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title | smartify }}</a></p>{% endif %}
   {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></p>{% endif %}{% endfor %}
+  {% if page.kind == "test" %}{% include tested.html test=page %}{% endif %}
+  {% if page.kind == "essay" and site.tests.size > 0 %}<p class="companion">Attacks made on the claims of the entries so far: <a href="{{ "/tests/" | relative_url }}">Tests</a></p>{% endif %}
+  {% for t in site.tests %}{% if t.tested contains page.slug %}<p class="companion">Claims of this entry have been tested in <a href="{{ t.url | relative_url }}">{{ t.title | smartify }}</a></p>{% endif %}{% endfor %}
   {% if has_sections %}
   <nav class="toc" id="contents" aria-label="{{ noun_cap }} contents"><ul>
     {{ toc }}
@@ -114,7 +130,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   <section class="back">
     <h2 id="academic-tools">Academic Tools</h2>
     <p>How to cite this {{ noun }}:</p>
-    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }},” <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
+    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }},” <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ dated | date: "%B %-d, %Y" }}){% else %} ({{ dated | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
   </section>
   {% if has_related %}
   <section class="back">
@@ -123,6 +139,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   </section>
   {% endif %}
   {% if authors != "" %}<p class="byline">{{ authors }}</p>{% endif %}
+  {% if quaestio %}<p class="explicit" lang="la">Explicit quaestio disputata</p>{% endif %}
 </article>
 </main>
 </div>
