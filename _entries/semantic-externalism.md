@@ -83,6 +83,265 @@ positions:
     year: 2018
     stance: "In a lifelong simulation most ordinary beliefs stay true."
     section: vat-objections
+claims:
+  - id: semantic-externalism-c1
+    claim: "What a speaker's words are true of is not fixed by the speaker's internal states alone, and the developed forms of internalism concede this much."
+    level: 0
+    status: claimed
+    premises:
+      - "Putnam (1975): in 1750 'water' was true of different liquids on Earth and on Twin Earth, though the speakers were internally alike."
+      - "Kripke (1972): a speaker refers to Feynman or to Gödel when the descriptions she associates with the name are too thin, or are false of him."
+      - "Burge (1979): two physically identical speakers in communities with different usage have different thoughts."
+      - "Jackson (1998) and Chalmers (2002): narrow content determines reference only together with the speaker's environment."
+    section: evidence
+    objections:
+      - "Segal (2000) denies the Twin Earth judgment and accepts that the discovery of the composition of water changed what 'water' meant."
+      - "Judgments about reference vary with culture and context (Machery et al. 2004; van Dongen et al. 2021; Nichols, Pinillos and Mallon 2016), so the cases support a mixed view and not a pure causal theory."
+  - id: semantic-externalism-c2
+    claim: "Davidson's triangulation thesis is two theses, T1 that communication requires a common world and T2 that thought requires communication. Burge's objection bears only on T2, the reply to linguistic idealism needs only T1, and Davidson's reply to the skeptic needs T2."
+    level: 1
+    status: claimed
+    premises:
+      - "Davidson (1991, 1992, 1997) asserts both that content is fixed where two creatures' responses to a common cause meet, and that the idea of error requires communication."
+      - "Burge (2010): perception represents an objective world in creatures that have no language."
+      - "Ludwig (2011): one creature could contrast its own states at different times."
+      - "An argument from 'I think' to a shared world must pass through the claim that a thinker has been in communication."
+    section: triangulation
+    objections:
+      - "Myers and Verheggen (2016) hold that only linguistic triangulation fixes determinate content. If they are right, T1 without T2 secures less than this entry assumes."
+      - "Ludwig's other objection, that a second creature does not single out one common cause, limits how much content T1 can fix."
+  - id: semantic-externalism-c3
+    claim: "The global skeptical scenario assumes semantic internalism, because it requires that in the bad case I would have the very beliefs I have now."
+    level: 2
+    status: claimed
+    premises:
+      - "The classical skeptical argument describes a case in which my beliefs are as they are and are all false."
+      - "If externalism holds, a lifelong brain in a vat has beliefs about other things, and they are mostly true (Putnam 1981: 14)."
+    section: verdict-skepticism
+    depends_on: [semantic-externalism-c1]
+    objections:
+      - "Chalmers (2018): Twin Earth arguments do not reach words such as 'cause' or 'three', so beliefs framed in that vocabulary keep their content in the bad case."
+      - "The closure argument for skepticism about particular beliefs needs only a case of recent envatment, which assumes no internalism."
+  - id: semantic-externalism-c4
+    claim: "No view can keep all three of these: my ordinary concepts of outer things are externally fixed; I think the thoughts I seem to think; all my beliefs about outer things are false together."
+    level: 4
+    status: claimed
+    premises:
+      - "Externally fixed: a subject has such a concept only if she, or speakers she defers to, have been in contact with instances of it."
+      - "Among my beliefs about outer things are beliefs that there are or have been things of the kinds I have concepts of."
+    section: verdict-skepticism
+    depends_on: [semantic-externalism-c1]
+    objections:
+      - "Empty kind terms such as 'phlogiston' show that seeming to have a concept of a kind does not guarantee instances, so the second of the three cannot be known from the armchair (Boghossian 1997)."
+      - "The result excludes only the falsity of all such beliefs at all times. All my present-tense beliefs could still be false."
+  - id: semantic-externalism-c5
+    claim: "Externalism converts doubt about the world into doubt about content: the most its anti-skeptical argument yields is that either there is a world of roughly the kinds my thoughts are about, or I am not thinking what I seem to think."
+    level: 5
+    status: claimed
+    premises:
+      - "McKinsey (1991): the anti-skeptical argument deduces the existence of outer things from self-knowledge and a philosophical thesis."
+      - "Wright (2000) and Davies (2000): warrant for the premise about my own thought presupposes warrant for the conclusion."
+      - "Boghossian (1997): from the inside I cannot tell an externally fixed concept from an empty one."
+    section: verdict-skepticism
+    depends_on: [semantic-externalism-c4]
+    objections:
+      - "Burge (1988) and Davidson (1987): a self-ascription takes its content from the thought it ascribes, so I do know what I think. The entry grants this in a thin sense and has not shown that the thin sense is all there is."
+  - id: semantic-externalism-c6
+    claim: "What survives of global doubt after externalism is ignorance of the ultimate nature of things and not error about them, and it is not the doubt Kant called a scandal."
+    level: 5
+    status: claimed
+    premises:
+      - "In the lifelong case the subject's ordinary beliefs are true of what they are about (Putnam 1981: 14; Davidson 1983)."
+      - "Nagel's residual thought, that I may be unable to think the truth about what I am, asserts that none of my beliefs is false."
+      - "Kant's scandal concerns whether things outside us exist."
+    section: verdict-skepticism
+    depends_on: [semantic-externalism-c3, semantic-externalism-c4]
+    objections:
+      - "In a vat with simulated companions, the belief that others have minds would be false, which is error and not ignorance."
+      - "If spatial concepts are not fixed by their role, beliefs about space would be false in a simulation, as the entry on the external world records."
+  - id: semantic-externalism-c7
+    claim: "Neither externalism nor internalism can be established from premises the other side must accept, so the skeptic is not refuted but loses the claim to argue from no theory."
+    level: 1
+    status: claimed
+    premises:
+      - "Read as constitutive of content, externalism carries the verificationist or idealist commitment that, on Stroud's objection, transcendental arguments need."
+      - "Read as the best account of how words in fact work, it rests on knowledge of speakers and their surroundings and cannot be used against a skeptic without circularity."
+      - "Internalism is likewise a theory of content, and the thought experiments count against it."
+    section: verdict-skepticism
+    depends_on: [semantic-externalism-c3]
+    objections:
+      - "Suspending judgment between the two theories leaves the internalist scenario open, and that may be all the skeptic needs. The entry does not answer this."
+  - id: semantic-externalism-c8
+    claim: "The view that language is communal already grants that things exist outside any one mind, namely other speakers and public signs, so it is a view about the nature of the world and not a form of skepticism about its existence."
+    level: 3
+    status: claimed
+    premises:
+      - "A community is a plurality of speakers, each distinct from the others."
+      - "Signs are public items that different speakers can recognize on different occasions."
+    section: conflict
+    objections:
+      - "A radical version treats speakers and signs as themselves effects of discourse. The entry does not examine whether that version can be coherently stated."
+  - id: semantic-externalism-c9
+    claim: "From the thesis that the value of a sign is fixed by its differences from other signs, nothing follows about reality or truth unless one adds that what signs are true of is fixed by their value, and that addition is communal internalism."
+    level: 2
+    status: claimed
+    premises:
+      - "Value in Saussure's sense is a relation among the signs of a system."
+      - "Claims about what is real or true concern what signs are true of."
+    section: conflict
+    objections:
+      - "A structuralist may deny that there is any notion of what signs are true of apart from their value. That denial is examined in the entry on language and truth."
+  - id: semantic-externalism-c10
+    claim: "Agreement within a community is not necessary for the reference of its words: two communities alike in every distinction they draw, every sentence they accept and every habit of correction can differ in what a word is true of."
+    level: 2
+    status: claimed
+    premises:
+      - "Putnam's judgment about 1750 (1975: 141): the extension of 'water' differed on the two planets although no speaker or expert on either could have told the liquids apart."
+    section: consensus
+    depends_on: [semantic-externalism-c1]
+    objections:
+      - "The judgment can be redescribed as a later change of meaning (Segal 2000). The entry's reply rests on semantic-externalism-c12 and semantic-externalism-c16."
+  - id: semantic-externalism-c11
+    claim: "Agreement within a community is not sufficient for the reference of its words: 'phlogiston' had experts, tests, paradigm cases and a community that corrected its use, and it referred to nothing."
+    level: 2
+    status: claimed
+    premises:
+      - "There is no substance given off in burning of the kind the phlogiston theory described."
+      - "A term for a kind of stuff refers only if there is such a kind."
+    section: consensus
+    objections:
+      - "On accounts of partial reference some phlogiston vocabulary did refer, for example 'dephlogisticated air' to oxygen. The entry does not discuss them."
+      - "The description of the historical case is from general knowledge and has not been checked against the history of chemistry."
+  - id: semantic-externalism-c12
+    claim: "The social and the worldly contributions to meaning answer two different questions and so do not compete: the community settles how a word is tied to things, and the world settles what it is thereby tied to."
+    level: 5
+    status: claimed
+    premises:
+      - "Burge (1989): individuals depend on others for their meanings because others have better access to the examples."
+      - "Putnam (1975): in the division of linguistic labor, experts defer to tests on samples."
+      - "Kripke (1972): a chain of uses of a name ends in its bearer."
+      - "Burge (1986): the explications a community treats as giving a word's meaning can be mistaken."
+    section: deference
+    depends_on: [semantic-externalism-c10, semantic-externalism-c11]
+    objections:
+      - "For social kinds such as money the community settles both questions, and the entry does not draw the boundary of that class."
+      - "The claim is argued from empirical and natural kind terms. It is not shown for mathematical, evaluative or logical vocabulary."
+  - id: semantic-externalism-c13
+    claim: "Communication requires a common world (T1): two speakers can mean something to each other only by way of objects and events available to both."
+    level: 1
+    status: claimed
+    premises:
+      - "Learning a word from another, or correcting another's use, requires occasions on which both can tell whether the word was applied correctly."
+      - "What two subjects can both observe is not the private state of either."
+      - "Lewis (1969) and Skyrms (2010): a signaling convention is defined by correlations among states of the world, signals and acts."
+    section: deference
+    objections:
+      - "Utterances are themselves common objects, so the first two premises do not show that the common world must contain anything besides signs. The signaling models supply that only if they describe actual language."
+      - "To call a practice of pure sign-to-sign moves a calculus and not a language may assume the point at issue."
+  - id: semantic-externalism-c14
+    claim: "The thesis that every constraint on meaning is only further uninterpreted language cannot be asserted with determinate content if it is true."
+    level: 3
+    status: claimed
+    premises:
+      - "The thesis is general and so applies to the sentences that state it."
+      - "Its holders assert it, and assertion requires determinate content."
+    section: more-theory
+    objections:
+      - "A holder may accept the consequence and deny that she is asserting a thesis, as on ironic or therapeutic readings."
+      - "Putnam avoids the consequence by holding that use fixes reference. The entry's answer, that use in the needed sense involves the world, relies on semantic-externalism-c13."
+  - id: semantic-externalism-c15
+    claim: "Permutation arguments for the indeterminacy of reference hold the truth values of whole sentences fixed, so they cannot show that truth is indeterminate or an illusion."
+    level: 1
+    status: claimed
+    premises:
+      - "Putnam's argument (1981: ch. 2) constructs reinterpretations that preserve the truth value of every sentence in every possible situation."
+    logic: classical
+    section: more-theory
+    objections:
+      - "A critic may grant the point about truth values and hold that truth without determinate reference is not truth as correspondence. The entry leaves that to the entry on truth."
+  - id: semantic-externalism-c16
+    claim: "No actual culture, period or discipline can be cited as an example of a conceptual scheme different from ours, because citing it requires describing what its members believe, and that is to have interpreted them."
+    level: 3
+    status: claimed
+    premises:
+      - "Davidson (1974): attributing beliefs and meanings to others requires interpreting them, and interpretation requires finding them largely right."
+      - "Relativists support the thesis of different schemes with described examples."
+    section: scheme
+    objections:
+      - "Hacking (1982): the differences that matter are in which sentences are candidates for truth or falsehood, and these survive translation."
+      - "A moderate relativist claims only partial failure of translation at the margins."
+      - "Nagel (1986): the argument ties being a language to being interpretable by us, which is a form of verificationism. The entry grants this."
+  - id: semantic-externalism-c17
+    claim: "A participant in a language whose only contact with things is through other speakers' words can inherit reference, and can originate it only by description."
+    level: 1
+    status: claimed
+    premises:
+      - "Kripke (1972): a name refers for a speaker who takes it over intending to use it as her source did."
+      - "A chain of uses confers reference only if at some link it reaches the thing by contact that does not consist in being told."
+      - "Kripke (1972): reference can be fixed by a description built from words that already refer."
+    section: language-models
+    objections:
+      - "Evans (1973): reference follows the dominant source of a body of information, so reference might shift for such a participant in ways the chain picture does not predict."
+      - "Putnam (1981: 11) denies reference to a machine whose only tie to the world runs through its makers. The entry does not resolve the conflict with his own account of deference."
+  - id: semantic-externalism-c18
+    claim: "A system that learns a language from its written record alone is not a counterexample to T1, because the record was produced by speakers who were dealing with things."
+    level: 1
+    status: claimed
+    premises:
+      - "T1 concerns what it takes for a practice to carry meaning, not what it takes for a newcomer to acquire the practice."
+    section: language-models
+    depends_on: [semantic-externalism-c13]
+    objections:
+      - "If such systems came to produce most of the record they learn from, the premise that the record was produced by speakers dealing with things would weaken. That case belongs to the entry on the grounding problem."
+problems:
+  - id: semantic-externalism-p1
+    question: "Does Putnam's permutation argument, stated formally, take a fixed assignment of truth values as a hypothesis, so that no conclusion about truth values can follow from it?"
+    kind: theorem
+    test: "A Lean statement and proof that a first-order structure and its image under a permutation of the domain satisfy the same sentences, with a formal statement of the argument in which the assignment of truth values appears among the hypotheses."
+    bears_on: [semantic-externalism-c15]
+    status: open
+  - id: semantic-externalism-p2
+    question: "From which exact statement of the externalist condition on concepts does the inconsistency of the three claims in semantic-externalism-c4 follow, and for which concepts does it fail?"
+    kind: theorem
+    test: "A formal derivation from a condition of the form 'having concept C requires contact with instances of C', and a counter-model in which a concept not subject to the condition is had although it has no instances."
+    bears_on: [semantic-externalism-c4, semantic-externalism-c3]
+    status: open
+  - id: semantic-externalism-p3
+    question: "Do Saussure, Derrida or Foucault assert that what signs are true of is fixed by relations among signs, or do they set reference aside?"
+    kind: textual
+    test: "For each author, a quotation asserting that reference or truth conditions are fixed by the system of signs or by discourse, or a quotation that brackets the referent."
+    bears_on: [semantic-externalism-c9, semantic-externalism-c10]
+    status: open
+  - id: semantic-externalism-p4
+    question: "Does Putnam say what a speaker who defers to experts about elms has that his machine without sense organs lacks?"
+    kind: textual
+    test: "A passage in Putnam 1975, Putnam 1981 or later work that states the difference, or a search of those texts that finds none."
+    bears_on: [semantic-externalism-c17]
+    status: open
+  - id: semantic-externalism-p5
+    question: "Do groups that differ in their judgments about how names refer also differ on whether a community's agreement could change what a word with a stated reference-fixing rule applies to?"
+    kind: experiment
+    test: "Participants from populations that differ on Gödel-type cases are given a term with its reference-fixing rule stated, and are asked whether agreement among speakers could change what it applies to. The entry predicts no difference between the groups on that question."
+    bears_on: [semantic-externalism-c12]
+    status: open
+  - id: semantic-externalism-p6
+    question: "Does Burge (1989) hold that reliance on others derives from their better access to the examples for all terms, or only for empirical terms?"
+    kind: textual
+    test: "The passages at pp. 283–289 of the 2007 reprint read in full, and a statement by Burge of the scope of the claim."
+    bears_on: [semantic-externalism-c12]
+    status: open
+  - id: semantic-externalism-p7
+    question: "Does Stroud (1999) distinguish, as this entry reports, between our being unable to find speakers massively wrong and their being unable to be massively wrong, and what does Davidson's reply concede?"
+    kind: textual
+    test: "Quotations from Stroud's essay and from Davidson's reply to it in the same volume."
+    bears_on: [semantic-externalism-c7, semantic-externalism-c2]
+    status: open
+  - id: semantic-externalism-p8
+    question: "Can a stable signaling convention arise among agents whose payoffs depend only on relations among signals, with no state outside the signaling system?"
+    kind: theorem
+    test: "A sender and receiver model without world states in which a convention is stable, with an account of what its signals carry information about, or a proof that no such convention is stable."
+    bears_on: [semantic-externalism-c13]
+    status: open
 ---
 
 Semantic externalism is the thesis that what a speaker's words mean, and what her thoughts are about, depend in part on things outside her: on the stuff and the objects she has had to do with, and on the other people from whom she has her words. Its slogan is Hilary Putnam's: "Cut the pie any way you like, 'meanings' just ain't in the head!" (1975: 144). The thesis was established in the 1970s by a handful of thought experiments due to Saul Kripke, Putnam and Tyler Burge, and by Donald Davidson's account of what it takes to interpret another speaker. It has been the leading view in analytic philosophy of language and mind since then, though never an undisputed one.
@@ -258,7 +517,7 @@ The argument has been closely examined. Kirk Ludwig (2011) objects that a second
 - **(T1) No communication without a common world.** Two creatures can mean something to each other only by correlating each other's responses with objects and events that are available to both.
 - **(T2) No thought without communication.** A creature that has never been in communication with another has no beliefs and no idea of an objective world.
 
-The objections of Burge and Ludwig are objections to T2. If perception is objective on its own, or if one creature can play both parts over time, then thought does not need a second person. Neither objection touches T1, which says only what communication needs. The two halves also serve different purposes. Davidson's reply to the skeptic needs T2: it starts from the fact that I think, infers that I have been in communication, and then uses T1 to infer a shared world. His reply to the view that language is closed on itself needs only T1. So the anti-skeptical use of triangulation rests on the contested half, and the use that matters for the entry on [language and truth](language-and-truth) rests on the secure one. T1 is defended in [section 5.3](#deference).
+Burge's objection and the second of Ludwig's are objections to T2. If perception is objective on its own, or if one creature can play both parts over time, then thought does not need a second person. Neither touches T1, which says only what communication needs. Ludwig's first objection, about the many common causes, limits how much content a second creature fixes and is consistent with T1. The two halves also serve different purposes. Davidson's reply to the skeptic needs T2: it starts from the fact that I think, infers that I have been in communication, and then uses T1 to infer a shared world. His reply to the view that language is closed on itself needs only T1. So the anti-skeptical use of triangulation rests on the contested half, and the use that matters for the entry on [language and truth](language-and-truth) rests on the secure one. T1 is defended in [section 5.3](#deference).
 
 ### How far global doubt is defeated {#verdict-skepticism}
 
@@ -413,19 +672,6 @@ Second, there is a difference between inheriting reference and originating it. T
 Third, the varieties of externalism give different verdicts on a participant of this kind, and the difference is the one drawn in [section 4.4](#triangulation). On the accounts that need only chains, deference and answerability, access to the community's language may be enough for reference. On Davidson's account in its full form it is not, since triangulation requires responding to a shared world and not only to what others have said about it. Putnam is found on both sides: the division of linguistic labor lets a speaker with no ability to recognize a thing refer to it, and the machine of *Reason, Truth and History* is denied reference because its only tie to the world runs through others ([section 4.1](#vat)). What separates the two cases, if anything does, is a question the theory leaves open and the entry on [the grounding problem](grounding-problem#putnams-machine) pursues.
 
 Fourth, such a system is not a counterexample to T1. The text it learns from was produced by speakers who were dealing with things, and has the structure it has for that reason. That a language already tied to the world can be acquired from its written record does not show that a language could be tied to nothing. It shows how much of the tie is carried by the record.
-
-## Summary of results {#results}
-
-The claims argued for in this entry, in decreasing order of security. The first two are established results of the literature. The rest are this entry's proposals.
-
-1. What a speaker's words are true of is not fixed by her internal states alone. The arguments are those of Kripke, Putnam and Burge, and the sophisticated forms of internalism concede this much ([section 2](#world)).
-2. The externalist replies to skepticism do not reach recent or local deception, and they require a knowledge of one's own contents that the skeptic can question ([section 4.2](#vat-objections)).
-3. A community's agreement is neither necessary nor sufficient for the reference of its words, and a community can be mistaken in what it treats as true by meaning. Meanings are not in the communal head either ([section 5.2](#consensus)).
-4. The community settles how words are tied to things and the world settles what they are thereby tied to. Deference among speakers ends in things. Meaning is communal and world-involving at once, and communal because world-involving ([section 5.3](#deference)).
-5. The objection that the world's contribution is only more language fails. A constraint on meaning works by holding and not by being stated, and the arguments for indeterminacy of reference presuppose determinate truth ([section 5.4](#more-theory)).
-6. Triangulation divides into a secure thesis, that communication requires a common world, and a contested one, that thought requires communication. The reply to linguistic idealism needs only the first. The reply to the skeptic needs the second ([section 4.4](#triangulation)).
-7. The global skeptical scenario assumes internalism. If externalism is true, the hypothesis that all my beliefs about the world are false together cannot be constructed. What remains is ignorance of the ultimate nature of things, doubt about particular matters, and a doubt about content that the skeptic cannot use ([section 4.5](#verdict-skepticism)).
-8. Neither externalism nor internalism can be established from premises the other side must accept, so the skeptic is not refuted. He has lost the claim to argue from no theory at all ([section 4.5](#verdict-skepticism)).
 
 ## Bibliography
 
