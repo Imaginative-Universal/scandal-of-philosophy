@@ -195,6 +195,16 @@ module Rhizome
     mentions = Hash.new(0)
     passages.each { |x| x[:p].each { |p| mentions[p] += 1 } }
 
+    # Pairs of sections that _data/connections.yml joins, for the line between their two entries.
+    file = "#{source}/_data/connections.yml"
+    pairs = File.exist?(file) ? YAML.safe_load(File.read(file, encoding: "UTF-8"))["connections"] || [] : []
+    joins = pairs.filter_map do |c|
+      ends = c["between"].map { |target| target.split("#", 2) }
+      next unless ends.all? { |slug, id| sections.dig(slug, id) }
+      ends.map(&:first).permutation(2) { |pair| link_counts[pair] += 1 }
+      { a: ends[0], b: ends[1], t: c["why"] }
+    end
+
     known = claims.map { |c| c[:id] }
     claims.each { |c| c[:d] &= known; (c[:pr] + c[:ob]).each { |x| x[:c] &= known } }
     problems.each { |q| q[:b] &= known }
@@ -202,7 +212,7 @@ module Rhizome
     data = {
       entries: docs.map { |d| { id: d[:slug], title: plain(d[:front]["title"]), label: (labels["entries"] || {})[d[:slug]] || plain(d[:front]["title"]), about: plain(d[:front]["summary"].to_s), kind: d[:front]["format"], sections: sections[d[:slug]] } },
       people: people.values.map { |p| { id: p[:id], name: p[:name], full: p[:full], n: mentions[p[:id]] } }.select { |p| p[:n] > 0 || stances.any? { |s| s[:p] == p[:id] } },
-      stances: stances, claims: claims, problems: problems, passages: kept,
+      stances: stances, claims: claims, problems: problems, passages: kept, joins: joins,
       pairs: pair_counts.map { |(a, b), n| [a, b, n] },
       links: link_counts.map { |(a, b), n| [a, b, n] }
     }
