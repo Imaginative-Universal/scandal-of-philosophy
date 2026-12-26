@@ -1,0 +1,36 @@
+---
+title: Home
+layout: default
+---
+<main id="main">
+<section class="opening">
+  <div class="wrap">
+    <h1>{{ site.title }}</h1>
+    <p class="lede">{{ site.description }}</p>
+    <figure>
+      <blockquote><p>It always remains a scandal of philosophy and universal human reason that the existence of things outside us should have to be assumed merely on faith.</p></blockquote>
+      <figcaption>Immanuel Kant, <cite>Critique of Pure Reason</cite>, Bxxxix note, abridged</figcaption>
+    </figure>
+  </div>
+</section>
+<div class="wrap home">
+  <section>
+    <h2>Entries</h2>
+    {% assign list = site.entries | sort: "title" %}
+    {% for e in list %}
+    <article class="item">
+      <h3><a href="{{ e.url | relative_url }}">{{ e.title }}</a> {% include status.html status=e.status %}</h3>
+      <p>{{ e.summary }}</p>
+    </article>
+    {% endfor %}
+  </section>
+  <aside>
+    <h2>Browse</h2>
+    <ul>
+      <li><a href="{{ '/contents/' | relative_url }}">Table of contents</a></li>
+      <li><a href="{{ '/books/' | relative_url }}">Books, by date</a></li>
+      <li><a href="{{ '/about/' | relative_url }}">About this encyclopedia</a></li>
+    </ul>
+  </aside>
+</div>
+</main>

@@ -1,0 +1,108 @@
+---
+layout: default
+---
+{%- comment -%}
+Numbers the sections and builds the contents list from the entry's own headings.
+Everything before the first "##" heading is the preamble.
+The table of positions, if the entry has one, goes before the Bibliography.
+Footnotes are lifted out of the text and shown under "Notes".
+{%- endcomment -%}
+{%- assign unnumbered = "bibliography,other-internet-resources" | split: "," -%}
+{%- assign halves = content | split: '<div class="footnotes"' -%}
+{%- assign text = halves[0] -%}
+{%- assign chunks = text | split: "<h2 " -%}
+{%- assign preamble = chunks[0] -%}
+{%- if text contains "<h2 " -%}{%- assign has_sections = true -%}{%- endif -%}
+{%- assign n = 0 -%}
+{%- capture toc -%}{%- endcapture -%}
+{%- capture body -%}{%- endcapture -%}
+{%- assign has_bib = false -%}
+{%- for chunk in chunks offset: 1 -%}
+  {%- assign head = chunk | split: "</h2>" | first -%}
+  {%- assign id = head | split: 'id="' | last | split: '"' | first -%}
+  {%- assign open = head | split: ">" | first | append: ">" -%}
+  {%- assign title = head | remove_first: open -%}
+  {%- assign skip = chunk | split: "</h2>" | first | append: "</h2>" -%}
+  {%- assign rest = chunk | remove_first: skip -%}
+  {%- if id == "bibliography" -%}{%- assign has_bib = true -%}
+    {%- if page.positions.size > 0 -%}
+      {%- capture toc -%}{{ toc }}<li><a href="#positions">Positions</a></li>{%- endcapture -%}
+      {%- capture body -%}{{ body }}{%- include positions.html list=page.positions -%}{%- endcapture -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- if unnumbered contains id -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ title }}</a></li>{%- endcapture -%}
+    {%- capture body -%}{{ body }}<section class="back {{ id }}"><h2 id="{{ id }}">{{ title }}</h2>{{ rest }}</section>{%- endcapture -%}
+  {%- else -%}
+    {%- assign n = n | plus: 1 -%}
+    {%- assign subs = rest | split: "<h3 " -%}
+    {%- assign m = 0 -%}
+    {%- assign subtoc = "" -%}
+    {%- assign newrest = subs[0] -%}
+    {%- for sub in subs offset: 1 -%}
+      {%- assign m = m | plus: 1 -%}
+      {%- assign shead = sub | split: "</h3>" | first -%}
+      {%- assign sid = shead | split: 'id="' | last | split: '"' | first -%}
+      {%- assign sopen = shead | split: ">" | first | append: ">" -%}
+      {%- assign stitle = shead | remove_first: sopen -%}
+      {%- assign sskip = shead | append: "</h3>" -%}
+      {%- assign srest = sub | remove_first: sskip -%}
+      {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ n }}.{{ m }} {{ stitle }}</a></li>{%- endcapture -%}
+      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ n }}.{{ m }} {{ stitle }}</h3>{{ srest }}{%- endcapture -%}
+    {%- endfor -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ n }}. {{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
+    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ n }}. {{ title }}</h2>{{ newrest }}{%- endcapture -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- capture authors -%}{%- include authors.html entry=page -%}{%- endcapture -%}
+{%- assign authors = authors | strip -%}
+<div class="wrap entry">
+<nav class="side" aria-label="Entry navigation">
+  <p>Entry navigation</p>
+  <ul>
+    {% if has_sections %}<li><a href="#contents">Entry contents</a></li>{% endif %}
+    {% if has_bib and page.positions.size > 0 %}<li><a href="#positions">Positions</a></li>{% endif %}
+    {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
+    {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
+    <li><a href="#academic-tools">Academic tools</a></li>
+    {% if page.related.size > 0 %}<li><a href="#related-entries">Related entries</a></li>{% endif %}
+    <li><a href="#main">Back to top</a></li>
+  </ul>
+</nav>
+<main id="main">
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="dates">
+  {%- if page.status == "placeholder" -%}Not yet published
+  {%- elsif page.status == "draft" -%}Draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}
+  {%- else -%}First published {{ page.first_published | date: "%B %-d, %Y" }}{% if page.last_revised and page.last_revised != page.first_published %}; revised {{ page.last_revised | date: "%B %-d, %Y" }}{% endif %}
+  {%- endif -%}
+  </p>
+  {% if page.status == "placeholder" %}<p class="notice">This is placeholder text that shows the layout. The real entry is being written.</p>
+  {% elsif page.status == "draft" %}<p class="notice">This entry is a draft. Its argument, quotations and citations may still change.</p>{% endif %}
+  <div class="preamble">{{ preamble }}</div>
+  {% if has_sections %}
+  <nav class="toc" id="contents" aria-label="Entry contents"><ul>
+    {{ toc }}
+    {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
+    <li><a href="#academic-tools">Academic Tools</a></li>
+    {% if page.related.size > 0 %}<li><a href="#related-entries">Related Entries</a></li>{% endif %}
+  </ul></nav>
+  {% endif %}
+  <div class="text">{{ body }}</div>
+  {% if halves.size > 1 %}<section class="back"><h2 id="notes">Notes</h2><div class="footnotes"{{ halves[1] }}</section>{% endif %}
+  <section class="back">
+    <h2 id="academic-tools">Academic Tools</h2>
+    <p>How to cite this entry:</p>
+    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
+  </section>
+  {% if page.related.size > 0 %}
+  <section class="back">
+    <h2 id="related-entries">Related Entries</h2>
+    <p>{% assign first = true %}{% for slug in page.related %}{% assign match = site.entries | where: "slug", slug | first %}{% if match %}{% unless first %} | {% endunless %}<a href="{{ match.url | relative_url }}">{{ match.title }}</a>{% assign first = false %}{% endif %}{% endfor %}</p>
+  </section>
+  {% endif %}
+  {% if authors != "" %}<p class="byline">{{ authors }}</p>{% endif %}
+</article>
+</main>
+</div>

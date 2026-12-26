@@ -1,0 +1,22 @@
+---
+title: Books
+permalink: /books/
+---
+<p>Every work the entries take a position from, in order of date, with what it holds on each question.</p>
+{% assign all = "" | split: "" %}
+{% for e in site.entries %}{% if e.positions %}{% assign all = all | concat: e.positions %}{% endif %}{% endfor %}
+{% assign all = all | sort: "year" %}
+{% assign seen = "|" %}
+<ul class="positions">
+{% for p in all %}
+{% capture key %}|{{ p.author }}/{{ p.work }}|{% endcapture %}
+{% unless seen contains key %}
+{% assign seen = seen | append: key %}
+<li><span class="year">{% include year.html year=p.year %}</span><div><p class="work">{{ p.author }}, <em>{{ p.work }}</em></p>
+{% for e in site.entries %}{% for q in e.positions %}{% if q.author == p.author and q.work == p.work %}
+<p class="stance">{{ q.stance }}</p>
+<p class="more">In <a href="{{ e.url | relative_url }}{% if q.section %}#{{ q.section }}{% endif %}">{{ e.title }}</a></p>
+{% endif %}{% endfor %}{% endfor %}</div></li>
+{% endunless %}
+{% endfor %}
+</ul>

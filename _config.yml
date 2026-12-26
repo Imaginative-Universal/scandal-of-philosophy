@@ -1,0 +1,26 @@
+# Site settings. Change the name or description here and it changes everywhere.
+title: Scandal of Philosophy
+description: An encyclopedia of open philosophical questions, read again in the light of large language models.
+
+# Leave these empty. GitHub Pages fills them in for the repository.
+url: ""
+baseurl: ""
+
+collections:
+  entries:
+    output: true
+    permalink: /entries/:name/
+
+defaults:
+  - scope: { path: "", type: entries }
+    values: { layout: entry }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

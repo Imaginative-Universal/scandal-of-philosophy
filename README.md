@@ -1,0 +1,61 @@
+# Scandal of Philosophy
+
+The source of the encyclopedia. It is a Jekyll site, which GitHub Pages builds by itself, so there is nothing to compile.
+
+## Publishing
+
+1. Push this folder to the `main` branch of a public repository.
+2. In the repository, open Settings, then Pages. Under "Build and deployment" choose "Deploy from a branch", then `main` and `/ (root)`.
+3. The site appears at `https://<account>.github.io/<repository>/` after a few minutes. Every later push updates it.
+
+## Adding or changing an entry
+
+Each entry is one Markdown file in `_entries/`. The file name becomes the address: `_entries/external-world.md` is served at `/entries/external-world/`. New entries appear on the home page and in the table of contents automatically.
+
+```
+---
+title: The Scandal of the External World
+slug: external-world          # same as the file name
+summary: One or two sentences for the home page.
+status: draft                 # placeholder, draft or published
+first_published: 2027-01-15
+last_revised: 2027-01-15
+authors: [Name One, Name Two] # leave [] for none
+related: [language-and-truth] # slugs of other entries
+positions:                    # optional: what each work holds, as a short claim in its own voice
+  - author: Heidegger
+    work: Being and Time      # spell author and work the same way in every entry
+    year: 1927                # first publication; negative for BCE
+    stance: The scandal is that such proofs are expected at all.
+    reply: Rejects Kant       # optional
+    section: heidegger        # optional: id of the section that discusses it
+---
+
+The preamble, with no heading.
+
+## A section {#short-id}
+
+### A subsection {#another-id}
+
+See [section 1](#short-id). A note goes here.[^1]
+
+## Bibliography
+
+- Author, Name, 1999, *Title*, Place: Publisher.
+
+[^1]: The note.
+```
+
+Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
+
+## Previewing on your own computer
+
+Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
+
+## Where things are
+
+- `_config.yml`: site name and description
+- `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
+- `_layouts/entry.html`: the entry page
+- `assets/style.css`: colours, type and spacing
+- `assets/fonts/`: Source Serif 4 and Source Sans 3, under the SIL Open Font License
