@@ -1,0 +1,3 @@
+{%- comment -%} Sets show_ledger once any entry has claims or problems. {%- endcomment -%}
+{%- assign show_ledger = false -%}
+{%- for e in site.entries -%}{%- if e.claims.size > 0 or e.problems.size > 0 -%}{%- assign show_ledger = true -%}{%- endif -%}{%- endfor -%}

@@ -1,0 +1,33 @@
+---
+title: Results
+permalink: /results/
+---
+<p>The claims that entries make in their own voice, gathered from every entry. A claim is a proposal, and its status says how far it has been tested.</p>
+{% assign any = false %}
+{% for e in site.entries %}{% if e.claims.size > 0 %}{% assign any = true %}{% endif %}{% endfor %}
+{% if any %}
+{% assign list = site.entries | sort: "title" %}
+{% for e in list %}{% if e.claims.size > 0 %}
+<h2>{{ e.title | smartify }}</h2>
+<ol class="claims">{% for c in e.claims %}{% include claim.html claim=c entry=e %}{% endfor %}</ol>
+{% endif %}{% endfor %}
+{% else %}<p>No entry has recorded its results yet.</p>{% endif %}
+<h2 id="status">What the statuses mean</h2>
+<dl>
+<dt>Claimed</dt><dd>The claim is stated with its premises. Nothing has been checked.</dd>
+<dt>Checked</dt><dd>Every formal step has been verified by the Lean proof assistant, and every quotation the claim relies on has been matched against its source.</dd>
+<dt>Survived</dt><dd>The claim has withstood attack by a model from another lab.</dd>
+<dt>Reviewed</dt><dd>A philosopher outside the project has examined it.</dd>
+<dt>Accepted</dt><dd>Someone who holds an opposing view has cited or conceded it.</dd>
+</dl>
+<h2 id="kinds">Kinds of result</h2>
+<dl>
+<dt>Map</dt><dd>Reports what others hold.</dd>
+<dt>Validity</dt><dd>A conclusion follows from stated premises.</dd>
+<dt>Counter-model</dt><dd>A case shows that an argument is invalid or that a premise is needed.</dd>
+<dt>Internal refutation</dt><dd>A position contradicts commitments its own holders state.</dd>
+<dt>Cost theorem</dt><dd>No view can keep several named things together.</dd>
+<dt>Reduction</dt><dd>Two disputes are the same dispute, or a dispute is verbal.</dd>
+<dt>Experiment</dt><dd>The claim rests on an experiment that others can repeat.</dd>
+<dt>Convergence</dt><dd>Independent reasoners or outside experts have moved to the claim.</dd>
+</dl>

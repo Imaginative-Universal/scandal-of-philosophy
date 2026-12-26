@@ -4,8 +4,8 @@ layout: default
 {%- comment -%}
 Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
-The table of positions, if the entry has one, goes before the Bibliography.
-An entry with "format: quaestio" has unnumbered sections, and its arguments are labelled A1, N1
+The results and open problems and the table of positions, if the entry has them, go before the Bibliography.
+An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
 and so on from their ids.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
@@ -16,6 +16,7 @@ Footnotes are lifted out of the text and shown under "Notes".
 {%- assign chunks = text | split: "<h2 " -%}
 {%- assign preamble = chunks[0] -%}
 {%- if text contains "<h2 " -%}{%- assign has_sections = true -%}{%- endif -%}
+{%- assign has_ledger = false -%}{%- if page.claims.size > 0 or page.problems.size > 0 -%}{%- assign has_ledger = true -%}{%- endif -%}
 {%- assign has_related = false -%}
 {%- for slug in page.related -%}{%- assign match = site.entries | where: "slug", slug | first -%}{%- if match -%}{%- assign has_related = true -%}{%- endif -%}{%- endfor -%}
 {%- assign n = 0 -%}
@@ -31,6 +32,10 @@ Footnotes are lifted out of the text and shown under "Notes".
   {%- assign skip = chunk | split: "</h2>" | first | append: "</h2>" -%}
   {%- assign rest = chunk | remove_first: skip -%}
   {%- if id == "bibliography" -%}{%- assign has_bib = true -%}
+    {%- if has_ledger -%}
+      {%- capture toc -%}{{ toc }}<li><a href="#results-and-problems">Results and Open Problems</a></li>{%- endcapture -%}
+      {%- capture body -%}{{ body }}{%- include ledger.html -%}{%- endcapture -%}
+    {%- endif -%}
     {%- if page.positions.size > 0 -%}
       {%- capture toc -%}{{ toc }}<li><a href="#positions">Positions</a></li>{%- endcapture -%}
       {%- capture body -%}{{ body }}{%- include positions.html list=page.positions -%}{%- endcapture -%}
@@ -69,6 +74,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   <p>Entry navigation</p>
   <ul>
     {% if has_sections %}<li><a href="#contents">Entry contents</a></li>{% endif %}
+    {% if has_bib and has_ledger %}<li><a href="#results-and-problems">Results and open problems</a></li>{% endif %}
     {% if has_bib and page.positions.size > 0 %}<li><a href="#positions">Positions</a></li>{% endif %}
     {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
@@ -107,7 +113,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   <section class="back">
     <h2 id="academic-tools">Academic Tools</h2>
     <p>How to cite this entry:</p>
-    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
+    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }},” <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
   </section>
   {% if has_related %}
   <section class="back">

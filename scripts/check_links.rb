@@ -9,7 +9,7 @@ broken = []
 count = 0
 
 pages.each do |file, html|
-  html.scan(/\s(?:href|src)="([^"]*)"/).flatten.map { |l| CGI.unescapeHTML(l) }.each do |link|
+  html.scan(/\s(?:href|src|poster)="([^"]*)"/).flatten.map { |l| CGI.unescapeHTML(l) }.each do |link|
     next if link =~ /\A(?:[a-z]+:|\/\/)/i
     count += 1
     path, anchor = link.split("#", 2)

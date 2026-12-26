@@ -1,0 +1,5 @@
+<section class="back ledger"><h2 id="results-and-problems">Results and Open Problems</h2>
+<p>The claims this entry makes in its own voice, how far each has been checked, and the questions it leaves open. The <a href="{{ '/results/' | relative_url }}">Results</a> page explains the terms.</p>
+{% if page.claims.size > 0 %}<ol class="claims">{% for c in page.claims %}{% include claim.html claim=c anchor=true %}{% endfor %}</ol>{% endif %}
+{% if page.problems.size > 0 %}<p class="label">Open problems</p><ol class="claims">{% for q in page.problems %}{% include problem.html problem=q anchor=true %}{% endfor %}</ol>{% endif %}
+</section>

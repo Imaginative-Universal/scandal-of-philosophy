@@ -1,0 +1,48 @@
+# Checks the front matter of every entry: required fields, allowed values, unique IDs.
+# Usage: ruby scripts/check_entries.rb
+require "yaml"
+require "date"
+
+STATUS = %w[placeholder draft published]
+CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
+errors, ids = [], Hash.new { |h, k| h[k] = [] }
+
+Dir.glob("_entries/*.md").sort.each do |file|
+  slug = File.basename(file, ".md")
+  data = YAML.safe_load(File.read(file, encoding: "UTF-8")[/\A---\n(.*?)\n---\s*\n/m, 1] || "", permitted_classes: [Date]) || {}
+  bad = ->(what) { errors << "#{file}: #{what}" }
+  need = ->(item, name, fields) { fields.each { |f| bad.("#{name} has no #{f}") if item[f].nil? || item[f] == "" } }
+  one_of = ->(value, list, name) { bad.("#{name} is #{value.inspect}, not one of #{list.join(", ")}") unless list.include?(value) }
+
+  need.(data, "the entry", %w[title slug summary status])
+  bad.("slug is #{data["slug"].inspect}, not #{slug}") unless data["slug"] == slug
+  one_of.(data["status"], STATUS, "status")
+  (data["positions"] || []).each { |p| need.(p, "position #{p["work"]}", %w[author work year stance]) }
+
+  (data["claims"] || []).each do |c|
+    name = "claim #{c["id"]}"
+    need.(c, name, %w[id claim level status premises section])
+    bad.("#{name} does not follow the pattern #{slug}-c1") unless c["id"].to_s =~ /\A#{slug}-c\d+\z/
+    one_of.(c["level"], (0..7).to_a, "#{name} level")
+    one_of.(c["status"], CLAIM_STATUS, "#{name} status")
+    one_of.(c["logic"], %w[informal classical intuitionistic], "#{name} logic") if c["logic"]
+    %w[premises objections depends_on].each { |f| bad.("#{name} #{f} is not a list") unless c[f].nil? || c[f].is_a?(Array) }
+    bad.("#{name} proof #{c["proof"]} is not in the repository") if c["proof"] && !File.file?(c["proof"])
+    ids[c["id"]] << file
+  end
+
+  (data["problems"] || []).each do |q|
+    name = "problem #{q["id"]}"
+    need.(q, name, %w[id question kind test status])
+    bad.("#{name} does not follow the pattern #{slug}-p1") unless q["id"].to_s =~ /\A#{slug}-p\d+\z/
+    one_of.(q["kind"], %w[theorem experiment textual], "#{name} kind")
+    one_of.(q["status"], %w[open claimed solved], "#{name} status")
+    bad.("#{name} bears_on is not a list") unless q["bears_on"].nil? || q["bears_on"].is_a?(Array)
+    ids[q["id"]] << file
+  end
+end
+
+ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }
+puts errors
+puts "#{Dir.glob("_entries/*.md").size} entries, #{ids.size} claims and problems, #{errors.size} errors"
+exit 1 unless errors.empty?
