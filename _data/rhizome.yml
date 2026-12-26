@@ -5,6 +5,7 @@
 # claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
+  active-intellect: The Active Intellect
   external-world: The External World
   grounding-problem: The Grounding Problem
   language-and-thought: Language and Thought
@@ -25,6 +26,14 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
 claims:
+  active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
+  active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
+  active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
+  active-intellect-c4: { for: "d4e0a2", label: "The single intellect follows from an immaterial intellect and individuation by matter alone" }
+  active-intellect-c5: { for: "9ac7ab", label: "That this person understands does not decide between Aquinas and Averroes" }
+  active-intellect-c6: { for: "c7926f", label: "The single intellect supports the communal premise about thought and contradicts linguistic idealism" }
+  active-intellect-c7: { for: "22932f", label: "The man born blind learns about colors from other speakers, a source Aquinas and Avicenna left out" }
+  active-intellect-c8: { for: "cf11e9", label: "A deployed language model has the structure Averroes ascribed to mankind, and is not his separate intellect" }
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
@@ -70,10 +79,10 @@ claims:
   language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
   language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so'" }
   language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion" }
-  language-and-truth-c4: { for: "53a66d", label: "Foucault's doublet objection applies to language too" }
-  language-and-truth-c5: { for: "854538", label: "Conscious thought is not made of language" }
+  language-and-truth-c4: { for: "53a66d", label: "Foucault's doublet objection applies to language without change (withdrawn)" }
+  language-and-truth-c5: { for: "3a3d38", label: "Conscious thought is neither made of language nor made by it (withdrawn)" }
   language-and-truth-c6: { for: "29ad94", label: "Functioning as true is not being true: Lysenko" }
-  language-and-truth-c7: { for: "b2e5c5", label: "Language constitutes institutions, not brute facts" }
+  language-and-truth-c7: { for: "d0058f", label: "Language constitutes institutions and kinds of people, not brute facts (withdrawn)" }
   language-and-truth-c8: { for: "f3d564", label: "Differences among signs are enough for fluency, given text from speakers" }
   language-and-truth-c9: { for: "1e801f", label: "Bender against her critics repeats Searle against Derrida" }
   language-and-truth-c10: { for: "31169b", label: "Something outside each language constrains how it divides things" }
@@ -87,7 +96,14 @@ claims:
   language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are" }
-  language-and-truth-c21: { for: "9a1ded", label: "What survives of linguistic idealism is a view of the concept of truth" }
+  language-and-truth-c21: { for: "d544ff", label: "What survives of the pragmatist version is a view of the concept of truth" }
+  language-and-truth-c22: { for: "927332", label: "A language that things cannot correct is an unstable doublet, as in Foucault" }
+  language-and-truth-c23: { for: "854538", label: "Conscious thought is not made of language" }
+  language-and-truth-c24: { for: "b2e5c5", label: "Practices that need language constitute institutions, not brute facts" }
+  language-and-truth-c25: { for: "8d1b7f", label: "Language is a condition of a limited set of things, and a medium for the rest" }
+  language-and-truth-c26: { for: "b141ac", label: "The explicit concept of truth may need language; truth does not" }
+  language-and-truth-c27: { for: "a5a8f4", label: "Gadamer's thesis fails of perception and holds of the concept of truth" }
+  language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }
@@ -113,9 +129,9 @@ claims:
   self-knowledge-c5: { for: "abe9fe", label: "The private language argument excludes correctness by agreement" }
   self-knowledge-c6: { for: "e1d7b3", label: "'No private language' does not make sensations linguistic" }
   self-knowledge-c7: { for: "fb2f6d", label: "If words made sensations, fluent models would feel" }
-  self-knowledge-c8: { for: "ddf298", label: "A self-report has two parts: a concept and a causal link" }
+  self-knowledge-c8: { for: "c70ea7", label: "A self-report has two parts: a concept and a causal link" }
   self-knowledge-c9: { for: "2126e7", label: "One test of self-awareness serves both people and models" }
-  self-knowledge-c10: { for: "3f20c5", label: "No current account makes knowledge of the world wait on self-knowledge" }
+  self-knowledge-c10: { for: "60ceb9", label: "No current account makes knowledge of the world wait on self-knowledge" }
   self-knowledge-c11: { for: "579914", label: "Externalism leaves first-person authority standing" }
   self-knowledge-c12: { for: "dbe112", label: "Secure self-knowledge is narrow and needs no special access" }
   self-knowledge-c13: { for: "352169", label: "Self-knowledge is part of knowledge of the world" }

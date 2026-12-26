@@ -2,9 +2,38 @@
 # `quotations`: quotations and page numbers that nobody has matched. `secondhand`: quotations matched only where another author quotes them.
 # `works`: bibliography items not matched against a record.
 # `notes`: anything else a reader should know. Remove an item once it has been checked.
+active-intellect:
+  as_of: 2026-12-26
+  quotations:
+    - "Fifth Lateran Council, Apostolici regiminis: the phrases of the block quotation were matched one by one on a web copy of Tanner's translation, and the passage was not read whole."
+    - "Condemnation of 1270, second proposition: \"that this is false or improper: man understands\" is the entry's own translation of the Latin."
+    - "Frege, \"The Thought\": the summary of the argument, and the remark that he had only a figure of speech for grasping a thought."
+    - "Caston 1999: \"does not belong to human psychology at all, but rather theology\" (matched on a web copy through a tool that returns short phrases)."
+    - "Agamben 2025 and 2026: the quoted phrases were matched in the English translations only, and their context was not read in full."
+  secondhand:
+    - "Averroes, Long Commentary on the De Anima: every quoted phrase is taken from Davidson 1992: 288–292, who translates from Crawford's Latin."
+    - "Avicenna, \"from the one, insofar as it is one, only one can come into existence\" (as translated in Davidson 1992: 75)."
+    - "Siger of Brabant and John of Jandun: all quoted phrases (as translated in Davidson 1992: 306–312)."
+    - "The prologue of 1277, \"as if there were two contrary truths\" (as translated in Davidson 1992: 303)."
+    - "Alexander, Themistius, Theophrastus, Philoponus, and pseudo-Philoponus: quoted from the translations printed in Sorabji 2004, not from the volumes of Todd and Charlton."
+    - "Marx, Grundrisse, the passage on the general intellect (as quoted from Nicolaus's translation in Pasquinelli 2023)."
+    - "Frege, \"a third realm must be recognized\" (matched only where Salerno and Weed quote it)."
+    - "Dante, Paradiso 10.136–138, \"syllogized invidious verities\" (matched only where The Cambridge Companion to Medieval Philosophy quotes it)."
+    - "Saussure, \"is not complete in any speaker\" (taken from the entry on language and truth)."
+  works: "Not matched against a record: Brenet 2003 and 2017; Brentano 1867; Burnyeat 2008; Coccia 2005; Crawford 1953; de Libera 2004 and 2007; Frede 1996; Frege 1956; Gauthier 1982; Gerson 2004; Gilson 1929; Hasse 2001; Herder 1784–1791; Longfellow 1867; Marx 1973; Renan 1852; Tanner 1990; Wolpert 1996. Confirmed to exist, some details from memory: Kosman 1992; Averroes, Long Commentary (Taylor 2009); Hasse 2000; Kant 2007; and the publication details of the translations read as scans."
+  notes:
+    - "No Greek, Latin, or Arabic text was read in the original. Everything is quoted from the translations listed."
+    - "Averroes's Long Commentary was not read. The account of it follows Davidson 1992 and Aquinas's report, and the argument from the unity of what is understood is known only from Aquinas (problem active-intellect-p2)."
+    - "Black 1993 is cited for a verdict on Aquinas's appeal to experience from memory of the article. Only its bibliographic details were confirmed."
+    - "The exchange between Herder and Kant about Averroism is reported from memory, as the entry says."
+    - "The paragraph on Albert, Dietrich of Freiberg, and Eckhart, and the accounts of the Paduan masters, Boethius of Dacia, Gauthier's finding, and Gilson's label, rest on general knowledge of the secondary literature."
+    - "The one-sentence descriptions of Frede, Burnyeat, Brentano, Gerson, Wedin, Kosman, Hasse, Gutas, de Libera, Brenet, Coccia, and Ogden rest on general knowledge of the works."
+    - "The studies of blind adults and of text-trained models are reported as two other entries of this encyclopedia report them, and were not reread."
 external-world:
   as_of: 2026-12-26
-  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Leibniz 1714 (publication details of the translation); McDowell 1994; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
+  secondhand:
+    - "Merleau-Ponty 1945, p. 413 of Smith’s translation, matched against a scan for the test report (continental-tests-1#traces) and not again for this entry."
+  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
@@ -31,14 +60,17 @@ language-and-truth:
     - "Page numbers only, with the wording checked: Saussure; Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
   secondhand:
     - "Gadamer, *Truth and Method*, p. 474; Derrida 1988, p. 146; Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
-  works: "Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; the page ranges for Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
+    - "Matched against a scan for the test report (continental-tests-1#sources) and not again for this entry: Gadamer 2004, pp. 440–445; Heidegger 1971a, pp. 62–63, 1971b, 1977, p. 117, and *Being and Time*, H. 87, 161, and 222; Foucault, *The Archaeology of Knowledge*, p. 127, and “The Discourse on Language,” p. 224; Merleau-Ponty 1962, p. 177."
+    - "Heidegger’s marginal note to H. 87 of *Being and Time*, as given in English by Wrathall in the Stanford Encyclopedia. The German was not seen."
+  works: "Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; Dreyfus 2005; the page ranges for Foucault’s “The Discourse on Language,” Heidegger 1977, Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
   notes:
     - "Gunkel 2025 and Weatherby 2025 are described from an abstract, a review, an interview, and a news summary. The full texts were not read."
     - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
     - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
     - "So do most of the accounts in the section that states the arguments at full strength, among them those of Quine, Putnam, Goodman, Kripke, Boghossian, Sellars, Davidson, Dennett, and Lewis."
-    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model. The corrections made after the last audit have not been audited, and no claim is marked as checked."
-    - "No single author holds all the claims in the section on the strongest version. The entry put it together from Rorty, Putnam, and Goodman."
+    - "The formal versions of five claims (2, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model and by a model from another company. The outside audit judged that the files for claims 2, 12, and 13 show less than the claims say. No claim is marked as checked."
+    - "No single author holds all the claims in the pragmatist version of the thesis. The entry put it together from Rorty, Putnam, and Goodman."
+    - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology."
 self-knowledge:
   as_of: 2026-12-26
   quotations:
@@ -52,12 +84,14 @@ self-knowledge:
     - "Wittgenstein, *Philosophical Investigations* §§199, 201, 202, 241, 242, 243, 257, 281, and 580 and Part II, section i; *Zettel* §541; and *The Blue Book*, p. 67."
     - "Sellars, “Empiricism and the Philosophy of Mind,” the rest of the quotations from §59."
     - "Descartes, Second Meditation; Evans 1982, p. 225; Ryle 1949, chapter 6."
+    - "Matched against a scan for the test report (continental-tests-2#sources) and not again for this entry: Foucault 1976, Heidegger 1927, Husserl 1913, Merleau-Ponty 1945, Nietzsche 1886, and Sartre 1936 and 1943."
   works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
     - "Davidson 1984, p. 111, was checked only through another author’s quotation of it. The description of the picture that Davidson 1987 rejects is a paraphrase made from notes on the article."
     - "Gopnik and Astington 1988 was checked against its abstract only."
     - "Chalmers 2026 could not be opened. Its view is taken from Beckmann and Butlin 2026 and an online discussion."
     - "Gopnik 1993 and Petitmengin et al. 2013 are described from memory."
+    - "Zahavi’s account of a minimal self is described from general knowledge."
     - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
 semantic-externalism:
   as_of: 2026-12-26
@@ -113,7 +147,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once, apart from a part that was added after the audit. Both are in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. One proof added at the last audit’s suggestion has been checked by Lean only, and no person outside the project has reviewed the files."
 
 social-construction:
   as_of: 2026-12-26
@@ -164,7 +198,7 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "Four audits by a second Anthropic model found faults in the project’s Lean files, which are in the public repository, or in the reports on them. The latest corrections have passed Lean and have not been audited. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim links no proof file and rests on the published proof. A second formal version that uses only the stated premises has been written and is not yet audited."
     - "One theorem in the project’s Lean file on this subject (`lp_false_only_truth_capture_suffices` in `formal/Nihilism.lean`) is empty, because its two conditions cannot both hold. An audit by a model from another company found this. The theorem is to be replaced, and the entry no longer relies on it."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
     - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
@@ -238,6 +272,7 @@ historicism:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
     - "Burnyeat 1982, Anscombe 1958, Frede 2011, Tugendhat 1967, Lafont 2000, MacIntyre 1977, and Dreyfus 1992 are described from general knowledge and were not opened. Stoljar 2017 is known only through reviews."
     - "The cases from Aristotle, his Latin successors, Dignāga, Galen, Plotinus, Proclus, Śaṅkara, Augustine, and Avicenna, the remark on the English translation of Aquinas, and the finding about Galileo and Descartes, are taken from the entries on the soul before Descartes and on consciousness. The wording was confirmed against those entries, and none of those texts was read for this entry."
+    - "The Abhidharma debate over the attainment of cessation is reported from Coseru’s article in the Stanford Encyclopedia. Its four quoted phrases were confirmed through a tool that reads the page and answers questions about it, not against the page itself. Griffiths 1986, on which Coseru draws, was not read."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."
 

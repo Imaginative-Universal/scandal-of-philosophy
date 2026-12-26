@@ -203,3 +203,18 @@ img { max-width: 100%; height: auto; }
 .text pre { overflow-x: auto; padding: .9rem 1rem; background: #f4f6f8; font-size: .82rem; line-height: 1.5; }
 .text code { font-size: .88em; }
 .text pre code { font-size: inherit; }
+
+/* Links between entries, added by _plugins/crosslinks.rb: terms, and the sections connected to a section. */
+.gloss.term { white-space: normal; }
+.term > a { color: inherit; text-decoration: underline dotted var(--link); text-underline-offset: .2em; text-decoration-thickness: 1.5px; }
+.term > a:hover, .term > a:focus-visible { color: var(--link); text-decoration-style: solid; }
+.ties { margin: 1.5rem 0 0; padding: .7rem 0 .7rem 1rem; border-left: 3px solid var(--rule); font: 1rem/1.45 var(--sans); color: var(--soft); }
+.ties p { margin: 0 0 .5rem; }
+.ties p:last-child { margin: 0; }
+.ties b { font-weight: 600; color: var(--ink); }
+.ties summary { cursor: pointer; }
+.ties ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+.terms dt { font-size: 1.15em; margin-top: 1.4rem; }
+.terms p { margin: 0 0 .3rem; }
+.terms .more { font: 1rem/1.5 var(--sans); color: var(--soft); }
+@media print { .ties details { display: none; } .term > a { text-decoration: none; } }

@@ -1,5 +1,5 @@
 {%- comment -%}
-Turns a bare slug in a link, such as [idealism](transcendental-idealism), into the address of that entry.
+Turns a bare slug in a link, such as [idealism](transcendental-idealism), into the address of that entry or test.
 If the entry does not exist yet, only the words of the link are kept.
 {%- endcomment -%}
 {%- assign parts = include.html | split: '<a href="' -%}
@@ -11,7 +11,8 @@ If the entry does not exist yet, only the words of the link are kept.
     {%- else -%}
       {%- assign slug = target | split: "#" | first -%}
       {%- assign entry = nil -%}
-      {%- if slug and slug != "" -%}{%- assign entry = site.entries | where: "slug", slug | first -%}{%- endif -%}
+      {%- if slug and slug != "" -%}{%- assign entry = site.entries | where: "slug", slug | first -%}
+        {%- unless entry -%}{%- assign entry = site.tests | where: "slug", slug | first -%}{%- endunless -%}{%- endif -%}
       {%- if slug == "" or slug == nil -%}{{ '<a href="' }}{{ part }}
       {%- elsif entry -%}
         {%- assign url = entry.url | relative_url -%}
