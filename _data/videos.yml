@@ -166,3 +166,9 @@
   section: ordinary
   title: "The disputation"
   caption: "How a medieval disputation worked, how long the custom lasted, and what happens when the disputants are language models. The figures were made by an image model in the manner of a Paris manuscript; none is a medieval original."
+
+- name: language-models
+  entry: language-and-truth
+  section: language-models
+  title: "Language models as a test case"
+  caption: "What a machine that learned from words alone knows about the world, and what that shows about the claim that language makes reality and truth."
