@@ -221,7 +221,7 @@ claims:
       - "The second premise identifies a use with a pattern of application to things. An inferentialist identifies a use with a word's relations to other words, and for that view the argument has to be run again on the relations."
       - "The circle in the third premise may be harmless, if sameness of things and sameness of use are fixed together and neither comes first. The entry assumes that something must break the circle."
       - "A reply of Stroud's kind: the argument shows that speakers must take things to persist independently of usage, and not that things do."
-      - "A chain of teachers is a relay of the kind Kant describes at A363–364 n., in which each member hands its state to the next and nothing persists. The entry's reply, that a script which was lost and later deciphered shows a carrier outside usage (compare external-world-c19), rests on one historical example given from general knowledge, in which two other chains of usage, Greek and Coptic, also had a part. It has not been checked formally (linguistic-turn-p3)."
+      - "A chain of teachers is a relay of the kind Kant describes at A363–364 n., in which each member hands its state to the next and nothing persists, and external-world-c18 shows that such a relay satisfies the reasons usually given for requiring a persisting thing. The entry's reply, that a script which was lost and later deciphered shows a carrier outside usage (compare external-world-c19), rests on one historical example given from general knowledge, in which two other chains of usage, Greek and Coptic, also had a part. It has not been checked formally (linguistic-turn-p3)."
   - id: linguistic-turn-c6
     claim: "The thesis that the identity of things is conferred by language is inconsistent with the thesis that languages have histories about which their present speakers can be wrong, so the strong reading of the German line contradicts the historicism it began from, and its consistent form is a solipsism of the present consensus."
     level: 3
@@ -293,7 +293,7 @@ problems:
     kind: theorem
     test: "Formalize linguistic-turn-c5 with usage as a time-indexed relation between words and things. Search for a model in which meanings have a history, present speakers can be wrong about it, and the identity of things is fixed by usage alone. A relay of teachers is the first candidate, and a script that was lost and later deciphered is the test case for the entry's reply."
     status: open
-    bears_on: [linguistic-turn-c5, linguistic-turn-c6, external-world-c4, external-world-c19]
+    bears_on: [linguistic-turn-c5, linguistic-turn-c6, external-world-c18, external-world-c19]
   - id: linguistic-turn-p4
     question: "Are the three additions to a bare language model separable in the way linguistic-turn-c9 predicts?"
     kind: experiment
