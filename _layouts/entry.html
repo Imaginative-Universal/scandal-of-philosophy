@@ -5,7 +5,7 @@ layout: default
 Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
 The table of positions, if the entry has one, goes before the Bibliography.
-An entry with "format: quaestio" has unnumbered sections, and its arguments are labelled A1, N1
+An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
 and so on from their ids.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
@@ -107,7 +107,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   <section class="back">
     <h2 id="academic-tools">Academic Tools</h2>
     <p>How to cite this entry:</p>
-    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
+    <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title | smartify }},” <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
   </section>
   {% if has_related %}
   <section class="back">

@@ -52,6 +52,16 @@ To link to another entry, use its slug: `[transcendental idealism](transcendenta
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## Videos
+
+A video goes on its own line in an entry, with a blank line before and after:
+
+```
+{% include video.html name="godel-hilbert" title="Gödel and Hilbert's program." caption="One sentence on what it shows." %}
+```
+
+The site looks for three files in `assets/video/`: `godel-hilbert.mp4` (H.264 video and AAC sound, best kept under 50 MB), `godel-hilbert.vtt` (English captions) and `godel-hilbert.jpg` (the still shown before it plays). All three are required, and the link check fails without them. For a shape other than 16:9, add `width` and `height`.
+
 ## Disputed questions
 
 An entry can also be a quaestio, in which two sides argue and a third rules. It uses the same file format, with these extra keys:
@@ -83,5 +93,5 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `_config.yml`: site name and description
 - `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
-- `assets/style.css`: colours, type and spacing
+- `assets/style.css`: colors, type and spacing
 - `assets/fonts/`: Source Serif 4 and Source Sans 3, under the SIL Open Font License

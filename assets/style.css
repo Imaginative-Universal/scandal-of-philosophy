@@ -75,6 +75,11 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .kind { font: 1rem/1 var(--sans); color: var(--soft); white-space: nowrap; margin-left: .35rem; }
 .companion { font-family: var(--sans); font-size: 1rem; }
 
+.video { margin: 2rem 0; }
+.video video { display: block; width: 100%; height: auto; background: #000; }
+.video figcaption { font: 1rem/1.45 var(--sans); color: var(--soft); margin-top: .6rem; }
+.video strong { color: var(--ink); font-weight: 600; }
+
 /* Disputed questions (format: quaestio) */
 .dispute { background: #e3ebf1; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem; }
 .dispute p { margin: 0; }
@@ -128,6 +133,7 @@ img { max-width: 100%; height: auto; }
   .rejoinder { margin-left: 1.8rem; }
 }
 @media print {
+  .video video { display: none; }
   .masthead, .side, .foot, .skip { display: none; }
   .entry { display: block; }
   body { font-size: 11pt; }
