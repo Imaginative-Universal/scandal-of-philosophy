@@ -1,12 +1,14 @@
 # Scandal of Philosophy
 
-The source of the encyclopedia. It is a Jekyll site, which GitHub Pages builds by itself, so there is nothing to compile.
+The source of the encyclopedia. It is a Jekyll site, built and published by the workflow in `.github/workflows/pages.yml`.
 
 ## Publishing
 
-1. Push this folder to the `main` branch of a public repository.
-2. In the repository, open Settings, then Pages. Under "Build and deployment" choose "Deploy from a branch", then `main` and `/ (root)`.
-3. The site appears at `https://<account>.github.io/<repository>/` after a few minutes. Every later push updates it.
+The repository's Pages source must be "GitHub Actions" (Settings, then Pages).
+
+A push to `main` builds the site and checks its links, but does not put anything live. To publish, open the Actions tab, choose "Publish site", and press "Run workflow". The site appears at `https://imaginative-universal.github.io/scandal-of-philosophy/`.
+
+To publish on every push instead, delete the `if:` line in `.github/workflows/pages.yml`.
 
 ## Adding or changing an entry
 

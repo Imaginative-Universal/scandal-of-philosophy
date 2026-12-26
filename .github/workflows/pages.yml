@@ -1,0 +1,56 @@
+# Builds the site. Every push checks that it builds; nothing goes live from a push.
+# To publish: Actions tab, "Publish site", "Run workflow".
+# Needs Settings > Pages > Source set to "GitHub Actions".
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Build with Jekyll
+        env:
+          ORIGIN: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          echo "url: $ORIGIN" > "$RUNNER_TEMP/address.yml"
+          bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/address.yml" --baseurl "$BASE_PATH"
+      - name: Check internal links
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: ruby scripts/check_links.rb _site "$BASE_PATH"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publish:
+    needs: build
+    # To publish on every push instead, delete the next line.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
