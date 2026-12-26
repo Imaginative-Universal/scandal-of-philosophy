@@ -208,3 +208,16 @@ structuralism:
     - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
     - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
     - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
+quaestio-external-world:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, B275, “only through a thing outside me and not through the mere representation of a thing outside me,” and B276–7 n., “immediately distinguish,” in Kemp Smith’s translation. No readable copy of these pages was found."
+    - "Page and section numbers from memory, most with the content checked in a copy that does not show them: the A and B pages of the *Critique of Pure Reason*; Descartes, AT VII 39, 69–70, 77, 141, 160, and 246–7, and AT X 370; Wittgenstein, *On Certainty* §§105 and 342; Berkeley, *Principles* §§26 and 29."
+  secondhand:
+    - "Reichenbach 1956, p. 157, the page on which the principle is stated."
+  works: "Berkeley 1710; Descartes (the Cambridge translation); Deutsch 1997; Euclid (Heath’s edition); Goldwasser, Micali, and Rackoff 1989 (journal details); Hume 1739–40 (publisher); McDowell 2008 (pages); van Fraassen 1980; Wright 2002 (volume and pages); the page ranges of Vogel 2014 and Fumerton 2014."
+  notes:
+    - "Each side labeled some of its steps as new. Nobody has checked those labels against the literature."
+    - "The one-line descriptions of Stroud, McDowell, Wright, Vogel, Putnam, Deutsch, van Fraassen, Berkeley, and parts of Descartes rest on general knowledge of their work."
+    - "Schwitzgebel and Moore 2015 was read in a manuscript of 2014, and Chalmers 2018 in an online version. The published texts were not read."
+    - "The two sides and the proposed determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
