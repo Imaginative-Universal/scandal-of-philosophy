@@ -30,7 +30,8 @@ module Crosslinks
     /(?<![\p{L}\p{N}-])(?:#{words.join("|").gsub(/\\? /, '\s')})(?![\p{L}\p{N}-])/i
   end
 
-  def plain(html) = html.gsub(/<[^>]+>/, "").strip
+  # A disputed question sets a Latin formula in front of its headings, which is left out of link text.
+  def plain(html) = html.sub(%r{\A<span lang="la">[^<]*</span>(?=\S)}, "").gsub(/<[^>]+>/, "").strip
 
   # The entry's text, cut at its headings. The parts put together again are the same text.
   def read(slug, title, url, html)

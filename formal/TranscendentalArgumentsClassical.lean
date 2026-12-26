@@ -45,6 +45,15 @@ What the file does not show.
 3. Like the other file, this one concerns validity only. It says nothing about
    whether there are believers, or about what any of them believes.
 
+Part 5 was added after the first audit by another company's model. It found
+that the reversals of Part 2 are proved over a single situation with a
+believer who believes a proposition that holds nowhere, and that over a
+single situation a believer who never does that has no false belief at all.
+Part 5 states both points and proves the reversal for the first of the five
+steps over two situations with such a believer. For the other four steps the
+reversal is proved only in the form of Part 2. Part 5 also states the ceiling
+of claim c1 for the negative form of validity.
+
 The definitions below repeat those of TranscendentalArguments.lean, with the
 set of situations written as an explicit argument, so that this file can be
 checked on its own. That the two sets of definitions agree was checked
@@ -382,5 +391,84 @@ theorem diverge_neverFalselyBelieved {W : Type} (Bel : Proposition W → Proposi
 #print axioms conditionOfBelief_neverFalselyBelieved
 #print axioms error_neverFalselyBelieved
 #print axioms diverge_neverFalselyBelieved
+
+/-! ## Part 5. Believers who believe nothing impossible
+
+The statements of this part are from the first audit by another company's
+model, and so are the proofs of the second, third and fourth theorems. -/
+
+/-- A believer who never believes a proposition that holds in no situation. -/
+def Consistent {W : Type} (Bel : Proposition W → Proposition W) : Prop :=
+  ∀ q : Proposition W, (∀ v, ¬ q v) → ∀ w, ¬ Bel q w
+
+/-- The believer of Part 2 is not of that kind: whenever `p` holds she
+believes the proposition that holds nowhere. -/
+theorem believer_believes_impossible (p : Prop) (hp : p) :
+    believer p (fun _ => False) () :=
+  Or.inl ⟨hp, fun h => h⟩
+
+/-- With one situation, a consistent believer cannot falsely believe that
+some belief of hers is false, and no excluded middle is needed. The reason is
+that she has no false belief and never believes that she has one, so the
+statement holds for want of instances. The reversal
+`em_of_error_cannot_be_falsely_believed` therefore depends on believers who
+are not consistent. -/
+theorem error_cannot_be_falsely_believed_of_consistent_unit
+    (Bel : Proposition Unit → Proposition Unit) (hcons : Consistent Bel) :
+    CannotBeFalselyBelieved Bel (Error Bel) := by
+  intro w hbel
+  have herr_empty : ∀ v : Unit, ¬ Error Bel v := by
+    rintro ⟨⟩ ⟨q, hnq, hbq⟩
+    exact hcons q (fun ⟨⟩ => hnq) () hbq
+  exact False.elim (hcons (Error Bel) herr_empty w hbel)
+
+/-- With two situations the reversal holds for consistent believers: if no
+consistent believer can falsely believe that some belief of hers is false,
+then excluded middle holds. So the dependence of that step on excluded middle
+is not a product of the inconsistent believer of Part 2. -/
+theorem em_of_error_cannot_be_falsely_believed_consistent
+    (h : ∀ Bel : Proposition Bool → Proposition Bool,
+      Consistent Bel → CannotBeFalselyBelieved Bel (Error Bel)) :
+    ∀ p : Prop, p ∨ ¬ p := by
+  intro p
+  let Bel : Proposition Bool → Proposition Bool := fun q w =>
+    match w with
+    | false => q true ∧ ¬ q false
+    | true  => (p ∧ q false ∧ ¬ q true) ∨ (¬ p ∧ q false ∧ ¬ q true) ∨ (q false ∧ (q true ↔ (p ∨ ¬ p)))
+  have hcons : Consistent Bel := by
+    intro q hq w hbel
+    cases w with
+    | false => exact hq true hbel.1
+    | true  => rcases hbel with ⟨_, hqf, _⟩ | ⟨_, hqf, _⟩ | ⟨hqf, _⟩ <;> exact hq false hqf
+  have herr_f : Error Bel false :=
+    ⟨fun b => b = true, fun hf => Bool.noConfusion hf, ⟨rfl, fun hf => Bool.noConfusion hf⟩⟩
+  have herr_t : Error Bel true ↔ (p ∨ ¬ p) := by
+    constructor
+    · rintro ⟨q, hnq, ⟨hp, _⟩ | ⟨hnp, _⟩ | ⟨_, hiff⟩⟩
+      · exact Or.inl hp
+      · exact Or.inr hnp
+      · have hnem : ¬ (p ∨ ¬ p) := fun hem => hnq (hiff.2 hem)
+        exact False.elim (hnem (Or.inr (fun hp => hnem (Or.inl hp))))
+    · rintro (hp | hnp)
+      · exact ⟨fun b => b = false, fun ht => Bool.noConfusion ht,
+               Or.inl ⟨hp, rfl, fun ht => Bool.noConfusion ht⟩⟩
+      · exact ⟨fun b => b = false, fun ht => Bool.noConfusion ht,
+               Or.inr (Or.inl ⟨hnp, rfl, fun ht => Bool.noConfusion ht⟩)⟩
+  have hbel_err : Bel (Error Bel) true := Or.inr (Or.inr ⟨herr_f, herr_t⟩)
+  exact herr_t.1 (h Bel hcons true hbel_err)
+
+/-- The ceiling of claim c1 for the negative form of validity. If the premise
+holds in every situation of a family and the conclusion fails in one of them,
+then it is not the case that there is no counterexample. No axioms. -/
+theorem not_noCounterexample_of_fails_in_a_source
+    {W ι : Type} {src : ι → W} {P Q : Proposition W}
+    (hP : ∀ i, P (src i)) (i : ι) (hQ : ¬ Q (src i)) :
+    ¬ NoCounterexample P Q :=
+  fun hnc => hnc ⟨src i, hP i, hQ⟩
+
+#print axioms believer_believes_impossible
+#print axioms error_cannot_be_falsely_believed_of_consistent_unit
+#print axioms em_of_error_cannot_be_falsely_believed_consistent
+#print axioms not_noCounterexample_of_fails_in_a_source
 
 end Scandal.TranscendentalArgumentsClassical

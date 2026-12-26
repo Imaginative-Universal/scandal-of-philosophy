@@ -324,6 +324,16 @@ theorem unheld_error_theory_is_consistent :
    fun h => Bool.noConfusion h,
    ⟨false, rfl⟩⟩
 
+/-- What the fifth way out costs, stated by the first audit from another
+company's model. In every frame that meets clause (a) and in which nothing
+is held true, no sentence is illusory. So on that way out "truth is an
+illusion" holds only because nothing is held true, and nothing at all is an
+illusion. -/
+theorem nothing_held_nothing_illusory (fr : Frame)
+    (hNo : fr.NoRealityApartFromHeld) (hNone : ¬ fr.SomethingHeld) :
+    ∀ s, ¬ fr.Illusory s :=
+  fun _ ⟨w, hw, _⟩ => nothing_held_leaves_no_way_things_are fr hNo hNone w hw
+
 end Scandal.LanguageAndTruth.Illusion
 
 /-! ## Axiom report -/
@@ -354,3 +364,5 @@ open Scandal.LanguageAndTruth.Illusion in
 #print axioms error_theory_does_not_hold_if_held
 open Scandal.LanguageAndTruth.Illusion in
 #print axioms unheld_error_theory_is_consistent
+open Scandal.LanguageAndTruth.Illusion in
+#print axioms nothing_held_nothing_illusory
