@@ -290,3 +290,39 @@
   match: ["(?:philosophical )?zombies?"]
   home: consciousness#hard-problem
   gloss: "In philosophy, a creature physically identical to a human being but without experience. Chalmers argued that such a creature is conceivable."
+- term: active intellect
+  match: ["(?:active|agent|productive) intellects?", "intellectus agens", "nous poi[ēe]tikos"]
+  home: active-intellect#chapter-five
+  also: [active-intellect#readings, active-intellect#maker, soul-before-descartes#intellect]
+  gloss: "The intellect that, in Aristotle's De Anima 3.5, \"makes all things\" as the receiving intellect \"becomes all things.\" Readers have taken it to be a god, a single intellect shared by all people, or a power of each soul."
+- term: potential intellect
+  match: ["(?:potential|possible|material|passive) intellects?"]
+  home: active-intellect#chapter-four
+  also: [active-intellect#wording, active-intellect#averroes]
+  gloss: "The capacity to receive the forms of all things, which Aristotle says is nothing in actuality before it thinks. Later writers called it the material or the possible intellect, and loosely the passive intellect, a phrase Aristotle uses once and perhaps of something else."
+- term: unity of the intellect
+  match: ["(?:unity|unicity) of the (?:human |possible |material )?intellect", "monopsychis(?:m|ts?)", "Monopsychites"]
+  home: active-intellect#averroes
+  also: [active-intellect#de-unitate, active-intellect#cost-map, active-intellect#individuation]
+  gloss: "Averroes's doctrine that the intellect which receives thoughts is one for the whole human species, so that people differ as thinkers only through their images. Aquinas wrote against it in 1270."
+- term: Averroism
+  match: ["Averroism", "(?:Latin |Christian )?Averroists?"]
+  home: active-intellect#christian-averroists
+  also: [active-intellect#siger, active-intellect#jandun, active-intellect#padua]
+  gloss: "The teaching of Christian masters of arts, from the 1260s to the sixteenth century, that Averroes read Aristotle correctly and that philosophical argument establishes one intellect for all people."
+- term: chain of intellects
+  match: ["chain of (?:heavenly |celestial )?intellects", "chain of (?:celestial )?intelligences"]
+  home: active-intellect#chain-of-intellects
+  gloss: "In al-Farabi and Avicenna, ten incorporeal intellects that descend from God, each giving rise to the next and to a heavenly sphere. The tenth has no sphere and is the active intellect."
+- term: giver of forms
+  match: ["giver of forms", "dator formarum"]
+  home: active-intellect#chain-of-intellects
+  also: [active-intellect#giver-of-forms]
+  gloss: "Avicenna's active intellect in its role of giving matter the forms of natural things, souls included, whenever the matter is ready for them. Averroes rejected it."
+- term: double truth
+  match: ["double truth", "two contrary truths"]
+  home: active-intellect#condemnations
+  gloss: "The view, charged against the Paris arts masters in 1277, that something can be true in philosophy and false according to the faith. No medieval author is known to have held it."
+- term: general intellect
+  home: active-intellect#general-intellect
+  gloss: "Marx's phrase, in the Grundrisse, for the knowledge of a whole society once it has been built into machinery and governs production."
