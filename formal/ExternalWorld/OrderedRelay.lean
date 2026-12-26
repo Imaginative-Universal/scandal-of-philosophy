@@ -57,7 +57,9 @@ checks are in `formal/audit/audit-4-probes.md`.
    That theorem requires only that the whole state at each moment settles
    the fact. The audit built a variant in which every recorded value is
    inverted at every step and a correct judgment of the same fact still
-   exists at every moment from 2 on.
+   exists at every moment from 2 on. At the request of the session that
+   wrote this file it is now the last part of the file
+   (`flipping_ordered_relay`).
 4. Nothing persists here because the only things counted are the numbered
    things, and the number changes at every step. That is a decision about
    what to count as a thing. The audit showed that if the entries of the log
@@ -241,6 +243,155 @@ theorem ordered_relay_reading (a : OState) (Rep : Nat → Prop) :
     fun hT => let ⟨x, hx⟩ := hT hK; hNoTrace x hx,
     fun ⟨x, _, hP, hL⟩ => hNoTrace x ⟨hP, hL⟩⟩
 
+/-! ## A relay whose record changes at every step
+
+The fourth audit's auditor wrote this model to test the sentence, then in the
+opening comment, that the recurrence of earlier log entries is forced by the
+retention theorem. The definitions and the statement of
+`flipping_ordered_relay` are the auditor's, under the auditor's names. The
+session that keeps the proofs added `fscript`, `fcounter_at`, and
+`flipping_relay_nothing_persists`, and wrote the comments. Nothing in this
+part has been audited.
+
+The states, the script, and the fact are those of the ordered relay. Only the
+step differs: after the experience just had is added to the front of the log,
+every value in the log is inverted.
+-/
+
+/-- One step of the flipping relay. The next-numbered thing takes over and
+the script moves on by one entry, as in `ostep`. The experience just had is
+added to the front of the log, and then every value in the log is inverted. -/
+def fstep (s : OState) : OState :=
+  (s.1 + 1, s.2.1.tail, (present s.2.1 :: s.2.2).map not)
+
+/-- The state of the flipping relay after `n` steps. -/
+def frun (a : OState) : Nat → OState
+  | 0 => a
+  | n + 1 => fstep (frun a n)
+
+/-- The dynamics of the flipping relay. -/
+def fdyn : Dynamics OState := { state := frun, start := fun _ => rfl }
+
+/-- The value `b` after `n` inversions. -/
+def fj (n : Nat) (b : Bool) : Bool := Nat.rec b (fun _ x => !x) n
+
+theorem fj_succ (n : Nat) (b : Bool) : fj (n + 1) b = !(fj n b) := rfl
+
+/-- Inverting a value `n` times loses nothing: different values stay
+different. -/
+theorem fj_inj (n : Nat) (x y : Bool) (h : fj n x = fj n y) : x = y := by
+  induction n with
+  | zero => exact h
+  | succ n ih =>
+    apply ih
+    rw [fj_succ, fj_succ] at h
+    cases h1 : fj n x <;> cases h2 : fj n y <;> rw [h1, h2] at h <;>
+      first | rfl | cases h
+
+/-- The entries of an inverted log are the inverted entries of the log. -/
+theorem entry_map (L : List Bool) :
+    ∀ i, entry (L.map not) i = (entry L i).map not := by
+  induction L with
+  | nil => intro i; rfl
+  | cons x xs ih =>
+    intro i
+    cases i with
+    | zero => rfl
+    | succ i => exact ih i
+
+/-- At moment `n + 2` the log holds, at depth `n + 1`, the experience of
+moment 0 after `n + 2` inversions. -/
+theorem fentry0 (a : OState) (n : Nat) :
+    entry (frun a (n + 2)).2.2 (n + 1) = some (fj (n + 2) (present a.2.1)) := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    show entry ((present (frun a (n + 2)).2.1 :: (frun a (n + 2)).2.2).map not)
+      (n + 2) = _
+    rw [entry_map]
+    show (entry (frun a (n + 2)).2.2 (n + 1)).map not = _
+    rw [ih]
+    rfl
+
+/-- At moment `n + 2` the log holds, at depth `n`, the experience of moment 1
+after `n + 1` inversions. -/
+theorem fentry1 (a : OState) (n : Nat) :
+    entry (frun a (n + 2)).2.2 n = some (fj (n + 1) (present a.2.1.tail)) := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    show entry ((present (frun a (n + 2)).2.1 :: (frun a (n + 2)).2.2).map not)
+      (n + 1) = _
+    rw [entry_map]
+    show (entry (frun a (n + 2)).2.2 n).map not = _
+    rw [ih]
+    rfl
+
+/-- The script runs in the flipping relay as it does in the ordered relay. So
+the experiences are the same in both, and `OrderFact`, which is defined from
+the ordered relay, is also the fact about the first two experiences of the
+flipping relay. -/
+theorem fscript (a : OState) : ∀ n, (frun a n).2.1 = (orun a n).2.1
+  | 0 => rfl
+  | n + 1 => by
+    show (frun a n).2.1.tail = (orun a n).2.1.tail
+    rw [fscript a n]
+
+/-- The flipping relay. The system is local in time. For every moment from 2
+on there is a judgment that is correct at that moment about the same fact as
+in `ordered_relay`. And every recorded value changes at every step: whatever
+the log holds at depth `i` at one moment, it holds the opposite value at
+depth `i + 1` at the next moment.
+
+So the retention theorem of `Trace.lean` does not force any recorded value to
+stay the same. What it forces is that the whole state at each moment settles
+the fact. A critic can still say that the information persists, under a
+coding that changes from moment to moment.
+
+Limits. The theorem says only that some correct judgment exists for each
+moment. The one used in the proof reads the log at two depths and allows for
+the number of inversions so far, so it depends on how much time has passed,
+which the state does not record. The other limits listed at the head of the
+file apply here as well. -/
+theorem flipping_ordered_relay : LocalInTime fdyn ∧
+    (∀ n, ∃ J, Correct fdyn OrderFact J (n + 2)) ∧
+    (∀ a n i v, entry (frun a n).2.2 i = some v →
+      entry (frun a (n + 1)).2.2 (i + 1) = some (!v)) := by
+  refine ⟨⟨fun _ => fstep, fun _ _ => rfl⟩,
+    fun n => ⟨fun s => entry s.2.2 (n + 1) = some (fj (n + 2) true) ∧
+      entry s.2.2 n = some (fj (n + 1) false), ?_⟩, ?_⟩
+  · intro a
+    show (entry (frun a (n + 2)).2.2 (n + 1) = _ ∧
+        entry (frun a (n + 2)).2.2 n = _) ↔
+      (present a.2.1 = true ∧ present a.2.1.tail = false)
+    rw [fentry0, fentry1]
+    exact ⟨fun h => ⟨fj_inj _ _ _ (Option.some.inj h.1),
+        fj_inj _ _ _ (Option.some.inj h.2)⟩,
+      fun h => by rw [h.1, h.2]; exact ⟨rfl, rfl⟩⟩
+  · intro a n i v h
+    show entry ((present (frun a n).2.1 :: (frun a n).2.2).map not) (i + 1) = _
+    rw [entry_map]
+    show (entry (frun a n).2.2 i).map not = _
+    rw [h]
+    rfl
+
+/-- The number of the thing that exists at moment `n` of the flipping relay. -/
+theorem fcounter_at (a : OState) : ∀ n, (frun a n).1 = a.1 + n
+  | 0 => rfl
+  | n + 1 => by
+    show (frun a n).1 + 1 = a.1 + (n + 1)
+    rw [fcounter_at a n]
+    rfl
+
+/-- In the flipping relay, as in the ordered relay, no numbered thing exists
+at two different moments. -/
+theorem flipping_relay_nothing_persists (a : OState) (x : Nat) :
+    ¬ ∃ m n, m ≠ n ∧ OExistsIn (frun a m) x ∧ OExistsIn (frun a n) x := by
+  intro ⟨m, n, hne, hm, hn⟩
+  have hm' : x = a.1 + m := hm.trans (fcounter_at a m)
+  have hn' : x = a.1 + n := hn.trans (fcounter_at a n)
+  exact hne (Nat.add_left_cancel (hm'.symm.trans hn'))
+
 end Scandal.ExternalWorld.OrderedRelay
 
 /-! ## Axiom report -/
@@ -251,3 +402,9 @@ open Scandal.ExternalWorld.OrderedRelay in
 #print axioms ordered_relay
 open Scandal.ExternalWorld.OrderedRelay in
 #print axioms ordered_relay_reading
+open Scandal.ExternalWorld.OrderedRelay in
+#print axioms fscript
+open Scandal.ExternalWorld.OrderedRelay in
+#print axioms flipping_ordered_relay
+open Scandal.ExternalWorld.OrderedRelay in
+#print axioms flipping_relay_nothing_persists

@@ -102,17 +102,17 @@ It found no theorem that is vacuous or false to its own statement, and no seriou
 
 What changed after it:
 
-- `ExternalWorld/OrderedRelay.lean`: the author of this record corrected the comments, which now list five limits. No definition or theorem changed.
+- `ExternalWorld/OrderedRelay.lean`: the author of this record corrected the comments, which now list five limits. No definition or theorem of the audited file changed. Later the same day, at the request of the session that wrote the file, the auditor's relay with a changing record was added as its last part (`flipping_ordered_relay`). The definitions and that theorem's statement are the auditor's. Three small lemmas beside it and the comments are the author's.
 - `FitchPremises.lean`: the third model's theorem was renamed `factivity_at_actual_not_enough`, its comment states that the subject is inconsistent in the other situation, and the comments there and in `Fitch.lean` no longer say that distribution must hold in every situation.
 - `LanguageAndTruth/Acceptance.lean`: `VerdictsFactive` now concerns only verdicts that the practice accepts, in the form the auditor wrote. `no_self_correction_gives_verdicts` and `verdicts_iff_no_self_correction` were added, after a point the auditor raised.
 - `LanguageAndTruth/Dependence.lean` and `ExternalWorld/Gap.lean`: comments corrected.
 - The reports and `README.md` were corrected, and the sessions that wrote the entries were sent the findings that concern their ledgers and files (items 1, 2, 4, and 5).
 
-The auditor's results cited in items 1, 3, 4, and 5 are in its own Lean and not in the proof files. A result of that kind can be cited as the audit's, and it becomes a result of this collection only when someone puts it into a proof file and it is audited there.
+The auditor's results cited in items 3, 4, and 5 are in its own Lean and not in the proof files. A result of that kind can be cited as the audit's, and it becomes a result of this collection only when someone puts it into a proof file and it is audited there.
 
 ## What has not been audited
 
-The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, and every comment corrected after that audit, including those of `OrderedRelay.lean`. The opening comment of `TranscendentalArgumentsClassical.lean` was not put before the auditor, as explained above.
+The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, every comment corrected after that audit, including those of `OrderedRelay.lean`, and the last part of that file, which holds the relay with a changing record. The opening comment of `TranscendentalArgumentsClassical.lean` was not put before the auditor, as explained above.
 
 Each audit so far has found something to correct. The second audit counted five serious findings, the third two, and the fourth one. In the third and the fourth, the serious findings concerned sentences in reports and comments and not the theorems. That is some evidence that the files are converging on what they should say. It is not evidence that they have arrived.
 
