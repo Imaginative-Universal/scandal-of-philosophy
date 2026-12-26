@@ -148,6 +148,12 @@ connections:
   why: "Whether Heidegger made truth depend on language, and Lafont's argument that he did."
 - between: [deleuze-guattari#syntax, structuralism#chomsky-shannon]
   why: "Chomsky argued that statistics could not capture grammar. One section follows the argument from Shannon onward, and the other takes up the sentence trees that later appeared inside language models."
+- between: [active-intellect#communal-thesis, truth#language-presupposes-truth]
+  why: "Both sections argue that what people hold in common does not make truth depend on the community, one from the medieval theory of a single intellect and the other from accounts of what makes a language shared."
+- between: [active-intellect#one-and-many, language-and-truth#machine-subject]
+  why: "A language model that can take any voice and has none of its own, described in one entry through the claim that it is language which speaks and in the other through the single intellect that many streams of images were said to share."
+- between: [active-intellect#verdicts, functionalism#multiple-realizability]
+  why: "Alexander of Aphrodisias held that intellect is a capacity of a body with the right organization. The modern thesis that one mental capacity can be realized in different materials asks the same question about machines."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
