@@ -146,7 +146,7 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
-- `_plugins/gloss.rb`: rollover notes on references such as Kant's Bxxxix note; add a pattern and its note there
+- `_plugins/gloss.rb`: rollover notes that explain page references to Kant (A369, B274–279), Aristotle (425b12) and Plato (171a); entries need no markup
 - `assets/fonts/`: Source Serif 4 and Source Sans 3, with Texturina and Uncial Antiqua for the disputed questions, under the SIL Open Font License
 
 ## Sources not yet checked
