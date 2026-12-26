@@ -15,6 +15,7 @@ related:
   - self-knowledge
   - truth
   - social-construction
+  - deleuze-guattari
 positions:
   - author: Saussure
     work: Course in General Linguistics
@@ -83,6 +84,12 @@ positions:
     stance: "Grammar is autonomous and independent of meaning, and probabilistic models give no insight into syntactic structure."
     reply: Rejects Harris
     section: chomsky-shannon
+  - author: Heidegger
+    work: The Way to Language
+    year: 1959
+    stance: "The showing character of language is not based on signs of any kind; all signs arise from a showing."
+    reply: Rejects the theory of signs
+    section: limits
   - author: Benveniste
     work: The Levels of Linguistic Analysis
     year: 1964
@@ -95,6 +102,12 @@ positions:
     stance: "A system of signs is closed, and discourse is someone saying something to someone about something."
     reply: Rejects structuralism as a philosophy
     section: discourse
+  - author: Derrida
+    work: Of Grammatology
+    year: 1967
+    stance: "The signified always already functions as a signifier, and there is nothing outside of the text."
+    reply: Extends Saussure with added premises
+    section: limits
   - author: Weinreich, Labov, and Herzog
     work: Empirical Foundations for a Theory of Language Change
     year: 1968
@@ -112,6 +125,12 @@ positions:
     year: 1977
     stance: "Sense is a word's place among the words of its language, and reference is a separate relation to things."
     section: structural-semantics
+  - author: Deleuze and Guattari
+    work: A Thousand Plateaus
+    year: 1980
+    stance: "Content, like expression, has a form of its own, and a language is an essentially heterogeneous reality."
+    reply: Rejects autonomy and uniformity
+    section: autonomy
   - author: Devitt and Sterelny
     work: Language and Reality
     year: 1987
@@ -182,10 +201,10 @@ claims:
       - "If two things are said to be shapeless in the same sense, and one of them has a structure that can be described apart from any language, then 'shapeless' does not mean 'without structure apart from a language.'"
       - "Constantin's notes hedge the claim about ideas: 'They probably do not exist. Or in a form that may be described as amorphous' (Saussure 1993, lecture of July 4, 1911)."
     section: nebula
+    other_reading: "On the most charitable reading, 'shapeless' is said of sound and of thought relative to the units of a language. Sound has a structure that physiology describes and thought has one that psychology describes, and neither contains the units of a language before there is a language. The contradiction then disappears, and the claim corrects Saussure's readers without refuting him. The entry accepts this as the reading his texts support, and it rejects it as support for the thesis that nothing is articulated before a language divides it, because on this reading the passage does not say that thought or things lack structure apart from a language (continental-tests-4#nebula-reading)."
     objections:
       - "A defender of the radical reading can deny that the parallel is exact: the physiology of sound can be described from outside any language, and there may be no corresponding description of thought."
       - "The appendix on the physiology of sounds was assembled by the editors from other lectures, so it may not have been in Saussure's mind when he spoke of the two shapeless masses."
-      - "The conflict is with the radical reading of the passage. If Saussure never held that reading, the result is a correction of his readers and no refutation of him."
   - id: structuralism-c3
     claim: "The arbitrariness of the sign does not entail that the system of values is free of outside constraint: the numerals are signs that are arbitrary one by one, whose values consist in their relations to one another, and whose system of relations is the same in every language that has them."
     level: 2
@@ -217,6 +236,7 @@ claims:
       - "The fourth statement can be read as a rule for describing a language-state and not as a thesis about what explains values. On that reading the four are consistent, and the entry accepts that reading."
       - "The fourth premise is not true of dependence in general. The entry relies on the particular chain from things to use to relations, and a formal statement would have to spell out the sense of 'varies with.'"
       - "The argument has the same form as linguistic-turn-c2 and stands or falls with it."
+      - "Deleuze and Guattari give up the fourth statement for a reason of their own, that 'content, like expression, has a form of its own,' and they add that the two forms are 'independent, heterogeneous' (1987 [1980]: 86). If the forms are independent, the dependence of use on things in the third statement might not reach the relations among signs. The entry replies with structuralism-c7: the positions of city names in a vector space conform in part to the positions of the cities (continental-tests-4#st-allies)."
   - id: structuralism-c5
     claim: "Word vectors have three independent sources, Saussure's doctrine of value, Harris's distributional method, and Shannon's treatment of text as something to be predicted, and the reading of them as Saussurean values was made after the methods existed."
     level: 0
@@ -280,7 +300,7 @@ claims:
     section: limits
     depends_on: [structuralism-c1]
     objections:
-      - "Derrida's argument does not rest on Saussure alone. It adds a premise about the repeatability of signs in use, which this entry does not examine (language-and-truth#derrida)."
+      - "Derrida's argument does not rest on Saussure alone. He adds two premises. One is Peirce's, that what interprets a sign is in turn a sign and so on without end, from which he concludes that 'the thing itself is a sign' (*Of Grammatology*, 1997 [1967]: 49). The other is that a sign must be repeatable: 'A sign which would take place but \"once\" would not be a sign' (*Speech and Phenomena*, 1973 [1967]: 50). The entry answers the first in the section on what structure does not supply, with structuralism-c6 and structuralism-c7, and leaves the second to language-and-truth#derrida (continental-tests-4#difference)."
       - "A holist can hold that the truth conditions of sentences are fixed by the values of their words together with syntax, so that the doctrine of value does constrain what can be true."
       - "The claim is a counter-model only in outline: it describes a theory with the doctrine of value and no thesis about truth, namely Saussure's own, and does not give a formal model."
   - id: structuralism-c10
@@ -295,6 +315,7 @@ claims:
     objections:
       - "Saussure's 'identical copies' may be an idealization that he would have given up without loss, in which case nothing in his doctrine is contradicted."
       - "A model is trained on writing, which is edited and unrepresentative of speech, so it is at most a model of a written community."
+      - "Deleuze and Guattari, who drew the same conclusion from Weinreich in 1980, add that the unity of a language is imposed by a dominant variety (1987 [1980]: 7). Applied to a model, the collectivity whose language it has learned is fixed by which texts were collected, so the first half of the claim holds of that collection and not of a community given in advance (continental-tests-4#st-allies)."
 problems:
   - id: structuralism-p1
     question: "What is the exact wording of the passages in Saussure's manuscripts on Adam and the names (2002: 230–231), on the names of visible things (2002: 106), and on discourse (2002: 277), and do they say what this entry reports?"
@@ -579,7 +600,7 @@ The comparison fails in three respects.
 
 First, the model does not learn a language in Saussure's restricted sense. It learns whatever regularities help to predict the text, and those include the grammar and vocabulary of many languages together with styles, genres, facts, common errors, and the habits of kinds of author. Nothing in the model marks where the language stops and the rest begins. The [next subsection](#world-in-vectors) and the [assessment](#autonomy) argue that this is a discovery about language and should not be counted as a defect of the model.
 
-Second, Saussure pictured the language as identical copies of one dictionary in every head. What a model acquires is better described as a distribution over ways of speaking, which is why one model can write in many dialects and registers. Uriel Weinreich, William Labov, and Marvin Herzog (1968) had argued against Saussure on this point from the study of language change: a speech community's competence includes command of orderly variation, and a theory that equates structure with uniformity cannot explain how languages change. The models bear them out: a language exists only in the collectivity, as Saussure said, but what exists there is a structured range of usage and not a single code.
+Second, Saussure pictured the language as identical copies of one dictionary in every head. What a model acquires is better described as a distribution over ways of speaking, which is why one model can write in many dialects and registers. Uriel Weinreich, William Labov, and Marvin Herzog (1968) had argued against Saussure on this point from the study of language change: a speech community's competence includes command of orderly variation, and a theory that equates structure with uniformity cannot explain how languages change. The models bear them out: a language exists only in the collectivity, as Saussure said, but what exists there is a structured range of usage and not a single code. Deleuze and Guattari had drawn the same conclusion in 1980, citing Weinreich: "There is no ideal speaker-listener, any more than there is a homogeneous linguistic community. Language is, in Weinreich's words, 'an essentially heterogeneous reality'" (1987 [1980]: 7). They add that the unity of a language is imposed by one variety on the others: "There is no mother tongue, only a power takeover by a dominant language within a political multiplicity" (7). Whatever is made of that as history, it applies to models in one respect, since what a model treats as the ordinary form of a language depends on which texts were collected and in what proportions.
 
 Third, value in a model has two levels where Saussure had one. The early systems gave each word a single vector, which is a value in the language: one position for the word, summing all its uses. A transformer computes a different vector for every occurrence, and the fixed vector for the word accounts for very little of the variation among them, under five percent on average in one study of three models (Ethayarajh 2019). This second level corresponds to Saussure's remark that a term in a syntagm acquires its value from what precedes and follows it. He made the remark and built nothing on it, and the models suggest that most of the work of meaning is done there.
 
@@ -644,6 +665,8 @@ In this stronger sense the fourth claim is false, on the strength of the first t
 
 The one reply open to a defender of autonomy is to deny that the second claim covers everything in use: the frequencies with which signs are combined belong to speaking, and only the permitted combinations belong to the language. On this view *dog* and *leash* are no more closely related in the language than *dog* and *lease*, and the fact that the first pair occurs together far more often is a fact about dogs. The reply requires a principled line between the patterns of use that belong to the language and those that reflect what is spoken about. Saussure concedes that for combinations of words he cannot draw it (125). Semantic theories later tried to draw it by separating a dictionary of meanings from an encyclopedia of facts. John Haiman (1980) examined the criteria proposed for the separation and argued that none of them holds, and Quine's (1951) argument against a sharp distinction between truths of meaning and truths of fact applies to the attempt. The word-vector systems add a practical demonstration, since they work without the line: the relations that correspond to judgments of meaning emerge from all the patterns of use taken together.
 
+Deleuze and Guattari rejected autonomy in 1980 by a route that starts from Hjelmslev. They keep his two planes and deny that the plane of content is unformed until a language forms it: "content, like expression, has a form of its own" (1987 [1980]: 86). The entry on their work sets out the argument under [content and expression](deleuze-guattari#content-expression). That is a denial of the fourth claim, and this entry agrees with it. They go on to say that between the two forms "there is neither correspondence nor conformity," and that the two are "independent, heterogeneous" (86). Taken as a claim about the patterns of use in a language, this further step is contradicted by the evidence reviewed [above](#world-in-vectors). The positions of city names in a vector space conform in part to the positions of the cities, which they could not do if the form of what is said owed nothing to the form of what it is said about.
+
 The conclusion is that a language is a relational system whose relations record what a community has had occasion to say and so, indirectly and partially, what it has had to deal with. The referent, which Saussure excluded from the sign for good reasons, returns as one of the causes of the system's shape. This also explains why a learner given only the system can recover so much about things, and it is the premise from linguistic theory that the entry on the grounding problem needs for its [argument from common cause](grounding-problem#common-cause).
 
 ### What structure does not supply {#limits}
@@ -653,6 +676,14 @@ Two things that a theory of meaning needs are missing from value, however rich i
 The first is reference. A value is a position in a structure, and a structure can be shared by quite different collections of things. Max Newman's objection to Russell made the point in general form: to be told only that a domain has a certain structure is to be told almost nothing about what is in it (Newman 1928). A complete knowledge of the values of a language would therefore not settle what any of its signs is about. Saussure would not have counted this as an objection, since he did not offer a theory of what signs are about. It is an objection to any view that takes his theory of the language for a complete theory of meaning. The entry on the grounding problem states the difficulty under [the permutation worry](grounding-problem#permutation) and gives its answer, that structure together with the history of use fixes reference, under [common cause](grounding-problem#common-cause). The entry on [semantic externalism](semantic-externalism) gives the philosophical background.
 
 The second is assertion. Nothing in a language as Saussure defines it is true or false, since neither signs nor the relations among them are. What is true or false is what someone says with a sentence on an occasion, and Saussure assigns the sentence to speaking. It follows that no thesis about truth can be derived from the doctrine of value alone. In particular, the thesis that truth is an effect of the play of differences among signs, which the entry on language and truth examines as [clause (c) of linguistic idealism](language-and-truth#the-claims), needs a premise about how signs are put to use in sentences, and Saussure does not supply one. The entry on [truth](truth#coherence) makes the corresponding point, that the structuralist picture is a coherence account of meaning and becomes a coherence account of truth only by a further step. Benveniste and Ricoeur did supply an account of the sentence, and on their account it is the point at which a speaker and a reference to something outside the language come in.
+
+Heidegger reached the same conclusion about systems of signs while rejecting the view that a language is one. "The essential being of language is Saying as Showing. Its showing character is not based on signs of any kind; rather, all signs arise from a showing within whose realm and for whose purposes they can be signs" (1971 [1959]: 123). On this view a system of signs presupposes that something has already been shown, and whatever is true or false belongs to the showing. Heidegger therefore agrees that nothing in a language as Saussure defines it is true or false, and he takes this as a reason to deny that a language is at bottom what Saussure defines. The entry on language and truth examines his position as [the hermeneutic version](language-and-truth#strongest-version) of the thesis that language stands behind things.
+
+Jacques Derrida is the writer most often credited with drawing such a thesis from Saussure, and his own procedure shows that the doctrine of value does not suffice for it. He appeals to Saussure by name, saying that he will rely on "the thesis of difference as the source of linguistic value," and the conclusion he draws from it in that place is limited. Since a difference "is never in itself a sensible plenitude," language has no essentially phonic nature, and speech has no natural priority over writing (1997 [1967]: 52–53). The wider thesis, that "the signified always already functions as a signifier" (7), is reached with premises that are not Saussure's. In *Of Grammatology* the premise is Peirce's, that what interprets a sign is in turn a sign, "and so on ad infinitum." Derrida concludes: "The thing itself is a sign," and "from the moment that there is meaning there are nothing but signs" (49–50). In *Speech and Phenomena* the premise is that a sign must be repeatable: "A sign which would take place but 'once' would not be a sign" (1973 [1967]: 50). The entry on language and truth examines the argument from repeatability under [Derrida](language-and-truth#derrida).
+
+The sentence for which *Of Grammatology* is known comes later in the book, in a reading of Rousseau. A reading, Derrida writes, "cannot legitimately transgress the text toward something other than it, toward a referent," and then: "There is nothing outside of the text" (158). The reason he gives is that in what is called the real life of Rousseau and of the people Rousseau wrote about "there has never been anything but writing; there have never been anything but supplements, substitutive significations which could only come forth in a chain of differential references" (159). The sentence therefore does not deny that there are things, and it does not say that relations among words settle what the words are true of. It extends "text" and "writing" to whatever a text can be about, on the ground that this too is a chain of references.
+
+The entry grants part of what Derrida claims, in a form that can be measured. The values of signs can be recovered in large part from the distribution of signifiers ([above](#value-as-position)), so what a sign signifies can to that extent be read from its position among other signs, without a step outside them. The entry also has evidence of a limit, since the same vectors carry information about things that no sentence of the texts states ([above](#world-in-vectors)): the distances between cities shape how often the names of cities occur together, and those distances are not among the signs of the corpus. Derrida can answer that the distances are signs too, in the extended sense in which "the thing itself is a sign." The answer is open to him at a cost, which the entry on language and thought states as [the dilemma of generalization](language-and-thought#dilemma): once "writing" covers everything that can be referred to, the thesis that there are nothing but signs no longer says that a language, the communal thing Saussure described, stands behind the things spoken about.
 
 ### Consequences for the other entries {#consequences}
 
@@ -693,6 +724,9 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Chomsky, Noam, 1957, *Syntactic Structures*, The Hague: Mouton.
 - Culler, Jonathan, 1976, *Saussure*, London: Fontana.
 - Deerwester, Scott, Susan T. Dumais, George W. Furnas, Thomas K. Landauer, and Richard Harshman, 1990, "Indexing by Latent Semantic Analysis," *Journal of the American Society for Information Science*, 41(6): 391–407.
+- Deleuze, Gilles, and Félix Guattari, 1987 [1980], *A Thousand Plateaus: Capitalism and Schizophrenia*, Brian Massumi (trans.), Minneapolis: University of Minnesota Press.
+- Derrida, Jacques, 1973 [1967], *Speech and Phenomena, and Other Essays on Husserl's Theory of Signs*, David B. Allison (trans.), Evanston, IL: Northwestern University Press.
+- Derrida, Jacques, 1997 [1967], *Of Grammatology*, Gayatri Chakravorty Spivak (trans.), corrected edition, Baltimore: Johns Hopkins University Press.
 - Devitt, Michael, and Kim Sterelny, 1999, *Language and Reality: An Introduction to the Philosophy of Language*, 2nd edition, Cambridge, MA: MIT Press. First edition 1987.
 - Devlin, Jacob, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova, 2019, "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding," in *Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies*, pp. 4171–4186. doi:10.18653/v1/n19-1423
 - Ethayarajh, Kawin, 2019, "How Contextual Are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings," in *Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing*, pp. 55–65. doi:10.18653/v1/d19-1006
@@ -706,6 +740,7 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Harris, Roy, 1987, *Reading Saussure: A Critical Commentary on the* Cours de linguistique générale, London: Duckworth.
 - Harris, Zellig S., 1954, "Distributional Structure," *Word*, 10(2–3): 146–162. doi:10.1080/00437956.1954.11659520
 - Harris, Zellig S., 1991, *A Theory of Language and Information: A Mathematical Approach*, Oxford: Clarendon Press.
+- Heidegger, Martin, 1971 [1959], "The Way to Language," in *On the Way to Language*, Peter D. Hertz (trans.), New York: Harper & Row, pp. 111–136.
 - Hjelmslev, Louis, 1961 [1943], *Prolegomena to a Theory of Language*, Francis J. Whitfield (trans.), revised edition, Madison: University of Wisconsin Press.
 - Jakobson, Roman, 1956, "Two Aspects of Language and Two Types of Aphasic Disturbances," in Roman Jakobson and Morris Halle, *Fundamentals of Language*, The Hague: Mouton.
 - Jakobson, Roman, 1968 [1941], *Child Language, Aphasia and Phonological Universals*, Allan R. Keiler (trans.), The Hague: Mouton.
