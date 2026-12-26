@@ -95,7 +95,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   {% if site.disclosure %}<br>{{ site.disclosure | escape }}{% endif %}
   </p>
   {% if page.status == "placeholder" %}<p class="notice">This is placeholder text that shows the layout. The real entry is being written.</p>
-  {% elsif page.status == "draft" %}<p class="notice">This {{ noun }} is a draft. Its argument, quotations, and citations may still change.{% unless page.kind == "essay" %} <a href="{{ "/sources/" | relative_url }}#{{ page.slug }}">What has not been checked</a>{% endunless %}</p>{% endif %}
+  {% elsif page.status == "draft" %}<p class="notice">This {{ noun }} is a draft. Its argument, quotations, and citations may still change. <a href="{{ "/sources/" | relative_url }}#{{ page.slug }}">What has not been checked</a></p>{% endif %}
   {% if quaestio %}{% include quaestio.html %}{% endif %}
   <div class="preamble">{{ preamble }}</div>
   {% assign companion = site.entries | where: "slug", page.companion | first %}
