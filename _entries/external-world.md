@@ -25,6 +25,11 @@ positions:
     stance: "Matter is an empty supposition; bodies are ideas."
     reply: Rejects Descartes
     section: early-modern
+  - author: Leibniz
+    work: Monadology
+    year: 1714
+    stance: "Unnoticed perceptions carry a monad's past through sleep."
+    section: something
   - author: Hume
     work: A Treatise of Human Nature
     year: 1739
@@ -142,17 +147,21 @@ claims:
       - "F assumes that representations are occurrences and never standing states. A standing belief or disposition might be counted as a persisting representation."
       - "A view on which memory relates us to the past directly, with no persisting intermediary, rejects T. Russell's mnemic causation (1921) is an example."
       - "The skeptic can retreat at K from knowing to seeming to know, as Descartes's meditator does in the Second Meditation, so the argument yields a disjunction and not a proof from what the doubter grants."
+      - "T asks for one thing that persists. The reason given for T, that knowledge of the past must be responsive to it, requires only that the past be carried at each moment, and a relay of momentary states would do that (external-world-c18)."
   - id: external-world-c5
-    claim: "Replacing the trace in premise T with a belief in a trace, or with a representation of persisting things, does not block the argument, and no verification principle is used in it."
+    claim: "Stroud's substitution of a belief in a trace, or a representation of persisting things, for the trace in premise T is not available against the trace argument, and no verification principle is used in it."
     level: 1
     status: claimed
     premises:
+      - "Premise K reports knowledge, and knowing a past fact requires a present judgment that is responsive to the fact."
+      - "A belief in a trace does not make a judgment responsive to the past."
       - "A belief or representation is a present occurrence, so premise F applies to it."
       - "T is a condition on knowledge of the past, not a principle linking meaning to verification."
     section: something
     depends_on: [external-world-c4, transcendental-arguments-c8]
     objections:
       - "Stroud could reply that T does the work he assigns to a verification principle, since it connects what I can know with what must exist."
+      - "If the substitution is allowed, the conclusion does not follow. The claim therefore rests on the responsiveness condition, which is the externalist condition already listed as an objection to external-world-c4."
   - id: external-world-c6
     claim: "A skeptic who denies premise K is left with a solipsism of the present moment, and that position cannot be reached by reasoning."
     level: 3
@@ -180,18 +189,18 @@ claims:
     premises:
       - "In each scenario something distinct from my representations persists and constrains them lawfully: a demon, a vat and its computer, a simulating machine, a divine mind."
     section: structure
-    depends_on: [external-world-c4]
+    depends_on: [external-world-c4, external-world-c19]
     objections:
-      - "A scenario in which my representations simply occur, with nothing producing them, is not covered. It is excluded only by premise K."
+      - "A scenario in which my representations follow one another by law, with nothing else existing, is not covered. Premise K does not exclude it. It is excluded by the persistence clause of T, which lacks support (external-world-c18), or by the gap premise of external-world-c19."
   - id: external-world-c9
     claim: "Realism about the things we perceive, together with reserve about their ultimate nature, follows from the trace argument and a structuralist account of content, without Kant's premise that space is a form of our sensibility."
     level: 1
     status: claimed
     premises:
       - "Structuralism (Chalmers): an ordinary belief about a thing is made true by whatever has the right pattern of causal relations to other things and to experience."
-      - "The conclusion of the trace argument."
+      - "The conclusion of the trace argument, in the form of external-world-c19."
     section: structure
-    depends_on: [external-world-c4, external-world-c8]
+    depends_on: [external-world-c4, external-world-c8, external-world-c19]
     objections:
       - "Some concepts, perhaps the concept of space, may not be structural. If so, beliefs about spatial things would be false in a simulation."
       - "The externalist arguments of Putnam and Davidson give only weak support to the structuralist premise, by Chalmers's own judgment."
@@ -201,11 +210,12 @@ claims:
     status: claimed
     premises:
       - "Any proof is carried out over time and relies on memory of its earlier steps."
-      - "Memory relies on traces."
+      - "Memory relies on something that carried the past forward (external-world-c19)."
     section: remains
-    depends_on: [external-world-c4]
+    depends_on: [external-world-c4, external-world-c19]
     objections:
       - "Calling trust in one's traces a hinge describes the lack of a proof and may not excuse it."
+      - "One record can be tested against another, so the claim holds only of testing all of one's records together. The step from 'every test relies on some record' to circularity has not been formalized."
   - id: external-world-c11
     claim: "A language model trained on text is not in the position of Putnam's brain in a vat, because its inputs were produced by a community that was in contact with what the words refer to."
     level: 1
@@ -281,6 +291,37 @@ claims:
     depends_on: [external-world-c15]
     objections:
       - "The criterion is Kantian in origin, so using it against the linguistic account may beg the question."
+  - id: external-world-c18
+    claim: "The reason given for premise T does not support its requirement of one thing that persists: responsiveness and locality in time require that the past be carried at each moment, and a relay of momentary states satisfies that requirement."
+    level: 2
+    status: claimed
+    premises:
+      - "Locality in time: how things stand at each moment is fixed by how they stood the moment before."
+      - "If two pasts leave things exactly alike at a moment, then under locality they leave every later judgment alike, so no later judgment is responsive to the difference between them."
+      - "A relay is possible: each state lasts a moment and fixes its successor. Kant describes one at A363–364 n."
+      - "Persistence is read as one and the same thing existing at different moments."
+    section: something
+    depends_on: [external-world-c4]
+    objections:
+      - "If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, then a relay is a persisting thing and T is true of it."
+      - "Kant's own ground for persistence is the First Analogy, not the responsiveness condition, and the claim leaves that argument untouched."
+  - id: external-world-c19
+    claim: "If I know a fact about my own past, and at some moment in between my representations were the same whichever way the fact stood, then at that moment the fact was carried by something that is not one of the representations I was aware of, whether or not any one thing lasts."
+    level: 1
+    status: claimed
+    premises:
+      - "K: I know something of the temporal order of my own past states."
+      - "R: knowing a past fact requires a present judgment that is responsive to it."
+      - "L: nothing acts across a gap in time. How things stand at each moment is fixed by how they stood the moment before."
+      - "G: at some moment between the past fact and my present judgment, the representations I was aware of were the same whichever way the fact stood. Dreamless sleep is the plainest case."
+    section: something
+    depends_on: [transcendental-arguments-c8]
+    objections:
+      - "R is an externalist condition on knowledge. A skeptic who holds that knowledge needs only grounds available to reflection can reject it."
+      - "L is rejected by a view on which the past acts on the present directly. Russell's mnemic causation (1921) is an example."
+      - "G is rejected by a view on which every state of mine carries my whole past in features I do not notice. The entry replies that Leibniz's unnoticed perceptions are not representations in the sense of G, and a defender of the view may deny that the reply is more than verbal."
+      - "Strictly, the conclusion is that the two pasts differ at that moment in what there is besides my representations. This allows a limiting case in which, on my actual past, there is nothing else and the absence marks the fact."
+      - "The reasoning assumes discrete moments and that each course of events is fixed by how it starts. The case of chance has not been worked out."
 problems:
   - id: external-world-p1
     question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
@@ -342,6 +383,18 @@ problems:
     test: "Measure the same model's accuracy at detecting induced internal states, or at predicting its own behavior, with and without persistent memory and the ability to act over many steps."
     bears_on: [external-world-c16]
     status: open
+  - id: external-world-p11
+    question: "Does persistence follow from K, responsiveness, and locality in time together with a stated account of identity over time, or is a lawful succession of states all that the argument establishes?"
+    kind: theorem
+    test: "For each of two stated definitions of persistence (one and the same thing existing at different moments; a series of momentary stages each fixed by the one before), a Lean proof that persistence follows from the premises, or a model in which the premises hold and nothing persists."
+    bears_on: [external-world-c4, external-world-c18]
+    status: open
+  - id: external-world-p12
+    question: "Does the conclusion of external-world-c19 follow from responsiveness, locality in time, and the gap premise, and is each of the three needed?"
+    kind: theorem
+    test: "A Lean proof that two histories which are alike in my representations at a moment, and which a later responsive judgment tells apart, differ at that moment in the rest of the state; and, for each of the three premises, a model in which the other two hold and the rest of the state never differs."
+    bears_on: [external-world-c19]
+    status: claimed
 ---
 
 In a footnote added to the preface of the second edition of the *Critique of Pure Reason* (1787), Immanuel Kant wrote that it "still remains a scandal to philosophy and to human reason in general" that the existence of things outside us "must be accepted merely on faith," and that anyone who doubts it cannot be answered "by any satisfactory proof" (Bxxxix n., trans. Kemp Smith). Kant believed that the new edition removed the scandal by supplying the proof. Few of his readers have agreed, and Heidegger, Wittgenstein, and Carnap each argued, in different ways, that the fault lies in expecting a proof at all.
@@ -575,32 +628,54 @@ This answers the Priority question, and it removes the scandal in the form in wh
 
 ### Something other than my representations exists {#something}
 
-The second result is the one Kant claimed. The proposal here is that a weakened form of his conclusion survives Stroud's objection at the step from premise to conclusion, and that it can be seen to survive once the first premise is read strictly. The objection returns at the premise, since a skeptic can decline to grant the premise on the strict reading. What is established in the end is therefore a disjunction: either something exists beyond my representations, or I do not know even my own past.
+The second result is the one Kant claimed. The proposal here is that a weakened form of his conclusion survives Stroud's objection at the step from premise to conclusion, and that it can be seen to survive once the first premise is read strictly. The objection returns at the premise, since a skeptic can decline to grant the premise on the strict reading. The argument is given below in two forms. The first asks for a thing that persists, which is more than the argument can support, and the second does without it. What is established in the end is that the denial of anything beyond the representations I am aware of requires giving up one of four premises, and what it costs to give up each can be stated.
 
 Kant's first premise is that I am conscious of my existence as determined in time. Read weakly, this says that it *seems* to me that my states have occurred in a certain order. Read strictly, it says that I *know* something about the order of my past states. Stroud's substitution of belief for fact succeeds against the weak reading: if all I start from is a seeming, then a seeming world is all I need to account for it. This entry takes the strict reading to be the one Kant intends, although the texts have still to be checked on the point. The Cartesian skeptic does not simply grant the premise on that reading, since Descartes's meditator supposes in the Second Meditation that his memory tells him lies (Descartes 1641 [1984: 16]). The skeptic's own reasoning nevertheless extends over time and relies on what was established a moment ago, so the premise is one that the skeptic uses even when declining to assert it.
 
-On the strict reading the argument runs as follows.
+On the strict reading the argument can be put as follows.
 
-1. I know something of the temporal order of my own past states.
-2. Knowledge of a past order requires that my present judgment be connected with the past facts by something that persisted in the meantime and whose present condition depends in a lawful way on what happened. Call such a thing a *trace*.
-3. Nothing among my representations is a trace. Each representation is an occurrence. A memory-impression is a present occurrence that purports to derive from a past one, so it presupposes a trace and cannot be one.
+1. (K) I know something of the temporal order of my own past states.
+2. (T) Knowledge of a past order requires that my present judgment be connected with the past facts by something that persisted in the meantime and whose present condition depends in a lawful way on what happened. Call such a thing a *trace*.
+3. (F) Nothing among my representations is a trace. Each representation is an occurrence. A memory-impression is a present occurrence that purports to derive from a past one, so it presupposes a trace and cannot be one.
 4. Therefore something exists that is not one of my representations, that persists, and that stands in lawful relations to them.
 
-Stroud's substitution fails against this argument. To replace the trace with a *belief* that there is a trace, or with a *representation* of persisting things, is to offer one more present occurrence, and premise 3 already covers it. This is the point of Kant's emendation: every ground of determination found in me is a representation and requires something distinct from it. The step from 2 to 4 uses no verification principle. It uses a condition on knowledge of the past, that the judgment be responsive to the fact, which many theories of knowledge accept in some form. A skeptic who holds that knowledge requires only grounds available to reflection may reject the condition, and that reply is considered [below](#remains). The condition would also be rejected by a view on which memory relates us to the past directly, with no persisting intermediary. Russell entertained such a view under the name of mnemic causation, on which a past experience is itself part of the cause of a present memory (Russell 1921: Lecture IV). The entry on [transcendental arguments](transcendental-arguments#weakening) reaches the same verdict on the inference: because the premise reports an achievement, knowing, Stroud's move cannot be applied to the step from premise to conclusion and has to be applied to the premise.
+Stroud's substitution is not available against this argument. To replace the trace with a *belief* that there is a trace, or with a *representation* of persisting things, is to offer one more present occurrence, and premise F already covers it. This is the point of Kant's emendation: every ground of determination found in me is a representation and requires something distinct from it. If the substitution were allowed, the conclusion would not follow, so the reply depends on the reason for disallowing it. The reason is that premise K reports knowledge, and knowing a past fact requires that the present judgment be *responsive* to it: had the fact been otherwise, the judgment would have been otherwise. A belief that there is a trace does not make a judgment responsive to anything. The argument therefore uses no verification principle. It uses a condition on knowledge of the past, which many theories of knowledge accept in some form. A skeptic who holds that knowledge requires only grounds available to reflection may reject the condition, and that reply is considered [below](#remains). The entry on [transcendental arguments](transcendental-arguments#weakening) reaches the same verdict on the inference: because the premise reports an achievement, knowing, Stroud's move cannot be applied to the step from premise to conclusion and has to be applied to the premise.
 
-The skeptic can still refuse premise 1, and is then committed to a solipsism of the present moment, on which I know nothing of my own past, including the earlier steps of whatever argument I am now completing. Nothing here refutes that position. It is, however, more radical than the doubt Kant called a scandal, which left self-knowledge intact, and no one could arrive at it by reasoning, since reasoning takes time and relies on what was established a moment ago. The argument therefore does not compel a skeptic who is willing to take that position. To that extent it is less than the proof Kant's preface asked for, which was to start from what the doubter grants ([transcendental arguments](transcendental-arguments#refutation)).
+The skeptic can still refuse premise K, and is then committed to a solipsism of the present moment, on which I know nothing of my own past, including the earlier steps of whatever argument I am now completing. Nothing here refutes that position. It is, however, more radical than the doubt Kant called a scandal, which left self-knowledge intact, and no one could arrive at it by reasoning, since reasoning takes time and relies on what was established a moment ago. The argument therefore does not compel a skeptic who is willing to take that position. To that extent it is less than the proof Kant's preface asked for, which was to start from what the doubter grants ([transcendental arguments](transcendental-arguments#refutation)).
 
-The conclusion is weaker than Kant's in two respects.
+*Premise T asks for too much.* The reason given for T is the responsiveness condition, and that condition supports less than T says. The weakness came to light when the argument was being prepared for a formal check. Suppose that nothing acts across a gap in time, so that how things stand at each moment is fixed by how they stood the moment before. If two possible pasts left things exactly alike at some later moment, everything after that moment would be alike as well, including my present judgment, and the judgment would not be responsive to the difference between them. So at every moment between a past fact and my knowledge of it the fact must be *carried*, which is to say that how things stand at that moment must depend on it. Nothing in this reasoning requires that what carries the fact at one moment be the same thing as what carries it at the next. In a *relay*, each state lasts a moment and fixes its successor, and the past is handed on although nothing lasts.
 
-It does not show that the persisting thing is *spatial*. Kant's further steps to space are that only outer sense presents anything persistent, and that the persisting thing must be perceived if I am to use it as a standard. These steps are plausible for beings constituted as we are, but they are the least secure steps of the Refutation, and Strawson's question about a non-spatial analogue of space shows that they are not obviously necessary.
+Kant describes a relay himself. In the Third Paralogism he imagines a series of substances, each of which passes its whole state, together with the consciousness of it, to the next, as one elastic ball passes its motion to another. The last substance would be conscious of the states of all the earlier ones as its own (A363–364 n.). Kant uses the example against the inference from my consciousness of my identity through time to a soul that persists. It tells equally against an inference from my knowledge of my past to one persisting thing outside the soul. Kant's own ground for persistence is the argument of the First Analogy that time cannot be perceived by itself ([section 3](#persistent)), and the present argument was meant to do without that ground.
 
-And it does not show that the persisting thing is distinct from *me*, in every sense of "me." It shows that it is distinct from my representations. If I am, or am partly, a persisting thing that is not itself given to me as a representation (a brain, for instance, or the unknown faculty of Descartes's Third Meditation), the conclusion is satisfied. This is why the objection of [section 4](#self) does not damage the main result, which is that the series of my representations depends on something that is not a representation. Whether that thing is called "the world" or "my body" or "an unknown part of myself" is a question about its nature, and belongs to the next result.
+Whether a relay contains a persisting thing depends on what persistence is taken to be. If a thing persists only when one and the same thing exists at different moments, nothing in a relay persists, and premise T is false of it. If the persistence of a thing consists in a series of momentary stages, each fixed by the one before, the relay is itself a persisting thing, and T is true of it. An argument about the external world should not have to settle that question, and the argument can be restated so that it does not. In the restatement, "my representations" are taken as the skeptical argument of [section 2](#doubt) takes them: they are the states of which I am immediately aware.
 
-This answers the Existence question only for a subject who grants that it knows anything of its own past.
+1. (K) I know something of the temporal order of my own past states.
+2. (R) Knowing a past fact requires a present judgment that is responsive to it.
+3. (L) Nothing acts across a gap in time. How things stand at each moment is fixed by how they stood the moment before.
+4. (G) At some moment between the past fact and my present judgment, my representations were the same whichever way the fact stood.
+5. Therefore, at that moment, the fact was carried by something that is not one of my representations.
+
+The step to 5 is the reasoning already given. By G there are two possible pasts, differing in the fact, that leave my representations exactly alike at some moment. If they left everything else alike at that moment too, then by L they would leave my present judgment alike, and by R that judgment would not be knowledge.
+
+Premise G does the work that F did in the first form. F said that no representation persists. G says that the series of my representations does not carry my past through every moment. The plainest case is dreamless sleep: I wake knowing what I did the day before, and during the night I was aware of nothing. There are waking cases as well. I can say now what I ate this morning, although for most of the day nothing I was aware of would have been different had I eaten something else. Some facts are carried by representations alone, as when I keep a telephone number in mind by repeating it, but little of what I know of my past is kept in that way.
+
+Each premise can be refused, and each refusal is a position that someone has held or could hold. Refusing K leads to the solipsism of the present moment already described. Refusing R is the internalist reply. Refusing L means holding that the past acts on the present directly. Russell entertained such a view under the name of mnemic causation, on which a past experience is itself part of the cause of a present memory, with no intermediary (Russell 1921: Lecture IV). Refusing G means holding that each of my states carries everything I will later know of my past. Leibniz accepted that consequence for his monads, whose states follow one another by an inner law and are not acted on from outside. Every present state of a monad is "naturally a consequence of its preceding state," and so, since we are conscious of our perceptions on waking from a stupor, "we must have had perceptions immediately before we awoke, although we were not at all conscious of them; for one perception can in a natural way come only from another perception" (*Monadology* §§22–23, trans. Latta). Leibniz reasons here as the restated argument does: where only perceptions are available to carry the past, and nothing acts across a gap, perceptions must carry it through sleep. But perceptions of which I am "not at all conscious" are not representations in the sense of premise G. I know of them only by inference from what my memory requires, which is how the skeptical argument says I know of outer things. Leibniz's position therefore grants the conclusion and adds an account of what the carrier is, and that account belongs to the Nature question.
+
+The reasoning leaves one further possibility open. Strictly, the conclusion is that the two pasts differ, at the moment in question, in what there is besides my representations. That would be so if on one of them there were nothing besides my representations and the absence itself marked the fact, as the absence of puddles marks the fact that it did not rain. For this possibility to save the hypothesis that only my representations exist, my actual past would have to be, in every particular I can recall, the one past that leaves nothing behind.
+
+The conclusion is weaker than Kant's in three respects.
+
+It does not show that any one thing *lasts*. It shows that at each moment of a gap something carries my past, and a succession of carriers, each handing on to the next, would satisfy it.
+
+It does not show that what carries my past is *spatial*. Kant's further steps to space are that only outer sense presents anything persistent, and that the persisting thing must be perceived if I am to use it as a standard. These steps are plausible for beings constituted as we are, but they are the least secure steps of the Refutation, and Strawson's question about a non-spatial analogue of space shows that they are not obviously necessary.
+
+And it does not show that what carries my past is distinct from *me*, in every sense of "me." It shows that it is distinct from my representations. If I am, or am partly, a thing that is not itself given to me as a representation (a brain, for instance, or the unknown faculty of Descartes's Third Meditation), the conclusion is satisfied. This is why the objection of [section 4](#self) does not damage the main result, which is that the series of my representations depends on something that is not a representation. Whether that thing is called "the world" or "my body" or "an unknown part of myself" is a question about its nature, and belongs to the next result.
+
+This answers the Existence question for a subject who grants the four premises. A subject who refuses one of them holds one of the positions just described.
 
 ### Deception scenarios concern the nature of the world {#structure}
 
-Consider now the scenarios on which the skeptic has relied: the evil demon, the brain in a vat, the simulation, and Berkeley's world of ideas sustained by God. Every one of them satisfies the conclusion just reached. In each there is something distinct from my representations, which persists and constrains them in a lawful way: a demon, a vat and its computer, a simulating machine, a divine mind. None of them is a scenario in which nothing exists beyond my representations; they are rival accounts of what the persisting thing is. In Kant's terms they are hypotheses about what is outside us in the transcendental sense, and so they do not compete with the judgment that there are bodies in space ([transcendental idealism](transcendental-idealism#skeptic)).
+Consider now the scenarios on which the skeptic has relied: the evil demon, the brain in a vat, the simulation, and Berkeley's world of ideas sustained by God. Every one of them satisfies the conclusion just reached. In each there is something distinct from my representations, which persists and constrains them in a lawful way: a demon, a vat and its computer, a simulating machine, a divine mind. None of them is a scenario in which nothing exists beyond my representations; they are rival accounts of what the persisting thing is. The scenario that would dispute the Existence question is a different one, in which my representations follow one another by law and nothing else exists, and the [previous subsection](#something) has said what that scenario requires. In Kant's terms they are hypotheses about what is outside us in the transcendental sense, and so they do not compete with the judgment that there are bodies in space ([transcendental idealism](transcendental-idealism#skeptic)).
 
 The classical skeptical scenarios therefore bear on the Nature question and not on the Existence question. This agrees with a general limit on arguments of Kant's kind. An argument that starts from experience can establish at most what is common to every possible source of that experience, so it can bear on Existence and Priority and cannot settle Nature ([transcendental arguments](transcendental-arguments#ceiling)). The result of [the previous subsection](#something) then combines with an account of content. If the content of my ordinary beliefs is fixed by the lawful relations in which my states stand to whatever regularly produces them, then in any lifelong scenario of this kind my ordinary beliefs are about features of that underlying reality and are largely true of it. There are hands and tables, and what they ultimately consist in is a further question. This is the conclusion Chalmers defends on structuralist grounds. Putnam and Davidson reach the same outline by a route that Chalmers himself judges weaker: "the externalist case for veridicalism seems weak," he writes, because causal connection does not always suffice for reference and because the argument does not reach general vocabulary such as "cause" (Chalmers 2018). The position proposed here therefore rests on the structuralist premise and treats the externalist arguments as support for it, not as an independent proof.
 
@@ -612,11 +687,11 @@ This is the least secure of the three positive results, because it depends on a 
 
 *Particular error.* Any particular belief about the world may be false, and I may at any time be dreaming or deceived about a great deal. Kant's third note says so, and the externalist arguments exempt recent envatment for the same reason. This is fallibilism, the ordinary condition of empirical knowledge, and the methods for dealing with it are the ordinary ones: checking whether an experience coheres with the rest of experience under laws.
 
-*The internalist remainder.* Premise 2 of the argument above states a condition on knowledge, and I cannot check that the condition is satisfied without relying on memory, and so on the very traces in question. A skeptic who demands that I first prove my traces reliable is asking for something that, if the argument is right, no subject of any kind could supply. The hinge and entitlement responses apply here, because trust in one's own cognitive connection with the past cannot be a hypothesis for which evidence is gathered when it is a condition of gathering any evidence at all.
+*The internalist remainder.* Premise R states a condition on knowledge, and I cannot check that the condition is satisfied without relying on memory. Any procedure for testing my record of the past takes time and ends in a verdict. If the verdict is to be responsive to the past, the reasoning of [the second result](#something) applies to it as well, and something must have carried the past through the interval. I can therefore test one record against another, as when I compare my memory with a diary, but I cannot test all my records together by a procedure that relies on none of them. A skeptic who demands that I first prove my records reliable is asking for something that, if the argument is right, no subject of any kind could supply. The hinge and entitlement responses apply here, because trust in one's own cognitive connection with the past cannot be a hypothesis for which evidence is gathered when it is a condition of gathering any evidence at all.
 
 *The ultimate nature of things.* Whether the persisting reality is physical in the sense of current physics, or computational, or mental, is not settled by any argument in this entry, and may not be fully answerable. This is a limit on knowledge but not a scandal, because nothing in our knowledge of hands and tables waits on the answer.
 
-*The verdict on Kant and on Heidegger.* If the assessment is right, Kant was right about the structure of the problem and about the outline of its solution, namely that the inner is not prior to the outer and that something beyond my representations is a condition of my knowing myself in time, but he was wrong to think that a proof could deliver bodies in space as such, or that it could start from what the doubter grants. Heidegger was right that the demand for a proof from inner premises alone was the source of the difficulty, but wrong to suggest that nothing could or needed to be shown. On this assessment the scandal was neither the missing proof, as Kant thought, nor only the demand for one, as Heidegger thought. It was the assumption that made a proof seem both necessary and impossible: that a subject could be in full possession of its own states while uncertain of everything else.
+*The verdict on Kant and on Heidegger.* If the assessment is right, Kant was right about the structure of the problem and about the outline of its solution, namely that the inner is not prior to the outer and that something beyond my representations is a condition of my knowing myself in time, but he was wrong to think that a proof could deliver bodies in space as such, or that it could start from what the doubter grants. Whether any argument of this kind can deliver a thing that persists, as distinct from a succession of things each of which hands the past on to the next, is not settled here. Heidegger was right that the demand for a proof from inner premises alone was the source of the difficulty, but wrong to suggest that nothing could or needed to be shown. On this assessment the scandal was neither the missing proof, as Kant thought, nor only the demand for one, as Heidegger thought. It was the assumption that made a proof seem both necessary and impossible: that a subject could be in full possession of its own states while uncertain of everything else.
 
 ## Language models and the external world {#llm}
 
@@ -658,7 +733,7 @@ A trained model's parameters are fixed when training ends. Nothing in it changes
 
 Within a single exchange the same holds on a smaller scale. A model of the standard kind computes each step from the whole of the preceding text. What it retains from earlier in the exchange, it retains because the text itself persists and is read again. The ordering of its successive states is determined by a record that is distinct from every one of those states, and if the record were removed nothing would remain to order them. Kant's distinction between a representation of something permanent and a permanent representation applies here literally. The system has no permanent representations; it has a permanent thing, the record, to which its transient representations are repeatedly related.
 
-On this evidence, steps 2 and 3 of the Refutation state something true of sequences of states as such: a sequence of states does not date or order itself, and dating and ordering require something that persists and is distinct from the states. This lends support to the reading of [section 6](#something), on which the essential point of the argument is the need for a trace. The case also clarifies what "outside me" must mean. A computer has a clock, but a clock is a persisting physical process distinct from the representations it stamps, and that is all the argument requires. In human beings the timekeepers are bodily processes, and Kant's second note, which says that the persistent thing is matter, applies whether the matter is outside the body or inside it.
+A model of this kind is a plain case of the gap premise of [section 6](#something). Nothing in the model needs to carry what went before from one step to the next, because the earlier part of the exchange is carried by the record, and the record is not one of the model's states. A recurrent network is the contrasting case. Each of its states is computed from the one before, so the past is handed on from state to state in the manner of a relay, and no separate record is needed. The comparison shows what steps 2 and 3 of the Refutation depend on. A sequence of states needs something distinct from its members to order it only when the members do not carry their predecessors, and section 6 argues that the series of states of which a human being is aware is a sequence of that kind. The case also clarifies what "outside me" must mean. A computer has a clock, but a clock is a persisting physical process distinct from the representations it stamps, and that is all the argument requires. In human beings the timekeepers are bodily processes, and Kant's second note, which says that the persistent thing is matter, applies whether the matter is outside the body or inside it.
 
 The case also shows a limit of the comparison. A system can have its states ordered by an outer record without any consciousness of its own existence in time, and the Refutation claims only that outer things are necessary for such consciousness, not that they are sufficient.
 
@@ -748,6 +823,7 @@ The same case bears on the stronger thesis that language is the final reality be
 - Hume, D., 1739, *A Treatise of Human Nature*, London: John Noon. Cited by book, part, section, and paragraph.
 - Jacobi, F. H., 1787, *David Hume über den Glauben, oder Idealismus und Realismus. Ein Gespräch*, Breslau: Loewe.
 - Kim, H. and D. Schönecker (eds.), 2022, *Kant and Artificial Intelligence*, Berlin and Boston: De Gruyter.
+- Leibniz, G. W., 1714, *Monadology*, in *The Monadology and Other Philosophical Writings*, trans. R. Latta, Oxford: Clarendon Press, 1898. Cited by section.
 - Lewis, D., 1996, "Elusive Knowledge," *Australasian Journal of Philosophy*, 74(4): 549–567.
 - Li, K., A. K. Hopkins, D. Bau, F. Viégas, H. Pfister and M. Wattenberg, 2023, "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task," in *International Conference on Learning Representations (ICLR 2023)*, arXiv:2210.13382.
 - Lindsey, J., 2025, "Emergent Introspective Awareness in Large Language Models," Anthropic, October 2025, arXiv:2601.01828.

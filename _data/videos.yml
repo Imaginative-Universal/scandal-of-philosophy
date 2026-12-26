@@ -40,3 +40,27 @@
   section: ceiling
   title: "How much can philosophy prove?"
   caption: "Why an argument from experience proves only what every possible source of it shares."
+
+- name: agreement-and-truth
+  entry: truth
+  section: communal-peritrope
+  title: "Can agreement make it true?"
+  caption: "Why a community's acceptance cannot be all there is to a statement's being true."
+
+- name: backdated-facts
+  entry: social-construction
+  section: backdating
+  title: "Can a fact be made after the event?"
+  caption: "An Olympic title can be given to someone from an earlier date, and a bacillus cannot be put in a body that way."
+
+- name: thought-without-language
+  entry: language-and-thought
+  section: ladder
+  title: "Thinking without language"
+  caption: "What people can do when language is lost, or when it never arrives."
+
+- name: rainbow-and-rain
+  entry: transcendental-idealism
+  section: two-uses
+  title: "The rainbow and the rain"
+  caption: "Kant's two meanings of “appearance.”"

@@ -6,7 +6,7 @@ external-world:
   as_of: 2026-12-26
   quotations:
     - "Heidegger, *Being and Time*, p. 249 of the Macquarrie and Robinson translation, on the “scandal of philosophy.” Part of the sentence was found on a personal website, and the rest and the page number are open."
-  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; McDowell 1994; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
+  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Leibniz 1714 (publication details of the translation); McDowell 1994; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
@@ -29,7 +29,6 @@ language-and-truth:
     - "Gadamer, *Truth and Method*, p. 474."
     - "Wittgenstein, *Tractatus* 5.6 and 5.64, and *Philosophical Investigations* §§7 and 43."
     - "Sellars, “Empiricism and the Philosophy of Mind,” §29. The passage was found, and part of its wording was not compared."
-    - "Davidson 1974, p. 20."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
     - "Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
     - "Lévi-Strauss, p. 11. One paper cites p. 10 of the same edition for the discussion."
@@ -110,7 +109,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean, but the file is not yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The file was revised after an audit within the project, the revised version is being audited again, and it is not yet in the public repository."
 
 social-construction:
   as_of: 2026-12-26
@@ -149,7 +148,7 @@ truth:
   quotations:
     - "Wittgenstein, *Philosophical Investigations* §241, quoted in full, and *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
     - "Nietzsche, *Beyond Good and Evil* §§4 and 22; *On the Genealogy of Morals* III.24; and all but the first sentence of the “true world” passage in *Twilight of the Idols*."
-    - "Davidson 1974, p. 20, and 1986, pp. 310 and 314; Putnam 1981, p. 55; Kuhn 1962, p. 94; Ramsey 1927, p. 157."
+    - "Davidson 1986, pp. 310 and 314; Putnam 1981, p. 55; Kuhn 1962, p. 94; Ramsey 1927, p. 157."
     - "James 1907, “in the long run and on the whole of course”; Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false”; Heidegger 1927, “the most primordial phenomenon of truth.”"
     - "Derrida 1988, the end of the sentence quoted and its page; Foucault 1984a, “blackmail.”"
     - "Page and section numbers from memory: Habermas 1983 and 1985, Kripke 1982, Husserl 1900, Austin 1962, Ryle 1954, Boghossian 2006, Nagel 1997, Clark 1990 (except chapters 4 and 5), Burnyeat 1976b, Sextus, and the line numbers in Plato and Aristotle."
