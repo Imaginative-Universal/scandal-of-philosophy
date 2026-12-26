@@ -1,0 +1,1 @@
+{%- for v in site.data.videos -%}{%- if v.entry == page.slug and v.section == include.section -%}{%- include video.html name=v.name title=v.title caption=v.caption -%}{%- endif -%}{%- endfor -%}

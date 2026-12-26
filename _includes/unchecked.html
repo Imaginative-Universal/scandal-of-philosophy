@@ -1,0 +1,9 @@
+{% assign slug = include.e.slug %}{% assign u = site.data.unchecked[slug] %}
+<h2 id="{{ include.e.slug }}"><a href="{{ include.e.url | relative_url }}">{{ include.e.title | smartify }}</a></h2>
+{% if u %}
+<p>As of {{ u.as_of | date: "%B %-d, %Y" }}.</p>
+{% if u.quotations %}<h3>Quotations and page numbers still open</h3><ul>{% for q in u.quotations %}<li>{% include md.html text=q %}</li>{% endfor %}</ul>{% endif %}
+{% if u.secondhand %}<h3>Quotations matched only where another author quotes them</h3><ul>{% for q in u.secondhand %}<li>{% include md.html text=q %}</li>{% endfor %}</ul>{% endif %}
+{% if u.works %}<h3>Bibliography details</h3><p>{% include md.html text=u.works %}</p>{% endif %}
+{% if u.notes %}<h3>Descriptions and other limits</h3><ul>{% for q in u.notes %}<li>{% include md.html text=q %}</li>{% endfor %}</ul>{% endif %}
+{% else %}<p>This text's log has not been added yet, so treat all of its quotations and references as unchecked.</p>{% endif %}

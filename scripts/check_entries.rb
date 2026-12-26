@@ -1,4 +1,4 @@
-# Checks the front matter of every entry: required fields, allowed values, unique IDs.
+# Checks the front matter of every entry (required fields, allowed values, unique IDs) and the list of videos.
 # Usage: ruby scripts/check_entries.rb
 require "yaml"
 require "date"
@@ -40,6 +40,14 @@ Dir.glob("_entries/*.md").sort.each do |file|
     bad.("#{name} bears_on is not a list") unless q["bears_on"].nil? || q["bears_on"].is_a?(Array)
     ids[q["id"]] << file
   end
+end
+
+videos = YAML.safe_load(File.read("_data/videos.yml", encoding: "UTF-8")) || []
+videos.each do |v|
+  file = "_entries/#{v["entry"]}.md"
+  text = File.file?(file) ? File.read(file, encoding: "UTF-8") : ""
+  errors << "video #{v["name"]}: #{file} has no section #{v["section"]}" unless text.include?("{##{v["section"]}}")
+  %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
 end
 
 ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }

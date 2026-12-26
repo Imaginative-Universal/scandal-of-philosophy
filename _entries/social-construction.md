@@ -1,0 +1,792 @@
+---
+title: "Social Construction"
+slug: social-construction
+summary: "Some facts hold only because people treat them as holding. This entry asks which facts are of that kind, proposes four tests for telling, argues that the answer cannot be all of them, and applies the result to what language models can learn from text."
+status: draft
+first_published: 2026-12-26
+last_revised: 2026-12-26
+authors: []
+related:
+  - language-and-truth
+  - external-world
+  - semantic-externalism
+  - truth
+  - grounding-problem
+  - self-knowledge
+  - transcendental-idealism
+positions:
+  - author: Saussure
+    work: Course in General Linguistics
+    year: 1916
+    stance: "The community cannot control so much as a single word."
+    section: limits
+  - author: Merton
+    work: The Self-Fulfilling Prophecy
+    year: 1948
+    stance: "A false definition of the situation can make itself true."
+    section: performativity
+  - author: Wittgenstein
+    work: Philosophical Investigations
+    year: 1953
+    stance: "People agree in the language they use, not in opinions."
+    section: finitism
+  - author: Berger and Luckmann
+    work: The Social Construction of Reality
+    year: 1966
+    stance: "Society is a human product that confronts its makers as fact."
+    section: objects
+  - author: Anscombe
+    work: The Question of Linguistic Idealism
+    year: 1976
+    stance: "Linguistic practice creates rules, rights, and promises, but not horses."
+    section: global
+  - author: Goodman
+    work: Ways of Worldmaking
+    year: 1978
+    stance: "Worlds are made by making versions, under rigorous restraints."
+    section: worldmaking
+  - author: Latour and Woolgar
+    work: Laboratory Life
+    year: 1979
+    stance: "A fact is a statement that has shed its qualifications."
+    section: fact-status
+  - author: Barnes
+    work: Social Life as Bootstrapped Induction
+    year: 1983
+    stance: "Some kinds exist only in the practice of referring to them."
+    section: circle
+  - author: Rorty
+    work: "Contingency, Irony, and Solidarity"
+    year: 1989
+    stance: "The world is out there, but descriptions of it are not."
+    section: worldmaking
+  - author: Searle
+    work: The Construction of Social Reality
+    year: 1995
+    stance: "Institutional facts exist by agreement, on top of brute facts."
+    section: searle
+  - author: Hacking
+    work: "The Social Construction of What?"
+    year: 1999
+    stance: "Classifying people changes them; classifying quarks does not."
+    section: hacking
+  - author: Latour
+    work: On the Partial Existence of Existing and Nonexisting Objects
+    year: 2000
+    stance: "The bacillus was there all along, but only after 1976."
+    section: latour
+  - author: Thomasson
+    work: Realism and Human Kinds
+    year: 2003
+    stance: "Institutional kinds are transparent to their makers; many social kinds are not."
+    reply: Qualifies Searle
+    section: limits
+  - author: Boghossian
+    work: Fear of Knowledge
+    year: 2006
+    stance: "Not all facts can depend on our descriptions of them."
+    reply: "Rejects Goodman, Putnam, and Rorty"
+    section: boghossian
+  - author: Hacking
+    work: "Kinds of People: Moving Targets"
+    year: 2007
+    stance: "There are no interactive kinds, only people who change when classified."
+    reply: Withdraws his distinction of 1999
+    section: hacking
+  - author: Haslanger
+    work: Resisting Reality
+    year: 2012
+    stance: "Race and gender are real social positions, wrongly taken for natural."
+    section: critique
+  - author: Khalidi
+    work: Three Kinds of Social Kinds
+    year: 2015
+    stance: "Some social kinds exist though nobody has thought of them."
+    section: limits
+  - author: Guala
+    work: Understanding Institutions
+    year: 2016
+    stance: "Institutions are rules in equilibrium, whatever people call them."
+    reply: Revises Searle
+    section: limits
+claims:
+  - id: social-construction-c1
+    claim: "Disputes over whether something is socially constructed are often verbal, because 'constructed' covers four relations between discourse and a fact (representing, selecting, causing, and constituting) and only the last makes the fact hold because of what people say and do."
+    level: 5
+    status: claimed
+    premises:
+      - "A fact that discourse only represents or selects holds whatever the discourse is."
+      - "A fact that discourse causes holds, once caused, whether or not the discourse continues."
+      - "Haslanger (2003): causal construction and constitutive construction are different relations."
+    section: relations
+    objections:
+      - "Goodman's argument that selection leaves nothing unselected is answered only in section 6, and that answer can be contested."
+  - id: social-construction-c2
+    claim: "If a practice constitutes a fact, then the practice's own verdict settles the fact, the fact changes exactly as the practice does, it has effects only through people's acting on it, and nothing can be learned about it beyond the practice and what the practice implies."
+    level: 1
+    status: claimed
+    premises:
+      - "For a practice to constitute a fact is for the fact's holding to consist in the practice's treating things in a certain way."
+      - "Rawls (1971): a pure procedure has no independent criterion for the right result."
+    section: four-tests
+    objections:
+      - "The tests presuppose that a change in a practice can be told apart from a change in the thing, which a universal constructionist denies."
+      - "No search has been made for a case on which the tests disagree and which cannot be divided into parts."
+  - id: social-construction-c3
+    claim: "What constitutes an institutional fact is what people do and expect of one another, and a community can be ignorant of its own practice or mistaken about it."
+    level: 2
+    status: claimed
+    premises:
+      - "Radford (1945): cigarettes became money in prisoner-of-war camps without being declared money."
+      - "Searle (2010): language is an institution that is not created by declaration."
+      - "Saussure (1916): a community cannot control a single word of its language."
+      - "Prentice and Miller (1993): the members of a group can all be wrong about what the group accepts."
+    section: limits
+    objections:
+      - "Searle replied to Hindriks and Guala in the issue of the journal in which their paper appeared. The entry does not assess his reply."
+  - id: social-construction-c4
+    claim: "Hacking's looping effect is a causal relation between classifying people and what they become, and the only fact it leaves constituted is the status of being classified."
+    level: 2
+    status: claimed
+    premises:
+      - "Merton (1948): a self-fulfilling prophecy is false when it is made."
+      - "MacKenzie (2006): the use of a model can make the world fit the model less well."
+      - "Cooper (2004) and Khalidi (2010): feedback of the same structure occurs in kinds whose members are aware of nothing."
+      - "A constituted fact cannot outlast the practice that constitutes it, and the traits produced by classification can."
+    section: looping-assessed
+    depends_on: [social-construction-c2]
+    objections:
+      - "A person's conception of herself may be partly constituted by the classifications available to her, so that being a person of a certain kind is more than a status together with caused traits."
+  - id: social-construction-c5
+    claim: "The accounts of the 1976 examination of Ramses II that were checked for this entry report no finding of tuberculosis, and the diagnosis that was reported, ankylosing spondylitis, was overturned by CT scanning in 2014."
+    level: 0
+    status: claimed
+    premises:
+      - "The Larousse *Journal de l'année* for 1977 and Bauduer (2005) describe the examination without mentioning tuberculosis."
+      - "Latour (2000) cites no report of the diagnosis, asks that it be taken 'as a proved fact,' and concedes in a note that it was the mummy and not the king that had fallen ill."
+      - "Saleem and Hawass (2014) rule out ankylosing spondylitis in Ramses II."
+    section: mummy
+    objections:
+      - "The full report of the examination (Balout and Roubet 1985), the *Paris Match* article, and the book that Latour cites for the details of the mummy (Desroches-Noblecourt 1996) were not consulted."
+  - id: social-construction-c6
+    claim: "Latour's two-dimensional account of time, on which something has been there all along but only after a later event, is true of statuses conferred with retroactive effect and false of the presence of a bacillus in a body."
+    level: 2
+    status: claimed
+    premises:
+      - "A status can be assigned to a date earlier than the act that confers it, as with the Olympic 100 meters of 1988."
+      - "A backdated status leaves no trace and has no effect before it is conferred."
+      - "Zink et al. (2003) and Bos et al. (2014): tuberculosis left dated traces that are older than every practice of diagnosing it."
+    section: backdating
+    depends_on: [social-construction-c2]
+    objections:
+      - "Latour can reply that the dating of the traces belongs to the past 'of 2003.' The entry answers that this reply is available for every case and so distinguishes nothing, and a defender may not accept that answer."
+  - id: social-construction-c7
+    claim: "Being an established result is a status that scientific practice gives to a statement, and it does not follow that the practice constitutes what the statement says."
+    level: 2
+    status: claimed
+    premises:
+      - "Latour and Woolgar (1979): a fact, in the sense the laboratory uses, is a statement that has lost its qualifications and its author."
+      - "The diagnosis of ankylosing spondylitis in Ramses II was an established result from 1976 and ceased to be one after 2014, and the spine of the mummy did not change."
+    section: fact-status
+    depends_on: [social-construction-c2, social-construction-c5]
+  - id: social-construction-c8
+    claim: "Boghossian's objection that constructed facts would have to exist before they were constructed does not refute fact-constructivism, because statuses are constituted retroactively without contradiction."
+    level: 2
+    status: claimed
+    premises:
+      - "The retroactive conferral of a status is coherent."
+      - "Goodman and Rorty hold that the past has its character relative to a present version or vocabulary."
+    section: boghossian
+    depends_on: [social-construction-c6]
+  - id: social-construction-c9
+    claim: "Not every fact can be constituted, because the fact that a constituting practice is going on would have to be constituted by that practice itself, by an endless series of practices, or by a circle of practices, and none of these distinguishes a practice that is going on from one that merely could be."
+    level: 4
+    status: claimed
+    premises:
+      - "A practice that constitutes a fact needs a bearer for the status, the fact that the practice is going on, and determinate consequences of its rules."
+      - "A community has finitely many practices."
+      - "A practice that a population is engaged in differs from one that it merely could be engaged in."
+      - "Wittgenstein (1953, §258): where whatever seems right is right, there is no such thing as right."
+    section: base
+    objections:
+      - "The argument has not been formalized, and the step that rules out a circle of practices is the least secure."
+      - "A coherentist can deny that there is a further fact about which consistent system of practices is the actual one."
+  - id: social-construction-c10
+    claim: "A communal language cannot be the ultimate being behind external reality, because for each speaker the other speakers and the perceivable medium of their signs are external and are presupposed by the language."
+    level: 3
+    status: claimed
+    premises:
+      - "The thesis itself holds that language is communal."
+      - "A language is communal only if several speakers can perceive one another's signs."
+      - "What a language presupposes in order to exist, it does not constitute."
+    section: medium
+    depends_on: [social-construction-c9]
+    objections:
+      - "On the transcendental reading, speakers and sounds are items within the world that language opens up. The entry answers with the doublet objection of the entry on language and truth and does not develop the answer."
+  - id: social-construction-c11
+    claim: "Meaning finitism, if true, leaves a difference between concepts applied according to features of the object and concepts applied according to what else the practice has done, and it treats the community's agreement in responses as an unconstituted fact."
+    level: 1
+    status: claimed
+    premises:
+      - "Wittgenstein (1953, §241): agreement in language is not agreement in opinions."
+      - "Kripke (1982): the community's agreement in its responses is not explained by anything further."
+    section: finitism
+    objections:
+      - "The reading of Kripke is given from memory and has not been checked against the text."
+  - id: social-construction-c12
+    claim: "Social construction used as critique requires that a whole community can be mistaken about whether a fact is constituted by its practice, so it cannot be combined with the thesis that all facts are constituted or with the thesis that truth is an illusion."
+    level: 3
+    status: claimed
+    premises:
+      - "Hacking (1999): constructionist claims presuppose that X is taken for granted and appears inevitable."
+      - "Berger and Luckmann (1966): reification is the apprehension of human products as if they were things."
+      - "Haslanger (2003, 2012): the debunking project shows that categories taken to be natural are social."
+    section: critique
+    objections:
+      - "Rorty's reply, that the critic recommends a vocabulary and reports no discovery, is consistent. The entry says what the reply gives up and does not refute it."
+  - id: social-construction-c13
+    claim: "A training corpus stands in three relations to fact: it is a sample of the constituting practice for facts constituted by general usage, and it is testimony both for unconstituted facts and for particular institutional facts."
+    level: 5
+    status: claimed
+    premises:
+      - "The meanings of words, the grammar of a language, and the norms of genres are constituted by general usage."
+      - "A particular institutional fact is constituted by particular acts and not by general usage."
+    section: corpus
+    depends_on: [social-construction-c2, social-construction-c3]
+  - id: social-construction-c14
+    claim: "The reliability of language models follows that division: it is highest for facts constituted by general usage, lower for unconstituted facts, and most misleading for particular institutional facts."
+    level: 6
+    status: claimed
+    premises:
+      - "The three relations of a corpus to fact."
+      - "Mahowald et al. (2024): models are stronger in formal than in functional linguistic competence."
+    section: corpus
+    depends_on: [social-construction-c13]
+    objections:
+      - "No experiment has been run. The amount of training text differs greatly across the three classes and would have to be controlled."
+  - id: social-construction-c15
+    claim: "The board state that the Othello model of Li et al. (2023) represents is a fact that follows from a practice, so the experiment shows that the consequences of rules can be recovered from a record of play and does not show that unconstituted facts can be recovered from testimony."
+    level: 2
+    status: claimed
+    premises:
+      - "In the experiment no physical board existed, and the state of the board is fixed by the rules and the moves."
+      - "What a set of rules implies is not constituted by the practice of following them."
+    section: corpus
+    depends_on: [social-construction-c9]
+  - id: social-construction-c16
+    claim: "Text with the form of a constituting act constitutes nothing unless its producer has standing in the practice, and standing is a status that the practice confers and the text cannot."
+    level: 1
+    status: claimed
+    premises:
+      - "Austin (1962): a performative succeeds only if the persons and circumstances are appropriate for the procedure."
+      - "*Mata v. Avianca* (2023): citations of the correct form referred to decisions that no court had made."
+    section: standing
+  - id: social-construction-c17
+    claim: "Language models affect facts constituted by general usage at least as a cause, through what human writers take up from them, and they are participants in the constituting practice only if their output has the status of use."
+    level: 1
+    status: claimed
+    premises:
+      - "Kobak et al. (2025): at least 13.5 percent of the biomedical abstracts of 2024 show vocabulary characteristic of language models."
+      - "Causing a fact and constituting it are different relations."
+    section: machine-looping
+    depends_on: [social-construction-c4]
+    objections:
+      - "The study cited measures text that models processed. It does not measure a change in what human writers do unaided."
+problems:
+  - id: social-construction-p1
+    question: "Did any published report of the examination of the mummy of Ramses II in 1976 and 1977 diagnose tuberculosis?"
+    kind: textual
+    test: "The scientific report (Balout and Roubet 1985), Desroches-Noblecourt (1996), and the *Paris Match* article of September 1976, read for any diagnosis of tuberculosis in Ramses II."
+    bears_on: [social-construction-c5, social-construction-c7]
+    status: open
+  - id: social-construction-p2
+    question: "With the amount of relevant training text held equal, are language models more accurate on facts constituted by general usage than on unconstituted facts, and least accurate on particular institutional facts?"
+    kind: experiment
+    test: "A set of questions in the three classes, matched for how often the relevant material occurs in training text, answered by several models and scored against sources."
+    bears_on: [social-construction-c14]
+    status: open
+  - id: social-construction-p3
+    question: "Can the argument that not every fact is constituted be stated formally, so that it is clear which premise a defender of a circle of mutually constituting practices must deny?"
+    kind: theorem
+    test: "A formal statement in which constitution is a relation between practices and facts over a finite set of practices, with either a proof that some fact about which practices are going on is unconstituted or a model in which every such fact is constituted."
+    bears_on: [social-construction-c9]
+    status: open
+  - id: social-construction-p4
+    question: "Do Goodman, Rorty, Latour, or Barnes and Bloor allow that a whole community can be mistaken about its own practice?"
+    kind: textual
+    test: "For each author, a quotation that accepts the possibility or one that rejects it."
+    bears_on: [social-construction-c9, social-construction-c12]
+    status: open
+  - id: social-construction-p5
+    question: "Is there a fact on which the four tests disagree and which cannot be divided into a constituted part and another part?"
+    kind: theorem
+    test: "Such a case, with an argument that no division is available, or a derivation of all four tests from one stated definition of constitution."
+    bears_on: [social-construction-c2]
+    status: open
+  - id: social-construction-p6
+    question: "Does the unaided usage of human writers and speakers shift toward the usage of language models once the models are widely deployed?"
+    kind: experiment
+    test: "A comparison, before and after deployment, of text or transcribed speech known to have been produced without a model, for the words that Kobak et al. (2025) identify as excess vocabulary."
+    bears_on: [social-construction-c17]
+    status: open
+---
+
+Some facts hold only because people treat them as holding. A piece of paper is a twenty-dollar bill, a woman is a senator, and a position on a board is checkmate because of what people do and accept, and if the practice stopped, the fact would stop with it. That there is snow on the summit of Everest does not seem to be a fact of that sort. *Social construction* is the usual name for the first kind of dependence. The dispute about it is over how far it extends: it has been claimed for gender, race, mental illness, the results of the sciences, and, in the boldest versions, for every fact there is.
+
+This entry asks where the line falls between the two sorts of fact and how one can tell on which side of it a given fact lies. It supports the entry on [language and truth](language-and-truth), which examines the thesis that language, a communal and cultural formation, is the ultimate being behind reality and that truth is an illusion. That entry [holds](language-and-truth#social-reality) that the thesis is true of a limited domain, the statuses that a practice confers, and false of everything else, and it relies on the present entry for the argument. The task here is to say what makes a fact one that a practice constitutes, to try the answer on the hardest cases, and to ask whether the claim that all facts are of this kind can be made out.
+
+The entry takes a side, and the claims that are its own are marked as such where they are made. Its starting point is that talk of construction runs together four relations in which discourse can stand to a fact (representing it, selecting it, causing it, and constituting it), of which only the last makes a fact hold because of what people say and do. Four tests are proposed for telling constitution from the other three. Two corrections to common views follow. What constitutes a fact is a practice, meaning what people do and expect of one another, and a community's own account of its practice carries no special authority. And the effect of classifications on the people classified, which Hacking called looping, is causal and constitutes nothing beyond the status of being so classified. The entry then answers Latour's question about Ramses II and the tubercle bacillus, and reports that the record of that case differs from the version philosophers have repeated. It argues, finally, that the thesis that every fact is constituted cannot be true, because a practice needs several things that it cannot constitute for itself, and that the critical use of social construction depends on the thesis being false. The last section applies these results to language models.
+
+## What is said to be constructed {#what}
+
+### Objects, ideas, and unmasking {#objects}
+
+The phrase came into general use with Berger and Luckmann's *The Social Construction of Reality* (1966). Their subject was the social world, and their thesis was that institutions are made by people and are then met by those same people, and by their children, as something given: "Society is a human product. Society is an objective reality. Man is a social product" (1966: 61). They called the forgetting of the first of these *reification*, "the apprehension of human phenomena as if they were things" (1966: 89). Their concern was with what passes for reality in a society, and they set aside, as a matter for philosophers, the question of what is ultimately real.
+
+Over the next thirty years the phrase was applied far more widely. Hacking begins *The Social Construction of What?* (1999) with an alphabetical list of things that books and articles had declared to be socially constructed, which runs from authorship to Zulu nationalism and takes in facts, gender, illness, nature, quarks, and reality on the way. His first question is what such declarations are for, and his answer is that they are usually meant to unmask something. A claim that X is socially constructed has a point only against a background assumption:
+
+> (0) In the present state of affairs, X is taken for granted; X appears to be inevitable. (1999: 12)
+
+The constructionist then asserts some or all of the following:
+
+> (1) X need not have existed, or need not be at all as it is. X, or X as it is at present, is not determined by the nature of things; it is not inevitable.
+>
+> (2) X is quite bad as it is.
+>
+> (3) We would be much better off if X were done away with, or at least radically transformed. (1999: 6)
+
+Hacking's second question gives the book its title. A claim of this kind may be about an *object*, something in the world such as a person, a practice, or an institution. It may be about an *idea*, by which he means "ideas, conceptions, concepts, beliefs, attitudes to, theories" (1999: 21). Or it may be about what he calls elevator words, "facts, truth, reality, and knowledge" (1999: 22), which are used to say something about the world or about what we say of it. That the idea of the child viewer of television has a history and serves interests is seldom controversial. The controversial claims concern objects and the elevator words, and many disputes arise because a title announces the construction of an object and the text then describes the history of an idea.
+
+### Four relations {#relations}
+
+Hacking's sorting concerns what is said to be constructed. A second sorting concerns the relation that "constructed" names. Haslanger (2003: 317–318) separates two:
+
+> X is socially constructed causally as an F iff social factors (i.e. X's participation in a social matrix) play a significant role in X having those features by virtue of which it counts as an F.
+>
+> X is socially constructed constitutively as an F iff X is of a kind or sort F such that in defining what it is to be F we must make reference to social factors (or: such that in order for X to be F, X must exist within a social matrix that constitutes F's).
+
+A scholarship student may be a hard worker in part because of how she was raised, which is causal construction. She is a scholarship student because a committee awarded her the scholarship, and having been awarded it is what being a scholarship student is, which is constitutive construction. Mallon (2024) organizes his survey of the field around the same pair.
+
+This entry's first claim is that two further relations have to be separated from these, because much of the evidence offered for constructionist conclusions establishes only one of the further two. Discourse, meaning what people say and write together with the practices in which they do so, can stand to a fact in four relations.
+
+It can *represent* the fact. The sentence "The earth is about four and a half billion years old" was first written in the twentieth century, in a vocabulary that has a history, by people who had interests and funding. Everything about the sentence is a human product, and nothing follows about the age of the earth. Searle put the point as a diagnosis: constructionists pass from "the social relativity of the vocabulary" to the social relativity of the facts that the vocabulary is used to describe (2009). Boghossian grants the first under the name of the "Social Relativity of Descriptions" (2006: 29), by which he means that the descriptions we find worth making depend on our needs and interests, and he denies that the second follows from it.
+
+It can *select* the fact. Indefinitely many things are true, and indefinitely many groupings of things could be given names. Which truths get stated and which groupings get named depends on the people doing the stating. The night sky can be divided into the eighty-eight constellations that the International Astronomical Union recognizes or into quite different figures, as other cultures have divided it. The grouping is ours. Once the region called Orion is fixed, whether Betelgeuse lies within it is not up to us, and neither is how large Betelgeuse is.
+
+It can *cause* the fact. A rumor that a bank is failing leads depositors to withdraw their money, and the bank fails. A child who is told for years that she is clumsy becomes clumsy. In such cases discourse brings a fact about through a process that takes time, has intermediate steps, and could have gone otherwise, and once the fact has been brought about it no longer needs the discourse.
+
+It can *constitute* the fact. The scholarship student, the twenty-dollar bill, and the senator are cases. The fact consists in people's treating things in a certain way, so that there is no process leading from the treatment to the fact, and the fact lasts only as long as the treatment does.
+
+Only constitution gives the strong constructionist theses what they need. If discourse represents or selects a fact, the fact is as independent of discourse as any realist supposes. If discourse causes a fact, the fact depends on discourse as a bridge depends on its builders, and nobody takes that kind of dependence to make bridges less than real. Much of the argument below therefore consists in asking, of a case offered as a construction, which of the four relations the evidence supports.
+
+### The universal claim {#global}
+
+The strongest constructionist thesis is that all facts are constituted. Hacking calls it universal constructionism, the doctrine that "every object whatsoever—the earth, your feet, quarks, the aroma of coffee… is in some nontrivial sense socially constructed," and he traces it to *linguistic idealism*, "the doctrine that only what is talked about exists; nothing has reality until it is spoken of, or written about" (1999: 24).
+
+Anscombe had already given the question its most useful form: "Does this existence, or this truth, depend upon human linguistic practice?" (1981 [1976]: 116). Her answer, reached through a reading of Wittgenstein, was divided. For rules, rights, and promises the answer is yes, and she called her position about them a "partial idealism" (1981: 118). For horses, giraffes, colors, and shapes it is no (1981: 122).
+
+Boghossian (2006) names the universal thesis *fact-constructivism* and states it as the view that "all facts are socially constructed in a way that reflects our contingent needs and interests" (2006: 22), or, in the form he takes from Goodman, Putnam, and Rorty, as the view that "Necessarily, all facts are description-dependent" (2006: 28). The entry on [language and truth](language-and-truth#the-claims) lists it as thesis 6, linguistic idealism, and distinguishes a constitutive reading of it from a transcendental one. The arguments below concern the constitutive reading.
+
+Two features of the thesis matter for those arguments. It says that language is *communal*, so that the facts are fixed by what a community does and not by what any one speaker thinks. And it is usually presented as the end of a series, as though one arrived at it by finding more and more particular facts to be constructed. [Section 6](#global-thesis) argues that the first feature is what defeats the thesis, and that the second is a mistake, because the universal thesis conflicts with the particular findings it is supposed to generalize.
+
+## Facts that practice constitutes {#constituted}
+
+### Searle: status functions {#searle}
+
+The fullest account of constituted facts is Searle's. He begins from a distinction that Anscombe (1958) introduced, between *brute* facts and facts that hold only within institutions, and he states the puzzle on his first page: "there are portions of the real world, objective facts in the world, that are only facts by human agreement" (1995: 1). That someone owns a house or is a citizen is not a matter of opinion. An individual can be wrong about it, and it can be established in court. Yet no fact of this kind would exist if nobody believed in facts of this kind.
+
+Searle's explanation begins from the fact that people impose functions on objects. Some functions are imposed collectively, through what he calls collective intentionality, "the central span on the bridge from physics to society" (1995: 41). And some collectively imposed functions cannot be performed by the physical properties of the object: a line of stones can serve as a boundary only because people recognize it as one. These are *status functions*, and each is imposed by a constitutive rule of the form "X counts as Y in context C" (1995: 28). Paper issued by the Bureau of Engraving and Printing counts as money in the United States. Institutional facts are facts about what has which status.
+
+Three of Searle's commitments bear on where the line falls. The first is that institutional reality rests on something that is not institutional. "Institutional facts exist, so to speak, on top of brute physical facts" (1995: 35), and the layers have a bottom: "all sorts of things can be money, but there has to be some physical realization, some brute fact … Thus there are no institutional facts without brute facts" (1995: 56). The second is that constituted facts, although they exist only through people's attitudes, are fully objective as things to be known. In Searle's terms they are ontologically subjective and epistemically objective. The third is that Searle is a realist about everything else. His book ends with a defense of the view that "there is a way that things are that is logically independent of all human representations" (1995: 155). Hacking drew the consequence for how the book should be classified: "that is not a social construction book at all" (1999: 12).
+
+In later work Searle made language the source of the whole structure. "All institutional facts, and therefore all status functions, are created by speech acts of a type" that he calls Declarations (2010: 11), which make something the case by representing it as being the case. He adds an exception that matters below. The rule holds "with the important exception of language itself" (2010: 12), because language "is not created by declaration" (2010: 110) and is "the fundamental social institution" (2010: 113).
+
+### The circle in social kinds {#circle}
+
+Constituted facts have a peculiarity that Searle noticed and that Barnes had earlier made the center of a theory. "Part of being a cocktail party is being thought to be a cocktail party" (Searle 1995: 33–34), and the same goes for money and for war: the attitude that helps to make the thing what it is has that very thing as its content.
+
+Barnes (1983) distinguished two ways in which a term can be correctly applied. With what he called an N-kind term, of which "tree" can serve as an example, a speaker applies the term by comparing the thing with a pattern, and the thing either matches or does not, whatever has been said of it before. With an S-kind term, of which "married" can serve as an example, there is nothing in the thing itself to compare. In Schyfter's account of Barnes, an S-kind term is properly applied to a thing "simply because it has previously been properly applied," and the kind "has no existence outside the referring practice" (Schyfter 2009). Bloor, who built on Barnes, used the example of a coin: "a disc becomes a coin by virtue of being regarded as a coin." Of social institutions he says, "They furnish their own object through self-reference," and, in the same essay, "There is nothing to grasp but the grasping" (Bloor 2016).
+
+The circle looks vicious and is not. If "money" were defined as "what people believe to be money," the definition would never get started. But the belief that matters need not use the word. What people must do is accept the stuff in payment, expect others to accept it, and reckon prices and debts in it, and the word "money" is then a label for a place in that network of practices. Searle (1995: 52–53) gives this reply.
+
+The circle does show up, harmlessly, in how questions about such kinds are answered. A speaker who is unsure whether a tree is an elm asks someone who knows trees, and that person looks at the tree. The entry on [semantic externalism](semantic-externalism#deference) argues that deference of this kind ends in the thing. A speaker who is unsure whether a banknote is still valid asks a bank, the bank consults the notices of the central bank, and the notices record what officials have decided and what courts and traders will honor. At no stage does anyone examine the paper for a property that makes it money apart from what people do with it. (Someone may examine it for marks that show where it was printed, but its origin matters only because the practice makes it matter.) Each party's judgment answers to the conduct of others, and their conduct answers in turn to the conduct of still others, the first party among them.
+
+### Practice, and what people say about it {#limits}
+
+Searle's theory, above all in its later form, suggests that institutional facts exist because people agree that they do and say so. This entry's claim is that the suggestion is wrong in a way that affects everything that follows. What constitutes an institutional fact is what people do and expect of one another, and what they believe or declare about their own practice can be missing or mistaken.
+
+Thomasson (2003) drew out what the agreement theory implies. If a kind exists because people accept that things meeting certain conditions belong to it, then the kind does not exist independently of what people believe about it ("the Independence Principle clearly fails for institutional entities," 2003: 584), and people cannot be ignorant of all those conditions: "there can be no universal ignorance of all conditions relevant to the nature of Ks" (2003: 587). A society could be wrong about whales in every particular, but it could not be wrong in that way about its own money. Thomasson noted at once that the result has a limit, since many social kinds are not like money. Racism and superstition, for example, "may exist without the existence of any beliefs that are themselves about racism, superstition," or the other kinds on her list, and the facts about them "may remain unknown even to those within the relevant society" (2003: 605).
+
+Khalidi (2015: 98–103) made the classification systematic. For some social kinds, such as recession and racism, neither the kind nor its instances need be thought of as such by anyone. For others, such as money and war, the kind exists only if people have attitudes toward it, but a particular instance can go unrecognized, as when a war is under way and the parties deny that it is one. Only for a third sort, such as permanent resident and prime minister, must each instance be regarded as an instance. Searle's formula fits the third sort and has been stretched to cover the other two.
+
+Economists and game theorists reached the same conclusion by another route. In the prisoner-of-war camps of the Second World War cigarettes came to serve as currency. Prices were quoted in them, non-smokers held them as a store of value, and they were subject to the familiar monetary disturbances (Radford 1945). No authority declared them to be money, and nothing required the prisoners to have a word for what the cigarettes had become. Guala (2016) and Hindriks and Guala (2015) give the general account that such cases call for. On their account an institution is a set of rules that people in fact follow because each expects the others to follow them, and the terms in which Searle states his constitutive rules "are also eliminable" in favor of descriptions of what people are to do (Hindriks and Guala 2015). To say that cigarettes are money in the camp is to say that they are accepted in exchange there and are expected to be. Smith pressed a related difficulty from the other side. Most money today has no physical X term at all, and Searle replied that the entries in a bank's computers are not themselves money and belong among the "different representations of money" (Smith and Searle 2003: 307). The reply concedes that the status is carried by the practice of keeping and honoring accounts.
+
+Searle himself supplies the plainest case. Language is an institution, the "fundamental" one, and it "is not created by declaration." It could not be, since a declaration needs a language to be made in. What the words of English mean is a constituted fact if anything is, and nobody constituted it by saying so. Saussure had drawn the moral long before:
+
+> No individual, even if he willed it, could modify in any way at all the choice that has been made; and what is more, the community itself cannot control so much as a single word; it is bound to the existing language. (1959 [1916]: 71)
+
+The facts of a language are made by its speakers' practice, are at the disposal of none of them, and are often unknown to all of them. Speakers follow rules of grammar that no speaker can state and that linguists have had to discover by the ordinary methods of an empirical science, and the generalizations that speakers do offer about their own usage are frequently false.
+
+A community can also be wrong about what it accepts. Prentice and Miller (1993) found that students at a university believed themselves, on average, to be less comfortable with the drinking habits of the campus than the average student was, which cannot be true of the students as a group. Social psychologists call this pluralistic ignorance, and it means that a norm can persist because nearly everyone falsely believes that nearly everyone else endorses it. "What the community accepts" is thus itself a fact about which the members of the community can be mistaken, one at a time and all together.
+
+Two results are carried forward from this section. The first is that the word "discourse," wherever it is true that discourse constitutes something, has to be taken in the broad sense it has in Foucault, for whom discourses are practices (see [language and truth](language-and-truth#foucault)). It cannot mean what a community says about itself. Foucault's archaeology depends on that difference, since it claims to describe rules of which the speakers who followed them were unaware. The second result is that every constituted fact has a *base*, namely the fact that the relevant practice is going on, in such and such a form, among such and such people. The base is something that people can investigate, get wrong, and be surprised by. [Section 6](#base) asks what standing the base itself has.
+
+## Facts that discourse causes {#caused}
+
+### Making up people {#hacking}
+
+Hacking's work on the classification of people is the most influential account of how discourse changes what it describes. His thesis is that "Sometimes our sciences create kinds of people that in a certain sense did not exist before. That is making up people" (2007).[^hacking]
+
+His chief example is multiple personality. "There were no multiple personalities in 1955; there were many in 1985" (2007). In those thirty years a diagnosis was defined, clinicians learned to look for it, patients learned what was expected of someone who had it, the patients' behavior changed, and the diagnosis was revised to fit the new behavior. Hacking called the cycle the *looping effect*. People who are classified in a certain way change because of the classification, so that the classification no longer fits them and has to be changed in its turn: "The target has moved. That is the looping effect" (2007).
+
+In 1999 Hacking used the effect to distinguish two sorts of kind. Kinds of people are *interactive*, because the people classified can come to know how they are classified and can respond. Kinds of things are *indifferent*. "Quarks do not learn that they are a certain kind of entity and act accordingly" (1999: 32), and so "The targets of the natural sciences are stationary. Because of looping effects, the targets of the social sciences are on the move" (1999: 108).
+
+Three features of Hacking's own account tend to be dropped when it is cited. He insisted that a condition shaped by looping is no less real for having been so shaped: "That does not make the malady any less real" (1995: 358). He described the mechanism as running through a classification, the people classified, institutions, knowledge, and experts, driven by what he called engines of discovery, among them counting, quantifying, creating norms, correlating, medicalizing, and bureaucratizing (2007). And he later gave up the distinction of 1999. In the lecture of 2006 he wrote: "I utterly reject [the] idea that there is a distinct notion of human kinds, or 'interactive kinds'" (2007). What he kept was the phenomenon, the interaction between classifications and people, without a special category of kind to go with it.
+
+### Prophecies and models {#performativity}
+
+Sociology had an older name for part of this. Thomas and Thomas wrote that "If men define situations as real, they are real in their consequences" (1928: 572), and Merton built on that sentence his account of the self-fulfilling prophecy:
+
+> The self-fulfilling prophecy is, in the beginning, a false definition of the situation evoking a new behavior which makes the originally false conception come true. (1948: 195)
+
+His example was a solvent bank that is ruined by a rumor of insolvency.
+
+MacKenzie's study of financial models (2006) is the most carefully documented modern case. When the Black–Scholes–Merton formula for pricing options was first formulated, it was "only an approximate fit" to the prices at which options actually traded. Over the 1970s the fit became much closer, in part because traders used the formula to find options that it showed to be mispriced and traded on the difference (2006: 32). MacKenzie calls this *Barnesian performativity*, after Barnes: the use of a model alters economic processes "so that they better correspond to the model" (2006: 18). After the crash of October 1987 the fit "deteriorated markedly," and option prices have since shown a pattern, the volatility skew, that the model does not predict (2006: 33). MacKenzie has a name for the reverse effect as well. In *counterperformativity* the use of a model makes the world less like the model (2006: 19).
+
+### Why looping is causal {#looping-assessed}
+
+Looping kinds are often placed together with institutional facts, as a domain in which language literally constitutes what it describes. The claim of this entry is that the looping effect is a case of causation, and that the only thing it leaves constituted is the status of being classified.
+
+The first reason is the mechanism. In every case that Hacking describes, the classification changes people by way of what they learn, how they are treated, and what institutions do with them. These are processes with intermediate steps, which take years and can fail to occur. Critics of the distinction between interactive and indifferent kinds made the point by showing that feedback with the same structure occurs where nobody is aware of anything. A bacterium that is classified as a pathogen is treated with antibiotics and evolves resistance; a breed of dog is altered by the way dogs classified under it are bred and handled; some chemical elements exist only because a theory said that they could be made (Cooper 2004; Khalidi 2010). Hacking's own remark that "microbes do not do all these things because, either individually or collectively, they are aware" (1999: 106) grants that the microbes do them. What is special to people is one of the routes by which the feedback travels, through their understanding of how they are classified, and that route is as causal as the others (Tsou 2007).
+
+The second reason is in Merton's wording. The prophecy is "in the beginning, a false definition of the situation," and it later comes true. It could not be false at one time and true at another unless what it says had conditions of truth that the saying did not supply. The bank's solvency is a matter of its assets and its liabilities. The rumor did not make the bank insolvent by being believed. It led depositors to withdraw their money, and the withdrawals removed the assets. If the belief constituted the insolvency, the rumor would have been true from the moment it was believed, and Merton would have had nothing to explain.
+
+The third reason is that the effect can run the other way. MacKenzie's counterperformativity is a case in which the use of a description made the world fit the description worse. Nothing like that can happen to a constituted fact, since a piece of paper cannot become less of a banknote the more consistently it is treated as one.
+
+The fourth reason is that the effects persist. A person who has become anxious, or bilingual, or a practiced liar through years of being treated in a certain way remains so if the classification is abandoned and forgotten. A constituted fact has no such independence, since an office that everyone has ceased to recognize is no longer an office.
+
+What looping does establish is a point about knowledge in the human sciences, which is the point Hacking drew from it. Their generalizations are unstable, because publishing them changes the people they are about. It also establishes that a good deal of what is true of people at a given time is the product of how people were classified at earlier times. Neither result touches the truth of any statement about how those people are. That there were many people with the symptoms of multiple personality in 1985 was true, could be found out by the usual methods, and would have remained true if every clinician had denied it.
+
+One element of constitution is present in these cases, and it explains why they have seemed to be constitutive throughout. To be *diagnosed* is to have a status. The status is conferred by someone who is authorized to confer it, it takes effect when it is conferred, and its consequences, such as eligibility for treatment or exemption from blame, come about entirely through other people's recognition of it. Having the condition is a different matter. The same distinction holds between being registered as a refugee and having fled, and between being convicted and having done the thing. Kinds of people typically combine a status that a practice constitutes with traits that the practice, among other causes, has produced. The looping effect is the process by which conferring the status changes the traits, and the changed traits lead in turn to a revision of the conditions for the status.
+
+## Telling the difference {#tests}
+
+### Four tests {#four-tests}
+
+If a fact is constituted by a practice, then its holding consists in the practice's treating things in a certain way. Four consequences follow from that, and each can be used as a test. The tests are this entry's proposal, assembled from materials in Rawls, Geach, Searle, and Putnam.
+
+**The procedure test.** Rawls distinguished procedures according to whether there is a standard for their results apart from the procedure. In *pure* procedural justice there is "no independent criterion for the right result"; instead "there is a correct or fair procedure such that the outcome is likewise correct or fair," whatever the outcome is, so long as the procedure was properly followed. In *imperfect* procedural justice there is an independent criterion, and "there is no feasible procedure which is sure to lead to it" (1971: 85–86). His example of the second is a criminal trial, where the right outcome is that the defendant is found guilty if and only if the defendant committed the offense.
+
+The distinction carries over from justice to fact. A fact is constituted by a practice when the practice's own verdict cannot get the fact wrong, because there is nothing else for the verdict to be right about. Whether a defendant stands convicted is settled by the verdict of the court. Whether the defendant did what was charged is not settled by it, and a properly conducted trial can get that wrong. "Verdict" here covers more than formal procedures. Where a status is customary, as with cigarettes in the camp, the verdict is the way people in fact treat the thing, and by the argument of [section 2](#limits) it is not what they say about how they treat it. The test needs one qualification: whether a procedure was properly carried out can depend on facts that the practice does not constitute, such as whether a juror was bribed, so that people can be in error about a constituted fact by being in error about those.
+
+**The change test.** A constituted fact changes exactly when the practice changes, with no interval and no process in between, and it can change when nothing else does. On November 8, 2016, the government of India announced that the 500-rupee and 1,000-rupee notes then in circulation would cease to be legal tender at midnight. In the words of the Reserve Bank's notice, the government had "withdrawn the Legal Tender status" of the notes (Reserve Bank of India 2016). Nothing happened to the paper. On August 24, 2006, a vote in Prague removed Pluto from the list of planets, and the change took effect more than four billion kilometers away without any signal having been sent there. Geach (1969: 71–72) called an alteration of this sort a mere "Cambridge change": something becomes true of a thing because of a change somewhere else, as when Socrates becomes shorter than Theaetetus because Theaetetus has grown. The constituted properties of things come and go by Cambridge change. When discourse causes a fact, by contrast, a process lies between the discourse and the fact, and the process takes time, can be interrupted, and can be studied in its own right.
+
+**The mediation test.** A constituted fact has effects only by way of someone's taking the relevant statuses to hold and acting accordingly. A banknote buys nothing from a seller who does not recognize it, and a forged note that is accepted buys everything a real one would. A law that no official, court, or citizen knows of changes nobody's conduct. A fact that is not constituted has effects along routes that pass through nobody's recognition: the tubercle bacillus kills people who have never heard of it, and it killed them before anyone had. (The paper of a banknote has effects of that sort too, since it burns, but those are effects of the thing that bears the status and not of the status.)
+
+**The depth test.** About a constituted fact there is nothing to find out beyond the practice and what the practice implies. Nobody expects chemistry to reveal what a dollar really is. Everything there is to learn about the dollar is learned by studying what people do with dollars and what follows from their doing it, which is the business of law and economics. About a fact that is not constituted there is always more to learn, and the further findings can overturn the conception with which the inquiry began. Locke's distinction between nominal and real essence (*Essay* III.vi) and Putnam's argument (1975) that terms for natural kinds answer to hidden structure are earlier forms of this test (see [semantic externalism](semantic-externalism#twin-earth)).
+
+The four tests are not independent criteria that happen to agree, since each states a consequence of the one relation. If a fact's holding just is the practice's treating things so, then the verdict of the practice cannot diverge from the fact (procedure), the fact varies exactly as the practice does (change), the fact does only what the participants do (mediation), and the fact has no nature beyond the practice (depth). When the tests give different answers about a case, therefore, more than one thing is making the fact hold, and the way the tests divide shows what the several things are.
+
+### Cases {#cases}
+
+The table applies the tests to a set of examples. "Yes" in a column means that the fact behaves as a constituted fact would.
+
+| Fact | Procedure | Change | Mediation | Depth | Class |
+| --- | --- | --- | --- | --- | --- |
+| A 500-rupee note is legal tender | Yes | Yes | Yes | Yes | Status |
+| The defendant stands convicted | Yes | Yes | Yes | Yes | Status |
+| The boundary of Orion runs here (IAU, 1928–1930) | Yes | Yes | Yes | Yes | Status |
+| The patient carries the diagnosis | Yes | Yes | Yes | Yes | Status |
+| A statement is an established result | Yes | Yes | Yes | Yes | Status |
+| White has a forced win in this position | No | Yes | Yes | Yes | Follows from a practice |
+| Prices rose 3 percent last year | No | Yes | Yes | Yes | Follows from a practice |
+| The defendant fired the shot | No | No | No | No | Not constituted |
+| Pluto shares its orbit with many other bodies | No | No | No | No | Not constituted |
+| The patient has the symptoms | No | No | No | No | Not constituted; caused in part by the practice |
+| The bacillus was in the pharaoh's lung | No | No | No | No | Not constituted |
+
+Three classes appear, and the middle one is the reason for insisting, in [section 2](#limits), on the difference between a practice and the recognition of it. A *status* passes all four tests. A fact that *follows from a practice* passes three. That a certain chess position is a forced win depends entirely on the rules of chess, would change at once if the rules changed, has effects only on people who play by those rules, and involves nothing beyond the rules and what they imply. But no verdict of the chess community settles it. The community can believe for centuries that a position is drawn and be wrong, because what the rules imply is not at the community's disposal. A rate of inflation is in the same class. It is nothing over and above a great many prices, each of which is a status, yet no act of recognition makes the rate what it is, and the statisticians who measure it can get it wrong. Khalidi's first sort of social kind, the sort that can exist though nobody has thought of it, belongs here. Facts that are *not constituted* fail all four tests.
+
+Causation cuts across the three classes. Discourse can cause a fact of any of them: a rumor causes an insolvency, which is a fact that follows from the practice of banking, and a diagnosis helps to cause symptoms, which are not constituted at all. That discourse caused a fact tells us nothing about which class the fact is in.
+
+### Compound facts {#mixed}
+
+Most facts of interest are compounds, and the tests are chiefly useful for taking them apart.
+
+The demotion of Pluto is a clear example. Resolution 5A of the International Astronomical Union defined a planet as a body that "is in orbit around the Sun," is massive enough to have become "nearly round," and "has cleared the neighbourhood around its orbit" (IAU 2006). The definition was adopted by a vote of the astronomers present and could have been different. Resolution 6A, which declared that Pluto is a "dwarf planet" under the new definition, passed by 237 votes to 157 with 17 abstentions. That Pluto travels among many other bodies of the Kuiper belt was not voted on. The sentence "Pluto is not a planet" is thus true partly because of a decision and partly because of the Kuiper belt, and the change test separates the two parts: in August 2006 the first changed and the second did not.
+
+Race is a harder and more important example. On Haslanger's account (2012) a race is a social position: to belong to a race is to be treated in certain ways because of bodily features that are taken as signs of ancestry. On that account a person's race involves facts of three different classes. The bodily features and the ancestry are not constituted. The position, meaning the treatment that people with those features receive, is constituted by a practice, and it passes the change test in a way that the history of American law makes vivid, since a person's legal race could differ from one state to the next. And the differences in health and wealth that result from the position are caused. The society's own account of what it is doing, that it is sorting people by a natural kind, is false, which makes race the standard case of a fact that practice constitutes and that the practitioners misdescribe.
+
+A universal constructionist will object that the tests assume we can tell a change in a practice from a change in the thing, and that this is the very point in dispute. The tests do assume it, and what they show is correspondingly limited. By the standards that any inquirer in fact uses, including the sociologist and the historian of science, the facts in the first rows of the table respond to changes in practice in a way that the facts in the last rows do not, so the distinction is at least not one that a realist brings in from outside. Whether the whole arrangement might nonetheless be constituted at some deeper level is the question of [section 6](#global-thesis).[^quine]
+
+## A hard case: Ramses II and the bacillus {#ramses}
+
+### Latour's question {#latour}
+
+In September 1976 the mummy of Ramses II was flown from Cairo to Paris for conservation and was examined there by teams of scientists. *Paris Match* reported the visit under a headline that Latour quotes: "Nos savants au secours de Ramsès II tombé malade 3000 ans après sa mort" ("Our scientists to the rescue of Ramses II, who fell ill three thousand years after his death"). On this episode Latour (2000) built a question that has become the standard test of constructionism about scientific fact. He begins from a supposition, "Let us accept the diagnosis of 'our brave scientists' at face value and take it as a proved fact that Ramses died of tuberculosis," and then asks:
+
+> How could he have died of a bacillus discovered in 1882 and of a disease whose etiology, in its modern form, dates only from 1819 in Laennec's ward? (2000: 248–249)
+
+To say that the pharaoh died of tuberculosis looks to him like an anachronism "of the same caliber as if we had diagnosed his death as having been caused by a Marxist upheaval, or a machine gun, or a Wall Street crash" (2000: 248–249).
+
+In a shorter French version of the argument Latour had been blunter: "Before Koch, the bacillus has no real existence" (Latour 1998, as translated in Boghossian 2006: 26). The paper of 2000 gives a more careful answer in three parts. Existence, it says, "is not an all-or-nothing property but a relative property" (2000: 256): an entity exists more or less, according to how many other things, such as instruments, institutions, and other entities, it has been tied to. Koch's bacillus can be extended into the past, "but this cannot be done at no cost. To allow for such an extension, some work has to be done, especially some laboratory work" (2000: 249). And time has two dimensions. Besides the ordinary succession of years there is the succession of states of knowledge, each of which lays down its own version of all the years before it. Latour calls this a "sedimentary succession" (2000: 267), and he sums up:
+
+> Yes, the bacillus has been there all along, but only after the sanitary flight to Paris that allowed "our scientists" to retrofit all of Egyptian history with a Pharaoh that, from now on, coughs and spits Koch's bacilli. (2000: 266)
+
+Latour is not a theorist of discourse. What extends the bacillus into the past, on his account, is laboratories, X-ray machines, and airplanes, and he counts the bacillus itself among the agents. He objects to explaining science by "society" as much as to explaining it by "nature." He also denies that he is an antirealist: "There is truth and there is reality, but there is neither correspondence nor *adequatio*" (1999: 64). The case serves as a test of thesis 6 all the same, because it puts the constitutive claim in its strongest form. It allows that the bacillus "has been there all along," and it holds that the bacillus's having been there all along is something that came about in 1976.
+
+### What the examination found {#mummy}
+
+Latour introduces the tuberculosis as "the diagnosis of 'our brave scientists'" and asks that it be taken "as a proved fact." His readers have reported it as a finding. Searle, for example, writes that "Recent research shows that the ancient Egyptian pharaoh Ramses II probably died of tuberculosis" (2009).
+
+The accounts of the examination that could be checked for this entry do not report a diagnosis of tuberculosis,[^record] and Latour's chapter does not cite one. What the chapter itself says of the postmortem, before the supposition is introduced, is that "Ramses II had very bad teeth, a terrible deformation of the spinal cord that caused extreme pain." Its first note concedes that "it is not actually the king who has become sick after his death, but rather the mummy," which a fungus had attacked. The mummy was brought to Paris because it was deteriorating. The deterioration was traced to fungi, and the mummy was sterilized by gamma radiation and returned to Cairo in May 1977 (Larousse 1977; Bauduer 2005). That is the illness of the headline: the pharaoh "fell ill three thousand years after his death" in the sense that his mummy was decaying. What the examiners found in the body itself, according to Bauduer's review, was "important cerebral arteriosclerosis," "severe dental abscesses (perhaps the cause of the death)," and changes in the spine and pelvis that were attributed to ankylosing spondylitis, an inflammatory disease of the joints (2005: 189–190).
+
+The spondylitis diagnosis has a history of its own, and the history is more instructive than the supposed case. For more than a quarter of a century the diagnosis was an established result. A paper in a rheumatology journal affirmed it in 2003 for Ramses II and two other pharaohs (Feldtkeller, Lemmel, and Russell 2003). Chhem, Schmit, and Fauré (2004) challenged it in a radiological reappraisal. In 2014 Saleem and Hawass examined thirteen royal mummies by computed tomography, ruled out ankylosing spondylitis in all of them, and diagnosed in Ramses II and three others a different condition, diffuse idiopathic skeletal hyperostosis, which is a hardening of the ligaments of the spine that is common in old age.
+
+In the actual history, then, a claim about the pharaoh's body acquired the standing of a result, kept that standing for a generation, and lost it. Latour's two-dimensional time describes this sequence well. There was a Ramses "of 1976" with one disease, and there is a Ramses "of 2014" with another. The question that his paper raises can be put about the real case more sharply than about the supposed one: when the result changed in 2014, what was it that changed?
+
+### Backdating {#backdating}
+
+This entry's claim is that Latour's account of time is exactly right for one class of facts and that the presence of a bacillus in a body is not in that class.
+
+The class is that of statuses conferred with retroactive effect. On September 24, 1988, Ben Johnson finished first in the Olympic 100 meters in Seoul. Within days he was disqualified, and Carl Lewis became the Olympic champion of 1988. Since the disqualification it has been true that Lewis is the champion of that race, and the record books list him so, although on the day of the race the medal was hung on Johnson. In October 2012 the International Cycling Union stripped Lance Armstrong of his seven Tour de France titles and decided not to award them to anyone else, so that the Tours of 1999 to 2005 came to have had no winner (UCI 2012). An annulment declares that a marriage never existed, and a statute can take effect from a date before its passage.
+
+Each of these cases has the structure that Latour describes. Two dates are involved, the date *to which* the status attaches and the date *as of which* it attaches. Lewis has been the champion all along, but only after the disqualification. The sentence is not a paradox, because being champion is a status, statuses are constituted by the acts of those entitled to confer them, and nothing prevents such an act from assigning a status to a past date. For this reason Boghossian's first objection to fact-constructivism, that it has us making facts that existed before we did, is weaker than it looks. Retroactive constitution is coherent and common. The question to ask about the bacillus is whether its presence in a body three thousand years ago is the kind of thing that can be backdated, and the four tests answer it.
+
+*Procedure.* A conferred status can be revised only by another act of conferral, and the later act does not show that the earlier one was mistaken about the status. Johnson was the champion for the days in between, and the officials who hung the medal on him were not in error about who then held the title. The revision of the pharaoh's diagnosis in 2014 was of a different kind. Saleem and Hawass did not strip Ramses of ankylosing spondylitis. They reported, on the evidence of new images of the same vertebrae, that he had never had it, and their report implies that the earlier one was false when it was made. An inquiry whose results can be shown to be wrong by a closer look at its object is, in Rawls's terms, an imperfect procedure, and an imperfect procedure has an independent criterion.
+
+*Change.* A status exists only from the act that confers it, and so a backdated status leaves no trace at the date to which it is assigned. Nothing that happened in Seoul on September 24 registers Lewis as the winner. The photographs show Johnson ahead, and the crowd saw him receive the medal. All the evidence of the retroactive status dates from the act of conferral or later. With the bacillus the evidence runs the other way. Zink and colleagues (2003) recovered DNA of the *Mycobacterium tuberculosis* complex from mummies in tombs at Thebes dated between about 2050 and 500 BCE, in 25 of the 48 samples that yielded usable DNA. The molecules were in the tissue for the whole of the intervening time, including all the centuries in which no practice existed that could have conferred anything on them. Latour would answer that this too is the past "of 2003." That answer can be given about anything, Lewis's title included, and so it cannot register the difference between the two cases. For the title, all the evidence dates from the conferral or later. For the bacillus, the evidence carries a date of its own, taken from the tomb and from the chemistry of the specimen by methods that make no reference to the history of bacteriology.
+
+*Mediation.* A backdated status cannot have had effects before it was conferred. Lewis's title did nothing for him on the evening of the race. Tuberculosis was among the leading causes of death in Europe for centuries before 1882, and it was the deaths that set Koch to looking for a cause. A fact that brings about the inquiry which later "confers" it cannot owe its existence to the conferral.
+
+*Depth.* In 2014 Bos and colleagues sequenced the genomes of tuberculosis bacteria from three skeletons in Peru that were about a thousand years old. The strains were closest to those found in seals and sea lions, which suggested that the disease had reached the Americas across the ocean in marine mammals, and the common ancestor of the whole bacterial complex came out at less than six thousand years old, "at least an order of magnitude younger than previous estimates" (Bos et al. 2014). Nothing in the practice of bacteriology implied any of this. The result contradicted what bacteriologists had been saying about the organism's own history, and they revised their account.
+
+Latour's list of anachronisms, read with the four relations of [section 1](#relations) in mind, shows where the assimilation goes wrong. A machine gun is an artifact, and artifacts do not exist before they are made. A Wall Street crash is an institutional event and cannot occur before there is a Wall Street. A Marxist upheaval requires participants who have read or heard of Marx. Each of the three is something that discourse and practice cause or constitute, and each has a first date for that reason. The description "Koch's bacillus" also has a first date. Ramses could not have been diagnosed with tuberculosis, could not have believed that he had it, and could not have been treated for it, since diagnosis, belief under that description, and treatment all require the concept. He could have had the bacillus in his lungs, because nothing is required for that except the bacillus. Whether he did have it is a question that the mummy may still be able to answer, and none of the reports checked for this entry answers yes.
+
+### "Fact" as a status {#fact-status}
+
+Something closely related to the bacillus's presence is constituted, and Latour and Woolgar identified it. In *Laboratory Life* they followed statements through a laboratory and recorded how the qualifications attached to them ("Smith has claimed that," "it has been suggested that") were dropped one by one as other researchers took the statements up, until what was left was a bare assertion that everyone used and nobody attributed: "A fact is nothing but a statement with no modality […] and no trace of authorship" (1979: 82).
+
+In this sense of the word, a fact is a status that a statement has in a scientific community, the status of being an established result. That status passes all four tests. Whether a statement has it is settled by how the statement is in fact used: whether it is cited without qualification, built into instruments, and taught to students. It can change when nothing changes but the practice, as it did for the diagnosis of spondylitis, while the pharaoh's spine was the same after 2014 as before. It has effects only through scientists' acting on it. And there is nothing to learn about it beyond the practice, since to find out whether something is an established result one reads the journals. It can also be backdated, and routinely is, because a result once established is applied to all earlier times. Everything Latour says about the bacillus is true of the *establishedness* of statements about the bacillus.
+
+What does not follow is any conclusion about what the statement says. "It is an established result that Ramses had ankylosing spondylitis" was true in 1990 and false in 2020. "Ramses had ankylosing spondylitis" has not changed its truth value in three thousand years, and if the study of 2014 is right, it was false throughout. The first sentence reports a constituted fact and the second does not. The history of the case is a history of the first being brought into line with the second.
+
+Latour's third rule of method rules this description out on principle: "Since the settlement of a controversy is the cause of Nature's representation, not its consequence, we can never use this consequence, Nature, to explain how and why a controversy has been settled" (1987: 258). As advice to a historian who is studying a controversy that is still open, the rule can be defended, since while the controversy lasts nobody knows which side nature favors. As an account of what there is, the rule would make science a pure procedure in Rawls's sense, with no criterion for the right result apart from the settlement, and the scans of 2014 would then have had nothing to be right about. Bloor, whose strong program is often held responsible for views of this kind, did not go so far: "Naturally there will be other types of causes apart from social ones which will cooperate in bringing about belief" (1991 [1976]: 7).
+
+Latour came to see a practical side to the problem. In 2004 he observed that "dangerous extremists are using the very same argument of social construction" against the science of climate, and he asked of his own earlier work, "Was I foolishly mistaken?" (2004: 227). His answer was that "The question was never to get away from facts but closer to them" (2004: 231). The distinction between the status of a result and what the result says is offered here as one way of getting closer. It keeps everything that laboratory studies found out about how results come to be established, and it drops the suggestion that the laboratory makes the things that the results are about.
+
+## Can everything be constituted? {#global-thesis}
+
+### Worldmaking {#worldmaking}
+
+The best argument for the universal thesis starts from the relation that this entry has called selection. Goodman argued that what is plainly true of constellations is true of stars as well. A constellation "becomes such only through being chosen from among all configurations," and in the same way "we make stars by drawing certain boundaries rather than others." His reason is that "Nothing dictates whether the skies shall be marked off into constellations or other objects" (1984: 281). Put generally, the argument is that every fact involves objects and kinds, that objects and kinds exist only relative to some way of dividing things up, that ways of dividing are ours, and that every fact is therefore in part our doing.
+
+The careful defenders of this conclusion do not say that we caused the stars. Goodman insisted that his relativism came "under rigorous restraints" (1978: x) and that "Merely that a given version says something does not make what it says true" (1984: 276). Rorty held that "The world is out there, but descriptions of the world are not" (1989: 5). When Searle objected that mountains existed before anyone talked about them, Rorty agreed, on his own terms: "Given that it pays to talk about mountains, as it certainly does, one of the obvious truths about mountains is that they were here before we talked about them" (1998: 72). The priority of the mountains is affirmed inside the vocabulary and denied any standing outside it. Rorty's position is the backdating of the last section applied to everything at once.
+
+The tests of [section 4](#tests) mark a difference that the argument passes over. Orion passes the depth test. Nothing is to be found out about Orion as such: membership in it is a matter of the direction in which a star is seen from the earth, its stars lie at very different distances from us, and no discovery could show that a star had been wrongly included in it. "Star" fails the test. That the sun is a star was a discovery, made against the classification then in use, and it was made by finding that the sun and the fixed stars are bodies of one kind and not by redrawing a boundary. Goodman can reply that sameness of kind is itself relative to a version. That reply is always available, and the arguments in the rest of this section are meant to show what else one has to accept in order to make it.
+
+### Boghossian's objections {#boghossian}
+
+Boghossian (2006: 38–41) brings three objections against the thesis that all facts depend on descriptions.
+
+The first is from causation and time. Most of the facts we describe concern things that existed before there were any describers, so our descriptions cannot have brought those things about. The objection assumes that construction would have to be a kind of causing, and the worldmakers deny that. A status can be assigned to a time before the assigning, as the last section showed, and the position of Goodman and Rorty is that the whole past has its character in that way. Kukla (2000) examines whether constructed pasts are coherent in a chapter called "Constructivism and time," and Einheuser (2006) shows how the counterfactuals that such a view needs can be stated without contradiction. The first objection therefore does not refute the thesis, since it restates the realist's view of the past, which is what the thesis denies.
+
+The second objection is that independence from us is part of the concepts *electron* and *mountain*, so that a constructed electron would not be an electron. But the constructionist is proposing either to revise that part of the concept or, with Rorty, to accept it as something said within the vocabulary. An appeal to the concept as it stands assumes what is in dispute.
+
+The third objection is the strongest. Different communities could construct incompatible facts. If one community's descriptions make it the case that p and another's make it the case that not-p, a contradiction results, unless what is constructed is always relative to a community: according to our theory, p. One then asks about that relative fact. If it holds absolutely, there are after all facts that do not depend on description. If it holds only relative to a theory, a regress begins, and "the only facts there are, are infinitary facts" (2006: 56), which nobody could state or grasp.
+
+The assessment offered here is that Boghossian's conclusion is correct and that only the third argument supports it, in a form that is tied to one way of stating the opposing view. A worldmaker can reply that incompatible versions make different worlds and so never contradict one another, which is Goodman's actual position, or can question whether the regress is vicious, a matter that Kukla (2000) examines at length. The next two subsections give an argument that does not depend on how the constructionist formulates the thesis, because it starts from what constitution is.
+
+### What a practice cannot constitute for itself {#base}
+
+Suppose that a practice P constitutes a fact F. This entry's claim is that three other things must then be in place, and that P constitutes none of them.
+
+The first is a *bearer*, since a status is the status of something. Searle's formula has an X term for that reason, and where the X term is itself an institutional object, as when one corporation owns another, the chain continues downward until it reaches something that is not: "there are no institutional facts without brute facts." Even money that exists only as an entry in an account needs the account to be recorded somewhere, and the recording needs people who do it.
+
+The second is the *base*, the fact that P is going on among these people in this form. [Section 2](#limits) showed that the base is not settled by what the participants say or believe about their practice. They can be ignorant of its rules, as speakers are of grammar, and mistaken about what they collectively accept, as in pluralistic ignorance. The base is a fact about what a population is actually doing.
+
+The third is *consequence*, meaning what the rules of P imply for cases that nobody has considered. The rules of chess are constituted by the practice of chess players, and a federation has written them down and amended them. What follows from the rules is a different matter. It has been known since the early twentieth century, and was shown on a much larger scale by exhaustive computer analysis in the 1980s (Thompson 1986), that certain endings can be won only by sequences of more than fifty moves without a capture or a pawn move. The federation's rules allowed a draw to be claimed after fifty such moves. The federation amended the rule several times to allow more moves in those endings, and in 1992 it restored a single limit. The community was able to legislate the rules. It was not able to legislate what the rules implied, and it found out what they implied in the way one finds out anything else. Popper made the same point about arithmetic. He granted "that the sequence of natural numbers is a human construction" and continued: "although we create this sequence, it creates, in its turn, its own autonomous problems. The distinction between odd and even numbers is not created by us" (1968: 344).
+
+The thesis that all facts are constituted requires that these three be constituted too. Take the base. If the fact that P is going on is constituted, some practice constitutes it, and there are three possibilities.
+
+The constituting practice might be P itself. Then P's going on would consist in P's treating itself as going on. But a practice that exists if and only if it takes itself to exist has no conditions of existence at all, because the taking is part of what was to be accounted for. Wittgenstein's remark about a private rule applies to it: "whatever is going to seem right to me is right. And that only means that here we can't talk about 'right'" (1953: §258). A community that could not be wrong about what it was doing, because its doing consisted in its so taking itself, would not be doing any one thing as opposed to another.
+
+The constituting practice might instead be a second one, P′, for instance the practice of describing and recording what the community does. The same question then arises about the base of P′. Since a community has only finitely many practices, the series must either end with a practice whose going on is not constituted, which gives up the thesis, or return to a practice that has already been mentioned.
+
+That is the third possibility, a circle of practices each of which is constituted as going on by another member of the circle. A circle of this kind can be internally consistent, and so can indefinitely many alternative circles with different contents, just as a consistent story can say of itself that it is true while any number of incompatible stories do the same. Each such system treats itself as the one that is going on. Which of them is going on is a further fact, and none of them can constitute it, since each gives the same answer in its own favor. The thesis has no means of marking the difference between a practice that a population is engaged in and a practice that it merely could be engaged in.
+
+The argument has ancestors. It is the general form of Boghossian's regress, which he states for descriptions relativized to theories; of the problem that Kukla (2000) discusses under the title "The infinite regress of constructions"; and of Searle's remark that institutional facts must rest on brute ones. What it adds is the reason why the regress cannot be closed into a circle, together with the evidence from the study of institutions that the base is in practice a matter of fact, about which people do make mistakes. (The entry on [language and truth](language-and-truth#strongest-examined) states a parallel result for vocabularies.)
+
+The same reasoning applies to consequence, and here the difficulty is an old one. If what a rule implied were itself fixed by a further rule or decision of the community, that rule would have implications in its turn, and the community would need to have made a decision for every case of every rule, which no finite community has done. Quine (1936) used this regress against the view that logic is true by convention: logic is needed in order to get from the conventions to their instances. The reply that meaning finitists make to it is taken up [below](#finitism).
+
+So a practice can constitute facts only where there are bearers for the statuses, a fact of the matter about what the practice is, and determinate consequences of its rules, and the practice is not the source of any of the three. This is the entry's main result against the thesis that all facts are constituted.
+
+A linguistic idealist need not be troubled by the result as it stands. [Thesis 6](language-and-truth#the-claims) does not say that all facts are constituted. It says that language is the *ultimate* being, and the natural way to take this is that the facts about the practice of language are basic and that every other fact is constituted by them. The regress shows only that something has to be basic, and the idealist has a candidate. The question to put to this version of the thesis is what the basic facts include.
+
+### The public medium {#medium}
+
+Thesis 6 says that the language which is the ultimate being is *communal*. This entry's claim is that the communal character of language is what defeats the thesis, because the basic facts of a communal language already include a world outside each speaker.
+
+A communal language is shared among several speakers, who learn it from one another and correct one another in it. Each speaker must therefore be able to perceive what the others produce. The signs need vehicles, which are sounds, marks, or gestures that exist in a space the speakers share and that are the same for the one who makes them and the one who receives them. There must be more than one speaker, each located somewhere and each distinguishable from the others. And since a first language is learned in large part by attending to what others are attending to, there must be things that several speakers can perceive at once. Davidson's account of triangulation (1991) makes a stronger claim, that without a shared object there is no determinate content at all (see [semantic externalism](semantic-externalism#triangulation)). The present argument needs only the weaker claim that without perceivable vehicles and several speakers there is no communal language.
+
+Could the existence of the other speakers, and the audibility of their sounds, be facts that the language constitutes? If they were, the language would have to be in place already in order for there to be anything to carry it and anyone to share it with. The subjective idealist never faced this problem, because a mind is at least present to itself without a medium. A communal language is present to each of its speakers only through that speaker's perception of bodies and sounds.
+
+On the idealist's own account, then, the basic facts are these: that there are several participants, each located and distinguishable from the rest; that they produce signs in a medium that all of them can perceive; that they respond to one another over time; and that their rules have determinate consequences. For each participant the other participants and the medium are external, and none of these facts is constituted by the language, since the language presupposes them. What the thesis calls ultimate is therefore a world with a community in it, which is roughly the world that the entry on [Kant's scandal](external-world) is concerned with.
+
+The thesis that would remain is a strange one. It would say that whatever a community needs in order to exist, including bodies, air, and light, is not constituted, while whatever it does not need, such as mountains and bacilli, is constituted by its practice. No one has offered a reason for drawing a line there, and the four tests, applied case by case, put mountains and bacilli on the same side as bodies and air.
+
+A defender can retreat to the transcendental reading, on which bodies and sounds are, like everything else, items in the world that language opens up. The entry on [language and truth](language-and-truth#ancestrality) argues that this turns language into what Foucault called an "empirico-transcendental doublet" (1970 [1966]: 318), something that is at once an object in the world and the source of the world's being a world. The argument from the medium shows why the doubling cannot be avoided. The language that does the transcendental work has to be the same one that people speak aloud to each other, because no other language is communal.
+
+The two main questions of this encyclopedia meet at this point. Linguistic idealism was attractive partly because it seemed to escape the predicament of the solitary mind by starting from the community. But a community is given to its members only by way of their senses, so that a philosophy which starts from the community has already assumed the existence of other bodies.
+
+### Meaning finitism {#finitism}
+
+The deepest reply to these arguments comes from the sociology of knowledge. Barnes and Bloor defend *meaning finitism*, a view that they draw from Wittgenstein and that is close to the one Kripke (1982) found in him. On this view the past uses of a word do not fix its application to the next case, each application is a new judgment, and the only standard of correctness for the judgment is the agreement of the community that makes it (Bloor 1997). If that is right, the distinction between N-kinds and S-kinds seems to disappear once one asks how the terms themselves are applied. Whether this tissue falls under "tubercular" is settled, like whether this disc falls under "coin," by what the community goes on to say. And the facts of consequence on which the last two sections relied turn out to be facts about how people go on.
+
+Wittgenstein anticipated the inference and rejected it:
+
+> "So you are saying that human agreement decides what is true and what is false?"—It is what human beings say that is true and false; and they agree in the language they use. That is not agreement in opinions but in form of life. (1953: §241)
+
+The distinction he draws is the one that is needed, and this entry's claim is that finitism, even if it is true, leaves the line between constituted and unconstituted facts in place. Suppose that the ongoing practice of the community, and nothing else, makes it the case that "tubercular" is used as it is. Then what the practice constitutes is which judgment is being made when someone says, "This tissue is tubercular." It does not follow that the practice constitutes the verdict, because the practice of using this word is a practice of examining the tissue and answering according to what is found. The four tests still separate the cases. For "tubercular," the community's way of going on makes the answer depend on the specimen, so that two communities with the same practice and different specimens give different answers. For "legal tender" it does not. Finitism, if true, shows that every concept is sustained by a practice. It leaves standing the difference between concepts that the practice applies according to features of the object and concepts that it applies according to what else the practice has done. (The entry on [semantic externalism](semantic-externalism#survives) reaches the same reading of Wittgenstein's remark by another route.)
+
+Finitism also grants a base. On Kripke's reading, the agreement of the community in its responses is not explained by anything further and is not itself a product of agreement. That people do in fact go on in the same way is, for the finitist, an unconstituted fact about a population, and so is the existence of the population. Finitism therefore moves the line between what is constituted and what is not, by counting meanings and rules among the constituted things, and does not remove it.
+
+### The argument from critique {#critique}
+
+The last argument concerns what social constructionism is for. Hacking's analysis began from premise (0), that X is taken for granted and appears to be inevitable. The constructionist's news is that X is not what it appears to be. Berger and Luckmann's concept of reification has the same form, since it describes people who apprehend their own products "as if they were things." So does Haslanger's debunking project (2003; 2012), which aims to show that categories such as race and gender, which those who use them take to be grounded in nature, are social positions, and real ones, sustained by the way people are treated.
+
+In each of these the claim is that a whole society is mistaken about what kind of fact it is dealing with. The society takes a fact to be independent of its practice when the fact is constituted by its practice. For that to be a mistake, what kind of fact X is cannot be settled by what the society takes it to be. So the line between constituted and unconstituted facts is not itself drawn by the community's acceptance. It is found out, often against resistance, by historical and sociological work that the community may reject.
+
+The universal thesis cannot allow such work to be what it claims to be. If every fact, including the fact that race is a social position, held only by being constituted in some discourse, then the reifying society would be right according to its discourse and the critic right according to hers, and there would be no sense in which the critic had found anything out. And if truth is an illusion, the critic's claim that the society is deceived is no better placed than the belief she criticizes. This entry's claim is accordingly that local constructionism and universal constructionism are not a weaker and a stronger version of one view. The local claims are discoveries about particular facts, and they presuppose that there is an unconstructed truth about which facts are constructed. The universal thesis denies that presupposition. A constructionist therefore has to choose between them, and the critical tradition from Berger and Luckmann to Haslanger has every reason to keep the local claims. (See also the entry on [truth](truth).)
+
+A defender of the universal thesis can reply, with Rorty, that the critic is not reporting a discovery and is recommending a better vocabulary, one in which we stop calling these arrangements natural. That position is consistent. On it, premise (0) no longer describes an error, nobody was ever wrong about race or gender, and the recommendation has to be argued on grounds of usefulness to people who find the old vocabulary useful. Latour's worry in 2004 was that he had helped to teach this lesson to people he did not want to have it.
+
+## Language models {#language-models}
+
+### A corpus as practice and as testimony {#corpus}
+
+A language model is trained on a very large body of text to predict what comes next (see [language and truth](language-and-truth#the-test)). The distinctions drawn in this entry divide what such a body of text can give a model into three parts. The division is this entry's proposal. The division itself is an analysis, and the further claim that the reliability of models follows it is a conjecture with a test attached.
+
+For some facts the corpus is a sample of the practice that constitutes them. What the words of English mean, which sentences are grammatical, what a sonnet or a legal brief or an apology requires, and which moves are permitted in chess are all constituted by what speakers, writers, and players generally do. Text is where much of that activity takes place or is recorded. A model that learns the regularities of the text has the kind of access to these facts that a human learner has, because by the depth test there is nothing to them beyond the practice, and the practice is what the model was given. Mahowald and colleagues (2024) find that models have largely mastered what they call formal linguistic competence, the knowledge of the rules and patterns of a language, while their functional competence, the use of language to reason about the world and act in it, is much less even, and formal competence is competence in a constituted domain.
+
+For most other facts the corpus is testimony. That water boils at a lower temperature on a mountain, that one drug interacts with another, that Ramses II had or did not have a certain disease: text about such things is a record of what people have said, and what they said was answerable to something that is not in the text. A model learns from such text what is said, how often, and in what company. Where what is said is consistent and correct, the model will be right, and the entries on [language and truth](language-and-truth#outside-the-text) and [the grounding problem](grounding-problem) discuss the evidence that models extract a great deal of structure from testimony. The model nonetheless has these facts by report, as the reader of a library has them, and not by taking part in what makes them so.
+
+The third part is easily mistaken for the first. Particular institutional facts, such as that a certain case was decided by a certain court, that a person holds an office, or that a note is still legal tender, are statuses and pass all four tests. But each of them is constituted by particular acts of particular people at particular times, and not by general usage. With respect to those acts the corpus is testimony again. General usage constitutes what a judicial opinion looks like, but not which opinions have been handed down.
+
+The conjecture is that the reliability of language models follows this division. It should be highest where the corpus is the practice, lower where the corpus is testimony, and most misleading in the third class, because there the model's command of the form is complete while its information about the particular acts is no better than testimony. The test, which is listed among the entry's open problems, is a comparison across the three classes with the amount of relevant training text held equal.
+
+One much-cited result needs to be reclassified in this light. Li and colleagues (2023) trained a model on lists of moves in the game of Othello and found that it formed an internal representation of the state of the board, which it had never been shown. The result is often cited as evidence that a model trained on text can recover the world behind the text. But the state of the board in that experiment is a fact that follows from a practice. No physical board existed. The state at any point is whatever the rules of Othello make of the moves so far, and there is nothing more to it. What the model recovered was the consequence of a set of rules from a record of play under them. That is a real achievement, since [consequence is not at the disposal of a practice](#base), but it is a different achievement from recovering an unconstituted fact from testimony about it. Evidence for the second has to come from cases such as the representation of geography and of dates, which the entry on [the external world](external-world#llm-world-models) reviews.
+
+### Form without standing {#standing}
+
+To constitute a fact it is not enough to produce the words. Among Austin's conditions for a successful performative is that the persons and the circumstances be appropriate for invoking the procedure (1962: 15). A verdict is a verdict only when a court delivers it, and a sentence with the form of a verdict that is produced by anyone else constitutes nothing.
+
+Language models produce the forms of constituting acts fluently, because the forms belong to general usage. In *Mata v. Avianca* (2023), lawyers submitted a brief containing citations to judicial decisions that a chatbot had supplied. The citations had the right form, with parties, courts, reporters, and dates. The decisions did not exist, and the court sanctioned the lawyers. The episode is usually described as a model getting its facts wrong. It is more exactly a case of the third class above. The existence of a precedent is a status made by the act of a court, and the model had only the usage that determines what a precedent looks like.
+
+The same analysis applies to what a model produces in its own name. A model can generate the text of a promise, a diagnosis, an authorization, or a grade. Whether any of these is what its text says it is depends on whether the model, or the organization that deploys it, has the standing that the practice requires, and standing is itself a status, which the practice confers and the text cannot. Whether language models can make promises or assertions is therefore not settled by examining what they produce. It is a question about what status human practices have conferred, or will confer, on what they produce, and the answer may differ from one practice to another. (The entry on [language and truth](language-and-truth#machine-subject) discusses the machine as a subject.)
+
+### Looping through machines {#machine-looping}
+
+Hacking's engines for making up people were counting, quantifying, setting norms, correlating, and the rest. Much of this work is now carried out on a large scale by systems that were trained on the classifications that earlier engines produced. A model that describes, sorts, or advises people does so in the categories of its training text. The people so described respond, and what they then write is collected for the next round of training. The loop that Hacking described between a classification and the people classified now has a machine in it and takes less time to complete. Since looping is causal, its effects are to be studied as causes are studied, by measuring what changes.
+
+There is early evidence of effects of this kind on the practice that constitutes language. Kobak and colleagues (2025) examined the vocabulary of biomedical abstracts and estimated, from a sudden excess of certain words, nearly all of them words of style and not of content, that "at least 13.5% of 2024 abstracts were processed with LLMs." If the meanings of words and the norms of a genre are constituted by general usage, and a growing share of usage is written or edited by models, then models are affecting those constituted facts. Whether they do so as participants or as an outside cause is the distinction of [section 3](#looping-assessed) again. They are certainly a cause, by way of what human writers take up from them. They are participants only if their output counts as use, and whether it counts is once more a matter of the status that the practice gives it.
+
+On facts that practice does not constitute, none of this makes any difference. If every text in the corpus said that Ramses II died of tuberculosis, a model trained on the corpus would say so too, and so would most people, and the condition of the mummy would be what it is. Something of the kind has already happened on a small scale. The statement that scientists found tuberculosis in the mummy has passed from one philosophical discussion to the next without, so far as this entry could determine, a source in the reports of the examination, and a system trained on those discussions would have no means, within the text, of telling a repeated supposition from a finding.
+
+## What follows for the main questions {#conclusions}
+
+The entry on [language and truth](language-and-truth#social-reality) holds that discursive constitution, its thesis 4, is true of a limited domain and false of everything else. The arguments above say where the limits of that domain fall and why it cannot be extended to everything.
+
+What constitutes a fact is a practice, and a community's description of its own practice has no authority over the practice. This is no objection to Foucault, whose discourses are practices. It does remove the suggestion, which the phrase "constitution by language" carries, that things are so because they are said to be so.
+
+Kinds of people are for the most part caused, and not constituted, by the way people are classified. What is constituted is the status of being classified. The domain in which constitution is the literal truth is therefore the domain of statuses, wherever they occur, and it includes the status of being an established result in a science. Facts that follow from a practice, such as the consequences of rules and the aggregates of statuses, depend on the practice and are still not settled by anyone's recognition.
+
+The case of Ramses II should be cited as a supposition and not as a finding. The answer to it is that his account of time is true of statuses and false of bacilli. The record of the examination, as far as it was checked for this entry, contains no diagnosis of tuberculosis.
+
+The universal thesis fails on grounds that do not beg the question against it. Constitution needs a bearer, a base, and consequences that the constituting practice does not supply. A communal language needs several speakers and a medium that all of them can perceive. And the critical use of social construction needs the possibility that a whole community is wrong about what kind of fact it faces. Clause (c) of thesis 6, that truth is an illusion, would take from constructionism the one thing its critical use requires.
+
+Several questions are left open, and the ones that could be settled by a proof, an experiment, or a search of texts are listed with the entry's results. Three others are too large for that list. The first is whether consequence is at bottom a matter of practice. The argument of [section 6](#base) assumed with Quine and Popper that it is not, and a conventionalist about logic and mathematics will reject the assumption. The second is where moral facts fall. The procedure test asks whether there is a criterion of right conduct apart from the procedures of a community, which is the question in dispute between constructivists and realists in ethics, and the tests state that dispute without settling it. The third concerns the mind. Being in pain, or believing something, may be partly constituted by the practice of saying so, and if it is, some of the facts about a person's own mind are constituted by a practice and others are not. The entry on [self-knowledge](self-knowledge) takes that question up.
+
+[^hacking]: Quotations from Hacking 2007 follow the text of the lecture as its author circulated it. They are given without page numbers because that text is paginated differently from the *Proceedings*. In the passage on interactive kinds the circulated text reads "reject idea."
+
+[^quine]: Quine (1936) argued that the truths of logic cannot be true by convention alone, and in later work he doubted that any sentence can be divided into a part made true by language and a part made true by the world. The tests proposed here do not divide sentences. They ask what happened to a fact, or what would happen to it, when a practice changed and the rest of the world did not, and for cases such as the vote of 2006 that question has a documented answer.
+
+[^record]: The sources checked were the account of the examination in the Larousse *Journal de l'année* for 1977, a review of the paleopathology of the royal mummies (Bauduer 2005), and the later radiological literature cited in the text. None of them mentions tuberculosis in connection with Ramses II. The full scientific report of the examination (Balout and Roubet 1985), the issue of *Paris Match*, and the book to which Latour's note refers for the details of the mummy (Desroches-Noblecourt 1996) were not consulted, so the claim made here is limited to the sources named. The question is listed among the entry's open problems.
+
+## Bibliography
+
+- Anscombe, G. E. M., 1958, "On Brute Facts," *Analysis*, 18(3): 69–72.
+- Anscombe, G. E. M., 1976, "The Question of Linguistic Idealism," *Acta Philosophica Fennica*, 28: 188–215. Reprinted in *From Parmenides to Wittgenstein: Collected Philosophical Papers, Volume 1*, Oxford: Blackwell, 1981, pp. 112–133. Page references are to the reprint.
+- Austin, J. L., 1962, *How to Do Things with Words*, Oxford: Clarendon Press.
+- Balout, Lionel, and Colette Roubet (eds.), 1985, *La momie de Ramsès II: Contribution scientifique à l'égyptologie*, Paris: Éditions Recherche sur les Civilisations.
+- Barnes, Barry, 1983, "Social Life as Bootstrapped Induction," *Sociology*, 17(4): 524–545.
+- Bauduer, Frédéric, 2005, "The Royal Mummies of Ancient Egypt: An Odyssey of Discoveries and a Fascinating Source of Data," *Journal of Biological Research*, 80(1): 188–190.
+- Berger, Peter L., and Thomas Luckmann, 1966, *The Social Construction of Reality: A Treatise in the Sociology of Knowledge*, Garden City, NY: Doubleday.
+- Bloor, David, 1991 [1976], *Knowledge and Social Imagery*, second edition, Chicago: University of Chicago Press. (First edition, London: Routledge & Kegan Paul, 1976.)
+- Bloor, David, 1997, *Wittgenstein, Rules and Institutions*, London: Routledge.
+- Bloor, David, 2016, "The Pendulum as a Social Institution," in Alexander Blum, Kostas Gavroglu, Christian Joas, and Jürgen Renn (eds.), *Shifting Paradigms: Thomas S. Kuhn and the History of Science*, Berlin: Edition Open Access. doi:10.34663/9783945561119-19
+- Boghossian, Paul, 2006, *Fear of Knowledge: Against Relativism and Constructivism*, Oxford: Oxford University Press.
+- Bos, Kirsten I., et al., 2014, "Pre-Columbian Mycobacterial Genomes Reveal Seals as a Source of New World Human Tuberculosis," *Nature*, 514(7523): 494–497.
+- Chhem, Rethy K., Pierre Schmit, and Clément Fauré, 2004, "Did Ramesses II Really Have Ankylosing Spondylitis? A Reappraisal," *Canadian Association of Radiologists Journal*, 55(4): 211–217.
+- Cooper, Rachel, 2004, "Why Hacking Is Wrong about Human Kinds," *British Journal for the Philosophy of Science*, 55(1): 73–85.
+- Davidson, Donald, 1991, "Three Varieties of Knowledge," in A. Phillips Griffiths (ed.), *A. J. Ayer: Memorial Essays*, Cambridge: Cambridge University Press, pp. 153–166.
+- Desroches-Noblecourt, Christiane, 1996, *Ramsès II: La véritable histoire*, Paris: Pygmalion.
+- Einheuser, Iris, 2006, "Counterconventional Conditionals," *Philosophical Studies*, 127(3): 459–482.
+- Feldtkeller, Ernst, Ernst-Martin Lemmel, and Anthony S. Russell, 2003, "Ankylosing Spondylitis in the Pharaohs of Ancient Egypt," *Rheumatology International*, 23(1): 1–5. doi:10.1007/s00296-002-0242-7
+- Foucault, Michel, 1970 [1966], *The Order of Things: An Archaeology of the Human Sciences*, London: Tavistock.
+- Geach, P. T., 1969, *God and the Soul*, London: Routledge & Kegan Paul.
+- Goodman, Nelson, 1978, *Ways of Worldmaking*, Indianapolis: Hackett.
+- Goodman, Nelson, 1984, "Notes on the Well-Made World," *Partisan Review*, 51(2), beginning at p. 276. First published in *Erkenntnis*, 19 (1983): 99–107. Page references are to the printing of 1984.
+- Guala, Francesco, 2016, *Understanding Institutions: The Science and Philosophy of Living Together*, Princeton: Princeton University Press.
+- Hacking, Ian, 1995, "The Looping Effects of Human Kinds," in Dan Sperber, David Premack, and Ann James Premack (eds.), *Causal Cognition: A Multidisciplinary Debate*, Oxford: Clarendon Press, pp. 351–394.
+- Hacking, Ian, 1999, *The Social Construction of What?*, Cambridge, MA: Harvard University Press.
+- Hacking, Ian, 2007, "Kinds of People: Moving Targets," *Proceedings of the British Academy*, 151: 285–318.
+- Haslanger, Sally, 2003, "Social Construction: The 'Debunking' Project," in Frederick F. Schmitt (ed.), *Socializing Metaphysics: The Nature of Social Reality*, Lanham, MD: Rowman & Littlefield, pp. 301–325.
+- Haslanger, Sally, 2012, *Resisting Reality: Social Construction and Social Critique*, Oxford: Oxford University Press.
+- Hindriks, Frank, and Francesco Guala, 2015, "Institutions, Rules, and Equilibria: A Unified Theory," *Journal of Institutional Economics*, 11(3): 459–480.
+- Khalidi, Muhammad Ali, 2010, "Interactive Kinds," *British Journal for the Philosophy of Science*, 61(2): 335–360.
+- Khalidi, Muhammad Ali, 2015, "Three Kinds of Social Kinds," *Philosophy and Phenomenological Research*, 90(1): 96–112.
+- Kobak, Dmitry, Rita González-Márquez, Emőke-Ágnes Horvát, and Jan Lause, 2025, "Delving into LLM-Assisted Writing in Biomedical Publications through Excess Vocabulary," *Science Advances*, 11(27): eadt3813. doi:10.1126/sciadv.adt3813
+- Kripke, Saul A., 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
+- Kukla, André, 2000, *Social Constructivism and the Philosophy of Science*, London: Routledge.
+- Larousse, 1977, *Journal de l'année*, edition of 1977 (covering July 1, 1976, to June 30, 1977), Paris: Larousse. The account of the examination of the mummy was read in the publisher's online archive.
+- Latour, Bruno, 1987, *Science in Action: How to Follow Scientists and Engineers through Society*, Cambridge, MA: Harvard University Press.
+- Latour, Bruno, 1998, "Ramsès II est-il mort de la tuberculose?" *La Recherche*, 307: 84–85.
+- Latour, Bruno, 1999, *Pandora's Hope: Essays on the Reality of Science Studies*, Cambridge, MA: Harvard University Press.
+- Latour, Bruno, 2000, "On the Partial Existence of Existing and Nonexisting Objects," in Lorraine Daston (ed.), *Biographies of Scientific Objects*, Chicago: University of Chicago Press, pp. 247–269.
+- Latour, Bruno, 2004, "Why Has Critique Run out of Steam? From Matters of Fact to Matters of Concern," *Critical Inquiry*, 30(2): 225–248.
+- Latour, Bruno, and Steve Woolgar, 1979, *Laboratory Life: The Social Construction of Scientific Facts*, Beverly Hills: Sage. (Second edition, *Laboratory Life: The Construction of Scientific Facts*, Princeton: Princeton University Press, 1986.)
+- Li, Kenneth, Aspen K. Hopkins, David Bau, Fernanda Viégas, Hanspeter Pfister, and Martin Wattenberg, 2023, "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task," paper presented at the International Conference on Learning Representations (ICLR 2023). arXiv:2210.13382
+- Locke, John, 1975 [1689], *An Essay Concerning Human Understanding*, Peter H. Nidditch (ed.), Oxford: Clarendon Press.
+- MacKenzie, Donald, 2006, *An Engine, Not a Camera: How Financial Models Shape Markets*, Cambridge, MA: MIT Press.
+- Mahowald, Kyle, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, and Evelina Fedorenko, 2024, "Dissociating Language and Thought in Large Language Models," *Trends in Cognitive Sciences*, 28(6): 517–540. doi:10.1016/j.tics.2024.01.011
+- Mallon, Ron, 2024, "Naturalistic Approaches to Social Construction," in Edward N. Zalta and Uri Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*. URL = <https://plato.stanford.edu/entries/social-construction-naturalistic/>
+- *Mata v. Avianca, Inc.*, 2023, 678 F. Supp. 3d 443 (S.D.N.Y. June 22, 2023).
+- Merton, Robert K., 1948, "The Self-Fulfilling Prophecy," *The Antioch Review*, 8(2): 193–210.
+- Popper, Karl R., 1968, "Epistemology Without a Knowing Subject," in B. van Rootselaar and J. F. Staal (eds.), *Logic, Methodology and Philosophy of Science III*, Amsterdam: North-Holland, pp. 333–373.
+- Prentice, Deborah A., and Dale T. Miller, 1993, "Pluralistic Ignorance and Alcohol Use on Campus: Some Consequences of Misperceiving the Social Norm," *Journal of Personality and Social Psychology*, 64(2): 243–256.
+- Putnam, Hilary, 1975, "The Meaning of 'Meaning,'" in *Mind, Language and Reality: Philosophical Papers, Volume 2*, Cambridge: Cambridge University Press, pp. 215–271.
+- Quine, W. V., 1936, "Truth by Convention," in Otis H. Lee (ed.), *Philosophical Essays for Alfred North Whitehead*, New York: Longmans, Green, pp. 90–124.
+- Radford, R. A., 1945, "The Economic Organisation of a P.O.W. Camp," *Economica*, 12(48): 189–201.
+- Rawls, John, 1971, *A Theory of Justice*, Cambridge, MA: Harvard University Press.
+- Rorty, Richard, 1989, *Contingency, Irony, and Solidarity*, Cambridge: Cambridge University Press.
+- Rorty, Richard, 1998, *Truth and Progress: Philosophical Papers, Volume 3*, Cambridge: Cambridge University Press.
+- Saleem, Sahar N., and Zahi Hawass, 2014, "Ankylosing Spondylitis or Diffuse Idiopathic Skeletal Hyperostosis in Royal Egyptian Mummies of the 18th–20th Dynasties? CT and Archaeology Studies," *Arthritis & Rheumatology*, 66(12): 3311–3316. doi:10.1002/art.38864
+- Saussure, Ferdinand de, 1959 [1916], *Course in General Linguistics*, Charles Bally and Albert Sechehaye (eds.), with Albert Riedlinger, Wade Baskin (trans.), New York: Philosophical Library.
+- Schyfter, Pablo, 2009, "The Bootstrapped Artefact: A Collectivist Account of Technological Ontology, Functions, and Normativity," *Studies in History and Philosophy of Science Part A*, 40(1): 102–111.
+- Searle, John R., 1995, *The Construction of Social Reality*, New York: Free Press.
+- Searle, John R., 2009, "Why Should You Believe It?" *The New York Review of Books*, September 24, 2009.
+- Searle, John R., 2010, *Making the Social World: The Structure of Human Civilization*, Oxford: Oxford University Press.
+- Smith, Barry, and John Searle, 2003, "The Construction of Social Reality: An Exchange," *American Journal of Economics and Sociology*, 62(1): 285–309.
+- Thomas, William I., and Dorothy Swaine Thomas, 1928, *The Child in America: Behavior Problems and Programs*, New York: Alfred A. Knopf.
+- Thomasson, Amie L., 2003, "Realism and Human Kinds," *Philosophy and Phenomenological Research*, 67(3): 580–609.
+- Thompson, Ken, 1986, "Retrograde Analysis of Certain Endgames," *ICCA Journal*, 9(3): 131–139.
+- Tsou, Jonathan Y., 2007, "Hacking on the Looping Effects of Psychiatric Classifications: What Is an Interactive and Indifferent Kind?" *International Studies in the Philosophy of Science*, 21(3): 329–344.
+- Wittgenstein, Ludwig, 1953, *Philosophical Investigations*, G. E. M. Anscombe (trans.), Oxford: Blackwell.
+- Zink, Albert R., Christophe Sola, Udo Reischl, Waltraud Grabner, Nalin Rastogi, Hans Wolf, and Andreas G. Nerlich, 2003, "Characterization of *Mycobacterium tuberculosis* Complex DNAs from Egyptian Mummies by Spoligotyping," *Journal of Clinical Microbiology*, 41(1): 359–367.
+
+## Other Internet Resources
+
+- International Astronomical Union, 2006, "IAU 2006 General Assembly: Result of the IAU Resolution Votes," press release iau0603, Prague, August 24, 2006.
+- Reserve Bank of India, 2016, "Withdrawal of Legal Tender Status for ₹ 500 and ₹ 1000 Notes: RBI Notice," press release 2016-2017/1142, November 8, 2016.
+- Union Cycliste Internationale (UCI), 2012, press release on the decisions of its Management Committee concerning the Tour de France titles of 1999 to 2005, October 26, 2012.
