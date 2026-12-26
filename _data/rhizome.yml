@@ -260,6 +260,9 @@ claims:
   phenomenology-c14: { for: "c538aa", label: "Having a world means things can fail for a system pursuing ends" }
   phenomenology-c15: { for: "c704cc", label: "For entities Heidegger's verdict needs a further premise" }
   phenomenology-c16: { for: "e71856", label: "Being depends on Dasein only as intelligibility, which is no idealism" }
+  phenomenology-c17: { for: "b0f762", label: "Kant's proof refutes the transparent mind and leaves the self-sufficient one" }
+  phenomenology-c18: { for: "22050b", label: "The trace argument and Merleau-Ponty agree on what is refuted, not on what replaces it" }
+  phenomenology-c19: { for: "7d60fc", label: "After the proof the skeptic's starting point is Husserl's Ego as bearer of its past" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
@@ -306,7 +309,8 @@ claims:
   consciousness-c15: { for: "074101", label: "Theories of consciousness assess different candidate subjects in a language model" }
   consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
   consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
-  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against" }
+  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
+  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
