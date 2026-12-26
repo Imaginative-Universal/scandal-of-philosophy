@@ -36,6 +36,8 @@ No claim fails, and four statements need narrowing. The result differs from the 
 | Consciousness, section `language` | Needs a source | Nietzsche's *Gay Science* §354 is the principal continental statement of the thesis examined there. |
 | consciousness-c1, consciousness-c4, consciousness-c17 | Survive | Bergson, who is absent from every entry, holds a position they do not exclude. |
 
+The entries have been revised since this report was written, and the claims are quoted below as they stood when they were tested. The self-knowledge entry restricted self-knowledge-c8, widened self-knowledge-p1, and added the seventh account to self-knowledge-c10. The consciousness entry withdrew consciousness-c18 in favor of consciousness-c21 and opened consciousness-p10. The truth entry recorded the objections under truth-c7, truth-c9, truth-c11, and truth-c12.
+
 ## The self-knowledge entry {#self-knowledge}
 
 ### The missing account {#pre-reflective}

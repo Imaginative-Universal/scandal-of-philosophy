@@ -1253,7 +1253,7 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - –––, 1983 [1955], *Fact, Fiction, and Forecast*, fourth edition, Cambridge, MA: Harvard University Press.
 - Gunkel, David J., 2025, "The *Différance* Engine: Large Language Models and Poststructuralism," *AI & Society*, 41(3): 1991–2001 (published online September 25, 2025; issue dated 2026). doi:10.1007/s00146-025-02640-z
 - Gurnee, Wes, and Max Tegmark, 2024, "Language Models Represent Space and Time," paper presented at the International Conference on Learning Representations (ICLR 2024). arXiv:2310.02207
-- Gutting, Gary, 2003, review of Han 2002, *Notre Dame Philosophical Reviews*, May 1, 2003.
+- Gutting, Gary, 2003, review of Han 2002, *Notre Dame Philosophical Reviews*, May 1, 2003, <https://ndpr.nd.edu/reviews/foucault-s-critical-project>.
 - Habermas, Jürgen, 1987 [1985], *The Philosophical Discourse of Modernity: Twelve Lectures*, Frederick Lawrence (trans.), Cambridge, MA: MIT Press.
 - Hacking, Ian, 1999, *The Social Construction of What?*, Cambridge, MA: Harvard University Press.
 - Han, Béatrice, 2002, *Foucault's Critical Project: Between the Transcendental and the Historical*, Edward Pile (trans.), Stanford: Stanford University Press.

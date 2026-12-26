@@ -290,3 +290,88 @@
   match: ["(?:philosophical )?zombies?"]
   home: consciousness#hard-problem
   gloss: "In philosophy, a creature physically identical to a human being but without experience. Chalmers argued that such a creature is conceivable."
+- term: active intellect
+  match: ["(?:active|agent|productive) intellects?", "intellectus agens", "nous poi[ēe]tikos"]
+  home: active-intellect#chapter-five
+  also: [active-intellect#readings, active-intellect#maker, soul-before-descartes#intellect]
+  gloss: "The intellect that, in Aristotle's De Anima 3.5, \"makes all things\" as the receiving intellect \"becomes all things.\" Readers have taken it to be a god, a single intellect shared by all people, or a power of each soul."
+- term: potential intellect
+  match: ["(?:potential|possible|material|passive) intellects?"]
+  home: active-intellect#chapter-four
+  also: [active-intellect#wording, active-intellect#averroes]
+  gloss: "The capacity to receive the forms of all things, which Aristotle says is nothing in actuality before it thinks. Later writers called it the material or the possible intellect, and loosely the passive intellect, a phrase Aristotle uses once and perhaps of something else."
+- term: unity of the intellect
+  match: ["(?:unity|unicity) of the (?:human |possible |material )?intellect", "monopsychis(?:m|ts?)", "Monopsychites"]
+  home: active-intellect#averroes
+  also: [active-intellect#de-unitate, active-intellect#cost-map, active-intellect#individuation]
+  gloss: "Averroes's doctrine that the intellect which receives thoughts is one for the whole human species, so that people differ as thinkers only through their images. Aquinas wrote against it in 1270."
+- term: Averroism
+  match: ["Averroism", "(?:Latin |Christian )?Averroists?"]
+  home: active-intellect#christian-averroists
+  also: [active-intellect#siger, active-intellect#jandun, active-intellect#padua]
+  gloss: "The teaching of Christian masters of arts, from the 1260s to the sixteenth century, that Averroes read Aristotle correctly and that philosophical argument establishes one intellect for all people."
+- term: chain of intellects
+  match: ["chain of (?:heavenly |celestial )?intellects", "chain of (?:celestial )?intelligences"]
+  home: active-intellect#chain-of-intellects
+  gloss: "In al-Farabi and Avicenna, ten incorporeal intellects that descend from God, each giving rise to the next and to a heavenly sphere. The tenth has no sphere and is the active intellect."
+- term: giver of forms
+  match: ["giver of forms", "dator formarum"]
+  home: active-intellect#chain-of-intellects
+  also: [active-intellect#giver-of-forms]
+  gloss: "Avicenna's active intellect in its role of giving matter the forms of natural things, souls included, whenever the matter is ready for them. Averroes rejected it."
+- term: double truth
+  match: ["double truth", "two contrary truths"]
+  home: active-intellect#condemnations
+  gloss: "The view, charged against the Paris arts masters in 1277, that something can be true in philosophy and false according to the faith. No medieval author is known to have held it."
+- term: general intellect
+  home: active-intellect#general-intellect
+  gloss: "Marx's phrase, in the Grundrisse, for the knowledge of a whole society once it has been built into machinery and governs production."
+- term: disputed question
+  match: ["quaestio(?:nes)? disputat(?:a|ae)", "scholastic quaestio", "disputed questions?"]
+  home: disputation#ordinary
+  also: [disputation#article, disputation#borrowed]
+  gloss: "The written record of a master's public disputation in a medieval university: a question that allows a yes or a no, arguments on both sides, the master's determination, and his replies to the arguments against it. This encyclopedia uses the same layout for its disputations between language models."
+  not_in: [consciousness]
+- term: determination
+  match: ["determinatio(?:nes)?\\b", "(?:master's|magisterial) determinations?"]
+  home: disputation#determination
+  also: [disputation#reduces, disputation#departures]
+  gloss: "The ruling by which a master resolved a disputed question and answered the arguments against his answer. It bound his own students and no other master."
+- term: obligation
+  match: ["obligatio(?:nes)?\\b", "exercise of obligations", "obligations? under Burley's rules"]
+  home: disputation#obligation-rules
+  also: [disputation#consistency, disputation#survival, disputation#borrowed]
+  gloss: "A medieval school exercise for two. The respondent admits a thesis, usually a false one, and must concede, deny, or doubt each sentence the opponent proposes without ever granting a contradiction. Nothing is decided about whether the thesis is true."
+- term: quodlibet
+  match: ["quodlibets?", "quodlibetal (?:questions?|disputations?|literature)"]
+  home: disputation#quodlibet
+  also: [disputation#decline]
+  gloss: "A public disputation, held at Paris from about 1230, in which anyone present could put a question on any subject to the master, who determined the questions at a later session."
+- term: sed contra
+  match: ["sed contra"]
+  home: disputation#article
+  gloss: "\"On the contrary\": the short argument, usually a citation of an authority, that a scholastic article gives for the side its author will take, after the objections and before his own answer."
+- term: Oxford calculators
+  match: ["Oxford calculators", "mean speed theorem"]
+  home: disputation#calculators
+  gloss: "Fourteenth-century logicians and natural philosophers connected with Merton College, who treated questions about change by calculation. The mean speed theorem is in a handbook that one of them, William Heytesbury, wrote for the arts faculty's disputations."
+- term: demonstrability
+  match: ["demonstrability"]
+  home: disputation#groups
+  also: [disputation#demonstrability]
+  gloss: "In research on small groups, the condition under which one member who has the right answer can bring the group to it: the group shares a system in which the answer can be shown, and the others can recognize a correct solution when they see one."
+- term: debate before a judge
+  match: ["AI safety via debate", "debate game", "debate before a (?:human |weaker )?judge"]
+  home: disputation#machines
+  also: [disputation#demonstrability]
+  gloss: "A proposal of 2018 for supervising a capable AI system by having two copies argue opposite answers before a weaker judge, on the hypothesis that it is harder to lie than to refute a lie. Experiments have tested it on questions with known answers."
+- term: sycophancy
+  match: ["sycophancy", "sycophantic(?: lying| answers?)?"]
+  home: disputation#concessions
+  also: [grounding-problem#truth-probes, truth#approval]
+  gloss: "The tendency of a language model to say what the person addressed appears to want, including giving up a correct answer when it is challenged. It bears on how much a model's concession in a disputation shows."
+- term: commitment store
+  match: ["commitment stores?"]
+  home: disputation#dialogue-logic
+  also: [disputation#proposals]
+  gloss: "In Hamblin's formal dialectic, the running list of statements that a participant in a dialogue has asserted or conceded and has not withdrawn."

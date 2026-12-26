@@ -12,6 +12,7 @@ related:
   - semantic-externalism
   - self-knowledge
   - structuralism
+  - phenomenology
 positions:
   - author: Searle
     work: "Minds, Brains, and Programs"
@@ -90,11 +91,17 @@ positions:
     stance: "Text-trained states can acquire functions that involve the world."
     reply: Answers Harnad
     section: teleosemantics
+  - author: Haugeland
+    work: Having Thought
+    year: 1998
+    stance: "A system for which nothing is at stake understands nothing."
+    section: objections
 claims:
   - id: grounding-problem-c1
     claim: "\"Grounding\" has been used for four distinct relations (inheritance, structure, anchoring, and answerability), and the dispute over whether language models are grounded is in part verbal, because the negative arguments turn on the last two and the positive replies establish the first two."
     level: 5
     status: claimed
+    withdrawn: true
     premises:
       - "The four relations can be had separately: a printed encyclopedia has inheritance alone, a thermostat has anchoring and answerability without inheritance, and a bare language model has inheritance and partial structure without the other two."
       - "Harnad's, Putnam's, and Bender and Koller's arguments each cite the lack of perception, action, or correction, which are matters of anchoring and answerability."
@@ -102,6 +109,7 @@ claims:
     section: components
     depends_on: [grounding-problem-c2, grounding-problem-c6, grounding-problem-c8]
     objections:
+      - "Withdrawn on 2026-12-26 after a test of the entry from other positions (continental-tests-3#stake). The claim spoke of the negative arguments without limit, and the argument of Dreyfus and Haugeland turns on none of the four relations. It is replaced by grounding-problem-c12, which names the arguments it covers."
       - "The four may not be exhaustive. Conscious experience may be a fifth condition, and then every verdict here is conditional."
       - "A critic may hold that reference itself requires anchoring, so that inheritance without anchoring is not reference. The reply given rests on the theory of deference, which that critic can reject."
   - id: grounding-problem-c2
@@ -126,8 +134,7 @@ claims:
       - "Putnam (1975): a speaker who cannot recognize elms refers to elms by deferring to others."
       - "On the historical theory that Putnam shares with Kripke, reference survives the loss of all contact between speaker and referent."
     section: deference
-    objections:
-      - "Putnam can reply that deference presupposes a speaker who has some terms that are not deferential, so that partial deference is no precedent for total deference."
+    other_reading: "Deference presupposes a speaker who has some terms that are not deferential, so the elm case, in which deference is partial, is no precedent for a machine that defers for every word, and on this reading the two passages are consistent. The entry rejects it because neither Putnam 1975 nor the 1981 passage states such a condition, and the account of the division of linguistic labor requires only that some members of the community can recognize the thing (grounding-problem-p6 asks whether he states the condition elsewhere)."
   - id: grounding-problem-c4
     claim: "A bare text-trained model cannot originate reference by acquaintance to anything outside its context. It can originate reference by description in inherited terms, and by acquaintance with what is in its context."
     level: 1
@@ -225,6 +232,21 @@ claims:
     objections:
       - "The agreement among languages may show only a shared human form of life, and the images were chosen and captioned by people."
       - "On this evidence what lies outside the text may be a wider practice and not a world. That question is left to the entry on language and truth."
+  - id: grounding-problem-c12
+    claim: "\"Grounding\" has been used for four distinct relations (inheritance, structure, anchoring, and answerability), and the dispute over whether language models are grounded is in part verbal, because the negative arguments of Harnad, Putnam, and Bender and Koller turn on the last two and the positive replies of Mandelkern and Linzen, Piantadosi and Hill, and Mollo and Millière establish the first two."
+    level: 5
+    status: claimed
+    premises:
+      - "The four relations can be had separately: a printed encyclopedia has inheritance alone, a thermostat has anchoring and answerability without inheritance, and a bare language model has inheritance and partial structure without the other two."
+      - "Harnad's, Putnam's, and Bender and Koller's arguments each cite the lack of perception, action, or correction, which are matters of anchoring and answerability."
+      - "The replies of Mandelkern and Linzen, Piantadosi and Hill, and Mollo and Millière establish inheritance or structure."
+    section: components
+    depends_on: [grounding-problem-c2, grounding-problem-c6, grounding-problem-c8]
+    objections:
+      - "The argument of Dreyfus and Haugeland from Heidegger turns on none of the four: it requires that something be at stake for the system. Answerability as defined is had by a thermostat and does not capture this (continental-tests-3#stake). The entry grants the point in its section on objections and does not add a fifth relation."
+      - "The four may not be exhaustive in another way. Conscious experience may be a further condition, and then every verdict here is conditional."
+      - "A critic may hold that reference itself requires anchoring, so that inheritance without anchoring is not reference. The reply given rests on the theory of deference, which that critic can reject."
+      - "All four relations concern representation. What a model's words do as acts depends on arrangements outside the model that take them up, and the four do not cover it (deleuze-guattari-c7)."
 problems:
   - id: grounding-problem-p1
     question: "Does altering a model's representation of how things are change its predictions for every speaker, while altering its representation of one speaker's standpoint changes its predictions for that speaker only?"
@@ -242,7 +264,7 @@ problems:
     question: "Does a model's knowledge of its own situation depend on context and further training, or does it rise with general knowledge alone?"
     kind: experiment
     test: "Compare base models with their assistant-trained versions on a test of situational awareness, holding general knowledge fixed, as Laine et al. (2024) began to do. If situational awareness is fully predicted by general knowledge, structure and anchoring are not distinct in the way claimed."
-    bears_on: [grounding-problem-c1, grounding-problem-c8]
+    bears_on: [grounding-problem-c12, grounding-problem-c8]
     status: open
   - id: grounding-problem-p4
     question: "Can a closed population of generative models hold its distribution steady over many generations with no original data?"
@@ -311,7 +333,7 @@ Much of the disagreement about grounding comes from running together questions t
 
 The classical formulations treat the first two as a single question and assume that its answer depends on sensorimotor contact, which is a matter of the third and fourth. The replies reviewed in section 3 answer the first or the second and mostly leave the third and fourth aside. [Section 5](#components) argues that the four come apart.
 
-Two further questions are set aside. One is whether a language model understands anything in a sense of "understand" that requires consciousness. Some philosophers hold that all genuine intentionality derives from conscious experience. If they are right, the evidence reviewed here bears on the conditions under which content would be possible and settles nothing about whether it is present ([section 5.4](#objections)). The other is whether a model's output is anyone's assertion, and so whether there is a speaker who can be held to what is said. That question is taken up in the entry on [language and truth](language-and-truth#machine-subject).
+Two further questions are set aside. One is whether a language model understands anything in a sense of "understand" that requires consciousness. Some philosophers hold that all genuine intentionality derives from conscious experience. If they are right, the evidence reviewed here bears on the conditions under which content would be possible and settles nothing about whether it is present ([section 5.4](#objections)). The other is whether a model's output is anyone's assertion, and so whether there is a speaker who can be held to what is said. That question is taken up in the entry on [language and truth](language-and-truth#machine-subject). A related question is what a model's words do as acts, such as advising or ordering. That depends on the institutions and people that take the words up, and it is treated in the entry on [Deleuze and Guattari](deleuze-guattari#language-models).
 
 ## The case against: form without meaning {#form-and-meaning}
 
@@ -549,6 +571,8 @@ In human beings and other animals the four are delivered by the same equipment. 
 
 A *bare* model here means the trained network alone, given a text and producing a continuation. Its condition can be described with the help of an example from David Lewis. Two gods know every true proposition about their world, and neither knows which of the two he is (Lewis 1979; compare Perry 1979). Knowledge of how the world is does not include knowledge of where one is in it. A bare model has a very large and partly accurate representation of the world, and nothing in that representation marks where and when the model itself is. The one exception is the text in front of it, which is the only thing it ever encounters ([section 3.1](#deference)).
 
+Answerability has to be distinguished from the correction that a model undergoes in training. During training each prediction is scored against the text that actually follows, so the model is corrected at every step. What corrects it is the record, and the record is not what the record is about. When training ends, that correction ends as well, and the network that results is answerable to nothing.
+
 Different capacities depend on each of the four.
 
 - The reference of a system's *words* depends on inheritance.
@@ -572,6 +596,8 @@ Two consequences follow. First, grounding is a property of a system in a setting
 
 Second, the model's two relations depend on other people's four. There is something for it to inherit, and its corpus has the structure it has, only because the writers of the corpus were anchored and answerable. That dependence concerns how the relations were acquired. It does not make them less real in the system that has them, any more than a person's reliance on teachers makes her knowledge of geography belong to the teachers.
 
+The division has precedents in the hermeneutic and phenomenological traditions, which studied at length the case of a reader whose whole access to a subject is a written record. Hans-Georg Gadamer held that what is fixed in writing "has detached itself from the contingency of its origin and its author" (Gadamer 2004: 396), which is the condition of inheritance. He also held that a text is not understood until its reader applies it to the reader's own situation, and that experience begins when an expectation is corrected (2004: 307, 348). A bare model has no situation apart from the text before it and undergoes no correction, so on Gadamer's account it would not count as understanding what it reads. Maurice Merleau-Ponty distinguished "a secondary speech which renders a thought already acquired" from "an originating speech which brings it into existence" (Merleau-Ponty 1962: 389), and he held that words of the first kind can serve as they do only because they once functioned as words of the second kind. The distinction between inheriting and originating reference in [section 3.1](#deference) is of that form, and so is the dependence just stated. The passages are examined in [a test of this entry from three continental positions](continental-tests-3#application).
+
 *How the account could be wrong.* The account makes claims that evidence could overturn. If larger models turned out to have representations *more* closely tied to particular languages and particular strings, the argument from constancy would lose its premise. If the internal directions that track truth proved on closer study to be nothing but predictions of the model's own output, the argument from common cause would fail. If a model's knowledge of its own situation rose in step with its general knowledge, and owed nothing to context or to further training, structure and anchoring would not be distinct in the way claimed. And if closed populations of models held their distributions steady indefinitely with no original material, answerability would not be needed for the maintenance of content. On present evidence each of these goes the way the account requires, but none of them is settled.
 
 ### Objections {#objections}
@@ -583,6 +609,8 @@ Second, the model's two relations depend on other people's four. There is someth
 *It is all memorized.* If a model were a vast table of stored continuations, the appearance of structure would be an illusion. The evidence is against the extreme form of this view: there are steps of composition that can be intervened on, there is generalization to cases that were never seen, and there is a shared representation across tasks. The evidence also supports a moderate form of it. Much of what models do rests on local devices that fail on unfamiliar cases ([section 4.1](#toy-worlds)). Structure is present in degree, and the degree is an empirical matter that differs from domain to domain.
 
 *Content requires consciousness.* If intentionality derives from experience, then no finding about structure or history shows that a model's states have content. The entry's conclusions are to be read conditionally. They concern the relations that theories of content not based on consciousness take to constitute it. Someone who holds the experiential view can accept the four relations as the functional conditions of content and regard a further condition as unmet. What that view cannot do is rescue the classical arguments, which claimed to show the absence of meaning from the absence of sensory contact. If consciousness is what is missing, that needs its own argument.
+
+*Nothing is at stake for the system.* A family of arguments that descends from Heidegger holds that things are meaningful only for a being to which something matters. Hubert Dreyfus argued that intelligence depends on a body with needs, and John Haugeland argued that knowledge of objects requires a commitment in which the knower stands to lose something if the world does not cooperate (Dreyfus 1972; Haugeland 1998; see the entry on [phenomenology](phenomenology#breakdown)). This objection turns on none of the four relations. It also differs from the objection from consciousness, because a stake is defined by what a system pursues and can fail at, and the definition does not mention experience. It bears most directly on answerability. As defined in [section 5.3](#components), answerability requires a route by which the way things are corrects the system, and a thermostat has such a route. On the Heideggerian view nothing corrects a thermostat, because nothing counts as a failure for it: an error is an error for a system only in relation to ends that are the system's own. The entry grants that this is a further condition, and that its definition of answerability states only the causal part of what that tradition means by correction. The theories of content on which [section 3.3](#teleosemantics) relied hold that a state can be in error once it has acquired a function through a history of selection, with no need for a stake, and the Heideggerian denies that such a history is enough. The verdict on the bare model is the same on either view, since a bare model has no route of correction and nothing at stake. For a model with tools the two views can give different verdicts, and the entry on phenomenology proposes an experiment that bears on the choice between them: a tool the system is using is made to fail, and the question is whether the system reorganizes its activity around the purpose the tool served.
 
 *The labels are ours.* The "Texas feature" is so called by the researchers, and the worry is that content is being read in. The labels are hypotheses, and intervention tests them: replacing one such state with another changes the output as the hypothesis predicts. A residual indeterminacy remains at fine grain, as it does for the states of animals and infants, but the claims of this section need only the coarse distinctions that intervention can test.
 
@@ -621,7 +649,7 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 3. *Unity.* Is the patchwork character of current world models a passing limitation, or is it what prediction from a record tends to produce? What would a requirement of unity on a model's representations look like, and can it be imposed by training?
 4. *Anchoring without perception.* Is the context of a conversation a genuine here and now, or a description of one? How much anchoring do tools and memory supply, and is there a threshold at which a system should be said to have a position in the world?
 5. *The chain of use.* As models come to write a growing share of what is read, and of what later models are trained on, they become links in the chains through which words are passed on. Does reference remain anchored if fewer of the links are occupied by speakers with dealings of their own?
-6. *A fifth relation.* Do the four relations exhaust what grounding requires, or is conscious experience a further condition? This entry does not decide the question.
+6. *A fifth relation.* Do the four relations exhaust what grounding requires? Two further conditions have been proposed: conscious experience, and something's being at stake for the system ([section 5.4](#objections)). This entry does not decide the question.
 
 ## Bibliography
 
@@ -645,14 +673,17 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Dennett, D. C., 1987, *The Intentional Stance*, Cambridge, MA: MIT Press.
 - Dohmatob, E., Y. Feng, A. Subramonian, and J. Kempe, 2025, "Strong Model Collapse," in *International Conference on Learning Representations (ICLR 2025)*, arXiv:2410.04840.
 - Dretske, F., 1981, *Knowledge and the Flow of Information*, Cambridge, MA: MIT Press.
+- Dreyfus, H. L., 1972, *What Computers Can't Do: A Critique of Artificial Reason*, New York: Harper and Row.
 - Farrell, H., A. Gopnik, C. Shalizi, and J. Evans, 2025, "Large AI Models Are Cultural and Social Technologies," *Science*, 387(6739): 1153–1156.
 - Firth, J. R., 1957, "A Synopsis of Linguistic Theory, 1930–1955," in *Studies in Linguistic Analysis*, Oxford: Blackwell, 1–32.
+- Gadamer, H.-G., 2004, *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London: Continuum. First published in German in 1960.
 - Gerstgrasser, M., R. Schaeffer, A. Dey, R. Rafailov, and others, 2024, "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data," arXiv:2404.01413.
 - Gurnee, W., N. Sofroniew, A. Pearce, and others, 2026, "Verbalizable Representations Form a Global Workspace in Language Models," *Transformer Circuits Thread*, July 2026.
 - Gurnee, W. and M. Tegmark, 2024, "Language Models Represent Space and Time," in *International Conference on Learning Representations (ICLR 2024)*, arXiv:2310.02207.
 - Harnad, S., 1990, "The Symbol Grounding Problem," *Physica D*, 42(1–3): 335–346.
 - Harnad, S., 2025, "Language Writ Large: LLMs, ChatGPT, Meaning, and Understanding," *Frontiers in Artificial Intelligence*, 7: 1490698.
 - Harris, Z. S., 1954, "Distributional Structure," *Word*, 10(2–3): 146–162.
+- Haugeland, J., 1998, *Having Thought: Essays in the Metaphysics of Mind*, Cambridge, MA: Harvard University Press.
 - Huh, M., B. Cheung, T. Wang, and P. Isola, 2024, "Position: The Platonic Representation Hypothesis," in *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, arXiv:2405.07987.
 - Jha, R., C. Zhang, V. Shmatikov, and J. X. Morris, 2025, "Harnessing the Universal Geometry of Embeddings," in *Advances in Neural Information Processing Systems 38 (NeurIPS 2025)*, arXiv:2505.12540.
 - Joshi, N., J. Rando, A. Saparov, N. Kim, and H. He, 2024, "Personas as a Way to Model Truthfulness in Language Models," arXiv:2310.18168.
@@ -674,6 +705,7 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Marjieh, R., I. Sucholutsky, P. van Rijn, N. Jacoby, and T. L. Griffiths, 2024, "Large Language Models Predict Human Sensory Judgments Across Six Modalities," *Scientific Reports*, 14, doi:10.1038/s41598-024-72071-1.
 - Marks, S. and M. Tegmark, 2024, "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets," arXiv:2310.06824.
 - McCoy, R. T., S. Yao, D. Friedman, M. D. Hardy, and T. L. Griffiths, 2024, "Embers of Autoregression: Understanding Large Language Models Through the Problem They Are Trained to Solve," arXiv:2309.13638.
+- Merleau-Ponty, M., 1962, *Phenomenology of Perception*, translated by C. Smith, London: Routledge and Kegan Paul. First published in French in 1945.
 - Merrill, W., Y. Goldberg, R. Schwartz, and N. A. Smith, 2021, "Provable Limitations of Acquiring Meaning from Ungrounded Form: What Will Future Language Models Understand?," *Transactions of the Association for Computational Linguistics*, 9: 1047–1060.
 - Merullo, J., L. Castricato, C. Eickhoff, and E. Pavlick, 2023, "Linearly Mapping from Image to Text Space," in *International Conference on Learning Representations (ICLR 2023)*, arXiv:2209.15162.
 - Mikolov, T., Q. V. Le, and I. Sutskever, 2013, "Exploiting Similarities among Languages for Machine Translation," arXiv:1309.4168.
