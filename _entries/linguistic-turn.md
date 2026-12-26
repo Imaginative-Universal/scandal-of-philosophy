@@ -16,6 +16,8 @@ related:
   - transcendental-arguments
   - structuralism
   - language-and-thought
+  - phenomenology
+  - deleuze-guattari
 positions:
   - author: Herder
     work: Treatise on the Origin of Language
@@ -50,6 +52,11 @@ positions:
     year: 1921
     stance: "The limits of my language mean the limits of my world."
     section: tractatus
+  - author: Merleau-Ponty
+    work: Phenomenology of Perception
+    year: 1945
+    stance: "Subjectivity constitutes neither the world nor the word."
+    section: french
   - author: Heidegger
     work: Letter on Humanism
     year: 1947
@@ -86,6 +93,12 @@ positions:
     year: 1967
     stance: "Philosophical problems may be solved by reforming language or understanding it better."
     section: davidson-rorty
+  - author: Derrida
+    work: Speech and Phenomena
+    year: 1967
+    stance: "A sign that took place only once would not be a sign."
+    reply: Rejects Husserl
+    section: french
   - author: Apel
     work: Transformation of Philosophy
     year: 1973
@@ -124,6 +137,11 @@ positions:
     year: 1991
     stance: "The linguistic turn sought a substitute for Kant's transcendental standpoint."
     section: davidson-rorty
+  - author: Deleuze and Guattari
+    work: What Is Philosophy?
+    year: 1991
+    stance: "Philosophy finds no refuge in communication, which creates consensus and not concepts."
+    section: french
   - author: McDowell
     work: Mind and World
     year: 1994
@@ -160,6 +178,7 @@ claims:
       - "The five functions (form, unity, necessity, limit, spontaneity) are this entry's division of Kant's doctrine, and a different division would sort the authors differently."
       - "Hamann may not belong to the line, if he only denied that reason can be purified and proposed no successor (linguistic-turn-p1)."
       - "Frege's motive was the objectivity of thought against psychologism, and he did not present his work as a revision of Kant."
+      - "Merleau-Ponty and Deleuze and Guattari declined the transfer, so the history is of one development among several (continental-tests-4#declined)."
   - id: linguistic-turn-c2
     claim: "No account of language can hold all three of the following: that a language is public, historical, and learned; that it supplies the conditions under which anything can be an object of thought or knowledge for its speakers; and that those conditions cannot be explained or corrected by knowledge of the objects they make possible."
     level: 4
@@ -177,19 +196,21 @@ claims:
       - "The second premise assumes that speakers find things out in a way their language has not already fixed. A defender of the strong thesis denies this, so the premise needs the independent support offered in linguistic-turn-c5."
       - "Friedman's account may show that a principle can be constitutive and revisable without becoming an ordinary hypothesis, in which case giving up priority does not weaken constitution to mediation (linguistic-turn-p5)."
   - id: linguistic-turn-c3
-    claim: "The main positions in the history differ in which of the three statements they give up: the *Tractatus*, structuralism after Saussure, the later Heidegger on the strong reading, and Apel give up publicity; Carnap, Kuhn, Foucault, and Gadamer give up priority; Quine, Davidson, Rorty, and the later Putnam and Habermas give up constitution."
+    claim: "The main positions in the history differ in which of the three statements they give up: the *Tractatus*, structuralism after Saussure, the later Heidegger on the strong reading, and Apel give up publicity; Carnap, Kuhn, Foucault, and Gadamer give up priority; Quine, Davidson, Rorty, the later Putnam and Habermas, and, for other reasons, Merleau-Ponty and Deleuze and Guattari give up constitution."
     level: 0
     status: claimed
     premises:
       - "The language of the *Tractatus* has no history and needs no second speaker (5.6–5.64)."
       - "Apel's presuppositions of argument belong to an ideal and unlimited community of communication."
-      - "Carnap's frameworks are chosen and replaced on practical grounds, and Gadamer's prior judgments are tested against the subject matter of a text."
+      - "Carnap's frameworks are chosen and replaced on practical grounds, and Gadamer's prior judgments are tested against the subject matter of a text (*Truth and Method*, pp. 270 and 294 of the 2004 Continuum printing; continental-tests-4#targets)."
+      - "Merleau-Ponty: subjectivity 'does not constitute the world,' and 'nor does it constitute the word' (*Phenomenology of Perception* 403). Deleuze and Guattari: content 'has a form of its own' (*A Thousand Plateaus* 86). Both keep a public language (continental-tests-4#declined)."
       - "Rorty treats 'our language, our conscience, our community' as 'products of time and chance' (1986)."
     section: trilemma
     depends_on: [linguistic-turn-c2]
     objections:
       - "Each placement rests on a disputed reading. Most interpreters of Heidegger reject the strong reading (Wrathall 2025), Gadamer's sentence about being and language has a strong and a modest reading, and Kuhn's later work qualifies his earlier claims."
       - "The later Wittgenstein has no single place in the sorting, since the reading of Williams puts him with the first group and the natural-history reading with the last."
+      - "Derrida's repeatability of signs is placed with the positions that give up publicity on the strength of one argument in *Speech and Phenomena* (continental-tests-4#husserl), and the entry has not examined his other works for this purpose."
       - "Saussure's own *langue* is learned, inherited, and deposited by use, so it keeps publicity. The abstraction from speakers and history belongs to the editors' closing sentence of the *Course* and to Hjelmslev (structuralism-c4). The claim therefore names structuralism after Saussure, and which structuralists that covers is a question for the entry on structuralism."
   - id: linguistic-turn-c4
     claim: "The arguments by which the linguistic turn defeated the philosophy of consciousness (Hamann's argument against pure reason, the private language argument, Sellars's argument against the given, and triangulation) have the form of Kant's Refutation of Idealism and not of his Deduction, so they establish that the individual mind depends on public language and give no support to the thesis that objects depend on language."
@@ -199,6 +220,7 @@ claims:
       - "Kant: the representation of something persisting is not a persisting representation (Bxli n.)."
       - "Wittgenstein: an interpretation of a rule does not determine its application (*Philosophical Investigations* §§198, 201), and in the private case 'whatever is going to seem correct to me is correct' (§258)."
       - "An argument whose conclusion is that something inner depends on an outer standard has no consequence about whether outer things depend on that standard."
+      - "A fifth argument, which the entry did not choose, has the same form: Derrida's argument against Husserl makes the presence of an experience depend on retention and repeatability and implies nothing about objects (*Speech and Phenomena* 50, 64, 67; continental-tests-4#husserl)."
     section: object-side
     depends_on: [external-world-c2, self-knowledge-c2]
     objections:
@@ -233,8 +255,9 @@ claims:
       - "The conclusion of linguistic-turn-c5."
     section: things
     depends_on: [linguistic-turn-c5]
+    other_reading: "Read 'the identity of things' as the identity of the objects of a discourse. On Foucault's account the rules of a discourse fix that identity, things themselves are set aside as a decision of method, and the rules of a past discourse remain in the record for a later describer to get right or wrong (*The Archaeology of Knowledge* 47, 49, 125). On this reading the contradiction disappears. The entry does not reject the reading; it holds that a position so read makes no claim about what confers the identity of things, and so is not the thesis refuted. (continental-tests-4#targets)"
     objections:
-      - "The strong reading of Humboldt's sentence is disputed. If he meant only that language shapes how objects are presented, the refutation has no target in his text, and the nearest remaining target is Foucault's archaeology, whose text the entry has not checked for this purpose."
+      - "The strong reading of Humboldt's sentence is disputed. If he meant only that language shapes how objects are presented, the refutation has no target in his text. Foucault's archaeology is not a target either, since it holds neither half of the contradiction (*The Archaeology of Knowledge* 47, 125, 127, 130). The nearest remaining target is the later Heidegger on the strong reading (*On the Way to Language* 63), which most interpreters reject and which his own next lines warn against (continental-tests-4#targets). So the claim states what follows from the strong form and has no undisputed holder."
       - "A defender can accept the solipsism of the present consensus as an anti-realism about the past. The claim then states the cost of the position and refutes nothing."
   - id: linguistic-turn-c7
     claim: "The question whether the subject or language is the condition of knowledge runs several questions together: Kant's 'unity' covers the unity of the world and the unity of a thinker's commitments, and content has two sources, perception and testimony. Language takes over form and inherited content, and the remaining functions belong to perception, to the world, and to the individual speaker."
@@ -248,6 +271,7 @@ claims:
     section: remainder
     depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c16]
     objections:
+      - "The division has a predecessor. Merleau-Ponty denied constitution to the subject and to language together and gave the work to perception and the body (*Phenomenology of Perception* 403; continental-tests-4#declined), so the claim is new only in its list of functions and in the assignment of each."
       - "The division leaves necessity without a bearer, and an account that cannot say where the necessity of logic and mathematics comes from has not replaced Kant's."
       - "Brandom holds that a speaker's commitments are statuses conferred by others who keep track of them. If so, the unity of commitment belongs to the community after all."
       - "The statement that the unity of the world belongs to the world restates realism. The argument for it is linguistic-turn-c5, with that claim's limits."
@@ -445,6 +469,12 @@ Michel Foucault's *The Order of Things* (1966) uses the term "historical a prior
 
 A second criticism from inside the tradition is Lafont's. *The Linguistic Turn in Hermeneutic Philosophy* (1999) traces the difficulty to one assumption that runs from Hamann, Herder, and Humboldt to Heidegger and Gadamer. In the summary of her companion book on Heidegger, it is "the assumption that meaning determines reference" (Lafont 2002). If the meanings of a language fix what its speakers can refer to, then what the speakers encounter is settled in advance by their language, whose disclosure of the world "acquires a quasi-transcendental status" and cannot be corrected by experience. Lafont's remedy comes from the theories of reference developed by Putnam, Kripke, and Donnellan, on which speakers can refer to a thing about which most of their beliefs are false. On such a theory the understanding built into a language "is de-transcendentalized." It becomes a set of fallible assumptions about things that the speakers can refer to in any case, and the variety of such understandings "does not lead to relativism or incommensurability, but just to fallibilism" (Lafont 2002). The entry on [semantic externalism](semantic-externalism) examines those theories.
 
+### Husserl's critics, and two who declined {#french}
+
+In Germany and France the philosophy of consciousness that the turn had before it was Edmund Husserl's, which is the subject of the entry on [phenomenology](phenomenology). Husserl held, as Jacques Derrida reports him, that in solitary mental life a meaning is present to the thinker without the help of signs. Derrida's *Speech and Phenomena* (1967) argues against this from two of Husserl's own commitments. A sign is a sign only if it can be repeated: "A sign which would take place but 'once' would not be a sign" (1973: 50). And the present moment of experience, on Husserl's account of time, is compounded with the retention of what has just passed and the expectation of what is coming, neither of which is present (64). Derrida concludes that the presence of an experience to the one who has it is made possible by repeatability, by "the constitution of a trace in the most universal sense" (67). The entry on [language and truth](language-and-truth#derrida) examines what he built on this result.
+
+Two French philosophers declined the transfer. Maurice Merleau-Ponty's *Phenomenology of Perception* (1945) denies that consciousness is subordinate to any empirical language, and it also denies that the subject is the source of the order of experience: subjectivity "does not constitute the world," and "nor does it constitute the word" (1962: 403). He gives that work to perception and the body. Gilles Deleuze and Félix Guattari reject Kant's subject and reject its replacement by a community of communication: "Nor does philosophy find any final refuge in communication, which only works under the sway of opinions in order to create 'consensus' and not concepts" (1994: 6). They also deny that language gives form to what it speaks about, since content "has a form of its own" (1987: 86). The entry on [Deleuze and Guattari](deleuze-guattari) sets out their position.
+
 ### Davidson and Rorty {#davidson-rorty}
 
 Donald Davidson's criticism came from the analytic side and went further. "On the Very Idea of a Conceptual Scheme" (1974) argues that the picture shared by Humboldt, Carnap, and Kuhn, in which different languages organize a common content in different ways, cannot be made intelligible. We could recognize something as a language only by interpreting it, and interpreting it requires finding its speakers right, in the main, about a world we share with them. A world-view that differed from ours throughout could therefore never be identified as one. Davidson adds that if the idea of many schemes makes no sense, neither does the idea that all speakers share one. A later essay denies the other assumption of that picture, that the speakers of a language share a system of rules: "there is no such thing as a language, not if a language is anything like what many philosophers and linguists have supposed" (Davidson 1986: 446). What speakers have is an ability to work out what another person means on an occasion, and Davidson says that this erases "the boundary between knowing a language and knowing our way around in the world generally." If he is right, the shared system of rules that was to succeed Kant's subject does not exist.
@@ -512,18 +542,18 @@ A Kantian will reply that this confuses the order of time with the order of just
 
 Three positions result, one for each statement given up.
 
-*Giving up publicity.* "Language" then means what any language must have. This is the logical form of the *Tractatus*, the system of signs as structuralists after Saussure studied it, apart from speakers and history, the language that "speaks" before any speaker on the strong reading of the later Heidegger, and the presuppositions of argument in Apel's ideal community. The "we" without a contrast in Williams's reading of Wittgenstein belongs here too. Saussure's own *langue* does not, since it is learned, inherited, and deposited by use, and the entry on [structuralism](structuralism#autonomy) argues that his claim of its autonomy meets a version of this trilemma. Conditions of this kind can satisfy statement 3, since they are not things that anyone encounters. The first cost is that Hamann's objection returns, because a language purified of tradition, usage, and sound is the pure reason that he said did not exist. The second is that the position differs from Kant's mainly in name, because Kant derived the categories from the forms of judgment, and these are the forms that any language capable of expressing judgments must have. The third is that the gains that came from publicity are forfeited. The fourth is that nothing established about language in this sense can be transferred to German, or to the discourse of a period, so the position supports no thesis about the power of a particular community's language over what is real.
+*Giving up publicity.* "Language" then means what any language must have. This is the logical form of the *Tractatus*, the system of signs as structuralists after Saussure studied it, apart from speakers and history, the language that "speaks" before any speaker on the strong reading of the later Heidegger, and the presuppositions of argument in Apel's ideal community. The "we" without a contrast in Williams's reading of Wittgenstein belongs here too, and so does the repeatability of signs in general to which Derrida appeals. Saussure's own *langue* does not, since it is learned, inherited, and deposited by use, and the entry on [structuralism](structuralism#autonomy) argues that his claim of its autonomy meets a version of this trilemma. Conditions of this kind can satisfy statement 3, since they are not things that anyone encounters. The first cost is that Hamann's objection returns, because a language purified of tradition, usage, and sound is the pure reason that he said did not exist. The second is that the position differs from Kant's mainly in name, because Kant derived the categories from the forms of judgment, and these are the forms that any language capable of expressing judgments must have. The third is that the gains that came from publicity are forfeited. The fourth is that nothing established about language in this sense can be transferred to German, or to the discourse of a period, so the position supports no thesis about the power of a particular community's language over what is real.
 
 *Giving up priority.* Language is then historical and supplies conditions for objects, and it is admitted that these conditions lie within reach of the knowledge they condition. Carnap's frameworks, Kuhn's lexicons, Foucault's historical a priori, and Gadamer's prior judgments are of this kind. The question for this position is whether what is conditioned can correct the conditions. If it can, as Gadamer on the modest reading, Friedman, and Lafont all hold, then the conditions behave as presuppositions that are held fixed while other claims are tested and are revised when enough goes wrong. They may differ from ordinary beliefs in their function, as Friedman argues. But the objects must then be available to do the correcting, and so they are not made what they are by the conditions. Statement 2 has weakened into the claim that a language supplies the means of describing and classifying objects, which the entry on [language and truth](language-and-truth#the-claims) calls the mediation thesis and accepts. If what is conditioned cannot correct the conditions, each language has a world of its own. Davidson's argument that a world-view wholly different from ours could not be identified as a world-view tells against this. The position also leaves unexplained the facts from which Humboldt began, that people learn second languages and that languages change when their speakers meet new things. And it is an empirical idealism in the sense explained [above](#losses).
 
-*Giving up constitution.* A language is then a practice of human beings among the things they deal with. It is necessary for many kinds of thought and for all inherited knowledge, and it does not supply the conditions under which there are objects. Quine, Davidson, Rorty, Putnam after he abandoned internal realism (1994), and Habermas after 1999 hold versions of this. The cost is the one Rorty stated: philosophy gains no subject matter of its own and no special method by attending to language. The necessity that grammar seemed to explain also has to be explained in another way or given up.
+*Giving up constitution.* A language is then a practice of human beings among the things they deal with. It is necessary for many kinds of thought and for all inherited knowledge, and it does not supply the conditions under which there are objects. Quine, Davidson, Rorty, Putnam after he abandoned internal realism (1994), and Habermas after 1999 hold versions of this. Merleau-Ponty and Deleuze and Guattari held it earlier and for other reasons: Merleau-Ponty because perception has ordered the world before anyone speaks, and Deleuze and Guattari because bodies have a form of their own. The cost is the one Rorty stated: philosophy gains no subject matter of its own and no special method by attending to language. The necessity that grammar seemed to explain also has to be explained in another way or given up.
 
 | Statement given up | Positions | Main cost |
 |---|---|---|
-| Publicity | *Tractatus*; structuralism after Saussure; later Heidegger (strong reading); Apel; Williams's "we" | Kant's position under a new name, with the gains of the turn forfeited |
+| Publicity | *Tractatus*; structuralism after Saussure; later Heidegger (strong reading); Apel; Williams's "we"; Derrida's repeatability | Kant's position under a new name, with the gains of the turn forfeited |
 | Priority, with correction allowed | Gadamer (modest reading); Carnap as read by Friedman; Lafont | constitution weakens to mediation |
 | Priority, with correction denied | Humboldt (strong reading); Kuhn at his most radical; Heidegger as read by Lafont | many worlds, none identifiable from another; empirical idealism |
-| Constitution | Quine; Davidson; Rorty; later Putnam; later Habermas; Williamson | no special subject matter for philosophy; necessity unexplained |
+| Constitution | Merleau-Ponty; Deleuze and Guattari; Quine; Davidson; Rorty; later Putnam; later Habermas; Williamson | no special subject matter for philosophy; necessity unexplained |
 
 The entry takes the last position. Its reason is that the first statement is true, and that the facts it reports are the ones any account of language has to begin from. The first position remains open as an inquiry into what any language must have, which is Kant's own inquiry carried out on sentences, and nothing here counts against it.
 
@@ -542,6 +572,8 @@ The third step is where the resemblance is closest. Kant answers the suggestion 
 > The representation of something persisting in existence is not the same as a persisting representation. A representation can be very changeable and variable, as all our representations are, even those of matter, and yet relate to something persisting, which must therefore be a thing distinct from all my representations and external. (Bxli n., as translated in the entry on transcendental idealism)
 
 Wittgenstein answers the suggestion that an interpretation of a rule would fix how the rule applies. An interpretation is one more formulation, which can itself be applied in different ways (§§198, 201), and a remembered sample of a sensation cannot check a present use of the sign, because the memory is what is in question (§§258, 265). In both arguments an inner stand-in for the standard fails for the same reason. Bennett (1966) and Hacker (1972) noticed the kinship between the two arguments, and since Stroud (1968) arguments of both kinds have been discussed together as transcendental arguments.
+
+A fifth argument, from the [French line](#french), has the same form. Derrida's argument against Husserl makes the presence of an experience to its subject depend on retention and on the repeatability of signs, which are not present, and it implies nothing about whether objects depend on language. Derrida himself goes on to say that "the thing itself always escapes" (1973: 104), which is a conclusion about objects that the argument does not support. The case differs from the other four in that what the mind is made to depend on is repeatability in general and not a public language.
 
 The first consequence is that these arguments establish the dependence of the individual mind on public language, which is a conclusion about the mind. They refute, from a second direction, the thesis that knowledge of one's own mind is prior to knowledge of anything else, which the entry on the [external world](external-world#priority) calls the priority thesis.
 
@@ -569,11 +601,15 @@ Anyone who holds that the identity of things is conferred by language must there
 
 The argument is Kant's Refutation applied to a community in place of an individual. Kant argued that my consciousness of the order of my own states requires something that persists and is distinct from those states. The claim here is that a community's knowledge of the order of its own usages requires something that persists and is distinct from those usages. The entry on transcendental idealism argues from the persistence of [signs](transcendental-idealism#signs) to a similar conclusion. The present argument reaches it from the things that signs are applied to.
 
+A test of this claim against the texts found no author who holds the strong form beyond dispute ([continental tests](continental-tests-4#targets)). Foucault sets things aside as a decision of method, and what the rules of a discourse fix, on his account, is the identity of its objects as objects of that discourse. The strong readings of Humboldt and of the later Heidegger are both contested. The claim therefore says what follows from the strong form, and it serves as a test of readings: a reading that attributes both theses to one of these authors attributes an inconsistency to that author.
+
 A defender can accept the conclusion and give up realism about past meaning, in which case the argument shows only what that position costs. A reply of Stroud's kind is available here as it is against Kant: perhaps we must think of things as persisting independently of usage without their doing so. The argument also leaves untouched those readers of Wittgenstein, McDowell (1984) among them, who never took agreement to be the standard and for whom a practice includes the things it deals with. It supports them against the communal reading. Finally, it does not show what the persisting things are like, a limit it shares with the argument about traces in the entry on the external world.
 
 ### Where the functions went {#remainder}
 
 If language cannot hold the position of Kant's subject, the functions on the list need to be accounted for one at a time. **The entry claims that they have no single successor, and that the question "the subject or language?" divides into several questions with different answers.**
+
+Merleau-Ponty anticipated the outline of this result in 1945, when he denied constitution to the subject and to language together and gave the ordering of experience to perception and the body (see [above](#french)). What is added here is the list of functions and the assignment of each one.
 
 Form went to public language, and this is what the turn got right. The concepts a thinker uses, and the inferences she treats as good, come to her with the language she learns. They come as an inheritance that can be revised and not, as Kant held, as forms that every thinker must have.
 
@@ -623,13 +659,16 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Carnap, R., 1950, "Empiricism, Semantics, and Ontology," *Revue Internationale de Philosophie*, 4(11): 20–40.
 - Davidson, D., 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20.
 - Davidson, D., 1986, "A Nice Derangement of Epitaphs," in E. Lepore (ed.), *Truth and Interpretation: Perspectives on the Philosophy of Donald Davidson*, Oxford: Blackwell, 433–446.
+- Deleuze, G., and F. Guattari, 1980, *Mille plateaux*, Paris: Minuit. Translated as *A Thousand Plateaus* by B. Massumi, Minneapolis: University of Minnesota Press, 1987. Cited by the page of the translation.
+- Deleuze, G., and F. Guattari, 1991, *Qu'est-ce que la philosophie?*, Paris: Minuit. Translated as *What Is Philosophy?* by H. Tomlinson and G. Burchell, New York: Columbia University Press, 1994. Cited by the page of the translation.
 - Denson, S., 2025, "On the Very Idea of a (Synthetic) Conceptual Scheme," *Philosophy & Digitality*, 2(1): 199–216.
+- Derrida, J., 1967, *La Voix et le phénomène*, Paris: Presses Universitaires de France. Translated as *Speech and Phenomena* by D. B. Allison, Evanston: Northwestern University Press, 1973. Cited by the pages of the translation.
 - Dummett, M., 1993, *Origins of Analytical Philosophy*, London: Duckworth.
 - Fazi, M. B., 2024, "The Computational Search for Unity: Synthesis in Generative AI," *Journal of Continental Philosophy*, 5(1): 31–56.
 - Fazi, M. B., 2025, "A Transcendental Philosophy of Large Language Models," *Philosophy & Digitality*.
 - Forster, M. N., 2022, "Johann Gottfried von Herder," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), substantive revision of May 19, 2022, <https://plato.stanford.edu/entries/herder/>.
 - Foucault, M., 1966, *Les Mots et les choses*, Paris: Gallimard. Translated as *The Order of Things: An Archaeology of the Human Sciences*, New York: Pantheon, 1970.
-- Foucault, M., 1969, *L'Archéologie du savoir*, Paris: Gallimard. Translated as *The Archaeology of Knowledge* by A. M. Sheridan Smith, New York: Pantheon, 1972.
+- Foucault, M., 1969, *L'Archéologie du savoir*, Paris: Gallimard. Translated as *The Archaeology of Knowledge* by A. M. Sheridan Smith, New York: Pantheon, 1972. Cited by the pages of the translation.
 - Frege, G., 1884, *Die Grundlagen der Arithmetik*, Breslau: Koebner. Translated as *The Foundations of Arithmetic* by J. L. Austin, Oxford: Blackwell, 1950. Cited by section.
 - Friedman, M., 2001, *Dynamics of Reason*, Stanford: CSLI Publications.
 - Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, New York: Crossroad, 1989.
@@ -642,6 +681,7 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Hamann, J. G., 2007, *Writings on Philosophy and Language*, ed. and trans. K. Haynes, Cambridge: Cambridge University Press.
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962. Cited by the pagination of the German edition.
 - Heidegger, M., 1947, "Brief über den Humanismus," in *Wegmarken* (*Gesamtausgabe*, vol. 9), Frankfurt: Klostermann, 1976. Translated as "Letter on Humanism" in *Basic Writings*, ed. D. F. Krell, New York: Harper and Row, 1977.
+- Heidegger, M., 1959, *Unterwegs zur Sprache*, Pfullingen: Neske. Translated as *On the Way to Language* by P. D. Hertz, New York: Harper and Row, 1971. Cited by the page of the translation.
 - Heidegger, M., 1971, *Poetry, Language, Thought*, trans. A. Hofstadter, New York: Harper and Row.
 - Herder, J. G., 1772, *Abhandlung über den Ursprung der Sprache*, Berlin: Voss. Translated as "Treatise on the Origin of Language" in *Philosophical Writings*, ed. and trans. M. N. Forster, Cambridge: Cambridge University Press, 2002.
 - Humboldt, W. von, 1836, *Über die Verschiedenheit des menschlichen Sprachbaues und ihren Einfluss auf die geistige Entwicklung des Menschengeschlechts*, Berlin: Dümmler. Translated as *On Language: On the Diversity of Human Language Construction and Its Influence on the Mental Development of the Human Species* by P. Heath, ed. M. Losonsky, Cambridge: Cambridge University Press, 1999. Cited by section.
@@ -659,6 +699,7 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Malpas, J., and N. Keane, 2026, "Hans-Georg Gadamer," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), substantive revision of November 17, 2026, <https://plato.stanford.edu/entries/gadamer/>.
 - McDowell, J., 1984, "Wittgenstein on Following a Rule," *Synthese*, 58(3): 325–363.
 - McDowell, J., 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
+- Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962. Cited by the page of the translation.
 - Messling, M., 2022, "Wilhelm von Humboldt," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), substantive revision of May 24, 2022, <https://plato.stanford.edu/entries/wilhelm-humboldt/>.
 - Michalska, A., 2019, "Does Philosophy Require De-Transcendentalization? Habermas, Apel, and the Role of Transcendentals in Philosophical Discourse and Social-Scientific Explanation," *Acta Universitatis Lodziensis. Folia Philosophica. Ethica-Aesthetica-Practica*, 34: 11–30.
 - Nietzsche, F., 1886, *Jenseits von Gut und Böse*, Leipzig: Naumann. Translated as *Beyond Good and Evil* by J. Norman, ed. R.-P. Horstmann and J. Norman, Cambridge: Cambridge University Press, 2002. Cited by section.
