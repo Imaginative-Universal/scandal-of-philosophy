@@ -20,6 +20,7 @@
       <a href="{{ '/results/' | relative_url }}"{% if page.url == "/results/" %} aria-current="page"{% endif %}>Results</a>
       <a href="{{ '/problems/' | relative_url }}"{% if page.url == "/problems/" %} aria-current="page"{% endif %}>Open problems</a>
       {% endif %}
+      {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}<a href="{{ method.url | relative_url }}"{% if page.url == method.url %} aria-current="page"{% endif %}>Method</a>{% endif %}
       <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
     </nav>
   </div>

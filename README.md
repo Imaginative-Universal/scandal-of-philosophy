@@ -124,3 +124,11 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
 - `assets/fonts/`: Source Serif 4 and Source Sans 3, under the SIL Open Font License
+
+## Sources not yet checked
+
+`_data/unchecked.yml` lists, by slug, the quotations and references that an entry's source log says have not been matched against a source. The `/sources/` page prints it. When you add an entry, add its list. An entry without one is described on that page as unchecked. Remove an item once it has been checked, and update `as_of`.
+
+## The method essay
+
+`method.md` is laid out like an entry (`layout: entry`, `kind: essay`) but is not part of the table of contents. Its diagrams are in `assets/img/method/`. The links to it in the menu, on the home page, and on the About page appear because a page with `slug: method` exists.

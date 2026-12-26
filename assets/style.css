@@ -151,3 +151,10 @@ img { max-width: 100%; height: auto; }
   body { font-size: 11pt; }
   h2, h3 { break-after: avoid; }
 }
+
+/* Diagrams: on a phone they keep a readable size and scroll sideways. */
+.text p:has(> img:only-child) { overflow-x: auto; }
+.text p > img:only-child { display: block; width: 100%; min-width: 36rem; height: auto; }
+.text pre { overflow-x: auto; padding: .9rem 1rem; background: #f4f6f8; font-size: .82rem; line-height: 1.5; }
+.text code { font-size: .88em; }
+.text pre code { font-size: inherit; }
