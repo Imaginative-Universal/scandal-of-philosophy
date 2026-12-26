@@ -160,5 +160,6 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "The proofs mentioned in the sections on deflationism and on ideal agreement were accepted by Lean, but the files are not yet in the public repository, and no one outside the project has confirmed that the formal statements say what the entry says."
+    - "The formal version of Fitch’s argument failed an audit and is being rewritten, so the first claim rests on the published proof."
+    - "The proof mentioned in the section on deflationism was accepted by Lean, but the file is not yet in the public repository, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
