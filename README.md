@@ -52,6 +52,20 @@ To link to another entry, use its slug: `[transcendental idealism](transcendenta
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## Links between entries
+
+A writer links to another entry in the text, as described above. `_plugins/crosslinks.rb` adds the rest when the site is built, so the entries need no markup:
+
+- **Terms.** `_data/terms.yml` lists terms with a short explanation and the section that treats each one best. In every numbered section of an entry, the first use of a term links to that section, with the explanation as a rollover note. Headings, quotations, tables, notes, and bibliographies are left alone. The `/terms/` page lists all the terms and the entries that use them.
+- **Connected sections.** `_data/connections.yml` lists pairs of sections that illuminate each other, with a sentence that says why. Both sections end with a "See also" line that leads to the other.
+- **Links back.** When a writer links to a section, that section lists the place the link came from, under "Linked from". An older entry thus leads to a newer one that cites it, without being edited.
+
+A term or pair may name an entry that does not exist yet. It takes effect when the entry is added.
+
+After adding or revising an entry, run `ruby scripts/suggest_links.rb <slug>`. It proposes pairs of sections that share much vocabulary and are not linked, names phrases that may deserve to be terms, and lists the entry's sections that nothing connects to the rest. Without a slug it reports on the whole site, and every push to `main` puts that report in the summary of the workflow run. The proposals need a reader's judgment. Add a pair only if you can write a reason that helps someone at either end, and put a pair that you reject under `declined` so that it is not proposed again. A shared topic is not enough of a reason.
+
+`ruby scripts/suggest_links.rb --check` finds terms and pairs that name a section their entry does not have, as happens when a section's id is changed. The publishing workflow runs it and stops if there are any.
+
 ## The map
 
 The page at `/map/` draws the philosophers, claims, premises, objections, open problems, and positions of every entry, and what connects them. It is rebuilt from the entries each time the site is built, so a new or revised entry appears on it without extra work.
@@ -143,9 +157,10 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 ## Where things are
 
 - `_config.yml`: site name and description
-- `index.html`, `contents.html`, `books.html`, `about.md`: the pages around the entries
+- `index.html`, `contents.html`, `books.html`, `terms.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
+- `_plugins/crosslinks.rb`: links between entries, from `_data/terms.yml` and `_data/connections.yml`
 - `_plugins/gloss.rb`: rollover notes that explain page references to Kant (A369, B274–279), Aristotle (425b12) and Plato (171a); entries need no markup
 - `assets/fonts/`: Source Serif 4 and Source Sans 3, with Texturina and Uncial Antiqua for the disputed questions, under the SIL Open Font License
 

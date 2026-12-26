@@ -731,6 +731,7 @@
       else out.push(...list(person_(a, b) ? `Claims that name ${person_(a, b)}` : 'Claims', cross.map((c) => go(c.key, c.short))));
       out.push(...list('Premises', of('premise').map((m) => go(m.key, m.text))));
       out.push(...list(kinds === 'claim claim' ? 'Objections to the claim it rests on' : 'Objections not yet answered', of('objection').map((m) => go(m.key, m.text))));
+      if (kinds === 'entry entry') out.push(...list('Sections that illuminate each other', data.joins.filter((j) => [j.a[0], j.b[0]].sort().join() === [a.id, b.id].sort().join()).map((j) => el('div', {}, rich('p', j.t), readLink({ entry: j.a[0], section: j.a[1] }), el('br'), readLink({ entry: j.b[0], section: j.b[1] })))));
       const people = of('person').filter((t) => t !== a && t !== b);
       out.push(...list('Philosophers on both sides', people.length ? [el('div', { className: 'names' }, ...people.map((p) => go(p.key, p.short)))] : []));
       out.push(...list('From the entries', of('passage').map(quoted)));

@@ -8,3 +8,4 @@ permalink: /contents/
 <li><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a>{% capture a %}{% include authors.html entry=e %}{% endcapture %}{% assign a = a | strip %}{% if a != "" %} ({{ a }}){% endif %} {% include status.html status=e.status format=e.format %}</li>
 {% endfor %}
 </ul>
+<p>See also the <a href="{{ '/terms/' | relative_url }}">list of terms</a> that the entries share.</p>

@@ -28,6 +28,10 @@ jobs:
           bundler-cache: true
       - name: Check entries
         run: ruby scripts/check_entries.rb
+      - name: Check the links between entries
+        run: ruby scripts/suggest_links.rb --check
+      - name: Suggest links that may be missing
+        run: ruby scripts/suggest_links.rb >> "$GITHUB_STEP_SUMMARY"
       - id: pages
         uses: actions/configure-pages@v6
       - name: Build with Jekyll
