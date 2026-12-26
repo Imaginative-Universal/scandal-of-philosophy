@@ -5,6 +5,8 @@ layout: default
 Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
 The table of positions, if the entry has one, goes before the Bibliography.
+An entry with "format: quaestio" has unnumbered sections, and its arguments are labelled A1, N1
+and so on from their ids.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
 {%- assign unnumbered = "bibliography,other-internet-resources" | split: "," -%}
@@ -14,6 +16,7 @@ Footnotes are lifted out of the text and shown under "Notes".
 {%- assign preamble = chunks[0] -%}
 {%- if text contains "<h2 " -%}{%- assign has_sections = true -%}{%- endif -%}
 {%- assign n = 0 -%}
+{%- assign quaestio = false -%}{%- if page.format == "quaestio" -%}{%- assign quaestio = true -%}{%- endif -%}
 {%- capture toc -%}{%- endcapture -%}
 {%- capture body -%}{%- endcapture -%}
 {%- assign has_bib = false -%}
@@ -35,6 +38,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {%- capture body -%}{{ body }}<section class="back {{ id }}"><h2 id="{{ id }}">{{ title }}</h2>{{ rest }}</section>{%- endcapture -%}
   {%- else -%}
     {%- assign n = n | plus: 1 -%}
+    {%- capture label -%}{% unless quaestio %}{{ n }}. {% endunless %}{%- endcapture -%}
     {%- assign subs = rest | split: "<h3 " -%}
     {%- assign m = 0 -%}
     {%- assign subtoc = "" -%}
@@ -47,11 +51,12 @@ Footnotes are lifted out of the text and shown under "Notes".
       {%- assign stitle = shead | remove_first: sopen -%}
       {%- assign sskip = shead | append: "</h3>" -%}
       {%- assign srest = sub | remove_first: sskip -%}
-      {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ n }}.{{ m }} {{ stitle }}</a></li>{%- endcapture -%}
-      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ n }}.{{ m }} {{ stitle }}</h3>{{ srest }}{%- endcapture -%}
+      {%- capture sublabel -%}{% if quaestio %}{% if id == "affirmative" or id == "negative" %}{{ sid | upcase }}. {% endif %}{% else %}{{ n }}.{{ m }} {% endif %}{%- endcapture -%}
+      {%- capture subtoc -%}{{ subtoc }}<li><a href="#{{ sid }}">{{ sublabel }}{{ stitle }}</a></li>{%- endcapture -%}
+      {%- capture newrest -%}{{ newrest }}<h3 id="{{ sid }}">{{ sublabel }}{{ stitle }}</h3>{{ srest }}{%- endcapture -%}
     {%- endfor -%}
-    {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ n }}. {{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
-    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ n }}. {{ title }}</h2>{{ newrest }}{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ label }}{{ title }}</a>{% if subtoc != "" %}<ul>{{ subtoc }}</ul>{% endif %}</li>{%- endcapture -%}
+    {%- capture body -%}{{ body }}<h2 id="{{ id }}">{{ label }}{{ title }}</h2>{{ newrest }}{%- endcapture -%}
   {%- endif -%}
 {%- endfor -%}
 {%- capture authors -%}{%- include authors.html entry=page -%}{%- endcapture -%}
@@ -80,7 +85,11 @@ Footnotes are lifted out of the text and shown under "Notes".
   </p>
   {% if page.status == "placeholder" %}<p class="notice">This is placeholder text that shows the layout. The real entry is being written.</p>
   {% elsif page.status == "draft" %}<p class="notice">This entry is a draft. Its argument, quotations and citations may still change.</p>{% endif %}
+  {% if quaestio %}{% include quaestio.html %}{% endif %}
   <div class="preamble">{{ preamble }}</div>
+  {% assign companion = site.entries | where: "slug", page.companion | first %}
+  {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title }}</a></p>{% endif %}
+  {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title }}</a></p>{% endif %}{% endfor %}
   {% if has_sections %}
   <nav class="toc" id="contents" aria-label="Entry contents"><ul>
     {{ toc }}

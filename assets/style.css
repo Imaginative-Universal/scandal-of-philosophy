@@ -72,6 +72,24 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .side li a:hover { text-decoration: underline; }
 .dates { font: 1rem/1.4 var(--sans); color: var(--soft); margin-bottom: 1.5rem; }
 .notice { font: 1rem/1.45 var(--sans); color: var(--mark); }
+.kind { font: 1rem/1 var(--sans); color: var(--soft); white-space: nowrap; margin-left: .35rem; }
+.companion { font-family: var(--sans); font-size: 1rem; }
+
+/* Disputed questions (format: quaestio) */
+.dispute { background: #e3ebf1; padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem; }
+.dispute p { margin: 0; }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; }
+.side-name { font: 600 1rem/1.5 var(--sans); }
+.thesis { font-size: 1.1em; line-height: 1.4; }
+.by { font: 1rem/1.5 var(--sans); color: #414a57; }
+.verdict { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid #b4c3cf; }
+.reply { margin-left: 1.5rem; }
+.rejoinder { margin-left: 3rem; }
+.ruling { font: 1rem/1.5 var(--sans); background: #eef1f4; padding: .5rem .8rem; }
+.standing strong { color: #1d5e3a; }
+.answered strong, .conceded strong { color: var(--mark); }
+.answered-in-part strong { color: #76520a; }
+
 .toc { border: solid var(--rule); border-width: 1px 0; padding: 1.25rem 0; margin: 2rem 0; }
 .toc ul { list-style: none; margin: 0; padding: 0; }
 .toc ul ul { padding-left: 1.75rem; }
@@ -104,6 +122,10 @@ img { max-width: 100%; height: auto; }
   .side ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
   .side li:last-child { display: none; }
   blockquote { padding: 0 1rem; }
+  .sides { grid-template-columns: 1fr; }
+  .dispute { padding: 1rem; }
+  .reply { margin-left: .9rem; }
+  .rejoinder { margin-left: 1.8rem; }
 }
 @media print {
   .masthead, .side, .foot, .skip { display: none; }

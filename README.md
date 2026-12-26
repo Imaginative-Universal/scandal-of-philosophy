@@ -48,6 +48,28 @@ See [section 1](#short-id). A note goes here.[^1]
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## Disputed questions
+
+An entry can also be a quaestio, in which two sides argue and a third rules. It uses the same file format, with these extra keys:
+
+```
+format: quaestio
+companion: external-world     # the essay it sits beside; the site links both ways
+sides:
+  - { id: affirmative, thesis: "Short claim.", model: Name }
+  - { id: negative, thesis: "Short claim.", model: Name }
+determination: { by: Name, status: proposed, verdict: "One sentence." }  # proposed, accepted or overturned
+```
+
+The sections have the ids `question`, `affirmative`, `negative`, `determination`, `replies` and `method`. Each argument is a `###` heading with the id `a1`, `a2` or `n1`, `n2`, and the site prints that label. Each paragraph of an argument has its kind on the next line:
+
+```
+**Reply.** The text of the reply.
+{: .reply}
+```
+
+The kinds are `.objection`, `.reply`, `.rejoinder`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
+
 ## Previewing on your own computer
 
 Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
