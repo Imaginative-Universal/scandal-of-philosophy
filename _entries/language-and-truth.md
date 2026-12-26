@@ -488,7 +488,7 @@ claims:
   - id: language-and-truth-c17
     claim: "No practice can have all three of the following: whatever it accepts at a time is true at that time; it sometimes comes to accept, of something it accepted earlier, that it was not true when it was accepted; and such later verdicts mean what they say."
     level: 4
-    status: claimed
+    status: checked
     premises:
       - "If a later verdict that an earlier statement was not true when it was accepted is itself true, and means what it says, then the earlier statement was not true at the earlier time."
     section: truth-and-hallucination
@@ -497,7 +497,7 @@ claims:
       - "A relativist keeps the first two and reads the later verdict as true now and false then. The entry states what that reading costs, which is that no community can be said to have found out that it was wrong, and it has not shown that the cost cannot be borne."
       - "It has not been shown which defenders of a discourse theory of truth accept that later verdicts mean what they say (language-and-truth-p10)."
       - "A later verdict may answer a different question from the one the earlier statement answered (Collingwood; Gadamer), and then it does not say of that statement that it was not true. The way out is limited by the requirement that the earlier question can be recovered: where it can be, the earlier answer can be judged. (continental-tests-1#lt-survive)"
-      - "Two audits found that the formal statement matches this wording, the method thread's fourth and a fifth by another company's model. The fifth also found that the file's condition on verdicts holds for want of instances in any practice that never corrects itself, so that two companion theorems in the file show nothing. The cost theorem that this claim cites is not affected."
+      - "Two audits found that the formal statement matches this wording, the method thread's fourth and a fifth by another company's model. The fifth also found that the file's condition on verdicts holds for want of instances in any practice that never corrects itself, so that two companion theorems in the file show nothing. The cost theorem that this claim cites is not affected, and the status of checked covers that theorem only. The record of the fifth audit is in the site repository under formal/AUDIT.md."
   - id: language-and-truth-c18
     claim: "Read as the claim that language makes the conscious mind, clause (b) is true of a few capacities, of which exact number and the explicit understanding of false belief are the clear cases, and false of experience and of the basic capacities for thought."
     level: 6

@@ -147,6 +147,7 @@ claims:
       - "The weakening move says that there is a possible situation in which P holds, Q is believed, and Q is false."
     logic: intuitionistic
     section: weakening
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The skeptic may decline to accept the necessity claim without asserting any possibility of her own. The entry answers only that this weaker refusal applies equally to the necessities Stroud grants, and does not settle who then has to argue."
       - "Given the modest result, the situation the move describes is simply a counterexample to the argument, so the equivalence restates the definition of validity. The content of the claim is the consequence it draws about who has to argue. That consequence is not a matter of logic, and nothing in the formal check bears on it."
@@ -166,20 +167,22 @@ claims:
   - id: transcendental-arguments-c6
     claim: "The weakening move fails for a conclusion, whatever the premise, exactly when that conclusion cannot be falsely believed, and every condition of there being belief at all is such a conclusion."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "The weakening move for Q describes a possible situation in which Q is believed and Q is false."
       - "Q is a condition of there being belief at all when Q holds in every possible situation in which anything is believed."
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c4]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The claim does not say which propositions are conditions of belief. Stroud's view that only trivial ones are stands until a non-trivial member is established."
       - "The first half restates what the move says. In the formal version, 'condition of belief' means only that belief entails Q, and nothing explanatory is included."
+      - "The claim takes from transcendental-arguments-c4 only its account of what the weakening move says. The proof uses the two premises listed here and not the equivalence stated in c4, which has not reached the status checked."
   - id: transcendental-arguments-c7
     claim: "The belief that some belief is false cannot itself be false, so the weakening move fails for the contrast in which it is stated, and an identity of truth with acceptance is false of any believer or community that accepts its denial."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "Propositions can be quantified over, and the proposition that belief and truth differ somewhere is among those that can be believed."
       - "Truth is taken without relativization: the thesis attacked is that what is so is exactly what is accepted, not that each claim is true for those who accept it."
@@ -187,6 +190,7 @@ claims:
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c6]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "A relativist who never speaks of truth without the qualification 'for us' is not reached. This is the old objection to Plato's argument in the *Theaetetus*."
       - "The proof applies a quantifier over propositions to a proposition that contains that quantifier, which predicative theories of propositions forbid. It also implies that a believer all of whose other beliefs are true cannot believe that one of her beliefs is false, a consequence of a kind that Prior accepted and others find paradoxical."
