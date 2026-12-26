@@ -68,7 +68,7 @@ claims:
       - "Aristotle (De Anima 3.2), Dignāga, and Ockham and Chatton each argue about whether awareness of an act requires a second act."
     section: not-ancient
     objections:
-      - "Withdrawn on 2026-12-26, the day the entry was delivered, after the thread writing the entry on the soul before Descartes tested the claim against the texts. 'Only as an objection to atomism' is false. Plotinus (Enneads 4.7.2) turns the objection against the Stoics, and Śaṅkara (Brahmasūtrabhāṣya 3.3.53–54) argues against the Cārvākas, who were not atomists, that consciousness cannot be a quality of the body. Replaced by consciousness-c20."
+      - "Withdrawn on 2026-12-26, the day the entry was delivered, after the entry on the soul before Descartes, which was being written at the same time, tested the claim against the texts. 'Only as an objection to atomism' is false. Plotinus (Enneads 4.7.2) turns the objection against the Stoics, and Śaṅkara (Brahmasūtrabhāṣya 3.3.53–54) argues against the Cārvākas, who were not atomists, that consciousness cannot be a quality of the body. Replaced by consciousness-c20."
       - "The claim would be refuted by an ancient or medieval text, outside the debate with atomism, that states the gap for sensation as such. See consciousness-p8."
       - "Plotinus's argument that no body can be the single subject of a unified perception (Enneads 4.7.6–7) is general and is not aimed at atomists alone. It may count as an ancient statement of a neighboring problem."
   - id: consciousness-c20
@@ -168,7 +168,7 @@ claims:
       - "Searle 1980: a system without the causal powers of the brain has no intentional states, and so does not judge."
     section: grain
     objections:
-      - "A first version of this claim ran reports and judgments together and was corrected after a test by the thread writing the entry on functionalism (2026-12-26). It has not been shown that 'the level that fixes judgment' picks out a single level."
+      - "A first version of this claim ran reports and judgments together and was corrected after a test made for the entry on functionalism, which was being written at the same time (2026-12-26). It has not been shown that 'the level that fixes judgment' picks out a single level."
   - id: consciousness-c9
     claim: "Views that deny experience to a digital simulation of a person divide into those that accept that the simulation would report experience as the person does (integrated information theory, Searle, the life-based views) and those that deny that the processes producing a person's reports can be simulated (interactionist dualism, by denying that the physical is causally closed; Penrose, by denying computability). Penrose's argument concerns mathematical insight, so it gives no reason to count reports of experience among the outputs that cannot be computed."
     level: 5
