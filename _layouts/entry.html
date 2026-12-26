@@ -10,11 +10,14 @@ and so on from their ids.
 Footnotes are lifted out of the text and shown under "Notes".
 {%- endcomment -%}
 {%- assign unnumbered = "bibliography,other-internet-resources" | split: "," -%}
-{%- assign halves = content | split: '<div class="footnotes"' -%}
+{%- capture linked -%}{%- include links.html html=content -%}{%- endcapture -%}
+{%- assign halves = linked | split: '<div class="footnotes"' -%}
 {%- assign text = halves[0] -%}
 {%- assign chunks = text | split: "<h2 " -%}
 {%- assign preamble = chunks[0] -%}
 {%- if text contains "<h2 " -%}{%- assign has_sections = true -%}{%- endif -%}
+{%- assign has_related = false -%}
+{%- for slug in page.related -%}{%- assign match = site.entries | where: "slug", slug | first -%}{%- if match -%}{%- assign has_related = true -%}{%- endif -%}{%- endfor -%}
 {%- assign n = 0 -%}
 {%- assign quaestio = false -%}{%- if page.format == "quaestio" -%}{%- assign quaestio = true -%}{%- endif -%}
 {%- capture toc -%}{%- endcapture -%}
@@ -70,7 +73,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
     <li><a href="#academic-tools">Academic tools</a></li>
-    {% if page.related.size > 0 %}<li><a href="#related-entries">Related entries</a></li>{% endif %}
+    {% if has_related %}<li><a href="#related-entries">Related entries</a></li>{% endif %}
     <li><a href="#main">Back to top</a></li>
   </ul>
 </nav>
@@ -96,7 +99,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {{ toc }}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
     <li><a href="#academic-tools">Academic Tools</a></li>
-    {% if page.related.size > 0 %}<li><a href="#related-entries">Related Entries</a></li>{% endif %}
+    {% if has_related %}<li><a href="#related-entries">Related Entries</a></li>{% endif %}
   </ul></nav>
   {% endif %}
   <div class="text">{{ body }}</div>
@@ -106,7 +109,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     <p>How to cite this entry:</p>
     <p class="cite">{% if authors != "" %}{{ authors }}, {% endif %}“{{ page.title }}”, <em>{{ site.title }}</em>{% if page.status == "placeholder" %} (placeholder){% elsif page.status == "draft" %} (draft of {{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% else %} ({{ page.last_revised | default: page.first_published | date: "%B %-d, %Y" }}){% endif %}{% if site.url != "" and site.url %}, {{ page.url | absolute_url }}{% endif %}.</p>
   </section>
-  {% if page.related.size > 0 %}
+  {% if has_related %}
   <section class="back">
     <h2 id="related-entries">Related Entries</h2>
     <p>{% assign first = true %}{% for slug in page.related %}{% assign match = site.entries | where: "slug", slug | first %}{% if match %}{% unless first %} | {% endunless %}<a href="{{ match.url | relative_url }}">{{ match.title }}</a>{% assign first = false %}{% endif %}{% endfor %}</p>

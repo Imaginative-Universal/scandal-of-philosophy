@@ -1,0 +1,25 @@
+{%- comment -%}
+Turns a bare slug in a link, such as [idealism](transcendental-idealism), into the address of that entry.
+If the entry does not exist yet, only the words of the link are kept.
+{%- endcomment -%}
+{%- assign parts = include.html | split: '<a href="' -%}
+{%- for part in parts -%}
+  {%- if forloop.first -%}{{ part }}
+  {%- else -%}
+    {%- assign target = part | split: '"' | first -%}
+    {%- if target contains ":" or target contains "/" or target contains "." -%}{{ '<a href="' }}{{ part }}
+    {%- else -%}
+      {%- assign slug = target | split: "#" | first -%}
+      {%- assign entry = nil -%}
+      {%- if slug and slug != "" -%}{%- assign entry = site.entries | where: "slug", slug | first -%}{%- endif -%}
+      {%- if slug == "" or slug == nil -%}{{ '<a href="' }}{{ part }}
+      {%- elsif entry -%}
+        {%- assign url = entry.url | relative_url -%}
+        {{ '<a href="' }}{{ part | replace_first: slug, url }}
+      {%- else -%}
+        {%- assign open = part | split: ">" | first | append: ">" -%}
+        {{ part | remove_first: open | remove_first: "</a>" }}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

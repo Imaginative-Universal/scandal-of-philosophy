@@ -46,6 +46,8 @@ See [section 1](#short-id). A note goes here.[^1]
 [^1]: The note.
 ```
 
+To link to another entry, use its slug: `[transcendental idealism](transcendental-idealism)`. If that entry does not exist yet, the site prints the words without a link, and the link appears once the entry is added. The same goes for `related`.
+
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
 ## Disputed questions

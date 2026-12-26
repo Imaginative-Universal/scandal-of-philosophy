@@ -1,52 +1,548 @@
 ---
-title: The Scandal of the External World
+title: "The External World: Kant's Scandal of Philosophy"
 slug: external-world
-summary: Kant thought it a scandal that no one had proved the existence of things outside us. The entry asks whether a proof is possible, and whether one is needed.
-status: placeholder
-first_published:
-last_revised:
+summary: "Kant called it a scandal that philosophy could not prove the existence of things outside us. This entry sets out his proof and its critics, argues for what the debate has settled, and applies the result to large language models."
+status: draft
+first_published: 2026-12-26
+last_revised: 2026-12-26
 authors: []
-related: [language-and-truth]
+related:
+  - language-and-truth
+  - transcendental-arguments
+  - transcendental-idealism
+  - self-knowledge
+  - semantic-externalism
+  - grounding-problem
 positions:
-  - { author: Descartes, work: "Meditations on First Philosophy", year: 1641, stance: "Bodies exist, because God is no deceiver." }
-  - { author: Berkeley, work: "A Treatise Concerning the Principles of Human Knowledge", year: 1710, stance: "For sensible things, to be is to be perceived." }
-  - { author: Kant, work: "Critique of Pure Reason", year: 1781, stance: "I can order my inner life in time only if there are things outside me.", reply: "Rejects Descartes and Berkeley", section: refutation }
-  - { author: Heidegger, work: "Being and Time", year: 1927, stance: "The scandal is that such proofs are expected at all.", reply: "Rejects Kant", section: heidegger }
-  - { author: Moore, work: "Proof of an External World", year: 1939, stance: "Here is one hand, and here is another, so external things exist.", reply: "Answers Kant", section: moore }
+  - author: Descartes
+    work: Meditations on First Philosophy
+    year: 1641
+    stance: "Bodies exist because God, who made me, cannot deceive."
+    section: early-modern
+  - author: Berkeley
+    work: A Treatise Concerning the Principles of Human Knowledge
+    year: 1710
+    stance: "Matter is an empty supposition; bodies are ideas."
+    reply: Rejects Descartes
+    section: early-modern
+  - author: Hume
+    work: A Treatise of Human Nature
+    year: 1739
+    stance: "We cannot ask whether body exists, only why we believe."
+    section: early-modern
+  - author: Kant
+    work: Critique of Pure Reason
+    year: 1781
+    stance: "Inner experience is possible only through outer experience."
+    reply: Rejects Descartes
+    section: refutation
+  - author: Heidegger
+    work: Being and Time
+    year: 1927
+    stance: "The scandal is that such proofs are still expected."
+    reply: Rejects Kant
+    section: heidegger
+  - author: Moore
+    work: Proof of an External World
+    year: 1939
+    stance: "Here is one hand; therefore external things exist."
+    reply: Answers Kant
+    section: moore
+  - author: Strawson
+    work: Individuals
+    year: 1959
+    stance: "The skeptic uses a scheme whose conditions he rejects."
+    section: strawson
+  - author: Stroud
+    work: Transcendental Arguments
+    year: 1968
+    stance: "Such arguments show what we must believe, not what is."
+    reply: Rejects Strawson
+    section: stroud
+  - author: Wittgenstein
+    work: On Certainty
+    year: 1969
+    stance: "Doubt turns on hinges that are themselves exempt from doubt."
+    reply: Answers Moore
+    section: wittgenstein
+  - author: Putnam
+    work: "Reason, Truth and History"
+    year: 1981
+    stance: "A brain in a vat cannot think that it is one."
+    section: externalism
+  - author: Davidson
+    work: A Coherence Theory of Truth and Knowledge
+    year: 1983
+    stance: "Belief is by its nature mostly true."
+    section: externalism
+  - author: Chalmers
+    work: Reality+
+    year: 2022
+    stance: "A simulated world is a real world, differently made."
+    reply: Rejects Descartes
+    section: structure
+  - author: Bender and Koller
+    work: Climbing towards NLU
+    year: 2020
+    stance: "A system trained on form alone cannot learn meaning."
+    section: llm-predicament
+  - author: Mandelkern and Linzen
+    work: "Do Language Models' Words Refer?"
+    year: 2024
+    stance: "Words carry their histories, so a model's words may refer."
+    reply: Rejects Bender and Koller
+    section: llm-predicament
 ---
 
-In a note to the second edition of the *Critique of Pure Reason*, Kant called it a scandal of philosophy that the existence of things outside us should have to be assumed merely on faith (Bxxxix). This paragraph stands where the preamble will go. A preamble states the question and says how the entry will treat it.
+In a footnote added to the preface of the second edition of the *Critique of Pure Reason* (1787), Immanuel Kant wrote that it "still remains a scandal to philosophy and to human reason in general" that the existence of things outside us "must be accepted merely on faith," and that anyone who doubts it cannot be answered "by any satisfactory proof" (Bxxxix n., trans. Kemp Smith). Kant believed that the new edition removed the scandal. Few of his readers have agreed that it did. Several of the most influential philosophers since have argued that the scandal lies elsewhere, in the expectation that a proof should be given at all.
 
-## Kant's complaint {#kants-complaint}
+This entry sets out the problem Kant inherited, his two attempts to solve it, the main objections, and the principal later responses. It then does two things that a survey would not. First, it gives an assessment of what the long debate has settled. The assessment is that one part of the problem has been solved, a second part has turned out to be a different problem from the one it appeared to be, and a third part is a limit on knowledge and no scandal. Second, it carries the question into the case of large language models. These systems are trained on other people's representations of the world and on nothing else, so they realize in engineering something close to the predicament that the skeptic ascribes to every thinker. They can also be opened and inspected, which no human thinker can.
 
-Section text goes here. A cross-reference looks like this: see [section 2.1](#heidegger).
+The claims of those two parts, [section 6](#assessment) and [section 7](#llm), are this entry's own proposals. They are marked as such where they occur, and they are offered for criticism.
+
+## The scandal {#scandal}
+
+### The footnote of 1787 {#footnote}
+
+The sentence in full, in the translation in which most twentieth-century discussion quoted it:
+
+> it still remains a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) must be accepted merely on faith, and that if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof. (Bxxxix n., trans. Kemp Smith)
+
+The footnote comments on what Kant describes as the only real addition to the second edition: a new refutation of what he there calls "psychological idealism," which appears in the body of the work as the Refutation of Idealism (B274–279). Three features of the sentence deserve notice before the argument itself.
+
+First, the parenthesis already states the thesis of the proof. Things outside us supply the whole material of knowledge "even for our inner sense." The claim to be established is that knowledge of one's own mind is not a separate and safer stock of knowledge from which knowledge of bodies must somehow be derived.
+
+Second, "faith" (*Glaube*) is a pointed word. Hume had argued that the existence of body is a matter of natural belief which reason can neither justify nor remove. In 1787 F. H. Jacobi defended the view that our conviction of the reality of outer things is an immediate faith, and he appealed to Hume's use of "belief" in doing so. Kant's remark is commonly read as directed at this position (Jacobi 1787; Pereira 2017).
+
+Third, the scandal is not that anyone seriously doubts the existence of bodies. Kant never did. It is that reason, asked for its grounds, has had nothing to say. The scandal is one of justification.
+
+### Four questions {#questions}
+
+The problem of the external world is several problems, and the history of the debate is in large part a history of running them together. This entry keeps four apart.
+
+1. **Existence.** Is there anything at all distinct from my own representations?
+2. **Nature.** Is what there is as I represent it, a world of bodies in space?
+3. **Knowledge.** Do I know the answers to the first two questions, and by what right?
+4. **Priority.** Is my knowledge of my own states independent of, and prior to, any knowledge I have of things outside me?
+
+Skeptical arguments usually assume that the answer to the fourth question is yes and then argue that the answer to the third is no. Kant's distinctive move is to attack the fourth. Most of the later responses that have lasted do the same thing by other means.
+
+## How the problem arose {#origins}
+
+### Descartes, Berkeley, Hume {#early-modern}
+
+In the *Meditations* (1641) Descartes raises the doubt in two steps. Any sensory experience I have while awake I could have while dreaming, and nothing in the experience marks the difference. And a sufficiently powerful deceiver could produce in me every idea of body although no bodies exist. Descartes's own way out runs through theology. I have a strong natural inclination to believe that my ideas of bodies come from bodies; God has given me no faculty by which to correct that belief; God is no deceiver; therefore bodies exist (Sixth Meditation). Readers found the proof less convincing than the doubt. Along the way, in the Third Meditation, Descartes mentions a possibility that matters later in this entry: that my ideas of outer things are produced by some faculty of my own that is unknown to me, as seems to happen in dreams.
+
+Berkeley (1710) accepted the premise that we perceive only ideas and drew a different conclusion. The supposition of material things existing unperceived is not merely unprovable. It is empty. Bodies are collections of ideas, and their continued existence when no finite mind perceives them is secured by God.
+
+Hume (1739) held that the question cannot be settled by argument in either direction, and that it does not need to be:
+
+> We may well ask, *What causes induce us to believe in the existence of body?* but 'tis in vain to ask, *Whether there be body or not?* That is a point, which we must take for granted in all our reasonings. (*Treatise* 1.4.2.1)
+
+Hume then explains the belief as the work of the imagination responding to the constancy and coherence of our impressions. Reason neither produces the belief nor can dislodge it.
+
+By the 1780s three positions were therefore available. The existence of bodies can be proved only by a detour through theology (Descartes). It cannot be proved because there are no bodies in the philosophers' sense (Berkeley). Or it can be neither proved nor seriously doubted, being a matter of natural belief (Hume, and in a different key Jacobi). It is the third position that Kant calls a scandal.
+
+### The form of the doubt {#doubt}
+
+Kant gives the skeptic's argument a compact form in the first edition of the *Critique*, in the Fourth Paralogism (A366–367). In paraphrase:
+
+1. Whatever can only be inferred as the cause of given perceptions has a merely doubtful existence.
+2. Outer things are not perceived immediately. Their existence can only be inferred as the cause of given perceptions.
+3. Therefore the existence of all objects of outer sense is doubtful.
+
+The first premise rests on the point that an inference from an effect to one particular cause is never secure, since the same effect could have had another cause. Kant calls the doctrine expressed in the conclusion idealism, and he divides it. *Problematic* idealism, which he ascribes to Descartes, holds that the existence of objects in space is "merely doubtful and indemonstrable." *Dogmatic* idealism, which he ascribes to Berkeley, holds that it is "false and impossible" (B274).
+
+Contemporary epistemology usually states the doubt differently (see Comesaña and Klein 2019). The *closure* argument runs: I do not know that I am not a brain in a vat being fed experiences; if I do not know that, I do not know that I have hands; so I do not know that I have hands. The *underdetermination* argument runs: my evidence would be exactly the same whether I were in the ordinary world or in a skeptical scenario; so my evidence favors neither; so I am not justified in believing the one over the other.
+
+All three versions share an assumption. Each supposes that there is a body of evidence, how things seem to me, which is available to me whichever scenario obtains, and whose content is fixed independently of how the world is. This is the priority thesis of the fourth question above. The argument needs it. If what I can know of my own states depended on my standing in relations to things outside me, there would be no neutral starting point from which the doubt could be raised.
+
+## Kant's two answers {#kant}
+
+### The first answer: transcendental idealism {#fourth-paralogism}
+
+In the first edition (1781) Kant's reply is given in the Fourth Paralogism (A366–380). He accepts the skeptic's first premise and denies the second. Outer objects are not inferred. They are perceived as immediately as my own states are.
+
+What makes this possible is transcendental idealism, the doctrine that the objects of experience are appearances and not things in themselves, and that space and time are forms of our sensibility. Bodies, being in space, are appearances. The transcendental idealist, Kant says, "can concede the existence of matter without going beyond mere self-consciousness," because matter is for him "only a species of representations (intuition), which are called external" (A370). Hence the formula that the transcendental idealist is an empirical realist (A371). It is the opposing view, transcendental realism, that produces skepticism. If bodies are things existing in themselves apart from our sensibility, then they really do stand behind our representations, and their existence really must be inferred (A369).
+
+Kant also separates two senses of "outside us" (A373). An object can be outside us in the empirical sense, meaning that it is in space. Or it can be outside us in the transcendental sense, meaning that it exists as a thing in itself, apart from any relation to our sensibility. The Fourth Paralogism secures objects outside us in the first sense only.
+
+The first readers took this to be Berkeley's position in other words. The Göttingen review of 1782, written by Christian Garve and revised by J. G. H. Feder, said so. Kant protested in the *Prolegomena* (1783), where he insists that his idealism concerns only the form of experience and leaves the existence of things untouched (4:288–294, 4:372–375). In 1787 he rewrote the chapter on the Paralogisms, removed this argument, and put a new one in a different place.
 
 ### The Refutation of Idealism {#refutation}
 
-Subsection text goes here. A longer quotation is set apart from the text:
+The new argument stands in the section on the Postulates of Empirical Thinking, directly after the postulate that defines what it is for something to be actual. Its target is problematic idealism, and its strategy is announced in advance: the proof must show that "even our inner experience, undoubted by Descartes, is possible only under the presupposition of outer experience" (B275).
 
-> The "scandal of philosophy" is not that this proof has yet to be given, but that *such proofs are expected and attempted again and again*. (Heidegger 1927 [1962: 249])
+The theorem:
 
-## Two replies {#replies}
+> The mere, but empirically determined, consciousness of my own existence proves the existence of objects in space outside me. (B275, trans. Guyer and Wood)
 
-Section text goes here, with a note at the end of the sentence.[^1]
+The proof begins:
 
-### Heidegger: the demand is the scandal {#heidegger}
+> I am conscious of my existence as determined in time. All time-determination presupposes something persistent in perception. This persistent thing, however, cannot be something in me, since my own existence in time can first be determined only through this persistent thing. (B275)
 
-Subsection text goes here.
+Kant concludes that the perception of this persistent thing is possible only through a thing outside me, and not through the mere representation of a thing outside me. So the determination of my existence in time is possible only through the existence of actual things that I perceive outside me, and "the consciousness of my own existence is at the same time an immediate consciousness of the existence of other things outside me" (B276).
 
-### Moore: here is one hand {#moore}
+Kant was dissatisfied with the third sentence of the proof as printed. In the preface footnote he asks the reader to replace it with this:
 
-Subsection text goes here.
+> But this permanent cannot be an intuition in me. For all grounds of determination of my existence which are to be met with in me are representations; and as representations themselves require a permanent distinct from them, in relation to which their change, and so my existence in the time wherein they change, may be determined. (Bxxxix n., trans. Kemp Smith)[^1]
 
-## The question after language models {#language-models}
+The argument can be set out in five steps.
 
-Section text goes here.
+1. I am conscious of my own existence as determined in time. That is, I know of at least some of my states that they occurred, and in what order.
+2. Determining anything in time requires something persistent in perception, relative to which succession and duration can be fixed.
+3. Nothing in me can serve. Everything I find in myself is a representation, and representations are themselves among the passing items that need to be ordered.
+4. So the persistent thing must be something distinct from my representations: a thing outside me, and not merely the representation of such a thing.
+5. So my consciousness of my own existence in time is possible only if there are actual things outside me that I perceive.
+
+Three notes follow the proof. The first states the strategic point: "the game that idealism plays has with greater justice been turned against it" (B276). Idealism supposed that inner experience is immediate and outer experience inferred. The proof claims the reverse: outer experience is immediate, and inner experience is possible only through it. The second note identifies the persistent thing as matter, and observes that the representation "I" is no intuition of anything persistent. The third note restricts the conclusion. It does not follow that every representation of an outer thing is veridical. Dreams and delusions reproduce earlier outer perceptions. What has been shown is only that "inner experience in general is possible only through outer experience in general" (B278–279). Whether a given experience is genuine must be settled case by case, by its connection with the rest of experience according to laws.
+
+### Why the persistent thing cannot be in me {#persistent}
+
+Steps 2 and 3 carry the weight, and Kant's text supports them in four ways.
+
+*Time is not itself perceived.* The First Analogy (A182–189/B224–232) argues that time cannot be perceived on its own. Temporal relations show up only as relations among things in time, and to fix them I need something that stays while other things change. A subject whose every state was fleeting, with nothing to hold them against, would have a succession of states and no awareness of the succession as a succession.
+
+*Inner sense presents nothing that persists.* Introspection finds a flux. On this point Kant agrees with Hume (*Treatise* 1.4.6). The "I think" that can accompany all my representations is not an intuition of a persisting thing. It is, as the second note puts it, "a merely intellectual representation" (B278). The Paralogisms argue at length that nothing about a persisting soul-substance can be extracted from it.
+
+*A representation of something permanent is not a permanent representation.* This is the preface footnote's reply to the obvious rejoinder (Bxli n.). My representations of matter come and go like any others. What does not come and go, if the argument is right, is what they are representations of. The footnote adds that the consciousness of my existence in time is "bound up in the way of identity with the consciousness of a relation to something outside me," and that it is therefore "experience not invention, sense not imagination" that connects the outer thing with my inner sense (Bxl n., trans. Kemp Smith).
+
+*Representations carry no dates.* Kant kept working on the argument after 1787, in a series of notes from 1788 to 1790 (among them R 6311–6317, in Kant 2005). Paul Guyer's reconstruction draws mainly on these (Guyer 1987, Part IV). My present state includes what purport to be memories. But a memory is a present representation, and nothing in its content certifies when the remembered state occurred or in what order relative to others. To justify a judgment about the order of my past states I must correlate them with the successive states of enduring objects that change according to causal laws, objects of whose states my own states are effects. Georges Dicker defends a version in which the persistent thing serves as a perceived frame of reference (Dicker 2008).
+
+Kant adds elsewhere that even the concept of alteration can be given content only through outer intuition, by the example of motion in space (B291–293).
+
+### What "outside me" means {#outside}
+
+The Refutation says that the persistent things are in space. Space remains, for Kant, a form of our sensibility. So the objects whose existence is proved are outside me in the empirical sense of the Fourth Paralogism and not in the transcendental sense. Whether the Refutation therefore proves any more than the Fourth Paralogism did is the central interpretive dispute.
+
+Guyer reads the Refutation as requiring objects that are ontologically independent of the subject, and so as standing in tension with transcendental idealism (Guyer 1987). Henry Allison reads it as establishing the empirical reality of objects in space, consistently with transcendental idealism (Allison 2004). Luigi Caranti follows Kant's successive attempts on the problem across his career and argues that transcendental idealism is indispensable to them (Caranti 2007). Robert Hanna reconstructs the argument as showing that inner sense depends on the direct perception of things in space (Hanna 2000). Ralf Bader examines the role the argument plays inside the critical system (Bader 2012). Other studies press on particular steps: Jonathan Vogel on the account of self-knowledge the argument needs (Vogel 1993), Adrian Bardon on how far it rests on empirical considerations (Bardon 2004), and Andrew Chignell on whether reconstructions of the causal type succeed (Chignell 2010).
+
+For a fuller treatment of the doctrine that the Refutation operates within, see the entry on [transcendental idealism](transcendental-idealism).
+
+## Objections {#objections}
+
+### Belief would be enough {#stroud}
+
+The most influential objection is due to Barry Stroud (1968). It was aimed first at P. F. Strawson's use of Kantian arguments, and it applies to any argument of the same shape. Such an argument begins from something the skeptic grants, typically that we have experience or thought of a certain kind, and claims that a fact about the world is a necessary condition of it. Stroud replies that the most such an argument can show is that we must *believe* the world to be a certain way, or that it must *appear* to us to be that way. To get from there to how the world is requires a further principle connecting what we must believe with what is true. A verification principle would do it, but then the verification principle refutes the skeptic directly and the transcendental argument is idle. Idealism would do it too, by making the world depend on our representation of it, but that concedes what the skeptic wanted.
+
+Applied to the Refutation: perhaps I cannot order my states in time without representing persistent things in space. It does not follow that there are any.
+
+Kant saw the objection coming. The distinction between a representation of something permanent and a permanent representation is his answer to it, and so is the insistence on "sense not imagination." Whether the answer works is taken up in [section 6](#something). The general debate, including the "modest" transcendental arguments that accept Stroud's point and claim only that certain beliefs are indispensable (Strawson 1985; Stroud 1999; Stern 2000), belongs to the entry on [transcendental arguments](transcendental-arguments).
+
+### The persistent thing might be myself {#self}
+
+A second objection asks why the persistent thing has to be distinct from me. I am, on any ordinary view, a thing that persists. Why can I not be my own standard? Chignell has argued that this difficulty affects almost every interpretation of the Refutation (Chignell 2017).
+
+Kant's reply depends on the Paralogisms. I have no intuition of myself as a persisting object by inner sense alone. What I am given inwardly is the flux, and the "I" that accompanies it is a form of thought and not a perceived thing. The only persisting thing that I do perceive myself to be is a human being with a body, and a body is an object of outer sense. The reply is effective against Descartes, who relied on an inward grasp of the self as a thinking substance. It leaves open a possibility that Kant himself raises in the first edition: that whatever underlies outer appearances and whatever underlies my thinking are not different in kind (A358–360). This entry returns to that possibility below, because it turns out to matter less than it seems.
+
+### The world proved is only appearance {#appearance}
+
+A third objection grants the argument and questions its worth. If space is in us, then things in space are, at the transcendental level, still representations. The Cartesian skeptic wanted to know whether anything exists independently of the mind. Kant has shown, at most, that one class of representations (outer ones) is a condition of another class (inner ones). Jacobi put the difficulty as a dilemma about the thing in itself: without the presupposition that things in themselves affect us one cannot enter Kant's system, and with it one cannot remain there (Jacobi 1787, Supplement).
+
+Kant's position is that the objection asks for something that cannot be coherently demanded. Knowledge of objects is knowledge of them as they appear under the conditions of our sensibility. The demand for a proof that bodies exist as things in themselves, exactly as we represent them, is the transcendental realist's demand, and transcendental realism is what generated the skepticism in the first place. What can be shown is that the empirical world is as real as the empirical self. What grounds both is not an object of possible knowledge.
+
+Readers who do not accept transcendental idealism have generally not been satisfied by this. The assessment in [section 6](#structure) argues that something close to Kant's position can be defended without the doctrine that space is a form of our sensibility.
+
+## After Kant {#after-kant}
+
+### Moore: the proof is easy {#moore}
+
+G. E. Moore's British Academy lecture of 1939 opens by quoting Kant's footnote and proposes to supply what Kant said was lacking:
+
+> I can prove now, for instance, that two human hands exist. How? By holding up my two hands, and saying, as I make a certain gesture with the right hand, "Here is one hand," and adding, as I make a certain gesture with the left, "and here is another." (Moore 1939)
+
+Moore argues that this meets every standard of rigorous proof. The premise differs from the conclusion; he knows the premise to be true; and the conclusion follows from it. He grants that he has not proved the premise and says that he does not need to: "I can know things, which I cannot prove."
+
+Almost no one has thought that the proof answers the skeptic, since the skeptic's argument is precisely that Moore does not know the premise. But Moore's lecture has had two lasting effects. It made vivid that any skeptical argument rests on premises less certain than what it is used to deny. And it posed sharply the question of when a proof can transmit warrant from premise to conclusion. Crispin Wright argues that Moore's proof fails to do so, because the warrant for "here is a hand" already depends on a prior warrant to accept that there is an external world (Wright 2004). James Pryor argues that perceptual experience gives immediate justification that does not rest on any such prior warrant, so that Moore's reasoning is in order as it stands (Pryor 2000).
+
+### Heidegger: the scandal is the demand {#heidegger}
+
+Heidegger's reply in *Being and Time* §43 turns Kant's phrase around:
+
+> The "scandal of philosophy" is not that this proof has yet to be given, but that such proofs are expected and attempted again and again. (Heidegger 1927 [1962: 249])
+
+The demand for a proof presupposes a subject that is first of all shut up in itself and must then find a way out to a world. Heidegger holds that there is no such subject. The being that asks the question, which he calls Dasein, is in each case already in a world, engaged with things and with others, and any inward-turned contemplation of its own states is a late and derivative achievement. The question whether there is a world makes no sense when raised by a being whose own way of being is being-in-the-world. Kant, on this reading, saw that inner experience presupposes outer and yet still began from what is "in me," and so stayed within the Cartesian frame he was resisting.
+
+Heidegger does not conclude that the world depends on us for its existence. Entities are independently of us. What depends on Dasein is their being understood as anything: "only as long as Dasein is ... 'is there' Being" (1927 [1962: 255]).
+
+The diagnosis has been enormously influential. Taken as an argument, it asserts what Kant set out to prove. But it agrees with Kant on the point that matters most to this entry, the falsity of the priority thesis, and it adds a claim Kant did not make: that the primary relation to things is practical engagement and not observation.
+
+### Wittgenstein and Carnap: hinges and frameworks {#wittgenstein}
+
+Wittgenstein's last notes, published as *On Certainty* (1969), are a sustained response to Moore. Wittgenstein agrees with Moore that "here is a hand" is not open to doubt in ordinary circumstances. He denies that this is because Moore knows it. Propositions of this kind do not function as items of knowledge resting on evidence. They are part of the frame within which evidence is weighed:
+
+> the questions that we raise and our doubts depend on the fact that some propositions are exempt from doubt, are as it were like hinges on which those turn. (§341)
+
+> If I want the door to turn, the hinges must stay put. (§343)
+
+A doubt that tried to reach everything would undermine the meanings of the words in which it is stated: "The game of doubting itself presupposes certainty" (§115). Contemporary "hinge epistemology" develops this in several directions, among them Wright's view that we have an unearned entitlement to trust such presuppositions (Wright 2004) and Duncan Pritchard's account, on which hinge commitments are not beliefs and so are not within the scope of the skeptic's principles (Pritchard 2016).
+
+Rudolf Carnap reached a related verdict by a different road. The question whether a particular thing exists can be asked and answered inside the framework of thing-language, by ordinary empirical methods. The question whether the whole world of things exists is asked from outside any framework, and so has no cognitive content. What remains is a practical question about whether to use the framework (Carnap 1950).
+
+Both views deny that the skeptic's question is a well-formed question awaiting an answer. Both leave a residual worry: that calling a commitment a hinge or a framework choice describes our inability to give grounds and does not remove it.
+
+### Strawson: the conditions of objectivity {#strawson}
+
+P. F. Strawson took from Kant a question and a method while setting transcendental idealism aside. The question is what must be true of any experience that is to count as experience of an objective world. In *Individuals* (1959) he argues that the basic particulars of our conceptual scheme are material bodies, because the identification and re-identification of anything requires a single, unified spatio-temporal framework, and bodies are what constitute it. A skeptic about the continued existence of unperceived bodies, on this account, employs the scheme while rejecting a condition of its use. The second chapter of the book asks whether a being whose experience was purely auditory, and so non-spatial, could have the idea of objective particulars at all. Strawson's answer is that it would need an analogue of space: some dimension in which things could be located and persist unperceived (see also Evans 1980).
+
+In *The Bounds of Sense* (1966) Strawson reads the central argument of the *Critique* as establishing that self-conscious experience requires a distinction between the order of one's experiences and the order of the things experienced. Stroud's objection, described above, was directed at this program. Strawson later accepted much of it and adopted a naturalism closer to Hume and Wittgenstein (Strawson 1985).
+
+The idea that having a world requires being able to re-identify things across gaps in one's experience of them is used in [section 7](#llm-objectivity).
+
+### Putnam and Davidson: content depends on the world {#externalism}
+
+A different line of response attacks the priority thesis through the theory of meaning. Hilary Putnam (1981) asks us to suppose that I have always been a brain in a vat. On a causal view of reference, my word "vat" would then never have been connected in the right way with vats. It would refer, if to anything, to whatever in the machinery regularly prompts my use of it. So if I were a lifelong brain in a vat, my sentence "I am a brain in a vat" would not say that I am a brain in a vat, and would not be true. The hypothesis cannot be truly thought by anyone to whom it applies.
+
+Donald Davidson argued from the nature of interpretation. What a belief is about is fixed, in the most basic cases, by what typically causes it, as that would be identified by someone interpreting the believer. It follows that a believer cannot be wrong about most things (Davidson 1983). In later work he argued that the very idea of an objective world, and determinate content of any kind, requires a triangle of two creatures responding to each other and to a shared environment. Knowledge of one's own mind, of other minds and of the world form a tripod, no leg of which is prior to the others (Davidson 1991).
+
+Three limits of these arguments are well established (see McKinsey 2018). They do not touch a subject who was envatted recently, whose words acquired their meanings in the ordinary way. They appear to require that I know what my own words mean, and the skeptic may ask how I know that (Brueckner 1986). And if externalism is combined with privileged access to one's own thoughts, it seems to yield knowledge of the world from the armchair, which some take to be a reductio (McKinsey 1991; for the compatibility of externalism with self-knowledge, Burge 1988). See the entry on [semantic externalism](semantic-externalism).
+
+The limits have the same shape as Kant's third note. The argument secures something general, that the subject is in contact with *some* world, and leaves particular claims to be settled by ordinary means.
+
+### Recent epistemology {#recent}
+
+Epistemologists since the 1970s have mostly worked on the closure and underdetermination arguments directly. Contextualists hold that "know" expresses different standards in different conversational contexts, so that the skeptic's conclusion is true by the standards the skeptic introduces and false by ordinary ones (DeRose 1995; Lewis 1996). Dogmatists hold that an experience as of a hand justifies the belief that there is a hand without help from any independent reason to reject skeptical alternatives (Pryor 2000). Entitlement theorists hold that we are rationally entitled to trust that there is an external world without evidence for it (Wright 2004). Abductivists hold that the hypothesis of a world of bodies explains the course of experience better than its rivals do (Vogel 1990). Michael Williams argues that the skeptical argument is not an intuitive one at all. It depends on a contentious theoretical commitment, that knowledge of experience is prior by nature to knowledge of the world (Williams 1991).
+
+David Chalmers has proposed a response of a different kind. Suppose I am, and always have been, in a computer simulation. Chalmers argues that most of my ordinary beliefs are then still true. There are tables and hands. They are made of something other than I supposed, namely computational processes. The simulation hypothesis is a hypothesis about the underlying nature of the world, on a par with a hypothesis in physics, and not a hypothesis on which there is no world (Chalmers 2005, 2018, 2022). The view rests on a structuralist account of what ordinary beliefs say: a belief about a table is made true by whatever has the right pattern of causal relations to other things and to experience.
+
+## What has been settled {#assessment}
+
+*This section is the entry's own assessment. It proposes four results, in decreasing order of security.*
+
+### The priority thesis is false {#priority}
+
+The most secure result of two centuries of argument is negative. There is no stage of knowledge at which a subject has determinate knowledge of its own states, their contents and their order, while everything outside it remains in question.
+
+The support for this is unusually convergent. Kant argues it from the conditions of time-determination. Wittgenstein argues it from the conditions of following a rule and meaning something by a word, and Sellars from the conditions of reporting even how things look (Sellars 1956). Putnam and Davidson argue it from the conditions of having thoughts with content. Williams argues that the opposite assumption is a piece of theory and not a datum. Experimental psychology has added that people's reports of their own mental processes are often reconstructions from general knowledge, delivered with the same confidence as accurate reports (Nisbett and Wilson 1977). These are independent arguments from different premises, and the conclusion has not been dislodged by criticism of any one of them. See the entry on [self-knowledge](self-knowledge).
+
+The result is weaker than a proof that the external world exists, and Stroud's objection does not reach it. Suppose the most that can be shown is that self-knowledge requires *believing in* outer things. Then the position the skeptical argument asks me to occupy, in which I retain full knowledge of my inner states while suspending all belief about outer ones, is not a position anyone can occupy. The classical argument of [section 2](#doubt) needs its second premise, that outer things are inferred from inner states known first, and that premise is false.
+
+This answers the Priority question. It also removes the scandal in the form in which Kant stated it. Things outside us are not accepted "merely on faith" when compared with a self-knowledge that rests on something better. The two stand or fall together.
+
+### Something other than my representations exists {#something}
+
+The second result is the one Kant claimed. The proposal here is that a weakened form of his conclusion survives Stroud's objection, and that it can be seen to survive once the first premise is read strictly.
+
+Kant's first premise is that I am conscious of my existence as determined in time. Read weakly, this says that it *seems* to me that my states have occurred in a certain order. Read strictly, it says that I *know* something about the order of my past states. Stroud's substitution of belief for fact is harmless against the weak reading. If all I start from is a seeming, then a seeming world is all I need to account for it. The strict reading is the one Kant intends, and it is the one the Cartesian skeptic grants, since the skeptic's own reasoning extends over time and relies on what was established a moment ago.
+
+On the strict reading the argument runs as follows.
+
+1. I know something of the temporal order of my own past states.
+2. Knowledge of a past order requires that my present judgment be connected with the past facts by something that persisted in the meantime and whose present condition depends in a lawful way on what happened. Call such a thing a *trace*.
+3. Nothing among my representations is a trace. Each representation is an occurrence. A memory-impression is a present occurrence that purports to derive from a past one, so it presupposes a trace and cannot be one.
+4. Therefore something exists that is not one of my representations, that persists, and that stands in lawful relations to them.
+
+Stroud's substitution now fails. To replace the trace with a *belief* that there is a trace, or with a *representation* of persisting things, is to offer one more present occurrence, and premise 3 already covers it. This is the point of Kant's emendation: every ground of determination found in me is a representation and requires something distinct from it. The step from 2 to 4 uses no verification principle. It uses a condition on knowledge of the past, that the judgment be responsive to the fact, which is accepted in some form by most theories of knowledge.
+
+The skeptic can still refuse premise 1. The result is a solipsism of the present moment, on which I know nothing of my own past, including the earlier steps of whatever argument I am now completing. That position is not refuted by anything here. It is a far more radical and far less attractive position than the one the scandal was about, and it cannot be reached by reasoning, since reasoning takes time.
+
+The conclusion is weaker than Kant's in two respects, and it is important to be exact about them.
+
+It does not show that the persisting thing is *spatial*. Kant's further steps to space are that only outer sense presents anything persistent, and that the persisting thing must be perceived if I am to use it as a standard. These are plausible for beings constituted as we are. They are the least secure steps of the Refutation, and Strawson's question about a non-spatial analogue of space shows that they are not obviously necessary.
+
+And it does not show that the persisting thing is distinct from *me*, in every sense of "me." It shows that it is distinct from my representations. If I am, or am partly, a persisting thing that is not itself given to me as a representation (a brain, for instance, or the unknown faculty of Descartes's Third Meditation), the conclusion is satisfied. This is why the objection of [section 4](#self) matters less than it seems. The Refutation's real result is that the series of my representations is not self-standing. Whether the thing it depends on is called "the world" or "my body" or "an unknown part of myself" is a question about the nature of that thing, and belongs to the next result.
+
+This answers the Existence question, with the qualification that it does so only for a subject who grants that it knows anything of its own past.
+
+### Deception scenarios misdescribe the world; they do not remove it {#structure}
+
+Consider now the scenarios on which the skeptic has always relied: the evil demon, the brain in a vat, the simulation, and Berkeley's world of ideas sustained by God. Every one of them satisfies the conclusion just reached. In each there is something distinct from my representations, which persists and constrains them in a lawful way: a demon, a vat and its computer, a simulating machine, a divine mind. None of them is a scenario in which nothing exists beyond my representations. They are rival accounts of what the persisting thing is.
+
+So the classical skeptical scenarios do not bear on the Existence question at all. They bear on the Nature question. The result of [the previous subsection](#something) and the externalist arguments of [section 5](#externalism) then combine. If the content of my ordinary beliefs is fixed by the lawful relations in which my states stand to whatever regularly produces them, then in any lifelong scenario of this kind my ordinary beliefs are about features of that underlying reality and are largely true of it. There are hands and tables. What they ultimately consist in is a further question. This is Chalmers's structuralism, and it is also, in outline, the conclusion of Putnam and Davidson.
+
+The combined position has a recognizably Kantian shape. It is realist about the world of experience: the things we perceive exist, stand in the relations we take them to stand in, and are not constituted by our perceiving them. It is reserved about the ultimate ground of that world, about which experience delivers structure and may deliver nothing more. Kant's empirical realism and his doctrine of the unknowability of things in themselves are an earlier version of the same pair of claims. The difference is that the position proposed here does not depend on the thesis that space is a form of our sensibility, and it treats the ultimate nature of things as an open question for inquiry, where Kant held it to be closed in principle.
+
+This is the least secure of the three positive results, because it depends on a structuralist account of content that is disputed. The main objection is that some of our concepts, perhaps the concept of space itself, are not structural, so that a simulated "space" which merely has the right pattern of relations would not be space, and our beliefs about spatial things would be false in a simulation. The reply, that what we mean by space is fixed by the role it plays in experience and in physical explanation, is plausible and not conclusive (Chalmers 2018, 2022).
+
+### What remains {#remains}
+
+Four matters are left over.
+
+*Particular error.* Any particular belief about the world may be false, and I may at any time be dreaming or deceived about a great deal. Kant's third note says so, and the externalist arguments exempt recent envatment for the same reason. This is fallibilism. It is the ordinary condition of empirical knowledge, and the methods for dealing with it are the ordinary ones: the coherence of an experience with the rest of experience under laws.
+
+*The internalist remainder.* Premise 2 of the argument above states a condition on knowledge that I cannot verify from within to be satisfied without relying on memory, and so on the very traces in question. A skeptic who demands that I first prove my traces reliable is asking for something that the argument shows no subject of any kind could supply. At this point, and only at this point, the hinge and entitlement responses seem exactly right. Trust in one's own cognitive connection with the past is not a hypothesis for which evidence could be gathered. It is a condition of gathering evidence.
+
+*The ultimate nature of things.* Whether the persisting reality is physical in the sense of current physics, or computational, or mental, is not settled by any argument in this entry, and may not be fully answerable. This is a limit. It is not a scandal, because nothing in our knowledge of hands and tables waits on the answer.
+
+*The verdict on Kant and on Heidegger.* If the assessment is right, Kant was right about the structure of the problem and about the outline of its solution: the inner is not prior to the outer, and something beyond my representations is a condition of my knowing myself in time. He was wrong to think that a proof could deliver bodies in space as such. Heidegger was right that the demand for a proof from inner premises alone was the source of the trouble. He was wrong to suggest that nothing could or needed to be shown. The scandal was neither the missing proof nor only the demand for one. It was a picture that made the proof seem both necessary and impossible: the picture of a subject in full possession of its own states and uncertain of everything else.
+
+## Language models and the external world {#llm}
+
+*This section applies the foregoing to large language models. Apart from its reports of published work, it is the entry's own proposal.*
+
+A large language model is trained to predict text. Its training data consist of sentences that people have written. In its basic form it has no senses and no body, and it has never been in the presence of anything those sentences are about. It is tempting to describe such a system in the words of the Fourth Paralogism: all that is given to it are representations, and whatever lies behind them could only be inferred. The problem of the external world, which for human beings is a thought experiment, is for such a system a description of how it was built.
+
+This makes language models useful to the problem in two ways. They pose the old questions in a form where some of the answers can be checked. And they separate things that in human beings always come together, such as command of a language and perception of a spatial world, or knowledge about the world and knowledge of oneself.
+
+Nothing in this section assumes that language models are conscious, and nothing in it assumes that they are not. Kant's argument concerns consciousness of one's own existence. The uses made of it here concern its structural claims, which can be stated for any system that has states in an order and represents anything at all.
+
+### A system given only representations {#llm-predicament}
+
+The question whether such a system's words and internal states can be about the world is known as the grounding problem (Harnad 1990; compare Searle 1980). Emily Bender and Alexander Koller gave it an influential negative answer: "a system trained only on form has a priori no way to learn meaning" (Bender and Koller 2020). Their illustration is an octopus that taps an undersea cable between two islands and learns to produce statistically apt replies without any access to what the islanders are talking about. The octopus is a skeptical scenario described from the outside.
+
+The replies have drawn on the same tradition that answered the skeptic. Matthew Mandelkern and Tal Linzen appeal to semantic externalism. What a word refers to depends on the history of its use in a community, and not on what any individual user can perceive. The inputs to a language model are "strings of symbols with certain natural histories that connect them to their referents," and this may be enough for the model's words to refer, as it is enough for a human speaker who uses a name for someone long dead (Mandelkern and Linzen 2024). They stop short of claiming a decisive argument. Dimitri Coelho Mollo and Raphaël Millière argue that a model's states can meet the conditions for reference set by teleosemantic theories: causal and informational relations to the world, and a history of selection for carrying that information (Mollo and Millière forthcoming). Chalmers argues that a pure thinker without sensory capacities is possible, so that lack of sensory grounding does not by itself rule out thought (Chalmers 2023).
+
+There is an instructive reversal here. Putnam used externalism to argue that a lifelong brain in a vat *cannot* refer to vats, because nothing connects its words with vats. The same theory is now used to argue that a language model *can* refer to trees. The difference is in what feeds the system. Putnam's vat is run by machinery with no relation to trees. A language model is fed by the linguistic output of a community that lives among trees and talks about them. A text-trained model is therefore not well described as a brain in a vat. A better comparison is a scholar who has never left the library. The scholar's situation raises real questions about the limits of knowledge by testimony, but it is not the skeptic's scenario. See the entry on the [grounding problem](grounding-problem).
+
+### World models: the inference from the trace {#llm-world-models}
+
+The Fourth Paralogism's skeptic held that outer things could only be inferred as the causes of given representations, and that such an inference is hopelessly insecure. Training a model to predict text is an inference of this kind carried out at very large scale. A corpus is a trace left by a world acting on its writers. One way to predict a trace well is to model the process that produced it.
+
+There is evidence that models do this. Kenneth Li and colleagues trained a model of the same architecture as a language model on sequences of moves in the board game Othello, with no information about the board or the rules. They report "evidence of an emergent nonlinear internal representation of the board state," and they show that altering this representation changes the moves the model predicts (Li et al. 2023). Wes Gurnee and Max Tegmark report that large language models "learn linear representations of space and time across multiple scales": the geographic coordinates of places and the dates of events can be read off the models' internal states (Gurnee and Tegmark 2024). The evidence has limits. Keyon Vafa and colleagues devised stricter tests for whether a model has recovered the true structure of its domain, and found models that perform well on standard measures while their world models are "far less coherent than they appear" (Vafa et al. 2024).
+
+Three points follow for the problem of this entry.
+
+First, the skeptic's first premise is too pessimistic. The inference from representations to what lies behind them is not hopeless. A system with access to nothing but a trace can recover a good deal of the structure of what produced it. The abductive response to skepticism claimed this (Vogel 1990). The experiments exhibit it.
+
+Second, what is recovered is structure, and only structure. The Othello model comes to represent which squares are occupied by which color. It has no means of representing whether the discs are wood or plastic, or whether there were ever any discs. In the experiment many of the training games were never played on any board; they were generated by a program. The model's representation is accurate to the structure of whatever produced its inputs, and the question what that producer is ultimately made of is one the representation does not address. This is the result of [section 6](#structure) in miniature. The model's situation with respect to the board is the situation that the structuralist says we are in with respect to the world.
+
+Third, the incoherence findings matter philosophically. A world recovered by inference from a trace may be patchy and inconsistent in ways that do not show up in fluent performance. Nothing guarantees that the inferred world hangs together as one world. For Kant the unity of experience, its being experience of a single world under laws, is not something inferred. It is a condition that experience must meet. Whether a system has an external world in the full sense may depend less on whether it has representations of outer things and more on whether those representations are answerable to a requirement of unity. One attempt to build a system that makes sense of sequences by satisfying explicitly Kantian unity conditions is the "apperception engine" of Richard Evans and colleagues (Evans et al. 2021; see also Kim and Schönecker 2022).
+
+### Time-determination in a system without a clock {#llm-time}
+
+The Refutation's contested premise is that a subject cannot determine its own existence in time from its own representations alone. A language model provides a case in which the corresponding claim is plainly true, and in which it can be seen why.
+
+A trained model's parameters are fixed when training ends. Nothing in it changes as time passes, and nothing in it registers when it is being run. It has, by itself, no means of telling whether a day or a decade has gone by since its training data were collected. Its sense of the present is whatever its data imply, and even that boundary is not sharply marked: the effective cutoff of a model's knowledge varies from one source and topic to another and often differs from the cutoff its developers report (Cheng et al. 2024). In practice a deployed model is *told* the date, or reads it from a tool. Its location in time is fixed by something that is not among its own states.
+
+Within a single exchange the same holds on a smaller scale. A model of the standard kind computes each step from the whole of the preceding text. What it retains from earlier in the exchange, it retains because the text itself persists and is read again. The ordering of its successive states is determined by a record that is distinct from every one of those states. Remove the record and nothing remains to order them. Kant's distinction between a representation of something permanent and a permanent representation has here a literal application. The system has no permanent representations. It has a permanent thing, the record, to which its transient representations are repeatedly related.
+
+Two conclusions may be drawn, with appropriate caution.
+
+The first is that steps 2 and 3 of the Refutation state something true of sequences of states as such. A sequence of states does not date or order itself. Dating and ordering require something that persists and is distinct from the states. This lends support to the reading of [section 6](#something), on which the essential point of the argument is the need for a trace. It also clarifies what "outside me" must mean. A computer has a clock. But a clock is a persisting physical process distinct from the representations it stamps, and that is all the argument requires. In human beings the timekeepers are bodily processes. Kant's second note says that the persistent thing is matter, and the point holds whether the matter is beyond the skin or within it.
+
+The second is a caution in the other direction. The example shows that a system can have states ordered by an outer record without any consciousness of its own existence in time. The Refutation says that outer things are necessary for such consciousness. It does not say that they are sufficient.
+
+### Experience and imagination {#llm-imagination}
+
+Kant's third note concedes that not every representation of an outer thing is a perception of one. Dreams and delusions are produced by the imagination out of earlier perceptions. What distinguishes experience from imagination is not any intrinsic quality of the representation. It is connection: whatever is connected with an actual perception according to empirical laws is actual (A218/B266; A376; A492/B520–521).
+
+Everything a language model generates is, formally, of the kind the third note describes. It is produced out of earlier input by recombination, and nothing in a generated sentence marks whether it restates what was in the input or departs from it. The familiar tendency of such systems to produce fluent falsehoods is what the third note would lead one to expect of a faculty of productive imagination operating without a present perception to answer to. John McDowell's phrase for thought that is not constrained from outside is "a frictionless spinning in a void" (McDowell 1994: 11).
+
+Kant's criterion says where the friction has to come from. It cannot come from the fluency or the internal coherence of what is produced, since a dream may have both. It has to come from connection with something currently given: a retrieved document, the result of a computation, an observation. A division follows that corresponds to the two parts of the Refutation's conclusion. Training on a vast trace of the world may give a system something corresponding to "outer experience in general," a broadly accurate model of what the world is like. It gives no assurance about any particular claim. Assurance about particulars requires what it requires in us: a present connection with the thing, and laws by which to extend it.
+
+### When a system has a world {#llm-objectivity}
+
+Having representations whose content concerns outer things is one matter. Having a world, in the sense of being a subject for whom there is a difference between how things are and how they are presented to it, is another. Kant's test for the second is given in the Second Analogy (A190–193/B235–238). When I look over a house, my perceptions succeed one another in an order that is up to me: I could have begun with the roof or with the door. When I watch a ship move downstream, the order is not up to me. Experience of an objective world requires this distinction between an order that belongs to my perceiving and an order that belongs to the object. Strawson's version of the requirement is that I be able to conceive of things as existing unperceived and to re-identify them when I meet them again, which requires a framework in which things have places and I have a route.
+
+Consider a language model that receives a sequence of text and produces a continuation. For such a system the order in which things are given is the only order there is. Nothing is encountered twice. There is no difference, for it, between the world's changing and its input's changing. The text it reads may *describe* a world of persisting things, and the model may represent that world in detail. But it stands to that world as a reader stands to the world of a novel. It is nowhere in it.
+
+Consider instead a system built around a language model that can act and observe the results: open a file, read it, do something else, and open it again. Such a system is in a position to find the file as it left it or to find it changed, and to distinguish changes that followed from its own actions from changes that did not. Some of the order of what it encounters is now up to it, as with the house, and some is not, as with the ship. It moves along a route through a domain of things that persist while it is not attending to them. That domain need not be physical space. A file system or a network of documents is a space in Strawson's attenuated sense.
+
+The proposal is that this, and not sensory embodiment as such, is the condition of having an external world. *A system has an external world to the extent that it can re-identify persisting things along a route that is partly of its own choosing, and so can distinguish the order of its own states from the order of the things it encounters.* The criterion is Kant's and Strawson's, stated so that it can be applied to an artifact. It yields tests. One can ask whether a system represents the difference between changes it caused and changes it did not, whether it tracks the persistence of what it is not currently observing, and whether its representations of what it encounters are answerable to one another as representations of one world.
+
+The criterion implies that the question whether "language models" have a world has no single answer. It depends on the system in which the model is placed. It also implies that what the bare text-predictor lacks is not information about the world, of which it has a great deal. What it lacks is a *position* in the world.
+
+### Inner sense in a machine {#llm-inner}
+
+The Refutation's boldest claim is its reversal of the Cartesian order. Outer experience is immediate. Inner experience is mediated by it. Knowledge of one's own mind is empirical knowledge, of the same fallible kind as knowledge of bodies and dependent on it.
+
+Language models display this order. Their command of facts about the world is extensive. Their descriptions of their own workings are another matter. In one study, researchers traced how a model adds two numbers and found parallel processes, one estimating the rough size of the answer and one computing its last digit. Asked how it had done the sum, the model described the method taught in schools, carrying the one. The authors call this "a capability which it does not have 'metacognitive' insight into" (Lindsey et al. 2025). The model's account of itself was assembled from what people say about how sums are done. It was a piece of general knowledge about the world, applied to itself. A later study found that models can sometimes report accurately on states that the experimenters had artificially induced in them, which indicates some real causal connection between the states and the reports. It also found the capacity to be present in about a fifth of trials under the best conditions, and "highly unreliable and limited in scope" (Lindsey 2025).
+
+Human beings show the same pattern when it is tested for (Nisbett and Wilson 1977). What the machine case adds is a system in which the two kinds of knowledge are visibly produced by the same means, from the same outer material, and in which self-knowledge is clearly the later and weaker achievement. This does not prove Kant right about us. It removes any appearance that the Cartesian order, in which the inner is known first and best, is the natural or the necessary design for a knower. As far as is known, no knower, natural or artificial, has been built that way.
+
+A practical consequence follows. What a language model says about its own states has the standing that Kant gives to inner experience generally. It is empirical self-interpretation, which may be accurate and is not authoritative. It should be weighed as evidence, alongside what can be learned by inspecting the system from outside.
+
+### The scandal on the human side {#llm-us}
+
+Three consequences concern human knowers.
+
+*Testimony.* Most of what any person knows of the world arrives as words and images made by others. Until recently the existence of a fluent report was fair evidence of a reporter who was in a position to know. Generative systems weaken that link. The work that Kant's third note assigns to exceptional cases, telling experience from imagination by its lawful connection with the rest of experience, becomes routine. This is not a new global skepticism. If [section 6](#assessment) is right, the global question is closed, and what remains is local and practical. But it is a real change in the conditions of knowledge.
+
+*Other minds.* Kant's scandal concerned things. The neighboring problem concerns persons: how one knows that there is a mind where there is intelligent behavior. Alan Turing proposed that sustained conversational competence be accepted as the test (Turing 1950). Systems now exhibit that competence, and whether anyone is thereby present is disputed. The Kantian approach suggests a different question from the usual one. The usual question is whether an inner life lies behind the outward performance. The Kantian question is what a system must be like for it to have an inner life ordered in time at all. If the Refutation is right, the answer runs through the system's relation to something that persists outside its representations: through memory, re-identification and position. The conditions of being a self and the conditions of having a world would then be the same conditions.
+
+*Language.* After Kant, two views developed about what plays the part of the persisting, public thing that makes determinate thought possible. On one, descending from Kant, it is a spatial world of bodies. On the other, associated with Wittgenstein and in a different way with Davidson, it is the practice of a linguistic community. In human life the two never come apart. In a language model they do. The model has the community's language in a quantity no human being could absorb, and of the spatial world, at first hand, it has nothing. It is therefore a test case. If a linguistic inheritance were sufficient for having a world, such a system would have one already. The argument of [this section](#llm-objectivity) is that it is not sufficient, and that what is missing is position and re-identification.
+
+The same case bears on the stronger thesis that language is the final reality behind both the world and the mind. A corpus has the structure it has because its writers were dealing with something. The Othello transcripts have their structure because of the board. That models recover spatial and temporal structure from text suggests that language is a trace of a world, and is not self-standing. The defender of the stronger thesis has a reply, which is that the "world" so recovered is itself articulated by our practices of measurement and description. That dispute is the subject of the entry on [language and truth](language-and-truth).
+
+## Open questions {#open}
+
+1. Can the premise that time-determination requires something persistent and distinct from one's representations be established a priori, as Kant held? Or is it a very general empirical truth about how memory and timekeeping work?
+2. Is the structuralist account of the content of ordinary beliefs correct? In particular, is the concept of space structural?
+3. The argument of [section 6](#something) relies on a condition on knowledge that a subject cannot verify to be satisfied without circularity. Is the appeal to hinge commitments at that point principled?
+4. Must the framework in which things are re-identified be spatial, or will any ordered domain with persistence and routes serve? Can a linguistic community alone supply it?
+5. Are the conditions for having a world also conditions for consciousness of oneself in time, as the Refutation implies, or only for a functional analogue of it?
+6. Do systems that act and observe come to represent the difference between changes they cause and changes they do not, and does their self-knowledge improve as their coupling with a persisting environment becomes richer? These questions can be investigated experimentally.
 
 ## Bibliography
 
-- Heidegger, Martin, 1927 [1962], *Being and Time*, John Macquarrie and Edward Robinson (trans.), New York: Harper & Row.
-- Kant, Immanuel, 1781/1787 [1998], *Critique of Pure Reason*, Paul Guyer and Allen W. Wood (trans. and eds), Cambridge: Cambridge University Press.
-- Moore, G. E., 1939, "Proof of an External World", *Proceedings of the British Academy*, 25: 273–300.
+**Works by Kant.** The *Critique of Pure Reason* is cited by the pagination of the first (A) and second (B) editions. Other works are cited by volume and page of the Academy edition.
 
-[^1]: Notes are collected here, and each one links back to its place in the text.
+- Kant, I., 1781/1787, *Critique of Pure Reason*, trans. and ed. P. Guyer and A. W. Wood, Cambridge: Cambridge University Press, 1998.
+- Kant, I., 1781/1787, *Critique of Pure Reason*, trans. N. Kemp Smith, London: Macmillan, 1929.
+- Kant, I., 1783, *Prolegomena to Any Future Metaphysics*, trans. and ed. G. Hatfield, revised edition, Cambridge: Cambridge University Press, 2004.
+- Kant, I., 2005, *Notes and Fragments*, ed. P. Guyer, trans. C. Bowman, P. Guyer and F. Rauscher, Cambridge: Cambridge University Press.
+
+**Other works.**
+
+- Allison, H. E., 2004, *Kant's Transcendental Idealism: An Interpretation and Defense*, revised and enlarged edition, New Haven: Yale University Press.
+- Bader, R. M., 2012, "The Role of Kant's Refutation of Idealism," *Archiv für Geschichte der Philosophie*, 94(1): 53–73.
+- Bardon, A., 2004, "Kant's Empiricism in his Refutation of Idealism," *Kantian Review*, 8: 62–88.
+- Bender, E. M. and A. Koller, 2020, "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data," in *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, 5185–5198.
+- Berkeley, G., 1710, *A Treatise Concerning the Principles of Human Knowledge*, Dublin.
+- Brueckner, A. L., 1986, "Brains in a Vat," *Journal of Philosophy*, 83(3): 148–167.
+- Burge, T., 1988, "Individualism and Self-Knowledge," *Journal of Philosophy*, 85(11): 649–663.
+- Caranti, L., 2007, *Kant and the Scandal of Philosophy: The Kantian Critique of Cartesian Scepticism*, Toronto: University of Toronto Press.
+- Carnap, R., 1950, "Empiricism, Semantics, and Ontology," *Revue Internationale de Philosophie*, 4(11): 20–40.
+- Chalmers, D. J., 2005, "The Matrix as Metaphysics," in C. Grau (ed.), *Philosophers Explore the Matrix*, Oxford: Oxford University Press, 132–176.
+- Chalmers, D. J., 2018, "Structuralism as a Response to Skepticism," *Journal of Philosophy*, 115(12): 625–660.
+- Chalmers, D. J., 2022, *Reality+: Virtual Worlds and the Problems of Philosophy*, New York: W. W. Norton.
+- Chalmers, D. J., 2023, "Does Thought Require Sensory Grounding? From Pure Thinkers to Large Language Models," *Proceedings and Addresses of the American Philosophical Association*, 97: 22–45.
+- Cheng, J., M. Marone, O. Weller, D. Lawrie, D. Khashabi and B. Van Durme, 2024, "Dated Data: Tracing Knowledge Cutoffs in Large Language Models," arXiv:2403.12958.
+- Chignell, A., 2010, "Causal Refutations of Idealism," *Philosophical Quarterly*, 60(240): 487–507.
+- Chignell, A., 2017, "Can't Kant Cognize Himself? Or, a Problem for (Almost) Every Interpretation of the Refutation of Idealism," in A. Gomes and A. Stephenson (eds.), *Kant and the Philosophy of Mind*, Oxford: Oxford University Press.
+- Comesaña, J. and P. Klein, 2019, "Skepticism," in E. N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*.
+- Davidson, D., 1983, "A Coherence Theory of Truth and Knowledge," in D. Henrich (ed.), *Kant oder Hegel?*, Stuttgart: Klett-Cotta, 423–438. Reprinted in *Subjective, Intersubjective, Objective*, Oxford: Clarendon Press, 2001.
+- Davidson, D., 1991, "Three Varieties of Knowledge," *Royal Institute of Philosophy Supplement*, 30: 153–166.
+- DeRose, K., 1995, "Solving the Skeptical Problem," *Philosophical Review*, 104(1): 1–52.
+- Descartes, R., 1641, *Meditations on First Philosophy*, in *The Philosophical Writings of Descartes*, vol. 2, trans. J. Cottingham, R. Stoothoff and D. Murdoch, Cambridge: Cambridge University Press, 1984.
+- Dicker, G., 2008, "Kant's Refutation of Idealism," *Noûs*, 42(1): 80–108.
+- Evans, G., 1980, "Things Without the Mind," in Z. van Straaten (ed.), *Philosophical Subjects: Essays Presented to P. F. Strawson*, Oxford: Clarendon Press, 76–116.
+- Evans, R., J. Hernández-Orallo, J. Welbl, P. Kohli and M. Sergot, 2021, "Making Sense of Sensory Input," *Artificial Intelligence*, 293: 103438.
+- Gurnee, W. and M. Tegmark, 2024, "Language Models Represent Space and Time," in *International Conference on Learning Representations (ICLR 2024)*, arXiv:2310.02207.
+- Guyer, P., 1987, *Kant and the Claims of Knowledge*, Cambridge: Cambridge University Press.
+- Hanna, R., 2000, "The Inner and the Outer: Kant's 'Refutation' Reconstructed," *Ratio*, 13(2): 146–174.
+- Harnad, S., 1990, "The Symbol Grounding Problem," *Physica D*, 42(1–3): 335–346.
+- Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
+- Hume, D., 1739, *A Treatise of Human Nature*, London: John Noon. Cited by book, part, section and paragraph.
+- Jacobi, F. H., 1787, *David Hume über den Glauben, oder Idealismus und Realismus. Ein Gespräch*, Breslau: Loewe.
+- Kim, H. and D. Schönecker (eds.), 2022, *Kant and Artificial Intelligence*, Berlin and Boston: De Gruyter.
+- Lewis, D., 1996, "Elusive Knowledge," *Australasian Journal of Philosophy*, 74(4): 549–567.
+- Li, K., A. K. Hopkins, D. Bau, F. Viégas, H. Pfister and M. Wattenberg, 2023, "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task," in *International Conference on Learning Representations (ICLR 2023)*, arXiv:2210.13382.
+- Lindsey, J., 2025, "Emergent Introspective Awareness in Large Language Models," Anthropic, October 2025, arXiv:2601.01828.
+- Lindsey, J., W. Gurnee, E. Ameisen, and others, 2025, "On the Biology of a Large Language Model," *Transformer Circuits Thread*, March 2025.
+- Mandelkern, M. and T. Linzen, 2024, "Do Language Models' Words Refer?," *Computational Linguistics*, 50(3): 1191–1200.
+- McDowell, J., 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
+- McKinsey, M., 1991, "Anti-Individualism and Privileged Access," *Analysis*, 51(1): 9–16.
+- McKinsey, M., 2018, "Skepticism and Content Externalism," in E. N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy*.
+- Mollo, D. C. and R. Millière, forthcoming, "The Vector Grounding Problem," *Philosophy and the Mind Sciences*, arXiv:2304.01481.
+- Moore, G. E., 1939, "Proof of an External World," *Proceedings of the British Academy*, 25: 273–300.
+- Nisbett, R. E. and T. D. Wilson, 1977, "Telling More Than We Can Know: Verbal Reports on Mental Processes," *Psychological Review*, 84(3): 231–259.
+- Pereira, R. H. de Sá, 2017, "What is the Scandal of Philosophy?," *International Journal for the Study of Skepticism*, advance publication, 1–28.
+- Pritchard, D., 2016, *Epistemic Angst: Radical Skepticism and the Groundlessness of Our Believing*, Princeton: Princeton University Press.
+- Pryor, J., 2000, "The Skeptic and the Dogmatist," *Noûs*, 34(4): 517–549.
+- Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
+- Searle, J. R., 1980, "Minds, Brains, and Programs," *Behavioral and Brain Sciences*, 3(3): 417–424.
+- Sellars, W., 1956, "Empiricism and the Philosophy of Mind," in H. Feigl and M. Scriven (eds.), *Minnesota Studies in the Philosophy of Science*, vol. 1, Minneapolis: University of Minnesota Press, 253–329.
+- Stern, R., 2000, *Transcendental Arguments and Scepticism: Answering the Question of Justification*, Oxford: Clarendon Press.
+- Strawson, P. F., 1959, *Individuals: An Essay in Descriptive Metaphysics*, London: Methuen.
+- Strawson, P. F., 1966, *The Bounds of Sense: An Essay on Kant's Critique of Pure Reason*, London: Methuen.
+- Strawson, P. F., 1985, *Skepticism and Naturalism: Some Varieties*, New York: Columbia University Press.
+- Stroud, B., 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
+- Stroud, B., 1999, "The Goal of Transcendental Arguments," in R. Stern (ed.), *Transcendental Arguments: Problems and Prospects*, Oxford: Clarendon Press, 155–172.
+- Turing, A. M., 1950, "Computing Machinery and Intelligence," *Mind*, 59(236): 433–460.
+- Vafa, K., J. Y. Chen, A. Rambachan, J. Kleinberg and S. Mullainathan, 2024, "Evaluating the World Model Implicit in a Generative Model," in *Advances in Neural Information Processing Systems 37 (NeurIPS 2024)*.
+- Vogel, J., 1990, "Cartesian Skepticism and Inference to the Best Explanation," *Journal of Philosophy*, 87(11): 658–666.
+- Vogel, J., 1993, "The Problem of Self-Knowledge in Kant's 'Refutation of Idealism': Two Recent Views," *Philosophy and Phenomenological Research*, 53(4): 875–887.
+- Williams, M., 1991, *Unnatural Doubts: Epistemological Realism and the Basis of Scepticism*, Oxford: Blackwell.
+- Wittgenstein, L., 1969, *On Certainty*, ed. G. E. M. Anscombe and G. H. von Wright, trans. D. Paul and G. E. M. Anscombe, Oxford: Blackwell. Cited by section.
+- Wright, C., 2004, "Warrant for Nothing (and Foundations for Free)?," *Aristotelian Society Supplementary Volume*, 78: 167–212.
+
+## Other Internet Resources
+
+- Pereboom, D., "Kant's Transcendental Arguments," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/kant-transcendental/>
+- Stang, N. F., "Kant's Transcendental Idealism," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/kant-transcendental-idealism/>
+- Comesaña, J. and P. Klein, "Skepticism," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/skepticism/>
+- McKinsey, M., "Skepticism and Content Externalism," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/skepticism-content-externalism/>
+- Hume Texts Online, *A Treatise of Human Nature* 1.4.2: <https://davidhume.org/texts/t/1/4/2>
+
+[^1]: Guyer and Wood translate Kant's *das Beharrliche* as "the persistent" or "that which persists." Kemp Smith translates it as "the permanent." This entry quotes the Refutation itself from Guyer and Wood and the preface footnote from Kemp Smith, so both terms appear. They render the same word.
