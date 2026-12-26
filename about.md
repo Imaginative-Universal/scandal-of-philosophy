@@ -6,9 +6,9 @@ permalink: /about/
 
 This is an encyclopedia of open philosophical questions. Each entry states a question, sets out the main answers with their sources, and argues for a conclusion.
 
-It begins with two questions. The first is what Kant called the scandal of philosophy, that no one had given a satisfactory proof of a world outside the mind. The second is the claim, drawn from post-structuralist writing about language, that language is what lies beneath both external reality and consciousness, and that truth is an illusion.
+It began with two questions. The first is what Kant called the scandal of philosophy, that no one had given a satisfactory proof of a world outside the mind. The second is the claim, drawn from post-structuralist writing about language, that language is what lies beneath both external reality and consciousness, and that truth is an illusion. A third has been added, how consciousness is related to the physical world and whether a machine could have it. The main entries on the three are [The External World]({{ "/entries/external-world/" | relative_url }}), [Language, Reality, and Truth]({{ "/entries/language-and-truth/" | relative_url }}), and [Consciousness]({{ "/entries/consciousness/" | relative_url }}).
 
-Both questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, and whether anything beyond language is needed to mean something or to know it.
+All three questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, whether anything beyond language is needed to mean something or to know it, and whether a system that speaks as we do has any experience.
 
 ## What the project is for
 

@@ -2,7 +2,7 @@
 <section class="dispute" aria-label="The dispute at a glance">
   <div class="sides">
   {% for side in page.sides %}
-    <div><p class="side-name"><a href="#{{ side.id }}">{{ side.id | capitalize }}</a></p><p class="thesis">{{ side.thesis | smartify }}</p><p class="by">Argued by {{ side.model }}</p></div>
+    <div><p class="side-name para side-{{ side.id | slice: 0 }}"><a href="#{{ side.id }}">{{ side.id | capitalize }}</a></p><p class="thesis">{{ side.thesis | smartify }}</p><p class="by">Argued by {{ side.model }}</p></div>
   {% endfor %}
   </div>
   {% if d %}<div class="verdict"><p class="side-name"><a href="#determination">Determination</a> <span class="status">{{ d.status | capitalize }}</span></p><p class="thesis">{{ d.verdict | smartify }}</p><p class="by">Determined by {{ d.by }}</p></div>{% endif %}
