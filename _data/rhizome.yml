@@ -5,6 +5,7 @@
 # claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
+  active-intellect: The Active Intellect
   external-world: The External World
   grounding-problem: The Grounding Problem
   language-and-thought: Language and Thought
@@ -25,6 +26,14 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
 claims:
+  active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
+  active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
+  active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
+  active-intellect-c4: { for: "d4e0a2", label: "The single intellect follows from an immaterial intellect and individuation by matter alone" }
+  active-intellect-c5: { for: "9ac7ab", label: "That this person understands does not decide between Aquinas and Averroes" }
+  active-intellect-c6: { for: "c7926f", label: "The single intellect supports the communal premise about thought and contradicts linguistic idealism" }
+  active-intellect-c7: { for: "22932f", label: "The man born blind learns about colors from other speakers, a source Aquinas and Avicenna left out" }
+  active-intellect-c8: { for: "cf11e9", label: "A deployed language model has the structure Averroes ascribed to mankind, and is not his separate intellect" }
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
@@ -120,9 +129,9 @@ claims:
   self-knowledge-c5: { for: "abe9fe", label: "The private language argument excludes correctness by agreement" }
   self-knowledge-c6: { for: "e1d7b3", label: "'No private language' does not make sensations linguistic" }
   self-knowledge-c7: { for: "fb2f6d", label: "If words made sensations, fluent models would feel" }
-  self-knowledge-c8: { for: "ddf298", label: "A self-report has two parts: a concept and a causal link" }
+  self-knowledge-c8: { for: "c70ea7", label: "A self-report has two parts: a concept and a causal link" }
   self-knowledge-c9: { for: "2126e7", label: "One test of self-awareness serves both people and models" }
-  self-knowledge-c10: { for: "3f20c5", label: "No current account makes knowledge of the world wait on self-knowledge" }
+  self-knowledge-c10: { for: "60ceb9", label: "No current account makes knowledge of the world wait on self-knowledge" }
   self-knowledge-c11: { for: "579914", label: "Externalism leaves first-person authority standing" }
   self-knowledge-c12: { for: "dbe112", label: "Secure self-knowledge is narrow and needs no special access" }
   self-knowledge-c13: { for: "352169", label: "Self-knowledge is part of knowledge of the world" }
@@ -251,6 +260,10 @@ claims:
   phenomenology-c14: { for: "c538aa", label: "Having a world means things can fail for a system pursuing ends" }
   phenomenology-c15: { for: "c704cc", label: "For entities Heidegger's verdict needs a further premise" }
   phenomenology-c16: { for: "e71856", label: "Being depends on Dasein only as intelligibility, which is no idealism" }
+  phenomenology-c17: { for: "b0f762", label: "Kant's proof refutes the transparent mind and leaves the self-sufficient one" }
+  phenomenology-c18: { for: "22050b", label: "The trace argument and Merleau-Ponty agree on what is refuted, not on what replaces it" }
+  phenomenology-c19: { for: "7d60fc", label: "After the proof the skeptic's starting point is Husserl's Ego as bearer of its past" }
+  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
@@ -297,7 +310,8 @@ claims:
   consciousness-c15: { for: "074101", label: "Theories of consciousness assess different candidate subjects in a language model" }
   consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
   consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
-  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against" }
+  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
+  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }

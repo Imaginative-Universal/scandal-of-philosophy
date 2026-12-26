@@ -148,3 +148,15 @@
   section: lines
   title: "Where the line has been drawn"
   caption: "What Aristotle, Plato, Descartes, the Sāṃkhya school, and philosophers today have held is not bodily."
+
+- name: chain-of-intellects
+  entry: active-intellect
+  section: chain-of-intellects
+  title: "The chain of intellects"
+  caption: "How al-Farabi and Avicenna traced human understanding back through ten intellects and nine spheres."
+
+- name: one-thought-two-people
+  entry: active-intellect
+  section: cost-map
+  title: "One thought, two people"
+  caption: "Four statements about understanding the same thing that cannot all be true, and which one Averroes, Aquinas, Plato and Frege, and Ockham each give up."

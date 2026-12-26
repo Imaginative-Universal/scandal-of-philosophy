@@ -12,6 +12,9 @@ positions:
   - { author: Locke, work: "An Essay Concerning Human Understanding", year: 1689, stance: "Reflection is an internal sense, turned on the mind's own operations.", section: cartesian-order }
   - { author: Hume, work: "A Treatise of Human Nature", year: 1739, stance: "I never catch myself without a perception.", section: no-inner-object }
   - { author: Kant, work: "Critique of Pure Reason", year: 1781, stance: "I know myself only as I appear to myself.", reply: "Rejects Descartes", section: inner-sense }
+  - { author: Nietzsche, work: "Beyond Good and Evil", year: 1886, stance: "'I think' has no immediate certainty, and a thought comes when it wishes.", reply: "Rejects Descartes", section: no-inner-object }
+  - { author: Husserl, work: "Ideas", year: 1913, stance: "Immanent perception guarantees the existence of its object.", section: skeptic }
+  - { author: Sartre, work: "The Transcendence of the Ego", year: 1936, stance: "My I is no more certain for consciousness than the I of other men.", reply: "Rejects Husserl", section: warrant }
   - { author: Ryle, work: "The Concept of Mind", year: 1949, stance: "I find out about myself much as I find out about others.", reply: "Rejects Descartes", section: two-components }
   - { author: Wittgenstein, work: "Philosophical Investigations", year: 1953, stance: "An inner process stands in need of outward criteria.", reply: "Rejects private ostensive definition", section: private-language }
   - { author: Sellars, work: "Empiricism and the Philosophy of Mind", year: 1956, stance: "Talk of inner episodes began as theory and gained a reporting role.", reply: "Rejects the given", section: jones }
@@ -104,7 +107,7 @@ claims:
     objections:
       - "A defender can say that the bodily practice of hurting, crying, and being comforted is itself part of language in the wide sense of a form of life. The entry counts that reply as giving up the thesis, and the defender need not agree."
   - id: self-knowledge-c8
-    claim: "A first-person report of a mental state has two separable components, a public concept and a causal coupling between the state and the report, and fluent, sincere, confident reports are produced whether or not the coupling is present."
+    claim: "For mental states that are what they are however the subject describes them, a first-person report has two separable components, a public concept and a causal coupling between the state and the report, and fluent, sincere, confident reports are produced whether or not the coupling is present."
     level: 6
     status: claimed
     premises:
@@ -116,6 +119,7 @@ claims:
     objections:
       - "The human studies concern causes and choices. They do not show that reports of present sensation are ever produced without coupling."
       - "Several of the studies of language models are preprints, and their interpretation is disputed."
+      - "The claim was narrowed after a test (continental-tests-2#confession). For states that the practice of describing oneself helps to form, a report cannot be checked against an independent measure. The entry does not say where the line between the two kinds of state falls, and emotions may lie on either side of it."
   - id: self-knowledge-c9
     claim: "Nisbett and Wilson's test for awareness of one's own mental processes and the test of privileged access used in research on language models are the same test: the subject's reports must be more reliable than the best ascriptions an observer could make from public evidence."
     level: 5
@@ -128,17 +132,18 @@ claims:
     objections:
       - "The observer differs from study to study: a human judge, a second model trained on the first model's behavior, a different model reading the same output. Treating these as one baseline is an assumption."
   - id: self-knowledge-c10
-    claim: "None of the current accounts of self-knowledge (acquaintance, inner sense, transparency, rational agency, expression, self-interpretation) makes beliefs about the world depend for their justification on prior knowledge of one's own states."
+    claim: "None of the current accounts of self-knowledge (acquaintance, inner sense, transparency, rational agency, expression, self-interpretation, pre-reflective self-awareness) makes beliefs about the world depend for their justification on prior knowledge of one's own states."
     level: 1
     status: claimed
     premises:
       - "If the warrant for a self-report depends on grounds for trusting reports of that kind, those grounds include knowledge of the world (Sellars 1956, §§32–38)."
       - "If the warrant is reliable production, perception has warrant of the same kind without passing through knowledge of the inner."
       - "If the warrant is constitutive or expressive, it is not evidence, and the judgments it covers are few and thin."
+      - "Sartre (Being and Nothingness, Introduction, §III): pre-reflective awareness of an experience is not knowledge of it, and anything usable as a premise comes from reflection, which can be mistaken."
     section: warrant
     objections:
       - "A defender of acquaintance can hold that concepts formed by attending to an experience are fixed by the experience itself and so escape the private language argument (Chalmers 2003). The entry's reply is brief."
-      - "The list of accounts may not be complete."
+      - "The list of accounts may still not be complete. Pre-reflective self-awareness was added after a test (continental-tests-2#pre-reflective)."
   - id: self-knowledge-c11
     claim: "The switching argument and McKinsey's argument defeat only discriminating knowledge of what one thinks and leave the self-verifying grade standing, so semantic externalism conflicts with the priority thesis and not with first-person authority."
     level: 1
@@ -161,7 +166,7 @@ claims:
       - "Schwitzgebel 2008 and the studies in section 6: outside this class self-report is often unreliable."
     section: verdict-priority
     objections:
-      - "The bare judgment that one is having an experience of this kind, made while attending to it, is not clearly covered by any of the three explanations."
+      - "The bare judgment that one is having an experience of this kind, made while attending to it, is not clearly covered by any of the three explanations. Husserl (Ideas §46) is the classical source. His guarantee covers the existence of the experience and no description of it, so the part of the judgment that says an experience is occurring is secure because it claims little. The part that classifies the experience is still open (continental-tests-2#husserl)."
   - id: self-knowledge-c13
     claim: "The priority thesis is false in the genetic, conceptual, and justificatory senses, and what replaces it is interdependence: self-knowledge is one part of empirical knowledge of the world."
     level: 1
@@ -212,6 +217,7 @@ claims:
     objections:
       - "Beckmann and Butlin could reply that the virtual instance does all three jobs."
       - "Chalmers's view is reported here from discussions of his paper by others, since the paper itself could not be consulted."
+      - "The three jobs are all roles in discourse or in the production of reports. Defenders of a minimal self, such as Zahavi, hold that the basic function of the first person is the first-personal givenness of experience, which is not a role in speech (continental-tests-2#allies)."
   - id: self-knowledge-c17
     claim: "A language model's use of 'I' as subject is not immune to error through misidentification: whether an output was its own is something the system works out and can be led to work out wrongly."
     level: 6
@@ -225,9 +231,9 @@ claims:
       - "The experiment may show a mistake about whether an output was intended, which is a mistake about a property and not about who produced it. The same can be said of choice blindness."
 problems:
   - id: self-knowledge-p1
-    question: "In human beings, is self-report more reliable for kinds of state that have a natural expression before language, such as pain, than for kinds that have none, such as the causes of one's choices?"
+    question: "In human beings, what makes self-report reliable for some kinds of state and not for others: that the state has a natural expression before language, as pain does, or that it is a momentary episode and not a lasting state?"
     kind: experiment
-    test: "A preregistered comparison across kinds of state, with accuracy measured against a criterion independent of the report, that shows the difference after controlling for how salient and how recent the state is."
+    test: "A preregistered comparison that crosses the two factors, with accuracy measured against a criterion independent of the report. The deciding cases are a momentary episode with no natural expression, such as a passing thought at a sampled moment, and a lasting state that has one, such as a grief that persists for weeks (continental-tests-2#episodes)."
     bears_on: [self-knowledge-c8, self-knowledge-c12]
     status: open
   - id: self-knowledge-p2
@@ -303,6 +309,8 @@ The classical skeptical argument uses the third, fourth, and fifth senses togeth
 Two features of this argument matter for what follows. The first is that it needs an *asymmetry*: the doubt has to stop at the inner. A skeptic who doubted self-knowledge as freely as knowledge of the world could not state the argument, because its key premise, that things would seem just the same, is itself a claim about how things seem. The second is that the asymmetry must be of the right kind. It is not enough that some judgments about oneself are harder to doubt than some judgments about the world. They have to be the *evidence* on which judgments about the world rest.
 
 Kant saw the first point. In the Refutation of Idealism he does not try to prove the outer from the inner. He attacks the asymmetry, and claims to show that "the game that idealism plays has with greater justice been turned against it" (B276).
+
+The claim that the skeptic needs the three senses together can be checked against a philosopher who held only two of them. Husserl accepted priority in security: "Every immanent perception necessarily guarantees the existence (*Existenz*) of its object" (Husserl 1913, §46). He accepted independence, holding that the being of consciousness is absolute in the sense that it needs no thing in order to exist (§49). He rejected justificatory priority, because on his account a perceived thing is given [in person](phenomenology#in-person) and is not inferred from an inner datum. He was not a skeptic about the world. What security and independence yield without the inference is his transcendental idealism, on which the world is not doubted and its being is made relative to consciousness. The case, which is set out in a [test of this entry from continental positions](continental-tests-2#husserl), confirms the analysis and shows what is at stake in independence, the sense of priority that this entry leaves open.
 
 ## Kant: inner sense and outer experience {#kant}
 
@@ -481,7 +489,9 @@ Three consequences of the two-component view can be checked against evidence.
 
 A criterion of *privileged access* follows. A subject has privileged access to states of a given kind to the extent that its reports of those states are more reliable than the best ascriptions an observer could make from public evidence alone. Nisbett and Wilson (1977) proposed this as the test of introspective awareness in people. Researchers on language models have arrived at the same test independently ([section 7](#language-models)).
 
-One conjecture, which goes beyond what Wittgenstein and Sellars say, is worth recording because it would explain the pattern of the human evidence. In humans the coupling is strongest where a word was taught as a replacement for a natural expression, as "pain" replaced crying, because there the connection between state and utterance was not built by training and existed before the word did. It is weakest where there was never a natural expression to replace: the causes of one's own choices, one's standing attitudes and traits, and the general character of one's experience. The next two sections bear this out for humans, and show what happens in a system that has no natural expressions at all.
+The analysis has a limit of scope. Comparing a report with an independent measure assumes that the state is what it is however the subject describes it. That holds for sensations. It does not hold for states that the practice of describing oneself helps to form, such as what a person takes their deepest desires to be, where the vocabulary on offer and the demand to give an account of oneself are among the things that shape the state. Foucault's history of confession argues this for desire (Foucault 1976: 59–60; see the [test report](continental-tests-2#confession)), and [section 3.4](#sensations) grants that language partly constitutes states such as hoping for something next week. For states of that kind a third factor has to be added to the concept and the coupling, which is the effect on the state of the practice of reporting it. The two-component claim is made here for states of the first kind only.
+
+One conjecture, which goes beyond what Wittgenstein and Sellars say, is worth recording because it would explain much of the pattern of the human evidence. In humans the coupling is strongest where a word was taught as a replacement for a natural expression, as "pain" replaced crying, because there the connection between state and utterance was not built by training and existed before the word did. It is weakest where there was never a natural expression to replace: the causes of one's own choices, one's standing attitudes and traits, and the general character of one's experience. The conjecture has a rival, drawn from Sartre in the [test report](continental-tests-2#episodes). Sartre held that a momentary episode is certain and that a lasting state is not: "It is certain that Peter is repugnant to me. But it is and always will remain doubtful that I hate him," because hatred "is a transcendent object" that goes beyond any one moment of consciousness (Sartre 1936: 63–64). On the rival hypothesis, reports are reliable when they concern a momentary episode and unreliable when they concern anything that extends beyond the moment, whether or not the state has a natural expression. The human evidence is set out in [section 6](#experiments), and [section 6.4](#limits) compares the two hypotheses against it. [Section 7](#language-models) shows what happens in a system that has no natural expressions at all.
 
 ## Accounts of self-knowledge {#accounts}
 
@@ -501,7 +511,9 @@ Current philosophical accounts of self-knowledge differ over what earns a self-a
 
 *Self-interpretation.* We know our own attitudes, at least, in the way we know other people's: by interpreting evidence, which in our own case includes behavior, circumstances, feelings, imagery, and inner speech (Ryle 1949; Carruthers 2011; Cassam 2014). On this view self-knowledge explicitly depends on knowledge of the world and of other minds.
 
-The accounts give three kinds of answer to the question of warrant, and justificatory priority fails on each. If the warrant for a self-report depends on the subject's having grounds for trusting reports of that kind, those grounds involve knowledge of the world, as Sellars argued. If the warrant consists in the report's being reliably produced, then perception's reliable production of beliefs about the world is warrant of the same kind, and needs no detour through the inner. If the warrant is constitutive or expressive, it is not evidential, and the judgments it covers are too few and too thin to serve as the evidence for beliefs about the world.
+*Pre-reflective self-awareness.* The phenomenological tradition holds that an experience is aware of itself in being lived through, with no second act directed at the first. Sartre's statement is the best known: "every positional consciousness of an object is at the same time a non-positional consciousness of itself" (Sartre 1943, Introduction, §III; see the entry on [consciousness](consciousness#pre-reflective)). This looks like what the Cartesian needs, an awareness of one's states with nothing in between and no observation that could go wrong. Sartre denies that it is knowledge. The consciousness I have of my perceiving "does not know my perception, does not posit it; all that there is of intention in my actual consciousness is directed toward the outside, toward the world" (same section). To obtain anything that could serve as a premise I must reflect, and reflection is a second act with an object about which it can be mistaken. The self to which states are ascribed is one such object: "My I, in effect, is no more certain for consciousness than the I of other men. It is only more intimate" (Sartre 1936, conclusion). The case is argued in the [test report](continental-tests-2#pre-reflective).
+
+The accounts give three kinds of answer to the question of warrant, and justificatory priority fails on each. If the warrant for a self-report depends on the subject's having grounds for trusting reports of that kind, those grounds involve knowledge of the world, as Sellars argued. If the warrant consists in the report's being reliably produced, then perception's reliable production of beliefs about the world is warrant of the same kind, and needs no detour through the inner. If the warrant is constitutive or expressive, it is not evidential, and the judgments it covers are too few and too thin to serve as the evidence for beliefs about the world. Pre-reflective self-awareness belongs with this third kind, since by Sartre's account it is not knowledge and supplies no premises.
 
 ### When content depends on the world {#externalism}
 
@@ -549,7 +561,7 @@ Schwitzgebel's pessimism is disputed. Hurlburt holds that careful methods, in wh
 
 It would be a mistake to conclude that self-knowledge is a fiction. The experiments leave three things standing.
 
-They concern reliability, and what they show is that it varies with the kind of state. It is high for present sensations and for the content of what one is consciously thinking at a given moment. It is low for the causes of one's behavior, for standing attitudes and traits, and for the general structure of one's experience. This is the pattern that the conjecture of [section 4.3](#two-components) predicts.
+They concern reliability, and what they show is that it varies with the kind of state. It is high for present sensations and for the content of what one is consciously thinking at a given moment. It is low for the causes of one's behavior, for standing attitudes and traits, and for the general structure of one's experience. The conjecture of [section 4.3](#two-components) predicts most of this pattern, with one exception: the content of a present thought has no natural expression that a word replaced, and it is reported reliably. The rival hypothesis, on which reports are reliable for momentary episodes and unreliable for whatever extends beyond the moment, fits all five items. The two hypotheses give different predictions for a momentary episode that has no natural expression, where the conjecture predicts poor reliability and the rival predicts good, and for a lasting state that has one, such as a grief that persists for weeks, where the predictions are reversed. The sampling studies favor the rival so far, since people report a sampled moment well and are often wrong in their general beliefs about their inner lives.
 
 Detection in the choice blindness studies was never zero, and access can be improved. When participants were first guided through a careful recollection of the moment of choice, most of them detected the switch (Petitmengin et al. 2013).
 
@@ -621,7 +633,7 @@ The following assessment is the entry's own.
 
 Descartes moved from "I think" to the existence of a thing that thinks. The move has been questioned ever since, and the questions bear on self-knowledge, because the priority thesis needs the "I" to pick out something that the thinker knows better than anything else.
 
-Hume looked for the thing and reported: "I never can catch *myself* at any time without a perception, and never can observe any thing but the perception" (Hume 1739, 1.4.6.3). Lichtenberg drew a moral about grammar. One should say "it thinks," he wrote, as one says "it lightens," and to say *cogito* is already too much once it is translated as "I think" (Lichtenberg 1793–1796, K 76).
+Hume looked for the thing and reported: "I never can catch *myself* at any time without a perception, and never can observe any thing but the perception" (Hume 1739, 1.4.6.3). Lichtenberg drew a moral about grammar. One should say "it thinks," he wrote, as one says "it lightens," and to say *cogito* is already too much once it is translated as "I think" (Lichtenberg 1793–1796, K 76). Nietzsche made the same point, that "a thought comes when 'it' wishes, and not when 'I' wish" (Nietzsche 1886, §17). He also denied that "I think" is an immediate certainty, on the ground that to say what state I am in "assumes that I compare my state at the present moment with other states of myself which I know, in order to determine what it is" (§16). That is the argument Sellars gave seventy years later against the given ([section 4.1](#looks)).
 
 Kant gave the diagnosis its systematic form in the Paralogisms. The "I think" expresses the unity of consciousness: that my representations are held together in such a way that they can all be thought as mine. The rational psychologist mistakes this unity for the awareness of a unitary thing. But
 
@@ -632,6 +644,8 @@ The subject is known only through the thoughts that are its predicates. The same
 Wittgenstein made a related point about the pronoun. In the *Blue Book* he distinguishes the use of "I" as object, as in "my arm is broken" or "I have grown six inches," from its use as subject, as in "I have toothache" or "I think it will rain." In the first kind of case I identify a particular person and could get the wrong one. In the second, "there is no question of recognizing a person when I say I have toothache. To ask 'are you sure that it's *you* who have pains?' would be nonsensical" (Wittgenstein 1958: 67). Shoemaker (1968) gave the feature its name: such self-ascriptions are immune to error through misidentification.
 
 The immunity is not explained by the pronoun's never failing to pick out an inner object. It is explained by there being no act of identification to go wrong. Anscombe (1975) went further and denied that "I" is a referring expression at all. One need not follow her. On the ordinary view "I" refers to whoever produces it, and in the human case there is no difficulty in saying who that is: a living human being, whom others can see and name (Strawson 1959: ch. 3). The tradition's difficulties came from looking for the referent inside. Longuenesse (2017) traces the line from Kant to these later writers.
+
+The tradition that descends from Husserl reached the same verdict against the inner referent. Heidegger held that "Dasein finds 'itself' proximally in what it does, uses, expects, avoids" (Heidegger 1927, SZ 119). Merleau-Ponty wrote that "there is no inner man, man is in the world, and only in the world does he know himself" (Merleau-Ponty 1945: xi). Sartre argued that the ego "is neither formally nor materially in consciousness: it is outside, in the world. It is a being of the world, like the ego of another" (Sartre 1936: 31). These authors had all read Kant, so their agreement with him is not independent evidence. It does show that the rejection of the Cartesian order of knowledge was not the work of one tradition. Husserl himself is the exception ([section 1.3](#skeptic)).
 
 ### Candidates in a language model {#candidates}
 
@@ -649,7 +663,7 @@ The character has also been studied empirically. Shanahan, McDonell, and Reynold
 
 ### Three jobs of the first person {#three-jobs}
 
-The entry's proposal is that the question "what says 'I'?" has no single answer for a language model, because the first person does three jobs, which in a human being are done by one thing and in a model by three.
+The entry's proposal is that the question "what says 'I'?" has no single answer for a language model, because the first person does three jobs, which in a human being are done by one thing and in a model by three. Sartre's separation of the ego, an object that consciousness meets in the world, from a consciousness that is itself impersonal is a precedent for dividing the first person in this way (Sartre 1936).
 
 *The answerable speaker.* "I" marks the one who can be held to what was said: asked to explain it, corrected, reminded of an undertaking. In a conversation with a model this is the character, as sustained through the thread. It is what the user's "you" picks out, and it is public. The model inherits this role with the language.
 
@@ -689,7 +703,7 @@ What replaces the priority thesis is a thesis of interdependence. Davidson (1991
 
 Four consequences follow for the scandal of philosophy.
 
-1. The problem in its classical form assumed an inside that is known first and a world that has to be reached from it. Since there is no such starting point, the question "how do I get out?" rests on a false presupposition.
+1. The problem in its classical form assumed an inside that is known first and a world that has to be reached from it. Self-knowledge is not known first, and knowledge of the world is not inferred from it, so the question "how do I get from my own states to the world?" rests on a false presupposition about the order of knowledge. This result does not show that one's states could not exist as they are without a world. Independence stays open, and Husserl's idealism is a position that accepts the result about the order of knowledge and still holds independence ([section 1.3](#skeptic)).
 2. The asymmetry that the skeptic relies on, that I could be wrong about the world but not about how things seem, is a difference in how much is claimed and not a difference in access. It no more shows that the world is known through seemings than the safety of "it is a bird" shows that goldfinches are known through birds.
 3. The skeptic's own premise is a piece of self-knowledge. "Everything would seem the same" is a claim about how things seem, across cases, and it is exactly the kind of claim on which people turn out to be unreliable. If knowledge of the inner is no more secure than knowledge of the outer, the doubt cannot be confined to the outer, and a doubt that spreads inward takes the skeptic's premises with it. There is a related point about evidence. The idea that one's evidence consists only of how things seem was attractive because it seemed that one could always know how things seem. If no condition is luminous, that attraction is gone (Williamson 2000: chs. 8–9).
 4. None of this proves that there is an external world, and skeptical arguments that do not use the priority thesis need their own answers. What they lose is the picture that made skepticism seem compulsory: that what we really have is knowledge of the inner, and that everything else is conjecture.
@@ -710,7 +724,7 @@ The argument is often taken to support the view that language answers to nothing
 
 ### Open questions {#open-questions}
 
-*The residue of acquaintance.* The hardest case for the entry's position is the bare judgment that one is having an experience of *this* kind, made while attending to it. The entry has argued that such judgments are too thin to support the priority thesis. It has not shown that they are not knowledge, or said what kind of knowledge they are.
+*The residue of acquaintance.* The hardest case for the entry's position is the bare judgment that one is having an experience of *this* kind, made while attending to it. Husserl's claim that immanent perception guarantees the existence of its object is the classical statement of the case. The guarantee covers the existence of the experience reflected on and no description of it, so a judgment that says only that an experience is occurring is secure because it claims little. What is unsettled is the judgment that classifies the experience. The entry has argued that such judgments are too thin to support the priority thesis. It has not shown that they are not knowledge, or said what kind of knowledge they are.
 
 *Second-order processes in models.* It is not yet known whether a model's detection of an injected concept involves any computation that takes the model's own states as its object, or is a by-product of ordinary processing. Behavioral tests may be unable to decide this. A mechanistic signature that separates faithful from unfaithful self-reports without relying on what the reports say, of the kind sought by Atkinson, Plunkett, and Bau (2026), would be a start.
 
@@ -753,6 +767,7 @@ The argument is often taken to support the view that language answers to nothing
 - Descartes, René, 1641 [1984], *Meditations on First Philosophy*, in *The Philosophical Writings of Descartes*, vol. 2, John Cottingham, Robert Stoothoff, and Dugald Murdoch (trans.), Cambridge: Cambridge University Press. Cited by volume and page of the Adam and Tannery edition (AT).
 - Evans, Gareth, 1982, *The Varieties of Reference*, John McDowell (ed.), Oxford: Clarendon Press.
 - Finkelstein, David H., 2003, *Expression and the Inner*, Cambridge, MA: Harvard University Press.
+- Foucault, Michel, 1976 [1978], *The History of Sexuality, Volume 1: An Introduction*, Robert Hurley (trans.), New York: Pantheon.
 - Gazzaniga, Michael S., 2000, "Cerebral Specialization and Interhemispheric Communication: Does the Corpus Callosum Enable the Human Condition?," *Brain*, 123(7): 1293–1326.
 - Gertler, Brie, 2011, *Self-Knowledge*, London: Routledge.
 - Gopnik, Alison, 1993, "How We Know Our Minds: The Illusion of First-Person Knowledge of Intentionality," *Behavioral and Brain Sciences*, 16(1): 1–14.
@@ -760,8 +775,10 @@ The argument is often taken to support the view that language answers to nothing
 - Hahami, Ely, Ishaan Sinha, Lavik Jain, Josh Kaplan, and Jon Hahami, 2025, "Detecting the Disturbance: A Nuanced View of Introspective Abilities in LLMs," arXiv:2512.12411. First posted as "Feeling the Strength but Not the Source: Partial Introspection in LLMs."
 - Hall, Lars, Petter Johansson, Betty Tärning, Sverker Sikström, and Thérèse Deutgen, 2010, "Magic at the Marketplace: Choice Blindness for the Taste of Jam and the Smell of Tea," *Cognition*, 117(1): 54–61.
 - Hall, Lars, Petter Johansson, and Thomas Strandberg, 2012, "Lifting the Veil of Morality: Choice Blindness and Attitude Reversals on a Self-Transforming Survey," *PLoS ONE*, 7(9): e45457.
+- Heidegger, Martin, 1927 [1962], *Being and Time*, John Macquarrie and Edward Robinson (trans.), New York: Harper & Row. Cited by the pagination of the German edition (SZ).
 - Hume, David, 1739 [2000], *A Treatise of Human Nature*, David Fate Norton and Mary J. Norton (eds.), Oxford: Oxford University Press. Cited by book, part, section, and paragraph.
 - Hurlburt, Russell T., and Eric Schwitzgebel, 2007, *Describing Inner Experience? Proponent Meets Skeptic*, Cambridge, MA: MIT Press.
+- Husserl, Edmund, 1913 [1931], *Ideas: General Introduction to Pure Phenomenology*, W. R. Boyce Gibson (trans.), London: Allen & Unwin. Cited by section.
 - Ji-An, Li, Hua-Dong Xiong, Robert C. Wilson, Marcelo G. Mattar, and Marcus K. Benna, 2025, "Language Models Are Capable of Metacognitive Monitoring and Control of Their Internal Activations," arXiv:2505.13763.
 - Johansson, Petter, Lars Hall, Sverker Sikström, and Andreas Olsson, 2005, "Failure to Detect Mismatches Between Intention and Outcome in a Simple Decision Task," *Science*, 310(5745): 116–119.
 - Kant, Immanuel, 1781/1787 [1998], *Critique of Pure Reason*, Paul Guyer and Allen W. Wood (trans. and eds), Cambridge: Cambridge University Press. Cited by the pagination of the first (A) and second (B) editions.
@@ -783,14 +800,18 @@ The argument is often taken to support the view that language answers to nothing
 - McDowell, John, 1984, "Wittgenstein on Following a Rule," *Synthese*, 58(3): 325–363.
 - McDowell, John, 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
 - McKinsey, Michael, 1991, "Anti-Individualism and Privileged Access," *Analysis*, 51(1): 9–16.
+- Merleau-Ponty, Maurice, 1945 [1962], *Phenomenology of Perception*, Colin Smith (trans.), London: Routledge & Kegan Paul.
 - Moran, Richard, 2001, *Authority and Estrangement: An Essay on Self-Knowledge*, Princeton: Princeton University Press.
 - Nichols, Shaun, and Stephen P. Stich, 2003, *Mindreading: An Integrated Account of Pretence, Self-Awareness, and Understanding Other Minds*, Oxford: Oxford University Press.
+- Nietzsche, Friedrich, 1886 [1907], *Beyond Good and Evil*, Helen Zimmern (trans.). Cited by section.
 - Nisbett, Richard E., and Timothy DeCamp Wilson, 1977, "Telling More Than We Can Know: Verbal Reports on Mental Processes," *Psychological Review*, 84(3): 231–259.
 - Perez, Ethan, and Robert Long, 2023, "Towards Evaluating AI Systems for Moral Status Using Self-Reports," arXiv:2311.08576.
 - Petitmengin, Claire, Anne Remillieux, Béatrice Cahour, and Shirley Carter-Thomas, 2013, "A Gap in Nisbett and Wilson's Findings? A First-Person Access to Our Cognitive Processes," *Consciousness and Cognition*, 22(2): 654–669.
 - Plunkett, Dillon, Adam Morris, Keerthi Reddy, and Jorge Morales, 2025, "Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions," arXiv:2505.17120.
 - Russell, Bertrand, 1912, *The Problems of Philosophy*, London: Williams and Norgate.
 - Ryle, Gilbert, 1949, *The Concept of Mind*, London: Hutchinson.
+- Sartre, Jean-Paul, 1936 [1957], *The Transcendence of the Ego*, Forrest Williams and Robert Kirkpatrick (trans.), New York: Noonday.
+- Sartre, Jean-Paul, 1943 [1956], *Being and Nothingness*, Hazel E. Barnes (trans.), New York: Philosophical Library.
 - Schwitzgebel, Eric, 2008, "The Unreliability of Naive Introspection," *Philosophical Review*, 117(2): 245–273.
 - Sellars, Wilfrid, 1956, "Empiricism and the Philosophy of Mind," in Herbert Feigl and Michael Scriven (eds.), *Minnesota Studies in the Philosophy of Science*, vol. 1, Minneapolis: University of Minnesota Press, 253–329. Cited by section.
 - Shanahan, Murray, Kyle McDonell, and Laria Reynolds, 2023, "Role Play with Large Language Models," *Nature*, 623(7987): 493–498.
