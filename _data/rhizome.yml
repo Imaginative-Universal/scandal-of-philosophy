@@ -295,6 +295,8 @@ claims:
   functionalism-c10: { for: "9cfcef", label: "Lucas and Penrose need a mind that knows its own soundness" }
   functionalism-c11: { for: "5fcffb", label: "A fallible prover with a proof checker is Turing's reply to Gödel made concrete" }
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
+  functionalism-c13: { for: "0ddc2c", label: "The schema has a third place, extent, which no choice of grain fills" }
+  functionalism-c14: { for: "1e0b9e", label: "The replacement argument does not settle whether experience is fixed inside the skin" }
   consciousness-c1: { for: "708872", label: "Explanation, distribution, and the meta-question are three problems" }
   consciousness-c2: { for: "b60885", label: "In antiquity the gap was raised only against atomism (withdrawn)" }
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
