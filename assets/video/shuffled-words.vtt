@@ -1,0 +1,153 @@
+WEBVTT
+
+00:00:02.800 --> 00:00:05.300
+Suppose that you want to
+learn a foreign language,
+
+00:00:05.300 --> 00:00:07.540
+and all you are given is its sentences
+
+00:00:07.540 --> 00:00:10.540
+and the information about
+which of them are true.
+
+00:00:10.540 --> 00:00:13.170
+Could you work out what
+its words stand for?
+
+00:00:13.170 --> 00:00:17.560
+Take a very small language,
+with four nouns and one relation.
+
+00:00:17.560 --> 00:00:19.670
+Two of its sentences are true.
+
+00:00:19.670 --> 00:00:23.250
+The cat is on the mat,
+and the cherry is on the tree.
+
+00:00:23.250 --> 00:00:26.380
+Every other sentence
+of this form is false.
+
+00:00:26.380 --> 00:00:29.790
+On the ordinary reading,
+“cat” stands for the cat,
+
+00:00:29.790 --> 00:00:32.950
+“mat” stands for the mat, and so on.
+
+00:00:32.950 --> 00:00:35.500
+Now shuffle what the nouns stand for.
+
+00:00:35.500 --> 00:00:39.270
+Let “cat” stand for the cherry,
+and “mat” for the tree.
+
+00:00:39.270 --> 00:00:42.970
+Let “cherry” stand for the cat,
+and “tree” for the mat.
+
+00:00:42.970 --> 00:00:45.900
+The sentence “The cat
+is on the mat” now says
+
+00:00:45.900 --> 00:00:49.400
+that the cherry is on the
+tree, and that is true.
+
+00:00:49.400 --> 00:00:52.270
+The sentence “The cherry
+is on the tree” now says
+
+00:00:52.270 --> 00:00:55.870
+that the cat is on the mat,
+and that is true as well.
+
+00:00:55.870 --> 00:01:00.870
+Every true sentence is still true,
+and every false one is still false.
+
+00:01:00.870 --> 00:01:03.200
+In a larger language,
+the relation words have
+
+00:01:03.200 --> 00:01:06.040
+to be reinterpreted along with the nouns.
+
+00:01:06.040 --> 00:01:10.470
+But Hilary Putnam argued that a shuffle
+of this kind is always possible.
+
+00:01:10.470 --> 00:01:13.840
+Max Newman had made a
+related point in 1928.
+
+00:01:13.840 --> 00:01:17.140
+If you say only that some
+things have a certain structure,
+
+00:01:17.140 --> 00:01:19.310
+you have said almost nothing about them,
+
+00:01:19.310 --> 00:01:24.000
+because any collection of the right size
+can be arranged to have that structure.
+
+00:01:24.000 --> 00:01:27.320
+This looks like a serious
+problem for language models.
+
+00:01:27.320 --> 00:01:31.140
+A model learns from text how
+words are related to one another.
+
+00:01:31.140 --> 00:01:34.850
+If those relations are all that it has,
+then nothing about it settles
+
+00:01:34.850 --> 00:01:36.970
+whether “apple” stands for apples,
+
+00:01:36.970 --> 00:01:40.110
+or for whatever takes their
+place after a shuffle.
+
+00:01:40.110 --> 00:01:42.760
+But the argument applies to us as well.
+
+00:01:42.760 --> 00:01:45.440
+The relations among a
+person’s beliefs do not settle
+
+00:01:45.440 --> 00:01:47.820
+what those beliefs are about either.
+
+00:01:47.820 --> 00:01:51.130
+Most philosophers have concluded
+that reference depends partly
+
+00:01:51.130 --> 00:01:53.140
+on something other than structure,
+
+00:01:53.140 --> 00:01:57.780
+and the usual candidate is a causal
+connection between words and things.
+
+00:01:57.780 --> 00:02:01.660
+So the argument does not show that
+a model’s words are about nothing.
+
+00:02:01.660 --> 00:02:05.020
+It shows that structure is
+never enough, and that anyone
+
+00:02:05.020 --> 00:02:07.560
+who thinks a model’s words do refer has
+
+00:02:07.560 --> 00:02:10.590
+to say what else connects
+them with the world.
+
+00:02:10.590 --> 00:02:13.390
+The essay examines three proposals.

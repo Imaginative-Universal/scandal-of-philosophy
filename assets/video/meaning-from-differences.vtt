@@ -1,0 +1,155 @@
+WEBVTT
+
+00:00:02.800 --> 00:00:05.660
+What gives the word “red” its meaning?
+
+00:00:05.660 --> 00:00:09.460
+One answer is that the word is a
+label for something in the world.
+
+00:00:09.460 --> 00:00:12.200
+In lectures that were published in 1916,
+
+00:00:12.200 --> 00:00:15.780
+the linguist Ferdinand de
+Saussure gave a different answer.
+
+00:00:15.780 --> 00:00:19.810
+A word has its meaning because
+of its place among other words.
+
+00:00:19.810 --> 00:00:22.220
+Take a continuous band of color.
+
+00:00:22.220 --> 00:00:26.760
+English divides part of it among the
+words “red,” “orange,” and “yellow.”
+
+00:00:26.760 --> 00:00:30.440
+What “red” covers depends
+on where “orange” begins.
+
+00:00:30.440 --> 00:00:32.670
+In a language with no word for orange,
+
+00:00:32.670 --> 00:00:36.560
+the words for red and yellow might
+divide that space between them.
+
+00:00:36.560 --> 00:00:40.320
+Saussure wrote that in language
+there are only differences.
+
+00:00:40.320 --> 00:00:44.710
+In the 1950s, linguists found
+a way to study this in texts.
+
+00:00:44.710 --> 00:00:49.380
+J. R. Firth said that you shall
+know a word by the company it keeps.
+
+00:00:49.380 --> 00:00:54.080
+“Coffee” and “tea” both appear near
+words such as “cup” and “drink.”
+
+00:00:54.080 --> 00:00:58.490
+“Dog” and “wolf” appear near
+words such as “bark” and “howl.”
+
+00:00:58.490 --> 00:01:01.830
+If we give each word a position
+according to its company,
+
+00:01:01.830 --> 00:01:05.500
+then words that are used in
+similar ways end up close together.
+
+00:01:05.500 --> 00:01:08.570
+A language model works with
+positions of this kind.
+
+00:01:08.570 --> 00:01:12.250
+It represents each piece of
+text as a long list of numbers,
+
+00:01:12.250 --> 00:01:15.710
+and it revises that list to
+suit the surrounding words.
+
+00:01:15.710 --> 00:01:19.030
+No single number in the list
+is the meaning of the word.
+
+00:01:19.030 --> 00:01:23.790
+What the list contributes depends on how
+it is related to all of the other lists.
+
+00:01:23.790 --> 00:01:26.230
+The success of these
+models is strong evidence
+
+00:01:26.230 --> 00:01:29.740
+that relations among words do
+much of the work of meaning.
+
+00:01:29.740 --> 00:01:32.270
+Some writers have drawn
+a further conclusion,
+
+00:01:32.270 --> 00:01:36.900
+that language is a closed system with
+no connection to anything outside it.
+
+00:01:36.900 --> 00:01:39.000
+The models do not support that.
+
+00:01:39.000 --> 00:01:41.180
+The texts they learn from
+were written by people
+
+00:01:41.180 --> 00:01:43.930
+who had drunk coffee
+and had heard dogs bark,
+
+00:01:43.930 --> 00:01:45.800
+and the patterns in
+those texts were shaped
+
+00:01:45.800 --> 00:01:47.980
+by what the people were writing about.
+
+00:01:47.980 --> 00:01:52.100
+There is also evidence that the patterns
+are not peculiar to one language.
+
+00:01:52.100 --> 00:01:55.440
+When word positions are worked
+out separately for two languages,
+
+00:01:55.440 --> 00:01:58.900
+the two arrangements can often
+be lined up, at least in part,
+
+00:01:58.900 --> 00:02:01.740
+without any translations
+to guide the match.
+
+00:02:01.740 --> 00:02:04.830
+So there are two claims here,
+and they should be kept apart.
+
+00:02:04.830 --> 00:02:09.090
+One says that a word’s meaning depends
+on its relations to other words.
+
+00:02:09.090 --> 00:02:12.220
+The other says that
+language has no outside.
+
+00:02:12.220 --> 00:02:15.040
+The essay argues that the
+first is largely right,
+
+00:02:15.040 --> 00:02:17.790
+and that the second
+does not follow from it.

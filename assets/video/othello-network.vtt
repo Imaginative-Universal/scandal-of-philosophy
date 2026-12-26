@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.800 --> 00:00:06.420
+Othello is played on a board
+with sixty-four squares.
+
+00:00:06.420 --> 00:00:10.870
+Each move places one disc, and it flips
+every line of the opponent’s discs
+
+00:00:10.870 --> 00:00:14.640
+that is caught between the new
+disc and another of the same color.
+
+00:00:14.640 --> 00:00:18.130
+A single move can change
+a large part of the board.
+
+00:00:18.130 --> 00:00:21.720
+In 2023, Kenneth Li and his
+colleagues trained a network
+
+00:00:21.720 --> 00:00:24.750
+to predict the next move
+in games of Othello.
+
+00:00:24.750 --> 00:00:28.600
+They gave it each game as a
+list of moves, and nothing else.
+
+00:00:28.600 --> 00:00:30.790
+The network was not told
+that there was a board,
+
+00:00:30.790 --> 00:00:33.880
+or that there were discs,
+or what the rules were.
+
+00:00:33.880 --> 00:00:36.630
+It learned to predict legal moves.
+
+00:00:36.630 --> 00:00:39.290
+There are two ways in which
+it might have done so.
+
+00:00:39.290 --> 00:00:43.150
+It might have picked up habits about
+which moves tend to follow which.
+
+00:00:43.150 --> 00:00:47.890
+Or it might have worked out the state of
+the board, which the lists never mention.
+
+00:00:47.890 --> 00:00:50.440
+To find out, the researchers
+looked at the activity
+
+00:00:50.440 --> 00:00:52.980
+inside the network while it read a game.
+
+00:00:52.980 --> 00:00:56.350
+From that activity, they could
+read off which squares were empty
+
+00:00:56.350 --> 00:00:58.760
+and which player held each of the others.
+
+00:00:58.760 --> 00:01:03.280
+Then they altered the activity, so that
+it matched a slightly different board.
+
+00:01:03.280 --> 00:01:07.510
+The network’s predictions changed as well,
+and they fit the altered board.
+
+00:01:07.510 --> 00:01:09.870
+So the network was
+using its representation
+
+00:01:09.870 --> 00:01:12.510
+of the board to choose its moves.
+
+00:01:12.510 --> 00:01:16.400
+In 2026, Aviral Chawla and his
+colleagues trained networks
+
+00:01:16.400 --> 00:01:20.450
+on versions of the game in which
+the moves had been given new names.
+
+00:01:20.450 --> 00:01:24.860
+The representations of the board matched,
+apart from a single rotation.
+
+00:01:24.860 --> 00:01:27.620
+What the network represents
+seems to be the game,
+
+00:01:27.620 --> 00:01:30.890
+and not the notation in which
+the game was written down.
+
+00:01:30.890 --> 00:01:33.380
+Results like this are not guaranteed.
+
+00:01:33.380 --> 00:01:37.000
+Another group trained networks
+on taxi routes through Manhattan.
+
+00:01:37.000 --> 00:01:39.960
+The directions they gave
+were almost always valid.
+
+00:01:39.960 --> 00:01:41.410
+But the street map implied
+
+00:01:41.410 --> 00:01:44.910
+by those directions contained
+streets that do not exist,
+
+00:01:44.910 --> 00:01:50.200
+and when one turn in ten was replaced by a
+random detour, most of the routes failed.
+
+00:01:50.200 --> 00:01:53.400
+These experiments bear on an
+argument about language models,
+
+00:01:53.400 --> 00:01:55.310
+which says that a system trained only
+
+00:01:55.310 --> 00:01:59.980
+on signs can have nothing inside
+it except facts about signs.
+
+00:01:59.980 --> 00:02:02.520
+The Othello network is a counterexample.
+
+00:02:02.520 --> 00:02:07.240
+It was given only signs, and it came to
+represent the thing that produced them.
+
+00:02:07.240 --> 00:02:12.430
+The essay asks how far the same is true
+of a model trained on human language.

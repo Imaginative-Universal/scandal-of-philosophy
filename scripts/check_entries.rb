@@ -1,4 +1,4 @@
-# Checks the front matter of every entry: required fields, allowed values, unique IDs.
+# Checks the front matter of every entry and test (required fields, allowed values, unique IDs) and the list of videos.
 # Usage: ruby scripts/check_entries.rb
 require "yaml"
 require "date"
@@ -42,7 +42,28 @@ Dir.glob("_entries/*.md").sort.each do |file|
   end
 end
 
+tests = Dir.glob("_tests/*.md").sort
+tests.each do |file|
+  slug = File.basename(file, ".md")
+  text = File.read(file, encoding: "UTF-8")
+  data = YAML.safe_load(text[/\A---\n(.*?)\n---\s*\n/m, 1] || "", permitted_classes: [Date]) || {}
+  %w[title slug status date tested tested_from].each { |f| errors << "#{file}: the test has no #{f}" if data[f].nil? || data[f] == "" }
+  errors << "#{file}: slug is #{data["slug"].inspect}, not #{slug}" unless data["slug"] == slug
+  errors << "#{file}: an entry has the same slug" if File.file?("_entries/#{slug}.md")
+  errors << "#{file}: status is #{data["status"].inspect}" unless STATUS.include?(data["status"])
+  [*data["tested"], *data["tested_from"]].each { |s| errors << "#{file}: there is no entry #{s}" unless File.file?("_entries/#{s}.md") }
+  %w[summary sources].each { |id| errors << "#{file}: there is no section #{id}" unless text.include?("{##{id}}") }
+end
+
+videos = YAML.safe_load(File.read("_data/videos.yml", encoding: "UTF-8")) || []
+videos.each do |v|
+  file = "_entries/#{v["entry"]}.md"
+  text = File.file?(file) ? File.read(file, encoding: "UTF-8") : ""
+  errors << "video #{v["name"]}: #{file} has no section #{v["section"]}" unless text.include?("{##{v["section"]}}")
+  %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
+end
+
 ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }
 puts errors
-puts "#{Dir.glob("_entries/*.md").size} entries, #{ids.size} claims and problems, #{errors.size} errors"
+puts "#{Dir.glob("_entries/*.md").size} entries, #{tests.size} tests, #{ids.size} claims and problems, #{errors.size} errors"
 exit 1 unless errors.empty?

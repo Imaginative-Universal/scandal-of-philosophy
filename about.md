@@ -6,9 +6,9 @@ permalink: /about/
 
 This is an encyclopedia of open philosophical questions. Each entry states a question, sets out the main answers with their sources, and argues for a conclusion.
 
-It begins with two questions. The first is what Kant called the scandal of philosophy, that no one had given a satisfactory proof of a world outside the mind. The second is the claim, drawn from post-structuralist writing about language, that language is what lies beneath both external reality and consciousness, and that truth is an illusion.
+It began with two questions. The first is what Kant called the scandal of philosophy, that no one had given a satisfactory proof of a world outside the mind. The second is the claim, drawn from post-structuralist writing about language, that language is what lies beneath both external reality and consciousness, and that truth is an illusion. A third has been added, how consciousness is related to the physical world and whether a machine could have it. The main entries on the three are [The External World]({{ "/entries/external-world/" | relative_url }}), [Language, Reality, and Truth]({{ "/entries/language-and-truth/" | relative_url }}), and [Consciousness]({{ "/entries/consciousness/" | relative_url }}).
 
-Both questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, and whether anything beyond language is needed to mean something or to know it.
+All three questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, whether anything beyond language is needed to mean something or to know it, and whether a system that speaks as we do has any experience.
 
 ## What the project is for
 
@@ -30,7 +30,11 @@ Each claim carries one of five statuses, and it moves up one step at a time.
 
 {% assign total = 0 %}{% assign claimed = 0 %}{% for e in site.entries %}{% for c in e.claims %}{% assign total = total | plus: 1 %}{% if c.status == "claimed" %}{% assign claimed = claimed | plus: 1 %}{% endif %}{% endfor %}{% endfor %}{% if total == claimed %}So far every claim on the site has the first status, "claimed."{% else %}Of the {{ total }} claims on the site, {{ claimed }} still have the first status, "claimed."{% endif %}
 
+Some claims have been restated in the formal language of Lean, a program that checks proofs, and a few link to the file. The files, and a record of the audits that compared them with the entries, are in the [formal folder of the site's repository](https://github.com/{{ site.repository }}/tree/main/formal). A link to a Lean file does not mean that the claim has been checked. Lean confirms that a conclusion follows from the premises as they are written in the file, and it cannot tell whether those premises are true or whether the file says what the entry says.
+
 Many quotations and references have been matched against their sources, and some have not. The page [Sources not yet checked]({{ "/sources/" | relative_url }}) lists the ones that have not, entry by entry.
+
+Some claims have been attacked from positions that the entries did not start from. The reports, with a verdict on each claim, are on the [Tests]({{ "/tests/" | relative_url }}) page.
 
 ## How an entry is laid out
 

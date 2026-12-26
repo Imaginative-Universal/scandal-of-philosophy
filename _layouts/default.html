@@ -15,6 +15,7 @@
     <a class="name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
     <nav aria-label="Site">
       <a href="{{ '/contents/' | relative_url }}"{% if page.url == "/contents/" %} aria-current="page"{% endif %}>Table of contents</a>
+      <a href="{{ '/map/' | relative_url }}"{% if page.url == "/map/" %} aria-current="page"{% endif %}>Map</a>
       <a href="{{ '/books/' | relative_url }}"{% if page.url == "/books/" %} aria-current="page"{% endif %}>Books</a>
       {% include show_ledger.html %}{% if show_ledger %}
       <a href="{{ '/results/' | relative_url }}"{% if page.url == "/results/" %} aria-current="page"{% endif %}>Results</a>
