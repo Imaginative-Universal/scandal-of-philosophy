@@ -8,4 +8,8 @@ permalink: /sources/
 {% for e in list %}{% if e.status != "placeholder" %}
 {% include unchecked.html e=e %}
 {% endif %}{% endfor %}
+{% assign tests = site.tests | sort: "slug" %}{% for t in tests %}
+<h2 id="{{ t.slug }}"><a href="{{ t.url | relative_url }}">{{ t.title | smartify }}</a></h2>
+<p>This report sorts its own sources into those matched against the edition cited, those known second hand, and those not checked: <a href="{{ t.url | relative_url }}#sources">Sources</a>.</p>
+{% endfor %}
 {% assign essay = site.pages | where: "slug", "method" | first %}{% if essay %}{% include unchecked.html e=essay %}{% endif %}

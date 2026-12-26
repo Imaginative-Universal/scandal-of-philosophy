@@ -36,6 +36,7 @@ layout: default
       <li><a href="{{ '/results/' | relative_url }}">Results across entries</a></li>
       <li><a href="{{ '/problems/' | relative_url }}">Open problems</a></li>
       {% endif %}
+      {% if site.tests.size > 0 %}<li><a href="{{ '/tests/' | relative_url }}">Tests of the entries</a></li>{% endif %}
       <li><a href="{{ '/sources/' | relative_url }}">Sources not yet checked</a></li>
       <li><a href="{{ '/about/' | relative_url }}">About this encyclopedia</a></li>
     </ul>

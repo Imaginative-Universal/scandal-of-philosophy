@@ -150,6 +150,22 @@ Write the first words of each turn as `**Objection (negative).**`, `**Reply (aff
 
 These pages have a look of their own, taken from scholastic manuscripts: red headings, red and blue initials with penwork in the margin, paragraph marks, and ruled lines. The styles are under "Disputed questions" in `assets/style.css`, and any entry with `format: quaestio` gets them.
 
+## Tests
+
+A test is a report that attacks the claims of entries. It goes in `_tests/`, is laid out like an entry, and appears at `/tests/<slug>/` and on the `/tests/` page. Its front matter is:
+
+```
+title: "Tests from Continental Positions, Part 1"
+slug: continental-tests-1
+status: draft
+date: 2026-12-26
+kind: test
+tested: [external-world, language-and-truth]    # entries attacked; each links to the report
+tested_from: [phenomenology, historicism]       # entries whose positions are used
+```
+
+It needs a section `{#summary}` with the verdicts and a section `{#sources}`, which says what was checked and is shown without a number. Claim ids in the text, such as `external-world-c19`, become links. In the ledger or text of an entry, a reference such as `continental-tests-1#traces` becomes a link to that section.
+
 ## Previewing on your own computer
 
 Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
@@ -162,6 +178,7 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `assets/style.css`: colors, type and spacing
 - `_plugins/crosslinks.rb`: links between entries, from `_data/terms.yml` and `_data/connections.yml`
 - `_plugins/gloss.rb`: rollover notes that explain page references to Kant (A369, B274–279), Aristotle (425b12) and Plato (171a); entries need no markup
+- `_plugins/references.rb`: links claim ids in tests, and references to tests
 - `assets/fonts/`: Source Serif 4 and Source Sans 3, with Texturina and Uncial Antiqua for the disputed questions, under the SIL Open Font License
 
 ## Sources not yet checked
