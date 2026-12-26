@@ -32,7 +32,7 @@ Kant’s scandal is the clearest example. In the [2020 PhilPapers survey](https:
 
 ### Explanations of the difficulty, and what each predicts {#explanations}
 
-Several explanations of this lack of convergence have been offered, and several of the six below are Chalmers’s own candidates. They make different predictions about what will happen when far more reasoning is applied to a question than any person could supply. The project is for that reason also a test of the explanations, since the way its questions end up will count for or against each one.
+Several explanations of this lack of convergence have been offered, and several of the seven below are Chalmers’s own candidates. The seventh comes from Heidegger and Gadamer, and the entry on [historicism](historicism#seventh) examines it. The seven make different predictions about what will happen when far more reasoning is applied to a question than any person could supply. The project is for that reason also a test of the explanations, since the way its questions end up will count for or against each one.
 
 | Explanation | What added machine reasoning does | What we would then observe |
 | --- | --- | --- |
@@ -42,6 +42,9 @@ Several explanations of this lack of convergence have been offered, and several 
 | Disputes are verbal | Restates each dispute without the contested word and checks whether a disagreement remains | Many disputes turn out to have been about words |
 | There is no fact of the matter | Nothing | Reasoners who start from different assumptions stay divided however long they argue |
 | Schools and career incentives sustain disagreement | Removes the incentives, since models have no careers, but adds biases from training | Verdicts change with how a question is framed, which would show that the models have biases of their own |
+| The questions themselves change from one period to another | Reconstructs the commitments under which each question arises, and can put one question to models whose training text ends at different dates | A list of positions stops changing and is later set aside without having been refuted; models trained on text from different periods disagree about which questions are open; and a question nobody now asks is classified as readily as a live one |
+
+Two tests of the seventh explanation have been proposed in the entry on historicism, and neither has been run. The first puts one question to models whose training text ends at different dates and compares their verdicts. The second applies the seven steps of the method to a question that nobody now regards as open, such as the thirteenth-century dispute over whether a human being has one substantial form or several. If the method returns an orderly list of positions for that dispute, then a list that survives attack does not distinguish a solved question from a dead one, and the definition of “solved” given below will need a further condition.
 
 ### How problems have been closed before {#closed-before}
 
@@ -69,11 +72,13 @@ A result counts as progress when it belongs to one of levels 1 to 7 below and ha
 | 0 | Map: the positions and arguments on a question, with their sources | Verified quotations, and advocates who accept the statement of their view | An encyclopedia entry |
 | 1 | Validity certificate: the conclusion follows from the listed premises | Proof checker and statement audit | Computational metaphysics |
 | 2 | Countermodel: an argument is invalid, or a premise is needed | Proof checker | Gettier |
-| 3 | Internal refutation: a position contradicts its own commitments | Proof checker and verified quotations | Russell against Frege |
+| 3 | Internal refutation: a position contradicts its own commitments | Proof checker, verified quotations, and a stated reading on which the contradiction disappears, with the reason for rejecting it | Russell against Frege |
 | 4 | Cost theorem: no position can hold a stated set of attractive claims together, so each position has to give up at least one | Proof checker | Arrow; Fitch |
 | 5 | Reduction or distinction: two disputes turn out to be one, one turns out to be two, or a dispute turns out to be verbal | Surviving rounds of objection | Kripke’s distinction |
 | 6 | Empirical conversion: a subquestion is answered by experiment | Replication | Bell tests |
 | 7 | Convergence: independent reasoners, and then experts, change their minds | Outside review and surveys | The measure Chalmers uses |
+
+Level 3 has a weakness that matching quotations cannot remove. A contradiction drawn from an author’s sentences may belong to the position or to a misreading of it, and a matched quotation shows only that the author wrote the words. A Level 3 claim therefore has to state the most charitable reading on which the contradiction disappears and say why the entry rejects that reading. The entry on [historicism](historicism#validity) argues for this rule, which was added on December 26, 2026, and the Level 3 claims made before that date do not all meet it yet.
 
 ### What “solved” means {#solved}
 
@@ -86,6 +91,8 @@ The project will call a question solved when further rounds of objection, each f
 ### The trusted base {#trusted-base}
 
 Every result lists what a reader has to accept in order to accept the result: its premises, the logic used, and the reading given to each formal symbol. The project calls that list the result’s trusted base. The term comes from proof assistants, which are trusted because the part of them that has to be accepted without proof is small. A result is strongest against an opponent who already accepts everything in its trusted base, and Level 3 results are built to have that property, since their premises are the opponent’s own commitments.
+
+No such list is complete. An inquirer cannot state everything that a result takes for granted, so a reader can accept every item on the list and still reasonably reject the result because of something that neither side has yet stated. What the method needs is a list full enough for a critic to find what it omits, and any entry in the ledger can be reopened by an objection of that kind. The statement audit has the same limit, because deciding whether a formal statement says what a sentence of prose says is an act of interpretation. Each audit so far has found something to correct, and no audit can show that nothing is left to find.
 
 ## The Riemann analogy examined {#riemann}
 
@@ -110,7 +117,9 @@ The proof depended on four things that mathematics has and philosophy lacks. The
 
 Models help in several ways. They can read whole literatures, including traditions whose members rarely read one another, which matters here because the first two questions involve both Kant and post-structuralism. They can follow a chain of objections and replies further than an exchange between journal authors usually goes. They have made it cheap to put an argument into a formal language that a proof checker accepts. They can keep track of thousands of commitments drawn from many debates and check them against one another. And they are themselves evidence about meaning and mind, in addition to being tools for investigating them.
 
-They also bring four risks. Nothing scores a philosophical answer in the way that Lean scores a proof, so a model’s output cannot be graded automatically. Models are trained on the philosophical literature and may return its majority view as though they had reasoned their way to it. A model can write a persuasive passage for a conclusion that its argument does not support. And models invent quotations and citations.
+They also bring five risks. Nothing scores a philosophical answer in the way that Lean scores a proof, so a model’s output cannot be graded automatically. Models are trained on the philosophical literature and may return its majority view as though they had reasoned their way to it. A model can write a persuasive passage for a conclusion that its argument does not support. Models invent quotations and citations. And when a model describes an experience, such as seeing a color or feeling anxious, it repeats what people have written about that experience, so a claim that rests on such a description needs a human source.
+
+The models in this project also do not choose the questions, which are put to them by a person. What a model produces is a candidate, whether an argument, a reading of a text, or a list of positions, and a candidate becomes a result only when it has passed the checks described below and people have worked through it.
 
 ### The state of the field {#field}
 
@@ -196,6 +205,8 @@ Every claim in the ledger has one of five statuses, and a claim has to pass thro
 ## The great questions {#great-questions}
 
 The list below has fifteen questions. Each meets four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
+
+It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. That test has not yet been applied to this list.
 
 ![Diagram of the fifteen questions in four layers. Language, truth and method: meaning, truth, method. Knowledge and reality: external world, induction and laws, mathematics and the a priori, time, cause and being. Mind: machine thinking, consciousness, the self, free will. Value: moral facts, right action, justice, God and meaning. Each question is marked high, medium, or low for openness to progress.]({{ "/assets/img/method/great-questions.png" | relative_url }})
 
@@ -308,6 +319,8 @@ Even if most questions end classified, the project will have learned something, 
 The project’s goal is to solve the questions listed above where they can be solved, and otherwise to establish which positions remain defensible and what each of them has to deny. This section describes how the work is done at present and where it falls short of the method set out above.
 
 The entries, including this essay, are drafted by Claude, an AI model made by Anthropic. A human editor chooses the questions, reads the drafts, asks for revisions, and makes the determinations at step 6. No entry has yet been reviewed by a philosopher outside the project.
+
+This essay was drafted in December 2026 by Claude Fable 5.2, whose training text ends in June 2026, and the project’s instruction is that the entries be drafted with the same model. The statement audits were made by Claude Opus 5.6. Most sources were read in English, and works written in other languages were read mostly in English translation. A reader should take the entries’ sense of which questions are open, and of which readings of a text are standard, as coming from that body of text at that date.
 
 The model writes from two sources. The first is what it learned in training, which includes much of the philosophical literature. It cannot consult that material as a reader consults a library, so it may recall a passage inexactly and has no means of noticing the error from memory alone. The second source is what it can open while it works, which is limited to public web pages, open-access articles, and bibliographic records. It cannot open most books or most journal articles that sit behind a paywall. The tool it uses to read a page returns short excerpts, so in most cases a work was consulted in pieces and was not read through during drafting.
 

@@ -94,3 +94,15 @@
   section: independent
   title: "Do philosophical problems have dates?"
   caption: "A problem arises for anyone who holds certain commitments. The commitments have a history, and the link to the problem does not."
+
+- name: reply-trilemma
+  entry: phenomenology
+  section: trilemma
+  title: "Three things to want from a reply to the skeptic"
+  caption: "A reply can be neutral, reach the table, or show that the table is independent of us, but it cannot do all three."
+
+- name: hammer-in-the-vat
+  entry: phenomenology
+  section: vat
+  title: "A hammer in a simulation"
+  caption: "If a hammer is what it is through its place in a network of uses, a person in a simulation can have a real one."

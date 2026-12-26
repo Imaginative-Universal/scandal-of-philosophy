@@ -78,6 +78,7 @@ claims:
     logic: classical          # optional
     depends_on: [truth-c2]    # optional
     proof: formal/Fitch.lean  # optional
+    other_reading: "..."      # level 3: the reading on which the contradiction disappears, and why it is rejected
     objections: ["An objection not yet answered."]  # optional
     withdrawn: true           # optional
 problems:
