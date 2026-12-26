@@ -1,0 +1,750 @@
+---
+title: "Historicism and the Great Questions"
+slug: historicism
+summary: "Heidegger and Gadamer argue that philosophy has no standing questions, that proof and method reach less than understanding does, and that no inquirer stands outside history. This entry turns their argument against the project that publishes this encyclopedia, separates four theses in it, and says which the project should concede, which it can answer, and what it should change."
+status: draft
+first_published: 2026-12-26
+last_revised: 2026-12-26
+authors: []
+related:
+  - external-world
+  - phenomenology
+  - consciousness
+  - soul-before-descartes
+  - truth
+  - linguistic-turn
+  - quaestio-external-world
+  - language-and-truth
+  - functionalism
+  - social-construction
+  - deleuze-guattari
+positions:
+  - author: Kant
+    work: Critique of Pure Reason
+    year: 1781
+    stance: "Reason is burdened by questions that its own nature prescribes and that it cannot ignore."
+    section: assumptions
+  - author: Heidegger
+    work: Being and Time
+    year: 1927
+    stance: "Inherited problems have a history, and some have paraded as problems for generations."
+    reply: Rejects Kant
+    section: destruction
+  - author: Heidegger
+    work: The Age of the World Picture
+    year: 1938
+    stance: "Science has become research, and the scholar gives way to the research man."
+    section: later
+  - author: Collingwood
+    work: An Autobiography
+    year: 1939
+    stance: "The history of thought is the history of problems that change, with solutions that change with them."
+    section: question-and-answer
+  - author: Strauss
+    work: Natural Right and History
+    year: 1953
+    stance: "Historicism cannot be simply true, and philosophy needs only that the fundamental problems stay the same."
+    reply: Rejects Heidegger
+    section: self-refutation
+  - author: Heidegger
+    work: Memorial Address
+    year: 1955
+    stance: "Calculative and meditative thinking are each justified, and the danger is that the first be taken for the only kind."
+    section: later
+  - author: Gadamer
+    work: Truth and Method
+    year: 1960
+    stance: "The identity of a problem across history is an empty abstraction."
+    reply: Develops Heidegger
+    section: question-and-answer
+  - author: Gadamer
+    work: Letter to Leo Strauss
+    year: 1961
+    stance: "The night of being is unreal, and only a prophet could speak of living between two worlds."
+    reply: Rejects Heidegger
+    section: gadamer-heidegger
+  - author: Heidegger
+    work: The End of Philosophy and the Task of Thinking
+    year: 1964
+    stance: "Philosophy ends in the sciences that cybernetics will regulate, and no epoch can be ranked above another."
+    section: later
+  - author: Tugendhat
+    work: Der Wahrheitsbegriff bei Husserl und Heidegger
+    year: 1967
+    stance: "Truth as uncovering loses the difference between true and false."
+    reply: Rejects Heidegger
+    section: disclosure
+  - author: Skinner
+    work: Meaning and Understanding in the History of Ideas
+    year: 1969
+    stance: "There are only individual answers to individual questions."
+    section: great-questions
+  - author: Rorty
+    work: Philosophy and the Mirror of Nature
+    year: 1979
+    stance: "The belief in perennial problems is a habit of the profession."
+    section: great-questions
+  - author: Burnyeat
+    work: Idealism and Greek Philosophy
+    year: 1982
+    stance: "No Greek philosopher doubted the external world in Descartes's way."
+    section: great-questions
+  - author: Habermas
+    work: The Philosophical Discourse of Modernity
+    year: 1985
+    stance: "Talk of being without propositional content demands resignation to fate."
+    reply: Rejects Heidegger
+    section: disclosure
+  - author: Williams
+    work: Philosophy as a Humanistic Discipline
+    year: 2000
+    stance: "A concept's history can vindicate it or fail to, and analysis alone cannot tell which."
+    section: persistence
+claims:
+  - id: historicism-c1
+    claim: "The hermeneutic objection to the project consists of four theses that can be held separately (situatedness, question-dependence, derivation, and epochs), and Gadamer held the first three while rejecting the fourth."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger, *Being and Time* §§2, 6, 32, 33, 35 state situatedness and derivation and apply them to inherited problems."
+      - "Heidegger's essay of 1964 adds that the epochs of philosophy cannot be ranked and that philosophy is at its end."
+      - "Gadamer, *Truth and Method*, states question-dependence in its strongest form and grants that methodical work is necessary."
+      - "Gadamer's letter to Strauss of April 5, 1961 rejects the forgetfulness of being and the idea of living between two worlds."
+    section: four-theses
+    objections:
+      - "A defender of Heidegger may deny that his thought divides into theses at all, and may say that the division is the calculative treatment that the later work describes."
+      - "The assignment of the first three theses to *Being and Time* and of the fourth to the later work simplifies a development that scholars describe in several ways."
+  - id: historicism-c2
+    claim: "A trusted base can never be complete, but it can be stated well enough for a critic to find what it omits, and that is all the method's use of it requires."
+    level: 5
+    status: claimed
+    premises:
+      - "Gadamer: to be historically means that knowledge of oneself can never be complete."
+      - "Heidegger and Gadamer both require an interpreter to work out and become aware of what he or she brings."
+      - "The method allows any ledger entry to be reopened by a new objection."
+      - "Three audits of the pilot's formal statements made eighteen, seventeen, and twenty findings, and the fourth audit found no theorem empty or false to its own statement."
+    section: situatedness
+    objections:
+      - "If the base is incomplete, a reader can accept everything listed and still reasonably reject the result, so the method cannot say in advance for whom a result holds."
+      - "Three audits are too few to show that successive statements converge."
+  - id: historicism-c3
+    claim: "Gadamer's defense of historicism against the charge of self-refutation makes it a thesis about what can be considered and what is accepted, and leaves open that what is accepted at one time is true without qualification."
+    level: 5
+    status: claimed
+    premises:
+      - "Strauss's objection is that historicism cannot be simply true."
+      - "Gadamer's reply of 1965 is that the thesis does not claim that it will always be considered true."
+      - "A reply about being considered true answers an objection about being true only if the two differ."
+    section: situatedness
+    depends_on: [truth-c5, truth-c7]
+    objections:
+      - "Gadamer treats truth as an event of understanding and may not accept a division into being true, being a candidate, and being held true as neutral between him and his critics."
+      - "The reading rests on one passage of the 1965 essay."
+  - id: historicism-c4
+    claim: "Gadamer's argument against permanent problems supports only the weaker conclusion that the sameness of a problem across periods has to be established by interpretation, because he also holds that understanding a philosophical text requires re-cognizing what is cognized in it."
+    level: 5
+    status: claimed
+    premises:
+      - "Gadamer: there is no point outside history from which the identity of a problem can be conceived."
+      - "Gadamer: understanding philosophical texts always requires re-cognizing what is cognized in them."
+      - "Nothing can be recognized where nothing is the same."
+    section: conditions
+    objections:
+      - "Gadamer writes that the problem re-cognized is 'not in fact simply the same,' and he may mean exactly the weaker conclusion, in which case the entry corrects only his wording."
+  - id: historicism-c5
+    claim: "A philosophical problem is conditional: it arises for anyone who holds certain commitments, and while the commitments have a history, the connection between holding them and facing the problem does not."
+    level: 5
+    status: claimed
+    premises:
+      - "The skeptical arguments about the external world require the priority thesis."
+      - "The hard problem of consciousness requires that matter be defined by its mathematically describable properties, as the entry on consciousness reports."
+      - "Whether a commitment follows from others does not depend on the date at which it is held."
+    section: conditions
+    depends_on: [external-world-c1, external-world-c2]
+    objections:
+      - "The conditions of a problem may not be commitments that can be stated as sentences. An understanding of being is not a list of premises, and stating it as premises narrows it."
+      - "Only two of the fifteen questions have been examined in this way."
+      - "The report that an objection of the form of the hard problem was raised against ancient atomism comes from other entries and was not checked for this one."
+  - id: historicism-c6
+    claim: "Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis."
+    level: 5
+    status: claimed
+    premises:
+      - "If a problem has no identity outside the questioning of one tradition, traditions without contact should not arrive at the same problem with the same range of solutions."
+      - "Aristotle and Indian philosophers from Dignāga onward discuss whether awareness of a perception is a further perception, with the same regress and the same two exits, as the entry on the soul before Descartes reports."
+      - "Vasubandhu's *Twenty Verses* defends the thesis that everything is only appearance by appeal to dreams (Gold 2021)."
+    section: independent
+    objections:
+      - "The comparisons are made by modern readers through translations that already use European vocabulary, so the sameness may be produced by the comparison."
+      - "Both cases are reported at second hand. No text was read in Greek, Sanskrit, or Tibetan for this entry."
+      - "Indirect contact between Greek and Indian philosophy after Alexander cannot be excluded."
+  - id: historicism-c7
+    claim: "The historical situation of an inquirer bears on which statements a proof is about and on whether anyone holds its premises, but it does not bear on whether the conclusion follows from them."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger calls mathematics narrower than historical inquiry and does not call it less rigorous."
+      - "Whether a conclusion follows from premises is settled by the statements and the logic."
+    section: validity
+    objections:
+      - "The choice of logic is itself a commitment with a history, and intuitionists and classical logicians disagree about what follows from what."
+  - id: historicism-c8
+    claim: "An internal refutation drawn from a text can always be described in two ways, as an inconsistency in the position or as a misreading of the text, and matching the quotations against their source cannot decide between the two."
+    level: 5
+    status: claimed
+    premises:
+      - "A contradiction among sentences from a text counts against the position only if the sentences have been read correctly."
+      - "Matching a quotation confirms what the author wrote and does not confirm what the author meant."
+      - "Gadamer's fore-conception of completeness tells a reader to treat an apparent contradiction first as a sign of misreading."
+    section: validity
+    objections:
+      - "Applied without limit, the rule would make every position irrefutable, since some reading can always be found on which a contradiction disappears. The entry does not say when a charitable reading may be rejected."
+  - id: historicism-c9
+    claim: "The thesis of epochs asserts about the whole history of philosophy what the thesis of situatedness says no inquirer is in a position to know."
+    level: 3
+    status: claimed
+    premises:
+      - "Heidegger (1964): no epoch of metaphysics can be evaluated against another, philosophy's possibilities are gathered at its end, and what follows can only be variation."
+      - "Each of these is a claim about all epochs."
+      - "Situatedness: every understanding is partial and none surveys the whole."
+    section: epochal
+    objections:
+      - "On another reading Heidegger ranks nothing and predicts nothing. He says that the thinking he proposes is less than philosophy and that the suspicion of arrogance can easily be quelled. The entry rejects this reading on the strength of a few passages."
+      - "This is Strauss's objection about the absolute moment, and Gadamer made it too. The entry adds only its place among the four theses."
+  - id: historicism-c10
+    claim: "The idle-talk objection to a language model as author has no force against claims about formal relations, partial force against readings of texts, and full force against descriptions of experience."
+    level: 5
+    status: claimed
+    premises:
+      - "Whether a conclusion follows from premises does not depend on who proposed the argument."
+      - "A model's reading of a text is formed from the commentary it was trained on and can be checked against the text by anyone."
+      - "A model's description of an experience repeats what people have written about it."
+    section: model-assessed
+    depends_on: [linguistic-turn-c8]
+    objections:
+      - "This claim is about language models and was drafted by one."
+      - "The division assumes that a model has nothing that could count as experience, which the project's question about machine thinking has not settled."
+  - id: historicism-c11
+    claim: "By the account of idle talk in *Being and Time*, the machine origin of a text does not by itself make it idle talk, and a human author does not by itself prevent it. What decides is whether a reader goes back to what the text is about."
+    level: 5
+    status: claimed
+    premises:
+      - "Heidegger: the reader will never be able to decide what has been drawn from primordial sources and how much is just gossip."
+      - "Heidegger defines idle talk as the possibility of understanding everything without previously making the thing one's own."
+      - "Gadamer: understanding takes a text as meaning that is detached from the person who means it."
+    section: model-assessed
+    objections:
+      - "Heidegger places idle talk first in discourse that has lost its relation to what it is about, and a model's output may be such discourse whatever its readers do."
+      - "If most readers of machine-written text do not go back to the things, the distinction makes little practical difference."
+  - id: historicism-c12
+    claim: "The method essay's six explanations of why philosophers do not converge omit a seventh, that the questions themselves change, and the seventh makes predictions that differ from the others."
+    level: 5
+    status: claimed
+    premises:
+      - "All six explanations locate the difficulty in the answers."
+      - "If the questions change, maps of positions will stabilize and later be set aside unrefuted, verdicts will vary with the date of a model's training text, and the method will classify dead questions as readily as live ones."
+    section: seventh
+    objections:
+      - "The first prediction can be checked only over a long time."
+      - "Verdicts that vary with training date could also be explained by the sixth explanation, bias from training."
+  - id: historicism-c13
+    claim: "'Classified,' the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions."
+    level: 5
+    status: claimed
+    premises:
+      - "The method essay: a classified question is one whose surviving positions are listed, each with the premises it has to deny."
+      - "Strauss (1953: 32): philosophy is awareness of the fundamental problems and of the fundamental alternatives regarding their solution."
+    section: seventh
+    depends_on: [historicism-c5]
+problems:
+  - id: historicism-p1
+    question: "Do language models trained only on text from before different dates give different lists of the great questions of philosophy and different maps of positions on the same question?"
+    kind: experiment
+    test: "Put the method essay's first two steps for one question, and a request for the most important open questions of philosophy, to models with documented training cutoffs such as 1913 and each year from 1999, and compare the outputs for which questions are treated as open and which positions are listed."
+    bears_on: [historicism-c12, historicism-c5]
+    status: open
+  - id: historicism-p2
+    question: "For each of the fifteen questions in the method essay, under which commitments does it arise, when and where were they first held, and are they held now?"
+    kind: textual
+    test: "A table with one row for each question, giving the commitments with a source for each, the earliest text in which the question appears in that form, and a judgment on whether the history of the commitments vindicates them in Williams's sense."
+    bears_on: [historicism-c5]
+    status: open
+  - id: historicism-p3
+    question: "Does the method, applied to a question that no one now regards as open, produce a stable list of positions with the premises each must deny?"
+    kind: experiment
+    test: "Run the seven steps on the thirteenth-century dispute over the plurality of substantial forms. If the map stabilizes under attack, stability does not distinguish a solved question from a dead one."
+    bears_on: [historicism-c12, historicism-c13]
+    status: open
+  - id: historicism-p4
+    question: "Does this entry's statement of Heidegger's and Gadamer's position survive a disputed question in which the position is defended by a model from another lab and judged by a reader who holds it?"
+    kind: experiment
+    test: "A disputed question on whether the thesis of epochs conflicts with the thesis of situatedness, with the negative argued at full strength, and a written judgment from a scholar of Heidegger on whether the four theses state his view."
+    bears_on: [historicism-c1, historicism-c9]
+    status: open
+  - id: historicism-p5
+    question: "Does the later Heidegger rank the epochs of philosophy, or deny only that they can be ranked?"
+    kind: textual
+    test: "The passages on the Greek beginning in *Introduction to Metaphysics* and on the end of philosophy in the 1964 essay, read together with the lectures on Nietzsche, for any statement that a later epoch is a decline from an earlier one."
+    bears_on: [historicism-c9]
+    status: open
+  - id: historicism-p6
+    question: "Did Gadamer accept a difference between a thesis's being true and its being considered true, as applied to his own thesis?"
+    kind: textual
+    test: "A passage from the supplements and afterword to *Truth and Method* or from the later exchanges with Habermas and Derrida that affirms or denies the difference."
+    bears_on: [historicism-c3]
+    status: open
+  - id: historicism-p7
+    question: "Do the two reported cases of independent emergence hold up in the original texts?"
+    kind: textual
+    test: "For the regress about awareness of perception, the passages of Aristotle and of Dignāga and his critics set side by side by a reader of both languages. For Vasubandhu's *Twenty Verses*, a statement of which commitments about what is directly known the text asserts and its Nyāya critics deny, and whether they match the priority thesis."
+    bears_on: [historicism-c6, historicism-c5]
+    status: open
+---
+
+The project that publishes this encyclopedia takes its name from a remark of Kant's, and its stated aim is to make progress on the great questions of philosophy and, where it can, to solve them. Its [method]({{ "/method/" | relative_url }}) assumes that there are such questions, that each can be stated precisely, that some answers to them can be proved, that results can be recorded and added to, and that language models can do much of the work. Martin Heidegger and Hans-Georg Gadamer give the most developed argument that every one of these assumptions is mistaken. *Being and Time* answers Kant's remark directly: "The 'scandal of philosophy' is not that this proof has yet to be given, but that such proofs are expected and attempted again and again" (BT 249/H. 205).
+
+Other entries treat Heidegger as the author of an objection to one argument or another. This entry treats his position, and Gadamer's revision of it, as a rival account of what philosophy is, and applies that account to the project. [Section 1](#objection) says what the project assumes. [Sections 2](#heidegger) and [3](#gadamer) set out the two positions from their texts. [Section 4](#applied) turns them against the project part by part, without reply. [Section 5](#replies) reports the replies that others have made, [section 6](#assessment) gives this entry's assessment, and [section 7](#changes) lists what the project should change.
+
+The entry takes sides, and its own claims are printed in bold. It concludes that the objection consists of four theses that can be held separately. The project should concede the first, accept the second in a weaker form than Gadamer gives it, accept the third in part, and reject the fourth. The concessions require changes to the method, including to its list of great questions and to what it calls a solved question.
+
+*Being and Time* is cited as BT by the page of the Macquarrie and Robinson translation, followed by the page of the German edition. *Truth and Method* is cited as TM by the page of the 2004 Continuum printing of the second, revised edition, whose pagination differs from the 1989 Crossroad printing that other entries cite.
+
+## What the objection is aimed at {#objection}
+
+### What the project assumes {#assumptions}
+
+The [method essay]({{ "/method/" | relative_url }}) makes six assumptions that the objection contests.
+
+1. **There are standing questions.** The essay lists fifteen great questions and gives four tests for inclusion, the first of which is that a question "is old." A question can be old only if the same question was asked earlier, so the test assumes that a question keeps its identity through the centuries in which it was asked in different languages and for different reasons.
+2. **A question can be sharpened.** The first step of the method divides a question into precise theses and restates each dispute "without the contested word," on the assumption that what is in dispute can be separated from the vocabulary in which it arose.
+3. **Results can be stated and kept.** A result is a claim with an identifier, a level from 1 to 7, a list of premises, and a status. The claims are collected in a public ledger, and later claims cite earlier ones by identifier.
+4. **Formal proof is the strongest check.** Four of the seven levels are confirmed by a proof checker, and the essay's model of success is the machine-checked proof in mathematics.
+5. **A question can be solved.** A question counts as solved when "further rounds of objection, each from stronger critics than the last, no longer change the list of defensible positions or the premises each of them has to deny." It is then proved, dissolved, or classified.
+6. **What a result presupposes can be listed.** Every result names its "trusted base": the premises, the logic, and the reading given to each formal symbol.
+
+The first assumption has a classic statement in the opening sentence of the *Critique of Pure Reason*, where Kant says that human reason "is burdened by questions which, as prescribed by the very nature of reason itself, it is not able to ignore" (A vii, trans. Kemp Smith). If the questions are prescribed by the nature of reason, every period has them.
+
+The essay adds that language models can carry out much of this, since they read whole literatures, formalize arguments cheaply, and can attack a position for more rounds than journal authors do. It names the risks, including that models "are trained on the philosophical literature and may return its majority view as though they had reasoned their way to it."
+
+The same essay offers six explanations of why philosophers have not converged on answers: premises can always be denied, the arguments needed are too long for a person, philosophy is too far from data, disputes are verbal, there is no fact of the matter, and schools and careers sustain disagreement. All six locate the difficulty in the answers. None considers that the questions themselves may not stay the same, which is the possibility this entry examines.
+
+### Historicism, historicity, hermeneutics {#terms}
+
+*Historicism* was first the name of a nineteenth-century movement in German scholarship, associated with Ranke and Dilthey, which held that human thought and institutions can be understood only from the period that produced them. By the 1920s the word also named a difficulty: if every standard belongs to its period, then so do the standards of the historian, and no judgment across periods seems possible. Ernst Troeltsch described the difficulty in 1922 as a crisis of historicism (Bambach 1995 gives the history). Husserl had already argued in "Philosophy as Rigorous Science" (1911) that historicism, consistently carried through, ends in skepticism.
+
+Heidegger did not accept the word for his own position. In *Being and Time* he writes that "the emergence of a problem of 'historicism' is the clearest symptom that historiology endeavours to alienate Dasein from its authentic historicality" (BT 448/H. 396). His term is *historicity* (*Geschichtlichkeit*, which Macquarrie and Robinson translate as "historicality"). It names a feature of the inquirer and makes no claim about the objects of historical study. A human being does not stand before a past that is finished and external to it, because what it can understand and do comes to it from what has been handed down. On this view the historian who worries about relativism has first imagined that he can survey all periods from outside any of them, and has then found that this leaves him no standards of his own. It is the first step that Heidegger rejects.
+
+*Hermeneutics* was the theory of interpreting texts, especially scripture and law. Heidegger extended the word to cover the understanding that every human activity involves, and Gadamer's *Truth and Method* (1960) made "philosophical hermeneutics" the name of a position.
+
+Leo Strauss, in the first chapter of *Natural Right and History*, called the position "radical historicism" and stated its thesis as he understood it: all understanding "presupposes a frame of reference," a horizon that cannot be validated by reasoning because all reasoning takes place within it (Strauss 1953: 26–27). Strauss does not name Heidegger there, but readers have generally taken Heidegger to be meant. Gadamer answered Strauss in an essay of 1965, "Hermeneutics and Historicism," printed as a supplement to later editions of *Truth and Method*, in which he defends what he calls a "historicism that takes itself seriously" (TM 530). This entry uses "historicism" for the family of claims set out in sections 2 and 3, and separates them in [section 6.1](#four-theses).
+
+## Heidegger {#heidegger}
+
+### Every question is guided beforehand {#fore-structure}
+
+*Being and Time* opens with an analysis of what it is to ask a question. "Inquiry, as a kind of seeking, must be guided beforehand by what is sought" (BT 25/H. 5). Whoever asks what something is already has some understanding of it, however vague, or could not ask, and the understanding that guides the question was not produced by the questioner.
+
+Section 32 generalizes the point to all interpretation. To interpret something is to understand it as something, and this rests on what Heidegger calls a fore-having, a fore-sight, and a fore-conception: a context already possessed, a point of view already taken, and concepts already decided on. "An interpretation is never a presuppositionless apprehending of something presented to us" (BT 191–192/H. 150). An interpretation "has already decided for a definite way of conceiving" its object, "either with finality or with reservations" (BT 191/H. 150).
+
+An obvious objection is that this makes all interpretation circular, since the interpreter gets out only what was put in. Heidegger accepts the description and rejects the verdict:
+
+> What is decisive is not to get out of the circle but to come into it in the right way. (BT 195/H. 153)
+
+The circle is "not to be reduced to the level of a vicious circle, or even of a circle which is merely tolerated." It is the structure of understanding, and the task is to work on what one brings: "our first, last, and constant task is never to allow our fore-having, fore-sight, and fore-conception to be presented to us by fancies and popular conceptions, but rather to make the scientific theme secure by working out these fore-structures in terms of the things themselves" (BT 195/H. 153). The same page compares the sciences: "Mathematics is not more rigorous than historiology, but only narrower, because the existential foundations relevant for it lie within a narrower range."
+
+### Tradition and its destruction {#destruction}
+
+Section 6 applies the analysis to philosophy's own questions. A human being "is its past, whether explicitly or not" (BT 41/H. 20), and the past reaches a philosopher chiefly as a stock of concepts and problems that seem to need no examination.
+
+> Tradition takes what has come down to us and delivers it over to self-evidence; it blocks our access to those primordial 'sources' from which the categories and concepts handed down to us have been in part quite genuinely drawn. (BT 43/H. 21)
+
+The remedy is what Heidegger calls the destruction of the history of ontology. "This hardened tradition must be loosened up, and the concealments which it has brought about must be dissolved." The work consists in tracing basic concepts back to "those primordial experiences in which we achieved our first ways of determining the nature of Being," so that each concept's "'birth certificate' is displayed" (BT 44/H. 22). He distinguishes this at once from relativism and from mere rejection: "we have nothing to do with a vicious relativizing of ontological standpoints," and the destruction is "just as far from having the negative sense of shaking off the ontological tradition. We must, on the contrary, stake out the positive possibilities of that tradition" (BT 44/H. 22).
+
+The first example bears on this project's first question. Descartes, in Heidegger's account, took over from medieval ontology the concept of a substance and applied it to the thinking subject, and "Kant took over Descartes' position quite dogmatically" (BT 45/H. 24). The problem of the external world results, because a subject conceived as a self-contained thing must then ask how it reaches anything outside itself. Section 43 concludes that the proof Kant asked for answers a question that arises only from this inherited concept of the subject, and the sentence about the scandal of philosophy is the verdict. The method of phenomenology is opposed, he says, to "free-floating constructions" and to "those pseudo-questions which parade themselves as 'problems', often for generations at a time" (BT 50/H. 27–28). The entries on the [external world](external-world#heidegger) and on [phenomenology](phenomenology) discuss the argument of section 43 itself.
+
+### Assertion and idle talk {#assertion}
+
+Section 33 is titled "Assertion as a derivative mode of interpretation." Its example is someone at work who finds a hammer too heavy. The interpretation happens first without a sentence: it "is carried out primordially not in a theoretical statement but in an action of circumspective concern—laying aside the unsuitable tool, or exchanging it, 'without wasting words'" (BT 200/H. 157). When someone does say "The hammer is too heavy," the assertion points out the hammer, gives it a definite character, and communicates this to others (BT 196–197/H. 154–155), and each of these steps narrows what was understood. In giving the hammer a predicate "we dim entities down to focus in 'that hammer there'" (BT 197/H. 155), and what is communicated can then be repeated by people who have never held the hammer: "what has been pointed out may become veiled again in this further retelling" (BT 197/H. 155).
+
+Section 35 describes where repetition leads. Heidegger calls it idle talk (*Gerede*) and says that the expression is not meant in a disparaging sense (BT 211/H. 167). It is the ordinary condition of speech, in which what is said is understood well enough to be passed on without anyone going back to what it was said about. Discourse "has lost its primary relationship-of-Being towards the entity talked about," and so it communicates "by following the route of *gossiping* and *passing the word along*." Its authority comes from circulation: "Things are so because one says so" (BT 212/H. 168). The same holds for writing, where idle talk takes the form of what he calls "scribbling" and "feeds upon superficial reading." Heidegger adds a remark about readers that [section 6.7](#model-assessed) will use:
+
+> The average understanding of the reader will *never be able* to decide what has been drawn from primordial sources with a struggle and how much is just gossip. (BT 212/H. 169)
+
+He then defines the phenomenon: "Idle talk is the possibility of understanding everything without previously making the thing one's own." It produces "an undifferentiated kind of intelligibility, for which nothing is closed off any longer" (BT 213/H. 169). And it is how most of what anyone knows is acquired: "In a large measure uncoveredness gets appropriated not by one's own uncovering, but rather by hearsay of something that has been said" (BT 266/H. 224).
+
+### Progress as crisis {#crisis}
+
+Section 3 gives an account of scientific progress that differs from the accumulation of results. Of research in general it says that "its real progress comes not so much from collecting results and storing them away in 'manuals' as from inquiring into the ways in which each particular area is basically constituted" (BT 29/H. 9). It adds:
+
+> The real 'movement' of the sciences takes place when their basic concepts undergo a more or less radical revision which is transparent to itself. The level which a science has reached is determined by how far it is *capable* of a crisis in its basic concepts. (BT 29/H. 9)
+
+His first example is mathematics, "which is seemingly the most rigorous and most firmly constructed of the sciences," and which "has reached a crisis in its 'foundations'" (BT 29–30/H. 9). He is referring to the dispute between formalists and intuitionists in the 1920s.
+
+For philosophy, the corresponding movement is what division two calls repetition: taking up a possibility that an earlier thinker opened and answering it from one's own situation. "Repetition does not abandon itself to that which is past, nor does it aim at progress" (BT 437–438/H. 386).
+
+### Truth depends on Dasein, without being arbitrary {#truth}
+
+Section 44 argues that the truth of statements depends on a prior uncovering of things, and that uncovering is something human beings do. It draws the consequence in a passage that is often quoted against Heidegger:
+
+> Before Newton's laws were discovered, they were not 'true'; it does not follow that they were false, or even that they would become false if ontically no discoveredness were any longer possible. (BT 269/H. 226)
+
+The next sentences block the reading on which Newton made the laws hold: "Once entities have been uncovered, they show themselves precisely as entities which beforehand already were" (BT 269/H. 227). What came into being with Newton was the availability of these entities as what they are. The entry on [truth](truth#candidacy) discusses the passage and describes what Heidegger found as a history of what can come up for truth or falsity.
+
+He then turns on the idea of timeless truths. "That there are 'eternal truths' will not be adequately proved until someone has succeeded in demonstrating that Dasein has been and will be for all eternity" (BT 269–270/H. 227). He holds that "all truth is relative to Dasein's Being," and denies that this leaves truth "to the subject's discretion" (BT 270/H. 227). Belief in an absolute truth and an ideal subject is one of the "residues of Christian theology within philosophical problematics which have not as yet been radically extruded" (BT 272/H. 229). He dismisses the refutation of the skeptic as irrelevant: "A sceptic can no more be refuted than the Being of truth can be 'proved'" (BT 271/H. 229).
+
+### The later Heidegger: epochs, technology, and the end of philosophy {#later}
+
+In the 1930s Heidegger gives up much of the vocabulary of *Being and Time* and adds a claim that the earlier book does not make. The understanding of being that guides a period is now something sent to it, and the history of philosophy from Plato to Nietzsche is a sequence of such dispensations, which he calls epochs. In "The End of Philosophy and the Task of Thinking" (1964) he denies that the epochs can be compared:
+
+> Not only do we lack any criterion that would permit us to evaluate the perfection of an epoch of metaphysics as compared with any other epoch; the right to this kind of evaluation does not exist. Plato's thinking is no more perfect than Parmenides'. Hegel's philosophy is no more perfect than Kant's. Each epoch of philosophy has its own necessity. (Heidegger 1964 [1993: 432–433])
+
+The sequence has an end, which the essay calls "that place in which the whole of philosophy's history is gathered in its uttermost possibility," and what comes after can only be "an epigonal renaissance and variations" (1964 [1993: 433]). The end is the passing of philosophy's questions to the sciences, which philosophy itself made possible: "This development looks like the mere dissolution of philosophy, yet in truth is precisely its completion" (433). Heidegger names the science he expects to organize the others: "No prophecy is necessary to recognize that the sciences now establishing themselves will soon be determined and regulated by the new fundamental science that is called cybernetics." And he describes its effect on language and on thought: "Cybernetics transforms language into an exchange of news," and "the operational and model-based character of representational-calculative thinking becomes dominant" (434–435).
+
+Several earlier texts anticipate parts of this account. *Introduction to Metaphysics*, a lecture course of 1935, says that "according to its essence, philosophy never makes things easier, but only more difficult," and grants the common complaint against it: "It is entirely correct and completely in order to say, 'You can't do anything with philosophy.'" The mistake is to stop there, since the question is whether "philosophy in the end" may not "do something with us" (Heidegger 1935 [2000: 12–13]). "The Age of the World Picture" (1938) describes modern science as research, whose mark is "ongoing activity": "a science today, whether physical or humanistic, attains to the respect due a science only when it has become capable of being institutionalized." Research uses each result to set up the next procedure, and it changes who does the work: "The scholar disappears. He is succeeded by the research man who is engaged in research projects" (Heidegger 1938 [1977: 124–125]). The "Letter on Humanism" (1947) denies that rigor belongs to exact concepts: "The rigor of thinking, in contrast to that of the sciences, does not consist merely in an artificial, that is, technical-theoretical exactness of concepts" (Heidegger 1947 [1993: 219]). *What Is Called Thinking?* contains the sentence "Science does not think" (Heidegger 1954 [1968: 8]).
+
+The Memorial Address of 1955 distinguishes two kinds of thinking. Calculative thinking plans and computes with given conditions toward given ends, and "such thinking remains calculation even if it neither works with numbers nor uses an adding machine or computer." Meditative thinking asks after the sense of what is going on. The address does not condemn the first: "There are, then, two kinds of thinking, each justified and needed in its own way." The danger it names is that "calculative thinking may someday come to be accepted and practiced as the only way of thinking" (Heidegger 1959a [1966: 46, 56]).
+
+Heidegger also wrote directly about language and machines. "Within Framing, speaking turns into information," he writes in "The Way to Language" (1959), using his term for the essence of modern technology, and "Formalization, the calculated availability of Saying, is the goal and the norm" (Heidegger 1959b [1971: 132]). A text of 1957 on the poet Hebel speaks of the "language machine," meaning the calculating and translating machines then being built. In Wanda Torres Gregory's translation of the passage, the language machine is "one manner in which modern technology controls the mode and the world of language as such," and while people believe that they are the masters of the machine, "the language machine takes language into its management and masters the essence of the human being" (Heidegger 1957: 35–36, as translated in Gregory 1998).
+
+Heidegger does not say that the thinking he proposes in place of philosophy is superior. In the 1964 essay he raises against himself the suspicion that he is treating the whole history of philosophy as a decline and placing himself above it, and replies that the thinking he has in mind "is less than philosophy" (1964 [1993: 436]).
+
+## Gadamer {#gadamer}
+
+### Prejudice and the history that works on us {#prejudice}
+
+*Truth and Method* takes over the analysis of the fore-structure and applies it to the understanding of texts and of the past. Gadamer's word for what an interpreter brings is *prejudice* (*Vorurteil*), which he uses in the literal sense of a judgment made before the evidence is in. The Enlightenment treated every such judgment as an obstacle, and Gadamer replies that "the fundamental prejudice of the Enlightenment is the prejudice against prejudice itself, which denies tradition its power" (TM 272–273). Prejudices are what an interpreter understands with:
+
+> In fact history does not belong to us; we belong to it. ... That is why the prejudices of the individual, far more than his judgments, constitute the historical reality of his being. (TM 278)
+
+Gadamer does not conclude that interpreters are shut inside their prejudices. An interpreter's prior judgments are tested by the text, and the discipline of reading is to let this happen: "The important thing is to be aware of one's own bias, so that the text can present itself in all its otherness and thus assert its own truth against one's own fore-meanings" (TM 271–272). What cannot be had is a complete inventory. An interpreter is formed by the same history that formed the text and its reception, which Gadamer calls the history of effect, and cannot step outside it to survey it: "To be historically means that knowledge of oneself can never be complete" (TM 301).
+
+His term for the range of what can be understood from a given position is *horizon*, and he denies that horizons are closed. "The closed horizon that is supposed to enclose a culture is an abstraction." A horizon "is, rather, something into which we move and that moves with us" (TM 303). Understanding a text from another period is a "fusion" of its horizon with the interpreter's (TM 305), and since interpreters differ, so do the results: "It is enough to say that we understand in a different way, if we understand at all" (TM 296).
+
+Gadamer also states a rule of interpretation that [section 6.5](#validity) applies. He calls it the fore-conception of completeness: a reader has to assume that the text forms a consistent whole and that what it says may be true, because "only what really constitutes a unity of meaning is intelligible" (TM 294). A reader who finds a contradiction in a text should first suspect the reading.
+
+### Question and answer {#question-and-answer}
+
+The part of *Truth and Method* that bears most directly on the project is its account of questions. "We can understand a text only when we have understood the question to which it is an answer" (TM 363). Gadamer takes this from R. G. Collingwood, who had argued in his *Autobiography* (1939) that Plato's *Republic* and Hobbes's *Leviathan* do not give two answers to one question about the state, because the Greek *polis* and the seventeenth-century state are different things and the two authors were asking about different things. The history of political theory, Collingwood concluded, is "the history of a problem more or less constantly changing, whose solution was changing with it" (Collingwood 1939).
+
+Gadamer draws the general conclusion:
+
+> The logic of question and answer that Collingwood elaborated puts an end to talk about permanent problems. (TM 368)
+
+His target is the history of problems as the Neo-Kantians wrote it, which treated the history of philosophy as a series of attempts on a fixed set of problems such as freedom or knowledge. Gadamer's objection is that "the identity of the problem is an empty abstraction," because "there is no such thing, in fact, as a point outside history from which the identity of a problem can be conceived within the vicissitudes of the history of attempts to solve it" (TM 368). A problem is what is left when the content of a question is detached from the questioning that raised it: "The concept of the problem is clearly an abstraction, namely the detachment of the content of the question from the question that in fact first reveals it." He concludes that "critiquing the concept of the problem by appealing to a logic of question and answer must destroy the illusion that problems exist like stars in the sky" (TM 368–369).
+
+The same pages contain a sentence that limits the conclusion, and [section 6.3](#conditions) relies on it. Having denied that there is a point outside history from which a problem's identity can be seen, Gadamer continues: "The fact is that understanding philosophical texts always requires re-cognizing what is cognized in them. Without this we would understand nothing at all" (TM 368).
+
+Questions also cannot be produced by a procedure. "There is no such thing as a method of learning to ask questions, of learning to see what is questionable" (TM 359). And the dialogue in which a question is pursued has a different aim from debate:
+
+> Dialectic consists not in trying to discover the weakness of what is said, but in bringing out its real strength. It is not the art of arguing (which can make a strong case out of a weak one) but the art of thinking (which can strengthen objections by referring to the subject matter). (TM 361)
+
+About statements Gadamer says what Heidegger had said about assertion. "In a statement the horizon of meaning of what is to be said is concealed by methodical exactness; what remains is the 'pure' sense of the statements. That is what goes on record. But meaning thus reduced to what is stated is always distorted meaning" (TM 464).
+
+### Method and truth {#method-and-truth}
+
+The title of the book suggests an opposition that Gadamer said he did not intend. The foreword to the second edition states: "I did not remotely intend to deny the necessity of methodical work within the human sciences." His question was a different one: "not what we do or what we ought to do, but what happens to us over and above our wanting and doing" (TM xxv–xxvi). His thesis is that method does not exhaust what there is to know. The main text ends by saying that "the certainty achieved by using scientific methods does not suffice to guarantee truth," and that what method does not achieve "must—and really can—be achieved by a discipline of questioning and inquiring, a discipline that guarantees truth" (TM 484).
+
+### Where Gadamer leaves Heidegger {#gadamer-heidegger}
+
+Gadamer accepts the analysis of understanding in *Being and Time* and does not accept the later history of epochs. The clearest statement is in a letter to Leo Strauss of April 5, 1961, written in reply to Strauss's comments on *Truth and Method*:
+
+> My point of departure is not the complete forgetfulness of being, the 'night of being,' rather on the contrary — I say this against Heidegger as well as against Buber — the unreality of such an assertion. (Strauss and Gadamer 1978: 8–10)
+
+Against the idea that the present stands between a world that has ended and one that has not arrived, he writes: "Only the prophet who already sees the promised land would have, in my estimation, the possibility to say the like. I remember, instead of this, the one world which I alone know." And against Heidegger's claim to think from outside the tradition of metaphysics: "I have advocated against Heidegger for decades, that also his 'bound' or 'leap' back behind metaphysics is alone made possible through this itself." What he says he learned from Heidegger is "that philosophy must learn to do without the idea of an infinite intellect" (Strauss and Gadamer 1978: 8–10).
+
+The 1965 essay makes the same point about the present. Hermeneutic reflection claims no exemption for itself: "'Historical' understanding, whether today's or tomorrow's, has no special privilege" (TM 531).
+
+## The objection applied to the project {#applied}
+
+This section states the objection as its authors' texts allow it to be stated against the project, without reply. Sections 5 and 6 respond.
+
+### The great questions {#great-questions}
+
+The method essay's list has fifteen questions, and its first test for each is that it is old. Gadamer's argument is that this test presupposes what cannot be had. To call the question about the external world old is to say that Descartes, Kant, and Moore were asking what we are asking. But each asked from within a different set of assumptions about what a subject is and what it would be to reach something outside it, and the identity that the list assumes is produced by stripping these away and keeping a form of words.
+
+The project's first question is the plainest case, because Heidegger discussed it by name. On his account the demand for a proof of the external world arises only for a subject conceived as a self-contained thing, a conception that has a history running from medieval ontology through Descartes. Myles Burnyeat reached a similar result by a historian's route. He argued that no Greek philosopher, the skeptics included, raised the question in the form Descartes gave it, in which one's own body belongs to the world that is in doubt (Burnyeat 1982). If that is right, the question is about four hundred years old, and Plato cannot be said to have left it unanswered.
+
+Other questions on the list invite the same treatment. The entry on [consciousness](consciousness) reports that classical Greek has no word that corresponds to "consciousness" and that scholars have denied that the Greeks or the medievals had a mind-body problem in the modern form. Elizabeth Anscombe argued that the moral "ought" of modern ethics is left over from a conception of ethics as divine law and has no clear sense without it (Anscombe 1958). Michael Frede argued that the notion of a will, and with it the question whether the will is free, is absent from Plato and Aristotle and first appears in late Stoicism (Frede 2011). Quentin Skinner drew the general conclusion from the history of political thought: there are in philosophy "only individual answers to individual questions, with as many different answers as there are questions" (Skinner 1969: 50). Richard Rorty opened *Philosophy and the Mirror of Nature* by describing the opposite belief as a professional habit: "Philosophers usually think of their discipline as one which discusses perennial, eternal problems—problems which arise as soon as one reflects" (Rorty 1979: 3).
+
+The list's other tests fare no better under this argument. That "experts are still divided" is measured by a 2020 survey of philosophers who publish in English, which records the divisions of one tradition at one date. The arrangement of the questions in layers, with meaning and truth at the top, follows the order of priority that analytic philosophy adopted in the twentieth century. The method essay notes that Descartes began from knowledge and Aristotle from being, and it defends its own order by asking which arguments borrow premises from which. The objector will answer that this test is applied to the arguments as the recent literature states them. On the hermeneutic account, a list of great questions made in 2026 mostly from the English-language literature shows what that literature takes to be questionable, and cannot serve as an inventory of what human beings must ask.
+
+### Sharpening {#sharpening}
+
+The method's first step restates each dispute "without the contested word" and concludes, if no disagreement remains, that the dispute was about the word. Heidegger's account of basic concepts implies that this step removes the subject matter. The contested words of philosophy, such as "world," "subject," "external," "truth," and "being," carry a tradition's decisions about its subject matter, and a dispute over one of them is a dispute over those decisions. The project's own [disputed question on the external world](quaestio-external-world) ended at this point. Both sides agreed in their closing statements that the outcome depended on what "external" means, and the determination settled the point by a ruling, which the project's editor accepted. An objector will say that a ruling on the sense of a basic word is a decision about how the question shall be posed from now on, and that the method records it as though it were a finding.
+
+The account of assertion supplies the reason. A thesis with an identifier is a statement prepared for circulation, from which the situation that made it worth saying has been removed. "That is what goes on record," Gadamer writes, and the meaning that is left "is always distorted meaning" (TM 464).
+
+### The ledger {#ledger}
+
+The ledger collects claims so that later work can build on them. *Being and Time* says that the real progress of a discipline does not come from "collecting results and storing them away in 'manuals'" (BT 29/H. 9), and the description of idle talk explains why. A claim that is cited by its identifier is used without being thought through again. The entries of this encyclopedia do this constantly, and the ledger's field for the claims on which a claim depends exists to make it possible. The result has the structure Heidegger describes: something was perhaps once understood, it was stated, and the statement is now passed along on the authority of its status, which is the condition Heidegger sums up as "Things are so because one says so."
+
+The ledger also has no place for the kind of movement that Heidegger thinks matters. A claim can rise or fall in status and can be withdrawn, but the vocabulary in which all the claims are stated is fixed at the first step. If the level of a discipline is "determined by how far it is capable of a crisis in its basic concepts," then a ledger built for adding claims in a fixed vocabulary has no way to record the movement that matters most.
+
+### Formal proof {#proof}
+
+The method treats a machine-checked proof as its most secure result. Heidegger's sentence about mathematics states the objection: it is "not more rigorous than historiology, but only narrower" (BT 195/H. 153). A proof is certain because so little is in question in it. Everything that makes a philosophical argument contestable has been settled beforehand, in the choice of what the symbols stand for, and that choice is an interpretation.
+
+The project's experience supports this. Its pilot formalized Fitch's argument about knowability and then audited whether the formal statements said what the prose claims say. The second, third, and fourth audits reported eighteen, seventeen, and twenty findings. Each round of interpretation exposed more that needed interpreting, which is what the hermeneutic circle leads one to expect. The method essay grants that on the question whether "the formal symbols mean what the ordinary words mean" a checker "has nothing to say." The objector concludes that the checker has nothing to say on exactly the points that are philosophical, and adds Heidegger's later remark about speech in a technological age: "Formalization, the calculated availability of Saying, is the goal and the norm."
+
+The third level of the result ladder, the internal refutation, is exposed in a further way. Its historical example is Russell's letter to Frege, which found a contradiction in a formal system. A philosophical position is given in texts, and a contradiction among sentences drawn from a text is evidence against the position only if the sentences have been read correctly. Gadamer's fore-conception of completeness instructs the reader to take an apparent contradiction first as a sign of misreading. Matching quotations against their sources, which is the check the ladder names, confirms that the author wrote the words and cannot confirm what the author meant by them.
+
+The same applies to the self-refutation arguments that several entries use. Gadamer grants that they are valid and denies that they matter:
+
+> That the thesis of skepticism or relativism refutes itself to the extent that it claims to be true is an irrefutable argument. But what does it achieve? The reflective argument that proves successful here rebounds against the arguer, for it renders the truth value of reflection suspect. (TM 339–340)
+
+### "Solved" {#solved}
+
+A question counts as solved when stronger and stronger critics no longer change the list of positions. By the standard of *Being and Time* §3 this describes a discipline that has stopped moving. A list of positions that survives every attack shows that no one is any longer questioning the concepts in which the positions are stated, and the hermeneutic tradition regards that condition as the hardening of a tradition and not as its success.
+
+The objection treats the three kinds of solution differently. "Proved" falls under what has just been said about formal proof. "Dissolved" is closest to what Heidegger does when he calls the problem of the external world a pseudo-question, though he dissolves it by tracing the history of its concepts and not by a test for verbal disagreement. "Classified," which the method essay expects to be the usual outcome, means that the surviving positions are listed with what each must deny. This is the conception of philosophy that Strauss defended against historicism: "awareness of the fundamental problems and, therewith, of the fundamental alternatives regarding their solution that are coeval with human thought" (Strauss 1953: 32). The method has taken the anti-historicist side of this dispute without arguing for it.
+
+### The standpoint {#neutrality}
+
+The trusted base, in which every result lists what a reader must accept in order to accept it, is the method's answer to the question of presuppositions. Gadamer's claim is that the list cannot be completed, and that the items that can be listed are the least important. An interpreter's judgments can be written down, but "the prejudices of the individual, far more than his judgments, constitute the historical reality of his being" (TM 278). The premises of an argument about the external world can be enumerated, but the understanding of what a subject is, within which those premises look like the natural candidates, is not one of the premises.
+
+The same holds for the requirement that a position counts as fairly stated only when an advocate would accept the statement. Where the advocates are models prompted to defend a view, the acceptance comes from the same source as the statement.
+
+### The model {#model}
+
+A language model is trained on what has been written and learns to continue it. Heidegger's definition of idle talk reads as a description of the result: "the possibility of understanding everything without previously making the thing one's own," an "undifferentiated kind of intelligibility, for which nothing is closed off any longer" (BT 213/H. 169). A model can write on any subject, in the manner of those who have studied it, without having met with anything the writing is about. Its sense of what is plausible comes from what has been said most often and best received. One recent reading of machine learning through Heidegger calls the output "algorithmic *Gerede*" and describes the training of models on human ratings as a technical form of what Heidegger calls publicness, the leveling of what is said to what anyone would say (Shakeri 2026).
+
+A model also has nothing at stake. In *Being and Time* understanding belongs to a being whose own existence is in question for it and that has to die, and Shakeri puts the contrast directly: "An AI model has no death and therefore no finitude in the existential sense." Nor does a model ask. Questions come to it from outside, and Gadamer holds that there is no method for "learning to see what is questionable" (TM 359), so that, in the words of another recent paper, models "generate text but do not partake in the dialogical event of understanding" (Razeghi 2026). The later Heidegger, finally, had a name for a device of this kind, and he denied that it serves the thinking of those who use it: the language machine "takes language into its management and masters the essence of the human being."
+
+The objection differs from the one Hubert Dreyfus drew from Heidegger against earlier artificial intelligence. Dreyfus argued that skilled coping cannot be captured by explicit rules and stored representations (Dreyfus 1992). Language models are not built from explicit rules, and the objection stated here does not say that they fail to perform. It says that their performance is the fluent repetition that *Being and Time* §35 describes.
+
+The project has conceded part of this elsewhere. The entry on the [linguistic turn](linguistic-turn#language-models) argues that a model trained only on text has the forms of a language and its inherited content and lacks receptivity, a persisting record, and a unity of commitment. The method essay lists as a risk that models return the majority view of their training literature. On the objector's account, returning the received view is what such a system does by construction, and no cross-examination between two models trained on overlapping literatures will remove it.
+
+### The enterprise {#enterprise}
+
+The project is organized as research in the sense of "The Age of the World Picture." It has a roadmap, a division of labor, a ledger, statuses, and a plan to use each result to set up the next procedure. The method essay cites an article that describes such work, in its title, as "capital-intensive philosophy" (Strohmaier 2026). Heidegger's 1964 essay describes this arrangement as the form in which philosophy ends. Philosophy "has found its place in the scientific attitude of socially active humanity," whose character is "cybernetic, that is, technological" and in which "the operational and model-based character of representational-calculative thinking becomes dominant" (1964 [1993: 434–435]). On this account an attempt to solve the great questions with language models, proof checkers, and a ledger belongs to the completion of metaphysics in technology and is no new way of doing philosophy.
+
+Heidegger also rejects the comparison with mathematics on which the project's ambition rests. The method essay starts from a machine-checked proof of the Riemann hypothesis that was built with a language model, and asks what could do the proof checker's job in philosophy. Heidegger's reply is that philosophy does not have problems of that kind. It "never makes things easier, but only more difficult," and its use is not to deliver results that can be applied (1935 [2000: 12–13]).
+
+### This entry {#this-entry}
+
+The objection applies to this entry more directly than to most. The entry divides Heidegger's and Gadamer's thought into numbered theses, assigns each claim an identifier, and files the claims in the ledger. Its quotations were matched against scanned texts by searching for strings of words, which is a mechanical form of passing the word along. It was drafted by a language model. And by treating the hermeneutic position as an objection to be stated at full strength and then assessed, it has already placed that position inside the method's fourth step, as one party to a disputation whose form the position rejects.
+
+The assessment in section 6 therefore cannot claim neutrality. It is made from within the project, and [section 6.2](#situatedness) says what follows from admitting this.
+
+## Replies in the literature {#replies}
+
+### Self-refutation {#self-refutation}
+
+The oldest reply is that historicism undermines itself. Strauss gives the argument its standard form:
+
+> Historicism asserts that all human thoughts or beliefs are historical, and hence deservedly destined to perish; but historicism itself is a human thought; hence historicism can be of only temporary validity, or it cannot be simply true. To assert the historicist thesis means to doubt it and thus to transcend it. (Strauss 1953: 25)
+
+Heidegger and Gadamer both knew the argument, and neither denied that it is valid. Heidegger's answer in *Being and Time* is that he is not relativizing standpoints and that the skeptic needs no refutation ([section 2.5](#truth)). Gadamer's first answer, quoted in [section 4.4](#proof), is that the argument succeeds and achieves nothing. His second answer, in the 1965 essay, engages with it:
+
+> Thus we cannot argue that a historicism that maintains the historical conditionedness of all knowledge "for all eternity" is basically self-contradictory. ... Here also we must ask whether the two propositions—"all knowledge is historically conditioned" and "this piece of knowledge is true unconditionally"—are on the same level, so that they could contradict each other. For the thesis is not that this proposition will always be considered true, any more than that it has always been so considered. Rather, historicism that takes itself seriously will allow for the fact that one day its thesis will no longer be considered true—i.e., that people will think "unhistorically." (TM 530)
+
+[Section 6.2](#situatedness) argues that this second answer concedes more than Gadamer intended.
+
+### The absolute moment {#absolute-moment}
+
+Strauss's second objection is aimed at the later Heidegger. A thesis about the whole of history can be known only from a position that surveys the whole, and so radical historicism has to claim such a position for itself: "there is a privileged moment, an absolute moment in the historical process," in which the character of all thought becomes visible. "The assumption of an absolute moment in history is essential to historicism" (Strauss 1953: 28–29). Hegel made this assumption openly. Strauss's charge is that Heidegger makes it too, with the difference that the moment reveals that history has no completion. In his letter to Gadamer of February 26, 1961, he calls this "a negatively absolute situation" (Strauss and Gadamer 1978: 7).
+
+Gadamer's reply, quoted in [section 3.4](#gadamer-heidegger), agrees with the objection as it applies to Heidegger and denies that it applies to hermeneutics.
+
+### Truth and disclosure {#disclosure}
+
+Ernst Tugendhat argued that Heidegger's account of truth loses the concept it sets out to explain. If truth is the uncovering of entities, then any way of bringing something into view counts, and the difference between uncovering a thing as it is and presenting it as it is not, which is what "true" and "false" mark, has no place in the account (Tugendhat 1967). Heidegger came close to granting this. In the 1964 essay he writes that "to raise the question of *alētheia*, of unconcealment as such, is not the same as raising the question of truth," and that it was therefore "misleading to call *alētheia*, in the sense of clearing, 'truth'" (1964 [1993: 446–447]).
+
+Jürgen Habermas and Cristina Lafont press the consequence for the later work. If the understanding of being that a language or an epoch carries decides in advance what can show up at all, and if nothing that shows up can correct it, then learning from experience becomes inexplicable and the understanding of being is immune to criticism (Lafont 2000). Habermas says of the later Heidegger's statements about being that they have no content that could be assessed and yet demand acceptance: "the propositionally contentless speech about Being has, nevertheless, the illocutionary sense of demanding resignation to fate" (Habermas 1985 [1987: 140]). Whether Heidegger held the view that Lafont attacks is disputed. Mark Wrathall's survey reports that "most scholars reject the attribution to Heidegger of such a linguistic idealism" (Wrathall 2025).
+
+### 1933 {#politics}
+
+In 1933 Heidegger joined the National Socialist party and served for a year as rector of the University of Freiburg. Strauss connected this with the philosophy. A thinker who holds that no standard stands outside what history sends has, on Strauss's account, nothing with which to refuse what his own moment sends, and this is what allowed "the most radical historicist in 1933 to submit to, or rather to welcome, as a dispensation of fate" the decision of his nation (Strauss 1959: 27, as quoted in Batnitzky 2021). Habermas's phrase about resignation to fate makes the same connection.
+
+This is an argument from consequences, and a thesis is not shown false by what its author did. The argument does identify which thesis carries the risk. It is the thesis that understandings of being are sent and cannot be ranked or refused on grounds, which the next section calls the thesis of epochs. Gadamer held the other three theses and rejected that one.
+
+### Problems that persist {#persistence}
+
+Strauss's counter-claim is that philosophy needs only one thing to be constant. "The possibility of philosophy does not require more than that the fundamental problems always be the same" (Strauss 1953: 35), and experience of history "does not make doubtful the view that the fundamental problems, such as the problems of justice, persist or retain their identity in all historical change" (1953: 32). In the 1961 letter he puts the point as one about interpretation: "the difference of starting points and hence of the ascents does not lead to the consequence that the plateau which all interpreters as interpreters wish to reach is not one and the same" (Strauss and Gadamer 1978: 6). Gadamer's answer to this sentence was brief: "Here I cannot believe in any genuine difference between you and I: 'wish to reach': naturally!" (1978: 8–10). Strauss replied that "our practical agreements as interpreters is much greater than our theoretical dissension seems to show" (1978: 11).
+
+Two English-language philosophers accepted that philosophy's concepts have histories and denied that this settles their standing. Alasdair MacIntyre argued that a later theory can be shown to be rationally superior to an earlier one when it can explain, in a narrative that includes the earlier theory, why the earlier one ran into the difficulties it did (MacIntyre 1977). Bernard Williams distinguished histories that vindicate from histories that do not. In a vindicatory history "the later theory, or (more generally) outlook, makes sense of itself, and of the earlier outlook," and "typically explains in its own terms the appearances which supported the earlier theory" (Williams 2000: 485–486). He held that the history of modern physics is of this kind and that the history of liberal moral ideas "is not on the face of it vindicatory" (488), and he concluded that "conceptual description (or, more specifically, analysis) is not self-sufficient" (489): philosophy has to know the history of its concepts in order to know what standing they have.
+
+Daniel Stoljar's *Philosophical Progress* (2017), known to this entry only through reviews, argues that philosophy has solved many problems, and that the appearance of stagnation comes from grouping successive, different problems under one topic name. If the reviews report it correctly, it is a case for progress that grants that the problems change.
+
+## Assessment {#assessment}
+
+### Four theses {#four-theses}
+
+**The objection consists of four theses that can be held separately, and Gadamer did hold the first three while rejecting the fourth.**
+
+- *Situatedness.* Every inquiry begins from an understanding of its subject that the inquirer has from a tradition, and no inquirer can state all of it.
+- *Question-dependence.* A philosophical problem has no identity apart from the questioning in which it arises, so that no problem persists from one period to another.
+- *Derivation.* Statements, proofs, and methods are derived from a prior understanding and are narrower than it, so that what they secure is less than what can be understood.
+- *Epochs.* The history of philosophy is a sequence of understandings of being that cannot be ranked against one another and that is now complete, and organized technical work on philosophical questions is the form of its completion.
+
+*Being and Time* holds the first and third, and a version of the second in its account of the destruction of tradition. The later Heidegger adds the fourth. Gadamer states the second in its strongest form, weakens the third by granting that methodical work is necessary, and rejects the fourth in the 1961 letter. The objections to the project in section 4 draw on different theses: the objections to the standpoint and to the trusted base rest on situatedness, the objection to the list of questions on question-dependence, the objections to the ledger and to proof on derivation, and the objection to the enterprise on epochs. The objection to the model draws on the third and fourth.
+
+### Situatedness is conceded {#situatedness}
+
+The first thesis is true as far as this entry can determine, and the project's own record supports it. The method essay's list of questions was made from a literature in one language at one date. The second, third, and fourth audits of the pilot's formal statements each made between seventeen and twenty findings, although the files were corrected after each round, and none reported that nothing remained to be found.
+
+The thesis does not forbid stating one's presuppositions. Heidegger requires it, as "our first, last, and constant task," and Gadamer makes awareness of one's own bias the condition of reading well. What the thesis forbids is the claim that the statement is complete. **A trusted base can never be complete, but it can be stated well enough for a critic to find what it omits, and that is all the method's use of it requires.** The audits show both halves. None came back empty, and the fourth found no theorem that was empty or false to its own statement and made only one finding that it classed as serious, which suggests that the successive statements were getting closer to what the prose claims say.
+
+The concession has a cost for the method essay's description of the trusted base as what a reader has to accept in order to accept a result. If the base is incomplete, a reader can accept everything listed and still reasonably reject the result, because of something neither party has yet stated. A result at any level therefore holds for those who share its presuppositions, listed and unlisted, and the method cannot say in advance who they are. The method already allows any ledger entry to be reopened by a new objection, and situatedness implies that this provision will be used indefinitely.
+
+There remains the question whether the thesis of situatedness undermines itself. Gadamer's 1965 reply to Strauss is that the thesis "all knowledge is historically conditioned" does not claim that it "will always be considered true." The reply works only if being true and being considered true are different, since Strauss's objection was that historicism cannot be *true*, and Gadamer answers that it need not always be *considered* true. **Gadamer's defense of historicism against the charge of self-refutation therefore makes it a thesis about what can be considered and what is accepted, and leaves open that what is accepted at one time is true without qualification.** This agrees with what Heidegger says about Newton, that the entities the laws describe "beforehand already were," and with his late statement that unconcealment is not truth. The entry on [truth](truth#levels) distinguishes a statement's being true, its being a candidate for truth, and its being held true, and argues that the [self-refutation arguments](truth#verdict) protect the difference between the first and the third. On the reading given here, situatedness is a thesis about the second and third. It limits what an inquirer can claim about the completeness and neutrality of an inquiry, and it gives no reason to doubt that some answers to philosophical questions are true.
+
+This assessment sorts a body of thought into theses and judges each one by argument, and a defender of Heidegger may say that the sorting is itself the calculative treatment he describes. The entry cannot answer that from outside its own procedure. It can point out that Heidegger and Gadamer also distinguish positions and reject some of them, and that the fair test is whether a reader who holds Heidegger's view finds it recognizably stated here. That test has not been made ([section 7](#changes)).
+
+### Problems have conditions, and conditions have dates {#conditions}
+
+Gadamer's text contains a weaker and a stronger version of the second thesis. On the weaker, the sameness of a problem across periods cannot be read off from a position outside history. It has to be established by an interpreter, who recognizes the problem from within a different situation and may be wrong. On the stronger, there is no sameness to establish: "We can regard it as the same only because of our historical short-sightedness" (TM 368–369).
+
+**Gadamer's argument supports the weaker version only, because he also holds that understanding a philosophical text "always requires re-cognizing what is cognized" in it, and nothing can be recognized where nothing is the same.** His exchange with Strauss points the same way, since he agrees that interpreters aim at one thing.
+
+The weaker version needs an account of what it is that persists, and the project's results suggest one. **A philosophical problem is conditional. It arises for anyone who holds certain commitments, and while the commitments have a history, the connection between holding them and facing the problem does not.**
+
+The external world is the first example. The entry on that question argues that every skeptical argument about the external world needs what it calls the [priority thesis](external-world#priority), that knowledge of one's own states is prior to knowledge of anything outside them and does not depend on it. Anyone who holds the priority thesis faces the problem, in 1641 or now. If Burnyeat is right that the Greek skeptics did not hold it in that form, they did not face the problem in that form, and their not solving it was no failure. Heidegger's verdict and the entry's verdict agree on the main point: the commitment is false, and the problem goes with it. The entry differs from Heidegger in giving an argument that the commitment is false, where *Being and Time* relies on a description of being in the world and on the history of the concept of the subject.
+
+That difference matters, because showing where a commitment came from does not show whether it should be kept. The entry on [consciousness](consciousness#not-ancient) reports that the hard problem appears in the seventeenth century, when Galileo and Descartes define matter by its mathematically describable properties and the qualities of experience are left without a place in nature. It concludes that the problem is historically conditioned and not thereby dissolved, because physics still describes nature in that way. Williams's distinction says why. The practice of describing nature mathematically was reached by a route that the later outlook can vindicate, since mathematical physics explains what Aristotelian natural philosophy explained and much more. Whether this also vindicates the further claim that nature has no other properties is disputed. Husserl denied it in *The Crisis of European Sciences* (1936), and the entry on consciousness takes up the point. But the practice cannot be given up as an inherited prejudice, so the problem that comes with it cannot be dismissed by giving its date. The commitment that produces the problem of the external world was, on Heidegger's own telling, taken over "quite dogmatically." The history of a commitment counts against the problem it produces only in a case of the second kind.
+
+The same entry and the entry on [the soul before Descartes](soul-before-descartes#sentient-from-insentient) supply a further observation. An objection of the form of the hard problem is reported to have been raised in antiquity against the atomists, who did hold that bodies have nothing but shape, arrangement, and motion. If that is correct, the problem appeared where its condition was held, two thousand years before the condition became general, and disappeared from view where the condition was not held. The conditional account predicts this, and an account on which problems belong to epochs does not.
+
+A defender of Heidegger will object that the conditions of a problem are not commitments in the sense of sentences that someone holds. An understanding of being is not a list of premises, and to state it as premises is already to narrow it. The entry grants, with the first thesis, that no statement of a problem's conditions is complete. But the conditions can be stated well enough to be argued over, as Heidegger shows when he states the condition of the external-world problem well enough to reject it.
+
+### Independent emergence {#independent}
+
+The stronger version of the second thesis also makes a prediction that can be checked. If a problem has no identity outside the questioning of one tradition, then traditions that had no contact should not arrive at the same problem with the same range of solutions. **Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis.**
+
+The entry on [the soul before Descartes](soul-before-descartes#india) reports the clearest case. Aristotle asks in *De Anima* III.2 whether we perceive that we see by sight itself or by a further sense, and notes that a further sense would start a regress. Indian philosophers from Dignāga in the fifth or sixth century onward argue over whether a cognition is aware of itself or is known by a second cognition, with the same regress brought against the second answer and the same two ways out. No route of transmission from the Greek discussion to the Indian one is known.
+
+A second case bears on the project's first question. Vasubandhu's *Twenty Verses*, written in India in the fourth or fifth century, opens with the thesis that "everything in the three realms is only appearance" and defends it against realist objections by appeal to dreams, in which objects appear at definite places and times without existing outside the mind (Gold 2021). The Stanford entry warns that calling this idealism is disputed among interpreters. But the conditional account can say why something like the external-world problem should appear here and not in Greece. The Yogācāra school to which Vasubandhu belonged held, on the usual account, that what is directly known is cognition, and this resembles the priority thesis. Whether the resemblance survives a close reading is registered as an open problem.
+
+The obvious objection is the weaker thesis itself. These comparisons are made by modern readers, through translations that already use the vocabulary of European philosophy, so the sameness may have been put there by the comparison. The objection shows that the finding can be wrong. It does not show that it is empty, since whether the two discussions contain the same regress and the same two exits can be checked point by point by scholars who read the languages. This entry has not done that work and reports the cases at second hand.
+
+### Proof and reading {#validity}
+
+The third thesis says that proof is narrower than understanding, which the project should accept while denying that it counts against proof. **The historical situation of an inquirer bears on which statements a proof is about and on whether anyone holds its premises, but it does not bear on whether the conclusion follows from them.** Heidegger's own sentence grants the second half, since it calls mathematics narrower than history and does not call it less rigorous. A result at the first, second, or fourth level of the ladder therefore stands as far as it goes. Fitch's theorem holds on every reading of its terms on which its three premises hold, at any date.
+
+What the thesis adds is that such a result reaches exactly as far as the reading does, and that the reading is an interpretation. The method has a step for this, the statement audit, and section 6.2 has said what the audits show. The method essay should describe that step as interpretation that is never finished.
+
+The third level needs a larger correction. **An internal refutation drawn from a text can always be described in two ways, as an inconsistency in the position or as a misreading of the text, and matching the quotations against their source cannot decide between the two.** Gadamer's fore-conception of completeness is the rule that a reader must try the second description first, and his account of dialectic as the art of strengthening says how. In the method's terms this is a missing step. Before a contradiction is entered as a result, the entry should state the reading on which the contradiction disappears and say why that reading is rejected, and the ledger should record both. Section 6.2 gives an example. Strauss's objection treated historicism as inconsistent, Gadamer's defense supplied a reading on which it is consistent, and that reading made clearer what the thesis claims.
+
+The entry on [truth](truth#verdict) reaches a verdict on self-refutation arguments in general that is close to Gadamer's. It finds that they establish little: that a statement is equivalent to the claim that it is true, and that being true differs from being held true. The disagreement with Gadamer is over whether this little matters, and section 6.2 has argued that his own defense needs it.
+
+Gadamer's stronger claim, that meaning reduced to what is stated "is always distorted meaning," cannot be taken without restriction, since it would apply to his own statements, and he does not treat them as distorted. What his examples support is that a statement depends for its sense on the question it answers, which the statement does not contain. That is a reason to record the question with the claim, and it is no reason to distrust claims as such.
+
+Gadamer also says that there is truth that method does not reach. The project should accept this for one class of claims that its ladder does not provide for. A description of how something is experienced, such as Heidegger's description of using a tool or of being absorbed in a task, is not derived from premises and is not an experimental finding. It can still be denied, and it can be tested by whether those who deny it can be shown something they overlooked, or can show what the description leaves out. Heidegger's reply to the skeptic in §43 is of this kind. It offers a redescription of the situation of the knower under which the skeptic's question does not arise, and it offers no proof. The entry on [phenomenology](phenomenology) assesses whether the redescription is correct. This entry's verdict is on the form: such a description can be a result, its check is survival under objection, which is the weakest check on the ladder, and the ladder should say so.
+
+### The thesis of epochs {#epochal}
+
+The fourth thesis is the one from which the objection to the enterprise draws its force. That a project is organized, uses machines, and records results is a reason to call it the end of philosophy only if philosophy has an end of the kind the 1964 essay describes.
+
+**The thesis of epochs asserts about the whole history of philosophy what the thesis of situatedness says no inquirer is in a position to know.** The 1964 essay says that no epoch can be ranked against another, that the possibilities of philosophy are now gathered and exhausted, and that what follows can only be variation. Each of these is a claim about all epochs, past and to come. If every understanding is situated and incomplete, then so is the understanding from which these claims are made. This is Strauss's objection about the absolute moment, and Gadamer's letter makes it in his own words when he says that only a prophet could speak in this way.
+
+The claim is entered in the ledger as an internal refutation, and by the rule just proposed the reading on which the contradiction disappears has to be stated. On that reading Heidegger ranks nothing and predicts nothing. He says that the thinking he proposes "is less than philosophy," and that the suspicion of arrogance "can easily be quelled." The essay would then be a description, from within the present, of how the present looks. The entry rejects this reading for two reasons. To deny that any ranking of epochs is possible is still to say something about every epoch. And other texts do rank: *Introduction to Metaphysics* says of the Greek beginning that "what follows is not a development but flattening down as mere widening out" (1935 [2000: 165]). The rejection rests on a small number of passages, and the claim is held at a lower confidence than the others for that reason.
+
+Without the fourth thesis, the objection to the enterprise becomes a warning that the Memorial Address itself states. There are two kinds of thinking, "each justified and needed in its own way," and the danger is that the calculative kind should be taken for the only one. The project is calculative thinking applied to philosophy, and it should say so. Whether it displaces the other kind depends on what its readers do with it.
+
+### The model {#model-assessed}
+
+The objection that a language model produces idle talk is partly right, and how far it is right depends on what the model is asked to produce. **The idle-talk objection to a model as author has no force against claims about formal relations, partial force against readings of texts, and full force against descriptions of experience.**
+
+Whether a conclusion follows from premises does not depend on who or what proposed the argument, and a proof checker settles it. A reading of a text is different, because a model's sense of what a passage means is formed from the commentary it was trained on, and it will tend toward the received reading. The model has nonetheless been trained on many of the texts themselves, and anyone can check its reading against the page. A description of experience is different again. When an entry says what it is like to see a color, to use a tool, or to be anxious, a model is repeating what people have written about these things, and has not, in Heidegger's phrase, made the thing its own. Such claims need the testimony of people, and the entries that depend on them most, on [consciousness](consciousness) and on [phenomenology](phenomenology), should say where their descriptive premises come from. Whether a model understands anything, in any sense, belongs to the question the method essay lists as machine thinking, which the entry on [minds and machines](functionalism) takes up, and this entry does not decide it.
+
+The text that the objection relies on also limits it. Heidegger says that the reader "will *never be able* to decide what has been drawn from primordial sources with a struggle and how much is just gossip." If that is so, whether a text came from understanding cannot be read off from the text, whoever or whatever produced it. And his definition of idle talk, as understanding everything "without previously making the thing one's own," describes a way of receiving what is said at least as much as a way of producing it. **By the account of idle talk in *Being and Time*, the machine origin of a text does not by itself make it idle talk, and a human author does not by itself prevent it. What decides is whether a reader goes back to what the text is about.** For an argument this means working through it, for an interpretation it means reading the passage, and for a description it means looking.
+
+Gadamer's account of texts supports this. He holds that understanding a text does not treat it "as an expression of another person's life, but as meaning that is detached from the person who means it" (TM 352), and that a text does not speak as a person does: "We who are attempting to understand must ourselves make it speak" (TM 370). On his account the understanding of a text takes place in the one who questions it. In this project the questions are asked by a person. The question this entry answers was put by the project's editor, and the answer is addressed to readers who can check it.
+
+A model also has a property that bears on the historicist thesis directly. Its training text ends at a date, so it has a horizon in something like Gadamer's sense, but one that is fixed and can be documented. Models trained only on text from before a chosen date now exist, including one whose training text ends in 1913 (Luo et al. 2026) and a series with a cutoff for each year from 1999 (He et al. 2025). They make it possible to put one question to several documented horizons and compare the answers. What such a comparison would show is how the written record of a period frames a question, which is narrower than how its philosophers thought.
+
+What the project should concede is that its models do not ask the questions and have nothing at stake in the answers. What they produce are candidates: arguments, readings, and maps of positions, which become results only when people have worked through them. The method essay says that a result nobody understood would settle nothing. The hermeneutic objection is a reason to give that sentence more weight than the essay now does.
+
+### A seventh explanation {#seventh}
+
+**The method essay's six explanations of why philosophers do not converge omit a seventh, that the questions themselves change, and the seventh makes predictions that differ from the others.** If it is true, maps of positions will stabilize under attack and later be set aside without having been refuted, because the commitments that produced the question are no longer held. Verdicts will differ between models trained on text from different periods, and the differences will concern which questions the models treat as live. And the method will produce an orderly classification for questions that no one now regards as open.
+
+The last prediction suggests a control. The dispute over the plurality of substantial forms occupied leading philosophers of the thirteenth century and was abandoned when the framework of matter and form was abandoned, without either side having won. If the method, applied to that dispute, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a solved great question from a dead one, and the definition of "solved" needs another condition.
+
+**"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form.
+
+## What the project should change {#changes}
+
+The following are proposals to the project's editor and to those who maintain the method essay. None has been adopted at the time of writing.
+
+1. Add a seventh row to the method essay's table of explanations: the questions change. Record what would be observed if it were true ([section 6.8](#seventh)).
+2. Replace the test "it is old" in the list of great questions. For each question, state the commitments under which it arises, where and when they came to be held, whether they are held now, and whether the history by which they came to be held is one that vindicates them.
+3. Define "solved" for a question as posed under stated conditions. Add a fourth outcome beside proved, dissolved, and classified: the question was superseded, because its conditions were given up for reasons and a successor question took its place.
+4. Have each ledger claim record the question it answers, so that a claim is not read as a free-standing statement.
+5. For every internal refutation, record the reading on which the contradiction disappears and the reason for rejecting it.
+6. Describe the trusted base and the statement audit as interpretation that is never complete. Add to each trusted base what is known of the situation of the inquiry: which models were used, where their training text ends, and which languages the sources were read in.
+7. Before the attack step, add a step in which each position is strengthened, and put each statement of a position to a person who holds it. For this entry that means a reader who holds Heidegger's view.
+8. Mark each claim as formal, textual, or descriptive. Require human testimony for descriptive claims about experience.
+9. Allow a description that changes how a question is posed to count as a result, at the fifth level of the ladder or in a kind of its own, with survival under objection as its check.
+10. Run the two tests of the method itself that this entry registers as open problems: the comparison of models with dated training text, and the application of the method to a dead question.
+11. Say in the method essay that the questions on its list are those of one tradition at one date, that the models produce candidates, and that a result is established only when people have understood it.
+
+## Conclusions {#conclusions}
+
+The position of Heidegger and Gadamer puts the project in question at four points, and the assessment differs for each.
+
+The project should concede that it has no standpoint outside history, no complete statement of what its results presuppose, and no list of questions that every period must ask. The list of great questions is the list that one tradition finds pressing at one date, and each question on it binds only those who share the commitments that produce it.
+
+The project can defend the claim that some philosophical results are true and stay true. A proof is valid at any date, a problem binds anyone who holds its conditions, and whether those conditions should be held can be argued. Gadamer's defense of historicism, read closely, concerns what is accepted and what can be considered, and is consistent with this.
+
+The project should reject the claim that philosophy has ended and that organized, technical work on its questions is the form of the end. That claim requires a view of the whole of history that the rest of the position rules out, and Gadamer rejected it for that reason.
+
+On the language model the result is mixed. The objection holds against a model's descriptions of experience and holds in part against its readings of texts. It does not hold against formal results, and by Heidegger's own account of idle talk the origin of a text does not decide whether it is understood, which depends on what its readers do.
+
+Kant thought it a scandal that philosophy had no proof of the external world, and Heidegger thought it a scandal that philosophy kept trying to give one. The assessment here sides with Heidegger on that question and against him on what follows from it. That one problem rested on a false commitment does not show that all problems do. It shows that each question on the project's list has to be examined for its conditions before work on answering it begins. So far only the entries on the external world and on consciousness do this.
+
+## Bibliography
+
+**Ancient and classical Indian works.** Aristotle's *De Anima* is cited by book and chapter. Vasubandhu's *Twenty Verses* (*Viṃśikā*) and the views of Dignāga are reported from the secondary sources named in the text.
+
+### Primary sources
+
+- Collingwood, R. G., 1939, *An Autobiography*, Oxford: Oxford University Press.
+- Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London and New York: Continuum, 2004. Cited as TM by the pages of this printing, which differ from those of the 1989 Crossroad printing. The essay "Hermeneutics and Historicism" (1965) is printed there as a supplement.
+- Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962. Cited as BT by the page of the translation and the page of the German edition (H.).
+- Heidegger, M., 1935, *Einführung in die Metaphysik*, Tübingen: Niemeyer, 1953. Translated as *Introduction to Metaphysics* by G. Fried and R. Polt, New Haven: Yale University Press, 2000.
+- Heidegger, M., 1938, "Die Zeit des Weltbildes," in *Holzwege*, Frankfurt: Klostermann, 1950. Translated as "The Age of the World Picture" in *The Question Concerning Technology and Other Essays*, trans. W. Lovitt, New York: Harper and Row, 1977.
+- Heidegger, M., 1947, "Brief über den Humanismus." Translated as "Letter on Humanism" in *Basic Writings*, ed. D. F. Krell, revised and expanded edition, San Francisco: HarperSanFrancisco, 1993.
+- Heidegger, M., 1954, *Was heißt Denken?*, Tübingen: Niemeyer. Translated as *What Is Called Thinking?* by F. D. Wieck and J. G. Gray, New York: Harper and Row, 1968.
+- Heidegger, M., 1957, *Hebel – der Hausfreund*, Pfullingen: Neske. Translated as "Hebel—Friend of the House" by B. V. Foltz and M. Heim, *Contemporary German Philosophy*, 3 (1983). Quoted here from Gregory 1998.
+- Heidegger, M., 1959a, *Gelassenheit*, Pfullingen: Neske. Translated as *Discourse on Thinking* by J. M. Anderson and E. H. Freund, New York: Harper and Row, 1966. Contains the Memorial Address of 1955.
+- Heidegger, M., 1959b, "Der Weg zur Sprache," in *Unterwegs zur Sprache*, Pfullingen: Neske. Translated as "The Way to Language" in *On the Way to Language*, trans. P. D. Hertz, New York: Harper and Row, 1971.
+- Heidegger, M., 1964, "Das Ende der Philosophie und die Aufgabe des Denkens," in *Zur Sache des Denkens*, Tübingen: Niemeyer, 1969. Translated as "The End of Philosophy and the Task of Thinking" by J. Stambaugh, in *Basic Writings*, ed. D. F. Krell, revised and expanded edition, San Francisco: HarperSanFrancisco, 1993.
+- Husserl, E., 1911, "Philosophie als strenge Wissenschaft," *Logos*, 1: 289–341. Translated as "Philosophy as Rigorous Science" by Q. Lauer, in *Phenomenology and the Crisis of Philosophy*, New York: Harper and Row, 1965.
+- Husserl, E., 1936, *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*. Translated as *The Crisis of European Sciences and Transcendental Phenomenology* by D. Carr, Evanston: Northwestern University Press, 1970.
+- Kant, I., 1781/1787, *Critique of Pure Reason*, trans. N. Kemp Smith, London: Macmillan, 1929.
+- Strauss, L., 1953, *Natural Right and History*, Chicago: University of Chicago Press.
+- Strauss, L., 1959, *What Is Political Philosophy? and Other Studies*, Glencoe, IL: Free Press.
+- Strauss, L., and H.-G. Gadamer, 1978, "Correspondence Concerning *Wahrheit und Methode*," *The Independent Journal of Philosophy*, 2: 5–12.
+
+### Secondary sources
+
+- Anscombe, G. E. M., 1958, "Modern Moral Philosophy," *Philosophy*, 33(124): 1–19.
+- Bambach, C. R., 1995, *Heidegger, Dilthey, and the Crisis of Historicism*, Ithaca: Cornell University Press.
+- Batnitzky, L., 2021, "Leo Strauss," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/strauss-leo/>.
+- Burnyeat, M. F., 1982, "Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed," *The Philosophical Review*, 91(1): 3–40.
+- Dreyfus, H. L., 1992, *What Computers Still Can't Do: A Critique of Artificial Reason*, Cambridge, MA: MIT Press.
+- Frede, M., 2011, *A Free Will: Origins of the Notion in Ancient Thought*, ed. A. A. Long, Berkeley: University of California Press.
+- Gold, J. C., 2021, "Vasubandhu," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/vasubandhu/>.
+- Gregory, W. T., 1998, "Heidegger on Traditional Language and Technological Language," *The Paideia Archive: Twentieth World Congress of Philosophy*, 119–130.
+- Habermas, J., 1985, *Der philosophische Diskurs der Moderne*, Frankfurt: Suhrkamp. Translated as *The Philosophical Discourse of Modernity* by F. Lawrence, Cambridge, MA: MIT Press, 1987.
+- He, S., L. Lv, A. Manela, and J. Wu, 2025, "Chronologically Consistent Large Language Models," arXiv:2502.21206.
+- Lafont, C., 2000, *Heidegger, Language, and World-Disclosure*, trans. G. Harman, Cambridge: Cambridge University Press.
+- Luo, X., Z. Shinnick, N. Griesshaber, Y. Wang, J. Yu, F. Shi, P. Torr, and Y. Lu, 2026, "A Language Model from 1913: Pretraining on Historical Text," arXiv:2606.02991.
+- MacIntyre, A., 1977, "Epistemological Crises, Dramatic Narrative and the Philosophy of Science," *The Monist*, 60(4): 453–472.
+- Razeghi, B., 2026, "Human-AI Co-Interpretation for Responsible AI: A Hermeneutic Perspective," arXiv:2609.00334.
+- Rorty, R., 1979, *Philosophy and the Mirror of Nature*, Princeton: Princeton University Press.
+- Shakeri, H., 2026, "The Metaphysics We Train: A Heideggerian Reading of Machine Learning," arXiv:2602.19028.
+- Skinner, Q., 1969, "Meaning and Understanding in the History of Ideas," *History and Theory*, 8(1): 3–53.
+- Stoljar, D., 2017, *Philosophical Progress: In Defence of a Reasonable Optimism*, Oxford: Oxford University Press.
+- Strohmaier, D., 2026, "AI for Philosophy: Progress through Capital-Intensive Philosophy," *Daily Nous*, October 8, 2026, <https://dailynous.com/2026/10/08/ai-for-philosophy-progress-through-capital-intensive-philosophy-guest-post/>.
+- Tugendhat, E., 1967, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.
+- Williams, B., 2000, "Philosophy as a Humanistic Discipline," *Philosophy*, 75(294): 477–496.
+- Wrathall, M., 2025, "Heidegger on Language," supplement to "Martin Heidegger," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), <https://plato.stanford.edu/entries/heidegger/language.html>.
+
+## Other Internet Resources
+
+- Wheeler, M., "[Martin Heidegger](https://plato.stanford.edu/entries/heidegger/)," *The Stanford Encyclopedia of Philosophy*.
+- Malpas, J., and N. Keane, "[Hans-Georg Gadamer](https://plato.stanford.edu/entries/gadamer/)," *The Stanford Encyclopedia of Philosophy*.
+- George, T., "[Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/)," *The Stanford Encyclopedia of Philosophy*.
+- The project's [method essay]({{ "/method/" | relative_url }}), whose assumptions this entry examines.
