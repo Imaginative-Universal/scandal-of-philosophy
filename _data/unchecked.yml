@@ -48,6 +48,8 @@ grounding-problem:
   notes:
     - "The accounts of Searle, Sellars, Harris, Firth, Saussure, Dretske, Millikan, Shea, Newman, Lewis, and Burge rest partly on general knowledge."
     - "Gurnee et al. 2026 is used through its authors’ published summary."
+    - "Dreyfus 1972 and Haugeland 1998 are described from general knowledge, and their publication details were not checked."
+    - "The quotations from Gadamer 2004 and Merleau-Ponty 1962 were matched against scans for the test report (continental-tests-3#sources) and not again for this entry. The Gadamer page numbers may be off by one."
 language-and-truth:
   as_of: 2026-12-26
   quotations:
@@ -102,11 +104,14 @@ semantic-externalism:
     - "Page numbers only, with the wording checked: Putnam 1981; Burge 1979, p. 77; Davidson 1983 [2001: 141 and 146]; Davidson 1986, p. 446."
   secondhand:
     - "Several quotations from Davidson, Kripke, Nagel, McDowell, and Wittgenstein."
-  works: "Burge 2007 and 2010; Chalmers 2002 and 2005 (pages); Davidson 1984, 1986, and 2001; Davies 2000 (pages); Devitt and Sterelny 1999; Dretske 1981; Hacking 1982; Jackson 1998; Kripke 1972, 1980, and 1982; Lewis 1969; McDowell 1994; Millikan 1984; Nagel 1986; Putnam 1981; Saussure 1916; Segal 2000; Skyrms 2010; Stroud 1999 (pages); Williams 1991; Wittgenstein 1953; the last pages of several articles."
+    - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962. The Gadamer page numbers may be off by one."
+  works: "Burge 2007 and 2010; Chalmers 2002 and 2005 (pages); Davidson 1984, 1986, and 2001; Davies 2000 (pages); Devitt and Sterelny 1999; Dretske 1981; Hacking 1982; Jackson 1998; Kripke 1972, 1980, and 1982; Lewis 1969; McDowell 1994; Millikan 1984; Nagel 1986; Putnam 1981; Saussure 1916; Segal 2000; Skyrms 2010; Stroud 1999 (pages); Williams 1991; Wittgenstein 1953; the last pages of several articles. The details of Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962 were not compared with a library record."
   notes:
     - "No work was read in full. The checks went through a tool that returns short excerpts."
     - "Many one-sentence accounts of what a work argues rest on general knowledge, among them those of Stroud 1999, Boghossian 1997, Wright 2000, Davies 2000, Kripke 1982, Segal 2000, and Evans 1973."
     - "The history of phlogiston, caloric, and the ether is given from general knowledge."
+    - "Hacking’s view that a style of reasoning cannot be assessed from outside it is stated from general knowledge."
+    - "Of Derrida’s works, one passage of *Speech and Phenomena* was read on whether signs fix what they are true of. *Of Grammatology* was not read on that point."
 transcendental-idealism:
   as_of: 2026-12-26
   quotations:
@@ -118,6 +123,7 @@ transcendental-idealism:
   secondhand:
     - "Foucault, *The Order of Things*, p. 318, “a strange empirico-transcendental doublet.”"
     - "Meillassoux, *After Finitude*."
+    - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Husserl 1931, pp. 84 and 86; Merleau-Ponty 1945, p. 432; and Gadamer 1960, p. 444, whose page number may be off by one."
   works: "Allais 2015; Allison 1983 and 2004; Anscombe 1976; Apel 1973; Bader 2012 (pages); Bird 1962; Brassier 2007; Braver 2007; Brown 2011; Caranti 2007; Chalmers 2005; Clark 1990; Davidson 1974; Derrida 1967 and 1988; Feder and Garve 1782; Foucault 1966; Friedman 2001; Hamann 1784; Heidegger 1927; Husserl 1936; Jacobi 1787; Jauernig 2021; Kant 1755, 1998, and 2005; Langton 1998; Lear 1984 (last page); Lenin 1909 (volume); Lorenz 1941; Malabou 2014; Meillassoux 2006; Moore 1997; Nietzsche 1873; Prauss 1974; Putnam 1981; Strawson 1966; Stroud 1968 (last page); Trendelenburg 1862; Van Cleve 1999; Wiltsche 2017 (volume and pages); Wittgenstein 1953."
   notes:
     - "Quotations from the *Critique of Pure Reason* were translated for the entry from the German text. They have not been compared line by line with a published translation."
@@ -143,6 +149,7 @@ transcendental-arguments:
     - "Page numbers in Wright 2004, seen only in a summary of the paper."
   secondhand:
     - "Kant, A158/B197 and the scandal sentence in the Preface; Strawson 1959, p. 35; Stroud 1968, p. 255, and 1994; Wittgenstein, *On Certainty* §§115, 341, and 343; Putnam 1981, p. 60."
+    - "Foucault 1969 [1972: 127], and the passages of Husserl 1960, §41, and Merleau-Ponty 1945 [1962: xvi] that are paraphrased. The test report (continental-tests-3#sources) matched them against scans."
   works: "Aristotle (the 1908 edition); Descartes 1641 (the Cambridge translation); Heidegger 1927; Horgan and Tienson 2002 (pages); Langton 1998; Plato (page references); Williams 1991; the page ranges of Davidson 1983 and Stroud 1999b."
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
@@ -408,3 +415,31 @@ consciousness:
     - "Claim c2 was withdrawn on the day of delivery after a test against the texts by the entry on the soul before Descartes; claim c20 replaces it."
     - "Claim c18 was withdrawn on the same day after a test from continental positions; claim c21 replaces it. The quotations from Nietzsche, Bergson, and Merleau-Ponty (p. 413) added then were checked against scans by that test and not again for this entry. The publication details of those three works are from memory."
     - "No claim has been formalized, audited, or attacked by another model."
+
+disputation:
+  as_of: 2026-12-26
+  quotations:
+    - "Aquinas, Quodlibet IV, q. 9, a. 3: the paraphrase and the translated sentence (\"he will go away empty\") are the entry's own English for Latin that was matched only in phrases. The article was not read whole."
+    - "Aquinas, Summa Theologiae 1.1.8 ad 2, 1.2.3, and 1.46.2: paraphrased from memory."
+    - "Aristotle, Topics 101a34–36 and 163b9–12: the endings of both quotations are from memory, and Sophistical Refutations 2 is summarized from memory."
+    - "Leibniz, \"let us calculate\": the entry's translation of Latin matched secondhand. The reference Gerhardt 7: 200 is from memory."
+    - "Mill, \"a standing invitation to the whole world\": the scan's text of this sentence is garbled, and the standard wording is given."
+    - "Vives: the passage is quoted from Norton 1909, who does not name the work in the lines read. The title given is from memory."
+    - "The king's remark to Nahmanides at Barcelona in 1263 is reported from memory."
+  secondhand:
+    - "Aquinas, Quodlibet IV, q. 9, a. 3: four Latin phrases matched in Chenu and in journal articles that quote them."
+    - "Peter the Chanter, Verbum abbreviatum 1: \"nisi prius dente disputationis frangatur\" (as quoted in Baldwin 1970)."
+    - "Aquinas, Summa Theologiae, prologue: \"according as the plan of the book might require, or the occasion of the argument offer.\""
+    - "Laughlin and Ellis 1986: \"the correct member must have sufficient ability, motivation, and time to demonstrate the correct solution\" (as quoted in Trouche, Sander, and Mercier 2014)."
+    - "Deleuze and Guattari 1994: 28 and 29: both quotations are taken from this site's entry on them."
+    - "Schabel 2006 and Courtenay 2007 on the dates and size of the quodlibetal literature: known from a review and from an encyclopedia's report."
+  works: "Not matched against a record: Rescher 1977; Hamblin 1970; Lorenzen and Lorenz 1978; Baldwin 1970; Bazàn et al. 1985; Matilal 1998; Makdisi 1981; De Wulf 1909; and the publication details of the older editions and translations. Confirmed to exist but not opened: Novikoff 2013; Weijers 2013; Lawn 1993; Dreyfus 2003; Miller 2020; Belhaj 2016; Chang 2004, 2007, and 2021; Chazan 1992; Maccoby 1982; Spade 1982; Sylla 1982; Kenny and Pinborg 1982; Angelelli 1970; Mercier and Sperber 2011; Laughlin and Ellis 1986; Dutilh Novaes 2020. The experimental papers on debate between language models were read in abstract only, except one section of Sharma et al. 2023."
+  notes:
+    - "No medieval text was read whole in Latin. The Paris statute of April 1, 1272 is the exception: its three provisions were read in the Chartularium."
+    - "The account of the ordinary disputation, the quodlibet, and the degree exercises is the standard one from encyclopedia articles and was not checked against Bazàn et al. 1985 or the statutes."
+    - "Burley's rules for obligations are taken from the Stanford Encyclopedia's report of them. His treatise was not read, and the entry's first claim is a theorem about those rules."
+    - "Godfrey of Fontaines's quodlibet on the bishop of Paris, the revocation of 1325, and the details of the disputations of Paris, Barcelona, Tortosa, and Leipzig are from memory, with dates confirmed on Wikipedia."
+    - "That the Fifth Lateran Council in 1513 ordered teachers of philosophy to refute conclusions contrary to the faith is repeated from the entry on the active intellect, where it is a paraphrase from memory."
+    - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
+    - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
+    - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."

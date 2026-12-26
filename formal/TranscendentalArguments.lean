@@ -256,6 +256,20 @@ theorem measure_can_hold :
     ∃ (Bel : Unit → Proposition Unit → Proposition Unit) (w : Unit), Measure Bel w :=
   ⟨fun _ _ _ => False, (), fun _ _ h => h.elim⟩
 
+/-- `Measure` can also hold where things are believed. Two agents and two
+situations, and each agent believes in a situation exactly what holds there.
+Every agent believes something and no agent believes the proposition that
+holds nowhere. The statement and the proof are from the first audit by
+another company's model, which pointed out that the model above meets
+`Measure` only because nothing is believed in it. -/
+theorem measure_can_hold_with_beliefs :
+    ∃ (Bel : Bool → Proposition Bool → Proposition Bool) (w : Bool),
+      Measure Bel w ∧ (∀ a, ∃ p, Bel a p w) ∧
+      (∀ a v, ¬ Bel a (fun _ => False) v) := by
+  refine ⟨fun _ p v => p v, true, fun _ _ h => h, ?_, ?_⟩
+  · intro _; exact ⟨fun v => v = true, rfl⟩
+  · intro _ _ h; exact h
+
 #print axioms valid_conclusion_holds_in_every_source
 #print axioms not_valid_of_fails_in_a_source
 #print axioms no_valid_argument_separates
@@ -275,5 +289,7 @@ theorem measure_can_hold :
 #print axioms coincide_excludes_believed_divergence
 #print axioms measure_fails_if_disbelieved
 #print axioms measure_can_hold
+
+#print axioms measure_can_hold_with_beliefs
 
 end Scandal.TranscendentalArguments
