@@ -29,6 +29,10 @@ layout: default
     <ul>
       <li><a href="{{ '/contents/' | relative_url }}">Table of contents</a></li>
       <li><a href="{{ '/books/' | relative_url }}">Books, by date</a></li>
+      {% include show_ledger.html %}{% if show_ledger %}
+      <li><a href="{{ '/results/' | relative_url }}">Results across entries</a></li>
+      <li><a href="{{ '/problems/' | relative_url }}">Open problems</a></li>
+      {% endif %}
       <li><a href="{{ '/about/' | relative_url }}">About this encyclopedia</a></li>
     </ul>
   </aside>

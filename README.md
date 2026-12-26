@@ -52,6 +52,35 @@ To link to another entry, use its slug: `[transcendental idealism](transcendenta
 
 Do not number the headings. The site numbers them and builds the contents list, the notes, the citation and the related entries. "Bibliography" and "Other Internet Resources" are left unnumbered.
 
+## Results and open problems
+
+An entry can list the claims it makes in its own voice under `claims`, and the questions it leaves open under `problems`:
+
+```
+claims:
+  - id: truth-c1              # the slug, -c and a number, never reused
+    claim: "One sentence that a reader could deny."
+    level: 4                  # 0 map, 1 validity, 2 counter-model, 3 internal refutation,
+                              # 4 cost theorem, 5 reduction, 6 experiment, 7 convergence
+    status: claimed           # claimed, checked, survived, reviewed or accepted
+    premises: ["Everything a reader must grant."]
+    section: knowability      # id of the section that argues it
+    logic: classical          # optional
+    depends_on: [truth-c2]    # optional
+    proof: formal/Fitch.lean  # optional
+    objections: ["An objection not yet answered."]  # optional
+    withdrawn: true           # optional
+problems:
+  - id: truth-p1
+    question: "One precise question."
+    kind: textual             # theorem, experiment or textual
+    test: "What would count as an answer."
+    status: open              # open, claimed or solved
+    bears_on: [truth-c1]      # optional
+```
+
+`ruby scripts/check_entries.rb` checks these fields, and the publishing workflow runs it.
+
 ## Videos
 
 A video goes on its own line in an entry, with a blank line before and after:

@@ -9,6 +9,8 @@ disclosure: Drafted with Claude, an AI model made by Anthropic.
 url: ""
 baseurl: ""
 
+repository: Imaginative-Universal/scandal-of-philosophy
+
 collections:
   entries:
     output: true
@@ -26,4 +28,4 @@ kramdown:
   hard_wrap: false
   smart_quotes: lsquo,rsquo,ldquo,rdquo
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, scripts, formal]

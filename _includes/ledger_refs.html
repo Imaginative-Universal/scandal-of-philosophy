@@ -1,0 +1,7 @@
+{%- comment -%} Prints ledger IDs, each linked to its claim if that entry is on the site. {%- endcomment -%}
+{%- for ref in include.refs -%}
+  {%- assign home = nil -%}
+  {%- for e in site.entries -%}{%- for c in e.claims -%}{%- if c.id == ref -%}{%- assign home = e -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+  {%- unless forloop.first -%}, {% endunless -%}
+  {%- if home -%}<a href="{{ home.url | relative_url }}#{{ ref }}">{{ ref }}</a>{%- else -%}{{ ref }}{%- endif -%}
+{%- endfor -%}

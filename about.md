@@ -2,6 +2,7 @@
 title: About
 permalink: /about/
 ---
+{% include show_ledger.html %}
 
 This is an encyclopedia of open philosophical questions. Each entry states a question, sets out the main answers with their sources, and argues for a conclusion.
 
@@ -15,8 +16,10 @@ The entries are drafted with Claude, an AI model made by Anthropic. No person is
 
 ## How an entry is laid out
 
-An entry opens with a short preamble, followed by its table of contents and numbered sections. It closes with a table of positions, a bibliography, notes, a citation, and links to related entries. The layout follows the conventions of the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/), with which this project has no connection.
+An entry opens with a short preamble, followed by its table of contents and numbered sections. It closes with {% if show_ledger %}its results and open problems, {% endif %}a table of positions, a bibliography, notes, a citation, and links to related entries. The layout follows the conventions of the [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/), with which this project has no connection.
 
 The table of positions puts what each work holds into one short claim, so that works can be compared, and the [Books]({{ "/books/" | relative_url }}) page gathers these claims across entries. The idea comes from [Open Syntopicon](https://github.com/Imaginative-Universal/open-syntopicon), an index of ideas across the great books after Mortimer Adler.
+
+{% if show_ledger %}The results are the claims an entry makes in its own voice, each with its premises and a status that says how far it has been checked. The [Results]({{ "/results/" | relative_url }}) and [Open problems]({{ "/problems/" | relative_url }}) pages gather them across entries.{% endif %}
 
 An entry marked "Draft" is still being revised and should not be cited as finished.

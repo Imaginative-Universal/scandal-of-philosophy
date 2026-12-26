@@ -1,0 +1,12 @@
+---
+title: Open problems
+permalink: /problems/
+---
+<p>Questions the entries leave open that a proof, an experiment or a close reading could settle. Each one says in advance what would count as an answer.</p>
+{% assign any = false %}
+{% assign list = site.entries | sort: "title" %}
+{% for e in list %}{% if e.problems.size > 0 %}{% assign any = true %}
+<h2>{{ e.title | smartify }}</h2>
+<ol class="claims">{% for q in e.problems %}{% include problem.html problem=q entry=e %}{% endfor %}</ol>
+{% endif %}{% endfor %}
+{% unless any %}<p>No entry has recorded its open problems yet.</p>{% endunless %}
