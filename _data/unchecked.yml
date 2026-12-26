@@ -217,3 +217,25 @@ quaestio-external-world:
     - "The one-line descriptions of Stroud, McDowell, Wright, Vogel, Putnam, Deutsch, van Fraassen, Berkeley, and parts of Descartes rest on general knowledge of their work."
     - "Schwitzgebel and Moore 2015 was read in a manuscript of 2014, and Chalmers 2018 in an online version. The published texts were not read."
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
+
+historicism:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
+    - "Collingwood 1939: no page fixed, and the description of his example of the *Republic* and *Leviathan*."
+    - "Pages of the Strauss and Gadamer letters (1978), estimated from position in a scan without page numbers."
+    - "German page numbers of *Being and Time*, read from recognized margins; pages of *Truth and Method* near page breaks."
+  secondhand:
+    - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998"
+    - "Skinner 1969, p. 50"
+    - "Rorty 1979, p. 3"
+    - "Habermas 1985 [1987: 140]"
+    - "Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss)"
+    - "Kant, A vii, up to “it is not.”"
+  works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
+  notes:
+    - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
+    - "Burnyeat 1982, Anscombe 1958, Frede 2011, Tugendhat 1967, Lafont 2000, MacIntyre 1977, and Dreyfus 1992 are described from general knowledge and were not opened. Stoljar 2017 is known only through reviews."
+    - "The cases from Aristotle, Dignāga, and ancient atomism, and the finding about Galileo and Descartes, are taken from the entries on the soul before Descartes and on consciousness, which were unfinished when this entry was written."
+    - "The four arXiv papers on language models were read as abstracts or in part."
+    - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."

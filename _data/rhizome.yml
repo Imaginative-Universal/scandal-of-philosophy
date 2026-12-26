@@ -18,6 +18,7 @@ entries:
   transcendental-arguments: Transcendental Arguments
   transcendental-idealism: Transcendental Idealism
   truth: Truth
+  historicism: Historicism and the Great Questions
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
@@ -209,3 +210,16 @@ claims:
   truth-c13: { for: "99070e", label: "Even a system with only text needs seeming right to differ from being right" }
   truth-c14: { for: "a1b504", label: "Acceptable to everyone and false: the invented citations" }
   truth-c15: { for: "a03493", label: "Calling sycophancy a defect rejects truth as acceptance" }
+  historicism-c1: { for: "d323e1", label: "The hermeneutic objection is four theses, and Gadamer rejected the fourth" }
+  historicism-c2: { for: "69426a", label: "A trusted base is never complete, yet can be stated well enough to criticize" }
+  historicism-c3: { for: "21ff43", label: "Gadamer's defense makes historicism a thesis about what is accepted" }
+  historicism-c4: { for: "adb17d", label: "Gadamer's argument shows only that a problem's sameness needs interpreting" }
+  historicism-c5: { for: "2e9f1b", label: "A problem is conditional: its commitments have dates, the link does not" }
+  historicism-c6: { for: "667d2a", label: "Problems that recur in unconnected traditions count against strong historicism" }
+  historicism-c7: { for: "8ff704", label: "History bears on what a proof is about, not on whether it is valid" }
+  historicism-c8: { for: "337f7c", label: "Every internal refutation from a text may instead be a misreading" }
+  historicism-c9: { for: "ca090a", label: "The thesis of epochs claims a view of all history that situatedness rules out" }
+  historicism-c10: { for: "418dd8", label: "Idle talk: no force against proofs, some against readings, full against descriptions" }
+  historicism-c11: { for: "0d3f75", label: "Machine origin does not make a text idle talk; what readers do decides" }
+  historicism-c12: { for: "d54f61", label: "A seventh explanation of non-convergence: the questions change" }
+  historicism-c13: { for: "2f3b9e", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
