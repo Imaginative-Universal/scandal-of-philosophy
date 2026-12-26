@@ -407,7 +407,7 @@
     const top = a[i], from = within(cam.in, top), to = within(it, top);
     const u0 = [from.x + cam.x * from.r, from.y + cam.y * from.r, W / (cam.k / from.r)];
     const u1 = it === world ? [0, 0, W / fitWhole()] : [to.x, to.y, (W * to.r) / (S * 0.97)];
-    if (still.matches || quick) { flight = null; Object.assign(cam, { in: top, x: u1[0], y: u1[1], k: W / u1[2] }); settle(); return wake(); }
+    if (still.matches || quick) { flight = rest = null; Object.assign(cam, { in: top, x: u1[0], y: u1[1], k: W / u1[2] }); settle(); return wake(); }
     // The smooth path of van Wijk and Nuij (2003): it backs out, crosses, and goes in again.
     const rho = 1.3, dx = u1[0] - u0[0], dy = u1[1] - u0[1], d2 = dx * dx + dy * dy, d1 = Math.sqrt(d2);
     let path, length;
@@ -418,10 +418,31 @@
       length = (r1 - r0) / rho;
       path = (s) => { const t = s * length, c = Math.cosh(r0), u = (u0[2] / (rho ** 2 * d1)) * (c * Math.tanh(rho * t + r0) - Math.sinh(r0)); return [u0[0] + u * dx, u0[1] + u * dy, (u0[2] * c) / Math.cosh(rho * t + r0)]; };
     }
-    flight = { top, path, start: performance.now(), time: Math.min(2600, 420 + length * 420), end: u1 };
+    rest = null;
+    flight = { top, path, start: performance.now(), time: Math.min(3000, 600 + length * 460), end: u1 };
     wake();
   }
   const fitWhole = () => Math.min(W / 2 / aspect, H / 2) * (W < 600 ? 0.92 : 0.99);
+  // Slow at both ends: gentle to leave, gentler to arrive.
+  const glideCurve = (t) => (t < 0.4 ? 0.4 * (t / 0.4) ** 3 : 1 - 0.6 * ((1 - t) / 0.6) ** 3);
+
+  // What is left of a movement that is dying away: a zoom (as a logarithm) about a point, and
+  // a shift in pixels. Each frame uses up a share of it, so motion starts fast and eases out.
+  let rest = null;
+  function coast(z, x, y, time, px = W / 2, py = H / 2) {
+    flight = null;
+    if (still.matches) { shift(x, y); return zoomBy(Math.exp(z), px, py); }
+    rest = { z: (rest?.z || 0) + z, x: (rest?.x || 0) + x, y: (rest?.y || 0) + y, time, px, py };
+    wake();
+  }
+  function shift(x, y) { cam.x += x / cam.k; cam.y += y / cam.k; settle(); wake(); }
+  function useRest(dt) {
+    const part = 1 - Math.exp(-dt / rest.time), { z, x, y, px, py } = rest;
+    if (Math.abs(z) < 0.0015 && Math.hypot(x, y) < 0.4) { rest = null; return; }
+    if (x || y) shift(x * part, y * part);
+    if (z) { const k = cam.k, it = cam.in; zoomBy(Math.exp(z * part), px, py); if (cam.k === k && cam.in === it) rest.z = 0; }
+    rest.z *= 1 - part; rest.x *= 1 - part; rest.y *= 1 - part;
+  }
   function zoomBy(f, px = W / 2, py = H / 2) {
     flight = null;
     if (!cam.in.up && f < 1 && cam.k <= S * 0.8) return;
@@ -522,7 +543,7 @@
     const trim = (n, kx, ky, x, y) => { const d = Math.hypot(kx - x, ky - y) || 1, q = Math.min(0.92, (n.r * k * (T(n.key).kind === 'person' && !n.hub ? 0.62 : 0.97)) / d); return [x + (kx - x) * q, y + (ky - y) * q]; };
     const [sx, sy] = trim(A, mx, my, ax, ay), [ex, ey] = trim(B, mx, my, bx, by_);
     const s = seed(l.key), fibers = Math.max(1, Math.min(4, Math.round(1 + Math.log2(l.n)))), spread = Math.min(26, 2 + span * 0.022);
-    const w0 = Math.min(5, 0.5 + 0.3 * Math.sqrt(l.n) * Math.min(3, 0.5 + span / 260)) * (strong ? 1.5 : 1);
+    const w0 = Math.min(5, 0.5 + 0.3 * Math.sqrt(l.n) * Math.min(3, 0.5 + span / 260)) * (1 + strong * 0.5);
     ctx.fillStyle = ctx.strokeStyle = l.tone ? ink.against : ink.pale;
     ctx.globalAlpha = alpha;
     const steps = span < 90 ? 8 : 16, end = Math.ceil(steps * grown);
@@ -548,12 +569,14 @@
   }
 
   let spots = [], hover = null, words = [], taken = [];
-  const near = (it) => hover && (it === hover || (hover.A && (it === hover.A || it === hover.B)));
+  const glow = { it: null, v: 0 }; // what is highlighted, and how far the highlight has come up
+  const mix = (a, b) => a + (b - a) * glow.v;
+  const near = (it) => { const h = glow.it; return h && (it === h || (h.A && (it === h.A || it === h.B))); };
   function visible(x, y, r) { return x + r > 0 && x - r < W && y + r > 0 && y - r < H; }
 
   function drawInside(it, ox, oy, k, alpha) {
     const { nodes, links } = kids(it), px = (x) => ox + x * k, py = (y) => oy + y * k;
-    const lit = hover && hover.up === it ? hover : null;
+    const lit = glow.it && glow.it.up === it ? glow.it : null;
     if (it.up && !isLink(it.key)) { // faint spokes from a thing to what it holds
       ctx.strokeStyle = ink.pale; ctx.lineWidth = 0.7; ctx.globalAlpha = alpha * 0.16; ctx.beginPath();
       for (const n of nodes) { const d = Math.hypot(n.x, n.y); ctx.moveTo(px((n.x / d) * HOLE), py((n.y / d) * HOLE)); ctx.lineTo(px((n.x / d) * (d - n.r)), py((n.y / d) * (d - n.r))); }
@@ -562,8 +585,8 @@
     const crowd = Math.min(1, 26 / Math.max(1, links.length)), quiet = it.up ? 0.3 + 0.45 * crowd : 0.16;
     for (const l of links) {
       const on = lit && (l === lit || l.A === lit || l.B === lit);
-      const a = on ? 0.95 : lit ? quiet * 0.45 : Math.min(0.85, quiet + (it.up ? 0 : Math.min(0.42, l.n * 0.035)) + (l.tone ? 0.18 : 0));
-      strand(l, px, py, k, alpha * a, on);
+      const usual = Math.min(0.85, quiet + (it.up ? 0 : Math.min(0.42, l.n * 0.035)) + (l.tone ? 0.18 : 0));
+      strand(l, px, py, k, alpha * (on ? mix(usual, 0.95) : lit ? mix(usual, quiet * 0.45) : usual), on ? glow.v : 0);
     }
     for (const l of links) if (l.open) thing(l, px(l.x), py(l.y), l.r * k, alpha, lit);
     for (const n of nodes) thing(n, px(n.x), py(n.y), n.r * k, alpha, lit);
@@ -573,7 +596,7 @@
     if (!visible(x, y, r) || alpha < 0.02) return;
     const link = isLink(it.key), ground = it.up.depth % 2 ? ink.deeper : ink.deep, open = ease(S * 0.34, S * 0.62, r), t = link ? null : T(it.key), st = link ? null : look[t.kind];
     const linked = lit && !link && kids(it.up).links.some((l) => (l.A === lit && l.B === it) || (l.B === lit && l.A === it));
-    const dim = lit && !near(it) && !linked ? 0.4 : 1, a = alpha * dim * (0.2 + 0.8 * grown);
+    const dim = lit && !near(it) && !linked ? mix(1, 0.4) : 1, a = alpha * dim * (0.2 + 0.8 * grown);
     if (alpha > 0.4) spots.push({ it, x, y, r: link ? Math.max(8, Math.min(r, 8 + r * 0.4)) : Math.max(r, 9), open });
     // A closed thing is a solid shape. As it opens, the shape gives way to a view inside.
     if (link) {
@@ -643,20 +666,26 @@
     });
   }
 
-  let running = false, lastHere = null, bornAt = 0;
+  let running = false, lastHere = null, bornAt = 0, before = 0;
   function wake() { if (!running) { running = true; requestAnimationFrame(tick); } }
   function tick(now) {
     running = false;
-    if (grown < 1) { bornAt ||= now; grown = still.matches ? 1 : Math.min(1, (now - bornAt) / 900); dirty = true; }
+    const dt = Math.min(50, before ? now - before : 16);
+    if (rest) useRest(dt);
+    const aim = hover ? 1 : 0;
+    if (glow.v !== aim) { glow.v += (aim - glow.v) * (still.matches ? 1 : 1 - Math.exp(-dt / 80)); if (Math.abs(aim - glow.v) < 0.01) glow.v = aim; if (!glow.v) glow.it = null; dirty = true; }
+    if (grown < 1) { bornAt ||= now; grown = still.matches ? 1 : 1 - (1 - Math.min(1, (now - bornAt) / 1300)) ** 3; dirty = true; }
     if (flight) {
-      const t = Math.min(1, (now - flight.start) / flight.time), s = t < 0.5 ? 2 * t * t : 1 - 2 * (1 - t) ** 2, u = t === 1 ? flight.end : flight.path(s);
+      const t = Math.min(1, (now - flight.start) / flight.time), s = glideCurve(t), u = t === 1 ? flight.end : flight.path(s);
       Object.assign(cam, { in: flight.top, x: u[0], y: u[1], k: W / u[2] });
       settle();
       if (t === 1) flight = null;
     }
     if (dirty) { dirty = false; draw(); }
     if (!flight) { const it = here(); if (it !== lastHere) { lastHere = it; arrive(it); } }
-    if (flight || grown < 1 || dirty) wake();
+    const more = flight || rest || grown < 1 || dirty || glow.v !== (hover ? 1 : 0);
+    before = more ? now : 0;
+    if (more) wake();
   }
   const redraw = () => { dirty = true; wake(); };
 
@@ -797,9 +826,11 @@
     const parts = decodeURIComponent(location.hash.slice(1)).split('--').map((s) => slugs.get(s));
     return parts.every(Boolean) && parts.length ? parts.join('~') : null;
   }
-  let written = null;
+  let written = null, lastWas = null;
   function arrive(it) {
     panel.replaceChildren(...describe(it));
+    if (!still.matches && lastWas) panel.animate([{ opacity: 0.25 }, { opacity: 1 }], { duration: 260, easing: 'ease-out' });
+    lastWas = it;
     panel.scrollTop = 0;
     const path = line(it), shown = path.length > 6 ? [path[0], null, ...path.slice(-4)] : path;
     trailBox.replaceChildren(...shown.map((p) => {
@@ -825,7 +856,7 @@
     return best && best.it;
   }
   function setHover(it, x, y) {
-    if (it !== hover) { hover = it; canvas.style.cursor = it ? 'pointer' : 'grab'; redraw(); }
+    if (it !== hover) { hover = it; if (it) { if (glow.it && glow.it !== it) glow.v *= 0.35; glow.it = it; } canvas.style.cursor = it ? 'pointer' : 'grab'; redraw(); }
     tip.hidden = !it;
     if (!it) return;
     const spot = spots.find((s) => s.it === it);
@@ -836,39 +867,48 @@
     tip.style.transform = `translate(${Math.max(8, Math.min(W - w - 8, x - w / 2))}px, ${y - h - 16 > 0 ? y - h - 16 : y + 20}px)`;
   }
   const fingers = new Map();
-  let pinch = null, moved = 0;
-  canvas.addEventListener('pointerdown', (e) => { canvas.setPointerCapture(e.pointerId); fingers.set(e.pointerId, at(e)); moved = fingers.size > 1 ? 99 : 0; pinch = null; flight = null; });
+  let pinch = null, moved = 0, speed = null;
+  // How fast the fingers were going, so that the map can carry on and slow down after them.
+  function pace(z, x, y, e) {
+    const dt = Math.max(4, e.timeStamp - (speed?.at ?? e.timeStamp - 16)), keep = speed ? Math.exp(-dt / 40) : 0, blend = (a, b) => (a || 0) * keep + (b / dt) * (1 - keep);
+    speed = { z: blend(speed?.z, z), x: blend(speed?.x, x), y: blend(speed?.y, y), at: e.timeStamp, px: pinch?.m[0], py: pinch?.m[1] };
+  }
+  canvas.addEventListener('pointerdown', (e) => { canvas.setPointerCapture(e.pointerId); fingers.set(e.pointerId, at(e)); moved = fingers.size > 1 ? 99 : 0; pinch = null; flight = null; rest = null; speed = null; });
   canvas.addEventListener('pointermove', (e) => {
     const p = at(e), old = fingers.get(e.pointerId);
     if (!old) { if (e.pointerType === 'mouse' && !flight) setHover(under(...p), ...p); return; }
     fingers.set(e.pointerId, p);
     if (fingers.size > 1) {
       const [a, b] = [...fingers.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-      if (pinch) { cam.x -= (m[0] - pinch.m[0]) / cam.k; cam.y -= (m[1] - pinch.m[1]) / cam.k; zoomBy(d / pinch.d, ...m); }
+      if (pinch) { cam.x -= (m[0] - pinch.m[0]) / cam.k; cam.y -= (m[1] - pinch.m[1]) / cam.k; zoomBy(d / pinch.d, ...m); pace(Math.log(d / pinch.d), pinch.m[0] - m[0], pinch.m[1] - m[1], e); }
       pinch = { d, m };
       return;
     }
     moved += Math.hypot(p[0] - old[0], p[1] - old[1]);
-    if (moved > 5) { setHover(null); canvas.style.cursor = 'grabbing'; cam.x -= (p[0] - old[0]) / cam.k; cam.y -= (p[1] - old[1]) / cam.k; settle(); wake(); }
+    if (moved > 5) { setHover(null); canvas.style.cursor = 'grabbing'; shift(old[0] - p[0], old[1] - p[1]); pace(0, old[0] - p[0], old[1] - p[1], e); }
   });
   const lift = (e) => {
     const was = fingers.get(e.pointerId);
     fingers.delete(e.pointerId); pinch = null; canvas.style.cursor = 'grab';
     if (was && moved <= 5 && e.type === 'pointerup') { const it = under(...at(e)); setHover(null); if (it) fly(it); }
+    else if (was && !fingers.size && speed && e.type === 'pointerup' && e.timeStamp - speed.at < 90) {
+      const time = 260, most = (v, m) => Math.max(-m, Math.min(m, v * time));
+      coast(most(speed.z, 1.1), most(speed.x, 700), most(speed.y, 700), time, speed.px, speed.py);
+    }
   };
   canvas.addEventListener('pointerup', lift);
   canvas.addEventListener('pointercancel', lift);
   canvas.addEventListener('pointerleave', () => setHover(null));
-  canvas.addEventListener('wheel', (e) => { e.preventDefault(); setHover(null); const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1); zoomBy(Math.exp(-Math.max(-160, Math.min(160, d)) * (e.ctrlKey ? 0.01 : 0.0028)), ...at(e)); }, { passive: false });
+  canvas.addEventListener('wheel', (e) => { e.preventDefault(); setHover(null); const d = e.deltaY * (e.deltaMode === 1 ? 16 : 1); coast(-Math.max(-160, Math.min(160, d)) * (e.ctrlKey ? 0.01 : 0.0028), 0, 0, 90, ...at(e)); }, { passive: false });
   const out = () => { const it = here(); if (it.up) fly(it.up); };
   root.addEventListener('keydown', (e) => {
     if (e.target.matches('input') || e.ctrlKey || e.metaKey || e.altKey) return;
-    const step = 70 / cam.k, act = { '+': () => zoomBy(1.4), '=': () => zoomBy(1.4), '-': () => zoomBy(1 / 1.4), Escape: out,
-      ...(e.target === canvas ? { ArrowLeft: () => { cam.x -= step; }, ArrowRight: () => { cam.x += step; }, ArrowUp: () => { cam.y -= step; }, ArrowDown: () => { cam.y += step; } } : {}) }[e.key];
-    if (act) { e.preventDefault(); act(); if (e.key.startsWith('Arrow')) { flight = null; settle(); wake(); } }
+    const step = 90, act = { '+': () => coast(0.4, 0, 0, 130), '=': () => coast(0.4, 0, 0, 130), '-': () => coast(-0.4, 0, 0, 130), Escape: out,
+      ...(e.target === canvas ? { ArrowLeft: () => coast(0, -step, 0, 110), ArrowRight: () => coast(0, step, 0, 110), ArrowUp: () => coast(0, 0, -step, 110), ArrowDown: () => coast(0, 0, step, 110) } : {}) }[e.key];
+    if (act) { e.preventDefault(); act(); }
   });
-  $('map-in').addEventListener('click', () => zoomBy(1.7));
-  $('map-less').addEventListener('click', () => zoomBy(1 / 1.7));
+  $('map-in').addEventListener('click', () => coast(0.55, 0, 0, 160));
+  $('map-less').addEventListener('click', () => coast(-0.55, 0, 0, 160));
   $('map-out').addEventListener('click', out);
 
   // Search: philosophers, entries, and claims.
