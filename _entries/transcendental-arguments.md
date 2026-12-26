@@ -480,7 +480,7 @@ The first is the weakening move applied to interpretation. Davidson's premises c
 
 The second shifts the doubt to the premise. Putnam's argument shows that the sentence "I am not a brain in a vat" is true in whatever language I speak. To conclude that I am not a brain in a vat I must know which language that is, and that is what the skeptic doubts (Brueckner 1986). McKinsey (1991) turned the point into a paradox. If I can know what I think without investigation, and can know by reflection that thinking it requires a certain environment, then I can know about my environment from the armchair. Some accept the conclusion (Sawyer 1998). Others hold that the inference, though valid, gives no new warrant for its conclusion, because I am entitled to the premise only if I am already entitled to the conclusion (Wright 2000).
 
-The third concerns scope. The arguments exclude the supposition that I have always been deceived about everything. They do not touch the supposition that I was put in the vat last night (Ebbs 2025: §7.1).
+The third concerns scope. The arguments exclude the supposition that I have always been deceived about everything. They do not touch the supposition that I was put in the vat last night (Ebbs 2025: §§7.1 and 7.4).
 
 The entry on semantic externalism concludes that externalism does not refute the skeptic and does deprive her of the claim to argue from no theory at all ([there](semantic-externalism#verdict-skepticism)), and [section 6.6](#open) agrees.
 
