@@ -144,7 +144,7 @@ claims:
       - "An argument from P to Q is valid just in case there is no possible situation in which P holds and Q does not."
       - "The modest result: Q is believed in every possible situation in which P holds."
       - "The weakening move says that there is a possible situation in which P holds, Q is believed, and Q is false."
-    logic: classical
+    logic: intuitionistic
     section: weakening
     objections:
       - "The skeptic may decline to accept the necessity claim without asserting any possibility of her own. The entry answers only that this weaker refusal applies equally to the necessities Stroud grants, and does not settle who then has to argue."
@@ -169,7 +169,7 @@ claims:
     premises:
       - "The weakening move for Q describes a possible situation in which Q is believed and Q is false."
       - "Q is a condition of there being belief at all when Q holds in every possible situation in which anything is believed."
-    logic: classical
+    logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c4]
     objections:
@@ -183,7 +183,7 @@ claims:
       - "Propositions can be quantified over, and the proposition that belief and truth differ somewhere is among those that can be believed."
       - "Truth is taken without relativization: the thesis attacked is that what is so is exactly what is accepted, not that each claim is true for those who accept it."
       - "The believer or community in question does accept the denial."
-    logic: classical
+    logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c6]
     objections:
@@ -319,7 +319,7 @@ problems:
   - id: transcendental-arguments-p1
     question: "Do the logical steps of the ceiling, of the criterion for when the weakening move fails, and of the argument that belief and truth cannot be falsely believed to differ go through as stated?"
     kind: theorem
-    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. A candidate file, accepted by Lean 4.34.1, exists and has been audited twice inside the project, each time by a separate model session that saw the file without its comments. The first audit found the proofs correct and several names stronger than the statements, and the file was revised to match. The second found that the revised statements match the logical part of each claim, and that the file shows which proofs use classical logic without showing which steps need it. A companion file, accepted by Lean and not yet audited, shows that each of the five classical steps, asserted of every believer, is equivalent to the law of excluded middle, and that two results hold without it: that the weakening move fails for the belief that some belief is false, and that truth and acceptance do not coincide where it is accepted that they differ."
+    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. A candidate file, accepted by Lean 4.34.1, exists and has been audited twice inside the project, each time by a separate model session that saw the file without its comments. The first audit found the proofs correct and several names stronger than the statements, and the file was revised to match. The second found that the revised statements match the logical part of each claim, and that the file shows which proofs use classical logic without showing which steps need it. A companion file, accepted by Lean, shows where classical logic enters. The first file states validity, and what cannot be falsely believed, positively: wherever P holds, Q holds. In that form five of its steps, asserted of every believer, are each equivalent to the law of excluded middle, and an audit of the companion file confirmed this. The claims here are worded negatively: there is no situation in which P holds and Q does not. In that form c4, c6, and c7 hold without excluded middle, which the same audit pointed out. The companion file now proves them in that form, and that part has been accepted by Lean and not yet audited."
     bears_on: [transcendental-arguments-c1, transcendental-arguments-c4, transcendental-arguments-c6, transcendental-arguments-c7]
     status: claimed
   - id: transcendental-arguments-p2
@@ -755,4 +755,4 @@ None of this decides whether such systems think. It does suggest that the questi
 
 [^3]: An inference to the best explanation is not bound by the ceiling in the same way, since it can prefer one possible source of experience to another as simpler or more probable. But it claims probability and not necessity, and so is not a transcendental argument in the sense of this entry. Some recent writers read transcendental arguments themselves as inferences of this kind (Stern and Cheng 2023: §3).
 
-[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited inside the project, by a separate session of an AI model that was shown the file with its comments removed. No one outside the project has reviewed them. The audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The step about false belief divides into two. That no one falsely believes that some belief of hers is false, which is what the paragraph needs, holds without the law of excluded middle. That whoever believes it has a false belief is, when asserted of every believer, equivalent to that law. The second result is in a companion file that Lean accepts and that has not yet been audited.
+[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited inside the project, by a separate session of an AI model that was shown the file with its comments removed. No one outside the project has reviewed them. The audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The results are stated here in a negative form: an argument is valid when there is no situation in which its premise holds and its conclusion does not, and a proposition cannot be falsely believed when there is no situation in which it is believed and is false. In that form every step holds without the law of excluded middle. The positive forms need that law. The sentence in the text, "so some belief would be false after all," is in the positive form, and the statement that whoever believes that some belief of hers is false has a false belief is, when asserted of every believer, equivalent to excluded middle.

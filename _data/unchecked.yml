@@ -4,8 +4,6 @@
 # `notes`: anything else a reader should know. Remove an item once it has been checked.
 external-world:
   as_of: 2026-12-26
-  quotations:
-    - "Heidegger, *Being and Time*, p. 249 of the Macquarrie and Robinson translation, on the “scandal of philosophy.” Most of the sentence and the page were matched only in books that quote it, and its opening words are open."
   works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Leibniz 1714 (publication details of the translation); McDowell 1994; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
@@ -25,16 +23,14 @@ language-and-truth:
   as_of: 2026-12-26
   quotations:
     - "Kant, *Critique of Pure Reason*, Bxxxix, on the scandal of philosophy."
-    - "Heidegger, *Being and Time*, p. 249, the opening words of the sentence."
-    - "Page numbers only, with the wording found: Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486; Quine 1969, p. 49."
+    - "Page numbers only, with the wording found: Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486."
     - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
     - "Wittgenstein, *Tractatus* 1.1, 5.6, and 5.64, and *Philosophical Investigations* §§7 and 43."
     - "Sellars, “Empiricism and the Philosophy of Mind,” §29. The passage was found, and part of its wording was not compared."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
-    - "Lévi-Strauss, p. 11. One paper cites p. 10 of the same edition for the discussion."
     - "Page numbers only, with the wording checked: Saussure; Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
   secondhand:
-    - "Heidegger, *Being and Time*, p. 249, the rest of the sentence; Gadamer, *Truth and Method*, p. 474; Derrida 1988, p. 146; Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
+    - "Gadamer, *Truth and Method*, p. 474; Derrida 1988, p. 146; Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
   works: "Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; the page ranges for Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
   notes:
     - "Gunkel 2025 and Weatherby 2025 are described from an abstract, a review, an interview, and a news summary. The full texts were not read."
@@ -49,7 +45,7 @@ self-knowledge:
     - "Wittgenstein, *Philosophical Investigations* §§261 and 270."
     - "Wittgenstein, *Zettel* §§429–431."
     - "Sellars, “Empiricism and the Philosophy of Mind,” part of the sentence from §29."
-    - "Hume, *Treatise* 1.4.2.7, the second half of the sentence; the page number of Kripke 1982, p. 89."
+    - "Hume, *Treatise* 1.4.2.7, the second half of the sentence."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
@@ -67,7 +63,7 @@ semantic-externalism:
   as_of: 2026-12-26
   quotations:
     - "Davidson 1983, “belief is in its nature veridical.” Found only in a transcription on a discussion forum."
-    - "Kripke 1980, all page numbers. Two sources put the baptism passage on p. 97, and the entry cites p. 96."
+    - "Kripke 1980, all page numbers except p. 96."
     - "Nagel 1986, the middle clause of the sentence on being unable to think the truth about oneself, and its page number."
     - "Page numbers only, with the wording checked: Putnam 1981; Burge 1979, p. 77; Davidson 1983 [2001: 141 and 146]; Davidson 1986, p. 446."
   secondhand:
@@ -189,7 +185,7 @@ linguistic-turn:
     - "Fazi 2024 was confirmed to exist and was not read. Fazi 2025 and Denson 2025 were read only as abstracts."
     - "What the entry says about Lafont’s 1999 book as a whole rests on general knowledge. The phrases quoted come from her later summary of a companion book."
     - "Most one- or two-sentence accounts of what an author holds rest on general knowledge, among them those of Apel, Carnap, Friedman, Habermas, Kuhn, Reichenbach, Sellars, and Williams."
-    - "Ricoeur’s description of structuralism as a Kantianism without a transcendental subject, and Lévi-Strauss’s acceptance of it, are paraphrased from memory. The bibliographic records for both were not matched."
+    - "The bibliographic records of Ricoeur 1963 and Lévi-Strauss 1964 were not matched."
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
 structuralism:
