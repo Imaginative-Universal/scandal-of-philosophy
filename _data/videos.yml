@@ -106,3 +106,15 @@
   section: vat
   title: "A hammer in a simulation"
   caption: "If a hammer is what it is through its place in a network of uses, a person in a simulation can have a real one."
+
+- name: tree-and-rhizome
+  entry: deleuze-guattari
+  section: tree-theses
+  title: "What a tree claims"
+  caption: "The picture of knowledge as a tree makes four claims, and each can be given up without the others. The history of life is the example."
+
+- name: order-in-a-web
+  entry: deleuze-guattari
+  section: reply
+  title: "Order in a web of reasons"
+  caption: "However tangled a set of claims is, the groups that depend on each other fall into an order, unless every claim depends on every other."

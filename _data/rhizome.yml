@@ -21,6 +21,7 @@ entries:
   historicism: Historicism
   phenomenology: Phenomenology
   deleuze-guattari: Deleuze and Guattari
+  functionalism: Minds and Machines
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
@@ -257,3 +258,15 @@ claims:
   deleuze-guattari-c14: { for: "4eff59", label: "A diagram is a map only if its use changes the entries" }
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
+  functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
+  functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
+  functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
+  functionalism-c4: { for: "0cb03d", label: "The mill, the room, and the nation give the same verdict at every grain" }
+  functionalism-c5: { for: "58496a", label: "Small steps lead from a person to a lookup machine with behavior unchanged" }
+  functionalism-c6: { for: "a52320", label: "Chalmers's stated criterion of grain is met by a lookup machine" }
+  functionalism-c7: { for: "3676a8", label: "The replacement argument puts experience at the grain of judgment and cannot say which grain that is" }
+  functionalism-c8: { for: "f82d41", label: "Biological views must say whether the fine grain is needed for the function" }
+  functionalism-c9: { for: "4faaa5", label: "No invariance argument applies to a language model" }
+  functionalism-c10: { for: "9cfcef", label: "Lucas and Penrose need a mind that knows its own soundness" }
+  functionalism-c11: { for: "5fcffb", label: "A fallible prover with a proof checker is Turing's reply to Gödel made concrete" }
+  functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
