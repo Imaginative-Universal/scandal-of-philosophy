@@ -21,8 +21,13 @@ three-valued logic LP, in which a statement can be both true and false, with a
 *transparent* truth predicate: "it is true that `a`" always has the same value
 as `a`.
 
+Part 3 asks how much of that transparency is needed. One rule is enough:
+whenever "it is not true that `a`" is assertible, so is "not `a`". The
+material conditionals between `a` and "it is true that `a`" are not enough.
+
 Ladder level of these results: validity certificate (Part 1, `nihilism_*`,
-and Part 2) and counter-model (`capture_needed`, `lp_no_explosion`). The
+Part 2, and `lp_one_rule_suffices`) and counter-model (`capture_needed`,
+`lp_no_explosion`, `lp_material_conditionals_not_enough`). The
 trusted base is the reading above. Whether any philosopher holds the premises
 is a separate question, not settled by this file.
 -/
@@ -140,6 +145,98 @@ theorem lp_no_explosion :
   · exact trivial
   · intro h; exact h
 
+/-! ## Part 3. How much of transparency the LP result needs
+
+Part 2 assumes that "it is true that `a`" has the same value as `a`. Two
+audits of this file found that less is enough and that much less is not. Both
+findings are stated and checked here.
+-/
+
+/-- A valuation that respects negation. Nothing is assumed about the truth
+predicate. -/
+structure Valuation where
+  v : Sent → Val
+  v_not : ∀ a, v (.not a) = (v a).neg
+
+/-- Nihilism for such a valuation: for every statement `a`, "it is not true
+that `a`" is assertible. -/
+def Valuation.Nihilism (M : Valuation) : Prop :=
+  ∀ a, (M.v (.not (.tr a))).des
+
+/-- The one rule: whenever "it is not true that `a`" is assertible, so is
+"not `a`". This is capture in contraposed form, as a rule about what is
+assertible. -/
+def Valuation.DenialRule (M : Valuation) : Prop :=
+  ∀ a, (M.v (.not (.tr a))).des → (M.v (.not a)).des
+
+/-- The one rule is enough. With it, nihilism gives every statement the value
+"both", so every statement is assertible. -/
+theorem lp_one_rule_suffices (M : Valuation) (rule : M.DenialRule)
+    (h : M.Nihilism) : ∀ c, M.v c = .b := by
+  intro c
+  have h1 : (M.v (.not c)).des := rule c (h c)
+  have h2 : (M.v (.not (.not c))).des := rule (.not c) (h (.not c))
+  rw [M.v_not, M.v_not, Val.neg_neg] at h2
+  rw [M.v_not] at h1
+  cases hv : M.v c with
+  | t => rw [hv] at h1; exact h1.elim
+  | b => rfl
+  | f => rw [hv] at h2; exact h2.elim
+
+/-- Full transparency gives the rule, so the result of Part 2 is a special
+case of `lp_one_rule_suffices`. -/
+theorem transparency_gives_rule (M : Model) :
+    (Valuation.mk M.v M.v_not).DenialRule := by
+  intro a
+  show (M.v (.not (.tr a))).des → (M.v (.not a)).des
+  intro h
+  rw [M.v_not, M.v_tr] at h
+  rw [M.v_not]
+  exact h
+
+/-- Disjunction in LP takes the higher of two values, where true-only is
+above "both" and "both" is above false-only. -/
+def Val.or : Val → Val → Val
+  | .t, _ => .t
+  | _, .t => .t
+  | .b, _ => .b
+  | _, .b => .b
+  | .f, .f => .f
+
+/-- LP's material conditional: "not `x`, or `y`". -/
+def Val.imp (x y : Val) : Val := x.neg.or y
+
+/-- The material conditionals between a statement and the statement that it
+is true are not enough. There is a valuation on which both conditionals are
+assertible for every statement and nihilism holds, and on which some
+statement is not assertible. In it every statement of the form "it is true
+that `a`" has the value "both" and every atom is false only. The reason is
+that in LP a material conditional and its first half do not together yield
+its second half. -/
+theorem lp_material_conditionals_not_enough :
+    ∃ M : Valuation, M.Nihilism ∧
+      (∀ a, ((M.v (.tr a)).imp (M.v a)).des ∧
+        ((M.v a).imp (M.v (.tr a))).des) ∧
+      ¬ (M.v (.atom 0)).des := by
+  let v : Sent → Val := fun s =>
+    Sent.rec (motive := fun _ => Val)
+      (fun _ => Val.f)
+      (fun _ ih => ih.neg)
+      (fun _ _ => Val.b) s
+  refine ⟨⟨v, fun _ => rfl⟩, ?_, ?_, ?_⟩
+  · intro a
+    exact trivial
+  · intro a
+    constructor
+    · show ((Val.b).neg.or (v a)).des
+      generalize v a = x
+      cases x <;> exact trivial
+    · show ((v a).neg.or Val.b).des
+      generalize v a = x
+      cases x <;> exact trivial
+  · intro h
+    exact h
+
 #print axioms nihilism_inconsistent
 #print axioms nihilism_refutes_both
 #print axioms nihilism_entails_everything
@@ -148,5 +245,8 @@ theorem lp_no_explosion :
 #print axioms lp_nihilism_all_both
 #print axioms lp_nihilism_has_model
 #print axioms lp_no_explosion
+#print axioms lp_one_rule_suffices
+#print axioms transparency_gives_rule
+#print axioms lp_material_conditionals_not_enough
 
 end Scandal.Nihilism

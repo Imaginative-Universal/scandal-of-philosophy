@@ -13,9 +13,16 @@ not enough.
 What this shows and what it does not. Neither premise can be deleted
 outright. It is not shown that either is the weakest premise that would do.
 Fitch's argument uses factivity only to get that "p, and p is not known" is
-never known, and a weaker premise with that consequence would serve. Both
-models have two situations and take every situation to be possible from
+never known, and a weaker premise with that consequence would serve. All
+three models have two situations and take every situation to be possible from
 every other.
+
+The third model concerns factivity only. Its operator distributes in both
+situations, so it shows nothing about where distribution has to hold. A
+fourth audit, on December 26, 2026, proved that for the unrestricted class of
+propositions distribution in the actual situation is enough, given
+knowability and factivity in the situations where truths come to be known.
+That proof is in the audit's record and is not a theorem of this file.
 -/
 
 namespace Scandal.FitchPremises
@@ -134,8 +141,14 @@ The proposition true in the actual situation alone is true there and not
 known there.
 
 So the premise that knowledge is factive has to cover the possible
-situations in which a truth would come to be known. -/
-theorem factivity_everywhere_needed :
+situations in which a truth would come to be known. The theorem does not
+show that factivity is needed in every situation.
+
+In the other situation the subject counts as knowing a proposition and its
+negation together, whenever each holds somewhere. With two situations that
+cannot be avoided. The fourth audit built a model with infinitely many
+situations that has the same four features and a consistent subject. -/
+theorem factivity_at_actual_not_enough :
     ∃ K : Proposition Bool → Proposition Bool,
       Distrib K ∧ Knowable (fun _ _ => True) K ∧
       (∀ p, K p false → p false) ∧
@@ -170,4 +183,4 @@ open Scandal.FitchPremises in
 open Scandal.FitchPremises in
 #print axioms distribution_needed
 open Scandal.FitchPremises in
-#print axioms factivity_everywhere_needed
+#print axioms factivity_at_actual_not_enough

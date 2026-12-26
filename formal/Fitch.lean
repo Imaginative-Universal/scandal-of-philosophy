@@ -37,10 +37,14 @@ Limits.
   unrestricted class it does not need excluded middle, by item 3. Whether an
   intuitionist is committed to knowability for arbitrary sets of situations
   is not settled here.
-- Factivity and distribution are required in every situation, and not only
-  in the actual one. `FitchPremises.lean` has a model in which they hold in
-  the actual situation, every truth is knowable, and an actual truth is
-  unknown (`factivity_everywhere_needed`).
+- The structure `Knowledge` requires factivity and distribution in every
+  situation, and not only in the actual one. For factivity something of the
+  kind is needed: `FitchPremises.lean` has a model in which the operator is
+  factive in the actual situation and distributes everywhere, every truth is
+  knowable, and an actual truth is unknown
+  (`factivity_at_actual_not_enough`). For distribution no such model is
+  given, and for the unrestricted class distribution in the actual situation
+  is enough (shown in the fourth audit, not in these files).
 - In the model for item 2, knowability is met because the late stage knows
   every truth in the class. No partial knower is modeled.
 - Because a proposition is a set of situations, two propositions true in the

@@ -184,10 +184,13 @@ theorem sleeper :
 /-- The gap theorem for a class of relevant alternatives. The entry states
 responsiveness as a counterfactual: had the fact been otherwise, the judgment
 would have been otherwise. That concerns the alternatives that count as
-relevant and not every starting state. The theorem holds in that form: if the
-judgment is responsive among the histories in the class `C`, and two histories
-in `C` are alike in my representations at moment `j` and differ in the fact,
-then at `j` they differ in the second component. -/
+relevant and not every starting state. The theorem comes closer to that form
+than `gap_needs_outer` does, and it is still not a counterfactual: its
+condition is that the judgment agrees with the fact across every pair of
+histories in the class `C`. If the judgment is responsive in that sense among
+the histories in `C`, and two histories in `C` are alike in my
+representations at moment `j` and differ in the fact, then at `j` they differ
+in the second component. Both histories of the gap have to lie in `C`. -/
 theorem gap_needs_outer_on {M E : Type} (d : Dynamics (M × E))
     (hLocal : LocalInTime d) (C F J : M × E → Prop) (k : Nat)
     (hResp : ResponsiveOn d C F J k) (j : Nat) (hjk : j ≤ k) (a b : M × E)

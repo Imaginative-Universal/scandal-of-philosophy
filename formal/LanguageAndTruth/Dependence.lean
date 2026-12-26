@@ -27,19 +27,26 @@ circle, or never does, which is a regress.
 What the file does not show. "Holds relative to" is an arbitrary relation, so
 nothing here says what such dependence is, or whether mutual dependence is
 objectionable. Condition (2) can be given up for one vocabulary or for all.
-The position that no vocabulary's being in use is a fact, which the entry
-finds in Kripke's skeptic, is the second, and in it nothing depends on
-anything. Declining to speak of dependence at all, which the entry attributes
-to Rorty, rejects the relation itself and is not modeled. The file does not
-show that these are the only ways out. Each vocabulary has at most one fact
-of its being in use. Whether any author holds the three conditions is a
-textual question.
+In the model for the second, no vocabulary's being in use is a fact, and
+nothing depends on anything. That model is not the position of Kripke's
+skeptic as the entry describes it. The entry says that the skeptic's
+conclusion leaves nothing for facts to be relative to. The model keeps
+condition (1) all the same, because the formal condition says only that each
+fact stands in the relation to some vocabulary and does not mention that
+vocabulary's being in use. So the model shows that the formal conditions (1)
+and (3) can hold without (2), and it does not show that giving up (2) is a
+position anyone could hold. Declining to speak of dependence at all, which
+the entry attributes to Rorty, rejects the relation itself and is not
+modeled. The file does not show that these are the only ways out. Each
+vocabulary has at most one fact of its being in use. Whether any author
+holds the three conditions is a textual question.
 
 A blind audit on December 26, 2026 found that two of the first version's
 models had no dependence in them at all and that condition (2) was stronger
 than needed. A third audit the same day found that the model then offered
-for the skeptic's position contained a fact of use. This version answers all
-three.
+for the skeptic's position contained a fact of use. A fourth audit found
+that the model which replaced it still could not be called the skeptic's
+position, for the reason given above. This version answers those findings.
 -/
 
 namespace Scandal.LanguageAndTruth.Dependence
@@ -176,12 +183,17 @@ theorem no_use_facts_no_dependence (S : Setting)
     have h' : (none : Option S.Fact) = some y := (h v).symm.trans hv
     cases h'
 
-/-- Second way out, global form: no vocabulary's being in use is a fact. The
-entry finds this conclusion in Kripke's skeptic. There is one fact, it holds
-relative to the one vocabulary, and that vocabulary's being in use is not a
-fact. Conditions (1) and (3) hold and (2) fails. No fact depends on any
-fact, so (3) holds for want of instances, and by the theorem above that is
-forced. -/
+/-- Second way out, global form: no vocabulary's being in use is a fact.
+There is one fact, it holds relative to the one vocabulary, and that
+vocabulary's being in use is not a fact. Conditions (1) and (3) hold and (2)
+fails. No fact depends on any fact, so (3) holds for want of instances, and
+by the theorem above that is forced.
+
+The entry finds the denial of (2) in Kripke's skeptic and says that it leaves
+nothing for facts to be relative to. This model does not represent that. It
+keeps (1) only because the formal relation does not mention a vocabulary's
+being in use. Nor does it tell apart a vocabulary that is in use, without
+that being a fact, from one that is not in use. -/
 theorem no_use_facts_exit :
     ∃ S : Setting, S.EveryFactRelative ∧ S.Grounded ∧ ¬ S.UseIsFact ∧
       (∀ v, S.useFact v = none) ∧ ∃ _x : S.Fact, True := by

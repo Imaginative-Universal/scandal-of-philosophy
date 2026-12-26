@@ -36,7 +36,12 @@ named for. A second audit the same day found that the cost theorem assumed
 more than the entry's claim and that the replacement model was still
 degenerate. A third audit found that the condition on later verdicts still
 covered verdicts on sentences that were never accepted, which the entry's
-claim does not. This version answers all three.
+claim does not. A fourth audit found that the condition still covered true
+verdicts that the practice never comes to accept, and proposed the form used
+here, which requires the verdict to be accepted. It also pointed out that,
+for anyone who holds the first condition, the condition on verdicts and the
+absence of self-correction come to the same thing. That is now
+`verdicts_iff_no_self_correction`. This version answers those findings.
 -/
 
 namespace Scandal.LanguageAndTruth.Acceptance
@@ -125,13 +130,15 @@ def Revises : Prop :=
   ∃ t t' s, t < t' ∧ P.Accepts t s ∧ ¬ P.Accepts t' s ∧
     P.Accepts t' (P.wasNotTrue t s)
 
-/-- Later verdicts on what was accepted earlier mean what they say: if `s`
-was accepted at a time `t`, and it is true at a later time that `s` was not
-true at `t`, then `s` was not true at `t`. Nothing is required of verdicts on
-sentences that were not accepted at the earlier time. -/
+/-- The practice's later verdicts on what it accepted earlier mean what they
+say: if `s` was accepted at a time `t`, and at a later time the practice
+accepts that `s` was not true at `t`, and that verdict is true at the later
+time, then `s` was not true at `t`. Nothing is required of verdicts on
+sentences that were not accepted at the earlier time, or of verdicts that
+the practice does not come to accept. -/
 def VerdictsFactive : Prop :=
-  ∀ t t' s, t < t' → P.Accepts t s → P.TrueAt t' (P.wasNotTrue t s) →
-    ¬ P.TrueAt t s
+  ∀ t t' s, t < t' → P.Accepts t s → P.Accepts t' (P.wasNotTrue t s) →
+    P.TrueAt t' (P.wasNotTrue t s) → ¬ P.TrueAt t s
 
 end Practice
 
@@ -156,7 +163,22 @@ truth. -/
 theorem self_correction_cost (P : Practice) (hA : P.AcceptedIsTrue)
     (hS : P.SelfCorrects) (hV : P.VerdictsFactive) : False :=
   let ⟨t, t', s, hlt, hAcc, hLater⟩ := hS
-  hV t t' s hlt hAcc (hA t' (P.wasNotTrue t s) hLater) (hA t s hAcc)
+  hV t t' s hlt hAcc hLater (hA t' (P.wasNotTrue t s) hLater) (hA t s hAcc)
+
+/-- A practice that never corrects itself meets the condition on verdicts for
+want of instances, whatever truth is taken to be. -/
+theorem no_self_correction_gives_verdicts (P : Practice)
+    (h : ¬ P.SelfCorrects) : P.VerdictsFactive :=
+  fun t t' s hlt hAcc hLater _ _ => h ⟨t, t', s, hlt, hAcc, hLater⟩
+
+/-- For a practice in which whatever is accepted is true, the condition on
+verdicts holds exactly when the practice never corrects itself. So whoever
+keeps the first condition of the cost theorem cannot give up both of the
+others, and cannot keep both. -/
+theorem verdicts_iff_no_self_correction (P : Practice)
+    (hA : P.AcceptedIsTrue) : P.VerdictsFactive ↔ ¬ P.SelfCorrects :=
+  ⟨fun hV hS => self_correction_cost P hA hS hV,
+   no_self_correction_gives_verdicts P⟩
 
 /-- A companion result for truth that does not vary with time. If such truth
 holds of the same sentences as acceptance at every time, then what is
@@ -205,7 +227,7 @@ theorem realist_exit :
   ⟨{ Sentence := Sent, Accepts := revises, TrueAt := fun _ s => realTrue s,
      wasNotTrue := Sent.wasNot },
    ⟨0, 1, Sent.base, revises_corrects_itself⟩,
-   fun _ _ _ _ _ h => h,
+   fun _ _ _ _ _ _ h => h,
    fun hA => hA 0 Sent.base (Or.inl ⟨rfl, rfl⟩)⟩
 
 /-- Second way out: deny that later verdicts mean what they say. Truth at a
@@ -220,19 +242,19 @@ theorem relativist_exit :
    fun _ _ => Iff.rfl,
    ⟨0, 1, Sent.base, revises_corrects_itself⟩,
    fun hV => hV 0 1 Sent.base Nat.zero_lt_one (Or.inl ⟨rfl, rfl⟩)
-     (Or.inr ⟨Nat.zero_lt_one, rfl⟩) (Or.inl ⟨rfl, rfl⟩)⟩
+     (Or.inr ⟨Nat.zero_lt_one, rfl⟩) (Or.inr ⟨Nat.zero_lt_one, rfl⟩)
+     (Or.inl ⟨rfl, rfl⟩)⟩
 
 /-- Third way out: deny that the practice corrects itself. Truth at a time is
 acceptance at that time and later verdicts mean what they say. At time 0 the
 practice accepts nothing. From time 1 on it accepts that the base sentence
 was not true at time 0. So what it accepts changes, and it accepts a verdict
-on an earlier time, but the verdict concerns a sentence it never accepted.
-That last feature is what it is for a practice not to correct itself.
+on an earlier time. The verdict concerns a sentence that the practice did
+not accept at that earlier time, so accepting it is not self-correction.
 
 The condition on verdicts holds here for want of instances, and that is
-forced. If truth is acceptance and a sentence accepted earlier had a true
-verdict against it later, the practice would accept that verdict and so
-correct itself. -/
+forced: by `no_self_correction_gives_verdicts`, it holds in that way of
+every practice that never corrects itself. -/
 theorem unrevising_exit :
     ∃ P : Practice, P.Reduction ∧ P.VerdictsFactive ∧ ¬ P.SelfCorrects ∧
       ∃ s, ¬ P.Accepts 0 (P.wasNotTrue 0 s) ∧ P.Accepts 1 (P.wasNotTrue 0 s) := by
@@ -240,7 +262,7 @@ theorem unrevising_exit :
             Accepts := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
             TrueAt := fun t s => 0 < t ∧ s = Sent.wasNot 0 Sent.base,
             wasNotTrue := Sent.wasNot }, fun _ _ => Iff.rfl, ?_, ?_, ?_⟩
-  · intro t t' s _ _ hLater hAcc
+  · intro t t' s _ _ _ hLater hAcc
     have h2 : Sent.wasNot t s = Sent.wasNot 0 Sent.base := hLater.2
     cases h2
     exact Nat.lt_irrefl 0 hAcc.1
@@ -273,7 +295,7 @@ theorem long_run_reduction_is_consistent :
   refine ⟨{ Sentence := Sent,
             Accepts := fun n s => (n = 0 ∧ s = Sent.base) ∨ (0 < n ∧ realTrue s),
             TrueAt := fun _ s => realTrue s, wasNotTrue := Sent.wasNot },
-          ?_, ?_, fun _ _ _ _ _ h => h, ?_⟩
+          ?_, ?_, fun _ _ _ _ _ _ h => h, ?_⟩
   · intro _ s
     exact ⟨fun h => ⟨1, fun _ hm => Or.inr ⟨Nat.lt_of_lt_of_le Nat.zero_lt_one hm, h⟩⟩,
       fun ⟨n, hn⟩ =>
@@ -374,6 +396,10 @@ open Scandal.LanguageAndTruth.Acceptance in
 #print axioms revises_gives_self_correction
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms self_correction_cost
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms no_self_correction_gives_verdicts
+open Scandal.LanguageAndTruth.Acceptance in
+#print axioms verdicts_iff_no_self_correction
 open Scandal.LanguageAndTruth.Acceptance in
 #print axioms timeless_reduction_forbids_change
 open Scandal.LanguageAndTruth.Acceptance in
