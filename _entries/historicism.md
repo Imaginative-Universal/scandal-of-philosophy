@@ -173,11 +173,13 @@ claims:
       - "If a problem has no identity outside the questioning of one tradition, traditions without contact should not arrive at the same problem with the same range of solutions."
       - "Aristotle and his Latin successors, and Indian philosophers at least from Dignāga, discuss whether awareness of a perception is a further act, with the same regress and the same two exits, as the entry on the soul before Descartes reports."
       - "Vasubandhu's *Twenty Verses* defends the thesis that everything is only appearance by appeal to dreams (Gold 2021)."
+      - "Buddhist scholastics who debated how thought resumes after the attainment of cessation appealed to causation at a distance, to the body, or to a subtle consciousness that continues (Coseru 2012). These correspond to the conclusion of the argument from memory in the entry on the external world and to two ways of refusing it (continental-tests-1#abhidharma)."
     section: independent
     depends_on: [soul-before-descartes-c2]
     objections:
       - "The comparisons are made by modern readers through translations that already use European vocabulary, so the sameness may be produced by the comparison."
-      - "Both cases are reported at second hand. No text was read in Greek, Sanskrit, or Tibetan for this entry."
+      - "All three cases are reported at second hand. No text was read in Greek, Sanskrit, or Tibetan for this entry."
+      - "In the third case the questions differ. The Buddhist debate concerns the continuity of a mental series and of the results of action, and the argument from memory concerns knowledge of one's own past."
       - "Indirect contact between Greek and Indian philosophy after Alexander cannot be excluded."
       - "The entry on the soul before Descartes also finds something that does not recur. The mind as one thing whose mark is awareness is absent before Descartes in the authors it surveys (soul-before-descartes-c4), so the recurrence of a dispute does not show that the concepts in which it is now stated are old."
   - id: historicism-c7
@@ -301,6 +303,12 @@ problems:
     kind: textual
     test: "For the regress about awareness of perception, the passages of Aristotle and of Dignāga and his critics set side by side by a reader of both languages. For Vasubandhu's *Twenty Verses*, a statement of which commitments about what is directly known the text asserts and its Nyāya critics deny, and whether they match the priority thesis. The question of transmission from Greece to India is registered separately as soul-before-descartes-p2."
     bears_on: [historicism-c6, historicism-c5]
+    status: open
+  - id: historicism-p8
+    question: "Does the Abhidharma debate on leaving the attainment of cessation contain the premises and the exits of the argument from memory?"
+    kind: textual
+    test: "The passages of Vasubandhu's *Abhidharmakośabhāṣya* and its commentaries that Griffiths (1986) discusses, set beside external-world-c19 by a reader of the languages, with a statement of which premises each school asserts and which it denies. The problem was proposed by a test of the external world entry (continental-tests-1#abhidharma)."
+    bears_on: [historicism-c6, external-world-c19]
     status: open
 ---
 
@@ -596,7 +604,7 @@ This assessment sorts a body of thought into theses and judges each one by argum
 
 ### Problems have conditions, and conditions have dates {#conditions}
 
-Gadamer's text contains a weaker and a stronger version of the second thesis. On the weaker, the sameness of a problem across periods cannot be read off from a position outside history. It has to be established by an interpreter, who recognizes the problem from within a different situation and may be wrong. On the stronger, there is no sameness to establish: "We can regard it as the same only because of our historical short-sightedness" (TM 368–369).
+Gadamer's text contains a weaker and a stronger version of the second thesis. On the weaker, the sameness of a problem across periods cannot be read off from a position outside history. It has to be established by an interpreter, who recognizes the problem from within a different situation and may be wrong. On the stronger, there is no sameness to establish: "We can regard it as the same only because of our historical short-sightedness" (TM 368–369). Heidegger states the stronger version for the science of nature: "Neither can we say that the Galilean doctrine of freely falling bodies is true and that Aristotle's teaching, that light bodies strive upward, is false; for the Greek understanding of the essence of body and place and of the relation between the two rests upon a different interpretation of beings" (Heidegger 1938 [1977: 117]). The reply given in [section 6.6](#epochal) applies to that sentence, since to say that no doctrine of one period can be called truer than a doctrine of another is to say something about every period from within one of them. A report of [tests of the project's first two entries](continental-tests-1#candidates) confronts the sentence with the entry on language and truth and adds that the two doctrines make conflicting predictions about some of the same events.
 
 **Gadamer's argument supports the weaker version only, because he also holds that understanding a philosophical text "always requires re-cognizing what is cognized" in it, and nothing can be recognized where nothing is the same.** His exchange with Strauss points the same way, since he agrees that interpreters aim at one thing.
 
@@ -619,6 +627,10 @@ The stronger version of the second thesis also makes a prediction that can be ch
 The entry on [the soul before Descartes](soul-before-descartes#reflexivity-recurs) reports the clearest case. Aristotle asks in *De Anima* III.2 whether we perceive that we see by sight itself or by a further sense, notes that a further sense would start a regress, and concludes that the sense is aware of itself (425b15–17). Among his Latin successors, Aquinas and Ockham posit a further act. Aquinas accepts that the series of such acts is potentially infinite, and Ockham stops it by holding that the further act need not itself be noticed. Indian philosophers at least from Dignāga in the fifth or sixth century argue over whether a cognition is aware of itself or is known by a second cognition, with the same regress brought against the second answer, and the Nyāya school stops the regress as Ockham does. No route of transmission from the Greek discussion to the Indian one is known. That entry sets the positions of both traditions side by side and judges the two disputes to be one by the sameness of their arguments.
 
 A second case bears on the project's first question. Vasubandhu's *Twenty Verses*, written in India in the fourth or fifth century, opens with the thesis that "everything in the three realms is only appearance" and defends it against realist objections by appeal to dreams, in which objects appear at definite places and times without existing outside the mind (Gold 2021). The Stanford entry warns that calling this idealism is disputed among interpreters. But the conditional account can say why something like the external-world problem should appear here and not in Greece. The Yogācāra school to which Vasubandhu belonged held, on the usual account, that what is directly known is cognition, and this resembles the priority thesis. Whether the resemblance survives a close reading is registered as an open problem.
+
+A third case concerns the argument from memory in the entry on [the external world](external-world#something). That argument starts from an interval, such as dreamless sleep, in which nothing a person is aware of differs according to what happened earlier, and it concludes that something other than what the person was aware of carried the past fact across the interval. Buddhist scholastics faced a question of the same shape. They held that a meditator can enter the attainment of cessation, a state with no mental events, and that a mental event requires "an immediately preceding mental event within the same mental series," so they had to say where the first thought after cessation comes from. On Christian Coseru's account (2012, section 5.4, drawing on Griffiths 1986), the Vaibhāṣikas appealed to "causation at a distance." The Sautrāntikas rejected that and held that "the mind and the body with its perceptual systems mutually seed one another." Vasumitra held that "a subtle form of consciousness continues even after the attainment of cessation," and Coseru presents the Yogācāra doctrine of a repository consciousness as foreshadowed by these debates. The Sautrāntika answer is an instance of the conclusion of the argument from memory, with the body named as what carries the past across the interval. The other two answers correspond to two of the ways of refusing the argument that the entry records, on which the past acts on the present directly or the interval is not empty. The case was found by a [test of that entry](continental-tests-1#abhidharma) from the positions of this one, and it is reported at second hand.
+
+The questions in the third case are not the same. The Buddhist debate concerns the continuity of a mental series and of the results of action, and the argument from memory concerns knowledge of one's own past. The same exits are weighed against different demands in the two traditions, which is some support for the weaker version of the second thesis. The case also bears on the second one, since the school whose repository consciousness these debates foreshadow is the school usually read as idealist.
 
 The obvious objection is the weaker thesis itself. These comparisons are made by modern readers, through translations that already use the vocabulary of European philosophy, so the sameness may have been put there by the comparison. The objection shows that the finding can be wrong. It does not show that it is empty, since whether the two discussions contain the same regress and the same two exits can be checked point by point by scholars who read the languages. This entry has not done that work and reports the cases at second hand. The entry on the soul before Descartes gives an instance of the risk. The English Dominican translation makes Aquinas say that each person is conscious of being the one who understands, and the Latin verb means "experiences" (see its section on [whether the problem is perennial](soul-before-descartes#perennial)).
 
@@ -702,7 +714,7 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 
 ## Bibliography
 
-**Ancient, medieval, and classical Indian works.** Aristotle's *De Anima* is cited by book, chapter, and Bekker line. Galen, Plotinus, Proclus, Augustine, Avicenna, Aquinas, Ockham, Dignāga, Śaṅkara, and the Nyāya school are reported from the entry on the soul before Descartes, which gives the passages. Vasubandhu's *Twenty Verses* (*Viṃśikā*) is reported from Gold 2021.
+**Ancient, medieval, and classical Indian works.** Aristotle's *De Anima* is cited by book, chapter, and Bekker line. Galen, Plotinus, Proclus, Augustine, Avicenna, Aquinas, Ockham, Dignāga, Śaṅkara, and the Nyāya school are reported from the entry on the soul before Descartes, which gives the passages. Vasubandhu's *Twenty Verses* (*Viṃśikā*) is reported from Gold 2021. The Abhidharma debate over the attainment of cessation is reported from Coseru 2012, whose account draws on Griffiths 1986, and Griffiths's book was not read for this entry.
 
 ### Primary sources
 
@@ -730,10 +742,12 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 - Bambach, C. R., 1995, *Heidegger, Dilthey, and the Crisis of Historicism*, Ithaca: Cornell University Press.
 - Batnitzky, L., 2021, "Leo Strauss," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/strauss-leo/>.
 - Burnyeat, M. F., 1982, "Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed," *The Philosophical Review*, 91(1): 3–40.
+- Coseru, C., 2012, "Mind in Indian Buddhist Philosophy," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/mind-indian-buddhism/>.
 - Dreyfus, H. L., 1992, *What Computers Still Can't Do: A Critique of Artificial Reason*, Cambridge, MA: MIT Press.
 - Frede, M., 2011, *A Free Will: Origins of the Notion in Ancient Thought*, ed. A. A. Long, Berkeley: University of California Press.
 - Gold, J. C., 2021, "Vasubandhu," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/vasubandhu/>.
 - Gregory, W. T., 1998, "Heidegger on Traditional Language and Technological Language," *The Paideia Archive: Twentieth World Congress of Philosophy*, 119–130.
+- Griffiths, P. J., 1986, *On Being Mindless: Buddhist Meditation and the Mind-Body Problem*, La Salle: Open Court.
 - Habermas, J., 1985, *Der philosophische Diskurs der Moderne*, Frankfurt: Suhrkamp. Translated as *The Philosophical Discourse of Modernity* by F. Lawrence, Cambridge, MA: MIT Press, 1987.
 - He, S., L. Lv, A. Manela, and J. Wu, 2025, "Chronologically Consistent Large Language Models," arXiv:2502.21206.
 - Lafont, C., 2000, *Heidegger, Language, and World-Disclosure*, trans. G. Harman, Cambridge: Cambridge University Press.
