@@ -4,7 +4,7 @@ Scandal of Philosophy. Transcendental arguments: where classical logic is needed
 A companion to TranscendentalArguments.lean, which this file leaves unchanged.
 That file reports, for each theorem, whether its proof uses the classical
 axioms. A proof that uses them does not show that the theorem needs them. This
-file settles the question for the five theorems concerned, in two parts.
+file settles the question for the five theorems concerned.
 
 Part 1 proves, with no axioms, a weaker form of each of the five. Where the
 classical theorem concludes that Q holds, the weaker form concludes that Q is
@@ -16,6 +16,21 @@ asserted for every belief operator, implies the law of excluded middle.
 Part 3 proves the converse, with excluded middle taken as a hypothesis. So
 each of the five, asserted for every belief operator, is equivalent to
 excluded middle.
+
+Part 4 concerns the entry's claims in the wording of its ledger. The five
+statements need excluded middle because the other file states validity, and
+what cannot be falsely believed, in a positive form: wherever P holds, Q
+holds. The ledger words both negatively: there is no situation in which P
+holds and Q does not. Part 4 states claims c4, c6, and c7 in that negative
+form and proves them with no axioms. It also proves that the step from the
+negative form of validity to the positive one, asserted for all propositions,
+is equivalent to excluded middle. So claims c4, c6, and c7, as worded, do
+not need excluded middle, and the cost found in Parts 2 and 3 belongs to the
+positive forms. An audit of this file's first version, made inside the
+project, found this, and Part 4 was added in answer to it.
+
+No theorem in any part uses an axiom. In Parts 3 and 4, excluded middle
+appears only as a hypothesis.
 
 What the file does not show.
 
@@ -61,7 +76,11 @@ def Diverge {W : Type} (Bel : Proposition W → Proposition W) : Proposition W :
 def Coincide {W : Type} (Bel : Proposition W → Proposition W) : Proposition W :=
   fun w => ∀ p : Proposition W, p w ↔ Bel p w
 
-/-! ## Part 1. What holds with no axioms -/
+def ConditionOfBelief {W : Type} (Bel : Proposition W → Proposition W)
+    (Q : Proposition W) : Prop :=
+  ∀ (p : Proposition W) (w : W), Bel p w → Q w
+
+/-! ## Part 1. Forms that hold without excluded middle -/
 
 section Constructive
 
@@ -252,6 +271,86 @@ theorem em_iff_error_cannot_be_falsely_believed :
   ⟨fun em Bel => error_cannot_be_falsely_believed_of_em em Bel,
    em_of_error_cannot_be_falsely_believed⟩
 
+/-! ## Part 4. The entry's claims in the wording of its ledger -/
+
+/-- Validity as the ledger words it: there is no situation in which P holds
+and Q does not. -/
+def NoCounterexample {W : Type} (P Q : Proposition W) : Prop :=
+  ¬ ∃ w, P w ∧ ¬ Q w
+
+/-- "Cannot be falsely believed" as the ledger words it: there is no situation
+in which Q is believed and Q is false. -/
+def NeverFalselyBelieved {W : Type} (Bel : Proposition W → Proposition W)
+    (Q : Proposition W) : Prop :=
+  ¬ ∃ w, Bel Q w ∧ ¬ Q w
+
+/-- The positive form of validity implies the negative form. -/
+theorem noCounterexample_of_valid {W : Type} (P Q : Proposition W)
+    (h : Valid P Q) : NoCounterexample P Q :=
+  fun ⟨w, hP, hnQ⟩ => hnQ (h w hP)
+
+/-- The positive form of "cannot be falsely believed" implies the negative
+form. -/
+theorem neverFalselyBelieved_of_cannotBeFalselyBelieved {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : CannotBeFalselyBelieved Bel Q) : NeverFalselyBelieved Bel Q :=
+  fun ⟨w, hB, hnQ⟩ => hnQ (h w hB)
+
+/-- The step from the negative form of validity to the positive form, asserted
+for all propositions, is equivalent to excluded middle. -/
+theorem em_iff_valid_of_noCounterexample :
+    (∀ p : Prop, p ∨ ¬ p) ↔
+      ∀ P Q : Proposition Unit, NoCounterexample P Q → Valid P Q :=
+  ⟨fun em _ Q h w hP => (em (Q w)).elim id fun hnQ => (h ⟨w, hP, hnQ⟩).elim,
+   fun h p =>
+    h (fun _ => True) (fun _ => p ∨ ¬ p)
+      (fun ⟨_, _, hn⟩ => hn (Or.inr fun hp => hn (Or.inl hp))) () trivial⟩
+
+/-- Claim c4 as worded. Given the modest result, there is no counterexample to
+the argument just in case there is no weakening situation. -/
+theorem noCounterexample_iff_no_weakeningSituation {W : Type}
+    (Bel : Proposition W → Proposition W) (P Q : Proposition W)
+    (modest : Valid P (Bel Q)) :
+    NoCounterexample P Q ↔ ¬ WeakeningSituation Bel P Q :=
+  ⟨fun h ⟨w, hP, _, hnQ⟩ => h ⟨w, hP, hnQ⟩,
+   fun h ⟨w, hP, hnQ⟩ => h ⟨w, hP, modest w hP, hnQ⟩⟩
+
+/-- The same, with the modest result also in the negative form. -/
+theorem noCounterexample_iff_no_weakeningSituation_of_negative_modest {W : Type}
+    (Bel : Proposition W → Proposition W) (P Q : Proposition W)
+    (modest : NoCounterexample P (Bel Q)) :
+    NoCounterexample P Q ↔ ¬ WeakeningSituation Bel P Q :=
+  ⟨fun h ⟨w, hP, _, hnQ⟩ => h ⟨w, hP, hnQ⟩,
+   fun h ⟨w, hP, hnQ⟩ => modest ⟨w, hP, fun hB => h ⟨w, hP, hB, hnQ⟩⟩⟩
+
+/-- Claim c6 as worded, first half. No premise yields a weakening situation for
+Q just in case Q is never falsely believed. -/
+theorem no_weakeningSituation_for_any_premise_iff_neverFalselyBelieved {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W) :
+    (∀ P : Proposition W, ¬ WeakeningSituation Bel P Q) ↔ NeverFalselyBelieved Bel Q :=
+  ⟨fun h ⟨w, hB, hnQ⟩ => h (fun _ => True) ⟨w, trivial, hB, hnQ⟩,
+   fun h _ ⟨w, _, hB, hnQ⟩ => h ⟨w, hB, hnQ⟩⟩
+
+/-- Claim c6 as worded, second half. A proposition that holds wherever anything
+is believed is never falsely believed. -/
+theorem conditionOfBelief_neverFalselyBelieved {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : ConditionOfBelief Bel Q) : NeverFalselyBelieved Bel Q :=
+  fun ⟨w, hB, hnQ⟩ => hnQ (h Q w hB)
+
+/-- Claim c7 as worded, first clause. That some belief is false is never
+falsely believed. -/
+theorem error_neverFalselyBelieved {W : Type} (Bel : Proposition W → Proposition W) :
+    NeverFalselyBelieved Bel (Error Bel) :=
+  fun ⟨w, hB, hn⟩ => error_not_false_where_believed Bel w hB hn
+
+/-- The same for the proposition that belief and truth differ somewhere. The
+remaining clauses of c7 are `no_weakeningSituation_for_error` and
+`believed_divergence_excludes_coincide` in Part 1. -/
+theorem diverge_neverFalselyBelieved {W : Type} (Bel : Proposition W → Proposition W) :
+    NeverFalselyBelieved Bel (Diverge Bel) :=
+  fun ⟨w, hB, hn⟩ => diverge_not_false_where_believed Bel w hB hn
+
 #print axioms no_weakeningSituation_iff_not_false
 #print axioms no_weakeningSituation_for_any_premise_iff_not_false
 #print axioms error_not_false_where_believed
@@ -274,5 +373,14 @@ theorem em_iff_error_cannot_be_falsely_believed :
 #print axioms error_cannot_be_falsely_believed_of_em
 #print axioms believed_error_has_another_witness_of_em
 #print axioms em_iff_error_cannot_be_falsely_believed
+#print axioms noCounterexample_of_valid
+#print axioms neverFalselyBelieved_of_cannotBeFalselyBelieved
+#print axioms em_iff_valid_of_noCounterexample
+#print axioms noCounterexample_iff_no_weakeningSituation
+#print axioms noCounterexample_iff_no_weakeningSituation_of_negative_modest
+#print axioms no_weakeningSituation_for_any_premise_iff_neverFalselyBelieved
+#print axioms conditionOfBelief_neverFalselyBelieved
+#print axioms error_neverFalselyBelieved
+#print axioms diverge_neverFalselyBelieved
 
 end Scandal.TranscendentalArgumentsClassical

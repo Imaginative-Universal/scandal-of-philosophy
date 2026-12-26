@@ -108,11 +108,11 @@ What changed after it:
 - `LanguageAndTruth/Dependence.lean` and `ExternalWorld/Gap.lean`: comments corrected.
 - The reports and `README.md` were corrected, and the sessions that wrote the entries were sent the findings that concern their ledgers and files (items 1, 2, 4, and 5).
 
-The auditor's results cited in items 3, 4, and 5 are in its own Lean and not in the proof files. A result of that kind can be cited as the audit's, and it becomes a result of this collection only when someone puts it into a proof file and it is audited there.
+The auditor's results cited in items 3 and 5 are in its own Lean and not in the proof files. Those of items 1 and 4 have since been put into the files: the first in the auditor's form, and the second by the session that wrote `TranscendentalArgumentsClassical.lean`, as a new Part 4 in its own wording. A result of that kind can be cited as the audit's, and it becomes a result of this collection only when someone puts it into a proof file and it is audited there.
 
 ## What has not been audited
 
-The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, every comment corrected after that audit, including those of `OrderedRelay.lean`, the last part of that file, which holds the relay with a changing record, and `lp_false_only_truth_capture_suffices`, which the session that wrote `Nihilism.lean` added after the audit. The opening comment of `TranscendentalArgumentsClassical.lean` was not put before the auditor, as explained above.
+The changes made after Audit 4 have been checked by Lean and by nobody else: `VerdictsFactive` in its new form and the models that use it, `no_self_correction_gives_verdicts`, `verdicts_iff_no_self_correction`, every comment corrected after that audit, including those of `OrderedRelay.lean`, the last part of that file, which holds the relay with a changing record, `lp_false_only_truth_capture_suffices`, which the session that wrote `Nihilism.lean` added after the audit, and Part 4 of `TranscendentalArgumentsClassical.lean`, added after the audit by the session that wrote that file. That file's opening comment was not put before the auditor, as explained above.
 
 Each audit so far has found something to correct. The second audit counted five serious findings, the third two, and the fourth one. In the third and the fourth, the serious findings concerned sentences in reports and comments and not the theorems. That is some evidence that the files are converging on what they should say. It is not evidence that they have arrived.
 
