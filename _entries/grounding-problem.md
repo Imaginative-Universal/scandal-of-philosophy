@@ -179,7 +179,7 @@ claims:
     section: common-cause
     depends_on: [grounding-problem-c2, grounding-problem-c6]
     objections:
-      - "Putnam's reply that a causal constraint is 'just more theory' is answered here only through Lewis."
+      - "Putnam's reply that a causal constraint only adds more theory is answered here only through Lewis."
   - id: grounding-problem-c8
     claim: "A bare text-trained model has no anchoring except to its own context and no answerability, so the thesis that it is grounded as a human speaker is grounded is false."
     level: 1
