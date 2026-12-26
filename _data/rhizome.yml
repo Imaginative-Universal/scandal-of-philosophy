@@ -70,10 +70,10 @@ claims:
   language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
   language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so'" }
   language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion" }
-  language-and-truth-c4: { for: "53a66d", label: "Foucault's doublet objection applies to language too" }
-  language-and-truth-c5: { for: "854538", label: "Conscious thought is not made of language" }
+  language-and-truth-c4: { for: "53a66d", label: "Foucault's doublet objection applies to language without change (withdrawn)" }
+  language-and-truth-c5: { for: "3a3d38", label: "Conscious thought is neither made of language nor made by it (withdrawn)" }
   language-and-truth-c6: { for: "29ad94", label: "Functioning as true is not being true: Lysenko" }
-  language-and-truth-c7: { for: "b2e5c5", label: "Language constitutes institutions, not brute facts" }
+  language-and-truth-c7: { for: "d0058f", label: "Language constitutes institutions and kinds of people, not brute facts (withdrawn)" }
   language-and-truth-c8: { for: "f3d564", label: "Differences among signs are enough for fluency, given text from speakers" }
   language-and-truth-c9: { for: "1e801f", label: "Bender against her critics repeats Searle against Derrida" }
   language-and-truth-c10: { for: "31169b", label: "Something outside each language constrains how it divides things" }
@@ -87,7 +87,14 @@ claims:
   language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are" }
-  language-and-truth-c21: { for: "9a1ded", label: "What survives of linguistic idealism is a view of the concept of truth" }
+  language-and-truth-c21: { for: "d544ff", label: "What survives of the pragmatist version is a view of the concept of truth" }
+  language-and-truth-c22: { for: "927332", label: "A language that things cannot correct is an unstable doublet, as in Foucault" }
+  language-and-truth-c23: { for: "854538", label: "Conscious thought is not made of language" }
+  language-and-truth-c24: { for: "b2e5c5", label: "Practices that need language constitute institutions, not brute facts" }
+  language-and-truth-c25: { for: "8d1b7f", label: "Language is a condition of a limited set of things, and a medium for the rest" }
+  language-and-truth-c26: { for: "b141ac", label: "The explicit concept of truth may need language; truth does not" }
+  language-and-truth-c27: { for: "a5a8f4", label: "Gadamer's thesis fails of perception and holds of the concept of truth" }
+  language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }

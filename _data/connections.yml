@@ -112,6 +112,8 @@ connections:
   why: "Saussure's point that sheep and mouton differ in value, and the evidence on why languages nonetheless divide many things in similar ways."
 - between: [language-and-thought#error, truth#levels]
   why: "Animals and infants register that things are not as they were taken to be. That is evidence that the difference between being true and being held true is older than language."
+- between: [linguistic-turn#gadamer, language-and-truth#strongest-version]
+  why: "Gadamer on language, as part of the history of the turn and as the source of one of the two strongest forms of the thesis that language is the ground of what there is."
 - between: [linguistic-turn#gadamer, historicism#prejudice]
   why: "Gadamer's account of what an interpreter brings to a text, as part of the history of the turn to language and as an objection to this encyclopedia's method."
 - between: [linguistic-turn#apel-habermas, truth#performative-contradiction]
