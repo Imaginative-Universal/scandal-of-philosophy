@@ -385,7 +385,8 @@
       const it = cam.in;
       if (it.up && !covers(-cam.x * cam.k, -cam.y * cam.k, cam.k)) { cam.x = it.x + cam.x * it.r; cam.y = it.y + cam.y * it.r; cam.k /= it.r; cam.in = it.up; continue; }
       const { nodes, links } = kids(it);
-      const next = [...nodes, ...links].find((n) => n.r * cam.k > S && covers((n.x - cam.x) * cam.k, (n.y - cam.y) * cam.k, n.r * cam.k) && (!isLink(n.key) || n.open));
+      const off = (n) => Math.hypot(n.x - cam.x, n.y - cam.y) / n.r;
+      const next = [...nodes, ...links].filter((n) => n.r * cam.k > S && covers((n.x - cam.x) * cam.k, (n.y - cam.y) * cam.k, n.r * cam.k) && (!isLink(n.key) || n.open)).sort((a, b) => off(a) - off(b))[0];
       if (!next) break;
       cam.x = (cam.x - next.x) / next.r; cam.y = (cam.y - next.y) / next.r; cam.k *= next.r; cam.in = next;
     }
@@ -433,7 +434,8 @@
     let it = cam.in, x = cam.x, y = cam.y, k = cam.k;
     for (;;) {
       const { nodes, links } = kids(it);
-      const next = [...nodes, ...links].find((n) => n.r * k > S * 0.62 && Math.hypot(n.x - x, n.y - y) < n.r && (!isLink(n.key) || n.open));
+      const off = (n) => Math.hypot(n.x - x, n.y - y) / n.r;
+      const next = [...nodes, ...links].filter((n) => n.r * k > S * 0.62 && off(n) < 1 && (!isLink(n.key) || n.open)).sort((a, b) => off(a) - off(b))[0];
       if (!next) return it;
       x = (x - next.x) / next.r; y = (y - next.y) / next.r; k *= next.r; it = next;
     }
@@ -739,7 +741,8 @@
     }
     return out;
   }
-  const pairLink = (a, b) => P(a) + '~' + P(b);
+  // To what joins two philosophers, or to the second one if only a long list names them together.
+  const pairLink = (a, b) => (inside(P(a) + '~' + P(b)).nodes.length ? P(a) + '~' + P(b) : P(b));
   const conversations = [...new Set([...replies.keys()])].map((k) => ({ k, r: replies.get(k).length, n: together.get(k) || 0 })).filter((x) => x.n || x.r > 1).sort(by((x) => x.r * 2 + x.n));
   function describeWhole() {
     const intro = $('map-intro').content.cloneNode(true);
@@ -776,9 +779,14 @@
     const old = kids(up).links.find((l) => l.key === key) || (up.extra ||= new Map()).get(key);
     if (old) return old;
     if (isLink(key) && !inside(key).nodes.length) return null;
-    const it = place(key, up, 0.0, HOLE * 0.98, 0.012, 0);
+    const others = [...kids(up).nodes, ...kids(up).links];
+    const [room, x, y] = Array.from({ length: 400 }, (_, i) => {
+      const u = Math.sin(i * 2.39996) * (HOLE + (i / 400) * 0.6), v = Math.cos(i * 2.39996) * (HOLE + (i / 400) * 0.6);
+      return [Math.min(0.05, ...others.map((o) => Math.hypot(o.x - u, o.y - v) - o.r)), u, v];
+    }).reduce((a, b) => (b[0] > a[0] + 1e-9 ? b : a));
+    const it = place(key, up, x, y, Math.max(0.002, room * 0.3), 0);
     up.extra.set(key, it);
-    kids(up).links.push(Object.assign(it, { A: { x: 0, y: HOLE * 0.98, r: 0.001, key: isLink(key) ? ends(key)[0] : key }, B: { x: 0, y: HOLE * 0.98, r: 0.001, key: isLink(key) ? ends(key)[1] : key }, n: 1, tone: '', open: true }));
+    kids(up).links.push(Object.assign(it, { A: { x, y, r: 0.001, key: isLink(key) ? ends(key)[0] : key }, B: { x, y, r: 0.001, key: isLink(key) ? ends(key)[1] : key }, n: 1, tone: '', open: true }));
     return it;
   }
 
