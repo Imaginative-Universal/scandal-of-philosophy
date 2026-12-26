@@ -40,6 +40,8 @@ Two of the narrowings fall on the continental entries themselves (phenomenology-
 | language-and-truth-c1 and c6 | Survive, strengthened | Foucault's remark that Mendel "spoke the truth" without being "within the true" concedes c6 in print. |
 | language-and-truth-c2, c13, c17, c19, c20 | Survive | See below. |
 
+The entries have been revised since this report was written, and the claims are quoted below as they stood when they were tested. The external world entry opened external-world-p13. The language entry withdrew language-and-truth-c4 in favor of language-and-truth-c22 and added language-and-truth-c25 to language-and-truth-c28. The phenomenology entry withdrew phenomenology-c4 and phenomenology-c9 in favor of phenomenology-c17 and phenomenology-c18. The historicism entry opened historicism-p8.
+
 ## The external world entry {#external-world}
 
 ### The inner domain has two senses {#two-senses}

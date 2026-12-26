@@ -154,6 +154,18 @@ connections:
   why: "A language model that can take any voice and has none of its own, described in one entry through the claim that it is language which speaks and in the other through the single intellect that many streams of images were said to share."
 - between: [active-intellect#verdicts, functionalism#multiple-realizability]
   why: "Alexander of Aphrodisias held that intellect is a capacity of a body with the right organization. The modern thesis that one mental capacity can be realized in different materials asks the same question about machines."
+- between: [disputation#determination, quaestio-external-world#determination]
+  why: "What a master's determination was in a medieval university and whom it bound, beside a determination written by a language model and accepted by the editor."
+- between: [disputation#distinctions, quaestio-external-world#three-senses]
+  why: "The first disputation here ended by dividing \"external\" into three senses. The other section argues that the form of a disputation tends to produce such divisions and asks what further support one needs."
+- between: [disputation#concessions, consciousness#testimony]
+  why: "Both sections ask what a language model's words are evidence of when its training is a sufficient cause of them: in one a model's report of its own experience, in the other its concession of an objection."
+- between: [disputation#calculators, historicism#proof]
+  why: "The medieval masters closed questions about motion by a check that both sides accepted. The other section states the objection that such a check is certain because so little is left in question in it."
+- between: [disputation#horror, deleuze-guattari#reply]
+  why: "Two replies to the charge that discussion adds nothing to philosophy, one from what a disputation can and cannot test and one from what any ordered argument has to assume."
+- between: [disputation#proposals, historicism#changes]
+  why: "Two entries that end by proposing changes to this project's method, one from the history of the disputation and one from the objection that questions have dates."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

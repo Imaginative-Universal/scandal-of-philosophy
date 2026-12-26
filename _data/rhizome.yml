@@ -25,6 +25,7 @@ entries:
   functionalism: Minds and Machines
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
+  disputation: Medieval Disputation
 claims:
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
@@ -65,6 +66,7 @@ claims:
   grounding-problem-c9: { for: "429d7c", label: "Generators that learn only from each other lose their information" }
   grounding-problem-c10: { for: "3c7707", label: "A language model is the reverse of the brain in a vat" }
   grounding-problem-c11: { for: "5d2e6d", label: "Differences carry sense, but signs are not a closed system" }
+  grounding-problem-c12: { for: "ff1dd0", label: "'Grounding' names four relations, and the two sides argue about different ones" }
   language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
   language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
   language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
@@ -106,7 +108,7 @@ claims:
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
-  linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }
+  linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
   linguistic-turn-c4: { for: "4488d4", label: "The turn's best arguments show that minds depend on language, not that objects do" }
   linguistic-turn-c5: { for: "70e5dc", label: "If speakers can be wrong about meanings, things help set the standard" }
   linguistic-turn-c6: { for: "14d275", label: "If language confers identity, languages can have no history" }
@@ -216,6 +218,7 @@ claims:
   transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together" }
   transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date" }
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
+  transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   truth-c1: { for: "3947a9", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
@@ -260,6 +263,10 @@ claims:
   phenomenology-c14: { for: "c538aa", label: "Having a world means things can fail for a system pursuing ends" }
   phenomenology-c15: { for: "c704cc", label: "For entities Heidegger's verdict needs a further premise" }
   phenomenology-c16: { for: "e71856", label: "Being depends on Dasein only as intelligibility, which is no idealism" }
+  phenomenology-c17: { for: "b0f762", label: "Kant's proof refutes the transparent mind and leaves the self-sufficient one" }
+  phenomenology-c18: { for: "22050b", label: "The trace argument and Merleau-Ponty agree on what is refuted, not on what replaces it" }
+  phenomenology-c19: { for: "7d60fc", label: "After the proof the skeptic's starting point is Husserl's Ego as bearer of its past" }
+  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
@@ -306,7 +313,8 @@ claims:
   consciousness-c15: { for: "074101", label: "Theories of consciousness assess different candidate subjects in a language model" }
   consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
   consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
-  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against" }
+  consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
+  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
@@ -315,3 +323,12 @@ claims:
   soul-before-descartes-c5: { for: "c6a3eb", label: "Aquinas's immaterial intellect, performance as evidence, and a physical language model cannot all stand" }
   soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
   soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
+  disputation-c1: { for: "9f8137", label: "Three practices were called disputation, and they differ in who can win and who decides" }
+  disputation-c2: { for: "c16d79", label: "Under Burley's rules a consistent thesis can be defended forever, true or false" }
+  disputation-c3: { for: "901f20", label: "Surviving every objection shows consistency when the objector can use only what the defender grants" }
+  disputation-c4: { for: "a0ebac", label: "Without a judge a disputation yields conditionals, and a determination binds only those who accept the judge" }
+  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand" }
+  disputation-c6: { for: "525cdf", label: "The form favors distinctions, so a divided question is weak evidence of ambiguity" }
+  disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
+  disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
+  disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }

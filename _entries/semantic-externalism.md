@@ -13,6 +13,8 @@ related:
   - self-knowledge
   - transcendental-arguments
   - transcendental-idealism
+  - phenomenology
+  - deleuze-guattari
 positions:
   - author: Kripke
     work: Naming and Necessity
@@ -34,6 +36,11 @@ positions:
     year: 1979
     stance: "What you think depends on how your community talks."
     section: burge
+  - author: Deleuze and Guattari
+    work: A Thousand Plateaus
+    year: 1980
+    stance: "Language passes from one who has not seen to another who has not seen."
+    section: deference
   - author: Putnam
     work: "Reason, Truth and History"
     year: 1981
@@ -179,8 +186,9 @@ claims:
       - "A community is a plurality of speakers, each distinct from the others."
       - "Signs are public items that different speakers can recognize on different occasions."
     section: conflict
+    other_reading: "On the most charitable reading, speakers and signs are themselves effects of discourse, so that calling language communal does not commit its holder to a plurality of independently existing speakers. The entry rejects this as a way out, because a discourse that produces speakers is still something outside any one mind, and that is all the claim requires."
     objections:
-      - "A radical version treats speakers and signs as themselves effects of discourse. The entry does not examine whether that version can be coherently stated."
+      - "Whether the radical version, on which speakers are effects of discourse, can be coherently stated is not examined here."
   - id: semantic-externalism-c9
     claim: "From the thesis that the value of a sign is fixed by its differences from other signs, nothing follows about reality or truth unless one adds that what signs are true of is fixed by their value, and that addition is communal internalism."
     level: 2
@@ -246,8 +254,8 @@ claims:
       - "The thesis is general and so applies to the sentences that state it."
       - "Its holders assert it, and assertion requires determinate content."
     section: more-theory
+    other_reading: "On the most charitable reading the holder does not claim determinate content for the thesis and does not assert it as a theory, as on ironic or therapeutic readings. Derrida's statement that 'the thing itself always escapes' (Speech and Phenomena, p. 104) can be read this way. The entry accepts that the contradiction then disappears, and it rejects the reading as support for the thesis, because a view that makes no determinate claim cannot be cited to show that nothing outside language constrains meaning."
     objections:
-      - "A holder may accept the consequence and deny that she is asserting a thesis, as on ironic or therapeutic readings."
       - "Putnam avoids the consequence by holding that use fixes reference. The entry's answer, that use in the needed sense involves the world, relies on semantic-externalism-c13."
   - id: semantic-externalism-c15
     claim: "Permutation arguments for the indeterminacy of reference hold the truth values of whole sentences fixed, so they cannot show that truth is indeterminate or an illusion."
@@ -267,8 +275,9 @@ claims:
       - "Davidson (1974): attributing beliefs and meanings to others requires interpreting them, and interpretation requires finding them largely right."
       - "Relativists support the thesis of different schemes with described examples."
     section: scheme
+    other_reading: "On the most charitable reading the relativist's examples are of what could not be said before the interpreter learned to say it, since understanding a foreign language is not translating it into one's own (Gadamer, Truth and Method, pp. 305 and 386 of the 2004 printing). On that reading the relativist is not contradicted, and the entry accepts it. The entry rejects it as support for the relativity of truth, because once the interpreter can say what the others say, their statements and hers belong to one language."
     objections:
-      - "Hacking (1982): the differences that matter are in which sentences are candidates for truth or falsehood, and these survive translation."
+      - "Hacking (1982): the differences that matter are in which sentences are candidates for truth or falsehood, and these survive translation. The entry accepts the point as a weaker thesis and does not examine Hacking's further view that a style of reasoning cannot be assessed from outside it."
       - "A moderate relativist claims only partial failure of translation at the margins."
       - "Nagel (1986): the argument ties being a language to being interpretable by us, which is a form of verificationism. The entry grants this."
   - id: semantic-externalism-c17
@@ -319,9 +328,9 @@ problems:
   - id: semantic-externalism-p3
     question: "Do Saussure, Derrida, or Foucault assert that what signs are true of is fixed by relations among signs, or do they set reference aside?"
     kind: textual
-    test: "For each author, a quotation asserting that reference or truth conditions are fixed by the system of signs or by discourse, or a quotation that brackets the referent."
+    test: "For each author, a quotation asserting that reference or truth conditions are fixed by the system of signs or by discourse, or a quotation that brackets the referent. Answers reported on 2026-12-26, none of them yet checked by a reader outside the project: Saussure brackets the referent (structuralism-c1). Foucault sets reference aside as a decision of method (The Archaeology of Knowledge, pp. 47 and 49; continental-tests-3#reference-set-aside). Derrida does neither (Speech and Phenomena, p. 104; continental-tests-3#reference-set-aside). In Of Grammatology he widens 'text' to include what texts are about and does not say that relations among words fix what words are true of (Part I, ch. 2, and Part II, ch. 2, read in a text without page numbers; continental-tests-4#difference)."
     bears_on: [semantic-externalism-c9, semantic-externalism-c10]
-    status: open
+    status: claimed
   - id: semantic-externalism-p4
     question: "Does Putnam say what a speaker who defers to experts about elms has that his machine without sense organs lacks?"
     kind: textual
@@ -411,6 +420,8 @@ In place of the description theory Kripke offered what he insisted was a better 
 Two amendments have become standard, and both matter for [section 5](#communal). Gareth Evans (1973) pointed out that reference can shift along an unbroken chain. "Madagascar" reached Europeans from speakers who used it for part of the African mainland, and by a misunderstanding came to be used for the island. Evans concluded that what a name refers to is the dominant source of the information speakers associate with it, which makes reference depend on a community's continuing dealings with a thing and not only on a first act of naming. And Michael Devitt and Kim Sterelny (1999: ch. 4) pressed what they call the qua problem. A person who points at a sample and introduces a word is in causal contact with an animal, a tiger, a mammal, and a physical object all at once. Something in the namer's thought must settle which of these the word is for, since causal contact alone does not.
 
 Neither amendment restores internalism. On Evans's account, as on Kripke's, a speaker need not know what her name refers to, and the associated information can be largely false. The qua problem shows that the world's contribution always needs some help from the speaker's conception, which is much less than the internalist's claim that the conception fixes the reference without the world.
+
+That help need not be a description that the speaker could state. The respect in which later samples must be like the first may be given by the practice in which the samples figure, that is, by what the stuff is used for and how it is tested. Heidegger distinguishes in this way between taking a thing as something in the course of dealing with it and asserting something of it (1962: SZ 158), and [a test of this entry's claims](continental-tests-3#as-structure) applies the distinction to the qua problem. On that answer, and in the terms of [section 5.3](#deference), the respect of likeness belongs to how a community ties its word to things, and which things are alike in that respect is left to the world.
 
 ### How strong is the case? {#evidence}
 
@@ -535,7 +546,7 @@ Burge's objection and the second of Ludwig's are objections to T2. If perception
 
 The classical skeptical argument has a premise that is seldom stated. It describes a bad case, of dreaming, demon, or vat, and says that in the bad case I would have exactly the beliefs I have now and that they would be false. The first half of this is a claim about content. It says that what I believe is independent of which case I am in, and that is internalism. If externalism is true, the bad case, when it is made global and lifelong, is one in which I would have different beliefs, about different things, and they would be mostly true. The scenario in which *these very beliefs* are all false together cannot then be described.
 
-This does not refute the skeptic, who may reject externalism. It does remove an advantage that the skeptical argument is usually thought to have, which is that it needs no theory and uses only premises that everyone accepts on reflection. If the argument needs a contested theory of meaning, it does not have that advantage. Michael Williams (1991) made the parallel point about the skeptic's assumption that knowledge of experience comes before knowledge of the world, and the externalist arguments make it about content.
+This does not refute the skeptic, who may reject externalism. It does remove an advantage that the skeptical argument is usually thought to have, which is that it needs no theory and uses only premises that everyone accepts on reflection. If the argument needs a contested theory of meaning, it does not have that advantage. Michael Williams (1991) made the parallel point about the skeptic's assumption that knowledge of experience comes before knowledge of the world, and the externalist arguments make it about content. Heidegger had made a similar diagnosis in 1927 without a theory of reference. On his account the problem of the external world assumes a subject enclosed in an inner sphere, whereas Dasein, his term for the kind of being that each of us is, "does not somehow first get out of an inner sphere in which it has been proximally encapsulated" when it directs itself toward something (1962: SZ 62). The entry on [phenomenology](phenomenology#heidegger) examines that route.
 
 How much is excluded depends on the kind of doubt. The table states the result for each. The four questions in its third column are those distinguished in the entry on [the external world](external-world#questions).
 
@@ -574,7 +585,7 @@ Two preliminary points narrow the issue.
 
 The first is that the communal view is not a form of skepticism about the external world. A community is a plurality of speakers, each outside the others, and its signs are public things, sounds and marks, that persist or recur so that different people can recognize them on different occasions. To say that language is communal is already to grant the existence of things outside any one mind. What the view denies is that anything outside the community's practice contributes to what its words mean. In the terms of the entry on the external world, it is a view about Nature and not about Existence.
 
-The second is a dilemma about the inference from the premise that language is a system of differences to the conclusion that it is closed. A structural account of language can say that the *value* of a sign is fixed by its differences from other signs, and leave aside what, if anything, signs refer to. Then it is a theory of one aspect of language, and nothing follows from it about reality or truth. Or it can say that what signs are true of is fixed by their value. Then it is communal internalism, and it faces the arguments below.
+The second is a dilemma about the inference from the premise that language is a system of differences to the conclusion that it is closed. A structural account of language can say that the *value* of a sign is fixed by its differences from other signs, and leave aside what, if anything, signs refer to. Then it is a theory of one aspect of language, and nothing follows from it about reality or truth. Or it can say that what signs are true of is fixed by their value. Then it is communal internalism, and it faces the arguments below. Which course an author takes is a question about texts, and for the three authors most often cited the texts read so far do not show any of them taking the second. Saussure leaves the thing out of his definition of the sign and holds that a relation to a thing is not what makes a sign the sign it is. That is a thesis about the identity of signs, and he does not deny that names refer, as the entry on [structuralism](structuralism#referent) shows from his manuscripts. Foucault sets reference aside and says that he is doing so as a decision of method. He proposes "to dispense with 'things'" in describing discourses (1972: 47), and he grants that discourses designate, adding that what they do "is more than use these signs to designate things" (1972: 49). Derrida's claim that "the thing itself always escapes" (1973: 104) concerns whether an object is ever simply given, and it is not a theory on which signs fix what they are true of. In *Of Grammatology* he takes a third course. He counts what a text is about as itself a chain of references, so that what answers to a sign is always a further sign (1997: Part I, ch. 2, and Part II, ch. 2). This is close to the reply examined in [section 5.4](#more-theory), that the world's contribution to meaning is only more language, and it faces a choice. If "sign" keeps its ordinary sense, the arguments of that section apply to it. If the word is widened to cover everything that can be referred to, the thesis no longer says that language is closed. The passages from Foucault and Derrida were found by two tests of the claims of this encyclopedia, of which [the first](continental-tests-3#reference-set-aside) concerns this entry and [the second](continental-tests-4#difference) reads *Of Grammatology*. The entry on [language and truth](language-and-truth#derrida) discusses the sentence from that book that there is nothing outside the text.
 
 ### Agreement is neither necessary nor sufficient {#consensus}
 
@@ -603,6 +614,8 @@ Three considerations support the view that this is how communal language works i
 *Models of convention.* The best account we have of how a convention of meaning can arise without prior agreement is David Lewis's (1969), developed as a theory of signaling by Brian Skyrms (2010). A sender observes a state of the world and produces a signal, a receiver observes the signal and acts, and both do well when the act suits the state. Regularities that solve this problem are conventions, and they are arbitrary in the sense that others would have served. What a signal means, in these models, is a matter of which states it is correlated with. The communal and the world-involving features are therefore present together from the start, and without the states there would be no problem for the convention to solve.
 
 *Variation.* If the community settles how words are tied to things, communities might settle it somewhat differently, and so might one community for different words or on different occasions. That is what the experimental work reported in [section 2.3](#evidence) finds: some variation between cultures in how names are taken to refer, and sensitivity to context in whether hidden nature or appearance governs a kind term. On the present view this is variation in how words are tied to things, and it is no evidence against the world's part in settling what they are tied to. Measurement is a parallel case: communities adopt different standards of length, and the lengths of things are then not up to them.
+
+The strongest denial that deference ends in things is in Deleuze and Guattari, who hold that passing on what one has been told is the basic function of language. Language, they write, "necessarily goes from a second party to a third party, neither of whom has seen" (1987: 77), and information is only "the strict minimum necessary for the emission, transmission, and observation of orders as commands" (1987: 76). Their example of the minimum is that a hearer must be informed enough not to confuse "Fire!" with "Fore!". The example concedes the point at issue. The two orders differ in what would count as carrying them out, and whether an order has been carried out depends on what was done and not on what anyone goes on to say. So the minimum of information that an order needs already ties its words to things. The entry on [Deleuze and Guattari](deleuze-guattari#compliance) gives this reply in full, and observes that the first sentence quoted argues from the fact that language can pass between parties who have not seen to the conclusion that it must. Their thesis is correct as a description of most words and most speakers. The chain of deference is seldom followed to its end, and a speaker's competence with most of her words consists in passing them on as she received them. The division of linguistic labor implies as much. It adds that where a word does apply to something, the chain reaches someone who deals with the thing, and nothing in their argument shows otherwise.
 
 There is a class of words for which the community settles both questions. Money, marriage, borders, and offices exist only because they are collectively treated as existing, and here communal acceptance helps to constitute the facts and not just the meanings. The limits of that class are the subject of the entry on [social construction](social-construction). Its existence does not support communal internalism for the rest. Even for these words there is a difference between the practice that makes something money and the truth of the claim that this piece of paper is money, which someone can get wrong.
 
@@ -644,7 +657,9 @@ The argument bears on the present question in two ways. First, it blocks the red
 
 The argument has three limits. It assumes that being a language is tied to being interpretable by us, and critics hold that this is a form of verificationism: there might be thinkers whose thoughts we are unable to grasp, as there are surely facts we are unable to grasp (Nagel 1986: ch. 6). Ian Hacking (1982) argued that the interesting historical differences are not failures of translation at all. They are differences in which sentences are so much as candidates for being true or false, which depend on styles of reasoning that come into being at particular times. And McDowell's objection of [section 4.3](#veridical) applies here also: having rejected a content that justifies from outside, Davidson leaves the world with only a causal role.
 
-*This entry's assessment* is that the first limit should be granted and does not help the relativist. Davidson has not shown that there could be no minds beyond our understanding. What he has shown is that no actual case can be produced. Every culture, period, or discipline that has been offered as an example of a different scheme was offered by someone who had understood it well enough to describe what its members believed, and so had translated it. The evidence of human diversity is evidence of different opinions, interests, and classifications within one world, and that is all it could be evidence of.
+*This entry's assessment* is that the first limit should be granted and does not help the relativist. Davidson has not shown that there could be no minds beyond our understanding. What he has shown is that no actual case can be produced. Every culture, period, or discipline that has been offered as an example of a different scheme was offered by someone who had understood it well enough to describe what its members believed, and so had interpreted it. The evidence of human diversity is evidence of different opinions, interests, and classifications within one world, and that is all it could be evidence of.
+
+The assessment leaves room for a weaker thesis, which this entry accepts. Gadamer holds, as Davidson does, that no horizon of understanding is closed to others, and he denies that understanding a foreign language consists in translating it into one's own (2004: 305, 386). If to understand another culture is to learn from it, the interpreter may afterward be able to say things that she could not have said before, and the language in which she describes what its members believe is her language as it is after the learning. The relativist's examples can be read as cases of this kind, and so read they are close to Hacking's point about which sentences are candidates for truth. They do not make truth relative. Once the interpreter can say what the others say, their statements and hers belong to one language, in which they either conflict, so that someone is mistaken, or do not conflict. What Davidson's argument excludes is a scheme that would stay closed to us however much we learned, and the relativity of truth requires a scheme of that kind.
 
 ### What survives of the communal picture {#survives}
 
@@ -709,15 +724,21 @@ Fourth, such a system is not a counterexample to T1. The text it learns from was
 - Davidson, D., 1999, "Reply to A. C. Genova," in Hahn 1999: 192–194.
 - Davidson, D., 2001, *Subjective, Intersubjective, Objective*, Oxford: Clarendon Press.
 - Davies, M., 2000, "Externalism and Armchair Knowledge," in P. Boghossian and C. Peacocke (eds.), *New Essays on the A Priori*, Oxford: Oxford University Press, 384–414.
+- Deleuze, G. and F. Guattari, 1987, *A Thousand Plateaus: Capitalism and Schizophrenia*, B. Massumi (trans.), Minneapolis: University of Minnesota Press. First published in French in 1980.
+- Derrida, J., 1973, *Speech and Phenomena, and Other Essays on Husserl's Theory of Signs*, D. B. Allison (trans.), Evanston, IL: Northwestern University Press.
+- Derrida, J., 1997, *Of Grammatology*, corrected edition, G. C. Spivak (trans.), Baltimore: Johns Hopkins University Press. First published in French in 1967.
 - Devitt, M. and K. Sterelny, 1999, *Language and Reality: An Introduction to the Philosophy of Language*, 2nd edition, Cambridge, MA: MIT Press.
 - Donnellan, K., 1970, "Proper Names and Identifying Descriptions," *Synthese*, 21(3–4): 335–358.
 - Dretske, F., 1981, *Knowledge and the Flow of Information*, Cambridge, MA: MIT Press.
 - Evans, G., 1973, "The Causal Theory of Names," *Proceedings of the Aristotelian Society, Supplementary Volume*, 47: 187–208.
 - Foley, R. and R. Fumerton, 1985, "Davidson's Theism?," *Philosophical Studies*, 48(1): 83–89.
+- Foucault, M., 1972, *The Archaeology of Knowledge*, A. M. Sheridan Smith (trans.), New York: Pantheon.
+- Gadamer, H.-G., 2004, *Truth and Method*, 2nd revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London: Continuum. First published in German in 1960.
 - Genone, J. and T. Lombrozo, 2012, "Concept Possession, Experimental Semantics, and Hybrid Theories of Reference," *Philosophical Psychology*, 25(5): 717–742.
 - Hacking, I., 1982, "Language, Truth and Reason," in M. Hollis and S. Lukes (eds.), *Rationality and Relativism*, Oxford: Blackwell, 48–66.
 - Hahn, L. E. (ed.), 1999, *The Philosophy of Donald Davidson* (Library of Living Philosophers, Volume 27), Chicago: Open Court.
 - Haukioja, J., M. Nyquist and J. Jylkkä, 2021, "Reports from Twin Earth: Both Deep Structure and Appearance Determine the Reference of Natural Kind Terms," *Mind & Language*, 36(3): 377–403.
+- Heidegger, M., 1962, *Being and Time*, J. Macquarrie and E. Robinson (trans.), New York: Harper & Row. First published in German in 1927. Cited by the pages of the German edition (SZ).
 - Jackson, F., 1998, *From Metaphysics to Ethics: A Defence of Conceptual Analysis*, Oxford: Clarendon Press.
 - Kripke, S., 1972, "Naming and Necessity," in D. Davidson and G. Harman (eds.), *Semantics of Natural Language*, Dordrecht: Reidel, 253–355 and 763–769. Reissued as Kripke 1980.
 - Kripke, S., 1980, *Naming and Necessity*, Cambridge, MA: Harvard University Press.
