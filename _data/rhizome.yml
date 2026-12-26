@@ -22,6 +22,7 @@ entries:
   phenomenology: Phenomenology
   deleuze-guattari: Deleuze and Guattari
   functionalism: Minds and Machines
+  soul-before-descartes: The Soul before Descartes
 claims:
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt" }
@@ -270,3 +271,10 @@ claims:
   functionalism-c10: { for: "9cfcef", label: "Lucas and Penrose need a mind that knows its own soundness" }
   functionalism-c11: { for: "5fcffb", label: "A fallible prover with a proof checker is Turing's reply to Gödel made concrete" }
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
+  soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
+  soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
+  soul-before-descartes-c3: { for: "2640d4", label: "The hard problem is the ancient objection to atomism, and it depends on a premise about matter" }
+  soul-before-descartes-c4: { for: "a0653c", label: "Descartes's mind joins four positions that were held separately before him" }
+  soul-before-descartes-c5: { for: "c6a3eb", label: "Aquinas's immaterial intellect, performance as evidence, and a physical language model cannot all stand" }
+  soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
+  soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
