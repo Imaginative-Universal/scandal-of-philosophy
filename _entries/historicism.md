@@ -160,20 +160,21 @@ claims:
       - "The hard problem of consciousness requires that matter be defined by its mathematically describable properties, as the entry on consciousness reports."
       - "Whether a commitment follows from others does not depend on the date at which it is held."
     section: conditions
-    depends_on: [external-world-c1, external-world-c2]
+    depends_on: [external-world-c1, external-world-c2, soul-before-descartes-c3]
     objections:
       - "The conditions of a problem may not be commitments that can be stated as sentences. An understanding of being is not a list of premises, and stating it as premises narrows it."
       - "Only two of the fifteen questions have been examined in this way."
-      - "The report that an objection close to the hard problem was raised against ancient atomism comes from other entries and was not checked for this one. The ancient objection takes life and sentience together as what needs explaining, which the modern problem does not."
+      - "The ancient objection to atomism is taken from the entry on the soul before Descartes and was not checked for this one. It takes life and sentience together as what needs explaining, and Plotinus also directs it at the Stoics, so its condition is wider than atomism."
   - id: historicism-c6
     claim: "Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis."
     level: 5
     status: claimed
     premises:
       - "If a problem has no identity outside the questioning of one tradition, traditions without contact should not arrive at the same problem with the same range of solutions."
-      - "Aristotle and Indian philosophers from Dignāga onward discuss whether awareness of a perception is a further perception, with the same regress and the same two exits, as the entry on the soul before Descartes reports."
+      - "Aristotle and his Latin successors, and Indian philosophers at least from Dignāga, discuss whether awareness of a perception is a further act, with the same regress and the same two exits, as the entry on the soul before Descartes reports."
       - "Vasubandhu's *Twenty Verses* defends the thesis that everything is only appearance by appeal to dreams (Gold 2021)."
     section: independent
+    depends_on: [soul-before-descartes-c2]
     objections:
       - "The comparisons are made by modern readers through translations that already use European vocabulary, so the sameness may be produced by the comparison."
       - "Both cases are reported at second hand. No text was read in Greek, Sanskrit, or Tibetan for this entry."
@@ -296,7 +297,7 @@ problems:
   - id: historicism-p7
     question: "Do the two reported cases of independent emergence hold up in the original texts?"
     kind: textual
-    test: "For the regress about awareness of perception, the passages of Aristotle and of Dignāga and his critics set side by side by a reader of both languages. For Vasubandhu's *Twenty Verses*, a statement of which commitments about what is directly known the text asserts and its Nyāya critics deny, and whether they match the priority thesis."
+    test: "For the regress about awareness of perception, the passages of Aristotle and of Dignāga and his critics set side by side by a reader of both languages. For Vasubandhu's *Twenty Verses*, a statement of which commitments about what is directly known the text asserts and its Nyāya critics deny, and whether they match the priority thesis. The question of transmission from Greece to India is registered separately as soul-before-descartes-p2."
     bears_on: [historicism-c6, historicism-c5]
     status: open
 ---
@@ -603,7 +604,7 @@ The external world is the first example. The entry on that question argues that 
 
 That difference matters, because showing where a commitment came from does not show whether it should be kept. The entry on [consciousness](consciousness#not-ancient) reports that the hard problem appears in the seventeenth century, when Galileo and Descartes define matter by its mathematically describable properties and the qualities of experience are left without a place in nature. It concludes that the problem is historically conditioned and not thereby dissolved, because physics still describes nature in that way. Williams's distinction says why. The practice of describing nature mathematically was reached by a route that the later outlook can vindicate, since mathematical physics explains what Aristotelian natural philosophy explained and much more. Whether this also vindicates the further claim that nature has no other properties is disputed. Husserl denied it in *The Crisis of European Sciences* (1936), and the entry on consciousness takes up the point. But the practice cannot be given up as an inherited prejudice, so the problem that comes with it cannot be dismissed by giving its date. The commitment that produces the problem of the external world was, on Heidegger's own telling, taken over "quite dogmatically." The history of a commitment counts against the problem it produces only in a case of the second kind.
 
-The same entry and the entry on [the soul before Descartes](soul-before-descartes#sentient-from-insentient) supply a further observation. An objection close to the hard problem is reported to have been raised in antiquity against the atomists, who did hold that bodies have nothing but shape, arrangement, and motion. The ancient objection asks how what is alive and sentient can come from what is neither, and so takes life and sentience together, where the modern problem separates them. If the report is correct, a problem of this form appeared where its condition was held, two thousand years before the condition became general, and disappeared from view where the condition was not held. The conditional account predicts this, and an account on which problems belong to epochs does not.
+The same entry and the entry on [the soul before Descartes](soul-before-descartes#sentient-from-insentient) supply a further observation. An objection close to the hard problem was raised in antiquity against the atomists, who did hold that bodies have nothing but shape, arrangement, and motion. The second of these entries cites Galen's *On the Elements according to Hippocrates*, which argues that elements that cannot be altered could never yield pain or perception however they are arranged, and which allows that sensation could arise if the elements really alter and blend. The ancient objection asks how what is alive and sentient can come from what is neither, and so takes life and sentience together, where the modern problem separates them. Plotinus also directs it at the Stoics, whose elements have qualities, so its condition is better stated as the view that the soul is built from lifeless constituents, which atomism holds in the strictest form. A problem of this form therefore appeared where its condition was held, two thousand years before the condition became general, and disappeared from view where the condition was not held. The conditional account predicts this, and an account on which problems belong to epochs does not.
 
 A defender of Heidegger will object that the conditions of a problem are not commitments in the sense of sentences that someone holds. An understanding of being is not a list of premises, and to state it as premises is already to narrow it. The entry grants, with the first thesis, that no statement of a problem's conditions is complete. But the conditions can be stated well enough to be argued over, as Heidegger shows when he states the condition of the external-world problem well enough to reject it.
 
@@ -611,7 +612,7 @@ A defender of Heidegger will object that the conditions of a problem are not com
 
 The stronger version of the second thesis also makes a prediction that can be checked. If a problem has no identity outside the questioning of one tradition, then traditions that had no contact should not arrive at the same problem with the same range of solutions. **Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis.**
 
-The entry on [the soul before Descartes](soul-before-descartes#india) reports the clearest case. Aristotle asks in *De Anima* III.2 whether we perceive that we see by sight itself or by a further sense, and notes that a further sense would start a regress. Indian philosophers from Dignāga in the fifth or sixth century onward argue over whether a cognition is aware of itself or is known by a second cognition, with the same regress brought against the second answer and the same two ways out. No route of transmission from the Greek discussion to the Indian one is known.
+The entry on [the soul before Descartes](soul-before-descartes#india) reports the clearest case. Aristotle asks in *De Anima* III.2 whether we perceive that we see by sight itself or by a further sense, notes that a further sense would start a regress, and concludes that the sense is aware of itself (425b15–17). The other way out, that the further act need not itself be noticed, is taken by his Latin successors, among them Aquinas and Ockham. Indian philosophers at least from Dignāga in the fifth or sixth century argue over whether a cognition is aware of itself or is known by a second cognition, with the same regress brought against the second answer, and the Nyāya school takes the second way out. No route of transmission from the Greek discussion to the Indian one is known.
 
 A second case bears on the project's first question. Vasubandhu's *Twenty Verses*, written in India in the fourth or fifth century, opens with the thesis that "everything in the three realms is only appearance" and defends it against realist objections by appeal to dreams, in which objects appear at definite places and times without existing outside the mind (Gold 2021). The Stanford entry warns that calling this idealism is disputed among interpreters. But the conditional account can say why something like the external-world problem should appear here and not in Greece. The Yogācāra school to which Vasubandhu belonged held, on the usual account, that what is directly known is cognition, and this resembles the priority thesis. Whether the resemblance survives a close reading is registered as an open problem.
 
@@ -695,7 +696,7 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 
 ## Bibliography
 
-**Ancient and classical Indian works.** Aristotle's *De Anima* is cited by book and chapter. Vasubandhu's *Twenty Verses* (*Viṃśikā*) and the views of Dignāga are reported from the secondary sources named in the text.
+**Ancient, medieval, and classical Indian works.** Aristotle's *De Anima* is cited by book, chapter, and Bekker line. Galen, Plotinus, Aquinas, Ockham, Dignāga, and the Nyāya school are reported from the entry on the soul before Descartes, which gives the passages. Vasubandhu's *Twenty Verses* (*Viṃśikā*) is reported from Gold 2021.
 
 ### Primary sources
 
