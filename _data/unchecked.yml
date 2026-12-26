@@ -101,7 +101,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "All three audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the third have passed Lean and have not been audited."
+    - "All four audits reported in the section on the pilot were carried out by an Anthropic model. The corrections made after the fourth have passed Lean and have not been audited."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -117,7 +117,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has passed Lean and has not been audited. Neither is yet in the public repository."
+    - "The logical steps mentioned in note 4 were checked in Lean. The main file has been audited twice by a second Anthropic model. A companion file, on which steps need classical logic, has been audited once. That audit found that the companion file does not show that the entry’s claims, as worded, need classical logic. Neither is yet in the public repository."
 
 social-construction:
   as_of: 2026-12-26
@@ -168,9 +168,9 @@ truth:
   notes:
     - "Most one-sentence accounts of what an author holds rest on general knowledge, among them those of Dummett, Horwich, MacFarlane, Priest, Quine, Russell, Searle, Strawson, Tugendhat, Walker, and Wright."
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
-    - "Three audits by a second Anthropic model found faults in the project’s Lean files or in the reports on them. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
+    - "Four audits by a second Anthropic model found faults in the project’s Lean files or in the reports on them. The latest corrections have passed Lean and have not been audited, and the files are not yet in the public repository. The first claim, on Fitch’s argument, therefore rests on the published proof."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
-    - "The proof mentioned in the section on deflationism was accepted by Lean. What was added to it after the third audit has not been audited, and no one outside the project has confirmed that the formal statement says what the entry says."
+    - "The proof mentioned in the section on deflationism was accepted by Lean. It has been audited by a second Anthropic model, and no one outside the project has confirmed that the formal statement says what the entry says."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
