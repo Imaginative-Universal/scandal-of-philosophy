@@ -72,6 +72,8 @@ module Rhizome
   def build(source, entries)
     labels = File.exist?("#{source}/_data/rhizome.yml") ? YAML.safe_load(File.read("#{source}/_data/rhizome.yml", encoding: "UTF-8")) : {}
     gists = labels["claims"] || {}
+    same = labels["same_person"] || {}
+    name_of = ->(pos) { same[pos["author"]] || pos["author"] }
     warnings = []
 
     docs = entries.map do |front, body|
@@ -83,12 +85,12 @@ module Rhizome
     people = {}
     docs.each do |d|
       (d[:front]["positions"] || []).each do |pos|
-        key, kind = author_key(pos["author"])
+        key, kind = author_key(name_of.(pos))
         person = people[slugify(key)] ||= { id: slugify(key), name: kind == :group ? "#{key} et al." : key, key: key, kind: kind, given: [] }
         next unless kind == :one
         found = d[:bib].find { |s, _, line| s.split.last == key.split.last && normal(line).include?(normal(pos["work"])) } ||
                 d[:bib].find { |s, _, _| s == key }
-        person[:given] << found[1] if found
+        person[:given] << found[1] if found && found[1] !~ /\d/
       end
     end
     counts = Hash.new(0)
@@ -106,7 +108,7 @@ module Rhizome
     people.each_value do |p|
       p[:initial] = p[:given].map { |g| g[0] }.tally.max_by(&:last)&.first
       given = (p[:given] + docs.flat_map { |d| d[:bib].select { |s, g, _| p[:kind] == :one && s == p[:key] && g[0] == p[:initial] }.map { |b| b[1] } }).max_by { |g| g.scan(/[[:lower:]]/).size }
-      p[:full] = given ? "#{given} #{p[:key]}" : p[:name]
+      p[:full] = given && given.split.first != p[:key].split.first ? "#{given} #{p[:key]}" : p[:name]
     end
 
     # Who a text names. Two people with one surname in an entry's bibliography are told apart
@@ -153,10 +155,10 @@ module Rhizome
 
       # A reply such as "Rejects Moore" can only mean someone, so an ambiguous surname there
       # is taken to be the philosopher who holds a position in the same entry.
-      here = (front["positions"] || []).map { |pos| slugify(author_key(pos["author"])[0]) }
+      here = (front["positions"] || []).map { |pos| slugify(author_key(name_of.(pos))[0]) }
       replied = ->(text) { (names.(text) + here.select { |id| text =~ /\b#{Regexp.escape(people[id][:key])}\b/ }).uniq }
       (front["positions"] || []).each do |pos|
-        id = slugify(author_key(pos["author"])[0])
+        id = slugify(author_key(name_of.(pos))[0])
         reply = pos["reply"].to_s
         stances << { p: id, e: slug, w: pos["work"].to_s, y: pos["year"], t: pos["stance"], r: reply, a: replied.(reply) - [id], s: pos["section"], m: names.(pos["stance"]) - [id] }
       end

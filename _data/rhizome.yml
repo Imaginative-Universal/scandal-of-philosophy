@@ -26,6 +26,13 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
   disputation: Medieval Disputation
+# One person whom the entries name in two ways: the longer name, then the one the map uses.
+same_person:
+  Thomas Aquinas: Aquinas
+  G. W. Leibniz: Leibniz
+  Gottlob Frege: Frege
+  Victor Caston: Caston
+  Pietro Pomponazzi: Pomponazzi
 claims:
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
