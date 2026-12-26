@@ -1,0 +1,17 @@
+---
+title: Sources not yet checked
+permalink: /sources/
+---
+<p>The entries are written with a log of which quotations and references were matched against a copy of the source. This page lists what was not, so that you know where to look before relying on a passage. A claim cannot be marked “checked” while a quotation it relies on is listed here.</p>
+<p>For an entry with a log, quotations that are not listed were matched against a copy of the text, a scan, or a reliable work that quotes it. Often only the quoted words were compared, and not the passage around them.</p>
+{% assign list = site.entries | sort: "title" %}
+{% for e in list %}{% if e.status != "placeholder" %}
+{% assign u = site.data.unchecked[e.slug] %}
+<h2 id="{{ e.slug }}"><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></h2>
+{% if u %}
+<p>As of {{ u.as_of | date: "%B %-d, %Y" }}.</p>
+{% if u.quotations %}<h3>Quotations and page numbers</h3><ul>{% for q in u.quotations %}<li>{% include md.html text=q %}</li>{% endfor %}</ul>{% endif %}
+{% if u.works %}<h3>Bibliography details</h3><p>{% include md.html text=u.works %}</p>{% endif %}
+{% if u.notes %}<h3>Descriptions and other limits</h3><ul>{% for q in u.notes %}<li>{% include md.html text=q %}</li>{% endfor %}</ul>{% endif %}
+{% else %}<p>This entry's log has not been added yet, so treat all of its quotations and references as unchecked.</p>{% endif %}
+{% endif %}{% endfor %}

@@ -10,9 +10,27 @@ It begins with two questions. The first is what Kant called the scandal of philo
 
 Both questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, and whether anything beyond language is needed to mean something or to know it.
 
+## What the project is for
+
+The aim is to make progress on these questions, beyond surveying what has been said about them. An entry therefore takes a side. It breaks its conclusion into separate claims, gives the premises of each, and lists the objections it has not answered. It also states the smaller questions that a proof, an experiment, or a close reading could settle, with what would count as an answer.
+{% assign method = site.pages | where: "slug", "method" | first %}{% if method %}
+The reasons for working this way, and the checks planned, are set out in the essay [{{ method.title }}]({{ method.url | relative_url }}).
+{% endif %}
 ## Who writes the entries
 
 The entries are drafted with Claude, an AI model made by Anthropic. No person is named as their author, and each entry says how it was made. An AI model can misquote a text or misstate an argument, so check a quotation or citation against its source before relying on it.
+
+Some of the evidence about language models comes from research by Anthropic, which also made the model that drafts the entries. The entries that rely on that research cite it by name.
+
+## What has been checked
+
+Each claim carries one of five statuses, and it moves up one step at a time.
+
+{% include statuses.html %}
+
+{% assign total = 0 %}{% assign claimed = 0 %}{% for e in site.entries %}{% for c in e.claims %}{% assign total = total | plus: 1 %}{% if c.status == "claimed" %}{% assign claimed = claimed | plus: 1 %}{% endif %}{% endfor %}{% endfor %}{% if total == claimed %}So far every claim on the site has the first status, "claimed."{% else %}Of the {{ total }} claims on the site, {{ claimed }} still have the first status, "claimed."{% endif %}
+
+Many quotations and references have been matched against their sources, and some have not. The page [Sources not yet checked]({{ "/sources/" | relative_url }}) lists the ones that have not, entry by entry.
 
 ## How an entry is laid out
 

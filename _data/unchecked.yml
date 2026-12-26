@@ -1,0 +1,55 @@
+# What each entry's source log says has not been checked. Keyed by slug. Shown on /sources/.
+# `quotations`: quotations and page numbers given from memory. `works`: bibliography items not matched against a record.
+# `notes`: anything else a reader should know. Remove an item once it has been checked.
+external-world:
+  as_of: 2026-12-26
+  quotations:
+    - "Heidegger, *Being and Time*, p. 249 of the Macquarrie and Robinson translation, on the “scandal of philosophy.”"
+  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Burge 1988; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2010 (volume and pages); Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes; Evans 1980; Guyer 1987; Harnad 1990; Heidegger 1927; Jacobi 1787; Kant 2005; McDowell 1994; Pritchard 2016; Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Turing 1950; Williams 1991."
+  notes:
+    - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
+    - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
+grounding-problem:
+  as_of: 2026-12-26
+  quotations:
+    - "Shumailov et al. 2024, “a degenerative process affecting generations of learned generative models.” A search finds the phrase in the article, but the article itself could not be opened."
+    - "Bender et al. 2021, the phrase that ends “any model of the reader’s state of mind.”"
+    - "Lindsey et al. 2025, the exact wording of the prompt about the state containing Dallas."
+    - "Putnam 1981. The wording was checked, but the page numbers are given only to the spreads 10–11 and 12–13."
+  works: "Most likely Block 1986; Burge 2010; Dennett 1987; Dretske 1981; Firth 1957; Harris 1954; Lewis 1979 and 1984; Millikan 1984; Newman 1928; Perry 1979; Putnam 1975; Searle 1980; Sellars 1954; Shea 2018. No item-by-item record was kept for the rest, most of which were checked."
+  notes:
+    - "The accounts of Searle, Sellars, Harris, Firth, Saussure, Dretske, Millikan, Shea, Newman, Lewis, and Burge rest partly on general knowledge."
+    - "Gurnee et al. 2026 is used through its authors’ published summary."
+language-and-truth:
+  as_of: 2026-12-26
+  quotations:
+    - "Kant, *Critique of Pure Reason*, Bxxxix, on the scandal of philosophy."
+    - "Heidegger, *Being and Time*, p. 249, and “Letter on ‘Humanism,’” p. 239."
+    - "Gadamer, *Truth and Method*, p. 474."
+    - "Wittgenstein, *Tractatus* 5.6 and 5.64, and *Philosophical Investigations* §§7 and 43."
+    - "Sellars, “Empiricism and the Philosophy of Mind,” §29."
+    - "Davidson 1974, p. 20."
+    - "Putnam, *Philosophical Papers*, volume 2, p. 227."
+    - "Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
+    - "Lévi-Strauss, p. 11."
+    - "Firth 1957, p. 11."
+    - "Page numbers only, with the wording checked: Saussure; Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
+  works: "Anscombe 1976; Burnyeat 1976; Davidson 1991 (page numbers); Lafont 2000; Kant 1998; the page ranges for Barthes 1977, Foucault 1977, Lacan 1977, and Nietzsche 1954; the English publisher of Lévi-Strauss 1969. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
+  notes:
+    - "Gunkel 2025 and Weatherby 2025 are described from an abstract, a review, an interview, and a news summary. The full texts were not read."
+    - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
+    - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
+self-knowledge:
+  as_of: 2026-12-26
+  quotations:
+    - "Wittgenstein, *Philosophical Investigations* §§199, 201, 202, 241–243, 257, 261, 270, 281, and 580, and Part II, section i."
+    - "Wittgenstein, *Zettel* §§429–431, 541, and 545, and *The Blue Book*, p. 67."
+    - "Sellars, “Empiricism and the Philosophy of Mind,” §18, part of the sentence from §29, and part of §59."
+    - "Descartes, Second Meditation; Locke, *Essay* II.i.4; Hume, *Treatise* 1.4.2.7 and 1.4.6.3."
+    - "Ryle 1949, chapter 6; Evans 1982, p. 225; Kripke 1982, p. 89."
+    - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
+  works: "Most works published before 2023, apart from Johansson et al. 2005, Liang 2020, Nisbett and Wilson 1977, and Schwitzgebel 2008."
+  notes:
+    - "Chalmers 2026 could not be opened. Its view is taken from Beckmann and Butlin 2026 and an online discussion."
+    - "Gopnik and Astington 1988, Gopnik 1993, and Petitmengin et al. 2013 are described from memory."
+    - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
