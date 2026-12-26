@@ -171,7 +171,7 @@ claims:
       - "Kant's forms escape the corresponding objection because they are not acquired from any particular object (B1; transcendental-idealism-c1)."
     logic: classical
     section: trilemma
-    depends_on: [transcendental-idealism-c1, transcendental-idealism-c7]
+    depends_on: [transcendental-idealism-c1]
     objections:
       - "A defender can say that constitution and acquisition concern different levels, as Kant says of the categories, and that the conditions a language supplies are not the vocabulary and grammar a child picks up. The entry's reply is that this gives up the first statement for 'language' in the sense that matters."
       - "The second premise assumes that speakers find things out in a way their language has not already fixed. A defender of the strong thesis denies this, so the premise needs the independent support offered in linguistic-turn-c5."
