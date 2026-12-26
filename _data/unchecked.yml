@@ -186,3 +186,24 @@ linguistic-turn:
     - "Most one- or two-sentence accounts of what an author holds rest on general knowledge, among them those of Apel, Carnap, Friedman, Habermas, Kuhn, Reichenbach, Sellars, and Williams."
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
+structuralism:
+  as_of: 2026-12-26
+  quotations:
+    - "Saussure, *Course in General Linguistics*, p. 80, “a system of pure values which are determined by nothing except the momentary arrangement of its terms,” and the paraphrase of the same page on linguistic and economic value, on which the argument against autonomy partly relies."
+    - "Saussure, *Course*, p. 232, “the true and unique object of linguistics is language studied in and for itself,” and the report that the editors wrote the sentence (Godel 1957, pp. 119 and 181)."
+    - "Paraphrases of the *Course*, pp. 88–89 (chess), 161 (analogy), and 168 (nothing enters a language without being tried in speaking)."
+    - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
+    - "Bloomfield 1933, p. 140, “the statement of meanings is therefore the weak point in language-study.”"
+    - "The page in Ogden and Richards 1923. The wording was checked against a later edition."
+    - "Underwood 2023, “the empirical triumph of theory,” taken over from the entry on language, reality, and truth."
+  secondhand:
+    - "Saussure’s manuscripts on the names of visible things (2006, pp. 70–71) and the French phrase “le fond du langage n’est pas constitué de noms” (2002, p. 230)."
+    - "Benveniste 1971, p. 44, on “a third term,” and p. 110, on leaving “the domain of language as a system of signs.” For the second, only the French original was matched, and the English wording and page are open."
+    - "Hjelmslev 1961, “like one and the same handful of sand.” The page number is open."
+    - "Ricoeur’s phrase “a transcendental philosophy without a transcendental subject,” matched in an encyclopedia article. The essay and page were not seen."
+  works: "Bengio et al. 2003; Benveniste 1971 (pages of the two essays); Bloomfield 1933; Devitt and Sterelny 1999; Godel 1957; Jakobson 1956; Levy and Goldberg 2014 (publication details); Mikolov, Chen, et al. 2013; Mikolov, Yih, and Zweig 2013; Ogden and Richards 1923; Saussure 1959, 1967–1974, and 2002; Trier 1931; Underwood 2023; Vaswani et al. 2017; Weatherby 2025; Weinreich, Labov, and Herzog 1968 (pages). Fifteen other books were confirmed only through published reviews of them."
+  notes:
+    - "The page numbers for most quotations from the *Course* come from standard citations and course readers. The wording was matched against an anthology with its own page numbers."
+    - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
+    - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
+    - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
