@@ -167,13 +167,14 @@ claims:
     level: 1
     status: claimed
     premises:
-      - "Developmental evidence: the ability to ascribe beliefs to oneself arrives with the ability to ascribe them to others (Gopnik and Astington 1988)."
+      - "Developmental evidence: the ability to report one's own earlier belief develops at about the same age as the ability to ascribe a false belief to another person, is correlated with it, and does not come earlier (Gopnik and Astington 1988)."
       - "Sellars (1956, §18): the concept of looking green presupposes the concept of being green."
       - "Davidson 1991: knowledge of one's own mind, of other minds, and of the shared world depend on one another."
     section: verdict-priority
     depends_on: [self-knowledge-c2, self-knowledge-c3, self-knowledge-c10, self-knowledge-c12]
     objections:
       - "The claim does not cover independence. Whether one's states could be as they are with no world is left to the entries on the external world and on semantic externalism."
+      - "The developmental study concerns a child's report of a belief held moments earlier, not of a present belief, so it bears on genetic priority only indirectly."
   - id: self-knowledge-c14
     claim: "The two stages of Sellars's Myth of Jones come apart in the training of a language model: pretraining on text gives the vocabulary of inner episodes with no reporting role, and a limited reporting role appears only with later training by reward and penalty."
     level: 6
@@ -534,7 +535,7 @@ Gazzaniga's studies of patients whose cerebral hemispheres had been surgically s
 
 Carruthers (2011) draws the evidence into a general theory. There is one faculty for attributing mental states, and it is the faculty we use on other people. Turned on oneself, it has more to work with, because it has access to one's sensory states, including imagery and inner speech. But it has no direct access to one's judgments, decisions, and other attitudes. These it must infer, and the inference is swift and unconscious, so that its results seem to be simply noticed. The theory predicts confabulation wherever the available cues mislead, and it predicts that confabulated and accurate self-attributions will feel the same.
 
-Developmental evidence points the same way. Children of about three who cannot yet attribute a false belief to another person also misreport their own beliefs of a moment before. Shown a familiar candy box that turns out to hold pencils, they say that they thought all along that it held pencils (Gopnik and Astington 1988). The ability to ascribe beliefs to oneself and the ability to ascribe them to others arrive together, which is hard to explain if the first is the basis of the second. Gopnik (1993) argued that the impression of direct access to one's own beliefs is an illusion, of the kind an expert has when a practiced inference feels like perception.
+Developmental evidence points the same way, within limits. Gopnik and Astington (1988) showed young children a deceptive object, such as a familiar candy box that turns out to hold pencils, and then asked what they had thought was inside before it was opened. Most three-year-olds answered that they had thought it held what it in fact held, and most five-year-olds answered correctly. Performance on this question was correlated with performance on a question about what another child would think was inside, and on both the change came at about the age of four. The children did somewhat worse on their own earlier belief than on the other child's belief. The study concerns a belief held a few moments earlier and not a present one, and a question about one's own past belief may be harder for reasons of memory or wording. With those limits, it indicates that the ability to ascribe beliefs to oneself develops alongside the ability to ascribe them to others and does not come before it, which is hard to explain if the first is the basis of the second. Gopnik (1993) argued that the impression of direct access to one's own beliefs is an illusion, of the kind an expert has when a practiced inference feels like perception.
 
 ### Current experience {#current-experience}
 
@@ -672,7 +673,7 @@ There is a last point for the language entry. A model's first person is as close
 
 The entry's answer is no. Taking the five senses of [section 1.2](#senses) in turn:
 
-*Genetic priority is false.* Natural expression and perception of the surroundings come first. The ability to ascribe states to oneself arrives with the ability to ascribe them to others ([section 6.2](#choice-blindness)), and the words for one's states are taught by people who can see one's behavior ([section 3.4](#sensations)).
+*Genetic priority is false.* Natural expression and perception of the surroundings come first. The ability to ascribe beliefs to oneself does not develop before the ability to ascribe them to others ([section 6.2](#choice-blindness)), and the words for one's states are taught by people who can see one's behavior ([section 3.4](#sensations)).
 
 *Conceptual priority is false.* The concept of how things look depends on the concept of how they are ([section 4.1](#looks)). The concepts in which sensations are self-ascribed have public standards ([section 3.3](#what-is-public)). The ordering of one's own states in time draws on the representation of outer things ([section 2.3](#kant-assessment)).
 
