@@ -1,0 +1,29 @@
+# Checks the Lean proofs in formal/. It runs when a proof file or this file changes.
+# A claim on the site may say `status: checked` and point to a proof only if this passes.
+name: Check proofs
+
+on:
+  push:
+    branches: [main]
+    paths: ["formal/**", ".github/workflows/proofs.yml"]
+  pull_request:
+    paths: ["formal/**", ".github/workflows/proofs.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Every proof file is listed, and none uses sorry, an added axiom, or native_decide
+        working-directory: formal
+        run: sh check_files.sh
+      - name: Build with Lean, failing on any warning
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal
+          build-args: "--wfail"
+          use-github-cache: false
