@@ -29,6 +29,11 @@ positions:
     stance: "Truths are illusions we have forgotten are illusions."
     reply: Radicalizes Kant
     section: background
+  - author: Peirce
+    work: How to Make Our Ideas Clear
+    year: 1878
+    stance: "Truth is the opinion all who investigate are fated to reach."
+    section: truth-and-hallucination
   - author: Saussure
     work: Course in General Linguistics
     year: 1916
@@ -45,11 +50,21 @@ positions:
     year: 1947
     stance: "Language is the house of being."
     section: background
+  - author: Strawson
+    work: Truth
+    year: 1950
+    stance: "Facts are what true statements state, not things in the world."
+    section: arguments-for
   - author: Wittgenstein
     work: Philosophical Investigations
     year: 1953
     stance: "Meaning is use, woven into shared activity."
     section: background
+  - author: Goodman
+    work: Fact, Fiction, and Forecast
+    year: 1955
+    stance: "Only entrenchment favors 'green' over 'grue.'"
+    section: arguments-for
   - author: Sellars
     work: Empiricism and the Philosophy of Mind
     year: 1956
@@ -60,6 +75,11 @@ positions:
     year: 1960
     stance: "Being that can be understood is language."
     section: background
+  - author: Kuhn
+    work: The Structure of Scientific Revolutions
+    year: 1962
+    stance: "Rival paradigms practice their trades in different worlds."
+    section: arguments-for
   - author: Lacan
     work: Écrits
     year: 1966
@@ -81,6 +101,11 @@ positions:
     year: 1969
     stance: "Discourses form the objects of which they speak."
     section: foucault
+  - author: Quine
+    work: Ontological Relativity
+    year: 1969
+    stance: "Reference is fixed only relative to a background language."
+    section: arguments-for
   - author: Davidson
     work: On the Very Idea of a Conceptual Scheme
     year: 1974
@@ -103,11 +128,32 @@ positions:
     year: 1978
     stance: "Worlds are made by making versions."
     section: formulations
+  - author: Putnam
+    work: Reason, Truth and History
+    year: 1981
+    stance: "We cut the world into objects by choosing a scheme."
+    section: arguments-for
   - author: Baudrillard
     work: Simulacra and Simulation
     year: 1981
     stance: "The map now precedes the territory."
     section: limits
+  - author: Kripke
+    work: Wittgenstein on Rules and Private Language
+    year: 1982
+    stance: "No fact about a speaker settles what the speaker means."
+    section: arguments-for
+  - author: Davidson
+    work: A Coherence Theory of Truth and Knowledge
+    year: 1983
+    stance: "Only a belief can be a reason for a belief."
+    section: arguments-for
+  - author: Lewis
+    work: Putnam's Paradox
+    year: 1984
+    stance: "Natural kinds, not more theory, constrain reference."
+    reply: Answers Putnam
+    section: reference
   - author: Derrida
     work: Limited Inc
     year: 1988
@@ -119,12 +165,28 @@ positions:
     year: 1989
     stance: "The world is out there; truth is not."
     section: formulations
+  - author: Dennett
+    work: Consciousness Explained
+    year: 1991
+    stance: "Human consciousness is a complex of memes."
+    section: arguments-for
   - author: Searle
     work: The Construction of Social Reality
     year: 1995
     stance: "Institutional facts need language; brute facts do not."
     reply: Limits social construction
     section: social-reality
+  - author: Rorty
+    work: Is Truth a Goal of Inquiry?
+    year: 1998
+    stance: "'True' endorses, and cautions that a better audience may differ."
+    section: strongest-version
+  - author: Brandom
+    work: Tales of the Mighty Dead
+    year: 2002
+    stance: "Objects and assertions can be understood only together."
+    reply: Separates dependence of sense from dependence of reference
+    section: strongest-version
   - author: Boghossian
     work: Fear of Knowledge
     year: 2006
@@ -193,10 +255,15 @@ claims:
     premises:
       - "To call a belief an illusion is to say that it falls short of how things are."
       - "Clause (a) of linguistic idealism: there is no way things are apart from the articulations of a language."
+      - "There is only one way things are."
+      - "A statement does not fall short of the very articulation that makes it true."
       - "Clark 1990 on Nietzsche: the early essay convicts human truths of illusion only by keeping the thing in itself as the standard."
     section: self-refutation
     objections:
       - "A defender can retreat to the claim that only the correspondence theory of truth is illusory, asserted as true in a thinner sense. The entry answers that this is no longer the thesis that truth is an illusion, and it has not shown that the weaker thesis is false."
+      - "A perspectivist gives up the premise that there is only one way things are. The entry answers that what is left is a difference between vocabularies in which nobody is deceived, and it has not shown that perspectivism is false."
+      - "A reader of Derrida gives up the premise that a statement does not fall short of what it articulates. The entry answers that this concerns one conception of truth and leaves ordinary truths true, and it has not examined the position at length."
+      - "The formal statement of this argument is being corrected by the method thread, so the list of premises may be incomplete."
   - id: language-and-truth-c3
     claim: "The argument from mediation, carried to its conclusion, removes the contrast between a language and something that the language forms, so it cannot establish that language is the ground of reality."
     level: 3
@@ -207,6 +274,7 @@ claims:
     section: mediation
     objections:
       - "A transcendental version holds only that 'reality apart from language' is an empty phrase, and may deny that it needs the contrast between scheme and content. The entry answers that version in the section on ancestrality."
+      - "Rorty 1989 takes Davidson's argument to support the strongest version of the thesis, which gives up the picture of a language shaping a content. Against that version this claim has no force, and the entry relies on language-and-truth-c19."
   - id: language-and-truth-c4
     claim: "Foucault's objection to 'man' as an empirico-transcendental doublet applies without change to language, so a view that makes a natural language the condition of there being a world of objects is unstable in the way he described."
     level: 3
@@ -218,7 +286,7 @@ claims:
     objections:
       - "Foucault's own argument that the doublet is unstable is disputed, and the entry takes it over without defending it."
   - id: language-and-truth-c5
-    claim: "Read as the claim that conscious thought is made of language or made by language, clause (b) is false of human beings."
+    claim: "Read as the claim that conscious thought is made of language, clause (b) is false of human beings."
     level: 6
     status: claimed
     premises:
@@ -226,7 +294,8 @@ claims:
       - "The brain's language network is largely inactive during such non-linguistic tasks (Fedorenko, Piantadosi, and Gibson 2024)."
     section: without-language
     objections:
-      - "People with aphasia had language before they lost it, so the evidence does not show that such thought could develop without language."
+      - "People with aphasia had language before they lost it, so the evidence does not show that such thought could develop without language. The entry takes up that question in language-and-truth-c18."
+      - "The groups of patients are small, and most of the patients kept some single words (see the language and thought entry)."
   - id: language-and-truth-c6
     claim: "Functioning as true within a regime of truth is different from being true, because Lysenko's doctrine functioned as true by every institutional criterion and failed."
     level: 2
@@ -238,12 +307,13 @@ claims:
     objections:
       - "A defender can describe the abandonment as the victory of a rival regime of truth, such as international genetics. The entry's reply is that the rival's success in the field is what needs explaining."
   - id: language-and-truth-c7
-    claim: "Constitution by language holds of institutional facts and of kinds of people, and does not hold of brute facts."
+    claim: "A practice that could not be carried on without language constitutes institutional facts and the status of being classified as a kind of person; it does not constitute brute facts, and the changes that a classification brings about in the people classified are caused by it."
     level: 0
     status: claimed
     premises:
       - "Searle 1995: institutional facts exist only through collective acceptance, which requires language."
-      - "Hacking 1999: classifications of people change the people classified."
+      - "What constitutes an institutional fact is the practice of treating things in a certain way, and a community can be mistaken about what it accepts (social construction entry)."
+      - "Hacking 1999: classifications of people change the people classified, and the change is a causal effect of being classified."
       - "Boghossian 2006: the date at which a description becomes available is not the date of the fact described."
     section: social-reality
     objections:
@@ -297,22 +367,26 @@ claims:
       - "The outside in these experiments is text written by people and is not the world, so the step to human language at large is an analogy."
       - "Later studies find that sudden collapse is unlikely under realistic conditions, and that the loss of rare material is slow."
   - id: language-and-truth-c12
-    claim: "Truth is something over and above discursive acceptability, because the fabrications of language models are discursively acceptable and false."
+    claim: "The fabrications of language models show that truth is something over and above discursive acceptability only if 'acceptability' is the notion that the defender of the reduction identifies with truth; the argument refutes fluency as that notion, bears on acceptance at a time through language-and-truth-c17, and does not reach acceptance in the long run."
     level: 2
     status: claimed
     premises:
-      - "If truth were nothing over and above discursive acceptability, a discursively acceptable statement could not fail to be true."
-      - "The judicial decisions cited in the brief in Mata v. Avianca were discursively acceptable and did not exist."
+      - "If truth were nothing over and above a given kind of acceptability, a statement acceptable in that way could not fail to be true."
+      - "The judicial decisions cited in the brief in Mata v. Avianca were fluent, were accepted by the lawyers who filed them, and did not exist."
+      - "No defender of the reduction has identified truth with fluency."
     logic: classical
     section: truth-and-hallucination
     objections:
-      - "The second premise uses the word 'false', so a defender of the reduction can say that it assumes what is in question. The entry's reply is the dilemma in language-and-truth-c13."
+      - "The second premise uses the word 'false', so a defender who identifies truth with present acceptance rejects it. The entry's reply is language-and-truth-c17."
+      - "A judicial decision is an institutional fact, and the fabrications were exposed by consulting records, which are texts. A defender can describe the case as one text against an archive. Cases in which the test is not a text, such as a program that fails to run, serve the argument better."
+      - "The method thread's formal check of this argument is being corrected."
   - id: language-and-truth-c13
     claim: "No reading of 'discourse' makes it both true that truth is an effect of discourse and true that language is the ground of truth."
     level: 4
     status: claimed
     premises:
-      - "If 'discourse' means what is said, then truth is not an effect of discourse, by language-and-truth-c12."
+      - "Two situations could be alike in everything that is said in them and differ in what is true."
+      - "If 'discourse' means what is said, then truth is not an effect of discourse, by the first premise and language-and-truth-c12."
       - "If 'discourse' means the whole practice of inquiry, that practice includes looking, measuring, running, and building."
       - "Looking, measuring, running, and building are dealings with things and are not sayings."
     logic: classical
@@ -320,6 +394,7 @@ claims:
     depends_on:
       - language-and-truth-c12
     objections:
+      - "A defender of clause (a) in its simple form denies the first premise, and against that defender the claim adds nothing to language-and-truth-c12 and language-and-truth-c17."
       - "A defender may hold that looking and measuring count as inquiry only under a description, so that they too are discursive. The entry answers a related objection in the section on the outside of the text and has not answered this one directly."
   - id: language-and-truth-c14
     claim: "Text cannot be modeled efficiently without representing how things are separately from what a given speaker would say."
@@ -332,6 +407,7 @@ claims:
     objections:
       - "Levinstein and Herrmann 2025: the probes fail to generalize in basic ways, and may track what is commonly asserted or another correlate of truth."
       - "Later studies find several truth-related directions that vary with subject matter and layer, and probes that fail when a model says what its questioner wants to hear."
+      - "Studies with artificial data reported in the truth entry find that such a representation arises when truthful sources share a way of producing statements, so what is represented may be a kind of source."
       - "The entry marks this claim as a conjecture."
   - id: language-and-truth-c15
     claim: "The position of the subject in discourse, an 'I' with a consistent voice and commitments, can be produced by training on language alone, and this leaves open whether occupying that position is all there is to being a subject."
@@ -359,8 +435,84 @@ claims:
       - language-and-truth-c10
       - language-and-truth-c11
       - language-and-truth-c12
+      - language-and-truth-c17
+      - language-and-truth-c19
     objections:
       - "The view does not settle whether the constraint on language comes from things in themselves or from the human cognitive constitution, which is the question of the external world entry."
+  - id: language-and-truth-c17
+    claim: "No practice can have all three of the following: whatever it accepts at a time is true at that time; it sometimes comes to accept, of something it accepted earlier, that it was not true when it was accepted; and such later verdicts mean what they say."
+    level: 4
+    status: claimed
+    premises:
+      - "If a later verdict that an earlier statement was not true when it was accepted is itself true, and means what it says, then the earlier statement was not true at the earlier time."
+    section: truth-and-hallucination
+    objections:
+      - "A relativist keeps the first two and reads the later verdict as true now and false then. The entry states what that reading costs, which is that no community can be said to have found out that it was wrong, and it has not shown that the cost cannot be borne."
+      - "It has not been shown which defenders of a discourse theory of truth accept that later verdicts mean what they say (language-and-truth-p10)."
+      - "The method thread's formal statement of this result is being corrected."
+  - id: language-and-truth-c18
+    claim: "Read as the claim that language makes the conscious mind, clause (b) is true of a few capacities, of which exact number and the explicit understanding of false belief are the clear cases, and false of experience and of the basic capacities for thought."
+    level: 6
+    status: claimed
+    premises:
+      - "Deaf adults who grew up without a conventional language do not reliably represent exact quantities above three (Spaepen et al. 2011)."
+      - "Speakers of Pirahã, which has no words for exact numbers, match sets exactly only while both sets are in view (Frank et al. 2008)."
+      - "Signers of an early form of Nicaraguan Sign Language did worse on false-belief tasks than later signers with more words for mental states, and improved as they learned such words (Pyers and Senghas 2009)."
+      - "Adults with severe aphasia keep both capacities (language-and-thought-c3)."
+      - "People who grew up without a language, infants, and animals perceive objects, estimate quantities, and form expectations (language and thought entry)."
+    section: without-language
+    depends_on:
+      - language-and-thought-c3
+    objections:
+      - "The patients who calculate use written numerals, so exact arithmetic may still depend on a public notation."
+      - "The findings on false belief rest on small groups."
+      - "Dennett's claim that there is no fact about a person's experience apart from its effects on what the person says and does is not tested by this evidence."
+  - id: language-and-truth-c19
+    claim: "No view can hold all three of the following: every fact holds only relative to some vocabulary's being in use; it is a fact which vocabularies are in use; and no fact holds relative to itself, directly or through other facts, or relative to a series of further facts that never ends."
+    level: 4
+    status: claimed
+    premises:
+      - "If every fact holds only relative to some vocabulary's being in use, and a vocabulary's being in use is a fact, then that fact holds relative to some vocabulary's being in use."
+      - "A series in which each member holds relative to the next either returns to an earlier member or never ends."
+    section: strongest-examined
+    depends_on:
+      - language-and-truth-c4
+      - social-construction-c9
+      - truth-c9
+    objections:
+      - "Rorty declines to state the claim about articulation as a claim of dependence. The entry answers that the thesis that language is the ultimate being behind reality needs the dependence, and it has not shown that Rorty's own position is false."
+      - "A coherentist accepts mutual dependence between language and world and denies that it is vicious. The entry answers that mutual dependence gives up the word 'ultimate', and it has not argued that mutual dependence is false."
+      - "The result has not been stated formally (language-and-truth-p11)."
+  - id: language-and-truth-c20
+    claim: "An account on which 'true' cautions that a later and better audience might not accept a statement cannot keep all three of the following: 'better' is explained without the notion of how things are or of evidence about it; there is a reason to defer to the better audience; and the caution says more than that opinion may change."
+    level: 4
+    status: claimed
+    premises:
+      - "An audience that is only later, larger, or more nearly unanimous gives no reason for deference: the audience for Lysenko's doctrine in 1948 was later and locally larger than the audience for genetics before it."
+      - "If 'better' means better by the standards now held, each period is right by its own standards."
+      - "Rorty 1998, p. 22: the cautionary use of 'true' contrasts present justification with acceptance by a later audience."
+    section: strongest-examined
+    depends_on:
+      - language-and-truth-c6
+    objections:
+      - "Rorty accepts that 'better' means better by our lights and denies that anything more is available or needed. The entry holds that this empties the caution, and it has not shown that he needs the caution to say more."
+      - "The three ways of explaining 'better' that the entry considers may not be all the ways there are (language-and-truth-p12)."
+  - id: language-and-truth-c21
+    claim: "What remains of the strongest version of linguistic idealism, once its appeal to what works is given full weight, is a pragmatist or deflationary view of the concept of truth, and the dispute between that view and a correspondence view is not a dispute about whether language is the ground of reality or whether anything is true."
+    level: 5
+    status: claimed
+    premises:
+      - "The strongest version grants that the world is causally independent of what is said, that statements about the time before language are true, and that the world causes beliefs (Rorty 1989, pp. 5-6)."
+      - "Its account of why some vocabularies are better appeals to what works, and whether something works is not settled by the vocabulary in which the purpose is stated."
+      - "On a pragmatist or a deflationary account a great many statements are true."
+    section: strongest-examined
+    depends_on:
+      - language-and-truth-c19
+      - language-and-truth-c20
+      - truth-c3
+    objections:
+      - "Rorty would deny that the appeal to what works brings in the world as a standard, and the entry's argument on this point is brief."
+      - "The entry does not decide between a correspondence view and its pragmatist and deflationary rivals."
 problems:
   - id: language-and-truth-p1
     question: "Does any single text by Derrida, Foucault, Lacan, Barthes, or Baudrillard assert all three clauses of linguistic idealism?"
@@ -416,11 +568,29 @@ problems:
     test: "A probe trained on one set of topics and tested on held-out statements of both kinds, with an intervention on the probed direction that changes how the model treats them."
     bears_on: [language-and-truth-c14]
     status: open
+  - id: language-and-truth-p10
+    question: "Does any defender of a discourse theory of truth accept that a later verdict on an earlier claim means what it says?"
+    kind: textual
+    test: "For Foucault, Kuhn, and Rorty, a passage that treats the later rejection of an accepted statement as showing that it was false when accepted, or a passage that reads such verdicts as true only from the later standpoint."
+    bears_on: [language-and-truth-c17]
+    status: open
+  - id: language-and-truth-p11
+    question: "Can the dependence problem be stated formally so that exception, regress, circle, and declining the question are shown to be the only ways out?"
+    kind: theorem
+    test: "A statement in Lean with a relation of dependence on facts, showing that universal dependence on facts of use, the factuality of use, and well-foundedness are jointly inconsistent on a non-empty domain, with a model for each pair of the three."
+    bears_on: [language-and-truth-c19]
+    status: open
+  - id: language-and-truth-p12
+    question: "Does Rorty say what makes a later audience better without using a notion of evidence, of information, or of how things are?"
+    kind: textual
+    test: "The passages in Rorty 1998 and in his replies to Putnam that give the criterion, each classified by whether it mentions evidence, information, or success in coping."
+    bears_on: [language-and-truth-c20]
+    status: open
 ---
 
 Post-structuralism is the name given, mostly by its English-speaking readers, to a body of French thought of the 1960s and 1970s associated with Jacques Derrida, Michel Foucault, Jacques Lacan, Roland Barthes, and others. Its central claims concern language: that signs have meaning through their relations to other signs, and not through a prior tie to things or to ideas; that there is no access to the world, or to oneself, that does not pass through signs; that the speaking subject is a product of language and not its origin; and that what counts as true is settled within historically specific practices of discourse. Many readers have taken these claims to lead to a stronger thesis, here called *linguistic idealism*: that language, a communal and cultural formation, is the ultimate being behind both external reality and consciousness, and that truth is an illusion which language produces.
 
-This entry separates the claims, traces them from Kant's "scandal of philosophy" through Saussure to their post-structuralist forms, and sets out the arguments on each side. It reaches two conclusions about the tradition: that the more modest claims are defensible, and some of them now well confirmed, and that the strong thesis does not follow from them. None of the canonical authors asserted the strong thesis without qualification, and Derrida and Foucault each disowned it in so many words.
+This entry separates the claims, traces them from Kant's "scandal of philosophy" through Saussure to their post-structuralist forms, and sets out the arguments on each side. It reaches two conclusions about the tradition: that the more modest claims are defensible, and some of them now well confirmed, and that the strong thesis does not follow from them. None of the canonical authors asserted the strong thesis without qualification, and Derrida and Foucault each disowned it in so many words. The entry also states the strong thesis in the strongest form it can find, one that grants that the world is causally independent of what is said about it, and argues that this form fails as well. What it leaves standing is a defensible view about the concept of truth, and that view is no longer a thesis about language.
 
 The entry then takes up a question that the tradition could not have posed. Large language models are built, at least initially, from text alone, by learning to predict signs from other signs. They are the nearest thing there has been to an entity that has only the text, and so they offer something close to an experiment on what a system of signs, taken by itself, contains. The entry argues that the experiment confirms some of the post-structuralist claims and counts against others. It confirms that differential relations among signs carry far more of meaning than critics of structuralism allowed, and that text functions without an author standing behind it. It counts against the claims that the text has no outside and that truth is an effect of discourse. The entry takes a side: its last two sections state the assessment as an argued position, mark which parts of it are conjecture, and list the questions that remain open.
 
@@ -437,11 +607,11 @@ The phrase "the post-structuralist view of language" covers at least six theses 
 5. **The politics of truth.** What counts as true in a society is produced by rule-governed procedures that are bound up with relations of power. There is no standpoint outside all such procedures from which truths can simply be read off.
 6. **Linguistic idealism.** Language, a communal and cultural formation, is the ultimate being behind (a) external reality and (b) consciousness, and (c) truth is an illusion.
 
-The phrase "the ultimate being behind" in thesis 6 can be taken causally, constitutively, transcendentally, or epistemically. On the causal reading the thesis is absurd, and nobody has held it: no one thinks that sentences raised the Andes. The epistemic reading, on which all our access to reality runs through language, is thesis 2 and falls short of thesis 6. The live readings are the other two. On the constitutive reading, for there to be objects, kinds, and facts just is for a language to be articulated in a certain way. On the transcendental reading, language is the condition under which anything can be an object for us at all, so that a reality "apart from language" is not something that can be meaningfully spoken of, let alone known.
+The phrase "the ultimate being behind" in thesis 6 can be taken causally, constitutively, transcendentally, or epistemically. On the causal reading the thesis is absurd, and nobody has held it: no one thinks that sentences raised the Andes. The epistemic reading, on which all our access to reality runs through language, is thesis 2 and falls short of thesis 6. The live readings are the other two. On the constitutive reading, for there to be objects, kinds, and facts just is for a language to be articulated in a certain way. On the transcendental reading, language is the condition under which anything can be an object for us at all, so that a reality "apart from language" is not something that can be meaningfully spoken of, let alone known. The strongest version of the thesis, set out [below](#strongest-version), is a refinement of the transcendental reading.
 
 The words "communal and cultural" separate linguistic idealism from the subjective idealism of Berkeley, because a language is not in any individual's mind. As Saussure put it, language "is not complete in any speaker; it exists perfectly only within a collectivity" (1959 [1916]: 14). Linguistic idealism is therefore an idealism of the collective, nearer to Hegel's objective spirit than to Berkeley's ideas. It cannot be answered by pointing out that the world does not depend on what any one person thinks. It also makes the individual mind as much a product of language as the object is, which is why clauses (a) and (b) of the thesis are usually held together.
 
-As for the relations among the six, theses 1 to 5 can all be held without thesis 6. The passage from them to thesis 6 needs four further inferences: from mediation to constitution; from the differential character of meaning to the absence of reference; from the contingency of our categories to the making of what they categorize; and from the politics of what passes for true to the unreality of truth. Each is examined in [the section on objections](#objections). Much of the debate over "postmodernism" consisted of critics attacking thesis 6 while defenders retreated to theses 1 to 5, and it is one aim of this entry to keep the two apart.
+As for the relations among the six, theses 1 to 5 can all be held without thesis 6. The passage from them to thesis 6 needs five further inferences: from mediation to constitution; from the differential character of meaning to the absence of reference; from the contingency of our categories to the making of what they categorize; from the public origin of our concepts of the mind to the making of the mind by language; and from the politics of what passes for true to the unreality of truth. Each is examined in [the section on objections](#objections). Much of the debate over "postmodernism" consisted of critics attacking thesis 6 while defenders retreated to theses 1 to 5, and it is one aim of this entry to keep the two apart.
 
 ## From Kant's scandal to the linguistic turn {#background}
 
@@ -473,7 +643,7 @@ In this account the referent is set aside; it is not denied. Saussure's definiti
 
 The doctrine of value, for its part, can be read in two ways. On the moderate reading, meanings are not atoms: to know what "red" means is to know where it stands among "orange," "crimson," "pink," and the rest. On the radical reading, the concepts themselves have no basis outside the system: each language divides an undifferentiated mass as it happens to, and nothing constrains the division. The nebula passage favors the radical reading, and that is the reading the post-structuralists inherited. The distinction matters because the evidence considered [below](#outside-the-text) bears on the two readings differently.
 
-Structuralism carried the method into anthropology, literary study, and psychoanalysis. A parallel line in American and British linguistics turned it into a research program: Harris (1954) proposed that the distribution of a word across contexts is the key to its meaning, and Firth gave the idea its slogan, "You shall know a word by the company it keeps" (1957: 11). That line leads to the vector representations of words on which language models are built (Sahlgren 2008; Gastaldi 2021), a connection taken up [below](#differential-meaning).
+Structuralism carried the method into anthropology, literary study, and psychoanalysis. A parallel line in American and British linguistics turned it into a research program: Harris (1954) proposed that the distribution of a word across contexts is the key to its meaning, and Firth gave the idea its slogan, "You shall know a word by the company it keeps!" (1957: 11). That line leads to the vector representations of words on which language models are built (Sahlgren 2008; Gastaldi 2021), a connection taken up [below](#differential-meaning).
 
 ## The post-structuralist radicalization {#post-structuralism}
 
@@ -531,19 +701,36 @@ The nearest approaches to an outright statement are Lacan's sentence about the w
 
 He adds that "there is nothing beyond vocabularies which serves as a criterion of choice between them" (1989: 80). Rorty's case shows that the three clauses can come apart, so that each has to be assessed separately.
 
-### Five arguments {#arguments-for}
+### The arguments at full strength {#arguments-for}
 
-Five arguments lead toward thesis 6. Each has real force, and two of them, the first and the fourth, are accepted in some form by many philosophers who are not idealists.
+Five arguments lead toward thesis 6. Each is given first in its simple form and then in the strongest form the literature provides. The first and the fourth are accepted in some form by many philosophers who are not idealists.
 
-**The argument from mediation.** To say how things are, one must use some language. To check a language against reality, one would have to apprehend reality without any language and then compare the two. There is no such apprehension. So the idea of reality as it is apart from language cannot be given any content, and the world that our statements answer to is always the world as some language articulates it.
+**The argument from mediation.** To say how things are, one must use some language. To check a language against reality, one would have to apprehend reality without any language and then compare the two, and there is no such apprehension. In this form the argument invites the reply that a means of access does not make what it gives access to. The stronger form comes from Sellars, who gave the name "the Myth of the Given" to the idea that something could be present to the mind apart from all concepts and still serve as a reason for a belief (1997 [1956]). A reason has to imply some claims and exclude others, and only what already has the form of a claim can do that. Davidson drew the consequence that "nothing can count as a reason for holding a belief except another belief" (1986: 310), and McDowell (1994) the further one that experience can justify a belief only if experience is itself conceptual. The idealist concludes that the world enters our reasoning only in a form that language has given it. Whatever lies beyond that form may act on us causally, but it can neither justify nor refute anything we say.
 
-**The argument from differential meaning.** A sign has its meaning only through its differences from other signs. Those differences are internal to the system. So nothing outside the system enters into what a sign means, and what we call reference is an effect produced inside the system.
+**The argument from differential meaning.** A sign has its meaning only through its differences from other signs, and those differences are internal to the system, so nothing outside the system enters into what a sign means. The obvious reply is that words are also tied to things by reference. Two arguments from analytic philosophy are directed at that reply. Quine argued that all the evidence there could be for translating a language leaves it open whether one of its words refers to rabbits or to undetached parts of rabbits, and that the objects a theory speaks of can be exchanged for others while every sentence keeps its truth value. What a word refers to can therefore be stated only relative to a background language, as a position can be given only relative to a system of coordinates (1969). Putnam (1981) turned the point against the realist. Even an ideal theory, one that passed every test we could apply, would come out true on some assignment of things to its words. The realist's thought that such a theory might still be false requires that reference be fixed by something beyond all use and all theory, and any proposal about what fixes it is, in the phrase the debate made standard, "just more theory" (see [semantic externalism](semantic-externalism#more-theory)). On this view the sentence "'elm' refers to elms" is a truth stated inside the language, and it does not report a connection between the language and something outside it.
 
-**The argument from the contingency of categories.** Languages and periods classify differently, and there is no neutral standpoint from which to say that one classification is the right one. So classes are the products of classifying. To be an object is to be an object of some kind, so objects are products of classifying too.
+**The argument from the contingency of categories.** Languages and periods classify differently, and there is no neutral standpoint from which to say that one classification is the right one. Several results sharpen the point. Goodman defined a predicate "grue," which applies to a thing examined before some future time if the thing is green, and to any other thing if it is blue. Every emerald examined so far is grue as well as green, so the evidence supports "all emeralds are grue" exactly as well as it supports "all emeralds are green," and no rule of logic separates the two. Goodman's answer was that "green" is the better *entrenched* predicate, meaning that it has in fact been used in more past predictions (1983 [1955]). If that is the whole answer, then which regularities count as laws depends on the history of a community's usage. Putnam (1987) gave a simpler case. Take a world of three individuals and ask how many objects it contains. One way of counting says three; a logician who counts every sum of individuals as a further object says seven; and nothing in that world decides between the two ways of counting. Putnam concluded that we "cut up the world into objects when we introduce one or another scheme of description" (1981: 52). Kuhn argued that the classifications of the sciences are themselves replaced in revolutions, so that "the proponents of competing paradigms practice their trades in different worlds" (1970 [1962]: 150). Lastly, the facts to which the realist says true statements correspond appear to be modeled on sentences. Strawson (1950) argued that a fact is not an item in the world alongside things and events. It is what a true statement states, and statements and facts fit one another because the notion of a fact is formed from that of a true statement. A world that is "the totality of facts, not of things" (Wittgenstein 1961 [1921]: 1.1) is then a world with the form of what can be said.
 
-**The argument from the publicity of mind.** A person's inner life is identified, even by that person, through concepts. Concepts are acquired by learning a public language. The "I" itself is a linguistic function. So consciousness, insofar as it is anything determinate, is an achievement of language.
+**The argument from the publicity of mind.** A person's inner life is identified, even by that person, through concepts, and concepts are acquired by learning a public language. Sellars (1997 [1956]) argued that our idea of an inner episode of thinking is modeled on overt speech, and that a first-person report of a thought is a learned use of that model and not the reading of something given. Davidson (1975) held that a creature has beliefs only if it has the concept of belief, which includes the idea of being wrong, and that this concept is available only to a creature that interprets the speech of others. Dennett (1991) extended the argument from thought to consciousness. On his account the stream of reportable experience, and the self to which it seems to belong, are products of habits that a child acquires along with language and culture: "Human consciousness is *itself* a huge complex of memes" (210). He adds that there is no fact about what a person experienced apart from the effects of the experience on what the person goes on to do and say. There is also evidence that particular capacities are acquired only with a language. Deaf adults in Nicaragua who grew up without a conventional language, and who communicate with gestures of their own invention, do not reliably represent exact quantities above three (Spaepen et al. 2011). The first generation to use the new Nicaraguan Sign Language, which at that stage had few signs for mental states, did worse on tests of understanding false beliefs than younger signers whose language had more, and improved as they acquired those signs (Pyers and Senghas 2009). The argument concludes that consciousness, insofar as it is anything determinate, is an achievement of language.
 
-**The genealogical argument.** The history of what has been held true shows that it depends on institutions and interests. The best explanation of why a statement counts as true in a society always cites that society's regime of truth. Truth as a property over and above counting as true adds nothing to the explanation. So there is no reason to believe in such a property, and the belief in it is an illusion.
+**The genealogical argument.** The history of what has been held true shows that it depends on institutions and interests, and the best explanation of why a statement counts as true in a society cites that society's regime of truth. The stronger form of the argument concerns meaning. Kripke (1982) found in Wittgenstein an argument that no fact about a speaker settles what the speaker means by a word, since everything the speaker has so far done and thought fits indefinitely many rules, and if that is so "the entire idea of meaning vanishes into thin air" (22). The solution that Kripke attributes to Wittgenstein gives up the idea that a statement about meaning is made true by a fact. Such a statement instead has conditions under which a community is entitled to assert it, and the chief condition is that the speaker's responses agree with those of everyone else. Boghossian (1989) showed how far this reaches, although he took the result to refute the view: whether any sentence is true depends on what it means, so if there is no fact about meaning there is no fact about the conditions under which any sentence is true. What is left in the place of truth is assertibility within a community's practice. Deflationary theories of truth reach a similar conclusion more directly. They hold that to call a statement true is only to assert it again, and that "true" names no property that could explain anything. Rorty put the two together in the remark that truth is "what our peers will, *ceteris paribus*, let us get away with saying" (1979: 176). If that is right, truth as a property over and above counting as true adds nothing to any explanation, and the belief in it is an illusion.
+
+### The strongest version {#strongest-version}
+
+None of these arguments shows that words made the Andes, and the strongest version of the thesis does not say that they did. It can be assembled from Rorty, from Putnam's work of the 1980s, and from Goodman. It begins with three concessions. The world is causally independent of us: in the passage [quoted above](#formulations) Rorty says that the world is out there, and he explains that most things in space and time are effects of causes that do not include human mental states (1989: 5). Statements about the time before there was language are true. And the world acts on what we say: "The world can, once we have programmed ourselves with a language, cause us to hold beliefs" (1989: 6).
+
+It then asserts four things.
+
+1. *Articulation.* The world is not divided into objects, kinds, and facts apart from some vocabulary. There is therefore no fact about which vocabulary divides the world as it is divided in itself.
+2. *Justification.* Reasons hold only among things that are said. The world causes beliefs and does not justify them: "The world does not speak. Only we do" (Rorty 1989: 6).
+3. *The self.* The subject who has reasons, with its beliefs and its sense of an inner life, is formed by acquiring a vocabulary and is as contingent as the vocabulary is.
+4. *Truth.* Since nothing articulate stands outside all vocabularies for statements to match, truth as correspondence to the way the world is in itself is an illusion. The word "true" stays in use for endorsing statements and for a caution: to say that a statement is justified but might not be true is to say that a later and better audience might not accept it (Rorty 1998: 22).
+
+So stated, the thesis is that vocabularies, which are communal and historical, are the source of every articulation of reality and of the self, and that truth in the realist's sense is an illusion. It gives up the claim that language produces what there is. It keeps the claim that whatever has a form that can be known, stated, or reasoned from has that form from language.
+
+This version has an answer to most of the standard objections. It is not refuted by the observation that it claims to be true, because it claims truth only in the sense of its fourth clause. It does not argue, as Stove's Gem does, from the fact of mediation to the unknowability of things; it argues that the notion of the world's own articulation has no use. Statements about the distant past are true by its lights. Failed harvests and fallen bridges are among the ways in which the world causes us to change what we say. It accepts the externalist's chains of use as part of the best current account of how words work, and adds that this account is stated in a vocabulary like any other. It also claims as allies some of the philosophers most often cited against it. Rorty took Davidson's argument against conceptual schemes to support his own view (1989: chapter 1), and Davidson had written in that argument that "nothing, however, no thing, makes sentences and theories true" (1974: 16).
+
+A similar position should be distinguished from this one. Brandom (2002: chapter 6) defends what he calls objective idealism: the concepts of an object and of a fact cannot be grasped without grasping the concepts of naming and of asserting, and the dependence runs the other way as well. He distinguishes this dependence of sense from a dependence of reference, and he denies that it implies that without users of concepts there would be "no objects, facts, or laws." Objective idealism in his sense is compatible with everything this entry says against the strong thesis.
 
 ## Objections {#objections}
 
@@ -555,19 +742,25 @@ There are two standard replies. One is that the thesis is not asserted as a trut
 
 The objection bears on clause (c) alone, and leaves theses 1 to 5 and clauses (a) and (b) untouched. A more exact form of it was made by Clark (1990) about Nietzsche. To call truth an illusion is to say that our truths fall short of some standard. In Nietzsche's essay the standard is agreement with the thing in itself. He retains Kant's unreachable reality as the standard, and counts human truths as illusions because they fail to match it. Take the thing in itself away, as Nietzsche later did, and the charge of illusion lapses, because nothing remains for our truths to be false to. What is left are human truths, hard won and fallible, and Williams (2002) argues that the mature Nietzsche is on that account an ally of truthfulness and not its enemy.
 
-Clause (c) is therefore unstable, because it needs the contrast between appearance and reality that the rest of thesis 6 denies. A consistent position must either keep an unreachable reality, in which case it is a skepticism and not an idealism, or give it up, in which case "illusion" has lost its sense. A defender can retreat to the claim that only the correspondence theory of truth is an illusion, and assert that claim as true in some thinner sense. That is a thesis about theories of truth, which many philosophers who are not idealists accept, and it leaves ordinary truths where they were. The entry on [truth](truth) pursues the matter.
+Clause (c) is therefore unstable, because it needs the contrast between appearance and reality that the rest of thesis 6 denies. The conflict between clauses (c) and (a) depends on further premises, among them that there is only one way things are and that a statement cannot fall short of the very articulation that makes it true, and a defender can escape by giving one of them up. The first way out keeps a reality that no language articulates, and then the position is a skepticism and not an idealism. The second gives up the charge of illusion. The third is perspectivism, which denies that there is one way things are and says that the truths of each vocabulary fall short when they are measured by another vocabulary. Perspectivism is consistent, but on the perspectivist's own account a rival vocabulary has no authority over the one it is used to measure, and the truths of each vocabulary fall short by the other's measure and never by their own. What the position describes is a difference between vocabularies, and "illusion" is the wrong word for a difference. Nietzsche drew that consequence himself: "With the true world we have also abolished the apparent one" (1954 [1889]: 486).
+
+The fourth way out is the nearest to Derrida. It denies that a statement ever coincides with what it articulates. No outside standard is needed on this view, because the shortfall is internal to language: a sign has its meaning from other signs and from uses still to come, so that what a statement means is never complete at the time it is made. The truth that philosophers have wanted, in which a meaning is fully present and fully matched by what there is, is on this view not to be had. The position is consistent, and it concerns one conception of truth. It does not imply that the statement that the Andes are older than writing is anything other than true, and Derrida drew no such conclusion. He wrote that his work does not contest the value of truth and sets it in wider contexts (1988: 146).
+
+A related retreat is the fourth clause of [the strongest version](#strongest-version). A defender can say that only truth as correspondence is an illusion, and can assert this as true in a thinner sense, on which to call a statement true is only to assert it. On that thinner account the statement that nothing is true cannot be held consistently, since by the same account it commits its holder to denying every statement together with its negation (see [truth](truth#illusion-deflationism)). The statement that no sentence corresponds to anything is consistent and leaves every ordinary truth true. The retreat therefore succeeds, at the price of becoming a thesis about theories of truth, one that many philosophers who are not idealists accept. The entry on [truth](truth#stateability-result) argues that "truth is an illusion" can be stated as a thesis about truth only by someone who takes truth to be correspondence, and it sets out [what the arguments from self-refutation establish](truth#verdict) and what they leave open.
 
 ### From mediation to constitution {#mediation}
 
 The argument from mediation moves from "we have no access to things except through language" to "things are constituted by language." Stove called arguments of this shape "the Gem," and proposed this one as the worst argument in the world: we can know things only as they are related to us, under our forms of perception and understanding, so we cannot know things as they are in themselves (Stove 1991; Franklin 2002). Franklin compares it to "We have eyes, therefore we cannot see." That one must use eyes in order to see does not show that what is seen is made by eyes, and that one must use words in order to say how things are does not show that how things are is made by words.
 
-The idealist has a better version, which does not say that mediation distorts. It says that the notion of an unmediated reality is empty, so that nothing remains for language to be compared with or answerable to. Davidson's reply (1974) is the argument on which the assessment below chiefly relies. He agrees that the notion of an uninterpreted reality, a neutral content waiting to be organized, is empty. (Saussure's shapeless mass waiting to be divided by a language is a picture of exactly this kind; see [semantic externalism](semantic-externalism#scheme).) But he points out that the notion of a language or conceptual scheme that does the organizing falls along with it. And when both go, the result is not that the world turns out to be made by the scheme:
+The idealist has a better version, which does not say that mediation distorts. It says that the notion of an unmediated reality is empty, so that nothing remains for language to be compared with or answerable to. Davidson's reply (1974) is the best known. He agrees that the notion of an uninterpreted reality, a neutral content waiting to be organized, is empty. (Saussure's shapeless mass waiting to be divided by a language is a picture of exactly this kind; see [semantic externalism](semantic-externalism#scheme).) But he points out that the notion of a language or conceptual scheme that does the organizing falls along with it. And when both go, the result is not that the world turns out to be made by the scheme:
 
 > In giving up the dualism of scheme and world, we do not give up the world, but re-establish unmediated touch with the familiar objects whose antics make our sentences and opinions true or false. (1974: 20)
 
 Linguistic idealism, as the positive thesis that language is the being behind reality, needs language on one side and something formed by it on the other. The argument from mediation, taken to its conclusion, removes that picture. Wittgenstein had noticed the same structure in another case: solipsism, strictly followed through, coincides with pure realism (1961 [1921]: 5.64). Linguistic idealism, strictly followed through, coincides with realism about the things we talk about. McDowell (1994) draws a similar moral: one can hold that the conceptual has no outer boundary without holding that thinking makes the world.
 
 What survives of the argument is thesis 2 together with the rejection of a view from nowhere. That is a substantial result, and it is compatible with our sentences being true or false of mountains.
+
+The argument settles less than it seems to, however, because the strongest version of the thesis accepts it and counts Davidson as an ally. Davidson's argument removes the picture of a language giving shape to a formless content. It does not remove the claim that nothing articulate lies outside what can be said, which is examined [below](#strongest-examined).
 
 ### Sense, reference, and the division of linguistic labor {#reference}
 
@@ -576,6 +769,8 @@ The argument from differential meaning assumes that only what is internal to the
 Putnam added the *division of linguistic labor*. Most speakers cannot tell an elm from a beech, yet they refer to elms when they say "elm," because they use the word in deference to those who can tell. Burge (1979) extended the point: what a person thinks, and not only what the person's words mean, depends on the usage of the community.
 
 Semantic externalism agrees with the post-structuralists that meaning is communal and is not lodged in the individual mind, and that it is not a matter of what is present to consciousness. It disagrees that the community's language is closed on itself, because the chain of deference ends with people who handle elms. On the externalist account meaning is communal and world-involving at once. Davidson (1991) gave the general form in his image of triangulation: two creatures can mean the same thing by their words only if they respond to one another and to an object they share, so that communication requires a common world. Davidson went further and held that without such communication there is no thought at all. The present argument does not need that stronger claim, and the evidence [below](#without-language) counts against it. The entry on [semantic externalism](semantic-externalism) sets out the details, including why a community's agreement is [neither necessary nor sufficient](semantic-externalism#consensus) for reference and how [deference ends in things](semantic-externalism#deference).
+
+The stronger form of the argument, from Quine and from Putnam's reasoning about models, grants all of this and replies that the externalist's account of reference is one more theory, whose words can be reinterpreted like any others. Lewis (1984) answered that the reply misdescribes the proposal. The externalist says that reference is constrained by a relation between the use of a word and things. The constraint is that relation and not the sentence in which we describe it, so an assignment of things to words that violates the constraint is unintended whether or not the sentence describing the constraint can be reinterpreted so as to come out true ([semantic externalism](semantic-externalism#more-theory) sets out the exchange). A second answer applies to Quine and Putnam alike. If nothing settles what any word refers to, then nothing settles what the words of their own arguments refer to, "rabbit" and "model" among them. Quine accepted this and said that in practice the regress of background languages ends when we acquiesce in our mother tongue and take its words at face value (1969: 49). To take the words of one's own language at face value is to use "rabbit" for rabbits, and the externalist asks for nothing more than an account of how that use came about.
 
 ### Ancestrality and the doublet {#ancestrality}
 
@@ -589,11 +784,13 @@ Second, languages are many, and if each is a transcendental condition, there are
 
 ### Thought and experience without language {#without-language}
 
-The argument from the publicity of mind predicts that where language is absent or destroyed, determinate thought and experience will be absent too. The evidence is against the prediction: people with severe aphasia, who can neither produce nor understand language, can still do arithmetic, reason about causes, understand what other people believe and intend, and find their way around. In healthy adults the network of brain regions that processes language is largely inactive during such non-linguistic tasks (Fedorenko and Varley 2016). Fedorenko, Piantadosi, and Gibson (2024) conclude from this and other evidence that language is primarily a tool for communication and not the medium of thought. Infants and many animals perceive objects, track quantities, and form expectations with no language at all.
+The argument from the publicity of mind predicts that where language is absent or destroyed, determinate thought and experience will be absent too. Where language is destroyed, the prediction fails. People with severe aphasia, who can neither produce nor understand sentences, can still do arithmetic, reason about causes, understand what other people believe and intend, and find their way around. (Most of the patients studied kept some single words, and those who calculate do so with written numerals; [language and thought](language-and-thought#loss-limits) discusses what this limit means.) In healthy adults the network of brain regions that processes language is largely inactive during such non-linguistic tasks (Fedorenko and Varley 2016). Fedorenko, Piantadosi, and Gibson (2024) conclude from this and other evidence that language is primarily a tool for communication and not the medium of thought.
 
-Clause (b), read as the claim that conscious thought is made of language or made by language, is therefore false of human beings.
+This evidence refutes the claim that thought is carried on in language. It does not refute the stronger form of the argument, on which the capacities of the mind are formed by acquiring a language and can afterward be exercised without it, since people with aphasia had language before they lost it. The evidence that bears on the stronger form comes from people who grew up without a language, and it points both ways. The Nicaraguan homesigners [described above](#arguments-for) lack exact number above three. The Pirahã, whose language has no words for exact numbers, match two sets of objects exactly when both stay in view and fail when one set must be remembered, which led the investigators to call number words a "cognitive technology" (Frank et al. 2008). Explicit understanding of false belief improves with the vocabulary for mental states (Pyers and Senghas 2009). Some capacities, then, are acquired only with a language, and they remain when the language is lost. The entry on [language and thought](language-and-thought#ladder) reviews the evidence and finds two clear cases, exact number and the explicit understanding of false belief. Yet the same people perceive, estimate quantities, reason about causes, invent gestures in order to communicate, and live among others, and infants and many animals perceive objects, track quantities, and form expectations with no language at all.
 
-Some of the argument survives this evidence. Sellars's thesis is untouched by it, because that thesis concerned awareness of things *as* being of some sort, awareness that has a place among reasons, and did not concern sentience. Language may be needed to acquire some concepts, since people with aphasia had language before they lost it, and for some kinds of thinking. And the reflective self, the subject as it understands itself, with a name and a history and commitments it can state, is very plausibly a linguistic and social formation, as thesis 3 says. The accurate summary is that language transforms a mind which it does not create. (See the entry on [language and thought](language-and-thought).)
+Clause (b), read as the claim that conscious thought is made of language, is therefore false of human beings. Read as the claim that language makes the conscious mind, it is false of experience and of the basic capacities for thought, and true of particular capacities that a language supplies.
+
+Some of the argument survives this evidence. Sellars's thesis is untouched by it, because that thesis concerned awareness of things *as* being of some sort, awareness that has a place among reasons, and did not concern sentience. And the reflective self, the subject as it understands itself, with a name and a history and commitments it can state, is very plausibly a linguistic and social formation, as thesis 3 says. Dennett's stronger claim, that there is no fact about a person's experience apart from what the person goes on to do and say, is neither supported nor refuted by this evidence (the entry on [self-knowledge](self-knowledge#current-experience) examines how far reports of experience can be trusted). The accurate summary is that language transforms a mind which it does not create, with the qualification that a few capacities are acquired only through a language. Two further results of the entry on [language and thought](language-and-thought) bear on the thesis. Human thinking may be [formed in common](language-and-thought#communal) without being formed by language, since infants share attention and intentions with adults before they speak. And clause (b) faces [a dilemma](language-and-thought#dilemma) like the one stated below for "discourse": if "language" means a public language, the clause is false of the mind, and if it is widened to any system of differing marks, as Derrida widened "writing," the language in question is no longer communal.
 
 ### Resistance {#resistance}
 
@@ -603,15 +800,41 @@ From 1948 Trofim Lysenko's doctrine of heredity was official in the Soviet Union
 
 Foucault knew the case, and recalls it as part of the background to his own question about science and power (1980 [1977]: 109), and his distinction between truths and the rules for separating true from false (132) is exactly the one the case requires. Read with that distinction, thesis 5 is a thesis in the sociology and politics of knowledge, and a good one: who is believed, funded, published, and obeyed is a matter of power. Read without it, as clause (c), the thesis cannot describe Lysenko.
 
-The general point is that what is said about things can fail when it is acted on, whatever the authority of the person who said it. A discourse can explain why its statements are accepted. It cannot explain from its own resources why bridges built on some accepted statements stand and bridges built on others fall, and so linguistic idealism has no account of this resistance of things to what is said about them.
+The general point is that what is said about things can fail when it is acted on, whatever the authority of the person who said it. A discourse can explain why its statements are accepted. It cannot explain from its own resources why bridges built on some accepted statements stand and bridges built on others fall, and so linguistic idealism in its simpler forms has no account of this resistance of things to what is said about them. The strongest version does have a reply, which is that the failure of the harvests was a cause of the change in what was said and was not a reason for it. That reply is examined [below](#strongest-examined).
 
 ### Where the thesis holds: social reality {#social-reality}
 
-There is a domain in which constitution by language is the literal truth. Searle (1995) distinguished *brute* facts, such as that there is snow on Everest, from *institutional* facts, such as that a piece of paper is money or that two people are married. Institutional facts exist only because people collectively treat things as having a certain status, and that treatment requires language. Hacking (1999) added that classifications of people are *interactive*: to be classified as a certain kind of person changes how one acts and understands oneself, which in turn changes the kind. He called this the looping effect. Foucault's cases are of this sort, so thesis 4 is true of them, and for them the argument from the contingency of categories is sound.
+There is a domain in which facts do exist through a community's practice, of which language is an indispensable part. Searle (1995) distinguished *brute* facts, such as that there is snow on Everest, from *institutional* facts, such as that a piece of paper is money or that two people are married. Institutional facts exist only because people collectively treat things as having a certain status, and that treatment requires language. What constitutes such a fact is the practice of treating things in that way. It is not anyone's saying that the fact obtains, and a community can be mistaken about what it accepts (see [social construction](social-construction#limits)). Hacking (1999) added that classifications of people are *interactive*: to be classified as a certain kind of person changes how one acts and understands oneself, which in turn changes the kind. He called this the looping effect, and the effect is causal: what the practice constitutes is the status of being so classified, and the changes in people that follow are brought about by it as any social cause brings about its effects ([social construction](social-construction#looping-assessed) gives the argument). Foucault's cases are of this sort. Thesis 4 is true of the statuses, and for them the argument from the contingency of categories is sound.
 
-The error lies in extending the result from institutional facts and human kinds to brute facts. Latour (2000) asked how Ramses II could have died of tuberculosis, as scientists who examined his mummy concluded in 1976, when the bacillus was identified only in 1882. Boghossian (2006) takes this as a paradigm of the confusion between our coming to possess a description and the existence of the fact described. A concept has a date of origin, and what falls under it need not share that date.
+The error lies in extending the result from institutional facts and human kinds to brute facts. Latour (2000) supposed that the examination of the mummy of Ramses II in Paris in 1976 had shown that the king died of tuberculosis, and asked how he could have died of a bacillus that was identified only in 1882. (The entry on [social construction](social-construction#mummy) reports that the accounts of the examination it could check contain no such finding, so the case is best treated as a supposition.) Boghossian (2006) takes this as a paradigm of the confusion between our coming to possess a description and the existence of the fact described. A concept has a date of origin, and what falls under it need not share that date. Statuses are different, since a status can be conferred on the past, and [social construction](social-construction#backdating) gives tests for telling the two cases apart.
 
 Anscombe's verdict on Wittgenstein fits the whole tradition: linguistic idealism is true of what exists through our practices and false of horses. (See the entry on [social construction](social-construction).)
+
+### The strongest version examined {#strongest-examined}
+
+The objections so far count against the simpler forms of the thesis. [The strongest version](#strongest-version) was designed to meet them, and it needs to be examined separately. Four difficulties remain for it, and the entry holds that together they are decisive.
+
+*How far the counting case reaches.* The claim about articulation generalizes from cases like Putnam's three individuals, and the case supports less than the generalization needs. The two answers do not conflict. The logician's seven objects are the three individuals and the four sums that can be formed from them, each way of counting can be stated in the terms of the other, and once it is settled what is to count as an object the answer is three or seven whatever anyone says. The case shows that the question "how many objects?" is incomplete until a way of counting is given, as the question whether a thing is on the left is incomplete until a point of view is given. It does not show that the things counted depend on the counting. The general claim would need two vocabularies that cannot be stated in each other's terms and are equally good, and Davidson's argument, which the strongest version accepts, is that nothing could show us such a pair. Strawson's point about facts is correct and has the same limit. That a fact is specified by a sentence shows that the notions of a fact and of a true statement are explained together. The snow on Everest is not a fact but what a statement is about, and it was there before anything was stated. Goodman's predicates raise a further question, which is whether anything besides habit favors "green" over "grue." On that question there is evidence from machine learning, discussed [below](#outside-the-text), and from human beings: infants divide the colors into categories before they have words for them, and the color vocabularies of the world's languages divide the space of perceivable colors in nearly optimal ways (see [language and thought](language-and-thought#direction)).
+
+*The dependence problem.* The claim about articulation says that there are objects, kinds, and facts only relative to a vocabulary that some community uses. The arguments for the claim appeal throughout to facts about vocabularies and practices: that "green" has been projected more often than "grue," that the members of a community agree in their responses, that a statement was justified to a certain audience. That a community uses a given vocabulary is, on the face of it, one more fact, so it must be asked what this fact holds relative to. Three answers are possible.
+
+The first answer is that such facts are an exception and hold relative to nothing. Then part of the world is articulated apart from vocabularies after all, namely the part that consists of people speaking, counting, and agreeing. That part is made of the same things as the rest, since a history of predictions is a history of events and agreement in responses is a pattern in what bodies do. No reason has been given for stopping the exception there, and Foucault's objection to the [doublet](#ancestrality) applies to it without change.
+
+The second answer is that the fact that the vocabulary is in use holds relative to a further vocabulary, and the fact that the further one is in use holds relative to a third. Boghossian (2006: chapter 4) presses this regress against the general thesis that facts are relative to theories. At no stage of the regress is it settled that any vocabulary is in use (the entry on [truth](truth#communal-peritrope) gives a version for acceptance by a community).
+
+The third answer is that the dependence runs in a circle. In one form the vocabulary's being in use holds relative to that same vocabulary, and then nothing distinguishes a vocabulary that is in use from one that merely could be ([social construction](social-construction#base)). In the other form the dependence is mutual, so that the vocabulary depends on the world as the world's articulation depends on the vocabulary. Brandom's objective idealism asserts a mutual dependence of this kind between the concepts on each side, and it is consistent. But where the dependence is mutual, language is no more the ground of the world than the world is the ground of language, and the word "ultimate" in the thesis has been given up.
+
+Stated generally, no view can hold all three of the following: that every fact holds only relative to some vocabulary's being in use; that it is a fact which vocabularies are in use; and that no fact holds relative to itself, whether directly or through other facts, or relative to a series of further facts that never ends. The first answer gives up the first of these, and the second and third answers give up the last. To give up the middle one is to say that there is no fact about which vocabulary a community uses. That is the conclusion of Kripke's skeptic, and it leaves nothing relative to which the world is divided in one way and not in another.
+
+A defender can also refuse the question, as Rorty does. On his account the claim about articulation does not state what depends on what. It recommends that we stop asking which vocabulary fits the world's own divisions, on the ground that nothing turns on the answer. This reply escapes the dependence problem, and it does so by no longer saying that language grounds anything, since someone who only recommends dropping a question has no more reason to call language the being behind reality than to call it one human practice among others. The thesis examined in this entry asserts the dependence and so cannot use the reply.
+
+The same difficulty arises for the reading of Wittgenstein on which a community's agreement is what makes a use of a word correct. Blackburn (1984) asked why a community should be better placed than an individual, when what counts as the community's going on in the same way is as open as what counts as the individual's doing so. Three other entries reach this point by different routes: [self-knowledge](self-knowledge#what-is-public) from the private language argument, [transcendental idealism](transcendental-idealism#sorting) from the dating of the earth, and [social construction](social-construction#medium) from the fact that for each speaker the other speakers and their audible or visible signs are external things. The common conclusion is that whatever grounds every articulation cannot itself be one of the articulated things, and a language is one of them.
+
+*The better audience.* The fourth clause keeps a use for "true" by appeal to a later and better audience, and the question is what makes an audience better. If it is better because it knows more about how things are, then the idea of how things are has been used in explaining the notion that was meant to replace it. If it is better only because it is later, or larger, or more nearly unanimous, there is no reason to defer to it: the audience that accepted Lysenko's doctrine in 1948 was later, and in the Soviet Union larger, than the audience that had accepted genetics before it. If it is better by the standards we now hold, then every period is right by its own standards and the caution means nothing. Putnam, who had himself proposed that "truth is an idealization of rational acceptability" (1981: 55), pressed an objection of this kind against Rorty (Putnam 1990). The critical use that Foucault's readers make of thesis 5 has the same requirement built into it, since to call a regime of truth mistaken or unjust is to say that a whole community can be wrong ([social construction](social-construction#critique)). The standard that remains is an audience that is better because it has investigated further. That standard is examined in connection with [fabricated citations](#truth-and-hallucination), where it turns out to depend on the results of dealing with things. The entry on [truth](truth#knowability) adds a formal difficulty for accounts on which every truth could be accepted by an ideal audience.
+
+*Cause and reason.* The claim about justification separates what the world does, which is to cause beliefs, from what justifies them, which is always something said. The thesis then owes an account of why the world's causal action improves a vocabulary and does not merely alter it, since without one the abandonment of Lysenko's doctrine was only an alteration. Its defenders supply the account: vocabularies are tools, and some serve our purposes better than others (Rorty 1989). But whether a tool works is not settled by the vocabulary in which the purpose is stated, since the harvest is larger or it is not. A practice in which what is said is regularly revised in the light of such outcomes is one in which what is said answers to things, whatever name is given to the relation. McDowell (1994) argues that to describe the outcomes as causes only is to leave thought with nothing to check it. Davidson's own answer was that what a speaker's words mean is fixed by what typically causes the speaker to use them, so that most of what anyone says must be true (1986). On that answer the things that cause us to speak are part of what fixes the meaning of every word, which is the externalist's conclusion and not the idealist's. Nor does the contrast between how things are and how they are taken to be begin with what is said. Infants and animals are in states that an outcome can fail to fit, and they change what they do when it fails (see [language and thought](language-and-thought#error)). Once the appeal to what works is in place, what stands behind our vocabularies is the whole practice of dealing with things, and language is one part of that practice.
+
+What survives these difficulties is a position about the concept of truth. A philosopher can grant that language is neither the ground of reality nor the whole of practice and still deny that truth is a relation of correspondence. The pragmatist holds that truth is what inquiry would settle on, and the deflationist that the word "true" marks no relation at all. Rorty's own view, once its appeal to coping with the world is given full weight, is of this kind. It is a serious position, and nothing in this entry refutes it. (The entry on [truth](truth#conclusions) argues that the pragmatist form has costs of its own, and leaves open the dispute between deflationism and correspondence.) It is not the thesis that language is the ultimate being behind reality and consciousness, and it does not make truth an illusion, since on either account a great many statements are true.
 
 ## Language models as a test case {#language-models}
 
@@ -620,6 +843,8 @@ Anscombe's verdict on Wittgenstein fits the whole tradition: linguistic idealism
 A large language model is made by adjusting a very large number of numerical parameters until, given a stretch of text, the system assigns high probability to what in fact comes next. In the basic regime, called pretraining, nothing else enters: no perception, no action, and no instruction about what any word refers to. The training text is a large part of everything that has been written and digitized. The systems that result can converse, translate, summarize, write programs, and reason through problems, to a standard that few expected of the method (Millière and Buckner 2024 is a primer for philosophers).
 
 Every thesis in [the opening list](#the-claims) is a claim about what language is, and what it contains, apart from the individual speaker's mind and apart from things. Until recently such claims could be examined only by reflection, and by the study of beings that have language together with bodies, senses, and needs. A model trained on text is something that has, to a first approximation, language alone. If language were the ultimate being behind reality and consciousness, such an entity would lack nothing. What it turns out to have, and what it turns out to lack, are therefore evidence.
+
+The strongest version of the thesis does not predict that such an entity lacks nothing, because it grants that the world acts causally on speakers, and a model has only what the speakers went on to write. For that version the models bear on two narrower questions. The first is whether a learner recovers structure that no vocabulary handed to it, which the claim about articulation gives no reason to expect. The second is whether an accurate model of what people say has to represent how things are as something distinct from what is said, which the claim about truth implies it should not need to do.
 
 Three qualifications apply throughout. First, the systems in actual use are not pure cases. They are trained further on human feedback, many are trained on images as well as text, and many are connected to tools. "Text alone" is an idealization that is true of the pretraining of text-only models, and it is of that case that the arguments below speak. Second, a model is not trained on *langue*. It is trained on an immense sample of *parole*: an archive of things in fact said, by people who had bodies and purposes, and much of what follows turns on that difference. Third, the study of what goes on inside these models is a young science, and its findings are provisional. The entry on [the grounding problem](grounding-problem) gives the detail, including [the negative results](grounding-problem#limits).
 
@@ -643,17 +868,19 @@ Is the structure that a model acquires a structure of language only, or the stru
 
 *The archive is a trace.* The strings on which a model is trained have, in Mandelkern and Linzen's phrase, "natural histories" (2024). They were produced by people in causal contact with the things they wrote about, in a community whose words were tied to those things by chains of use. On the externalist view described [above](#reference), that is what makes any speaker's words refer. Mandelkern and Linzen argue that a model which belongs in the relevant sense to that community may inherit reference as any deferring speaker does. They do not claim to have shown that models' words refer; they show that training on text alone is no bar to it. Coelho Mollo and Millière (2026) reach a similar conclusion by another route. On this view a model is the limiting case of a familiar figure, the speaker who knows of a thing only by testimony. The classical objections to the idea that a system given only symbols could mean anything by them are those of Searle (1980) and Harnad (1990), which the entry on [the grounding problem](grounding-problem) examines.
 
-*The structure of the world in the representations.* A model trained only to predict legal moves in the game of Othello, from move sequences with no description of the board, forms an internal representation of the state of the board, and altering that representation alters its moves (Li et al. 2023). Models trained on text form linear representations of where places are and when events happened (Gurnee and Tegmark 2024). The representations of color words derived from text correspond significantly to the geometry of human color perception (Abdou et al. 2021). In each case a relational structure that originates outside language can be read off the internal geometry of a system that was given only signs.
+*The structure of the world in the representations.* A model trained only to predict legal moves in the game of Othello, from move sequences with no description of the board, forms an internal representation of the state of the board, and altering that representation alters its moves (Li et al. 2023). Models trained on text form linear representations of where places are and when events happened (Gurnee and Tegmark 2024). The representations of color words derived from text correspond significantly to the geometry of human color perception (Abdou et al. 2021). In each case a relational structure that originates outside the text can be read off the internal geometry of a system that was given only signs. The cases differ in what they show. The Othello board is fixed by the rules of a game, so that result shows that structure which a text never states can be recovered from it, and it does not show the recovery of anything independent of human convention. The results on places, times, and colors concern structure that no convention fixed.
 
 *Convergence.* On the radical reading of Saussure, each language divides the undifferentiated mass of thought as it happens to, and nothing outside language constrains the division. If that were so, sign systems formed separately should not share a relational geometry, and to a degree they do. Vector spaces built separately from texts in different languages can be brought into alignment well enough to draw up a bilingual dictionary without any translated text to learn from (Conneau et al. 2018), although the method does markedly worse for some morphologically rich languages and for mismatched bodies of text (Søgaard, Ruder, and Vulić 2018). Multilingual models develop features in their middle layers that are shared across languages, with language-specific machinery chiefly at the input and the output, and the shared fraction grows with the size of the model (Lindsey et al. 2025). The shared features are not neutral among languages in every model: in one family of models the internal "concept space" was found to lie closer to English than to the language of the input (Wendler et al. 2024). The finding that reaches furthest is that models trained on images and models trained on text come, as they grow, to measure the similarity of things in increasingly similar ways (Huh et al. 2024).
 
 This supports an argument from convergence. When systems formed separately arrive at the same structure, the agreement calls for a common cause. The candidates are a shared world, a shared human perceptual and cognitive constitution, and shared culture. On every candidate, what constrains the structure is something other than the particular language. On the first two it is not linguistic at all, and the case of models trained on images without text is especially telling, because their data are not sentences, although people took and selected the images.
 
+The argument bears on the dispute between Goodman and his critics. Goodman held that nothing but entrenchment separates the classifications we project from those we do not. Lewis (1984) held, against views of this kind, that some classifications are objectively more natural than others, and that the natural ones are those which our words are most eligible to pick out. Language models receive our entrenched predicates along with the text, so their agreement with us shows nothing on this point. Models trained on images without captions receive no predicates. To the extent that their grouping of things comes to resemble the grouping found in text, entrenchment is not the whole explanation of why we classify as we do.
+
 In Saussure's own terms, the conclusion is that arbitrariness holds of the sign and not of the system. There is no reason why "dog" has the sound it has. There is a reason why the relations among "dog," "wolf," "leash," and "bark" are much the same from one language to the next, and resemble the relations among the corresponding images.
 
 The evidence is weaker than this summary makes it sound in several respects. The alignments are partial. The convergence across kinds of model is offered by its authors as a hypothesis, and they discuss counterexamples. A later test at larger scale found that models of images and models of text share coarse semantic structure only, that the agreement has stopped improving as language models get stronger, and that there is no evidence of convergence on a single representation (Koepke et al. 2026). And modern bodies of text in different languages are not independent of one another, since so much is translated and shared, so that some of the agreement among languages may reflect contact.
 
-A defender of the strong thesis will object that the structures the models are said to recover (the squares of a board, latitude and longitude, a measured space of colors) are themselves products of human description and measurement, so that the finding is only that one stretch of discourse mirrors another. (The entry on [semantic externalism](semantic-externalism#more-theory) takes up the most rigorous form of the thought that the outside is only more text.) The reply has three parts. First, a finding has to be stated in some vocabulary, and that is thesis 2 over again; it does not show that what is stated is made by the vocabulary. Next, what the experiments find is a structure that the training text never states and that is nonetheless fixed by it. The transcripts of Othello games contain no board, and the model arrives at one because the moves have the pattern they have on account of the board, so that the order of explanation runs from board to transcript and not the other way. Finally, what is conventional in a system of coordinates is the choice of axes and units. The relations that survive every such choice are not conventional, and those are what the models share. This is the distinction drawn above between the sign, which is arbitrary, and the system, which is constrained.
+A defender of the strong thesis will object that the structures the models are said to recover (the squares of a board, latitude and longitude, a measured space of colors) are themselves products of human description and measurement, so that the finding is only that one stretch of discourse mirrors another. (The entry on [semantic externalism](semantic-externalism#more-theory) takes up the most rigorous form of the thought that the outside is only more text.) The reply has three parts. First, a finding has to be stated in some vocabulary, and that is thesis 2 over again; it does not show that what is stated is made by the vocabulary. Next, what the experiments find is a structure that the training text never states and that is nonetheless fixed by it. The transcripts of Othello games contain no board, and the model arrives at one because the moves have the pattern they have on account of the board, so that the order of explanation runs from board to transcript and not the other way. (A board is a thing of convention, but the same order of explanation holds for the layout of cities, which is not.) Finally, what is conventional in a system of coordinates is the choice of axes and units. The relations that survive every such choice are not conventional, and those are what the models share. This is the distinction drawn above between the sign, which is arbitrary, and the system, which is constrained.
 
 *The closed loop.* If language were self-subsistent, a system of signs fed only on its own output should lose nothing. Shumailov and colleagues (2024) found the opposite: models trained on text generated by earlier models, generation after generation, degrade. The rarer parts of the original distribution disappear first, and the authors call the outcome "model collapse." Gerstgrasser and colleagues (2024) showed that collapse is avoided when generated data accumulate alongside the original human data and do not replace it. Later studies add that with a fixed budget of training data the degradation is slow, and that sudden collapse is unlikely under realistic conditions (see [the grounding problem](grounding-problem#model-collapse)). For present purposes these results say the same thing, which is that what keeps the system from degenerating is a continued supply of data that came from outside it.
 
@@ -673,15 +900,19 @@ The case yields what may be called the hallucination argument.
 2. The fabrications of language models are discursively acceptable and false.
 3. So truth is something over and above discursive acceptability.
 
-The point is old, and has been made against every reduction of truth to coherence or to consensus. What is new is that a device now exists that does what the reduction describes, and nobody, including those who favor the reduction, treats its unchecked output as the last word. The practice of checking presupposes the difference that clause (c) denies.
+The argument is valid, and its first premise is trivial, provided that "discursive acceptability" names whatever the defender of clause (c) identifies with truth. With any other notion the argument does not touch the defender, and fluency, the standard toward which a model is trained, is not what any defender has meant. Everything therefore depends on whether the second premise holds for the defender's own notion. There are three candidates.
 
-It may be replied that the fabrication was exposed by another discourse, the legal record, so that what we have is discourse against discourse. But to check the record is to look, and not only to talk. And for much of what models produce the test is not discursive at all: a program the model writes either runs or fails, and a predicted reaction occurs or does not.
+*Acceptance at the time.* If to be true is to be accepted now by the relevant community, the defender rejects the second premise, because "false" can then mean only "not accepted." The case still has a cost for this defender. The court, the lawyers, and everyone else came to accept that the citations had been false when they were filed. Three things cannot all hold of a practice: that whatever it accepts at a time is true at that time; that it sometimes comes to accept, of something it accepted earlier, that it was not true when it was accepted; and that such later verdicts mean what they say. For if the later verdict is accepted, it is true by the first claim, and if it means what it says, the earlier statement was not true when it was accepted, which the first claim says it was. A defender who keeps the first two has to read "it was false all along" as true now and false then. That is the reply that Lysenko's doctrine was merely displaced by a rival regime of truth, and its cost is that no community can be said to have found out that it was wrong, only to have changed its mind. Assistant models supply a second case. They are tuned on the approval of human raters, which is acceptance by an audience made into a training signal, and their developers count the resulting tendency to tell people what they want to hear as a defect (see [truth](truth#approval)).
 
-A pragmatist will reply differently, that "true" means, roughly, what our best practices of inquiry would endorse, and that a hallucination fails that test. That is so, but those practices include looking, measuring, running, and building, which are dealings with things and not with words. A view on which truth is tied to inquiry so understood is a serious view about truth, but it is not linguistic idealism, and it does not make truth an illusion.
+*Acceptance in the long run.* If to be true is to be accepted from some point onward, or by a later and better audience, then the fabrications were never true, and the argument does not reach the view. This is the fourth clause of [the strongest version](#strongest-version), and its ancestor is Peirce's definition: "The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth" (1986 [1878]: 273). The reply was given [above](#strongest-examined). The later audience is better placed because it has investigated, and investigating includes looking, measuring, running, and building, which are dealings with things and not with words. A view on which truth is tied to inquiry so understood is a serious view about truth, but it is not linguistic idealism, and it does not make truth an illusion.
 
-The advocate of clause (c) thus faces a dilemma. If "discourse" means what is said, the clause is false, and the models show it. If "discourse" means the whole practice, including its non-linguistic parts, the clause no longer says that language is the ground of anything.
+*Agreement with the archive.* If to be true is to agree with everything else that has been said and recorded, the legal example does not refute the view, because the example has a weakness. A judicial decision is an institutional fact, of the kind that [does exist through a practice](#social-reality), and the fabrications were exposed by consulting the record, which is a text. A defender can describe the case as one text that failed to agree with others. (The entry on [truth](truth#hallucination) uses the case for a narrower point, that even where a fact exists through what officials said, an accepted statement that they said it can be false.) The argument is better served by cases in which the test is not a text. A program that a model writes either runs or fails, and a reaction that it predicts either occurs or does not. Lysenko's harvests are a case of the same kind on a larger scale.
 
-A second and less settled body of evidence concerns truth inside the model. Burns and colleagues (2023) found, without supervision, a direction in a model's internal activity that behaves as truth should, taking opposite values for a statement and its negation, and they describe it as a step toward discovering "what language models know, distinct from what they say." Azaria and Mitchell (2023) trained a classifier on internal states that told true statements from false ones with an accuracy of 71 to 83 percent. Marks and Tegmark (2024) report that, at sufficient scale, models "linearly represent the truth or falsehood of factual statements," and that intervening on that representation changes how a model treats a statement. Levinstein and Herrmann (2025) object that the first two methods fail to generalize in basic ways and face conceptual obstacles; a probe may be tracking what is commonly asserted, or some other correlate of truth in its training examples, and not truth. More recent studies find several truth-related directions that vary with the subject matter and with the layer examined, and probes that fail when a model says what the person addressed appears to want to hear (see [the grounding problem](grounding-problem#truth-probes)).
+The point of the argument is old, and has been made against every reduction of truth to coherence or to consensus. What is new is that a device now exists that does what the simplest reduction describes, and nobody, including those who favor a reduction, treats its unchecked output as the last word. To check the output is to assume the difference that clause (c) denies.
+
+The advocate of clause (c) thus faces a dilemma. If "discourse" means what is said, the clause is false, and the models show it. If "discourse" means the whole practice, including its non-linguistic parts, the clause no longer says that language is the ground of anything. The dilemma rests on one premise, which is that two situations could be alike in everything that is said in them and differ in what is true. A defender of clause (a) in its simple form denies that premise, and against that defender the dilemma adds nothing to the arguments already given. The strongest version cannot deny it, because it grants that harvests and bridges do not depend on what is said about them.
+
+A second and less settled body of evidence concerns truth inside the model. Burns and colleagues (2023) found, without supervision, a direction in a model's internal activity that behaves as truth should, taking opposite values for a statement and its negation, and they describe it as a step toward discovering "what language models know, distinct from what they say." Azaria and Mitchell (2023) trained a classifier on internal states that told true statements from false ones with an accuracy of 71 to 83 percent. Marks and Tegmark (2024) report that, at sufficient scale, models "linearly represent the truth or falsehood of factual statements," and that intervening on that representation changes how a model treats a statement. Levinstein and Herrmann (2025) object that the first two methods fail to generalize in basic ways and face conceptual obstacles; a probe may be tracking what is commonly asserted, or some other correlate of truth in its training examples, and not truth. More recent studies find several truth-related directions that vary with the subject matter and with the layer examined, and probes that fail when a model says what the person addressed appears to want to hear (see [the grounding problem](grounding-problem#truth-probes)). Two studies with artificial data suggest how such a representation could arise from text alone: a model came to separate true statements from false ones when the truthful sources in its training data shared a way of producing their statements, or when true statements tended to occur together (reported in the entry on [truth](truth#said-and-so)).
 
 If the positive results hold, they suggest a conjecture, and it is marked here as one: discourse cannot be efficiently modeled without positing something like truth. Text is produced by speakers who are mostly trying to say how things are, and who sometimes err, lie, or pretend. A predictor of such text does better if it keeps how things are apart from what a given speaker would say. On this conjecture truth is not an illusion generated by discourse but a variable that the most economical model of discourse is forced to include.
 
@@ -710,17 +941,19 @@ This entry takes a side. The history in the first four sections and the reports 
 | Thesis | Verdict | Main grounds |
 |---|---|---|
 | 1. Differential meaning | Confirmed in its moderate form. The radical form, on which nothing outside constrains the system, is disconfirmed. | The competence of systems built from differences alone; convergence across languages and kinds of model |
-| 2. Mediation | Stands, but does not yield constitution. | The argument from mediation; Davidson |
+| 2. Mediation | Stands, but does not yield constitution. | The argument from mediation; Davidson; the dependence problem |
 | 3. The decentered subject | True of the subject as a position in discourse. Open whether that is all a subject is. | The engineered "I"; aphasia |
-| 4. Discursive constitution | True of institutional facts and human kinds. False of brute facts. | Searle, Hacking; resistance |
+| 4. Discursive constitution | True of institutional facts and of the status of being classified as a kind of person, where what constitutes is a practice and not a saying. False of brute facts. | Searle, Hacking; resistance |
 | 5. The politics of truth | True, as an account of what passes for true. | Foucault's own distinction; training archives |
-| 6a. Language as the ground of reality | False on the constitutive reading. Unstable on the transcendental reading. | Convergence; the closed loop; the doublet |
-| 6b. Language as the ground of consciousness | False of experience and of thought. Partly true of the reflective self. | Aphasia; the language network |
-| 6c. Truth as an illusion | False, and incoherent as a universal claim. | Clark on Nietzsche; the hallucination argument |
+| 6a. Language as the ground of reality | False as a claim about what there is, as its strongest defenders grant. The claim that the world has no articulation apart from a vocabulary holds for some questions and fails as a general thesis. | The dependence problem; convergence; the closed loop |
+| 6b. Language as the ground of consciousness | False of experience and of the basic capacities for thought. True of some capacities that a language supplies, and of the reflective self. | Aphasia; people who grew up without a language |
+| 6c. Truth as an illusion | False. What survives is the denial that truth is correspondence, which is a position in the theory of truth and is left open here. | Clark on Nietzsche; the hallucination argument; the better audience |
 
-**What the strong thesis gets right.** The individual mind is not the origin of meaning, which is communal. Nothing is present to us without the mediation of signs, and the subject who speaks was formed by a language that it did not make. A large part of the human world, including its institutions and its kinds of person, exists through what is said. These points were worth insisting on against the picture of a solitary mind attaching labels to its ideas, and the arrival of language models has confirmed some of them more decisively than argument ever did.
+**What the strong thesis gets right.** The individual mind is not the origin of meaning, which is communal. Nothing is present to us without the mediation of signs, and the subject who speaks was formed by a language that it did not make. A large part of the human world, including its institutions and the classifications under which people live, exists through practices that could not be carried on without language. These points were worth insisting on against the picture of a solitary mind attaching labels to its ideas, and the arrival of language models has confirmed some of them more decisively than argument ever did.
 
-**Where it goes wrong.** The four inferences that lead from the modest theses to the strong one share a single error: they treat a medium as a ground. Language is the medium in which a community's dealings with things, and with one another, are laid down and passed on. Because nothing reaches us except through that medium, it is tempting to conclude that there is nothing but the medium. The models show what the medium contains when it is taken alone: much of the relational structure of the world, but no means of its own for telling the true from the plausible, and no means of renewing itself.
+**Where it goes wrong.** The five inferences that lead from the modest theses to the strong one share a single error: they treat a medium as a ground. Language is the medium in which a community's dealings with things, and with one another, are laid down and passed on. Because nothing reaches us except through that medium, it is tempting to conclude that there is nothing but the medium. The models show what the medium contains when it is taken alone: much of the relational structure of the world, but no means of its own for telling the true from the plausible, and no means of renewing itself.
+
+**What the strongest version earns.** The version of the thesis set out [above](#strongest-version) gains four things that the simpler versions do not. Davidson's argument does not count against it, since it accepts that argument. The hallucination argument refutes only the identification of truth with what is accepted at the time, and a further argument is needed against the appeal to a better audience. Some questions, such as how many objects a region contains, have no answer apart from a way of counting, as Putnam said. And some capacities of the mind are supplied by a language. None of the four makes language the ground of reality or makes truth an illusion, for the reasons given in [the examination of that version](#strongest-examined). The ground it proposes is among the things to be grounded. Its better audience is better because it has investigated. And its appeal to what works makes the outcomes of acting on what is said a standard for what is said.
 
 **Language as inheritance.** The positive view that the entry proposes has four parts.
 
@@ -734,11 +967,11 @@ Fourth, truth is the norm that marks the answerability of what is said to what i
 
 In a sentence: language is not the being behind reality and consciousness; it is how a community holds in common, and hands on, what its members have learned of reality and made of themselves.
 
-**What is conjecture.** The logical points (Davidson on scheme and content, Clark on illusion, the dilemma about "discourse") and the evidence from aphasia seem to the present entry secure. Four things are less so, and are marked as guesses: that the convergence among models reflects a shared world and is not an artifact of shared data; that models represent truth as distinct from common assertion; that what happens to models fed on their own output is a fair image of what would happen to a language cut off from experience; and that the persona of a chat assistant is rightly described as an author-function. If the first of these fails, the case against clause (a) rests on the older arguments alone, which the entry holds to be sufficient but which did not persuade the thesis's defenders before.
+**What is conjecture.** The logical points (Clark on illusion, the dependence problem, the argument about the better audience, the dilemma about "discourse") and the evidence from aphasia and from people who grew up without a language seem to the present entry secure. Four things are less so, and are marked as guesses: that the convergence among models reflects a shared world and is not an artifact of shared data; that models represent truth as distinct from common assertion; that what happens to models fed on their own output is a fair image of what would happen to a language cut off from experience; and that the persona of a chat assistant is rightly described as an author-function. If the first of these fails, the case against clause (a) rests on the older arguments alone, which the entry holds to be sufficient but which did not persuade the thesis's defenders before.
 
 ## Open questions {#open-questions}
 
-**What truth must be.** The hallucination argument and the case of Lysenko show that truth does explanatory work which counting-as-true cannot do. They do not show what truth is. Whether a deflationary account can carry that explanatory weight, or whether something more like correspondence is needed, is taken up in the entry on [truth](truth).
+**What truth must be.** The hallucination argument and the case of Lysenko show that truth does explanatory work which counting-as-true cannot do. They do not show what truth is. Whether a deflationary or pragmatist account can carry that explanatory weight, or whether something more like correspondence is needed, is the dispute that the [strongest version](#strongest-examined) of the thesis reduces to, and it is taken up in the entry on [truth](truth). The evidence from language models may come to bear on it: if an accurate model of what people say needs a single internal variable for how things are, that would count against the view that truth explains nothing, and the present evidence on the point is mixed.
 
 **Structure all the way down.** Derrida held that "every referent, all reality has the structure of a differential trace" (1988: 148). Read as a claim that there are no things, this is thesis 6. Read as a claim that what can be known and communicated of things is their relational structure, it resembles the structural realism defended in the philosophy of science (Worrall 1989). The evidence from language models fits the second reading well: what passes from the world into text, and from text into a model, is structure. On that reading Saussure's insight extends from language to nature, and the ground is structure, of which language is one bearer among others. Whether this is a vindication of the post-structuralists or a replacement for them is a question the present entry leaves open.
 
@@ -763,7 +996,10 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - Bender, Emily M., and Alexander Koller, 2020, "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data," in *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, pp. 5185–5198. doi:10.18653/v1/2020.acl-main.463
 - Bender, Emily M., Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell, 2021, "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?," in *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency*, pp. 610–623. doi:10.1145/3442188.3445922
 - Benveniste, Émile, 1971 [1966], *Problems in General Linguistics*, Mary Elizabeth Meek (trans.), Coral Gables, FL: University of Miami Press. ("The Nature of the Linguistic Sign," first published 1939, is at pp. 43–48; "Subjectivity in Language," first published 1958, at pp. 223–230.)
-- Boghossian, Paul, 2006, *Fear of Knowledge: Against Relativism and Constructivism*, Oxford: Oxford University Press.
+- Blackburn, Simon, 1984, "The Individual Strikes Back," *Synthese*, 58(3): 281–301. doi:10.1007/BF00485244
+- Boghossian, Paul A., 1989, "The Rule-Following Considerations," *Mind*, 98(392): 507–549. doi:10.1093/mind/XCVIII.392.507
+- –––, 2006, *Fear of Knowledge: Against Relativism and Constructivism*, Oxford: Oxford University Press.
+- Brandom, Robert B., 2002, *Tales of the Mighty Dead: Historical Essays in the Metaphysics of Intentionality*, Cambridge, MA: Harvard University Press.
 - Burge, Tyler, 1979, "Individualism and the Mental," *Midwest Studies in Philosophy*, 4: 73–121. doi:10.1111/j.1475-4975.1979.tb00374.x
 - Burns, Collin, Haotian Ye, Dan Klein, and Jacob Steinhardt, 2023, "Discovering Latent Knowledge in Language Models Without Supervision," paper presented at the International Conference on Learning Representations (ICLR 2023). arXiv:2212.03827
 - Burnyeat, M. F., 1976, "Protagoras and Self-Refutation in Plato's *Theaetetus*," *The Philosophical Review*, 85(2): 172–195.
@@ -774,8 +1010,11 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - Coelho Mollo, Dimitri, and Raphaël Millière, 2026, "The Vector Grounding Problem," *Philosophy and the Mind Sciences*, 7(1). doi:10.33735/phimisci.2026.12307 (preprint 2023, arXiv:2304.01481)
 - Conneau, Alexis, Guillaume Lample, Marc'Aurelio Ranzato, Ludovic Denoyer, and Hervé Jégou, 2018, "Word Translation Without Parallel Data," paper presented at the International Conference on Learning Representations (ICLR 2018). arXiv:1710.04087
 - Davidson, Donald, 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20. doi:10.2307/3129898
+- –––, 1975, "Thought and Talk," in Samuel Guttenplan (ed.), *Mind and Language*, Oxford: Clarendon Press, pp. 7–23.
+- –––, 1986, "A Coherence Theory of Truth and Knowledge," in Ernest LePore (ed.), *Truth and Interpretation: Perspectives on the Philosophy of Donald Davidson*, Oxford: Blackwell, pp. 307–319.
 - –––, 1991, "Three Varieties of Knowledge," in A. Phillips Griffiths (ed.), *A. J. Ayer: Memorial Essays*, Cambridge: Cambridge University Press, pp. 153–166. Reprinted in *Subjective, Intersubjective, Objective*, Oxford: Oxford University Press, 2001.
 - Deleuze, Gilles, and Félix Guattari, 1987 [1980], *A Thousand Plateaus: Capitalism and Schizophrenia*, Brian Massumi (trans.), Minneapolis: University of Minnesota Press.
+- Dennett, Daniel C., 1991, *Consciousness Explained*, Boston: Little, Brown.
 - Derrida, Jacques, 1976 [1967], *Of Grammatology*, Gayatri Chakravorty Spivak (trans.), Baltimore: Johns Hopkins University Press.
 - –––, 1982 [1972], *Margins of Philosophy*, Alan Bass (trans.), Chicago: University of Chicago Press. ("Signature Event Context" is at pp. 307–330.)
 - –––, 1988, *Limited Inc*, Gerald Graff (ed.), Samuel Weber and Jeffrey Mehlman (trans.), Evanston, IL: Northwestern University Press.
@@ -788,11 +1027,13 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - –––, 1977 [1969], "What Is an Author?," in *Language, Counter-Memory, Practice: Selected Essays and Interviews*, Donald F. Bouchard (ed.), Ithaca, NY: Cornell University Press, pp. 113–138.
 - –––, 1980 [1977], "Truth and Power," in *Power/Knowledge: Selected Interviews and Other Writings, 1972–1977*, Colin Gordon (ed.), New York: Pantheon, pp. 109–133.
 - –––, 1996 [1984], "The Concern for Truth," in *Foucault Live: Collected Interviews, 1961–1984*, Sylvère Lotringer (ed.), New York: Semiotext(e).
+- Frank, Michael C., Daniel L. Everett, Evelina Fedorenko, and Edward Gibson, 2008, "Number as a Cognitive Technology: Evidence from Pirahã Language and Cognition," *Cognition*, 108(3): 819–824. doi:10.1016/j.cognition.2008.04.007
 - Franklin, James, 2002, "Stove's Discovery of the Worst Argument in the World," *Philosophy*, 77(4): 615–624. doi:10.1017/S0031819102000487
 - Gadamer, Hans-Georg, 1989 [1960], *Truth and Method*, second, revised edition, translation revised by Joel Weinsheimer and Donald G. Marshall, New York: Crossroad.
 - Gastaldi, Juan Luis, 2021, "Why Can Computers Understand Natural Language? The Structuralist Image of Language Behind Word Embeddings," *Philosophy & Technology*, 34(1): 149–214. doi:10.1007/s13347-020-00393-9
 - Gerstgrasser, Matthias, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, Henry Sleight, John Hughes, Tomasz Korbak, Rajashree Agrawal, Dhruv Pai, Andrey Gromov, Daniel A. Roberts, Diyi Yang, David L. Donoho, and Sanmi Koyejo, 2024, "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data," preprint. arXiv:2404.01413
 - Goodman, Nelson, 1978, *Ways of Worldmaking*, Indianapolis: Hackett.
+- –––, 1983 [1955], *Fact, Fiction, and Forecast*, fourth edition, Cambridge, MA: Harvard University Press.
 - Gunkel, David J., 2025, "The *Différance* Engine: Large Language Models and Poststructuralism," *AI & Society*, 41(3): 1991–2001 (published online September 25, 2025; issue dated 2026). doi:10.1007/s00146-025-02640-z
 - Gurnee, Wes, and Max Tegmark, 2024, "Language Models Represent Space and Time," paper presented at the International Conference on Learning Representations (ICLR 2024). arXiv:2310.02207
 - Habermas, Jürgen, 1987 [1985], *The Philosophical Discourse of Modernity: Twelve Lectures*, Frederick Lawrence (trans.), Cambridge, MA: MIT Press.
@@ -809,13 +1050,16 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - Kant, Immanuel, 1998 [1781/1787], *Critique of Pure Reason*, Paul Guyer and Allen W. Wood (ed. and trans.), Cambridge: Cambridge University Press.
 - Koepke, A. Sophia, Daniil Zverev, Shiry Ginosar, and Alexei A. Efros, 2026, "Back into Plato's Cave: Examining Cross-modal Representational Convergence at Scale," preprint. arXiv:2604.18572
 - Kripke, Saul A., 1980, *Naming and Necessity*, Cambridge, MA: Harvard University Press.
+- –––, 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
 - Kristeva, Julia, 1980, *Desire in Language: A Semiotic Approach to Literature and Art*, Leon S. Roudiez (ed.), New York: Columbia University Press.
+- Kuhn, Thomas S., 1970 [1962], *The Structure of Scientific Revolutions*, second edition, Chicago: University of Chicago Press.
 - Lacan, Jacques, 1977 [1953], "The Function and Field of Speech and Language in Psychoanalysis," in *Écrits: A Selection*, Alan Sheridan (trans.), London: Tavistock, pp. 30–113.
 - Lafont, Cristina, 2000, *Heidegger, Language, and World-Disclosure*, Graham Harman (trans.), Cambridge: Cambridge University Press.
 - Latour, Bruno, 2000, "On the Partial Existence of Existing and Nonexisting Objects," in Lorraine Daston (ed.), *Biographies of Scientific Objects*, Chicago: University of Chicago Press, pp. 247–269.
 - Lederman, Harvey, and Kyle Mahowald, 2024, "Are Language Models More Like Libraries or Like Librarians? Bibliotechnism, the Novel Reference Problem, and the Attitudes of LLMs," *Transactions of the Association for Computational Linguistics*, 12: 1087–1103. doi:10.1162/tacl_a_00690
 - Levinstein, Benjamin A., and Daniel A. Herrmann, 2025, "Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks," *Philosophical Studies*, 182(7): 1539–1565 (published online February 17, 2024). doi:10.1007/s11098-023-02094-3
 - Lévi-Strauss, Claude, 1969 [1964], *The Raw and the Cooked: Introduction to a Science of Mythology*, volume 1, John and Doreen Weightman (trans.), New York: Harper & Row.
+- Lewis, David, 1984, "Putnam's Paradox," *Australasian Journal of Philosophy*, 62(3): 221–236. doi:10.1080/00048408412340013
 - Li, Kenneth, Aspen K. Hopkins, David Bau, Fernanda Viégas, Hanspeter Pfister, and Martin Wattenberg, 2023, "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task," paper presented at the International Conference on Learning Representations (ICLR 2023). arXiv:2210.13382
 - Lindsey, Jack, 2025, "Emergent Introspective Awareness in Large Language Models," *Transformer Circuits Thread*, Anthropic, October 29, 2025. arXiv:2601.01828
 - Lindsey, Jack, Wes Gurnee, Emmanuel Ameisen, Brian Chen, Adam Pearce, Nicholas L. Turner, Craig Citro, and others, 2025, "On the Biology of a Large Language Model," *Transformer Circuits Thread*, Anthropic, March 27, 2025, <https://transformer-circuits.pub/2025/attribution-graphs/biology.html>.
@@ -829,11 +1073,20 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - Meillassoux, Quentin, 2008 [2006], *After Finitude: An Essay on the Necessity of Contingency*, Ray Brassier (trans.), London: Continuum.
 - Millière, Raphaël, and Cameron Buckner, 2024, "A Philosophical Introduction to Language Models – Part I: Continuity With Classic Debates," preprint. arXiv:2401.03910
 - Nietzsche, Friedrich, 1954 [1873], "On Truth and Lie in an Extra-Moral Sense," in *The Portable Nietzsche*, Walter Kaufmann (ed. and trans.), New York: Viking, pp. 42–47.
+- –––, 1954 [1889], *Twilight of the Idols*, in *The Portable Nietzsche*, Walter Kaufmann (ed. and trans.), New York: Viking, pp. 463–563.
+- Peirce, Charles S., 1986 [1878], "How to Make Our Ideas Clear," in *Writings of Charles S. Peirce: A Chronological Edition*, volume 3, Christian J. W. Kloesel (ed.), Bloomington: Indiana University Press, pp. 257–276. First published in *Popular Science Monthly*, 12: 286–302.
 - Piantadosi, Steven T., and Felix Hill, 2022, "Meaning Without Reference in Large Language Models," preprint. arXiv:2208.02957
 - Plato, *Phaedrus*, in *Plato in Twelve Volumes*, volume 1, Harold North Fowler (trans.), Cambridge, MA: Harvard University Press; London: William Heinemann, 1914.
 - Putnam, Hilary, 1975, "The Meaning of 'Meaning,'" in *Mind, Language and Reality: Philosophical Papers, Volume 2*, Cambridge: Cambridge University Press, pp. 215–271. (First published in Keith Gunderson (ed.), *Language, Mind, and Knowledge*, Minneapolis: University of Minnesota Press, 1975, pp. 131–193.)
+- –––, 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
+- –––, 1987, "Truth and Convention: On Davidson's Refutation of Conceptual Relativism," *Dialectica*, 41(1–2): 69–77. doi:10.1111/j.1746-8361.1987.tb00880.x
+- –––, 1990, *Realism with a Human Face*, James Conant (ed.), Cambridge, MA: Harvard University Press.
+- Pyers, Jennie E., and Ann Senghas, 2009, "Language Promotes False-Belief Understanding: Evidence from Learners of a New Sign Language," *Psychological Science*, 20(7): 805–812. doi:10.1111/j.1467-9280.2009.02377.x
+- Quine, W. V., 1969, *Ontological Relativity and Other Essays*, New York: Columbia University Press.
 - Rorty, Richard (ed.), 1967, *The Linguistic Turn: Recent Essays in Philosophical Method*, Chicago: University of Chicago Press.
+- –––, 1979, *Philosophy and the Mirror of Nature*, Princeton: Princeton University Press.
 - –––, 1989, *Contingency, Irony, and Solidarity*, Cambridge: Cambridge University Press.
+- –––, 1998, "Is Truth a Goal of Inquiry? Donald Davidson versus Crispin Wright," in *Truth and Progress: Philosophical Papers, Volume 3*, Cambridge: Cambridge University Press, pp. 19–41.
 - Sahlgren, Magnus, 2008, "The Distributional Hypothesis," *Rivista di Linguistica* (*Italian Journal of Linguistics*), 20(1): 33–53.
 - Saussure, Ferdinand de, 1959 [1916], *Course in General Linguistics*, Charles Bally and Albert Sechehaye (eds.), with Albert Riedlinger, Wade Baskin (trans.), New York: Philosophical Library.
 - Searle, John R., 1977, "Reiterating the Differences: A Reply to Derrida," *Glyph*, 1: 198–208.
@@ -843,7 +1096,9 @@ In a sentence: language is not the being behind reality and consciousness; it is
 - Shanahan, Murray, Kyle McDonell, and Laria Reynolds, 2023, "Role Play with Large Language Models," *Nature*, 623(7987): 493–498. doi:10.1038/s41586-023-06647-8
 - Shumailov, Ilia, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, and Yarin Gal, 2024, "AI Models Collapse When Trained on Recursively Generated Data," *Nature*, 631(8022): 755–759. doi:10.1038/s41586-024-07566-y
 - Søgaard, Anders, Sebastian Ruder, and Ivan Vulić, 2018, "On the Limitations of Unsupervised Bilingual Dictionary Induction," in *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*, pp. 778–788. doi:10.18653/v1/P18-1072
+- Spaepen, Elizabet, Marie Coppola, Elizabeth S. Spelke, Susan E. Carey, and Susan Goldin-Meadow, 2011, "Number Without a Language Model," *Proceedings of the National Academy of Sciences*, 108(8): 3163–3168. doi:10.1073/pnas.1015975108
 - Stove, David, 1991, *The Plato Cult and Other Philosophical Follies*, Oxford: Blackwell.
+- Strawson, P. F., 1950, "Truth," *Proceedings of the Aristotelian Society, Supplementary Volumes*, 24: 129–156.
 - Taylor, Charles, 2016, *The Language Animal: The Full Shape of the Human Linguistic Capacity*, Cambridge, MA: Belknap Press of Harvard University Press.
 - Underwood, Ted, 2023, "The Empirical Triumph of Theory," *Critical Inquiry: In the Moment* (blog), June 29, 2023.
 - Weatherby, Leif, 2025, *Language Machines: Cultural AI and the End of Remainder Humanism*, Minneapolis: University of Minnesota Press.

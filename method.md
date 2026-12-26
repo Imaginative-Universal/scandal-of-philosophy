@@ -22,7 +22,7 @@ Language models are the first systems built from language alone, so parts of bot
 
 Within months the project is nearly certain to produce checked surveys of positions and results at the level of a lemma. It is unlikely to resolve a great question in a way that changes the profession’s view. The attempt is still worth making, because the way the questions end will show which explanation of philosophy’s difficulty is right.
 
-A first test of the method was checked by machine on December 26, 2026. It formalized Fitch’s knowability paradox, which bears on whether truth can be the same thing as what a community accepts.
+A first test of the method was run on December 26, 2026, on Fitch’s knowability paradox, which bears on whether truth can be the same thing as what a community accepts. The proof checker accepted the first formalization. An independent audit then showed that its statements said less than this essay had reported, and the formalization was rewritten the same day. The section on [the pilot](#pilot) gives the details.
 
 ## Why philosophy has resisted solution {#why-hard}
 
@@ -136,20 +136,31 @@ The site’s two formats serve different steps. The disputed question is where s
 
 ### A pilot {#pilot}
 
-Steps 3 and 5 have been tried once. On December 26, 2026, Lean 4.34.1 checked a formalization of Fitch’s knowability paradox and returned the following results.
+Steps 3 and 5 have been tried once, on Fitch’s knowability paradox. The first attempt passed the proof checker and was still faulty, and the fault was found by the statement audit described under [verification](#verification).
 
-- **A cost theorem (Level 4).** Suppose that every truth could come to be accepted, that whatever is accepted is true, and that accepting a conjunction means accepting both of its parts. Then every truth is already accepted, so that being true and being accepted now are the same thing.
-- **What intuitionistic logic changes.** One way to resist the theorem is to reject classical logic. The checker reports that a weaker conclusion, that no truth is unaccepted, is proved without any classical axiom. Moving to intuitionistic logic therefore weakens the result without removing it.
-- **Two countermodels (Level 2).** The conclusion fails when either premise about acceptance is dropped, so the argument needs both.
+On December 26, 2026, Lean 4.34.1 accepted a first formalization. An earlier version of this essay reported three results from it: a cost theorem, a finding about what intuitionistic logic changes, and two countermodels. Later the same day the formal statements were given, with every comment removed, to a fresh model session that had seen neither this essay nor the entries. It was asked to say in plain English what each statement asserts. The audit found two faults.
+
+- **The conclusion followed by a route that is not Fitch’s.** The formalization counted every set of possible situations as a proposition. One such set contains a single situation. Applying the knowability premise to that set yields the conclusion without Fitch’s argument and without classical logic. The earlier claim of this essay, that moving to intuitionistic logic weakens the result, therefore had no support in the file.
+- **One countermodel was degenerate.** Its acceptance operator gave the same verdict whatever proposition it was applied to.
+
+The checker had accepted every proof. A proof checker confirms that a conclusion follows from the formal statements it is given. It cannot confirm that those statements say what the accompanying prose says, and the audit exists to check that.
+
+The formalization was rewritten in response. In the new version the knowability premise applies to a stated class of propositions, and the files establish the following.
+
+- **A cost theorem (Level 4).** Suppose that every truth in the class could come to be accepted, that whatever is accepted is true, and that accepting a conjunction means accepting both of its parts. Suppose also that for each proposition *p* in the class, the proposition “*p*, and *p* is not accepted” is in the class. Then every truth in the class is already accepted.
+- **The last supposition is needed.** In one model the class contains only propositions about the facts and none about what is accepted. There every truth in the class could come to be accepted, and some truths in it are not accepted. A defender of knowability can therefore escape the theorem by restricting the principle, and restriction is a known reply to the paradox.
+- **Two models (Level 2).** Neither premise about acceptance can simply be deleted, because with either one removed there is a model in which some truth is not accepted. The models do not show that no weaker premise would serve.
+- **What the files do not show.** One proof in the files avoids classical logic and establishes only that no truth in the class is unaccepted. That is a fact about one proof. It does not show that the stronger conclusion requires classical logic, and showing that would take a model of intuitionistic logic, which the files do not contain.
 
 ```lean
-theorem collapse (R : W → W → Prop) (k : Knowledge W) (h : Knowable R k)
-    (p : Proposition W) (w : W) : p w ↔ k.K p w
+theorem fitch (R : W → W → Prop) (k : Knowledge W)
+    (E : Proposition W → Prop) (hClosed : FitchClosed k E)
+    (h : Knowable R k E) : AllKnown k E
 ```
 
-The result bears on the second question. Anyone who holds that truth is whatever a community could come to accept must either hold that nothing true is currently unaccepted or give up one of the premises listed. The result does not yet apply to any post-structuralist author, because nobody has checked whether Derrida, Foucault, or Rorty holds these premises. That check belongs to step 2 and has not been done.
+The result bears on the second question. Anyone who holds that truth is whatever a community could come to accept has three options: hold that nothing true is currently unaccepted, restrict the principle so that it does not cover truths about what is accepted, or give up one of the premises about acceptance. The result does not yet apply to any post-structuralist author, because nobody has checked whether Derrida, Foucault, or Rorty holds these premises. That check belongs to step 2 and has not been done.
 
-The result itself is not new, since Fitch published it in 1963. What the pilot shows is that the steps can be carried out with the tools the project has. The Lean files are being added to the site’s public repository, in a folder named `formal`.
+The result itself is not new, since Fitch published it in 1963. The pilot shows something about the method. A proof checker alone did not catch the fault, because the first version passed it. The statement audit caught the fault the first time it was used. The auditing model was made by Anthropic, as was the model that wrote the formalization, so the audit is not the attack by a model from another lab that step 4 calls for. The rewritten files are going through a second audit of the same kind, and this section will be corrected again if that audit finds more. The Lean files, and a record of the audits, are being added to the site’s public repository, in a folder named `formal`.
 
 ## Verification without a proof checker {#verification}
 
@@ -173,7 +184,7 @@ Research on debate between AI systems supports this design. In the experiments o
 Every claim in the ledger has one of five statuses, and a claim has to pass through them in order.
 
 1. **Claimed.** The claim has been stated, with its level and its trusted base.
-2. **Checked.** A machine has verified its formal steps and its quotations.
+2. **Checked.** A machine has verified its formal steps, an audit has confirmed that its formal statements say what the claim says, and its quotations have been matched against their sources.
 3. **Survived.** Models from more than one lab have attacked it without finding a flaw, and the reviewing models have known rates of catching planted flaws.
 4. **Reviewed.** A philosopher outside the project has examined it and can restate it.
 5. **Accepted.** Proponents of an opposing view have cited it or conceded it.
@@ -298,7 +309,7 @@ The model writes from two sources. The first is what it learned in training, whi
 
 Quotations were matched against a source wherever a source could be opened. Each entry keeps a log that separates quotations matched against a copy of the work, quotations found only as another author quotes them, and wording or page numbers given from memory. The page [Sources not yet checked]({{ "/sources/" | relative_url }}) lists the last two kinds, entry by entry.
 
-As of December 26, 2026, every claim in the entries has the first status, “claimed.” The first proofs have been checked in Lean, and a claim they support will move to “checked” once the proof is in the public repository and the claim’s quotations have been matched. Several of the checks described above have not started. No model from a second lab has yet argued against any claim, no reviewer’s rate of catching planted flaws has been measured, the statement audit has not been run on any proof, none of the experiments has been run, and no outside reviewer has been recruited.
+As of December 26, 2026, every claim in the entries has the first status, “claimed.” Lean has accepted the first proofs. A first statement audit, carried out by a second Anthropic model, found that several of those proofs established less than had been reported, and they were rewritten. A claim will move to “checked” only when its proof is in the public repository, an audit has confirmed that the formal statement says what the claim says, and the claim’s quotations have been matched. Several of the checks described above have not started. No model from a second lab has yet argued against any claim or audited any proof, no reviewer’s rate of catching planted flaws has been measured, none of the experiments has been run, and no outside reviewer has been recruited.
 
 Anthropic made the model that drafts the entries, and it also made the model used in the proof of the Riemann hypothesis discussed above. Some of the evidence about language models cited in the entries comes from Anthropic’s research as well. Readers should weigh what this essay says about the abilities of models with that in mind. The account of the proof given here rests on the certification by the Lean FRO and the Mathlib Initiative and on the other public sources cited, and the proof itself was not examined.
 
