@@ -31,4 +31,4 @@ Objections listed as unanswered:
 - An account can include what an audience has found among the things that make it better and still call itself procedural, by describing experiments as practices. The claim counts such an account as giving up the first of the two things, and a defender may reject that way of counting.
 - The claim does not reach the hermeneutic version, which gives no account of 'true' in terms of a later audience (language-and-truth-c38).
 
-language-and-truth-c32 is withdrawn and stays in the ledger with its last wording. language-and-truth-c31 and language-and-truth-c37 now depend on c36, and problem language-and-truth-p12 bears on it.
+language-and-truth-c32 is withdrawn and stays in the ledger with its last wording. language-and-truth-c41 and language-and-truth-c37 now depend on c36, and problem language-and-truth-p12 bears on it.
