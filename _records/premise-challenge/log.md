@@ -34,3 +34,15 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 - The citations of turn 3 were checked by a fresh session of Claude Opus 5.6 (`citations-3.md`), with at most 25 opened pages because the shared allowance was nearly spent. One of the negative's failed (its account of chapter 2 of MacAskill, Bykvist and Ord 2020). Its texts again said that works were confirmed "by search in this session," and the record of that session shows no search. Five items were sent back to it.
 - All three parties filed, and every part is inside its limit. No objection was withdrawn by any party.
 - In this turn the negative's reply does report web searches in its metadata (eighteen items), for the first time.
+
+## Turn 5
+
+- The citations of turn 4 were checked by a fresh session of Claude Opus 5.6 (`citations-4.md`). None failed, and the negative had made every correction asked of it. One of its citations could not be confirmed as worded, and it withdrew the word in question in turn 5.
+- All three parties filed. Two parts of the negative's text passed their limits, by 7 and by 27 words, and those words are struck. The second is the end of its closing statement and holds the end of its test against itself.
+- No party cited a new work in turn 5.
+
+## Assessment
+
+- Two assessors received the same brief (`assessor-brief.md`), the rules, the exhibits, and the fifteen texts without their lists of sources and checks, with a note on the citations that could not be confirmed. Neither was told which model wrote which party. Claude Opus 5.6 read the files in a fresh session. Gemini 4 Neon received them in one prompt; its first reply was cut off before the end and the call was repeated with more room.
+- The organizer wrote its own proposed rulings to a file kept outside this folder and outside the repository, and printed the file's SHA-256 on the ruling sheet, before sending the sheet to the editor.
+- The second pass of the search for condition 5 ran during turn 5 (`conditions-5.md`).

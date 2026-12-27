@@ -1,0 +1,202 @@
+{
+  "objections": [
+    {
+      "id": "A>terms",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The negative replaced \"unbearable\" with the fixed standard, and what remains undefeated is that its rule for restricted positions tracks a \"core claim\" and not the answer to the question as worded, and that Exhibit D's second control contained no answer derived from premises a rival had signed."
+    },
+    {
+      "id": "A>cases",
+      "mark": "answered in part",
+      "kind": "quoted passage",
+      "reason": "Exhibit A's pairing of item 8 with the Chinese Room supports reading it as about programs, but it remains that Searle's quoted words answer yes to the first clause as worded, and that the negative shows only each camp refusing the other's bridge and not that no derivation from a camp's own premises exists."
+    },
+    {
+      "id": "A>N1",
+      "mark": "left standing",
+      "kind": "logic",
+      "reason": "Premise 3 protects a rival's criterion while step 4 needs the rival's answer to be kept, and the reply describes surviving criteria and schools and asserts for all fifteen questions that derivations reach only dispensable schemas, without closing that gap."
+    },
+    {
+      "id": "A>N2",
+      "mark": "answered in part",
+      "kind": "logic",
+      "reason": "The reply supplies a premise distinct from premise 3 of N1, that a formal antecedent always says more than a rival's prose, which the affirmative grants is distinct, but it remains that this universal premise is unproved, since no rival's text was compared with a formal antecedent and Exhibit A reports a sentence-level version matched to its prose claim."
+    },
+    {
+      "id": "A>N3",
+      "mark": "answered in part",
+      "kind": "logic",
+      "reason": "The reply shows that a list bounded for fixed formal theses need not exhaust the positions on an ambiguous prose question, but it remains that for theses once stated formally a new distinction gives no further way out of the inconsistent set."
+    },
+    {
+      "id": "A>T1",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The third party granted that the clause on successors binds only removals, and what remains is that a yes to resolution as fixed does not require completion, while T1's claim that an established answer need not complete an inquiry is not defeated and is not disputed by the affirmative."
+    },
+    {
+      "id": "A>T2",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The third party granted that the first control shows no cause and that the two readings of acceptance are present theses, so what remains is that failure of transfer is argued for item 4 alone and its typicality is unsupported."
+    },
+    {
+      "id": "A>T3",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The third party granted that conduct is not an answer and that T3 does not reach resolution, and the rest of the objection is met for classification only, since the affirmative itself conceded that its exception for unrankable lists fails for item 14."
+    },
+    {
+      "id": "N>terms",
+      "mark": "answered in part",
+      "kind": "definition",
+      "reason": "The charge of circularity is defeated because an exit outside the three cases counts as a failure of the test, but it remains undecided whether refuting the equation of truth with actual acceptance resolves the great question or only one phrasing of it."
+    },
+    {
+      "id": "N>cases",
+      "mark": "answered in part",
+      "kind": "definition",
+      "reason": "The reply shows that the rivals described give up the worded answer and so do not keep it cheaply, but it remains that no published holder of that answer is cited and that, for Method, no great question other than Truth is offered as answered."
+    },
+    {
+      "id": "N>A1",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The affirmative defeated the relativist exit but granted that no cited published statement gives the rival answer in the list's wording, and it remains that the fixed sense asks for premises relied on by the strongest published statements of the rival answers, which a statement that declines the answer does not plainly supply."
+    },
+    {
+      "id": "N>A2",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative granted that the third case needs a further premise about how arguments combine and that the record holds no instance of it, and what remains is that the non-accrual premise is contested and the fallback for accruing reasons is only stated, while the first two cases are untouched."
+    },
+    {
+      "id": "N>A3",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The affirmative granted that Russell and Gödel did not resolve item 6 and that A3 rests on A1 alone if item 3 asks only about the fifteen, and it remains unsettled whether an instance such as Gettier's suffices on the wider reading, while the self-application step establishes no answer to Method."
+    },
+    {
+      "id": "N>T1",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The third party granted that inheritance does not follow from a cost theorem alone, and the rest is met only if an inquiry is measured by its difficulty, since the negative's point that the original question's own inquiry may end with its answer stands if it is measured by the question."
+    },
+    {
+      "id": "N>T2",
+      "mark": "answered in part",
+      "kind": "definition",
+      "reason": "The reply defends failure of transfer for item 4 by showing that the proposed common core takes opposite answers on its two senses, but it remains that Condition 2 claims persistence only \"for the most part\" and failure is argued for one item."
+    },
+    {
+      "id": "N>T3",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The third party granted that one ruling holds of all fifteen if classification solves no question, while the objection from hedging is met, because hedging is itself a contested rule of action and suspension of belief requires no such rule."
+    },
+    {
+      "id": "T>A",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The affirmative granted that A1 leaves Exhibit A's recorded division on item 2 as it was, and though it showed that its thesis about present wordings does not need Condition 2, it remains open whether answering the wording answers the listed great question."
+    },
+    {
+      "id": "T>N",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The negative moved Condition 5 from held to granted and dropped the historical record as confirmation of premise 3, and it remains that the comparison of prices on which premise 3 depends is asserted and not carried out."
+    }
+  ],
+  "third_party": [
+    {
+      "argument": "T1",
+      "condition": 5,
+      "result": "sustained in part",
+      "narrower_form": "The grounds that suffice to establish an answer need not do the work for which the surrendered commitment was held, so having an established answer does not guarantee that the inquiry, measured by its difficulty, is complete.",
+      "reason": "The third party conceded that the successor clause binds only removals and that inheritance does not follow from a cost theorem alone, but neither side showed that established answers always complete an inquiry and neither now holds Condition 5."
+    },
+    {
+      "argument": "T2",
+      "condition": 2,
+      "result": "sustained in part",
+      "narrower_form": "For item 4, a correct answer to Kant's question as he understood it is not a correct answer to the present question about knowledge in the given case, which does not show that Condition 2 is false in its qualified form for the list as a whole.",
+      "reason": "Its case on item 4 survives, but it conceded the inference from the first control and the example from item 2, and so left the claim that the failure is typical without support."
+    },
+    {
+      "argument": "T3",
+      "condition": 1,
+      "result": "sustained in part",
+      "narrower_form": "For classification only, a complete list can leave a theoretical inquirer free to suspend judgment but leaves a practical inquirer with a choice still to make, so if any classification solves a question, it does not do so for the practical items.",
+      "reason": "It conceded that it does not reach resolution and that one ruling holds if classification solves nothing, but the asymmetry was not defeated and the affirmative conceded its consequence for item 14."
+    }
+  ],
+  "questions": {
+    "Q1": {
+      "first_named_question": {
+        "name": "Truth",
+        "made_out": "in part",
+        "reason": "It was shown, and by the end not disputed, that the equation of truth with what a community actually accepts cannot be kept by a community that applies the cautionary use to itself, but it was not shown that this premise belongs to a published statement that gives that rival answer, and the division among correspondence, deflationary, and epistemic accounts was conceded to be untouched."
+      },
+      "second_named_question": {
+        "name": "Method",
+        "made_out": "in part",
+        "reason": "It was shown that some philosophical theses have been refuted, which tells against the answer that no question of philosophy can be answered, but it was not shown that any of the fifteen is resolved except so far as A1 succeeds, nor that the strongest published rival, which allows for such instances, is defeated."
+      }
+    },
+    "Q2": "It defends resolution for both, but conditionally: Method is said to be answered by its instances if item 3 asks about philosophy's questions generally and by A1 alone if it asks about the fifteen, and the affirmative says its first clause fails if item 2 is the division that remains. It keeps the list's words for Truth but fixes them to actual acceptance and sets aside possible or ideal acceptance as an unresolved successor. It reads Method as asking whether any philosophical question can be answered. Both readings were stated in turn 1, and each is the narrower or easier of the readings in dispute.",
+    "Q3": {
+      "made_out": "no",
+      "clause_that_failed": "Both clauses: that an obstacle operates in each of the affirmative's two cases, and that none of the fifteen can be resolved.",
+      "reason": "On Truth the negative's own account has the cited rivals giving up the worded answer and not keeping it cheaply, on Method its case depends on that of Truth and on a disputed reading of the item, and the universal clause rests on premise 3 of N1, whose price comparisons were not made and which does not yield step 4."
+    },
+    "Q4": {
+      "objection": "N>A1",
+      "kind": "definition",
+      "reason": "As pressed in turn 4, it holds that the fixed sense requires premises relied on by the strongest published statements of the rival answers, and the affirmative conceded that no cited statement gives the rival answer in the list's wording, which weakens Truth and with it Method on the narrower reading."
+    },
+    "Q5": [
+      {
+        "id": "A>N2",
+        "kind": "logic",
+        "what_stands": "Answered in part: the part resting on Exhibit A that stands is that no rival author's text has been compared with the formal premises, so the claim that advocates must always refuse sign-off is a forecast and not something the pilot proves."
+      },
+      {
+        "id": "A>terms",
+        "kind": "definition",
+        "what_stands": "Marked conceded in part, but its ungranted third point rests on Exhibit D and is undefeated: the second control ended with no answer derived from a rival's premises, so it does not show that a test requiring such a derivation is passed by a dead thesis."
+      },
+      {
+        "id": "T>A",
+        "kind": "definition",
+        "what_stands": "Marked conceded in part, but its ungranted remainder rests on Exhibit A and is undefeated: an item is listed only if \"experts are still divided over it,\" and A1 leaves the recorded division on item 2 as it was."
+      }
+    ],
+    "Q6": "No party exhibited a classification of any great question that meets the fixed sense, so none is shown to be classified. The affirmative made out that the ways of denying theses already stated formally are bounded, and conceded that an ambiguous prose question is classified only reading by reading. The negative made out a reason to expect further positions on prose questions, but not that every one of the fifteen must always yield them, so the possibility of classification is undecided. Both sides hold that a classified question is not solved, on the ground that a list gives costs and not the right answer. No party argued the contrary, and the third party left classification as a candidate for theoretical questions only while arguing that it fails for items 11, 13, and 14. The view that classification is not solving is therefore common ground between the two sides, supported by a reason and not tested by an opponent.",
+    "Q7": [
+      "The negative, turn 3, Reply on N3: it grants that the logical bound is \"undeniable for a fixed set of disambiguated formal sentences\" without stating an objection to granting it and why that objection fails.",
+      "The third party, turn 5, list of where each argument stands: it records A2 as standing in its first two cases while saying that it has \"not tested its new step,\" which accepts part of a step labeled new without a test, and says so openly."
+    ]
+  },
+  "points_for_the_editor": [
+    {
+      "point": "Whether the great question of item 2 is resolved by refuting the equation of truth with what a community accepts, when no cited published statement holds that equation and the recorded division among accounts of truth remains.",
+      "affirmative": "The item, in the list's wording, puts in question the answer that a community's acceptance makes a statement true, and each successor the objection names gives that up.",
+      "negative": "Refuting a naive equation held by no strongest published rival leaves every published anti-realist, pragmatist, and assessment-relativist rival intact on both its constitutive criterion and its published answer to Question 2.",
+      "third_party": "Without Condition 2, what is old is the lineage, and the reply concedes that A1 leaves the division as it was, so the listed item is not the member answered."
+    },
+    {
+      "point": "Whether item 3 asks if any question of philosophy can be answered, so that a single instance answers it, or asks about the great questions, so that only the resolution of one of them would.",
+      "affirmative": "The great question is item 3, which asks about philosophy's questions and does not name the fifteen.",
+      "negative": "Refuting one conjunctive analysis of knowledge neither established nor ruled out any answer to Question 4, leaving Method without a single resolved great question.",
+      "third_party": "A3 takes the same step: it reads Method as asking whether any philosophical question can be answered, which by its own report the rival answer's strongest support allows, and it dates its other instances, \"as Frege had stated it\" and \"as first stated.\""
+    },
+    {
+      "point": "Whether the record shows that on every one of the fifteen questions a rival can keep its answer, and not only its criterion, at a lower price by its own standards than giving the answer up.",
+      "affirmative": "Premise 3 yields that criteria are kept, and step 4 needs that answers are, and a rival whose strongest statement \"already denies\" the rival answer has not kept it.",
+      "negative": "Across the fifteen questions, strongest published rivals embed non-reductive or stratified formulations, ensuring that internal derivations target dispensable auxiliary schemas rather than the core criterion.",
+      "third_party": "Premise 3 then rests on a comparison of prices that is asserted and not made, as in the hardest case, where each party is said to reject the other's bridge premise more cheaply than its own answer."
+    }
+  ]
+}
