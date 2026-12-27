@@ -14,6 +14,8 @@ related: [external-world, language-and-truth, truth, quaestio-external-world]
 
 The Riemann hypothesis was proved with the help of a model, and mathematicians accepted the proof because a proof checker confirmed every step. Philosophy has nothing that does the checker’s job, so the project has to begin by building ways of checking philosophical claims that do not depend on how persuasive the writing is. Models have made arguments cheap to produce, which means that checking is where most of the effort should go.
 
+{% include video.html name="progress" title="What progress can look like" caption="Three minutes on what this project does: one argument checked by machine, the mistake a second model found, and the public list of claims." %}
+
 A few subquestions can be settled by a proof, a counterexample, or an experiment. For most of the great questions the realistic outcome is a classification, meaning a list of the positions that survive criticism together with the premises each one has to deny.
 
 The method takes every question through the same seven steps: sharpen, map, formalize, attack, convert, determine, and expose. Each result is recorded in a public list, called the ledger, with its level on a scale of results and the premises it rests on. The most useful kind of result is a contradiction derived from a position’s own documented commitments and checked by machine, because it does not require the two sides to agree on any further premise.
