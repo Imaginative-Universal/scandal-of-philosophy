@@ -32,7 +32,10 @@ What is shown, without axioms except in two countermodels, which use
    relation, a believer of that kind can falsely believe it, also where every
    situation is possible relative to itself. So the contrast between the
    general proposition and the particular one holds without qualification
-   only for relative possibility.
+   only for relative possibility. What holds on either reading of
+   possibility is conditional: if Q is never falsely believed, whoever
+   believes that the belief in Q can be false believes it falsely, and with
+   possibility unrestricted she then believes what holds in no situation.
 5. The positive form (wherever it is believed that a belief can be false, a
    belief can be false), asserted of every believer, implies excluded middle,
    as the companion file shows for the proposition that some belief is false.
@@ -205,6 +208,60 @@ theorem particular_commitmentR_falsely_believed_by_consistent_believer :
       cases hv
       exact ⟨true, Or.inl rfl, Or.inl ⟨rfl, rfl⟩, Bool.noConfusion⟩
 
+/-! The third sentence of transcendental-arguments-c19 as reworded after
+Audit 10: if Q cannot be falsely believed, whoever believes that the belief in
+Q can be false believes it falsely. The five theorems that follow were written
+by the session that drafted the entry. -/
+
+/-- If Q is never falsely believed, then whoever believes that the belief in Q
+can be false believes it falsely: she believes it, and it does not hold. -/
+theorem particular_commitment_believed_falsely_of_neverFalselyBelieved {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : NeverFalselyBelieved Bel Q) (w : W)
+    (hB : Bel (CanBeFalselyBelieved Bel Q) w) :
+    Bel (CanBeFalselyBelieved Bel Q) w ∧ ¬ CanBeFalselyBelieved Bel Q w :=
+  ⟨hB, h⟩
+
+/-- So the particular commitment is then not among the propositions that are
+never falsely believed. -/
+theorem particular_commitment_not_neverFalselyBelieved {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : NeverFalselyBelieved Bel Q) (w : W)
+    (hB : Bel (CanBeFalselyBelieved Bel Q) w) :
+    ¬ NeverFalselyBelieved Bel (CanBeFalselyBelieved Bel Q) :=
+  fun hn => hn ⟨w, hB, h⟩
+
+/-- The same with possibility relative to a relation between situations, with
+no condition on the relation. -/
+theorem particular_commitmentR_believed_falsely_of_neverFalselyBelieved {W : Type}
+    (R : W → W → Prop) (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : NeverFalselyBelieved Bel Q) (w : W)
+    (hB : Bel (CanBeFalselyBelievedR R Bel Q) w) :
+    Bel (CanBeFalselyBelievedR R Bel Q) w ∧ ¬ CanBeFalselyBelievedR R Bel Q w :=
+  ⟨hB, fun ⟨v, _, hBv, hnQ⟩ => h ⟨v, hBv, hnQ⟩⟩
+
+/-- With possibility unrestricted, such a believer believes a proposition that
+holds in no situation, so she is not `Consistent`. -/
+theorem not_consistent_of_particular_commitment_believed {W : Type}
+    (Bel : Proposition W → Proposition W) (Q : Proposition W)
+    (h : NeverFalselyBelieved Bel Q) (w : W)
+    (hB : Bel (CanBeFalselyBelieved Bel Q) w) : ¬ Consistent Bel :=
+  fun hc => hc (CanBeFalselyBelieved Bel Q) (fun _ => h) w hB
+
+/-- The case arises without a believer who believes everything. Here the
+believer believes what holds in her situation and, besides, only what holds in
+no situation. Q holds everywhere. She believes that the belief in Q can be
+false, and there is a proposition she does not believe. -/
+theorem particular_commitment_believed_falsely_without_believing_everything :
+    ∃ (Bel : Proposition Bool → Proposition Bool) (Q : Proposition Bool),
+      NeverFalselyBelieved Bel Q ∧ (∀ w, Bel (CanBeFalselyBelieved Bel Q) w) ∧
+      ∃ q w, ¬ Bel q w :=
+  ⟨fun q w => q w ∨ ∀ v, ¬ q v, fun _ => True,
+   fun ⟨_, _, hn⟩ => hn trivial,
+   fun _ => Or.inr (fun _ ⟨_, _, hn⟩ => hn trivial),
+   fun v => v = true, false,
+   fun h => h.elim (fun h' => Bool.noConfusion h') (fun hall => hall true rfl)⟩
+
 /-- The positive form, asserted of every believer, implies excluded middle. -/
 theorem em_of_possibleError_cannot_be_falsely_believed
     (h : ∀ Bel : Proposition Unit → Proposition Unit,
@@ -226,3 +283,8 @@ end Scandal.TranscendentalArgumentsClassical
 #print axioms Scandal.TranscendentalArgumentsClassical.possibleErrorR_falsely_believed_by_consistent_believer
 #print axioms Scandal.TranscendentalArgumentsClassical.particular_commitment_neverFalselyBelieved_of_consistent
 #print axioms Scandal.TranscendentalArgumentsClassical.particular_commitmentR_falsely_believed_by_consistent_believer
+#print axioms Scandal.TranscendentalArgumentsClassical.particular_commitment_believed_falsely_of_neverFalselyBelieved
+#print axioms Scandal.TranscendentalArgumentsClassical.particular_commitment_not_neverFalselyBelieved
+#print axioms Scandal.TranscendentalArgumentsClassical.particular_commitmentR_believed_falsely_of_neverFalselyBelieved
+#print axioms Scandal.TranscendentalArgumentsClassical.not_consistent_of_particular_commitment_believed
+#print axioms Scandal.TranscendentalArgumentsClassical.particular_commitment_believed_falsely_without_believing_everything

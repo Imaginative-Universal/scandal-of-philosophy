@@ -62,3 +62,20 @@ Objections the entry lists as unanswered:
 - If possibility is taken relative to a situation, and a situation need not be possible relative to itself, the result fails. A believer in a situation from which nothing is possible would falsely believe that a belief can be false.
 - A skeptic who says only that the arguer has not excluded the situation asserts no possibility, and this claim does not reach her (the first objection listed under transcendental-arguments-c4).
 - The formal statements were written after the attack and are accepted by Lean. No model has yet read them against this wording.
+
+## Revision of the new claim after Audit 10 (2026-12-27)
+
+Audit 10 judged that the first two sentences of transcendental-arguments-c19 match their theorems and that the third said more than its theorem shows. The theorem offered for it was true only through a believer who believes everything, and with possibility unrestricted a believer who never believes what holds in no situation never falsely believes that the belief in Q can be false. I concede this. The third sentence is reworded and one premise is added. The ID stays, on the method thread's ruling.
+
+Wording: Whoever makes the weakening move, against any premise and for any conclusion, is committed to the proposition that a belief can be false. That proposition cannot be falsely believed, so the move fails for it against every premise. No such result holds for what she says of a particular conclusion Q, that the belief in Q can be false: if Q cannot be falsely believed, then whoever believes that the belief in Q can be false believes it falsely.
+
+Premises:
+- The weakening move for Q against P says that there is a possible situation in which P holds, Q is believed, and Q is false (transcendental-arguments-c6).
+- A proposition cannot be falsely believed when there is no possible situation in which it is believed and is not the case, and the weakening move for it then fails against every premise (transcendental-arguments-c6).
+- A belief can be false when there is a possible situation in which some believed proposition is not the case. The belief in Q can be false when there is a possible situation in which Q is believed and is not the case.
+- The situation a believer is in is among the possible situations, so that whatever is the case is possible.
+- Propositions can be quantified over, and the quantifier ranges over the proposition that a belief can be false.
+
+Theorems for the third sentence: `particular_commitment_believed_falsely_of_neverFalselyBelieved`, `particular_commitment_not_neverFalselyBelieved`, and `particular_commitmentR_believed_falsely_of_neverFalselyBelieved`, with `particular_commitment_can_be_falsely_believed` and `particular_commitment_believed_falsely_without_believing_everything` showing that the case arises. They are in `/mnt/project-files/method/TranscendentalArgumentsModalAdditions.lean` (five theorems, no axioms, Lean 4.34.1), which has not been audited.
+
+Objection added to the entry's list: with possibility unrestricted, the proposition that the belief in Q can be false holds in every possible situation or in none, so whoever believes it falsely believes something that holds in no possible situation, and a believer who never does that never falsely believes it (`particular_commitment_neverFalselyBelieved_of_consistent`, `not_consistent_of_particular_commitment_believed`). The third sentence therefore bears only on believers who can be wrong about what is possible. With possibility relative to a situation, a believer who believes nothing impossible can also falsely believe it (`particular_commitmentR_falsely_believed_by_consistent_believer`).
