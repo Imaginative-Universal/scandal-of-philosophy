@@ -38,29 +38,25 @@ external-world:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
 grounding-problem:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Shumailov et al. 2024, “a degenerative process affecting generations of learned generative models.” A search finds the phrase in the article, but the article itself could not be opened."
     - "Bender et al. 2021, the phrase that ends “any model of the reader’s state of mind.”"
     - "Lindsey et al. 2025, the exact wording of the prompt about the state containing Dallas."
-    - "Putnam 1981. The wording was checked, but the page numbers are given only to the spreads 10–11 and 12–13."
   works: "Most likely Burge 2010; Dennett 1987; Dretske 1981; Firth 1957; Harris 1954; Lewis 1979 (last page) and 1984; Millikan 1984; Perry 1979 (last page); Putnam 1975; Shea 2018. No item-by-item record was kept for the rest, most of which were checked."
   notes:
     - "The accounts of Searle, Sellars, Harris, Firth, Saussure, Dretske, Millikan, Shea, Newman, Lewis, and Burge rest partly on general knowledge."
     - "Gurnee et al. 2026 is used through its authors’ published summary."
     - "Dreyfus 1972 and Haugeland 1998 are described from general knowledge, and their publication details were not checked."
-    - "The quotations from Gadamer 2004 and Merleau-Ponty 1962 were matched against scans for the test report (continental-tests-3#sources) and not again for this entry. The Gadamer page numbers may be off by one."
+    - "The quotations from Gadamer 2004 and Merleau-Ponty 1962 were matched against scans for the test report (continental-tests-3#sources). The two page numbers in Gadamer were corrected on December 27, 2026 after a second look at the scan."
 language-and-truth:
   as_of: 2026-12-27
   quotations:
-    - "Page numbers only, with the wording found: Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486."
     - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
-    - "Wittgenstein, *Tractatus* 1.1, 5.6, and 5.64, and *Philosophical Investigations* §§7 and 43."
-    - "Sellars, “Empiricism and the Philosophy of Mind,” §29. The passage was found, and part of its wording was not compared."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
-    - "Page numbers only, with the wording checked: Saussure; Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
+    - "Page numbers only, with the wording checked: Derrida, *Margins of Philosophy*, pp. 316 and 320; Bender et al. 2021, p. 617."
   secondhand:
-    - "Gadamer, *Truth and Method*, p. 474; Derrida 1988, p. 146; Foucault, *The Archaeology of Knowledge*, p. 49, and *The Order of Things*, pp. 318 and 387."
+    - "Gadamer, *Truth and Method*, p. 474."
     - "Matched against a scan for the test report (continental-tests-1#sources) and not again for this entry: Gadamer 2004, pp. 440–445; Heidegger 1971a, pp. 62–63, 1971b, 1977, p. 117, and *Being and Time*, H. 87, 161, and 222; Foucault, *The Archaeology of Knowledge*, p. 127, and “The Discourse on Language,” p. 224; Merleau-Ponty 1962, p. 177."
     - "Heidegger’s marginal note to H. 87 of *Being and Time*, as given in English by Wrathall in the Stanford Encyclopedia. The German was not seen."
   works: "Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; Dreyfus 2005; the page ranges for Foucault’s “The Discourse on Language,” Heidegger 1977, Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
@@ -73,18 +69,15 @@ language-and-truth:
     - "No single author holds all the claims in the pragmatist version of the thesis. The entry put it together from Rorty, Putnam, and Goodman."
     - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology."
 self-knowledge:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
-    - "Wittgenstein, *Philosophical Investigations* §§261 and 270."
     - "Wittgenstein, *Zettel* §§429–431."
-    - "Sellars, “Empiricism and the Philosophy of Mind,” part of the sentence from §29, and the words “need it have?” and “applauding” from §59."
     - "Hume, *Treatise* 1.4.2.7, the second half of the sentence."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
-    - "Wittgenstein, *Philosophical Investigations* §§199, 201, 202, 241, 242, 243, 257, 281, and 580 and Part II, section i; *Zettel* §541; and *The Blue Book*, p. 67."
-    - "Sellars, “Empiricism and the Philosophy of Mind,” the rest of the quotations from §59."
-    - "Descartes, Second Meditation; Evans 1982, p. 225; Ryle 1949, chapter 6."
+    - "Wittgenstein, *Zettel* §541."
+    - "Evans 1982, p. 225."
     - "Matched against a scan for the test report (continental-tests-2#sources) and not again for this entry: Foucault 1976, Heidegger 1927, Husserl 1913, Merleau-Ponty 1945, Nietzsche 1886, and Sartre 1936 and 1943."
   works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
@@ -155,13 +148,13 @@ transcendental-arguments:
     - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6 and 7 are marked as checked. No person outside the project has reviewed the files."
 
 social-construction:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Anscombe 1981 [1976: 116], the English wording of the question. It is from memory and agrees with French translations of it."
-    - "Page numbers from memory: Searle 1995, pp. 1, 28, 33–34, 52–53, and 155; Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Hacking’s list on p. 1 of *The Social Construction of What?*"
+    - "Page numbers from memory: Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Hacking’s list on p. 1 of *The Social Construction of What?*"
     - "Page numbers in Latour 2000 were read from a scan and not from the printed volume."
   secondhand:
-    - "Many quotations from Hacking 1995 and 1999, Haslanger 2003, Searle 1995 and 2010, Boghossian 2006, Latour 1987, 1998, and 1999, Latour and Woolgar 1979, Bloor 1991, Rorty, Berger and Luckmann, Merton, Rawls, and Foucault 1970, p. 318. A few of these were matched only in a search result."
+    - "Many quotations from Hacking 1995 and 1999, Haslanger 2003, Searle 2010, Boghossian 2006, Latour 1987, 1998, and 1999, Latour and Woolgar 1979, Bloor 1991, Rorty, Berger and Luckmann, Merton, and Rawls. A few of these were matched only in a search result."
     - "Barnes 1983 was read only through Schyfter 2009, and the phrases quoted are Schyfter’s."
     - "Matched against scans for the test report (continental-tests-4#sources) or for the entry on Deleuze and Guattari, and not again for this entry: *A Thousand Plateaus*, pp. 80–82 and 86; Foucault, *The History of Sexuality*, pp. 43, 62, 66, and 105; *Being and Time*, p. 127 of the German edition; Merleau-Ponty 1962, pp. 177–178."
   works: "Anscombe 1958; Austin 1962; Balout and Roubet 1985; Barnes 1983 (pages); Berger and Luckmann 1966; Bloor 1997 and 2016 (editors and series); Chhem, Schmit, and Fauré 2004; Desroches-Noblecourt 1996 (title); Foucault 1970; Geach 1969; Guala 2016; Hacking 1995 (pages); Haslanger 2003 (pages) and 2012; Kripke 1982; Latour 1987, 1998, and 1999; Latour and Woolgar 1979; Li et al. 2023; Locke; Merton 1948; Putnam 1975; Quine 1936; Rawls 1971; Rorty 1989 and 1998; Saleem and Hawass 2014 (volume and pages); Saussure; Searle 1995, 2009, and 2010; Thomas and Thomas 1928; Tsou 2007; Wittgenstein 1953; Zink et al. 2003 (list of authors); the cycling union’s press release."
@@ -173,16 +166,15 @@ social-construction:
     - "Many one-sentence accounts of what a work argues rest on general knowledge, among them those of Kripke, Haslanger on race, Guala, Kukla, Einheuser, and Quine."
 
 language-and-thought:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
-    - "Wittgenstein, *Philosophical Investigations* §§32 and 329, and the paraphrase of §342."
-    - "Saussure 1916 [1959: 115–116], the example of *mouton*, *sheep*, and *mutton*."
+    - "The paraphrase of Wittgenstein, *Philosophical Investigations* §342."
     - "Humboldt 1836 [1988: 54]."
     - "Dennett 1991, “virtual machine” and “center of narrative gravity.”"
     - "Derrida 1967 [1976: 9], paraphrased from memory. One of the entry’s main claims relies on this passage."
   secondhand:
-    - "Saussure 1916 [1959: 111–112]; Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
-    - "Matched against scans for the test reports (continental-tests-4#sources) and not again for this entry: Merleau-Ponty 1962, Gadamer 2004, pp. 441 and 444, Nietzsche, *The Gay Science* §354, and *Being and Time*, p. 156 of the German edition. The Gadamer page numbers may be off by one."
+    - "Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
+    - "Matched against scans for the test reports (continental-tests-4#sources) and not again for this entry: Merleau-Ponty 1962, Gadamer 2004, pp. 441 and 444, and *Being and Time*, p. 156 of the German edition. The Gadamer page numbers may be off by one."
   works: "Benveniste 1958 (including pages); Brandom 1994; Davidson 1975; Dennett 1991, 1994, and 1996; Derrida 1967; Fodor 1975; Gadamer 1960; Heidegger 1947; Humboldt 1836; Keller 1903 and 1908 (publishers); Lacan 1973; Locke 1690; Pinker 1994; Saussure 1916; Schaller 1991; Sellars 1956; Taylor 2008; Vygotsky 1934; Whorf 1956; Wittgenstein 1953; the last pages of James 1892 and Malcolm 1972; the page ranges of Mickan et al. 2014 and Spelke 2003."
   notes:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
@@ -193,14 +185,14 @@ language-and-thought:
 truth:
   as_of: 2026-12-27
   quotations:
-    - "Wittgenstein, *Philosophical Investigations* §241, quoted in full, and *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
-    - "Nietzsche, *Beyond Good and Evil* §§4 and 22; *On the Genealogy of Morals* III.24; and all but the first sentence of the “true world” passage in *Twilight of the Idols*."
-    - "Davidson 1986, pp. 310 and 314; Putnam 1981, p. 55; Kuhn 1962, p. 94; Ramsey 1927, p. 157."
-    - "James 1907, “in the long run and on the whole of course”; Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false.”"
+    - "Wittgenstein, *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
+    - "Nietzsche, all but the first sentence of the “true world” passage in *Twilight of the Idols*."
+    - "Davidson 1986, pp. 310 and 314; Ramsey 1927, p. 157."
+    - "Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false.”"
     - "Derrida 1988, the end of the sentence quoted and its page; Foucault 1984a, “blackmail.”"
     - "Page and section numbers from memory: Habermas 1983 and 1985, Kripke 1982, Husserl 1900, Austin 1962, Ryle 1954, Boghossian 2006, Nagel 1997, Clark 1990 (except chapters 4 and 5), Sextus, and the line numbers in Plato and Aristotle."
   secondhand:
-    - "Frege 1893 and 1918; Peirce 1878; James 1907, “is only the expedient in the way of our thinking”; Rorty 1979, p. 176."
+    - "Frege 1893 and 1918; Peirce 1878; Rorty 1979, p. 176."
     - "The ladder and the purgative in Sextus, as reported in Sienkiewicz 2022. Williams’s two virtues of truth are quoted from the publisher’s description of the book, as the entry says."
     - "Matched against scans for the test report (continental-tests-2#sources) and not again for this entry: Deleuze 1962 and 1966, Deleuze and Guattari 1980 and 1991, Gadamer 1960, Heidegger 1938, and Heidegger 1927, p. 228."
   works: "About sixty standard works were listed from general knowledge. The least certain details are in Vlastos 1956 (edition); Russell 1910; Neurath 1932–33 (pages of the translation); Kölbel 2011 and Young 2001 (pages); Fraser 1981 (issue and pages); Foucault 1984a (pages); Frege 1893 (pages of the translation); and Sienkiewicz 2022 (pages not found)."
@@ -278,7 +270,6 @@ historicism:
     - "Skinner 1969, p. 50"
     - "Rorty 1979, p. 3"
     - "Habermas 1985 [1987: 140]"
-    - "Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss)"
   works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
@@ -289,12 +280,11 @@ historicism:
     - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."
 
 phenomenology:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Husserl, *Crisis* §53: the wording of the title, apart from “paradox of human subjectivity”"
     - "Heidegger, “My Way to Phenomenology”: the page number 76"
     - "Merleau-Ponty, *The Visible and the Invisible*, pp. 5 and 6: the page numbers of two sentences matched only in search excerpts of the book"
-    - "The label “appendix to §§11 and 20” for the passage in Husserl’s Fifth Investigation"
     - "Kant, B276 and B278–279, which are paraphrased from memory"
   secondhand:
     - "Husserl, *Crisis* §37, the passage beginning “the world is pregiven to us”"
@@ -339,11 +329,10 @@ functionalism:
     - "Block 1978: the three quotations were matched only in search excerpts of reprints, and pages 279 and 281 are from memory."
     - "Searle 1980 and Putnam 1967 (in the 1975 reprint): the page numbers."
     - "Penrose 1994, “Human mathematicians are not using a knowably sound algorithm,” matched only in a search excerpt; pages 12 and 76 and sections 3.16 and 3.23 are from memory."
-    - "Page numbers only, with the wording checked: Merleau-Ponty 1962, p. 137, and *Being and Time*, p. 62 of the German edition."
+    - "Page numbers only, with the wording checked: *Being and Time*, p. 62 of the German edition."
     - "Block 1986, p. 636, on “long-armed” roles, seen through a tool that reads the page and reports on it."
   secondhand:
     - "Turing 1947, “if a machine is expected to be infallible, it cannot also be intelligent”"
-    - "Gödel in Wang 1974, p. 324, seen only as a search excerpt without the words that lead into it"
     - "Block 2023, pp. 455–457, known only through a post by Schwitzgebel"
   works: "Armstrong 1968; Block 1978, 1990 (pages), and 2023; Clark and Chalmers 1998; Davidson 1987; Dretske 1995; Dreyfus 1972 and 1992; Harman 1987 (pages); O’Regan and Noë 2001; Chalmers 1995a, 1995b, and 1996a; Dehaene and Naccache 2026; Dennett 1987 and 1991; Feferman 1995; Fodor 1974; Geiger et al. 2025; Gödel 1931 and 1951; Hameroff and Penrose 2014; Leibniz 1898; Lewis 1972 and 1980; Lodge 2014; Lycan 1987; Marr 1982; Nagel 1974; Penrose 1989, 1994, and 1996; Putnam 1960, 1967, 1975, and 1988; Ryle 1949; Searle 1980, 1984, and 1992; Shagrir 2022; Shieber 2014; Thompson 2007; Turing 1936, 1939, 1947, and 1950; Wang 1974."
   notes:
@@ -389,28 +378,23 @@ consciousness:
   quotations:
     - "Chalmers 1995, p. 201: the passage ending \"It seems objectively unreasonable that it should, and yet it does.\""
     - "Dennett 1991, p. 210: \"a huge complex of memes.\""
-    - "Merleau-Ponty 1945 [1962: 137]: \"Consciousness is in the first place not a matter of 'I think that' but of 'I can.'\""
     - "Block 1995, p. 227: \"Phenomenal consciousness is experience.\""
     - "Augustine, City of God 11.26: \"if I am mistaken, I am.\""
     - "Leibniz, Monadology §17: the first sentence of the passage as quoted."
-    - "Galileo 1623 [1957: 274]: the first sentence of the passage as quoted."
     - "Heidegger 1963 [1972]: the opening clause of the quotation about the second volume of the Investigations."
     - "Crick 1994: the words \"your joys and sorrows, your memories and ambitions.\""
     - "Brentano's term \"intentional inexistence.\""
     - "Cicero, Tusculan Disputations 1.22, on Aristotle's fifth nature (a report given from memory; paraphrased in the entry)."
   secondhand:
-    - "Galileo 1623 [1957: 274]: \"all these qualities would be wiped away and annihilated.\""
     - "Husserl 1936 [1970]: \"surreptitious substitution of the mathematically substructed world of idealities for the only real world\" (pages 48–49 from memory)."
     - "Husserl 1939 [1975]: \"Time and again they speak of a 'relapse into psychologism.'\""
     - "Husserl, first edition of the Investigations: \"Phenomenology is descriptive psychology.\""
     - "Heidegger 1963 [1972]: \"So it is a psychology after all\" and the sentence on the position of psychologism (page 76 from memory)."
-    - "Sartre 1943 [1956]: \"non-positional consciousness of itself\" and the sentence on the pre-reflective cogito."
     - "Searle 1980: \"a computer simulation of a rainstorm will leave us all drenched\"; Searle 1997: \"where consciousness is concerned the existence of the appearance is the reality\" (both page numbers from memory)."
     - "Block 1995: \"availability for use in reasoning and rationally guiding speech and action.\""
     - "Crick 1994: \"no more than the behavior of a vast assembly of nerve cells and their associated molecules.\""
     - "Haugeland 1998: 47: \"The trouble with Artificial Intelligence is that computers don't give a damn.\""
     - "Dehaene, Lau, and Kouider 2017: \"would behave as though it were conscious.\""
-    - "Jonas 1966: the phrase \"needful freedom.\""
   works: "All books and all ancient, medieval, and early modern editions are given from memory. Journal articles not matched against a record: Aaronson 2014; Block 1978, 1981; Brown, Lau, and LeDoux 2019; Burnyeat 1992; Chalmers 1995, 2002, 2007, 2018, 2026; Patricia Churchland 1996; Crick and Koch 1990; Dennett 1988, 2016; Frankish 2016; Hameroff and Penrose 1996, 2014; Heidegger 1963; Husserl 1939; Jackson 1982; Lindsey 2025; Nagel 1974; Place 1956; Rorty 1965; Rosenthal 1986; Schwitzgebel 2016; Searle 1980; Shoemaker 1975; Siclari et al. 2017; Smart 1959; Strawson 2006; Sytsma and Machery 2010; Thompson 2011; Tyndall 1868; Udell and Schwitzgebel 2021; Varela 1996; Wilkes 1988."
   notes:
     - "No work was read in full for this entry. Book quotations were matched in short excerpts from the Internet Archive's full-text search; recent papers were checked against their own pages."
