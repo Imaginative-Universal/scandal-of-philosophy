@@ -224,3 +224,5 @@ img { max-width: 100%; height: auto; }
 .terms p { margin: 0 0 .3rem; }
 .terms .more { font: 1rem/1.5 var(--sans); color: var(--soft); }
 @media print { .ties details { display: none; } .term > a { text-decoration: none; } }
+li:target, p:target, li:has(> span:target) { background: color-mix(in srgb, var(--link) 12%, transparent); box-shadow: 0 0 0 .4rem color-mix(in srgb, var(--link) 12%, transparent); }
+.text li[id], .text p[id], .text li > span[id] { scroll-margin-top: 5rem; }
