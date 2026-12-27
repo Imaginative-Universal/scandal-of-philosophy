@@ -32,10 +32,13 @@ active-intellect:
 external-world:
   as_of: 2026-12-27
   secondhand:
+    - "Alston 1986, reported from Senor 2005, and Martin and Deutscher 1966, reported from De Brigard 2020. Neither paper was read."
     - "Stroud 1968 (“the sceptic can always very plausibly insist”), quoted in the ledger under claim 24, matched only as the Stanford Encyclopedia entry “Transcendental Arguments” quotes it."
     - "Merleau-Ponty 1945, p. 413 of Smith’s translation, matched against a scan for the test report (continental-tests-1#traces) and not again for this entry."
-  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1912 (publisher) and 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
+  works: "Allison 2004; Alston 1986 and Martin and Deutscher 1966 (the last page of each); Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1912 (publisher) and 1921 (place and publisher); Santayana 1923 (publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
+    - "Schwitzgebel and Moore 2015, De Brigard 2020, and Hasan 2021 are quoted from the authors' drafts and were matched there, not in the journals."
+    - "The credits to earlier authors come from a search of the literature in December 2026 that could not open most journals."
     - "One claim is marked as checked, claim 30, the formal step of the argument from memory. Lean accepts its proof, and a model from another company judged that the theorems say what the claim says. The philosophical claim built on it, claim 23, is not checked. No person outside the project has read the file."
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
@@ -73,6 +76,7 @@ language-and-truth:
     - "No single author holds all the claims in the pragmatist version of the thesis. The entry put it together from Rorty, Putnam, and Goodman."
     - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology. MacFarlane 2014 is known only through Kölbel’s review, and its publisher is given from memory."
     - "The sentence of Belsey 1980 is known only as other authors quote it, and so is the sentence of Davidson 1975 (“Thought and Talk”) that the ledger quotes under claim 39. The figures of the 2020 PhilPapers Survey were read through a web reader."
+    - "The credits to Andreas 2022, Carruthers 2002, Coeckelbergh and Gunkel 2023, Mácha 2026, Paolucci 2025, Ramidi and Scharp 2026, Ravfogel et al. 2025, and Restović 2026 come from a search of the literature on 2026-12-27 that could not open most journals. Their words were matched through a web reader that returns short extracts, nearly all of them asked for twice, and no page was seen directly."
 self-knowledge:
   as_of: 2026-12-27
   quotations:
@@ -139,11 +143,13 @@ method:
 transcendental-arguments:
   as_of: 2026-12-27
   quotations:
+    - "Schwitzgebel and Moore 2015, De Brigard 2020, and Hasan 2021 are quoted from the authors’ drafts, which the entry links, and were read there in short pieces through a web reader. They have not been compared with the printed articles."
     - "Davidson 1983 [2001: 146], “belief is in its nature veridical.” Two attempts to find a readable copy failed."
     - "Page numbers from memory: Stroud 1968, pp. 245–247; Strawson 1966, Part Two, ch. 2; Strawson 1985, ch. 1; Stroud 1984, ch. 4; Guyer 1987, Part IV; Kant A366–367; the line numbers in Aristotle."
     - "Page numbers taken from an encyclopedia and not checked against the books: Stroud 1999a, p. 168; Strawson 1985, pp. 21–23; Cassam 1987, pp. 356–357; Glock 2003, pp. 38–39; Sacks 2000, pp. 276–285."
     - "Page numbers in Wright 2004, seen only in a summary of the paper."
   secondhand:
+    - "Martin and Deutscher 1966, reported from De Brigard 2020. The paper was not read, and its last page is given from memory."
     - "Strawson 1959, p. 35; Stroud 1968, p. 255, and 1994; Wittgenstein, *On Certainty* §§115, 341, and 343; Putnam 1981, p. 60."
     - "Foucault 1969 [1972: 127], and the passages of Husserl 1960, §41, and Merleau-Ponty 1945 [1962: xvi] that are paraphrased. The test report (continental-tests-3#sources) matched them against scans."
   works: "Aristotle (the 1908 edition); Descartes 1641 (the Cambridge translation); Heidegger 1927; Horgan and Tienson 2002 (pages); Langton 1998; Plato (page references); Williams 1991; the page ranges of Davidson 1983 and Stroud 1999b."
@@ -336,6 +342,8 @@ functionalism:
     - "Block 1978: the three quotations were matched only in search excerpts of reprints, and pages 279 and 281 are from memory."
     - "Searle 1980 and Putnam 1967 (in the 1975 reprint): the page numbers."
     - "Penrose 1994, “Human mathematicians are not using a knowably sound algorithm,” matched only in a search excerpt; pages 12 and 76 and sections 3.16 and 3.23 are from memory."
+    - "Penrose 1994, chapter 3, on the robot mathematician: matched only in short extracts from searches inside library scans, which show no page numbers. The section numbers were assigned by content and could be off by one."
+    - "McDermott 1995, Penrose 1996, and Papaioannou 2011: matched on web copies through a tool that returns short passages."
     - "Page numbers only, with the wording checked: *Being and Time*, p. 62 of the German edition."
     - "Block 1986, p. 636, on “long-armed” roles, seen through a tool that reads the page and reports on it."
   secondhand:
@@ -349,7 +357,9 @@ functionalism:
     - "The last sixth of Hoel 2025 was not read."
     - "Block’s Inverted Earth, Davidson’s duplicate, and the views of Harman, Dretske, Tye, O’Regan and Noë, and Clark on extent are described from memory. So are the statements that what a person’s words are about shifts after years in new surroundings, and what representational theories imply just after a replacement. No search was made for earlier statements of claim 14."
     - "The account of Dreyfus’s forecast follows the entry on phenomenology."
-    - "The search for earlier statements of the merging series was a handful of web queries and a reading of one chapter of Chalmers, so “not found” is weak evidence that it is new."
+    - "The merging series was described by Papaioannou in 2011. No search was made for earlier statements of the two uses the entry makes of it, against Chalmers’s second reply and in the dilemma about what a table contributes."
+    - "Pelczar 2026 was read in the author’s PDF, sections 4 and 6 only in part, and is cited by section because the journal’s pages were not seen. The entry’s answer to it has not been tested by anyone else."
+    - "In the account of Penrose’s robot, the reasoning from the mechanism as a supposition, the ensemble of histories, and the limit on length are described from memory and from McDermott’s report. Whether Penrose’s sentences deny the last clause of claim 15 is a reading. No search was made for earlier comparisons of his robot with systems made of a prover and a proof checker."
     - "The page given for Maudlin’s supervenience thesis (1989: 409) was confirmed in a scan by the organizer of the disputation on language models and not a second time for this entry. Lau 2022 was not read, and only the abstract of Steinmetz Yalon et al. 2026 was read. Both are described as the objections in the disputation describe them. Coelho Mollo and Millière 2026 is described as the entry on the grounding problem reports it."
 soul-before-descartes:
   as_of: 2026-12-26
@@ -418,9 +428,14 @@ consciousness:
     - "On 2026-12-27 a model from another company attacked claims c4, c6, c7, c8, c11, c22, and c23. Six were withdrawn and restated as c24 to c29, and c23 was given a further premise. What the new text says of Chalmers 2002, 2003, and 2010 was compared with the author's online copies through a web reader; Fedorenko and Varley 2016 was matched in Crossref and its findings are given from general knowledge; the reading of the argument from exclusion is attributed to Kim 1998 from general knowledge."
     - "In the second round of the same attack, also on 2026-12-27, claim c28 was left unbroken and c23, c24, c25, c26, c27, and c29 were withdrawn and restated as c30 to c35. One of these, c33, was replaced by c36 the same day after a test made for the entry on functionalism. What the new text says of Chalmers's two-dimensional argument (strong necessities; that the argument does not need the two intensions of an experiential statement to coincide) and of section 4.3 of Chalmers 2003 was compared with the author's online copies through a web reader and is paraphrased. Kim 2005, chapter 5, is known from the review of the book in Notre Dame Philosophical Reviews, and the book was not seen. What is said of Goff 2017 on transparency and on the two-dimensional argument is taken from Neels 2021 and was not checked in Goff's text. White 1986 and Block 2006 are named from general knowledge, with their publication details matched in Crossref. What is said of Loar 1990 on recognitional concepts is from general knowledge."
     - "Searle 1992 was read in the recognized text of an open scan for the passages cited on pages 92, 132, and 160 and for the account of reductions in chapter 5, all of which the entry paraphrases. Searle 1980 was matched in Crossref, and its sentence on causal powers in excerpts of reprints. That Searle makes experience and judgment depend on one set of powers is the entry's reading, and an objection under claim c36 says what it needs."
-    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still “claimed”. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
     - "For the third question (why people judge that experience cannot be explained), the conditions are recorded as disputed. What the entry knows of who holds them comes from Chalmers 2018, the paper that posed the question; the published replies to it were not read."
     - "Seven claims say who still denies them. The quotations given there were matched through a web reader in the authors' online copies (Chalmers 2007; Chalmers and Jackson 2001; Howell 2015; the abstract of Goff 2011) and in the publisher's record of an abstract (Tononi and Koch 2015). Goff 2017 is named under claim c31 without a quotation matched in his text, so that claim counts as denied by no one until it is."
+    - "The argument of section 7.5 (claim c28) was presented as the entry's own until 2026-12-27, when a search for earlier statements found Prinz 2003. The section now credits Prinz and McClelland 2025. The words quoted from both were matched through a web reader, Prinz in a copy on academia.edu and McClelland in the arXiv version, and neither paper was read in full."
+    - "A search of the literature on 2026-12-27 compared the passages marked as the entry's own with earlier work. It was done once, by a language model that could not open most journals. Six claims now name a source they did not name before (Penrose 1994 for c9; Hadid, Jerbi, and Krakauer 2026, VanRullen 2025, and Seth 2025 for c37, which replaces c19; Niikawa 2020 for c5; Shanahan 2025 for c16; Schwitzgebel 2026 for c17; Ludwig 2003 for c32). The words quoted from these were matched through a web reader, and none of the works was read in full."
+    - "Penrose's wording of his third position was matched in search excerpts of lending-only scans of Shadows of the Mind and in Chalmers's review of the book. The chapter is given and the page was not read."
+    - "The sentence quoted from Schwitzgebel 2026 was matched in the draft of October 2025 and not in the published book."
+    - "For claim c3 the search could read no work likely to contain the comparison, so the absence of an earlier statement is not evidence that the comparison is new."
+    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still “claimed”. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
   as_of: 2026-12-26
@@ -465,3 +480,69 @@ quaestio-language-model-consciousness:
     - "Two reports in the affirmative's fourth text were wrong and are marked on the page: what Chalmers 1995, section 3 describes, and the figure number cited from Gidon, Aru, and Larkum 2025."
     - "The steps labeled as new carry the disputants' own labels and have not been checked against the literature (open problem 4)."
     - "The texts printed under \"Objections put to the companion essays\" were filed without lists of checks."
+
+cause:
+  as_of: 2026-12-27
+  quotations:
+    - "Anscombe 1971: the verbs \"scrape,\" \"push,\" and \"carry\" and the example of a disease caught by contact, known through a journal article on Anscombe and not matched against the lecture."
+    - "Mill, *System of Logic* III.v: matched in the Routledge reprint of 1905. Which of Mill's editions it follows was not established."
+  secondhand:
+    - "Malebranche, *Search* VI.2.3, p. 450: \"A true cause as I understand it ...,\" as quoted in the Stanford article \"Occasionalism.\""
+    - "Anscombe 1971 [1981: 136]: the sentences on derivativeness and necessitation, as quoted in a journal article."
+    - "Lewis 1973, pp. 556–557; Hall 2004, p. 226; Frede 1980; Psillos 2008: read as short extracts of copies online."
+    - "Kant, *Prolegomena*: \"first interrupted my dogmatic slumber,\" as quoted by Guyer and Wood."
+    - "Cartwright 1989: \"no causes in, no causes out,\" as cited by Bareinboim and others 2022."
+  works: "Hocutt 1974; MacIntyre 1977; Wright 1921 (pages); Frede 1980 (first publication); the volume number of Marmodoro 2007."
+  notes:
+    - "Page numbers were read from the running heads of scans and may be off by one."
+    - "The accounts of Woodward 2003, of Lewis's later theory, and of the law on omissions rest on articles in the Stanford Encyclopedia."
+    - "Whether the entry's claims are already in print was searched for only briefly."
+soul-and-mind:
+  as_of: 2026-12-27
+  quotations:
+    - "James, Principles of Psychology, vol. 1, ch. 10: matched in a scan, but the page numbers were not confirmed, so only the chapter is given."
+    - "Nagel 1974, Turing 1950, Brentano 1874, and Fan Zhen: quoted phrases were matched on web copies through a tool that returns short passages, and the works were not read whole."
+    - "The Stanford articles by Lorenz and Mariscal, the Poṭṭhapāda Sutta, and the Pew figures were read the same way."
+  secondhand:
+    - "Aquinas, \"anima mea non est ego\" (commentary on 1 Corinthians 15), known only as Hewitt 2022 quotes it."
+    - "Plato, Republic 353d, as reported by Lorenz."
+    - "The 2020 PhilPapers figures, as reported on the survey's web pages."
+  works: "Described from abstracts, reviews, or general knowledge: Burnet 1916 (the thesis was read in a scan, and the dispute about its novelty comes from Lorenz); Makari 2015; Martin and Barresi 2006; Rorty 1979; Ryle 1949 (one phrase matched); Place 1956; Smart 1959; Putnam 1967; Stoljar 2017 (known through his papers); Slezak 2018 (extracts); Swinburne 2019 and Martin and Augustine 2015 (cited for their theses only)."
+  notes:
+    - "No Greek, Latin, Pali, or Chinese text was read in the original."
+    - "The translator of the English version of Fan Zhen is not named in the copy used."
+    - "The date of the Milindapañha and the account of the Stoics rest on general knowledge and on Lorenz."
+    - "The search for earlier statements of the entry's claims took one evening and covered only works readable without a subscription."
+free-will:
+  as_of: 2026-12-27
+  quotations:
+    - "Maoz et al. 2019: that the potential was absent or much reduced before deliberate choices, and that the choices concerned donations, was matched only through a tool that returns extracts."
+    - "Cicero, Luther, Hobbes, the Mozi, Bramhall, and others were matched against machine-read scans, in which single letters are often wrong. Page numbers were taken from the running heads."
+    - "Frankfurt 1969, P. F. Strawson 1962, Galen Strawson 1994, and Schurger et al. 2021 were matched on web copies, by phrases."
+  secondhand:
+    - "Van Inwagen 1983, the statement of the consequence argument (matched only where others quote it)."
+    - "Chrysippus and Carneades survive only in reports, chiefly Cicero's and Gellius's. Makkhali Gosala and the fatalists of the Mozi are known here only from their opponents."
+    - "Boulnois 2021 was not read. He is reported from a review."
+  works: "Not matched against a record: the publication details of the older translations, Boulnois 2021, Dihle 1982 (year and publisher confirmed), Fischer 2016, Frede 2011, Pereboom 2022 (confirmed to exist), van Inwagen 1983, and the dates of the two Stanford Encyclopedia entries (O'Keefe, Zagzebski)."
+  notes:
+    - "No Greek, Latin, Arabic, Pali, or Chinese text was read for its argument in the original."
+    - "The propositions of 1277 were not seen. The account follows secondary sources."
+    - "The accounts of Bobzien's thesis, Dihle, Huby, Pike, Pereboom's manipulation argument, the Mu'tazilites, Pelagius, and the critics of P. F. Strawson rest on abstracts, reviews, encyclopedia entries, or general knowledge."
+    - "The search for earlier statements of the entry's claims was limited. That something was not found is weak evidence that it is new."
+    - "The entries in the table in section 7.2 are the entry's own judgments."
+justice:
+  as_of: 2026-12-27
+  quotations:
+    - "Paul, Romans 3:26, and Job 1:9 (King James Version): matched only as quoted in later books."
+  secondhand:
+    - "Collingwood 1939, ch. VII: known only as Strauss read the passage aloud in a lecture course of 1961, in a machine-read transcript."
+    - "Rawls 1993, p. 4: matched as quoted by several later authors, not in the book."
+    - "Hayek 1976, pp. 31–33, 78, and 100: as quoted or reported by Lister 2013 and others."
+    - "Fleischacker 2004, p. 4: from an excerpt. The book was not read."
+    - "Luther 1545; Aquinas II-II 58.2; Kleinberg and others 2017; Neuman 2026: read through a web reader, not on the page."
+  works: "Fraser 2008; Taparelli 1840–43 (date of the first edition); Raz 1990 (journal pages); Sachs 1963 (last page)."
+  notes:
+    - "Prichard, Raz, Estlund, Kelsen, Fraser, and Babeuf are described from general knowledge. Hoekstra, Vanderschraaf, Sachs, Santas, and Weithman are described from abstracts, reviews, or later authors."
+    - "That Rawls declines to call other doctrines false, and that he points to the Reformation, was not matched against Political Liberalism."
+    - "The Mahabharata is quoted from an old English translation. Nothing was checked in Sanskrit, and dharma means more than justice."
+    - "The search for earlier statements of the entry's own claims was short."

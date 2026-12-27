@@ -27,6 +27,10 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
   disputation: Medieval Disputation
+  cause: What Is a Cause?
+  soul-and-mind: What Is the Soul, or Mind?
+  free-will: Are We Free?
+  justice: What Is Justice?
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -289,7 +293,7 @@ claims:
   historicism-c10: { for: "418dd8", label: "Idle talk: no force against proofs, some against readings, full against descriptions" }
   historicism-c11: { for: "0d3f75", label: "Machine origin does not make a text idle talk; what readers do decides" }
   historicism-c12: { for: "a7f18d", label: "A seventh explanation of non-convergence: the questions change" }
-  historicism-c13: { for: "2f3b9e", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
+  historicism-c13: { for: "3ca57f", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
   phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
   phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
   phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
@@ -344,6 +348,7 @@ claims:
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
   functionalism-c13: { for: "0ddc2c", label: "The schema has a third place, extent, which no choice of grain fills" }
   functionalism-c14: { for: "1e0b9e", label: "The replacement argument does not settle whether experience is fixed inside the skin" }
+  functionalism-c15: { for: "2b290b", label: "Penrose's robot already has a fallible part and a marked part; a proof checker differs in certifying by proof alone" }
   consciousness-c1: { for: "708872", label: "Explanation, distribution, and the meta-question are three problems" }
   consciousness-c2: { for: "b60885", label: "In antiquity the gap was raised only against atomism (withdrawn)" }
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
@@ -379,7 +384,8 @@ claims:
   consciousness-c22: { for: "87ee4b", label: "Every reason for model experience assumes a grain (withdrawn)" }
   consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain (withdrawn)" }
   consciousness-c34: { for: "933a7e", label: "The four reasons for model experience fail or assume a grain, and an induction in two parts tells against" }
-  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
+  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence (withdrawn)" }
+  consciousness-c37: { for: "8f03a2", label: "Ability and experience each occur without the other, so a machine's ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
   soul-before-descartes-c3: { for: "2640d4", label: "The hard problem is the ancient objection to atomism, and it depends on a premise about matter" }
@@ -396,3 +402,37 @@ claims:
   disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
   disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
   disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }
+  cause-c1: { for: "751983", label: "An old answer that leaves a later question unsettled may deny what that question assumes" }
+  cause-c2: { for: "5c8f0c", label: "Whether an indispensable condition is thereby a cause has been disputed from Plato to Lewis" }
+  cause-c3: { for: "520d3f", label: "Collingwood's history of cause contradicts his own account of how presuppositions change" }
+  cause-c4: { for: "4aa030", label: "The theorem on interventions leaves the nature of causing open" }
+  cause-c5: { for: "c360a1", label: "Two situations can agree in all that is observed and differ in what intervening would do" }
+  cause-c6: { for: "b0e371", label: "Hume and Kant changed the question by accepting part of the earlier answer" }
+  soul-and-mind-c1: { for: "e6ca78", label: "The question asks by what we do X, and what stands for X has changed eight times" }
+  soul-and-mind-c2: { for: "15d1a5", label: "Six of eight changes make or give up an identification, such as what lives with what thinks" }
+  soul-and-mind-c3: { for: "06e7e5", label: "Whether Aristotle's answer settles the hard problem depends on whether his physics comes with it" }
+  soul-and-mind-c4: { for: "4d687c", label: "Whether two versions are one question can depend on who is right about consciousness" }
+  soul-and-mind-c5: { for: "ae605d", label: "Whether we go on existing after death has been one question since Plato" }
+  soul-and-mind-c6: { for: "964bdd", label: "Explaining life removes the Phaedo's last argument and leaves survival open" }
+  soul-and-mind-c7: { for: "89a5a9", label: "The Milindapañha and Locke ask who is answerable under the same two commitments" }
+  soul-and-mind-c8: { for: "fe5ea0", label: "Six authors who changed the question said that they were changing it" }
+  soul-and-mind-c9: { for: "152448", label: "Arguments from one version to another about language models each need a disputed identification" }
+  free-will-c1: { for: "ab04a2", label: "Two charges: blame would be useless, and blame would be undeserved" }
+  free-will-c2: { for: "4fab3f", label: "The idle argument is invalid for every kind of settled future" }
+  free-will-c3: { for: "a32ad5", label: "Acting unforced from one's own nature does not answer Luther's question" }
+  free-will-c4: { for: "903606", label: "Without alternatives, foreknowledge is harmless and causes are only partly so" }
+  free-will-c5: { for: "1e46a4", label: "The strongest argument against desert does not need determinism" }
+  free-will-c6: { for: "d2293f", label: "Three kinds of threat; only those that fix the act share an argument" }
+  free-will-c7: { for: "e0ff8b", label: "Refutations of desert travel between versions, defenses do not" }
+  free-will-c8: { for: "bb4757", label: "Whether a settled future makes effort useless is one question throughout" }
+  free-will-c9: { for: "652dc6", label: "Whether one's own character is enough for desert is one question throughout" }
+  free-will-c10: { for: "4a0a43", label: "We are free in the sense that effort and accountability need" }
+  justice-c1: { for: "9cf8bf", label: "Plato's whole answer would settle a society's shares, and Rawls's leaves Glaucon's question open" }
+  justice-c2: { for: "f922bb", label: "A true answer can fail to be an admissible one" }
+  justice-c3: { for: "b24c93", label: "Glaucon's question is asked in both the Republic and Leviathan" }
+  justice-c4: { for: "8a6c52", label: "Hobbes's reply to the fool depends on the chance of being caught" }
+  justice-c5: { for: "14cb5d", label: "The meaning of justice shifted within the Republic, and later readers noticed" }
+  justice-c6: { for: "d8b121", label: "The social question needs three beliefs, and their combination is recent" }
+  justice-c7: { for: "4d04ec", label: "Hayek's argument does not dissolve the social question" }
+  justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
+  justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
