@@ -16,7 +16,7 @@ The Riemann hypothesis was proved with the help of a model, and mathematicians a
 
 {% include video.html name="progress" title="What progress can look like" caption="Three minutes on what this project does: one argument checked by machine, the mistake a second model found, and the public list of claims." %}
 
-A few subquestions can be settled by a proof, a counterexample, or an experiment. For most of the great questions the realistic outcome is a classification, meaning a list of the positions that survive criticism together with the premises each one has to deny.
+A few subquestions can be settled by a proof, a counterexample, or an experiment. For most of the great questions the realistic outcome is a classification, meaning a list of the positions that survive criticism together with the premises each one has to deny. The project does not count a classification as a solution. It therefore expects to leave most of the great questions unsolved, and to show for each of them which answers remain and what each one costs.
 
 The method takes every question through the same seven steps: sharpen, map, formalize, attack, convert, determine, and expose. Each result is recorded in a public list, called the ledger, with its level on a scale of results and the premises it rests on. The most useful kind of result is a contradiction derived from a position’s own documented commitments and checked by machine, because it does not require the two sides to agree on any further premise.
 
@@ -90,15 +90,17 @@ Revision under criticism carries a risk of its own. The method improves a claim 
 
 A question arises only for someone who holds certain commitments. Whether the will is free, for example, is a question for someone who holds both that people are responsible for what they do and that what they do has causes that reach back before they were born. The project calls these commitments the conditions of the question. It states each question together with its conditions, and it calls a question solved only under them. A result of that kind holds for whoever accepts the conditions. To a reader who rejects one of them it reports what follows for those who do not.
 
-A question is solved under its conditions when further rounds of objection, each from stronger critics than the last, no longer change the list of defensible positions or the premises each of them has to deny. A solved question ends in one of three ways.
+The list of defensible positions on a question is stable when further rounds of objection, each from stronger critics than the last, no longer change it or the premises each position has to deny. A stable list is of one of three kinds, and only the first two solve the question.
 
 - **Proved.** One answer follows from the conditions together with premises that every party accepts, which will rarely happen.
 - **Dissolved.** One of the conditions is shown to be false, or the parties turn out to disagree only about a word. The argument that a condition is false is a claim like any other. It is entered in the ledger with its premises, and it has to pass the same checks.
-- **Classified.** The surviving positions are listed, each with the premises it has to deny. This is the likely outcome for most of the great questions, and mathematics has a parallel in problems that count as solved once every case has been classified.
+- **Classified.** More than one position survives, and the positions are listed, each with the premises it has to deny. The project records a classification as a result and does not count the question as solved, because the classification says what each remaining answer costs and does not say which of them is right. This is the likely outcome for most of the great questions.
 
 A question can also stop being asked because its conditions are no longer held, although nobody has shown any of them to be false. The project records such a question as abandoned and does not count it as solved. It remains open for anyone who holds the conditions, and it becomes dissolved only when someone supplies the argument that one of them is false.
 
 The reference to conditions, and the record of abandoned questions, were added on December 27, 2026. The entry on [historicism](historicism#solved) had objected that a list of positions which survives every attack may show only that nobody is any longer questioning the concepts in which the positions are stated. On the earlier definition, a question that had been answered and a question that had stopped being asked could look the same. The entry first proposed a fourth kind of solution, for questions that have been superseded, and withdrew it after the objection that a question would then count as solved once its assumptions went out of fashion. The project’s editor adopted the present form. The conditions of the questions listed [below](#great-questions) have not yet been written down, and until they are, none of those questions can be called solved in this sense.
+
+Until December 27, 2026 this section also counted a classified question as solved, on the model of mathematical problems that count as solved once every case has been classified. On that day the editor ruled that classification alone does not count as solving a question. The outcome is still recorded under the same name. A classified question becomes solved only if one of its surviving answers is later proved or one of its conditions is shown to be false.
 
 ### The trusted base {#trusted-base}
 
@@ -315,7 +317,7 @@ The plan has four phases. Each phase ends with a gate, meaning a review that has
 
 ![Diagram of four phases. Foundations, January 2027. First results, February to April 2027. Experiments, May to September 2027. Scale, October 2027 onward. Gate 0: one entry is published with a full ledger. Gate 1: an outside philosopher fails to refute a result. Gate 2: a result is accepted outside the project. Gate 3: one question is counted as solved.]({{ "/assets/img/method/roadmap.png" | relative_url }})
 
-Gates 1 to 3 need people outside the project, so recruiting reviewers belongs in the first phase.
+Gates 1 to 3 need people outside the project, so recruiting reviewers belongs in the first phase. Since the [definition of “solved”](#solved) no longer includes classification, the last gate requires a question that is proved or dissolved.
 
 Drafting is fast, and ten entries and a trial disputed question are already under way. The slow steps are the ones that people carry out, namely the editor’s determinations and outside review, so the length of each phase is set by them.
 
@@ -343,6 +345,8 @@ The following estimates are judgments, and none rests on a measurement.
 - **Likely within a year.** There will be several results at the level of a lemma that specialists judge to be new and correct.
 - **Possible.** One subquestion will be settled by experiment to the satisfaction of outside experts, most plausibly a question about meaning in language models.
 - **Unlikely.** A great question will be resolved in a way that changes the profession’s view. Most questions will end classified, with no single answer proved.
+
+A classified question does not count as [solved](#solved). The last estimate is therefore a forecast that the project will not solve most of the great questions. What it expects to deliver for them is the classification itself, which says which positions remain defensible and what each has to deny.
 
 Even if most questions end classified, the project will have learned something, because the way the questions end is evidence about which explanation of philosophy’s difficulty is right.
 

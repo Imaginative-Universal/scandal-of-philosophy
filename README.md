@@ -126,7 +126,7 @@ questions:                    # optional: the questions the entry poses, shown f
         ids: [truth-c1]       # claims or conditions
 ```
 
-An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes.
+An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes. A question is solved when it is `proved` or `dissolved`. A `classified` question is a result and is not counted as solved.
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over. When an objection was the reason, fill in `gave_up` and `denied_by`; a claim with `denied_by: nobody` is marked as not counted as progress. Where the field says "(not yet matched", list the claim in `_data/denials.yml`, which says whether it counts.
 
