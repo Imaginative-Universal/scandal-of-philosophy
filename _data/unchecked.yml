@@ -342,6 +342,8 @@ functionalism:
     - "Block 1978: the three quotations were matched only in search excerpts of reprints, and pages 279 and 281 are from memory."
     - "Searle 1980 and Putnam 1967 (in the 1975 reprint): the page numbers."
     - "Penrose 1994, “Human mathematicians are not using a knowably sound algorithm,” matched only in a search excerpt; pages 12 and 76 and sections 3.16 and 3.23 are from memory."
+    - "Penrose 1994, chapter 3, on the robot mathematician: matched only in short extracts from searches inside library scans, which show no page numbers. The section numbers were assigned by content and could be off by one."
+    - "McDermott 1995, Penrose 1996, and Papaioannou 2011: matched on web copies through a tool that returns short passages."
     - "Page numbers only, with the wording checked: *Being and Time*, p. 62 of the German edition."
     - "Block 1986, p. 636, on “long-armed” roles, seen through a tool that reads the page and reports on it."
   secondhand:
@@ -355,7 +357,9 @@ functionalism:
     - "The last sixth of Hoel 2025 was not read."
     - "Block’s Inverted Earth, Davidson’s duplicate, and the views of Harman, Dretske, Tye, O’Regan and Noë, and Clark on extent are described from memory. So are the statements that what a person’s words are about shifts after years in new surroundings, and what representational theories imply just after a replacement. No search was made for earlier statements of claim 14."
     - "The account of Dreyfus’s forecast follows the entry on phenomenology."
-    - "The search for earlier statements of the merging series was a handful of web queries and a reading of one chapter of Chalmers, so “not found” is weak evidence that it is new."
+    - "The merging series was described by Papaioannou in 2011. No search was made for earlier statements of the two uses the entry makes of it, against Chalmers’s second reply and in the dilemma about what a table contributes."
+    - "Pelczar 2026 was read in the author’s PDF, sections 4 and 6 only in part, and is cited by section because the journal’s pages were not seen. The entry’s answer to it has not been tested by anyone else."
+    - "In the account of Penrose’s robot, the reasoning from the mechanism as a supposition, the ensemble of histories, and the limit on length are described from memory and from McDermott’s report. Whether Penrose’s sentences deny the last clause of claim 15 is a reading. No search was made for earlier comparisons of his robot with systems made of a prover and a proof checker."
     - "The page given for Maudlin’s supervenience thesis (1989: 409) was confirmed in a scan by the organizer of the disputation on language models and not a second time for this entry. Lau 2022 was not read, and only the abstract of Steinmetz Yalon et al. 2026 was read. Both are described as the objections in the disputation describe them. Coelho Mollo and Millière 2026 is described as the entry on the grounding problem reports it."
 soul-before-descartes:
   as_of: 2026-12-26
