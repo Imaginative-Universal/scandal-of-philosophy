@@ -46,3 +46,7 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 - Two assessors received the same brief (`assessor-brief.md`), the rules, the exhibits, and the fifteen texts without their lists of sources and checks, with a note on the citations that could not be confirmed. Neither was told which model wrote which party. Claude Opus 5.6 read the files in a fresh session. Gemini 4 Neon received them in one prompt; its first reply was cut off before the end and the call was repeated with more room.
 - The organizer wrote its own proposed rulings to a file kept outside this folder and outside the repository, and printed the file's SHA-256 on the ruling sheet, before sending the sheet to the editor.
 - The second pass of the search for condition 5 ran during turn 5 (`conditions-5.md`).
+
+## The ruling
+
+- 22:05. The editor ruled on the three points: (c) for item 2, (b) for item 3, and that the negative's obstacle is a forecast and not shown (`determination.md`). The four results are still to come, and the sealed file stays closed until they are in.
