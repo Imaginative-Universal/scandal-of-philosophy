@@ -231,7 +231,7 @@ grounding-problem-c5, grounding-problem-c6, grounding-problem-c7, and grounding-
 
 ## Proposed changes to the ledgers {#changes}
 
-The entry threads own their ledgers. These are proposals.
+Each entry decides for itself what to change in its ledger. These are proposals.
 
 **transcendental-idealism**
 

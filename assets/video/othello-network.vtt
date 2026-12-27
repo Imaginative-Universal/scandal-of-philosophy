@@ -1,145 +1,145 @@
 WEBVTT
 
-00:00:02.800 --> 00:00:06.420
+00:00:01.600 --> 00:00:05.100
 Othello is played on a board
 with sixty-four squares.
 
-00:00:06.420 --> 00:00:10.870
+00:00:05.100 --> 00:00:09.640
 Each move places one disc, and it flips
 every line of the opponent’s discs
 
-00:00:10.870 --> 00:00:14.640
+00:00:09.640 --> 00:00:13.240
 that is caught between the new
 disc and another of the same color.
 
-00:00:14.640 --> 00:00:18.130
+00:00:13.240 --> 00:00:16.880
 A single move can change
 a large part of the board.
 
-00:00:18.130 --> 00:00:21.720
+00:00:18.840 --> 00:00:22.290
 In 2023, Kenneth Li and his
 colleagues trained a network
 
-00:00:21.720 --> 00:00:24.750
+00:00:22.290 --> 00:00:25.190
 to predict the next move
 in games of Othello.
 
-00:00:24.750 --> 00:00:28.600
+00:00:25.190 --> 00:00:28.830
 They gave it each game as a
 list of moves, and nothing else.
 
-00:00:28.600 --> 00:00:30.790
+00:00:28.830 --> 00:00:31.070
 The network was not told
 that there was a board,
 
-00:00:30.790 --> 00:00:33.880
+00:00:31.070 --> 00:00:34.220
 or that there were discs,
 or what the rules were.
 
-00:00:33.880 --> 00:00:36.630
+00:00:35.290 --> 00:00:37.950
 It learned to predict legal moves.
 
-00:00:36.630 --> 00:00:39.290
+00:00:37.950 --> 00:00:40.360
 There are two ways in which
 it might have done so.
 
-00:00:39.290 --> 00:00:43.150
+00:00:40.360 --> 00:00:44.020
 It might have picked up habits about
 which moves tend to follow which.
 
-00:00:43.150 --> 00:00:47.890
+00:00:44.020 --> 00:00:48.860
 Or it might have worked out the state of
 the board, which the lists never mention.
 
-00:00:47.890 --> 00:00:50.440
+00:00:50.100 --> 00:00:52.690
 To find out, the researchers
 looked at the activity
 
-00:00:50.440 --> 00:00:52.980
+00:00:52.690 --> 00:00:55.050
 inside the network while it read a game.
 
-00:00:52.980 --> 00:00:56.350
+00:00:55.050 --> 00:00:58.300
 From that activity, they could
 read off which squares were empty
 
-00:00:56.350 --> 00:00:58.760
+00:00:58.300 --> 00:01:00.900
 and which player held each of the others.
 
-00:00:58.760 --> 00:01:03.280
+00:01:01.920 --> 00:01:06.150
 Then they altered the activity, so that
 it matched a slightly different board.
 
-00:01:03.280 --> 00:01:07.510
+00:01:06.150 --> 00:01:10.250
 The network’s predictions changed as well,
 and they fit the altered board.
 
-00:01:07.510 --> 00:01:09.870
+00:01:10.250 --> 00:01:12.520
 So the network was
 using its representation
 
-00:01:09.870 --> 00:01:12.510
+00:01:12.520 --> 00:01:14.970
 of the board to choose its moves.
 
-00:01:12.510 --> 00:01:16.400
+00:01:16.260 --> 00:01:20.060
 In 2026, Aviral Chawla and his
 colleagues trained networks
 
-00:01:16.400 --> 00:01:20.450
+00:01:20.060 --> 00:01:23.810
 on versions of the game in which
 the moves had been given new names.
 
-00:01:20.450 --> 00:01:24.860
+00:01:23.810 --> 00:01:27.900
 The representations of the board matched,
 apart from a single rotation.
 
-00:01:24.860 --> 00:01:27.620
+00:01:27.900 --> 00:01:30.780
 What the network represents
 seems to be the game,
 
-00:01:27.620 --> 00:01:30.890
+00:01:30.780 --> 00:01:34.160
 and not the notation in which
 the game was written down.
 
-00:01:30.890 --> 00:01:33.380
+00:01:35.400 --> 00:01:37.770
 Results like this are not guaranteed.
 
-00:01:33.380 --> 00:01:37.000
+00:01:37.770 --> 00:01:41.100
 Another group trained networks
 on taxi routes through Manhattan.
 
-00:01:37.000 --> 00:01:39.960
+00:01:41.100 --> 00:01:43.960
 The directions they gave
 were almost always valid.
 
-00:01:39.960 --> 00:01:41.410
+00:01:43.960 --> 00:01:45.330
 But the street map implied
 
-00:01:41.410 --> 00:01:44.910
+00:01:45.330 --> 00:01:48.580
 by those directions contained
 streets that do not exist,
 
-00:01:44.910 --> 00:01:50.200
+00:01:48.580 --> 00:01:53.990
 and when one turn in ten was replaced by a
 random detour, most of the routes failed.
 
-00:01:50.200 --> 00:01:53.400
+00:01:55.250 --> 00:01:58.590
 These experiments bear on an
 argument about language models,
 
-00:01:53.400 --> 00:01:55.310
+00:01:58.590 --> 00:02:00.480
 which says that a system trained only
 
-00:01:55.310 --> 00:01:59.980
+00:02:00.480 --> 00:02:04.900
 on signs can have nothing inside
 it except facts about signs.
 
-00:01:59.980 --> 00:02:02.520
+00:02:04.900 --> 00:02:07.390
 The Othello network is a counterexample.
 
-00:02:02.520 --> 00:02:07.240
+00:02:07.390 --> 00:02:12.180
 It was given only signs, and it came to
 represent the thing that produced them.
 
-00:02:07.240 --> 00:02:12.430
+00:02:13.250 --> 00:02:18.320
 The essay asks how far the same is true
 of a model trained on human language.

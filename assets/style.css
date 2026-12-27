@@ -80,6 +80,8 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .video { margin: 2rem 0; }
 .video video { display: block; width: 100%; height: auto; background: #000; }
 .video figcaption { font: 1rem/1.45 var(--sans); color: var(--soft); margin-top: .6rem; }
+.film { font: 1rem/1.45 var(--sans); color: var(--soft); }
+.home .video, .map-side .video { margin: 1.5rem 0; }
 .video strong { color: var(--ink); font-weight: 600; }
 
 /* Rollover notes on references, added by _plugins/gloss.rb. */
@@ -100,18 +102,18 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .quaestio h2 { color: var(--red); font-size: 1.65rem; }
 .quaestio h2 [lang], .quaestio .incipit, .quaestio .explicit { font: italic 1.1rem/1.4 var(--serif); }
 .quaestio h2 [lang] { display: block; color: var(--soft); }
-.quaestio h3.side-a, .quaestio h3.side-n { margin-bottom: 1.15rem; } /* room for a tall initial */
+.quaestio h3.side-a, .quaestio h3.side-n, .quaestio #determination + p + h3 { margin-bottom: 1.15rem; } /* room for a tall initial */
 .quaestio .incipit { color: var(--red); margin: 0 0 .3rem; }
 .quaestio .explicit { color: var(--red); text-align: center; margin: 3rem 0 0; }
 .quaestio article { position: relative; }
 .quaestio article::before { content: ''; position: absolute; inset: 0 auto 0 -1.6rem; width: 5px; border: solid var(--ruled); border-width: 0 1px; }
 
 /* Initials: the opening of the page, each argument, and the determination. */
-.quaestio .preamble > p:first-child, .quaestio h3.side-a + p, .quaestio h3.side-n + p, .quaestio #determination + p + p { position: relative; min-height: 7.2rem; }
-.quaestio .preamble > p:first-child::first-letter, .quaestio h3.side-a + p::first-letter, .quaestio h3.side-n + p::first-letter, .quaestio #determination + p + p::first-letter {
+.quaestio .preamble > p:first-child, .quaestio h3.side-a + p, .quaestio h3.side-n + p, .quaestio :is(#determination + p + p, #determination + p + h3 + p) { position: relative; min-height: 7.2rem; }
+.quaestio .preamble > p:first-child::first-letter, .quaestio h3.side-a + p::first-letter, .quaestio h3.side-n + p::first-letter, .quaestio :is(#determination + p + p, #determination + p + h3 + p)::first-letter {
   float: left; font: 400 5.9rem/4.7rem 'Uncial Antiqua', var(--book); padding: .35rem .6rem 0 0; color: var(--blue); }
 .quaestio .preamble > p:first-child::first-letter, .quaestio h3.side-n + p::first-letter { color: var(--red); }
-.quaestio .preamble > p:first-child::after, .quaestio h3.side-a + p::after, .quaestio h3.side-n + p::after, .quaestio #determination + p + p::after {
+.quaestio .preamble > p:first-child::after, .quaestio h3.side-a + p::after, .quaestio h3.side-n + p::after, .quaestio :is(#determination + p + p, #determination + p + h3 + p)::after {
   content: ''; position: absolute; left: -2.1rem; top: .3rem; width: 1.6rem; height: 9.7rem; background: url(img/penwork-red.svg) no-repeat; background-size: 100% 100%; }
 .quaestio .preamble > p:first-child::after, .quaestio h3.side-n + p::after { background-image: url(img/penwork-blue.svg); }
 
@@ -131,6 +133,9 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 .verdict .status { color: var(--soft); }
 .reply { margin-left: 1.5rem; }
 .rejoinder { margin-left: 3rem; }
+.last-word { margin-left: 4.5rem; }
+.organizer-note { font: 1rem/1.5 var(--sans); color: var(--soft); }
+.quaestio del { color: var(--soft); }
 .ruling { font: 1rem/1.5 var(--sans); border: solid var(--ruled); border-width: 1px 0; padding: .6rem 0; }
 .ruling strong { font: 600 1.1rem/1.4 var(--book); }
 .standing strong { color: #1d5e3a; }
@@ -184,9 +189,10 @@ img { max-width: 100%; height: auto; }
   .sides { grid-template-columns: 1fr; }
   .dispute { padding: 1.75rem 1.6rem; }
   .quaestio article::before { display: none; }
-  .quaestio .preamble > p:first-child::after, .quaestio h3.side-a + p::after, .quaestio h3.side-n + p::after, .quaestio #determination + p + p::after { left: -1.15rem; width: 1rem; height: 7rem; }
+  .quaestio .preamble > p:first-child::after, .quaestio h3.side-a + p::after, .quaestio h3.side-n + p::after, .quaestio :is(#determination + p + p, #determination + p + h3 + p)::after { left: -1.15rem; width: 1rem; height: 7rem; }
   .reply { margin-left: .9rem; }
   .rejoinder { margin-left: 1.8rem; }
+  .last-word { margin-left: 2.7rem; }
 }
 @media print {
   .video video, .gloss > [role=tooltip] { display: none; }

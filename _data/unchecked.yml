@@ -137,7 +137,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "The four audits reported in the section on the pilot were carried out by an Anthropic model. A fifth, by a model from another company, came after the essay was written. The comments and reports corrected after the audits have been read only by the model that wrote them."
+    - "Of the seven audits reported in the section on the pilot, five were carried out by an Anthropic model and two by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -165,10 +165,12 @@ social-construction:
   secondhand:
     - "Many quotations from Hacking 1995 and 1999, Haslanger 2003, Searle 1995 and 2010, Boghossian 2006, Latour 1987, 1998, and 1999, Latour and Woolgar 1979, Bloor 1991, Rorty, Berger and Luckmann, Merton, Rawls, and Foucault 1970, p. 318. A few of these were matched only in a search result."
     - "Barnes 1983 was read only through Schyfter 2009, and the phrases quoted are Schyfter’s."
+    - "Matched against scans for the test report (continental-tests-4#sources) or for the entry on Deleuze and Guattari, and not again for this entry: *A Thousand Plateaus*, pp. 80–82 and 86; Foucault, *The History of Sexuality*, pp. 43, 62, 66, and 105; *Being and Time*, p. 127 of the German edition; Merleau-Ponty 1962, pp. 177–178."
   works: "Anscombe 1958; Austin 1962; Balout and Roubet 1985; Barnes 1983 (pages); Berger and Luckmann 1966; Bloor 1997 and 2016 (editors and series); Chhem, Schmit, and Fauré 2004; Desroches-Noblecourt 1996 (title); Foucault 1970; Geach 1969; Guala 2016; Hacking 1995 (pages); Haslanger 2003 (pages) and 2012; Kripke 1982; Latour 1987, 1998, and 1999; Latour and Woolgar 1979; Li et al. 2023; Locke; Merton 1948; Putnam 1975; Quine 1936; Rawls 1971; Rorty 1989 and 1998; Saleem and Hawass 2014 (volume and pages); Saussure; Searle 1995, 2009, and 2010; Thomas and Thomas 1928; Tsou 2007; Wittgenstein 1953; Zink et al. 2003 (list of authors); the cycling union’s press release."
   notes:
     - "The scientific report on the mummy of Ramses II (1985), the *Paris Match* article, and Desroches-Noblecourt 1996 were not consulted. The claim that no report diagnosed tuberculosis is limited to the sources the entry names."
     - "The history of the fifty-move rule in chess rests on Wikipedia alone."
+    - "Foucault’s remark of 1977 that he had written only fictions is known from a secondary source. The interview was not read."
     - "Several facts used as examples are from memory, among them the dates of the 1988 Olympic 100 meters and the place of tuberculosis among causes of death before 1882."
     - "Many one-sentence accounts of what a work argues rest on general knowledge, among them those of Kripke, Haslanger on race, Guala, Kukla, Einheuser, and Quine."
 
@@ -182,6 +184,7 @@ language-and-thought:
     - "Derrida 1967 [1976: 9], paraphrased from memory. One of the entry’s main claims relies on this passage."
   secondhand:
     - "Saussure 1916 [1959: 111–112]; Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
+    - "Matched against scans for the test reports (continental-tests-4#sources) and not again for this entry: Merleau-Ponty 1962, Gadamer 2004, pp. 441 and 444, Nietzsche, *The Gay Science* §354, and *Being and Time*, p. 156 of the German edition. The Gadamer page numbers may be off by one."
   works: "Benveniste 1958 (including pages); Brandom 1994; Davidson 1975; Dennett 1991, 1994, and 1996; Derrida 1967; Fodor 1975; Gadamer 1960; Heidegger 1947; Humboldt 1836; Keller 1903 and 1908 (publishers); Lacan 1973; Locke 1690; Pinker 1994; Saussure 1916; Schaller 1991; Sellars 1956; Taylor 2008; Vygotsky 1934; Whorf 1956; Wittgenstein 1953; the last pages of James 1892 and Malcolm 1972; the page ranges of Mickan et al. 2014 and Spelke 2003."
   notes:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
@@ -208,7 +211,7 @@ truth:
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
     - "Galileo’s denial that heavier bodies fall proportionally faster is cited to the First Day of the *Two New Sciences* from general knowledge, and the details of the edition were not checked. The passage of Aristotle’s *Physics* that it answers was read in translation, and its chapter number, IV.8, is from memory."
     - "Grice’s four categories of maxims and the example of phlogiston are from general knowledge."
-    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim links no proof file and rests on the published proof. A second formal version that uses only the stated premises was audited by a model from the same company, and no model from another company has audited it."
+    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim does not link to it. A second formal version that uses only the stated premises was found to prove the claim by a model from the same company and by a model from another company. The claim links to that file and is marked as checked. No person outside the project has read the file. The derivation that applies the argument to being accepted at some moment or other has been audited by a model from the same company and not by one from another company."
     - "One theorem in the project’s Lean file on this subject (`lp_false_only_truth_capture_suffices` in `formal/Nihilism.lean`) was empty, because its two conditions could not both hold. An audit by a model from another company found this. The file now has a corrected theorem in its place. It has passed Lean, and the outside auditor saw its statement."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
     - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. A second Anthropic model and a model from another company found that the formal statement says what the claim says, and the claim is marked as checked. No person outside the project has read the file."
@@ -240,6 +243,7 @@ structuralism:
     - "The report that the editors of the *Course* wrote its last sentence, and that the notes contain nothing like it (Godel 1957, pp. 119 and 181)."
     - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
     - "Underwood 2023, “the empirical triumph of theory,” taken over from the entry on language, reality, and truth."
+    - "The page numbers for Derrida, *Of Grammatology* (7, 49–50, 52–53, 158, and 159). The wording was matched in a scan without page numbers."
   secondhand:
     - "Saussure’s manuscripts on the names of visible things (2006, pp. 70–71) and the French phrase “le fond du langage n’est pas constitué de noms” (2002, p. 230)."
     - "Benveniste 1971, p. 44, on “a third term,” and p. 110, on leaving “the domain of language as a system of signs.” For the second, only the French original was matched, and the English wording and page are open."
@@ -330,24 +334,30 @@ deleuze-guattari:
     - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
+    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. The record of the outside reading is not yet in the repository, so both claims are still marked as claimed. No person outside the project has read the file."
 
 functionalism:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Block 1978: the three quotations were matched only in search excerpts of reprints, and pages 279 and 281 are from memory."
     - "Searle 1980 and Putnam 1967 (in the 1975 reprint): the page numbers."
     - "Penrose 1994, “Human mathematicians are not using a knowably sound algorithm,” matched only in a search excerpt; pages 12 and 76 and sections 3.16 and 3.23 are from memory."
+    - "Page numbers only, with the wording checked: Merleau-Ponty 1962, p. 137, and *Being and Time*, p. 62 of the German edition."
+    - "Block 1986, p. 636, on “long-armed” roles, seen through a tool that reads the page and reports on it."
   secondhand:
     - "Turing 1947, “if a machine is expected to be infallible, it cannot also be intelligent”"
     - "Gödel in Wang 1974, p. 324, seen only as a search excerpt without the words that lead into it"
     - "Block 2023, pp. 455–457, known only through a post by Schwitzgebel"
-  works: "Armstrong 1968; Block 1978 and 2023; Chalmers 1995a, 1995b, and 1996a; Dehaene and Naccache 2026; Dennett 1987 and 1991; Feferman 1995; Fodor 1974; Geiger et al. 2025; Gödel 1931 and 1951; Hameroff and Penrose 2014; Leibniz 1898; Lewis 1972 and 1980; Lodge 2014; Lycan 1987; Marr 1982; Nagel 1974; Penrose 1989, 1994, and 1996; Putnam 1960, 1967, 1975, and 1988; Ryle 1949; Searle 1980, 1984, and 1992; Shagrir 2022; Shieber 2014; Thompson 2007; Turing 1936, 1939, 1947, and 1950; Wang 1974."
+  works: "Armstrong 1968; Block 1978, 1990 (pages), and 2023; Clark and Chalmers 1998; Davidson 1987; Dretske 1995; Dreyfus 1972 and 1992; Harman 1987 (pages); O’Regan and Noë 2001; Chalmers 1995a, 1995b, and 1996a; Dehaene and Naccache 2026; Dennett 1987 and 1991; Feferman 1995; Fodor 1974; Geiger et al. 2025; Gödel 1931 and 1951; Hameroff and Penrose 2014; Leibniz 1898; Lewis 1972 and 1980; Lodge 2014; Lycan 1987; Marr 1982; Nagel 1974; Penrose 1989, 1994, and 1996; Putnam 1960, 1967, 1975, and 1988; Ryle 1949; Searle 1980, 1984, and 1992; Shagrir 2022; Shieber 2014; Thompson 2007; Turing 1936, 1939, 1947, and 1950; Wang 1974."
   notes:
     - "The theorems of Reinhardt and Carlson, and Koellner’s use of them, are stated from memory. Only the abstract of Koellner’s papers was seen."
     - "The sentence on Block 1980 is a reconstruction from memory. Maudlin’s Olympia and Searle’s later premises are also described from memory."
     - "Most one- or two-sentence accounts of other authors rest on general knowledge, and some on abstracts, among them those of Bechtel and Mundale, Godfrey-Smith 2009, Nieder et al., Schrimpf et al., Shevlin, Méloux et al., Chandaria et al., and Campero et al."
     - "The last sixth of Hoel 2025 was not read."
+    - "Block’s Inverted Earth, Davidson’s duplicate, and the views of Harman, Dretske, Tye, O’Regan and Noë, and Clark on extent are described from memory. So are the statements that what a person’s words are about shifts after years in new surroundings, and what representational theories imply just after a replacement. No search was made for earlier statements of claim 14."
+    - "The account of Dreyfus’s forecast follows the entry on phenomenology."
     - "The search for earlier statements of the merging series was a handful of web queries and a reading of one chapter of Chalmers, so “not found” is weak evidence that it is new."
+    - "The page given for Maudlin’s supervenience thesis (1989: 409) was confirmed in a scan by the organizer of the disputation on language models and not a second time for this entry. Lau 2022 was not read, and only the abstract of Steinmetz Yalon et al. 2026 was read. Both are described as the objections in the disputation describe them. Coelho Mollo and Millière 2026 is described as the entry on the grounding problem reports it."
 soul-before-descartes:
   as_of: 2026-12-26
   quotations:
@@ -368,16 +378,17 @@ soul-before-descartes:
     - "Hierocles I.38–39: \"an animal, immediately after birth, has perception of itself\" (from the outline in Ramelli 2009)."
     - "Mādhava, Cowell and Gough: \"intelligence is produced, just as the inebriating power is developed from the mixing of certain ingredients\" (page not found)."
     - "Śāntarakṣita, verse 2000, Jha: \"When the cognition is produced, it is produced as differentiated from all 'unconscious' forms\" (from a web copy of the translation)."
-  works: "Not matched against a record: Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
+  works: "Not matched against a record: Heidegger 1977; Sartre 1956; Deleuze and Guattari 1987; Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
   notes:
     - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything is quoted from the translations listed."
     - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
     - "King 2007 could not be opened. The account of his argument follows the usual report of it."
     - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
     - "The one-sentence descriptions of most of the modern studies rest on general knowledge of the work. The source log lists which were opened."
+    - "Sextus on the Cyrenaic criterion (Against the Professors 7.191) and on the four incorporeals (10.218) is paraphrased from wording seen only where later books quote it. Sartre, Brentano, and Husserl are reported from other entries and from a test of this entry, and were not read."
     - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
 consciousness:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Chalmers 1995, p. 201: the passage ending \"It seems objectively unreasonable that it should, and yet it does.\""
     - "Dennett 1991, p. 210: \"a huge complex of memes.\""
@@ -415,7 +426,8 @@ consciousness:
     - "Bayne 2026, which bears on claim c11 by its title, has not been read."
     - "Claim c2 was withdrawn on the day of delivery after a test against the texts by the entry on the soul before Descartes; claim c20 replaces it."
     - "Claim c18 was withdrawn on the same day after a test from continental positions; claim c21 replaces it. The quotations from Nietzsche, Bergson, and Merleau-Ponty (p. 413) added then were checked against scans by that test and not again for this entry. The publication details of those three works are from memory."
-    - "No claim has been formalized, audited, or attacked by another model."
+    - "Claim c21 was withdrawn on 2026-12-27 after an objection from the negative side of the second disputation; claim c22 replaces it. What the entry says about the disputation is taken from its page."
+    - "No claim has been formalized or audited. Claims c8 to c11, c14 to c17, c19, and c21 were put to both sides of the second disputation for objection, which is not the cross-model attack the method requires for a higher status."
 
 disputation:
   as_of: 2026-12-26
@@ -438,9 +450,25 @@ disputation:
   notes:
     - "No medieval text was read whole in Latin. The Paris statute of April 1, 1272 is the exception: its three provisions were read in the Chartularium."
     - "The account of the ordinary disputation, the quodlibet, and the degree exercises is the standard one from encyclopedia articles and was not checked against Bazàn et al. 1985 or the statutes."
-    - "Burley's rules for obligations are taken from the Stanford Encyclopedia's report of them. His treatise was not read, and the entry's first claim is a theorem about those rules."
+    - "Burley's rules for obligations, his example, and his rule about proving any compatible falsehood were matched in the English selections of Kretzmann and Stump 1988 (pages 379 to 391), in a scan. The Latin was not read."
     - "Godfrey of Fontaines's quodlibet on the bishop of Paris, the revocation of 1325, and the details of the disputations of Paris, Barcelona, Tortosa, and Leipzig are from memory, with dates confirmed on Wikipedia."
     - "That the Fifth Lateran Council in 1513 ordered teachers of philosophy to refute conclusions contrary to the faith is repeated from the entry on the active intellect, where it is a paraphrase from memory."
     - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
+    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The record of the outside reading is not yet in the repository, so the claim is still marked as claimed."
+
+quaestio-language-model-consciousness:
+  as_of: 2026-12-27
+  quotations:
+    - "Chalmers 1995, section 3: the passage on homunculi who leave written records, and the note on silicon systems that do not duplicate the original's organization, were read through a tool that paraphrases, so the wording was not seen."
+    - "Dehaene, Lau, and Kouider 2017: the negative reports that the article sets vigilance, sleep, and anesthesia aside. The article says this of vigilance, with sleep and anesthesia as examples."
+  secondhand: []
+  works: "All 42 works in the bibliography were matched against a library record, arXiv, or a conference program. Not confirmed: the page range of Chalmers 1995; that the chapters of Lau 2022 cited as 7 and 9 are those chapters and say what the affirmative reports; the journal details of Krom et al. 2020 and Kim et al. 2021, which were confirmed only as preprints. The text of Patel and Pavlick 2022 was not read."
+  notes:
+    - "The affirmative's lists of checks say that its sources were confirmed by web search. The records of its sessions show no search, so its citations rest on what the model learned in training. The organizer checked that each work exists, and checked the quotations listed in the source log."
+    - "Section numbers in the affirmative's citations were not checked, except those the negative quoted from. Seventeen works are affected, and the source log lists them."
+    - "Page and section numbers in the negative's citations of Maudlin 1989, Kim 1992, Shanahan et al. 2023, Birch 2024, Chalmers 1996, Klein 2008, Klein 2019, Lau et al. 2022, Kim et al. 2021, and Barnes 1991 were confirmed by the negative in its own sessions and not a second time, except page 409 of Maudlin 1989, where the organizer confirmed that the supervenience thesis is stated."
+    - "Two reports in the affirmative's fourth text were wrong and are marked on the page: what Chalmers 1995, section 3 describes, and the figure number cited from Gidon, Aru, and Larkum 2025."
+    - "The steps labeled as new carry the disputants' own labels and have not been checked against the literature (open problem 4)."
+    - "The texts printed under \"Objections put to the companion essays\" were filed without lists of checks."

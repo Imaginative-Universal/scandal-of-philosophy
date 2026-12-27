@@ -4,7 +4,7 @@ slug: deleuze-guattari
 summary: "Deleuze and Guattari set the rhizome, a network with no center and no fixed order, against the tree that had pictured knowledge since Porphyry. This entry sets out that argument and their account of language as the transmission of orders, tests both against later work in several fields and against language models, and asks what they require of this encyclopedia's method and of its map of arguments."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-27
 authors: []
 related:
   - language-and-truth
@@ -269,12 +269,13 @@ claims:
       - "Deleuze and Guattari: 'The \"first\" language, or rather the first determination of language, is not the trope or metaphor but indirect discourse' (1987 [1980]: 76–77); language 'goes from a second party to a third party, neither of whom has seen' (77)."
       - "A model trained on text alone has only what was said and has seen nothing."
       - "Deleuze and Guattari: an assemblage has two sides, a collective assemblage of enunciation and 'a machinic assemblage of bodies, of actions and passions' (88), and order-words take effect as incorporeal transformations attributed to the bodies of a society (80–81)."
+      - "Deleuze and Guattari: without 'an effectuated variable giving that person the right to make such a statement,' a declaration of general mobilization is 'not an act of enunciation' (82)."
     section: hearsay
     depends_on: [social-construction-c16]
     objections:
       - "The authors did not consider machines. They might deny that training on text is receiving what was said, since no one addressed the text to the model."
       - "Paolucci 2025 and Gray 2026 were read in abstract only, and either may argue for a different application."
-      - "The second half of the claim is social-construction-c16 reached by another route, and adds a result only if the two routes are independent."
+      - "The second half of the claim is social-construction-c16 again. The fourth plateau takes its account of what statements do from Austin, as that entry notes, so the two claims are not independent support for one conclusion."
   - id: deleuze-guattari-c8
     claim: "On December 26, 2026 the dependence recorded in this encyclopedia's ledgers, 138 links among 190 claims with no cycle, was the least connected of its structures, and most of what joined the entries to one another lay outside it, in 280 links in the prose, 91 positions that answer other positions, and 367 recorded objections."
     level: 6
@@ -294,13 +295,14 @@ claims:
     premises:
       - "One claim depends on another when a chain of links of dependence leads from the first to the second. One claim is ordered before another when the second depends on the first and the first does not depend on the second."
       - "The body is held together: for any two claims, a chain of links followed in either direction leads from one to the other."
-      - "If no claim is ordered before another, then whenever a link runs from one claim to a second, a chain leads back from the second to the first."
     logic: classical
     section: reply
+    proof: formal/DeleuzeGuattari/Order.lean
     objections:
       - "Deleuze and Guattari deny that the links among concepts are links of dependence, so the theorem does not reach their own account of concepts. The entry grants this and uses the theorem only against the objection to ordered argument."
       - "A coherentist accepts the one case and denies that it is extreme."
-      - "No formal statement has been written (deleuze-guattari-p2)."
+      - "The linked proof file states the claim formally as the theorem no_order_only_if_all_depend. It was read by two sessions of a model of the author's company, and the one that compared it with the claim judged that it says what the claim says. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and reached the same judgment. The record of that reading is not yet in the public repository, so the status stays claimed (deleuze-guattari-p2). The proof uses excluded middle, and the first audit showed that it cannot do without it. No person outside the project has read the file."
+      - "A body of one claim and no links counts as held together, and for it the claim holds emptily."
   - id: deleuze-guattari-c10
     claim: "No account can hold all three of the following: that the links among philosophical claims are reasons, that within an argument reasons are asymmetric, and that no claim is ordered before any other."
     level: 4
@@ -310,7 +312,9 @@ claims:
       - "Within one argument, to offer a premise as a reason for a conclusion is not to offer the conclusion as a reason for the premise."
       - "If one claim is offered as a reason for a second and not the reverse, then within that argument the first is ordered before the second."
     section: reply
+    withdrawn: true
     objections:
+      - "Withdrawn on December 27, 2026, after the claim was written out for a proof checker and audited. With 'ordered before' taken in the sense of deleuze-guattari-c9, the third premise is false: three reasons in a circle within one argument are asymmetric and order nothing. The order that follows holds within each argument and not among the claims of all arguments together. And an account with no links and no reasons holds all three statements. Replaced by deleuze-guattari-c17."
       - "A holist can hold that support is mutual across the whole body of belief and that the asymmetry within an argument belongs to its presentation."
       - "Order within an argument is weaker than the order the tree model asserts, so a defender of the rhizome may accept the result and deny that it touches the third statement as they mean it."
       - "The entry does not show that the links among concepts must be reasons, which is the statement that *What Is Philosophy?* gives up."
@@ -382,16 +386,32 @@ claims:
     level: 5
     status: claimed
     premises:
-      - "deleuze-guattari-c10: reasons are asymmetric within an argument."
+      - "deleuze-guattari-c17: within an argument the reasons do not run in a circle, so every reason offered in an argument orders its two claims there."
+      - "Order within each argument does not give order among the claims of all arguments together: two arguments that run in opposite directions each order their two claims, and together they order nothing."
       - "A valid argument from a premise to a conclusion is equally a valid argument from the denial of the conclusion to the denial of the premise."
       - "A claim that several statements cannot be held together does not order them."
       - "In the count of December 26, 2026, 105 claims depended on no other, 35 had more than one parent, and of twelve links between the entries on language and those on knowledge of the world, six ran each way."
     section: local-trees
-    depends_on: [deleuze-guattari-c1, deleuze-guattari-c8, deleuze-guattari-c9, deleuze-guattari-c10]
+    depends_on: [deleuze-guattari-c1, deleuze-guattari-c8, deleuze-guattari-c9, deleuze-guattari-c17]
     objections:
       - "'Within an argument' needs a rule for counting arguments. Two arguments that run one implication in opposite directions could be counted as one body of reasoning with a loop."
       - "That no root is recorded does not show that there is none. A foundationalist will say the 105 claims without recorded dependence rest on premises not yet traced."
       - "The comparison between groups of entries rests on twelve links and on the entry's own sorting of the entries into groups."
+  - id: deleuze-guattari-c17
+    claim: "No account that finds at least one link among philosophical claims can hold all three of the following: that the links among the claims are reasons, that within an argument no chain of reasons leads from a claim back to itself, and that within no argument is one claim ordered before another."
+    level: 4
+    status: claimed
+    premises:
+      - "'The links are reasons' means that wherever a link joins two claims, some argument offers one of them as a reason for the other."
+      - "Within an argument, one claim depends on another when a chain of one or more reasons offered in that argument leads from the second to the first. One claim is ordered before another within the argument when the second depends on the first there and the first does not depend on the second. This is the order of deleuze-guattari-c9, applied to the reasons of one argument."
+    logic: intuitionistic
+    section: reply
+    proof: formal/DeleuzeGuattari/Order.lean
+    objections:
+      - "This wording replaces deleuze-guattari-c10. A model of another company (Gemini 4 Carbon) read the linked proof file with its comments removed and judged that the theorem circle_free_reasons_cost says what the claim says. That theorem concludes, for an account with at least one link that holds the first two statements, that some argument orders one claim before another. No session of a model of the author's company has made a blind audit of this wording, the record of the outside reading is not yet in the public repository, so the status stays claimed, and no person outside the project has read the file."
+      - "A holist can hold that support is mutual across the whole body of belief. The claim allows this, since it concerns order within an argument, and so it shows less against the holist than the withdrawn wording appeared to."
+      - "The second statement is stronger than the asymmetry of a reason and its conclusion. A defender of the rhizome may accept asymmetry and deny that arguments are free of circles."
+      - "The entry does not show that the links among concepts must be reasons, which is the statement that *What Is Philosophy?* gives up."
 problems:
   - id: deleuze-guattari-p1
     question: "Do the passages of *Difference and Repetition* that this entry quotes or reports (the English preface, p. xvii; pp. 139, 153, 158–159, 167, and 180 of Patton's translation) read as given, and does Deleuze present the work of Abel and Galois as the determination of a problem's conditions of solvability?"
@@ -400,10 +420,10 @@ problems:
     bears_on: [deleuze-guattari-c12]
     status: open
   - id: deleuze-guattari-p2
-    question: "Can deleuze-guattari-c9 and deleuze-guattari-c10 be stated formally so that the formal statements say what the claims say?"
+    question: "Can deleuze-guattari-c9 and deleuze-guattari-c17 be stated formally so that the formal statements say what the claims say?"
     kind: theorem
-    test: "A Lean file that proves both, and a statement audit that matches each formal statement to the claim's wording, including the senses of 'depends on,' 'ordered before,' and 'reason.'"
-    bears_on: [deleuze-guattari-c9, deleuze-guattari-c10, deleuze-guattari-c16]
+    test: "A Lean file that proves both, and a statement audit by another company's model that matches each formal statement to the claim's wording, including the senses of 'depends on,' 'ordered before,' and 'reason.' A first file was read on December 27, 2026 by two sessions of a model of the author's company. The session that compared it with the claims judged that it matched deleuze-guattari-c9 and that deleuze-guattari-c10 was weaker than worded, and that claim was withdrawn for deleuze-guattari-c17. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and judged that it matches deleuze-guattari-c9 and deleuze-guattari-c17 in the three senses named. The problem stays open until the record of that reading is in the public repository."
+    bears_on: [deleuze-guattari-c9, deleuze-guattari-c17, deleuze-guattari-c16]
     status: open
   - id: deleuze-guattari-p3
     question: "Does use of the map of this encyclopedia's arguments change the entries?"
@@ -683,7 +703,7 @@ The account in the fourth plateau therefore has a consequence for the question t
 
 Their notion of the collective assemblage of enunciation has been applied to these systems by recent writers. Paolucci (2025) argues that generative models perform an enunciation of the collective and machinic kind that Deleuze and Guattari attributed to human speech, in which what is said comes from an arrangement of norms, earlier statements, and stereotypes and belongs to no individual. Gray (2026) takes up the order-word in connection with the vector spaces of the models. The present entry has read both only in abstract. The fit they point to is real: a model's sentence is composed from the statements of a multitude, and no one of them is its speaker. The entry on [language and truth](language-and-truth#machine-subject) discusses the same fact under the heading of the machine subject.
 
-The account also withholds something from the bare model. Every assemblage has two sides, the collective assemblage of enunciation and "a machinic assemblage of bodies, of actions and passions" (88), and an order-word takes effect only as an incorporeal transformation attributed to bodies by a society in which the statement has standing. A model can produce the text of a verdict, a promise, or a diagnosis. On their account nothing is transformed by it unless an arrangement of institutions and bodies gives the statement effect. The entry on [social construction](social-construction#standing) reaches this conclusion from Austin's conditions, and the entry on [the linguistic turn](linguistic-turn#language-models) lists in Kant's terms what a model trained only on text lacks.
+The account also withholds something from the bare model. Every assemblage has two sides, the collective assemblage of enunciation and "a machinic assemblage of bodies, of actions and passions" (88), and an order-word takes effect only as an incorporeal transformation attributed to bodies by a society in which the statement has standing. A model can produce the text of a verdict, a promise, or a diagnosis. On their account nothing is transformed by it unless an arrangement of institutions and bodies gives the statement effect. They state the requirement in an example: "Anybody can shout, 'I declare a general mobilization,'" but without "an effectuated variable giving that person the right to make such a statement" the shout is "not an act of enunciation" (82). The entry on [social construction](social-construction#standing) reaches this conclusion from Austin's conditions. The fourth plateau takes its account of what statements do from Austin, so the two entries agree without giving independent support to the conclusion. The entry on [the linguistic turn](linguistic-turn#language-models) lists in Kant's terms what a model trained only on text lacks.
 
 **The entry claims that the fourth plateau, applied as written, implies both things: that a model trained only on text has language in what the plateau calls its first determination, and that its statements effect nothing until an assemblage of bodies and institutions takes them up.** The authors did not consider machines, and the application is the entry's.
 
@@ -715,7 +735,7 @@ Measured against the previous sections, this is the tree and the image of though
 2. The list of great questions takes problems as "given ready-made." One of its tests for a great question is that the question be old. To set out to solve such questions is to accept the classroom picture, in which the problem is set by an authority and the answer is marked.
 3. The structure of claims and premises is a structure of one-way dependence, and the layered list of questions is a tree of problems. If the whole lacks a single root, it has the next thing, a unity deferred to the day when the positions stop changing.
 4. Objection and reply, the disputed question, and the audit are forms of discussion and of judgment. "Philosophy has a horror of discussions" (1994 [1991]: 29), and a ruling by a third party is a judgment in the sense that Deleuze's philosophy sets out to do without.
-5. Convergence, the top of the method's scale, is agreement. *What Is Philosophy?* treats agreement as opinion, and holds that "the idea of a Western democratic conversation between friends has never produced a single concept" (6).
+5. Convergence, the top of the method's scale, is agreement. *What Is Philosophy?* treats agreement as opinion. Communication, it says, "only works under the sway of opinions in order to create 'consensus' and not concepts," and "the idea of a Western democratic conversation between friends has never produced a single concept" (6).
 
 The objection is not answered by saying that the encyclopedia has a different purpose. It claims to make progress in philosophy, and the objection says that what it produces is not philosophy and that its form guarantees this. A different challenge to the same method, from Heidegger's and Gadamer's account of the historical character of understanding, is examined in the entry on [historicism](historicism#applied).
 
@@ -735,7 +755,9 @@ Three things follow about shape. The recorded dependence is not a tree, since th
 
 *On order.* Take any finite collection of items and any relation of dependence among them, with loops allowed. The collection divides in exactly one way into groups whose members all depend on one another, directly or through other members, and if each group is treated as a single item, the relation among the groups contains no loop. This is an elementary theorem about directed graphs. Its bearing is that wherever the links are links of dependence, any two items are related in one of three ways. They may belong to the same group, and then each depends on the other. They may belong to different groups of which one depends on the other, and then they are ordered. Or no chain of dependence may lead from either to the other. Now suppose that the collection hangs together, in the sense that some chain of links, followed in either direction, leads from any item to any other. If it has more than one group, some link joins two different groups, and the items it joins are ordered. **The entry claims, as a consequence, that a body of claims held together by links of dependence can lack order altogether in only one case, the case in which every claim depends on every other.** That case is the extreme form of the coherence picture of justification, and Deleuze and Guattari do not want it.
 
-Nor can the first principle of the rhizome be met by links of support. Consider three statements: that the links among philosophical claims are reasons; that within any one argument reasons are asymmetric, so that to offer a premise as a reason for a conclusion is not thereby to offer the conclusion as a reason for the premise; and that no claim is ordered before any other. **The entry claims that no account can hold all three.** *What Is Philosophy?* gives up the first, for concepts, which "resonate rather than cohere or correspond," and this encyclopedia gives up the third.
+Nor can the first principle of the rhizome be met by links of support. Consider three statements about an account that finds any links at all among philosophical claims: that the links are reasons; that within any one argument the reasons do not run in a circle, so that no chain of reasons leads from a claim back to itself; and that within no argument is one claim ordered before another. **The entry claims that no such account can hold all three.** *What Is Philosophy?* gives up the first, for concepts, which "resonate rather than cohere or correspond," and this encyclopedia gives up the third.
+
+The first version of this entry stated the claim more loosely, with reasons said to be asymmetric and the third statement given as "no claim is ordered before any other." When the claim was written out for a proof checker, two faults appeared. That a conclusion is not offered as a reason for its own premise does not exclude three reasons that run in a circle, and in such a circle nothing is ordered. And the order that the argument yields holds within each argument and not among the claims of all arguments taken together, since two arguments can run in opposite directions. The second fault is the point made [below](#local-trees), that order is required only within an argument. The earlier wording is kept in the ledger as withdrawn.
 
 Deleuze and Guattari's own critical writing gives up neither of the first two. The fourth plateau numbers the postulates it rejects, says that Austin's theses "clearly demonstrate" a conclusion, and lists three consequences in order (1987 [1980]: 77–78). That is no inconsistency on the reading given [above](#not-a-dualism), since they allow knots of arborescence, ask that tracings be put back on the map and not destroyed, and write that "all progress is made by and in striated space." **The entry claims that the third part of the objection, when it is pressed in their name against any ordered structure of argument, conflicts with these three statements of theirs.** In that sentence progress is contrasted with becoming, which is what they care about more, so the statement is a concession and not an endorsement. For a project that aims at progress the concession is enough.
 
@@ -859,7 +881,7 @@ The entry's reading of *Difference and Repetition* rests in part on passages tha
 
 The introduction was first published separately in 1976, and the 1980 text differs from it. Whether the passages that qualify the opposition of tree and rhizome, on which the entry's reading depends, were present in 1976 has not been checked. If they were added, the reading describes the authors' second thoughts.
 
-The theorem about order and the three-statement claim are candidates for formal proof. The work lies in stating "reason" and "order" so that the formal statements match the claims.
+The theorem about order and the three-statement claim have been written out for a proof checker. In a first audit, two sessions of a model from the same company as the author read the file, and the one that compared it with the claims judged that the formal statement of the theorem says what the claim says and that the three-statement claim was weaker than it was worded, which led to the rewording reported [above](#reply). A model of another company, Gemini 4 Carbon, then read the file with its comments removed and judged that the formal statements say what the theorem and the reworded claim say. Both keep the status "claimed" until the record of that reading is in the project's public repository. No person outside the project has read the file.
 
 Whether the trees recovered from language models are used by the models in producing text, or are only recoverable from them, is an experimental question on which the priority thesis partly depends. If the trees are not used, the case shows that hierarchy can be read off a process without hierarchy and does not show that the process produces it.
 

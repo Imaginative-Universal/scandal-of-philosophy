@@ -1,182 +1,180 @@
 WEBVTT
 
-00:00:02.800 --> 00:00:07.640
+00:00:02.000 --> 00:00:06.840
 Around 1900, mathematicians found
 contradictions in the theory of sets,
 
-00:00:07.680 --> 00:00:12.120
+00:00:06.840 --> 00:00:11.370
 which many of them had hoped would serve
 as a foundation for all of mathematics.
 
-00:00:12.160 --> 00:00:16.200
+00:00:11.370 --> 00:00:15.510
 If a theory contradicts itself,
 anything at all can be proved in it,
 
-00:00:16.240 --> 00:00:18.760
+00:00:15.510 --> 00:00:18.100
 and so its proofs are worthless.
 
-00:00:18.800 --> 00:00:24.240
+00:00:19.680 --> 00:00:25.070
 In the early 1920s, David Hilbert proposed
 a way to remove the worry for good.
 
-00:00:24.280 --> 00:00:28.920
+00:00:25.070 --> 00:00:29.690
 First, write mathematics as a formal
 system, with a fixed list of axioms
 
-00:00:28.960 --> 00:00:33.560
+00:00:29.690 --> 00:00:33.980
 and with rules so exact that checking
 a proof is a mechanical task.
 
-00:00:33.600 --> 00:00:37.680
+00:00:33.980 --> 00:00:38.120
 Then prove that those rules can
 never lead to a contradiction.
 
-00:00:37.720 --> 00:00:41.720
-Hilbert wanted this second proof to
-use only simple, concrete reasoning
+00:00:38.120 --> 00:00:41.020
+Hilbert wanted this second
+proof to use only simple,
 
-00:00:41.760 --> 00:00:45.440
-about finite strings of symbols,
-which he called finitary,
+00:00:41.020 --> 00:00:44.260
+concrete reasoning about
+finite strings of symbols,
 
-00:00:45.480 --> 00:00:47.920
-so that nobody could reasonably doubt it.
+00:00:44.260 --> 00:00:48.600
+which he called finitary, so that
+nobody could reasonably doubt it.
 
-00:00:47.960 --> 00:00:51.320
+00:00:50.130 --> 00:00:53.510
 In 1930, Kurt Gödel, who was twenty-four,
 
-00:00:51.360 --> 00:00:55.400
+00:00:53.510 --> 00:00:57.370
 found that a system of this kind
 can be made to talk about itself.
 
-00:00:55.440 --> 00:00:59.880
+00:00:57.370 --> 00:01:01.840
 He gave every formula a number of
 its own, and every proof as well.
 
-00:00:59.920 --> 00:01:02.520
-The statement that a
-certain formula has a proof
+00:01:01.840 --> 00:01:03.620
+The statement that a certain formula has
 
-00:01:02.560 --> 00:01:04.760
-then becomes a statement about numbers,
+00:01:03.620 --> 00:01:06.710
+a proof then becomes a
+statement about numbers,
 
-00:01:04.800 --> 00:01:09.000
+00:01:06.710 --> 00:01:11.030
 and statements about numbers are
 what arithmetic is able to express.
 
-00:01:09.040 --> 00:01:13.480
+00:01:12.030 --> 00:01:16.360
 With this device, Gödel constructed
 a sentence, usually called G,
 
-00:01:13.520 --> 00:01:17.720
+00:01:16.360 --> 00:01:20.360
 which says in effect that G
 has no proof in this system.
 
-00:01:17.760 --> 00:01:21.760
-Suppose the system could prove
-G. Then G would have a proof,
+00:01:21.230 --> 00:01:25.540
+Suppose the system could prove G.
+Then G would have a proof,
 
-00:01:21.800 --> 00:01:26.600
+00:01:25.540 --> 00:01:30.260
 and the system could confirm that it
 has one, which contradicts what G says.
 
-00:01:26.640 --> 00:01:30.280
-So if the system is
-consistent, it cannot prove G.
+00:01:30.260 --> 00:01:32.380
+So if the system is consistent,
 
-00:01:30.320 --> 00:01:34.360
-And since G says exactly that, G is true.
+00:01:32.380 --> 00:01:38.170
+it cannot prove G. And since G
+says exactly that, G is true.
 
-00:01:34.400 --> 00:01:37.520
+00:01:39.200 --> 00:01:42.380
 Adding G as a new axiom
 does not close the gap,
 
-00:01:37.560 --> 00:01:41.210
-because the enlarged system has an
-unprovable sentence of its own.
+00:01:42.380 --> 00:01:46.320
+because the enlarged system has
+an unprovable sentence of its own.
 
-00:01:41.250 --> 00:01:45.240
+00:01:47.890 --> 00:01:51.870
 Gödel’s second theorem bears directly
 on the proof that Hilbert wanted.
 
-00:01:45.280 --> 00:01:46.920
-The argument we just followed,
+00:01:51.870 --> 00:01:56.700
+The argument we just followed, that if the
+system is consistent then G has no proof,
 
-00:01:46.960 --> 00:01:50.170
-that if the system is
-consistent then G has no proof,
-
-00:01:50.210 --> 00:01:52.760
+00:01:56.700 --> 00:01:59.220
 can be carried out inside the system.
 
-00:01:52.800 --> 00:01:55.850
+00:01:59.220 --> 00:02:02.500
 So if the system could also
 prove that it is consistent,
 
-00:01:55.890 --> 00:01:59.690
-it could go on to prove G, and
-we have seen that it cannot.
+00:02:02.500 --> 00:02:06.320
+it could go on to prove G,
+and we have seen that it cannot.
 
-00:01:59.730 --> 00:02:04.200
+00:02:06.320 --> 00:02:11.120
 A consistent system of this kind
 cannot prove its own consistency.
 
-00:02:04.240 --> 00:02:06.120
-Finitary reasoning was supposed to be
+00:02:12.540 --> 00:02:15.130
+Finitary reasoning was
+supposed to be a small
 
-00:02:06.160 --> 00:02:09.320
-a small and safe part of
-ordinary mathematics.
+00:02:15.130 --> 00:02:17.760
+and safe part of ordinary mathematics.
 
-00:02:09.360 --> 00:02:12.360
+00:02:17.760 --> 00:02:20.590
 If the whole system cannot
 prove that it is consistent,
 
-00:02:12.400 --> 00:02:14.950
+00:02:20.590 --> 00:02:23.020
 then the small part cannot do it either.
 
-00:02:14.990 --> 00:02:17.800
+00:02:23.020 --> 00:02:26.080
 This is why Hilbert’s program,
 as he first stated it,
 
-00:02:17.840 --> 00:02:20.470
+00:02:26.080 --> 00:02:28.880
 is generally thought to be impossible.
 
-00:02:20.510 --> 00:02:23.640
+00:02:30.390 --> 00:02:33.610
 The theorems do not show that
 mathematics is inconsistent,
 
-00:02:23.680 --> 00:02:26.840
-or that some truths can never
-be proved by any means,
+00:02:33.610 --> 00:02:36.790
+or that some truths can
+never be proved by any means,
 
-00:02:26.880 --> 00:02:29.320
+00:02:36.790 --> 00:02:39.460
 since G can be proved
 in a stronger system.
 
-00:02:29.360 --> 00:02:34.280
+00:02:39.460 --> 00:02:44.190
 In 1936, Gerhard Gentzen proved
 that arithmetic is consistent
 
-00:02:34.320 --> 00:02:37.400
+00:02:44.190 --> 00:02:47.180
 by using a principle that
 goes beyond arithmetic,
 
-00:02:37.440 --> 00:02:40.680
+00:02:47.180 --> 00:02:50.390
 and logicians still study
 how much has to be assumed
 
-00:02:40.720 --> 00:02:44.000
+00:02:50.390 --> 00:02:53.800
 in order to prove that a
 given theory is consistent.
 
-00:02:44.040 --> 00:02:46.920
+00:02:54.670 --> 00:02:57.490
 Hilbert’s program was
 partly a philosophical view
 
-00:02:46.960 --> 00:02:49.520
+00:02:57.490 --> 00:03:00.170
 about what makes mathematics trustworthy.
 
-00:02:49.560 --> 00:02:54.160
+00:03:00.170 --> 00:03:05.230
 It was stated so precisely that a theorem
 could show that it would not work.

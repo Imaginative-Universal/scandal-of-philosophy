@@ -1,5 +1,6 @@
 # Videos shown at the end of a section of an entry. "entry" is its slug, "section" is the id of the heading.
 # The files are assets/video/<name>.mp4, .vtt (captions), and .jpg (still).
+# A film shown in another entry can be linked here: add "shown_in: slug#section", and the title becomes a link to it.
 - name: kant-refutation
   entry: external-world
   section: refutation
@@ -149,11 +150,11 @@
   title: "Where the line has been drawn"
   caption: "What Aristotle, Plato, Descartes, the Sāṃkhya school, and philosophers today have held is not bodily."
 
-- name: chain-of-intellects
+- name: active-intellect
   entry: active-intellect
   section: chain-of-intellects
-  title: "The chain of intellects"
-  caption: "How al-Farabi and Avicenna traced human understanding back through ten intellects and nine spheres."
+  title: "How many thinkers?"
+  caption: "From Aristotle's light to the one intellect of Averroes and the reply of Aquinas, and why language models raise the question again."
 
 - name: one-thought-two-people
   entry: active-intellect
@@ -172,3 +173,28 @@
   section: language-models
   title: "Language models as a test case"
   caption: "What a machine that learned from words alone knows about the world, and what that shows about the claim that language makes reality and truth."
+
+- name: kants-scandal
+  entry: external-world
+  section: scandal
+  title: "The scandal of philosophy"
+  caption: "Kant's candle, the doubt it was meant to answer, and the narrower argument that this encyclopedia defends."
+
+- name: machine-consciousness
+  entry: consciousness
+  section: language-models
+  title: "Could a language model be conscious?"
+  caption: "Why a model's word does not settle it, what the argument from replacing brain cells shows, and what would count as evidence."
+
+- name: machine-consciousness
+  entry: functionalism
+  section: replacement
+  title: "Could a language model be conscious?"
+  caption: "It covers both series of replacements described here."
+  shown_in: consciousness#language-models
+
+- name: rhizome
+  entry: deleuze-guattari
+  section: map
+  title: "The map of our arguments"
+  caption: "Two pictures of knowledge, the tree and the rhizome, and how the map on this site is drawn between them."

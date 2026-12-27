@@ -206,7 +206,7 @@ For Deleuze and Guattari the result is mostly negative. Their texts give no atta
 
 ## Proposed changes to the ledgers {#changes}
 
-The entry threads own their ledgers. These are proposals, worded so that they can be pasted or adapted. Identifiers for new problems are left to the owning thread.
+Each entry decides for itself what to change in its ledger. These are proposals, worded so that they can be pasted or adapted. Identifiers for new problems are left to the entry.
 
 **external-world**
 
