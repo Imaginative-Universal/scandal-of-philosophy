@@ -147,7 +147,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6 and 7 are marked as checked. No person outside the project has reviewed the files."
+    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6 and 7 are marked as checked. On 2026-12-27 the model from the other company attacked both. It found no error in a proof and found faults in the wording, which are being corrected. No person outside the project has reviewed the files."
 
 social-construction:
   as_of: 2026-12-27
