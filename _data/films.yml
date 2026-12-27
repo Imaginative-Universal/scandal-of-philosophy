@@ -13,6 +13,7 @@
   films:
     - medieval-disputation
     - who-checks
+    - { name: perfect-language, title: "Let us calculate: from Leibniz to Lean", caption: "Nine minutes on the search for a language in which disputes could be settled by calculation: Llull, Wilkins, Leibniz, Boole, Frege, and the proof checker Lean, and what is still left to argue about.", place: "/method/#riemann", of: "How the project works" }
     - rhizome
     - tree-and-rhizome
     - order-in-a-web

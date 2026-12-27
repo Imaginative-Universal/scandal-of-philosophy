@@ -114,6 +114,8 @@ The certification took one day and did not require anyone to follow the argument
 
 For philosophy this last question is the central one. A checker can confirm that a conclusion follows from premises, but philosophical disputes are mostly about whether the premises are true and whether the formal symbols mean what the ordinary words mean, and on those points a checker has nothing to say. A philosophical result that was certified and that nobody understood would settle nothing.
 
+{% include video.html name="perfect-language" title="Let us calculate: from Leibniz to Lean" caption="Nine minutes on the search for a language in which disputes could be settled by calculation: Llull, Wilkins, Leibniz, Boole, Frege, and the proof checker Lean, and what is still left to argue about." %}
+
 ### What mathematics had {#mathematics-had}
 
 The proof depended on four things that mathematics has and philosophy lacks. The method tries to supply a substitute for each.

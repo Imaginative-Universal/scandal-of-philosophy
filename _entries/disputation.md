@@ -583,7 +583,7 @@ Leibniz hoped to replace the exercise with something stronger. If concepts could
 
 > when controversies arise, there will be no more need of disputation between two philosophers than between two accountants. It will be enough for them to take their pens in hand, sit down at their counting boards, and say to each other (with a friend called in, if they like): let us calculate. (Gerhardt 7: 200; this entry's translation)
 
-The hope was that every question could be given the kind of check that the Oxford calculators had for theirs. The proof assistants that this project uses for some of its claims are the nearest thing to what Leibniz described, and the project's experience with them is that they check the inference and leave open whether the formal statement says what was meant ([method]({{ "/method/" | relative_url }}#verification)).
+The hope was that every question could be given the kind of check that the Oxford calculators had for theirs. The proof assistants that this project uses for some of its claims are the nearest thing to what Leibniz described, and the project's experience with them is that they check the inference and leave open whether the formal statement says what was meant ([method]({{ "/method/" | relative_url }}#verification)). A film, ["Let us calculate"]({{ "/method/" | relative_url }}#riemann), follows the hope from Leibniz and those before him to the proof assistants.
 
 Kant moved the disputation inside reason. The Antinomy of Pure Reason in the first *Critique* prints four pairs of opposed propositions on facing pages, each with a proof, in the manner of a question with arguments on both sides. He calls his procedure the skeptical method:
 
