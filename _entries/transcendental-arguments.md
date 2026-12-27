@@ -230,11 +230,11 @@ claims:
     level: 5
     status: claimed
     premises:
-      - "The argument from inference needs the priority of self-knowledge, at the least in the form that my states would be the same if nothing existed besides my mind (external-world-c21). The argument from thin experience needs a thesis about the content of experience. The underdetermination argument needs the thesis that evidence is what the good case and the bad case share. The regress argument needs the thesis that every rational belief rests on another."
+      - "The argument from inference needs the priority of self-knowledge, at the least in the form that the evidence I have is evidence I could have, exactly the same, if nothing besides my mind had ever existed (external-world-c27). The argument from thin experience needs a thesis about the content of experience. The underdetermination argument needs the thesis that evidence is what the good case and the bad case share. The regress argument needs the thesis that every rational belief rests on another."
       - "Stroud: transcendental arguments can establish conclusions about how we must think and experience (1994; 1999a)."
       - "A doubt for which no argument remains is a bare possibility and gives no reason to think that things are so."
     section: about-us
-    depends_on: [external-world-c21, external-world-c3]
+    depends_on: [external-world-c27, external-world-c3]
     objections:
       - "A closure argument defended by the requirement that knowledge exclude every possibility of error uses no premise of this kind. The entry leaves it to the theory of knowledge."
       - "If a self-directed argument shows only that beliefs about outer things are an enabling condition of self-knowledge, and not its grounds, the premise of the argument from inference survives."

@@ -289,7 +289,7 @@ claims:
       - "A vat or a computer could be presented in the experience of its builders, or of the subject after release."
     section: skeptic
     objections:
-      - "The third premise limits the claim to versions in which the experience produced is connected throughout by laws. A demon who improvises, or a subject made a moment ago with false memories, has a ground distinct from its representations, and the claim gives no verdict on whether its beliefs about bodies are true. The entry on the external world reaches a parallel result by another route and draws the same limit (external-world-c25, external-world-c26)."
+      - "The third premise limits the claim to versions in which the experience produced is connected throughout by laws. A demon who improvises, or a subject made a moment ago with false memories, has a ground distinct from its representations, and the claim gives no verdict on whether its beliefs about bodies are true. The entry on the external world reaches a parallel result by another route and draws the same limit (external-world-c25, external-world-c29)."
       - "The premise that 'body' refers to the empirical object and not to its ground is Kant's. A philosopher who holds that our words for bodies aim at things as they are in themselves denies it, and the reply then depends on a theory of reference such as Putnam's or Chalmers's."
       - "For Kant space is one, so a spatial vat that lies in no region of the subject's space has no clear place in his scheme. The entry says that on his doctrine it would count as a part of nature that the subject's experience does not reach, and it has not defended that reading of Kant (continental-tests-3#remainder)."
   - id: transcendental-idealism-c16
