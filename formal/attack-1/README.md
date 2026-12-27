@@ -33,6 +33,6 @@ No proof in `formal/` was found at fault. Where an objection to a "checked" clai
 
 - The model's account of itself is unreliable. Asked for its name it gave several, among them names of models of other companies. Every call went to the service's model `gemini-4-carbon`.
 - The list of searches at the end of a reply is the model's own. The service confirmed a search in 13 of the 77 calls, and `calls.md` says which.
-- The answers in `answers/` are working notes between sessions of the project. They speak of "threads", which are those sessions, and they give file paths on the machines where the sessions ran. They are kept as written. When this folder was added, the answers to round two existed for `external-world` only.
+- The answers in `answers/` are working notes between sessions of the project. They speak of "threads", which are those sessions, and they give file paths on the machines where the sessions ran. They are kept as written.
 - A verdict of "broken" from this attacker is weak evidence taken alone, since it gave that verdict or "needs rewording" to six of eight claims whose proofs are sound. Its objections are the useful part: each names what it attacks, and each can be checked.
 - The script that sent the prompts is not included.
