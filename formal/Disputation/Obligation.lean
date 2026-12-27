@@ -75,11 +75,16 @@ Contents.
    thesis that is false and known by the respondent to be false.
 5. If relevance is judged against the thesis alone, the commitments can
    become inconsistent, and the rules can require conceding two sentences
-   and denying their conjunction.
+   and denying their conjunction, also when neither sentence is relevant
+   to the thesis.
 6. The induction of part 1 uses two properties of consistency and
    consequence. They are stated for an arbitrary logic, and a three-valued
    logic is shown in which the second fails and a denial that respects the
-   rules makes consistent commitments inconsistent.
+   first two rules makes consistent commitments inconsistent. In that
+   logic the commitments stay consistent under all three rules if the
+   respondent takes no sentence of the lowest value for a fact, and with
+   another negation on the same three values the second condition holds
+   and the first two rules are enough again.
 
 Limits.
 
@@ -874,6 +879,52 @@ theorem two_conceded_and_their_conjunction_denied :
         (fun f => absurd (f (fun n => Nat.beq n 0) (s1 _ rfl)) (by decide))
         (fun f => absurd (f (fun _ => true) (s1 _ rfl)) (by decide))).2.1 rfl
 
+/-- The same with two sentences that are both irrelevant to the thesis. In
+the example above one of the two conceded sentences is the thesis itself,
+as the outside reader of audit 9 remarked. Here the thesis is atom 0, both
+atoms are false, and the respondent knows exactly the truths. Neither "not
+atom 0, or atom 1" nor "not atom 0, or not atom 1" follows from the thesis,
+and neither has a negation that follows from it. Both are true, so both
+must be conceded. Their conjunction must be denied, because its negation
+follows from the thesis. The statement is ours and no audit has read
+it. -/
+theorem two_irrelevant_conceded_and_their_conjunction_denied :
+    ∃ (fact : Nat → Bool) (thesis a b : Sent), Consistent [thesis] ∧
+      ¬ Follows [thesis] a ∧ ¬ Follows [thesis] (.not a) ∧
+      ¬ Follows [thesis] b ∧ ¬ Follows [thesis] (.not b) ∧
+      (∀ r, Burley (fun x => eval fact x = true) [thesis] a r →
+        r = .concede) ∧
+      (∀ r, Burley (fun x => eval fact x = true) [thesis] b r →
+        r = .concede) ∧
+      (∀ r, Burley (fun x => eval fact x = true) [thesis] (.and a b) r →
+        r = .deny) := by
+  have s1 : ∀ v : Nat → Bool, v 0 = true → Sat v [Sent.atom 0] :=
+    fun v h a ha => by
+      cases List.mem_cons.mp ha with
+      | inl e => rw [e]; exact h
+      | inr m => cases m
+  have na : ¬ Follows [Sent.atom 0] (.or (.not (.atom 0)) (.atom 1)) :=
+    fun f => absurd (f (fun n => Nat.beq n 0) (s1 _ rfl)) (by decide)
+  have nna : ¬ Follows [Sent.atom 0]
+      (.not (.or (.not (.atom 0)) (.atom 1))) :=
+    fun f => absurd (f (fun _ => true) (s1 _ rfl)) (by decide)
+  have nb : ¬ Follows [Sent.atom 0]
+      (.or (.not (.atom 0)) (.not (.atom 1))) :=
+    fun f => absurd (f (fun _ => true) (s1 _ rfl)) (by decide)
+  have nnb : ¬ Follows [Sent.atom 0]
+      (.not (.or (.not (.atom 0)) (.not (.atom 1)))) :=
+    fun f => absurd (f (fun n => Nat.beq n 0) (s1 _ rfl)) (by decide)
+  refine ⟨fun _ => false, .atom 0, .or (.not (.atom 0)) (.atom 1),
+    .or (.not (.atom 0)) (.not (.atom 1)), ⟨fun _ => true, s1 _ rfl⟩,
+    na, nna, nb, nnb, ?_, ?_, ?_⟩
+  · exact fun r h => (h.2.2 na nna).1 rfl
+  · exact fun r h => (h.2.2 nb nnb).1 rfl
+  · exact fun r h => h.2.1 fun v hv => by
+      have h0 : v 0 = true := hv (.atom 0) (List.mem_cons.mpr (Or.inl rfl))
+      show (!((!(v 0) || v 1) && (!(v 0) || !(v 1)))) = true
+      rw [h0]
+      cases v 1 <;> rfl
+
 /-! ## Part 6. What the induction uses
 
 The third premise of `disputation-c2` is that a consistent set from which
@@ -1014,7 +1065,10 @@ theorem three_values_fail_second_condition :
 consistent commitments inconsistent. The thesis is the top value, the
 opponent proposes the middle value, and the respondent denies it. So the
 result of part 1 does not hold for every logic, and the second condition
-cannot simply be deleted from `consistency_from_two_conditions`. -/
+cannot simply be deleted from `consistency_from_two_conditions`. No rule
+requires the denial: neither the middle value nor its negation follows
+from the thesis, and the first two rules then leave the answer open (the
+outside reader of audit 9 remarked on this). -/
 theorem three_valued_denial_loses_consistency :
     ∃ (thesis : Fin 3) (prop : Nat → Fin 3) (ans : Nat → Answer),
       Con3 [thesis] ∧
@@ -1025,6 +1079,93 @@ theorem three_valued_denial_loses_consistency :
   ⟨2, fun _ => 1, fun _ => .deny, (by unfold Con3; decide),
     fun h => absurd h (by unfold Fol3; decide), fun _ => rfl,
     fun h => h (by decide)⟩
+
+/-! What the outside reader of audit 9 added about the three values. The
+loss of consistency above needs an answer that the third rule would not
+allow to a respondent who takes nothing of the value 0 for a fact
+(`three_valued_sound_knowledge_keeps_consistency`), and it does not occur
+with the negation `negK` defined below
+(`kleene_negation_keeps_consistency`). -/
+
+/-- The lesser of two values that are not 0 is not 0. -/
+theorem least_of_two_not_bottom : ∀ a m : Fin 3, a ≠ 0 → m ≠ 0 →
+    (if a ≤ m then a else m) ≠ 0 := by decide
+
+/-- With all three rules the commitments stay consistent in the
+three-valued logic, if the respondent takes no sentence of the value 0 for
+a fact. `K` is any property of the three values that does not hold of 0.
+The third rule is stated as in `Burley`. With a `K` that holds of nothing,
+the respondent doubts whenever neither the proposal nor its negation
+follows, and that case is the statement of the outside reader of audit 9.
+The general form is ours and no audit has read it. Uses excluded
+middle. -/
+theorem three_valued_sound_knowledge_keeps_consistency (K : Fin 3 → Prop)
+    (hK : ∀ x, K x → x ≠ 0) (thesis : Fin 3) (prop : Nat → Fin 3)
+    (ans : Nat → Answer) (h0 : Con3 [thesis]) :
+    ∀ n, (∀ m, m < n →
+      (Fol3 (stageIn neg3 thesis prop ans m) (prop m) → ans m = .concede) ∧
+      (Fol3 (stageIn neg3 thesis prop ans m) (neg3 (prop m)) →
+        ans m = .deny) ∧
+      (¬ Fol3 (stageIn neg3 thesis prop ans m) (prop m) →
+        ¬ Fol3 (stageIn neg3 thesis prop ans m) (neg3 (prop m)) →
+        (K (prop m) → ans m = .concede) ∧
+        (K (neg3 (prop m)) → ans m = .deny) ∧
+        (¬ K (prop m) → ¬ K (neg3 (prop m)) → ans m = .doubt))) →
+    Con3 (stageIn neg3 thesis prop ans n) := by
+  intro n
+  induction n with
+  | zero => exact fun _ => h0
+  | succ n ih =>
+    intro h
+    have ihn := ih (fun m hm => h m (Nat.lt_succ_of_lt hm))
+    have hn := h n (Nat.lt_succ_self n)
+    show Con3 (commitIn neg3 _ (prop n) (ans n))
+    by_cases f1 : Fol3 (stageIn neg3 thesis prop ans n) (prop n)
+    · rw [hn.1 f1]; exact three_values_meet_first_condition _ _ ihn f1
+    · by_cases f2 : Fol3 (stageIn neg3 thesis prop ans n) (neg3 (prop n))
+      · rw [hn.2.1 f2]; exact three_values_meet_first_condition _ _ ihn f2
+      · have k := hn.2.2 f1 f2
+        by_cases k1 : K (prop n)
+        · rw [k.1 k1]
+          exact least_of_two_not_bottom _ _ (hK _ k1) ihn
+        · by_cases k2 : K (neg3 (prop n))
+          · rw [k.2.1 k2]
+            exact least_of_two_not_bottom _ _ (hK _ k2) ihn
+          · rw [k.2.2 k1 k2]; exact ihn
+
+/-- Another negation on the three values. It exchanges 0 and 2 and leaves 1
+where it is, as the negation of Kleene's and of Łukasiewicz's three-valued
+logics does. The definition is the outside reader's (audit 9). -/
+def negK (x : Fin 3) : Fin 3 := 2 - x
+
+/-- With that negation, and with consistency and consequence as before, the
+second condition holds. So three values alone do not produce the failure
+above. It depends on the negation that sends the middle value to 0. The
+statement and its proof are the outside reader's (audit 9). -/
+theorem kleene_neg_meets_second_condition :
+    ∀ Γ a, Con3 Γ → ¬ Fol3 Γ a → ¬ Fol3 Γ (negK a) →
+      Con3 (a :: Γ) ∧ Con3 (negK a :: Γ) := by
+  intro Γ a hc h1 h2
+  unfold Con3 Fol3 negK at *
+  simp only [meet3]
+  revert hc h1 h2
+  generalize meet3 Γ = m
+  revert m a
+  decide
+
+/-- So with that negation the first two rules keep the three-valued
+commitments consistent, by `consistency_from_two_conditions`. The statement
+is ours and no audit has read it. Uses excluded middle. -/
+theorem kleene_negation_keeps_consistency (thesis : Fin 3)
+    (prop : Nat → Fin 3) (ans : Nat → Answer) (h0 : Con3 [thesis]) :
+    ∀ n, (∀ m, m < n →
+        (Fol3 (stageIn negK thesis prop ans m) (prop m) → ans m = .concede) ∧
+        (Fol3 (stageIn negK thesis prop ans m) (negK (prop m)) →
+          ans m = .deny)) →
+      Con3 (stageIn negK thesis prop ans n) :=
+  consistency_from_two_conditions negK Con3 Fol3
+    three_values_meet_first_condition kleene_neg_meets_second_condition
+    thesis prop ans h0
 
 /-! ## Axiom report -/
 
@@ -1049,11 +1190,15 @@ theorem three_valued_denial_loses_consistency :
 #print axioms false_thesis_survives
 #print axioms thesis_only_relevance_can_lose_consistency
 #print axioms two_conceded_and_their_conjunction_denied
+#print axioms two_irrelevant_conceded_and_their_conjunction_denied
 #print axioms consistency_from_two_conditions
 #print axioms truth_tables_meet_first_condition
 #print axioms truth_tables_meet_second_condition
 #print axioms three_values_meet_first_condition
 #print axioms three_values_fail_second_condition
 #print axioms three_valued_denial_loses_consistency
+#print axioms three_valued_sound_knowledge_keeps_consistency
+#print axioms kleene_neg_meets_second_condition
+#print axioms kleene_negation_keeps_consistency
 
 end Scandal.Obligation
