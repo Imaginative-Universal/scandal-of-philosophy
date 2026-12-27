@@ -18,8 +18,8 @@ The editor's words on Conditions 1, 2, and 5, in that order: "a. theoretical and
 
 | | The editor's ruling | As recorded |
 | --- | --- | --- |
-| Resolution | "yes to resolved" | Affirmed. The editor gave no reasons, and was offered the chance to give them before the sealed file was opened. |
-| Classification | "yes to classified" | Affirmed, also without reasons. |
+| Resolution | "yes to resolved" | Affirmed, as the editor's own judgment and not as something this disputation showed (the editor's choice at 22:13 UTC, see below). The editor gave no reasons, and was offered the chance to give them before the sealed file was opened. |
+| Classification | "yes to classified" | Affirmed on the same footing, as the editor's own judgment and without reasons. |
 | Is classification solving? | "no that classification alone counts as solving a question" | No. |
 | Condition 1, one kind | "theoretical and practical questions are different" | False in its clause that one standard of success fits both. |
 | Condition 2, the same questions | "some questions stay the same over time, while others are determined by historical epoch (pace Hegel)" | Mixed: true of some of the fifteen and false of others. The rules offered "stands," "false," or "open," and the editor's words fit none of the three, so they are recorded as given. |
@@ -43,7 +43,7 @@ They agree on four of nine and differ on five.
 
 ## A difficulty in the rulings as they stand
 
-The rulings on the points and the result for resolution do not fit together under the rules, and the page has to say so. On the ruling sheet, (c) for item 2 means that a yes or a no for that item would report one question as if it excluded the other, and (b) for item 3 means that the affirmative's second case rests on its first. So neither of the affirmative's named cases was made out as posed, which is also what both assessors found. The negative's thesis was ruled a forecast. The rules say that the failure of one side's arguments does not establish the other side's thesis, and with Condition 1 ruled false they offered the result "not to be answered as posed." The organizer has asked the editor whether "affirmed" is meant as what this record shows, or as the editor's own judgment that the questions can be resolved and classified, which the editor is free to hold and which the page would then report as such.
+The rulings on the points and the result for resolution do not fit together under the rules, and the page has to say so. On the ruling sheet, (c) for item 2 means that a yes or a no for that item would report one question as if it excluded the other, and (b) for item 3 means that the affirmative's second case rests on its first. So neither of the affirmative's named cases was made out as posed, which is also what both assessors found. The negative's thesis was ruled a forecast. The rules say that the failure of one side's arguments does not establish the other side's thesis, and with Condition 1 ruled false they offered the result "not to be answered as posed." The organizer asked the editor, after the sealed file was opened, whether "affirmed" is meant as what this record shows or as the editor's own judgment that the questions can be resolved and classified. The organizer offered three ways to record it and recommended the second of these. At 22:13 UTC the editor chose "Affirmed, as my own judgment." The two results are therefore recorded as the editor's judgment. What the disputation itself showed is what the assessors and the rulings on the points say: neither of the affirmative's two cases was made out as posed, and the negative's thesis was not shown either.
 
 ## What the registered conditions show
 
@@ -61,7 +61,7 @@ The registered text gives the organizer's recommendations, and the editor decide
 
 - The method essay counts a classified question as solved. The editor's ruling that classification alone is not solving changes that definition, and the essay expects classification to be the likely outcome for most of the great questions. The thread that keeps the essay has to be told.
 - Headway is not shown on the present record, since none of the ten claims that passed the checks is denied by anyone who can be quoted. The registered recommendation for that case is that the project stop adding entries and spend the effort on getting a few claims contested, new, and read by a person.
-- Condition 1 is met in substance. The registered recommendation for that case, together with condition 9, is that the project stop saying that it solves the great questions and state its goal as what it can show. The editor has affirmed resolution, so this waits on the editor's answer to the question above.
+- Condition 1 is met in substance. The registered recommendation for that case, together with condition 9, is that the project stop saying that it solves the great questions and state its goal as what it can show. The editor affirms resolution as a judgment that this disputation did not establish, so whether the project changes how it states its goal is for the editor to decide.
 - The great questions should be stated one at a time with their conditions before this question is asked again. The editor's rulings on item 2 and on Conditions 1 and 2 all point there, and the rules of this disputation had no provision for a rival answer that no published statement gives.
 
 ## For the record of condition 7

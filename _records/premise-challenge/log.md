@@ -51,3 +51,4 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 
 - 22:05. The editor ruled on the three points: (c) for item 2, (b) for item 3, and that the negative's obstacle is a forecast and not shown (`determination.md`). The four results are still to come, and the sealed file stays closed until they are in.
 - 22:07 and 22:10. The editor stated the four results. The sealed file was then opened and printed unchanged as `sealed-proposal.md`. Its SHA-256 matches the one given beforehand. The comparison and the report on the registered conditions are in `determination.md`.
+- 22:13. Asked how to record "resolved" and "classified," the editor chose "Affirmed, as my own judgment." The organizer had recommended that option, after the sealed file was opened.
