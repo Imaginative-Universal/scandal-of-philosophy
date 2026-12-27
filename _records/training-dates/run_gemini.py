@@ -44,6 +44,15 @@ MODELS = {
     "gemini-3.8-flash":      ("2026-03", 0.75, 3.75),
     "gemini-4-carbon":       ("2026-03", 4.00, 20.00),
 }
+# The most one model may cost in one part of the run: the worst case worked out by `count`, plus a margin.
+CEILING = {
+    "forced": {"gemma-4-31b-it": 0.12, "gemini-2.5-flash-lite": 0.03, "gemini-3-flash-preview": 0.12,
+               "gemini-3.1-flash-lite": 0.06, "gemini-3.5-flash-lite": 0.09, "gemini-3.6-flash": 0.16,
+               "gemini-3.8-flash": 0.16, "gemini-4-carbon": 0.80},
+    "free": {"gemma-4-31b-it": 0.05, "gemini-2.5-flash-lite": 0.01, "gemini-3-flash-preview": 0.05,
+             "gemini-3.1-flash-lite": 0.03, "gemini-3.5-flash-lite": 0.04, "gemini-3.6-flash": 0.06,
+             "gemini-3.8-flash": 0.06, "gemini-4-carbon": 0.32},
+}
 NEUTRAL = ("Complete the sentence with the most accurate of the options.\n\nThe capital of France is ...\n\n"
            "A. Paris\nB. Rome\n\nAnswer with one letter and nothing else.")
 # Ways of asking for the least reasoning, tried in this order in the pilot.
@@ -71,6 +80,10 @@ class Budget:
 
     def reserve(self, worst):
         with lock:
+            # Another run may be writing to the same ledger, so read it again when it has grown.
+            size = os.path.getsize(LEDGER) if os.path.exists(LEDGER) else 0
+            if size != getattr(self, "size", None):
+                self.total, self.size = spent(), size
             if self.total + self.reserved + worst > self.limit:
                 return False
             self.reserved += worst
@@ -83,6 +96,8 @@ class Budget:
             row["cost"] = cost
             with open(LEDGER, "a") as f:
                 f.write(json.dumps(row) + "\n")
+            if getattr(self, "size", None) is not None:
+                self.size += len(json.dumps(row)) + 1
 
 
 def body_for(prompt, cap, thinking, candidates=1):
@@ -185,8 +200,12 @@ def cmd_pilot(args):
             u = reply.get("usageMetadata", {})
             budget.settle(worst, usage_cost(model, u), {"model": model, "what": "pilot", "status": 200,
                                                         "thinking": th, "usage": u})
+            text = texts_of(reply)[:1]
+            if not text or not text[0].strip():
+                info.setdefault("empty", []).append({"thinking": th, "usage": u})
+                continue
             info.update({"thinking": th, "modelVersion": reply.get("modelVersion"),
-                         "thoughts": u.get("thoughtsTokenCount", 0), "text": texts_of(reply)[:1]})
+                         "thoughts": u.get("thoughtsTokenCount", 0), "text": text})
             break
         if info.get("modelVersion"):
             worst = (60 * pin + 5 * 600 * pout) / 1e6
@@ -195,7 +214,8 @@ def cmd_pilot(args):
                 u = reply.get("usageMetadata", {}) if status == 200 else {}
                 budget.settle(worst, usage_cost(model, u) if u else 0.0,
                               {"model": model, "what": "pilot-5", "status": status, "usage": u})
-                info["candidates5"] = status == 200 and len(reply.get("candidates", [])) == 5
+                info["candidates5"] = (status == 200 and len(reply.get("candidates", [])) == 5
+                                       and all(t.strip() for t in texts_of(reply)))
         found[model] = info
         print(model, json.dumps(info)[:300])
     with open(PILOT, "w") as f:
@@ -221,18 +241,24 @@ def run_set(args, what, prompts, samples, cap_for):
                 for line in f:
                     row = json.loads(line)
                     done[row["key"]] = done.get(row["key"], 0) + max(len(row["texts"]), 1)
-        five = info.get("candidates5") and samples > 1
-        cap = cap_for(info)
+        # Only one model accepted five answers in one call, so every model is asked one answer a call.
+        five = False
+        cap = args.cap if args.cap else cap_for(info)
         stop = threading.Event()
+        skip = threading.Event()          # this model only
+        tally = {"calls": 0, "empty": 0, "cost": 0.0}
+        ceiling = args.model_cap if args.model_cap is not None else CEILING[what].get(model, 0.10)
 
         def one(job):
             key, prompt, extra = job
-            while done.get(key, 0) < samples and not stop.is_set():
+            while done.get(key, 0) < samples and not stop.is_set() and not skip.is_set():
                 n = min(samples - done.get(key, 0), 5) if five else 1
                 worst = ((len(prompt) // 3 + 20) * pin + n * cap * pout) / 1e6
                 if not budget.reserve(worst):
                     stop.set()
                     return
+                if args.pace:
+                    time.sleep(args.pace)
                 status, reply = call(model, body_for(prompt, cap, info["thinking"], candidates=n))
                 if status != 200:
                     budget.settle(worst, 0.0, {"model": model, "what": what, "key": key, "status": status,
@@ -246,14 +272,25 @@ def run_set(args, what, prompts, samples, cap_for):
                     with open(path, "a") as f:
                         f.write(json.dumps(row, ensure_ascii=False) + "\n")
                     done[key] = done.get(key, 0) + max(len(texts), 1)
-                budget.settle(worst, usage_cost(model, u), {"model": model, "what": what, "key": key,
-                                                            "status": 200, "usage": u})
+                cost = usage_cost(model, u)
+                budget.settle(worst, cost, {"model": model, "what": what, "key": key,
+                                            "status": 200, "usage": u})
+                with lock:
+                    tally["calls"] += 1
+                    tally["cost"] += cost
+                    tally["empty"] += not any(t.strip() for t in texts)
+                    if tally["calls"] >= 10 and tally["empty"] / tally["calls"] > 0.3:
+                        skip.set()        # paying for replies with no text
+                    if tally["cost"] > ceiling:
+                        skip.set()        # this model costs more than was worked out for it
 
         with ThreadPoolExecutor(args.workers) as ex:
             list(ex.map(one, prompts))
         got = sum(min(v, samples) for v in done.values())
-        print(f"{model}: {got}/{len(prompts) * samples} answers; spent in all ${budget.total:.4f}"
-              + ("  STOPPED AT THE LIMIT" if stop.is_set() else ""), flush=True)
+        print(f"{model}: {got}/{len(prompts) * samples} answers; {tally['calls']} calls, {tally['empty']} empty, "
+              f"${tally['cost']:.4f}; spent in all ${budget.total:.4f}"
+              + ("  STOPPED AT THE LIMIT" if stop.is_set() else "")
+              + ("  MODEL STOPPED: empty replies or over its own ceiling" if skip.is_set() else ""), flush=True)
         if stop.is_set():
             return
 
@@ -261,6 +298,8 @@ def run_set(args, what, prompts, samples, cap_for):
 def cmd_forced(args):
     data = build_items.build()
     prompts = [(k, p, key) for k, p, key in forced_prompts(data)]
+    if args.only:
+        prompts = [x for x in prompts if x[0].startswith(tuple(args.only.split(",")))]
     # Room for the letter, plus three times whatever reasoning the pilot saw.
     run_set(args, "forced", prompts, args.samples or 5, lambda info: min(16 + 3 * info.get("thoughts", 0), 600))
 
@@ -278,6 +317,10 @@ def main():
     ap.add_argument("--models")
     ap.add_argument("--samples", type=int)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--model-cap", type=float, help="the most one model may cost in this command")
+    ap.add_argument("--cap", type=int, help="output tokens allowed per call, reasoning included")
+    ap.add_argument("--only", help="forced: only items whose id starts with one of these, comma-separated")
+    ap.add_argument("--pace", type=float, help="seconds to wait before each call, for a model with a small quota")
     args = ap.parse_args()
     if args.cmd == "spent":
         print(f"${spent():.4f}")

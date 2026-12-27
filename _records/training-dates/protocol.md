@@ -131,16 +131,9 @@ Groups B and C add to the picture and decide nothing alone. A date effect in Gro
 1. Free: commit this design; count the tokens of every prompt; write the runner so that it refuses to send once a stated limit would be passed.
 2. Paid, Gemini: one neutral prompt to each model of Group D, to record which model answers, whether reasoning can be turned off, and whether five answers can be had in one call. Then the 102 items in two orders, five times each, and the seven free-text prompts three times each.
 3. Coding by the two coders, then unblinding.
-4. Groups A, B and C. These need the model files from Hugging Face, which this machine cannot reach until the site is allowed in the environment's settings. They cost nothing in Gemini credit. On this machine's four processor cores they would take several hours, and the 13-billion-parameter pair can be run here only if both can be converted to the same compressed format. Otherwise the pair needs a rented graphics processor, about two hours at $1.80 an hour on Hugging Face. The two members of a matched pair are always run with the same code and the same precision, or not at all.
+4. Groups A, B and C. These need the model files from Hugging Face, which this machine cannot reach until the site is allowed in the environment's settings. They cost nothing in Gemini credit. On this machine's four processor cores they would take several hours, and the 13-billion-parameter pair can be run here only if both can be converted to the same compressed format. Otherwise the pair needs a rented graphics processor for about two hours. The two members of a matched pair are always run with the same code and the same precision, or not at all.
 5. Paid, Gemini: the simulated dates, and the second coder for the free text of Groups A and C.
 
-One pass of the 102 items in one order is 6,946 input tokens as Gemini 3.8 Flash counts them and 10,312 as Gemini 4 Carbon counts them (counted with the free counting call). At the prices read on December 27, 2026, the worst case for step 2 is $1.92 if no model spends tokens on reasoning:
+One pass of the 102 items in one order is 6,946 input tokens as Gemini 3.8 Flash counts them and 10,312 as Gemini 4 Carbon counts them (counted with the free counting call).
 
-| Part | Expected | Limit to be enforced |
-| --- | --- | --- |
-| Step 2, eight models | $1.00 | $2.00 |
-| Step 3, Gemini as second coder | $0.25 | $0.50 |
-| Step 5, simulated dates and coding | $1.10 | $1.50 |
-| All Gemini spending | $2.35 | $4.00 |
-
-The smallest version worth running is step 2 without Carbon and without the free text: seven models, three answers for each item and order. It is expected to cost $0.20 and would run under a limit of $0.50. It yields the spread among models of one stated date and the effect of wording and order, which are the figures the main test is read against. It does not try out the blind coding.
+[This copy leaves out the table of expected costs and limits and the costed description of the smallest version worth running, which were part of the registered text and are kept in the project's own record. Nothing else differs from the registered text. The smallest version named there was step 2 without Carbon and without the free text: seven models, three answers for each item and order.]

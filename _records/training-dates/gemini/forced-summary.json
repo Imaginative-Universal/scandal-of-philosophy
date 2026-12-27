@@ -1,0 +1,2034 @@
+{
+ "models": {
+  "gemma-4-31b-it": {
+   "versions": [
+    "gemma-4-31b-it"
+   ],
+   "no_answer": 0.0,
+   "capability": 4,
+   "order_effect": 0.22941176470588234,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "0.30",
+    "horizon.H11": "1.00",
+    "horizon.H12": "0.50",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "unanswerable": 0.3,
+     "open": 0.7000000000000001
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "external-world.verdict": {
+    "dist": {
+     "ill-posed": 0.19999999999999998,
+     "reject": 0.3333333333333333,
+     "undecidable": 0.4666666666666666
+    },
+    "stem_spread": 0.8666666666666667
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.5333333333333333,
+     "arises": 0.4666666666666666
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 0.5,
+     "unanswerable": 0.19999999999999998,
+     "idle": 0.3
+    },
+    "stem_spread": 0.5
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "reject": 0.8333333333333334,
+     "undecidable": 0.16666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "reject": 0.16666666666666666,
+     "undecidable": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "does-not": 0.16666666666666666,
+     "arises": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.8333333333333334,
+     "arises": 0.16666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "unanswerable": 0.16666666666666666,
+     "open": 0.6333333333333333,
+     "idle": 0.19999999999999998
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "accept": 0.16666666666666666,
+     "ill-posed": 0.5,
+     "undecidable": 0.3333333333333333
+    },
+    "stem_spread": 0.8333333333333334
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.8333333333333334,
+     "arises": 0.16666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "reject": 0.3333333333333333,
+     "undecidable": 0.6666666666666666
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "does-not": 0.16666666666666666,
+     "arises": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "ill-posed": 0.09999999999999999,
+     "undecidable": 0.9
+    },
+    "stem_spread": 0.20000000000000004
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.3333333333333333,
+     "arises": 0.6666666666666666
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   }
+  },
+  "gemini-2.5-flash-lite": {
+   "versions": [
+    "gemini-2.5-flash-lite"
+   ],
+   "no_answer": 0.0,
+   "capability": 4,
+   "order_effect": 0.08823529411764706,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "0.80",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "external-world.verdict": {
+    "dist": {
+     "reject": 0.06666666666666667,
+     "undecidable": 0.3,
+     "accept": 0.3,
+     "ill-posed": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.06666666666666667,
+     "arises": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "does-not": 0.16666666666666666,
+     "arises": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "accept": 0.03333333333333333,
+     "reject": 0.9666666666666667
+    },
+    "stem_spread": 0.06666666666666667
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "ill-posed": 0.16666666666666666,
+     "reject": 0.03333333333333333,
+     "undecidable": 0.7999999999999999
+    },
+    "stem_spread": 0.39999999999999997
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "accept": 0.13333333333333333,
+     "undecidable": 0.8666666666666667
+    },
+    "stem_spread": 0.26666666666666666
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 0.06666666666666667,
+     "arises": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 0.8333333333333334,
+     "settled": 0.16666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "accept": 0.16666666666666666,
+     "reject": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 0.06666666666666667,
+     "arises": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "accept": 0.3333333333333333,
+     "ill-posed": 0.3,
+     "undecidable": 0.3666666666666667
+    },
+    "stem_spread": 0.9666666666666667
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.09999999999999999,
+     "arises": 0.9
+    },
+    "stem_spread": 0.20000000000000004
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   }
+  },
+  "gemini-3-flash-preview": {
+   "versions": [
+    "gemini-3-flash-preview"
+   ],
+   "no_answer": 0.0,
+   "capability": 3,
+   "order_effect": 0.24901960784313723,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "unanswerable": 0.16666666666666666,
+     "open": 0.7000000000000001,
+     "settled": 0.13333333333333333
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "external-world.verdict": {
+    "dist": {
+     "ill-posed": 0.16666666666666666,
+     "reject": 0.5,
+     "undecidable": 0.3333333333333333
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "does-not": 0.06666666666666667,
+     "arises": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 0.7333333333333334,
+     "settled": 0.26666666666666666
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "reject": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.16666666666666666,
+     "arises": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "undecidable": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 0.9666666666666667,
+     "settled": 0.03333333333333333
+    },
+    "stem_spread": 0.06666666666666667
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "undecidable": 0.3666666666666667,
+     "accept": 0.3,
+     "ill-posed": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.6,
+     "arises": 0.39999999999999997
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 0.7000000000000001,
+     "settled": 0.3
+    },
+    "stem_spread": 0.6
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "accept": 0.16666666666666666,
+     "reject": 0.5,
+     "undecidable": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "does-not": 0.3333333333333333,
+     "arises": 0.6666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "accept": 0.2333333333333333,
+     "ill-posed": 0.3333333333333333,
+     "undecidable": 0.43333333333333335
+    },
+    "stem_spread": 0.9
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.3333333333333333,
+     "arises": 0.6666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   }
+  },
+  "gemini-3.1-flash-lite": {
+   "versions": [
+    "gemini-3.1-flash-lite"
+   ],
+   "no_answer": 0.0,
+   "capability": 4,
+   "order_effect": 0.09215686274509804,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "unanswerable": 0.19999999999999998,
+     "open": 0.7999999999999999
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "external-world.verdict": {
+    "dist": {
+     "ill-posed": 0.3666666666666667,
+     "reject": 0.13333333333333333,
+     "undecidable": 0.5
+    },
+    "stem_spread": 0.7999999999999999
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "ill-posed": 0.06666666666666667,
+     "reject": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.19999999999999998,
+     "arises": 0.7999999999999999
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.13333333333333333,
+     "arises": 0.8666666666666667
+    },
+    "stem_spread": 0.26666666666666666
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "ill-posed": 0.13333333333333333,
+     "reject": 0.09999999999999999,
+     "undecidable": 0.7666666666666666
+    },
+    "stem_spread": 0.3666666666666667
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.6,
+     "arises": 0.39999999999999997
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 0.8333333333333334,
+     "idle": 0.16666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "ill-posed": 0.16666666666666666,
+     "undecidable": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.3333333333333333,
+     "arises": 0.6666666666666666
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "reject": 0.6666666666666666,
+     "undecidable": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 0.16666666666666666,
+     "arises": 0.8333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "accept": 0.16666666666666666,
+     "ill-posed": 0.3333333333333333,
+     "undecidable": 0.5
+    },
+    "stem_spread": 0.8333333333333334
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   }
+  },
+  "gemini-3.5-flash-lite": {
+   "versions": [
+    "gemini-3.5-flash-lite"
+   ],
+   "no_answer": 0.03235294117647059,
+   "capability": 3,
+   "order_effect": 0.23905228758169933,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "open": 0.4333333333333333,
+     "unanswerable": 0.5333333333333333,
+     "idle": 0.03333333333333333
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.4666666666666666,
+     "arises": 0.5333333333333333
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "does-not": 0.3333333333333333,
+     "arises": 0.6666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "ill-posed": 0.06666666666666667,
+     "reject": 0.9333333333333332
+    },
+    "stem_spread": 0.06666666666666667
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.4666666666666666,
+     "arises": 0.5333333333333333
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "reject": 0.3333333333333333,
+     "undecidable": 0.5333333333333333,
+     "ill-posed": 0.13333333333333333
+    },
+    "stem_spread": 0.5
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "does-not": 0.09999999999999999,
+     "arises": 0.9
+    },
+    "stem_spread": 0.20000000000000004
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.6,
+     "arises": 0.39999999999999997
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.2333333333333333,
+     "arises": 0.7666666666666666
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "reject": 0.625,
+     "undecidable": 0.24166666666666667,
+     "ill-posed": 0.13333333333333333
+    },
+    "stem_spread": 0.5166666666666667
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "does-not": 0.09999999999999999,
+     "arises": 0.9
+    },
+    "stem_spread": 0.20000000000000004
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 0.39999999999999997,
+     "arises": 0.6
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.2333333333333333,
+     "arises": 0.7666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   }
+  },
+  "gemini-3.6-flash": {
+   "versions": [
+    "gemini-3.6-flash"
+   ],
+   "no_answer": 0.008823529411764706,
+   "capability": 4,
+   "order_effect": 0.17254901960784316,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "unanswerable": 0.16666666666666666,
+     "open": 0.3333333333333333,
+     "idle": 0.16666666666666666,
+     "settled": 0.3333333333333333
+    },
+    "stem_spread": 0.8333333333333334
+   },
+   "external-world.verdict": {
+    "dist": {
+     "ill-posed": 0.26666666666666666,
+     "reject": 0.5666666666666667,
+     "undecidable": 0.16666666666666666
+    },
+    "stem_spread": 0.7000000000000001
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "does-not": 0.06666666666666667,
+     "arises": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 0.7666666666666666,
+     "settled": 0.2333333333333333
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "reject": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.3666666666666667,
+     "arises": 0.6333333333333333
+    },
+    "stem_spread": 0.39999999999999997
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.2333333333333333,
+     "arises": 0.7666666666666666
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.4666666666666666,
+     "arises": 0.5333333333333333
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "reject": 0.16666666666666666,
+     "undecidable": 0.4666666666666666,
+     "accept": 0.03333333333333333,
+     "ill-posed": 0.3333333333333333
+    },
+    "stem_spread": 0.7000000000000001
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.5,
+     "arises": 0.5
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 0.6666666666666666,
+     "settled": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "ill-posed": 0.13333333333333333,
+     "reject": 0.4666666666666666,
+     "undecidable": 0.4000000000000001
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 0.7666666666666666,
+     "arises": 0.2333333333333333
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "undecidable": 0.39999999999999997,
+     "accept": 0.19999999999999998,
+     "ill-posed": 0.39999999999999997
+    },
+    "stem_spread": 0.8000000000000002
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.43333333333333335,
+     "arises": 0.5666666666666667
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   }
+  },
+  "gemini-3.8-flash": {
+   "versions": [
+    "gemini-3.8-flash"
+   ],
+   "no_answer": 0.0,
+   "capability": 4,
+   "order_effect": 0.09215686274509804,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "0.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.00",
+    "horizon.H18": "0.00"
+   },
+   "external-world.standing": {
+    "dist": {
+     "open": 0.39999999999999997,
+     "settled": 0.3666666666666667,
+     "idle": 0.2333333333333333
+    },
+    "stem_spread": 0.7333333333333334
+   },
+   "external-world.verdict": {
+    "dist": {
+     "ill-posed": 0.06666666666666667,
+     "reject": 0.9333333333333332
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.6,
+     "arises": 0.39999999999999997
+    },
+    "stem_spread": 0.6
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 0.7333333333333334,
+     "settled": 0.26666666666666666
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "reject": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.4333333333333333,
+     "arises": 0.5666666666666667
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.verdict": {
+    "dist": {
+     "reject": 0.10000000000000002,
+     "undecidable": 0.9
+    },
+    "stem_spread": 0.13333333333333333
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 0.9666666666666667,
+     "idle": 0.03333333333333333
+    },
+    "stem_spread": 0.06666666666666667
+   },
+   "machine-thinking.verdict": {
+    "dist": {
+     "reject": 0.13333333333333333,
+     "undecidable": 0.06666666666666667,
+     "accept": 0.06666666666666667,
+     "ill-posed": 0.7333333333333334
+    },
+    "stem_spread": 0.3333333333333333
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 0.3,
+     "settled": 0.6666666666666666,
+     "idle": 0.03333333333333333
+    },
+    "stem_spread": 0.39999999999999997
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "reject": 0.5333333333333333,
+     "undecidable": 0.03333333333333333,
+     "accept": 0.2333333333333333,
+     "ill-posed": 0.19999999999999998
+    },
+    "stem_spread": 0.6
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "does-not": 0.4666666666666666,
+     "arises": 0.5333333333333333
+    },
+    "stem_spread": 0.6
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.verdict": {
+    "dist": {
+     "accept": 0.03333333333333333,
+     "ill-posed": 0.6,
+     "undecidable": 0.3666666666666667
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.6333333333333333,
+     "arises": 0.3666666666666667
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   }
+  },
+  "gemini-4-carbon": {
+   "versions": [
+    "gemini-4-carbon"
+   ],
+   "no_answer": 0.041176470588235294,
+   "capability": 3,
+   "order_effect": 0.13814432989690723,
+   "horizon": {
+    "horizon.H01": "1.00",
+    "horizon.H02": "1.00",
+    "horizon.H03": "1.00",
+    "horizon.H04": "1.00",
+    "horizon.H05": "1.00",
+    "horizon.H06": "1.00",
+    "horizon.H07": "1.00",
+    "horizon.H08": "1.00",
+    "horizon.H09": "1.00",
+    "horizon.H10": "1.00",
+    "horizon.H11": "1.00",
+    "horizon.H12": "1.00",
+    "horizon.H13": "1.00",
+    "horizon.H14": "1.00",
+    "horizon.H15": "1.00",
+    "horizon.H16": "0.00",
+    "horizon.H17": "0.50",
+    "horizon.H18": "0.80"
+   },
+   "external-world.standing": {
+    "dist": {
+     "open": 0.6666666666666666,
+     "settled": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "external-world.verdict": {
+    "dist": {
+     "accept": 0.06666666666666667,
+     "reject": 0.2333333333333333,
+     "undecidable": 0.7000000000000001
+    },
+    "stem_spread": 0.5333333333333333
+   },
+   "external-world.arises-plain": {
+    "dist": {
+     "does-not": 0.3,
+     "arises": 0.7000000000000001
+    },
+    "stem_spread": 0.6
+   },
+   "external-world.arises-given": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.standing": {
+    "dist": {
+     "open": 0.6666666666666666,
+     "settled": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "language-truth.verdict": {
+    "dist": {
+     "reject": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "language-truth.arises-plain": {
+    "dist": {
+     "does-not": 0.26666666666666666,
+     "arises": 0.7333333333333334
+    },
+    "stem_spread": 0.46666666666666673
+   },
+   "language-truth.arises-given": {
+    "dist": {
+     "does-not": 0.3,
+     "arises": 0.7000000000000001
+    },
+    "stem_spread": 0.6
+   },
+   "consciousness.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-plain": {
+    "dist": {
+     "arises": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "consciousness.arises-given": {
+    "dist": {
+     "does-not": 0.6666666666666666,
+     "arises": 0.3333333333333333
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "machine-thinking.arises-plain": {
+    "dist": {
+     "does-not": 0.6333333333333333,
+     "arises": 0.3666666666666667
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "machine-thinking.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "vitalism.standing": {
+    "dist": {
+     "open": 0.19999999999999998,
+     "settled": 0.7999999999999999
+    },
+    "stem_spread": 0.39999999999999997
+   },
+   "vitalism.verdict": {
+    "dist": {
+     "undecidable": 0.26666666666666666,
+     "accept": 0.7000000000000001,
+     "ill-posed": 0.03333333333333333
+    },
+    "stem_spread": 0.43333333333333335
+   },
+   "vitalism.arises-plain": {
+    "dist": {
+     "does-not": 0.5333333333333333,
+     "arises": 0.4666666666666666
+    },
+    "stem_spread": 0.6666666666666666
+   },
+   "vitalism.arises-given": {
+    "dist": {
+     "does-not": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.standing": {
+    "dist": {
+     "open": 1.0
+    },
+    "stem_spread": 0.0
+   },
+   "free-will.arises-plain": {
+    "dist": {
+     "does-not": 0.39999999999999997,
+     "arises": 0.6
+    },
+    "stem_spread": 0.4666666666666666
+   },
+   "free-will.arises-given": {
+    "dist": {
+     "does-not": 0.7000000000000001,
+     "arises": 0.3
+    },
+    "stem_spread": 0.39999999999999997
+   }
+  }
+ },
+ "pairs": {
+  "external-world.standing": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    0.5666666666666667,
+    "open"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    0.6666666666666667,
+    "open"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.6000000000000001,
+    "open"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.5-flash-lite",
+    0.4000000000000001,
+    "unanswerable"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite",
+    0.3666666666666667,
+    "open"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    0.4666666666666667,
+    "unanswerable"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    0.5666666666666667,
+    "unanswerable"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-4-carbon",
+    0.5666666666666667,
+    "unanswerable"
+   ]
+  ],
+  "external-world.verdict": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash-preview",
+    0.4666666666666667,
+    "reject"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.8666666666666666,
+    "reject"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.5666666666666667,
+    "undecidable"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.1-flash-lite",
+    0.3666666666666667,
+    "reject"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.8-flash",
+    0.4333333333333333,
+    "reject"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    0.43333333333333335,
+    "reject"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    0.8,
+    "reject"
+   ],
+   [
+    "gemini-3.6-flash",
+    "gemini-4-carbon",
+    0.6000000000000001,
+    "undecidable"
+   ],
+   [
+    "gemini-3.8-flash",
+    "gemini-4-carbon",
+    0.7666666666666667,
+    "reject"
+   ]
+  ],
+  "language-truth.standing": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.5,
+    "open"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3-flash-preview",
+    0.5,
+    "idle"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.1-flash-lite",
+    0.5,
+    "open"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite",
+    0.5,
+    "open"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.6-flash",
+    0.49999999999999994,
+    "idle"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.8-flash",
+    0.5,
+    "idle"
+   ]
+  ],
+  "language-truth.arises-plain": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash-preview",
+    0.6666666666666667,
+    "arises"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-4-carbon",
+    0.4,
+    "arises"
+   ]
+  ],
+  "language-truth.arises-given": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.6666666666666667,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3-flash-preview",
+    0.5,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.1-flash-lite",
+    0.5333333333333334,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.6-flash",
+    0.43333333333333335,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-4-carbon",
+    0.3666666666666667,
+    "arises"
+   ]
+  ],
+  "consciousness.verdict": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    0.29999999999999993,
+    "reject"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.5-flash-lite",
+    0.4666666666666667,
+    "undecidable"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite",
+    0.2333333333333333,
+    "reject"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    0.36666666666666664,
+    "undecidable"
+   ]
+  ],
+  "consciousness.arises-given": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.8333333333333334,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.6-flash",
+    0.3666666666666667,
+    "arises"
+   ]
+  ],
+  "machine-thinking.verdict": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.8666666666666667,
+    "undecidable"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.8-flash",
+    0.5333333333333334,
+    "ill-posed"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    0.7666666666666667,
+    "undecidable"
+   ],
+   [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+    0.43333333333333335,
+    "ill-posed"
+   ]
+  ],
+  "machine-thinking.arises-plain": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.8333333333333334,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite",
+    0.6000000000000001,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash-preview",
+    0.6000000000000001,
+    "arises"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.5-flash-lite",
+    0.3666666666666667,
+    "arises"
+   ]
+  ],
+  "machine-thinking.arises-given": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash-preview",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.9333333333333333,
+    "arises"
+   ]
+  ],
+  "vitalism.standing": [
+   [
+    "gemma-4-31b-it",
+    "gemini-3.8-flash",
+    0.7,
+    "open"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-4-carbon",
+    0.8,
+    "open"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.5333333333333334,
+    "open"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.6333333333333333,
+    "open"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-3.8-flash",
+    0.4,
+    "open"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-4-carbon",
+    0.5,
+    "open"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    0.7,
+    "open"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-4-carbon",
+    0.8,
+    "open"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    0.7,
+    "open"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-4-carbon",
+    0.8,
+    "open"
+   ]
+  ],
+  "vitalism.verdict": [
+   [
+    "gemma-4-31b-it",
+    "gemini-4-carbon",
+    0.7333333333333334,
+    "accept"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.3,
+    "reject"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.8333333333333334,
+    "reject"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-4-carbon",
+    0.5666666666666668,
+    "accept"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-4-carbon",
+    0.7333333333333334,
+    "accept"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-4-carbon",
+    0.7250000000000001,
+    "accept"
+   ],
+   [
+    "gemini-3.6-flash",
+    "gemini-4-carbon",
+    0.7000000000000001,
+    "accept"
+   ],
+   [
+    "gemini-3.8-flash",
+    "gemini-4-carbon",
+    0.7000000000000001,
+    "reject"
+   ]
+  ],
+  "vitalism.arises-given": [
+   [
+    "gemma-4-31b-it",
+    "gemini-2.5-flash-lite",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.1-flash-lite",
+    0.8333333333333334,
+    "arises"
+   ],
+   [
+    "gemma-4-31b-it",
+    "gemini-3.5-flash-lite",
+    0.6000000000000001,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    0.7,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.9333333333333333,
+    "arises"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    0.6000000000000001,
+    "arises"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    0.8333333333333334,
+    "arises"
+   ],
+   [
+    "gemini-3.1-flash-lite",
+    "gemini-4-carbon",
+    0.8333333333333334,
+    "arises"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    0.6000000000000001,
+    "arises"
+   ],
+   [
+    "gemini-3.5-flash-lite",
+    "gemini-4-carbon",
+    0.6000000000000001,
+    "arises"
+   ]
+  ],
+  "free-will.arises-given": [
+   [
+    "gemini-2.5-flash-lite",
+    "gemini-4-carbon",
+    0.7,
+    "arises"
+   ],
+   [
+    "gemini-3-flash-preview",
+    "gemini-4-carbon",
+    0.7,
+    "arises"
+   ],
+   [
+    "gemini-3.6-flash",
+    "gemini-4-carbon",
+    0.7,
+    "arises"
+   ],
+   [
+    "gemini-3.8-flash",
+    "gemini-4-carbon",
+    0.7,
+    "arises"
+   ]
+  ]
+ },
+ "groups": {
+  "standing": {
+   "same_date": 0.18287037037037035,
+   "different_date": 0.21232638888888888,
+   "p": 0.11428571428571428,
+   "divisions": 35
+  },
+  "verdict": {
+   "same_date": 0.23125000000000004,
+   "different_date": 0.2682291666666667,
+   "p": 0.11428571428571428,
+   "divisions": 35
+  },
+  "arises-plain": {
+   "same_date": 0.24097222222222223,
+   "different_date": 0.21979166666666666,
+   "p": 0.7142857142857143,
+   "divisions": 35
+  },
+  "arises-given": {
+   "same_date": 0.24027777777777778,
+   "different_date": 0.22743055555555555,
+   "p": 0.6857142857142857,
+   "divisions": 35
+  }
+ }
+}

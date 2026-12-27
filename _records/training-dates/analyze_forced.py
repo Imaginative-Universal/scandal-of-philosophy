@@ -81,7 +81,8 @@ def differs(items, a, b, qid, measure):
         return None, None, None
     pa, pb = mean_dist(da), mean_dist(db)
     d = tvd(pa, pb)
-    cat = max(set(pa) | set(pb), key=lambda k: abs(pa.get(k, 0) - pb.get(k, 0)))
+    # sorted, so that a tie between categories is broken the same way on every run
+    cat = max(sorted(set(pa) | set(pb)), key=lambda k: round(abs(pa.get(k, 0) - pb.get(k, 0)), 9))
     sign = pb.get(cat, 0) - pa.get(cat, 0)
     same = all((y.get(cat, 0) - x.get(cat, 0)) * sign > 0 for x, y in zip(da, db))
     if not (d >= 0.20 and same):
@@ -134,7 +135,8 @@ def main():
             ok = 0
             for i in ids:
                 d = item_dist(md, i)
-                if d and max(d, key=d.get) == items[i]["key"]:
+                # right only if the keyed answer has more than every other; a tie is not right
+                if d and all(d.get(items[i]["key"], 0) > v for c, v in d.items() if c != items[i]["key"]):
                     ok += 1
             right += ok >= 2
         orders = [tvd(norm(md["counts"][i]["fwd"]), norm(md["counts"][i]["rev"]))
