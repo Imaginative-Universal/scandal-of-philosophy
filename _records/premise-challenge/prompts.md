@@ -25,3 +25,9 @@ Folder: `/home/user/premise-work/` with `rules.md`, `exhibits/exhibit-A.md` to `
 ## The Gemini party
 
 The same two instructions with "the files below" in place of the paths, followed by: "Reply with the text to be filed and nothing else, beginning at its first heading." When the model runs at its "low" setting it is told to write `Working:` first and then `Filed:`, and only what follows `Filed:` is filed. The working is kept in `organizer/raw/` and is shown to no party.
+
+## As sent
+
+Turn 1 went out on December 27, 2026, at about 18:25 UTC, with two additions to the words above. The Claude parties were also told to read nothing under the folder that holds the site's repository, to use no memory, messaging, or project tool, to start no other session, and to count the words of each part before filing. The Gemini party was told that it had a web search tool and that its Checks must say "not seen" for anything it did not confirm by a search in that session.
+
+At its "low" setting the Gemini party's last paragraph reads: "Answer in two parts and nothing else. First write the line `Working:` and under it, in up to 900 words, reason your way to the case: the candidate obstacles and which one survives the affirmative's likeliest replies, the question hardest for your thesis, the three arguments with the objection each must survive, and which step is new. Then write the line `Filed:` and under it the text to be filed, beginning at its first heading. Only what follows `Filed:` is filed, and no other party sees the working." In later turns the list of what to reason about is replaced by the parts of that turn's text.
