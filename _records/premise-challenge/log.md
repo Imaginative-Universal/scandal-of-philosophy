@@ -28,3 +28,9 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 - The citations of turn 2 were checked by a fresh session of Claude Opus 5.6 (`citations-2.md`). One of the negative's failed (Lewis 1983: x–xi, cited for a claim the passage does not make), and seven could not be confirmed as given. All were sent back. The negative had also written that its sources were "re-checked by search in the present session," and the record of that session shows no search. It was told so. A separate small call confirmed that the search tool works for this model when a question requires it, so the party had the tool and did not use it.
 - The affirmative and the third party filed at about 20:28, each to a folder of its own. The negative filed in under two minutes from a plan of eight lines. All parts are inside their limits.
 - The sample for condition 5 was drawn after its rule and seed were committed (dc395c6), and four fresh sessions of Claude Opus 5.6 searched for the twenty claims while turn 3 ran. The sessions share an allowance of 100 opened pages an hour with the parties, and it ran out, so many works were found by title and not read. A second pass on those works follows.
+
+## Turn 4
+
+- The citations of turn 3 were checked by a fresh session of Claude Opus 5.6 (`citations-3.md`), with at most 25 opened pages because the shared allowance was nearly spent. One of the negative's failed (its account of chapter 2 of MacAskill, Bykvist and Ord 2020). Its texts again said that works were confirmed "by search in this session," and the record of that session shows no search. Five items were sent back to it.
+- All three parties filed, and every part is inside its limit. No objection was withdrawn by any party.
+- In this turn the negative's reply does report web searches in its metadata (eighteen items), for the first time.
