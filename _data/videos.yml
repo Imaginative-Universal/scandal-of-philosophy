@@ -168,6 +168,12 @@
   title: "The disputation"
   caption: "How a medieval disputation worked, how long the custom lasted, and what happens when the disputants are language models. The figures were made by an image model in the manner of a Paris manuscript; none is a medieval original."
 
+- name: who-checks
+  entry: disputation
+  section: machines
+  title: "Who checks the answer?"
+  caption: "Which pattern for language models is the medieval disputation? The name covered three exercises, and each matches a different pattern: a verifier, a debate before a judge, and an author criticizing his own draft. The figures were made by image models in the manner of a Paris manuscript; none is a medieval original."
+
 - name: language-models
   entry: language-and-truth
   section: language-models
