@@ -71,7 +71,7 @@ After adding or revising an entry, run `ruby scripts/suggest_links.rb <slug>`. I
 The page at `/map/` draws the philosophers, claims, premises, objections, open problems, and positions of every entry, and what connects them. It is rebuilt from the entries each time the site is built, so a new or revised entry appears on it without extra work.
 
 - `_plugins/rhizome.rb` gathers the data from the entries and writes `assets/rhizome.json` into the built site. It reads the front matter, and from the prose it takes sentences that name philosophers or link to another entry. Someone is on the map if an entry lists a position for them, or if they are in a bibliography as the sole author of a work and the prose names them at least eight times.
-- `_data/rhizome.yml` holds a short label for each claim and entry, for when the map has no room for the full text. After adding or rewording a claim, run `ruby _plugins/rhizome.rb > /dev/null`. It prints each claim that needs a label, or whose label was written for an earlier wording, with the fingerprint to put in `for`. Until then the map shows the claim's opening words.
+- `_data/rhizome.yml` holds a short label for each claim and entry, for when the map has no room for the full text. After adding or rewording a claim, run `ruby _plugins/rhizome.rb > /dev/null`. It prints each claim that needs a label, or whose label was written for an earlier wording, with the fingerprint to put in `for`. Until then the map shows the claim's opening words. If two entries name one person in two ways, add a line under `same_person` in the same file, so that the map shows the person once.
 - `assets/map.js` arranges and draws it. The comments in `around()` and `between()` say what is shown inside each kind of thing and each kind of connection.
 
 Two things improve what the map can show about an entry: a `reply` on a position, which names the philosopher answered ("Rejects Strawson"), and `depends_on` for claims.
@@ -122,7 +122,7 @@ A video goes on its own line in an entry, with a blank line before and after:
 
 The site looks for three files in `assets/video/`: `godel-hilbert.mp4` (H.264 video and AAC sound, best kept under 50 MB), `godel-hilbert.vtt` (English captions) and `godel-hilbert.jpg` (the still shown before it plays). All three are required, and the link check fails without them. For a shape other than 16:9, add `width` and `height`.
 
-A video can also be listed in `_data/videos.yml` with the slug of an entry and the id of a section. It is then shown at the end of that section, and the text of the entry does not change.
+A video can also be listed in `_data/videos.yml` with the slug of an entry and the id of a section. It is then shown at the end of that section, and the text of the entry does not change. With `shown_in: slug#section` it is not shown there, and a link to the section that shows it is printed.
 
 ## Disputed questions
 
@@ -137,16 +137,18 @@ sides:
 determination: { by: Name, status: proposed, verdict: "One sentence." }  # proposed, accepted or overturned
 ```
 
-The sections have the ids `question`, `affirmative`, `negative`, `determination`, `replies` and `method`. Each argument is a `###` heading with the id `a1`, `a2` or `n1`, `n2`, and the site prints that label. Each paragraph of an argument has its kind on the next line:
+The sections have the ids `question`, `affirmative`, `negative`, `determination`, `replies` and `method`, with `entries` before `method` if the sides also objected to other entries. Each argument is a `###` heading with the id `a1`, `a2` or `n1`, `n2`, and the site prints that label. Each paragraph of an argument has its kind on the next line:
 
 ```
 **Reply.** The text of the reply.
 {: .reply}
 ```
 
-The kinds are `.objection`, `.reply`, `.rejoinder`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
+The kinds are `.objection`, `.reply`, `.rejoinder`, `.last-word`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
 
 Write the first words of each turn as `**Objection (negative).**`, `**Reply (affirmative).**` and so on. The site colors them by side: blue for the affirmative, red for the negative.
+
+A remark by the organizer inside the record begins with `*Organizer's note.*` and has `{: .organizer-note}` on the next line. Words struck from a turn stay in the text between `<del>` and `</del>`.
 
 These pages have a look of their own, taken from scholastic manuscripts: red headings, red and blue initials with penwork in the margin, paragraph marks, and ruled lines. The styles are under "Disputed questions" in `assets/style.css`, and any entry with `format: quaestio` gets them.
 

@@ -12,6 +12,7 @@ entries:
   language-and-truth: Language, Reality, and Truth
   linguistic-turn: The Linguistic Turn
   quaestio-external-world: Can the External World Be Proved?
+  quaestio-language-model-consciousness: Can a Language Model Be Conscious?
   self-knowledge: Self-Knowledge
   semantic-externalism: Semantic Externalism
   social-construction: Social Construction
@@ -25,6 +26,14 @@ entries:
   functionalism: Minds and Machines
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
+  disputation: Medieval Disputation
+# One person whom the entries name in two ways: the longer name, then the one the map uses.
+same_person:
+  Thomas Aquinas: Aquinas
+  G. W. Leibniz: Leibniz
+  Gottlob Frege: Frege
+  Victor Caston: Caston
+  Pietro Pomponazzi: Pomponazzi
 claims:
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
@@ -65,6 +74,7 @@ claims:
   grounding-problem-c9: { for: "429d7c", label: "Generators that learn only from each other lose their information" }
   grounding-problem-c10: { for: "3c7707", label: "A language model is the reverse of the brain in a vat" }
   grounding-problem-c11: { for: "5d2e6d", label: "Differences carry sense, but signs are not a closed system" }
+  grounding-problem-c12: { for: "ff1dd0", label: "'Grounding' names four relations, and the two sides argue about different ones" }
   language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
   language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
   language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
@@ -106,7 +116,7 @@ claims:
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
-  linguistic-turn-c3: { for: "183e7c", label: "Each position in the history gives up one of the three" }
+  linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
   linguistic-turn-c4: { for: "4488d4", label: "The turn's best arguments show that minds depend on language, not that objects do" }
   linguistic-turn-c5: { for: "70e5dc", label: "If speakers can be wrong about meanings, things help set the standard" }
   linguistic-turn-c6: { for: "14d275", label: "If language confers identity, languages can have no history" }
@@ -122,6 +132,14 @@ claims:
   quaestio-external-world-c7: { for: "f651ed", label: "No experience shows that its source is someone else" }
   quaestio-external-world-c8: { for: "77af82", label: "A proof from perception cannot answer this doubter" }
   quaestio-external-world-c9: { for: "b39784", label: "Reflection alone cannot show what consciousness depends on" }
+  quaestio-language-model-consciousness-c1: { for: "701efd", label: "The question comes down to whether consciousness can depend on what did not happen" }
+  quaestio-language-model-consciousness-c2: { for: "fa3f19", label: "Contrasts within brains cannot show that the organization suffices apart from its physical activity" }
+  quaestio-language-model-consciousness-c3: { for: "cbed2e", label: "The argument that training origin cannot matter does not reach a text-trained network" }
+  quaestio-language-model-consciousness-c4: { for: "3a79ff", label: "A similarity geometry learned from text does not bring the experience with it" }
+  quaestio-language-model-consciousness-c5: { for: "1462e9", label: "A run that only retrieves recorded results does not implement the arithmetic" }
+  quaestio-language-model-consciousness-c6: { for: "768fa2", label: "A transistor held off is not idle, yet an adder's generality lies in what it would do" }
+  quaestio-language-model-consciousness-c7: { for: "986c84", label: "The negative's condition names no interaction that a stored-program computer lacks" }
+  quaestio-language-model-consciousness-c8: { for: "639c5a", label: "Nothing that survived on either side depends on training on text" }
   self-knowledge-c1: { for: "e20c4f", label: "The skeptic needs three senses of priority together" }
   self-knowledge-c2: { for: "72f2c0", label: "Knowing one's own states requires representing outer things" }
   self-knowledge-c3: { for: "6b5cbf", label: "Any meaningful sign must be learnable by another person" }
@@ -216,6 +234,7 @@ claims:
   transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together" }
   transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date" }
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
+  transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   truth-c1: { for: "3947a9", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
@@ -280,6 +299,7 @@ claims:
   deleuze-guattari-c14: { for: "4eff59", label: "A diagram is a map only if its use changes the entries" }
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
+  deleuze-guattari-c17: { for: "10ec7e", label: "Reasons as links, no circles, and no order within arguments cannot all hold" }
   functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
   functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
   functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
@@ -292,6 +312,8 @@ claims:
   functionalism-c10: { for: "9cfcef", label: "Lucas and Penrose need a mind that knows its own soundness" }
   functionalism-c11: { for: "5fcffb", label: "A fallible prover with a proof checker is Turing's reply to Gödel made concrete" }
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
+  functionalism-c13: { for: "0ddc2c", label: "The schema has a third place, extent, which no choice of grain fills" }
+  functionalism-c14: { for: "1e0b9e", label: "The replacement argument does not settle whether experience is fixed inside the skin" }
   consciousness-c1: { for: "708872", label: "Explanation, distribution, and the meta-question are three problems" }
   consciousness-c2: { for: "b60885", label: "In antiquity the gap was raised only against atomism (withdrawn)" }
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
@@ -311,7 +333,8 @@ claims:
   consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
   consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
   consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
-  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness" }
+  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness (withdrawn)" }
+  consciousness-c22: { for: "87ee4b", label: "Reasons for model experience assume a grain, and the induction against is weaker if experience must be communicable" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
@@ -320,3 +343,12 @@ claims:
   soul-before-descartes-c5: { for: "c6a3eb", label: "Aquinas's immaterial intellect, performance as evidence, and a physical language model cannot all stand" }
   soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
   soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
+  disputation-c1: { for: "9f8137", label: "Three practices were called disputation, and they differ in who can win and who decides" }
+  disputation-c2: { for: "c16d79", label: "Under Burley's rules a consistent thesis can be defended forever, true or false" }
+  disputation-c3: { for: "901f20", label: "Surviving every objection shows consistency when the objector can use only what the defender grants" }
+  disputation-c4: { for: "a0ebac", label: "Without a judge a disputation yields conditionals, and a determination binds only those who accept the judge" }
+  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand" }
+  disputation-c6: { for: "525cdf", label: "The form favors distinctions, so a divided question is weak evidence of ambiguity" }
+  disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
+  disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
+  disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }

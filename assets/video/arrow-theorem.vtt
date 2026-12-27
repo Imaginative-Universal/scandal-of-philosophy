@@ -1,212 +1,204 @@
 WEBVTT
 
-00:00:02.800 --> 00:00:05.960
+00:00:02.000 --> 00:00:05.150
 Suppose that three voters
 have to rank three options,
 
-00:00:06.000 --> 00:00:08.840
+00:00:05.150 --> 00:00:09.660
 which we will call A, B, and C.
+The first voter ranks them A,
 
-00:00:08.880 --> 00:00:11.720
-The first voter ranks them A, B, C.
+00:00:09.660 --> 00:00:15.340
+B, C. The second ranks them B,
+C, A. The third ranks them C,
 
-00:00:11.760 --> 00:00:14.520
-The second ranks them B, C, A.
+00:00:15.340 --> 00:00:19.790
+A, B. Now compare the
+options two at a time.
 
-00:00:14.560 --> 00:00:17.320
-The third ranks them C, A, B.
-
-00:00:17.360 --> 00:00:19.960
-Now compare the options two at a time.
-
-00:00:20.000 --> 00:00:22.760
+00:00:19.790 --> 00:00:22.600
 A beats B by two votes to one.
 
-00:00:22.800 --> 00:00:25.400
+00:00:22.600 --> 00:00:25.350
 B beats C by two votes to one.
 
-00:00:25.440 --> 00:00:27.880
+00:00:25.350 --> 00:00:31.660
 You would expect A to beat C as well,
-
-00:00:27.920 --> 00:00:31.640
 but C beats A, again by two votes to one.
 
-00:00:31.680 --> 00:00:36.200
+00:00:31.660 --> 00:00:36.740
 The majority’s preferences run in a
 circle, so there is no best option.
 
-00:00:36.240 --> 00:00:40.560
+00:00:37.160 --> 00:00:41.350
 The Marquis de Condorcet
 described this problem in 1785.
 
-00:00:40.600 --> 00:00:43.840
+00:00:41.350 --> 00:00:44.810
 It is natural to hope that the
 fault lies with majority voting,
 
-00:00:43.880 --> 00:00:46.200
+00:00:44.810 --> 00:00:47.390
 and that some better rule would avoid it.
 
-00:00:46.240 --> 00:00:49.720
-In 1951, the economist Kenneth
-Arrow published a book
+00:00:48.480 --> 00:00:51.990
+In 1951, the economist
+Kenneth Arrow published a book
 
-00:00:49.760 --> 00:00:52.840
+00:00:51.990 --> 00:00:55.020
 that considered every
 possible rule at once.
 
-00:00:52.880 --> 00:00:56.840
-A rule, in Arrow’s sense, takes each
-person’s ranking of the options
+00:00:55.020 --> 00:00:58.180
+A rule, in Arrow’s sense,
+takes each person’s ranking
 
-00:00:56.880 --> 00:00:59.720
-and returns one ranking
-for the whole group.
+00:00:58.180 --> 00:01:01.750
+of the options and returns one
+ranking for the whole group.
 
-00:00:59.760 --> 00:01:03.050
+00:01:01.750 --> 00:01:05.140
 Arrow asked that a reasonable
 rule meet a few conditions.
 
-00:01:03.090 --> 00:01:06.200
-In the version usually taught
-today, they are these.
+00:01:05.140 --> 00:01:08.530
+In the version usually
+taught today, they are these.
 
-00:01:06.240 --> 00:01:09.680
+00:01:08.530 --> 00:01:12.060
 The rule has to work for any
 rankings that people might have,
 
-00:01:09.720 --> 00:01:13.080
+00:01:12.060 --> 00:01:15.920
 and it must always return
 a ranking without circles.
 
-00:01:13.120 --> 00:01:17.640
-If everyone prefers A to B,
-then the group ranks A above B.
+00:01:15.920 --> 00:01:21.850
+If everyone prefers A to B, then the
+group ranks A above B. The group’s ranking
 
-00:01:17.680 --> 00:01:22.600
-The group’s ranking of A and B depends
-only on how each person ranks A and B,
+00:01:21.850 --> 00:01:25.820
+of A and B depends only on
+how each person ranks A and B,
 
-00:01:22.640 --> 00:01:25.160
+00:01:25.820 --> 00:01:31.290
 and not on where anyone places C.
-
-00:01:25.200 --> 00:01:27.440
 Finally, there is no dictator,
 
-00:01:27.480 --> 00:01:31.040
+00:01:31.290 --> 00:01:35.030
 meaning a person whose preferences
 always become the group’s preferences,
 
-00:01:31.080 --> 00:01:32.920
+00:01:35.030 --> 00:01:37.750
 whatever everyone else wants.
 
-00:01:32.960 --> 00:01:35.800
+00:01:37.750 --> 00:01:40.780
 Arrow proved that when there
 are at least three options,
 
-00:01:35.840 --> 00:01:38.520
+00:01:40.780 --> 00:01:43.830
 no rule can meet all of these conditions.
 
-00:01:38.560 --> 00:01:41.800
+00:01:44.820 --> 00:01:48.190
 One way to prove it starts
 with everyone placing B last,
 
-00:01:41.840 --> 00:01:44.360
+00:01:48.190 --> 00:01:50.700
 so that the group places B last too.
 
-00:01:44.400 --> 00:01:47.110
+00:01:50.700 --> 00:01:53.350
 Then the voters change
 their minds one at a time,
 
-00:01:47.150 --> 00:01:50.360
+00:01:53.350 --> 00:01:56.530
 and each moves B from last place to first.
 
-00:01:50.400 --> 00:01:54.080
-By the end everyone has B
-first, and so does the group.
+00:01:56.530 --> 00:02:00.430
+By the end everyone has B first,
+and so does the group.
 
-00:01:54.120 --> 00:01:56.040
+00:02:00.430 --> 00:02:02.320
 At some point along the line, then,
 
-00:01:56.080 --> 00:02:00.160
-one voter’s change must have moved
-B up in the group’s ranking.
+00:02:02.320 --> 00:02:06.470
+one voter’s change must have
+moved B up in the group’s ranking.
 
-00:02:00.200 --> 00:02:02.840
-The rest of the proof uses
-the other conditions to show
+00:02:06.470 --> 00:02:10.230
+The rest of the proof uses the other
+conditions to show that this one voter
 
-00:02:02.880 --> 00:02:06.600
-that this one voter decides the
-group’s ranking of every pair,
-
-00:02:06.640 --> 00:02:08.880
+00:02:10.230 --> 00:02:15.570
+decides the group’s ranking of every pair,
 which makes that voter a dictator.
 
-00:02:08.920 --> 00:02:13.080
+00:02:16.250 --> 00:02:20.660
 So every voting method has to give
 up at least one of the conditions.
 
-00:02:13.120 --> 00:02:16.040
+00:02:20.660 --> 00:02:23.660
 Majority voting can run
 in circles, as we saw.
 
-00:02:16.080 --> 00:02:19.960
+00:02:23.660 --> 00:02:27.510
 Another method awards points for
 each place in a voter’s ranking.
 
-00:02:20.000 --> 00:02:23.760
+00:02:27.510 --> 00:02:31.430
 Here B wins with seven
 points, and A has six.
 
-00:02:23.800 --> 00:02:27.480
-Now two voters move C from
-second place to last.
+00:02:31.430 --> 00:02:35.350
+Now two voters move C
+from second place to last.
 
-00:02:27.520 --> 00:02:29.960
+00:02:35.350 --> 00:02:37.910
 Nobody has changed their
 mind about A and B,
 
-00:02:30.000 --> 00:02:33.480
-and yet A now wins, with
-eight points to seven.
+00:02:37.910 --> 00:02:41.590
+and yet A now wins,
+with eight points to seven.
 
-00:02:33.520 --> 00:02:36.520
+00:02:41.590 --> 00:02:44.790
 The theorem does not show
 that democracy is impossible,
 
-00:02:36.560 --> 00:02:38.920
+00:02:44.790 --> 00:02:47.690
 or that all voting
 methods are equally bad.
 
-00:02:38.960 --> 00:02:42.360
+00:02:47.690 --> 00:02:50.890
 It applies to rules that use
 rankings and nothing else,
 
-00:02:42.400 --> 00:02:47.200
+00:02:50.890 --> 00:02:55.170
 so a method that also records how
 strongly people feel falls outside it.
 
-00:02:47.240 --> 00:02:50.200
+00:02:55.170 --> 00:02:57.810
 And if people’s preferences
 happen to follow a pattern,
 
-00:02:50.240 --> 00:02:52.600
+00:02:57.810 --> 00:03:00.170
 such as a single line from left to right,
 
-00:02:52.640 --> 00:02:55.720
+00:03:00.170 --> 00:03:03.660
 majority voting can work
 without any circles.
 
-00:02:55.760 --> 00:02:59.160
-What Arrow settled is that no rule
-can meet all of the conditions
+00:03:03.660 --> 00:03:06.450
+What Arrow settled is
+that no rule can meet all
 
-00:02:59.200 --> 00:03:01.880
-for every possible set of preferences.
+00:03:06.450 --> 00:03:09.770
+of the conditions for every
+possible set of preferences.
 
-00:03:01.920 --> 00:03:05.040
-Which condition we should give
-up is a question about fairness,
+00:03:09.770 --> 00:03:11.930
+Which condition we should
+give up is a question
 
-00:03:05.080 --> 00:03:06.960
-and the theorem leaves it open.
+00:03:11.930 --> 00:03:15.230
+about fairness, and the
+theorem leaves it open.

@@ -25,15 +25,28 @@ Part 3 asks how much of that transparency is needed. One rule is enough:
 whenever "it is not true that `a`" is assertible, so is "not `a`". The
 material conditionals between `a` and "it is true that `a`" are not enough
 when statements of the form "it is true that `a`" may be both true and false.
-When every such statement is false only, one of those conditionals is enough.
+Under nihilism, the conditional from `a` to "it is true that `a`" forces some
+statement of that form to be both true and false. So a nihilist who counts
+every such statement as false only cannot hold that conditional for every
+statement, and the instance that fails is `a` = "it is not true that `b`".
 The fourth audit added, in Lean of its own that is not in this file, that
 under nihilism the one rule is equivalent to every statement's being
 assertible, so it names no premise independent of the conclusion.
 
+An earlier version of Part 3 ended with a theorem named
+`lp_false_only_truth_capture_suffices`, which said that when every truth
+attribution is false only, the conditional from `a` to "it is true that `a`"
+makes every statement both true and false. The first audit by another
+company's model found that its two hypotheses cannot hold together, so it
+showed nothing about any valuation. It has been replaced by the three
+theorems at the end of Part 3.
+
 Ladder level of these results: validity certificate (Part 1, `nihilism_*`,
-Part 2, `lp_one_rule_suffices`, and `lp_false_only_truth_capture_suffices`)
-and counter-model (`capture_needed`, `lp_no_explosion`,
-`lp_material_conditionals_not_enough`). The
+Part 2, `lp_one_rule_suffices`, `lp_capture_forces_assertible_truth`,
+`lp_capture_forces_some_glut`, and
+`lp_false_only_truth_excludes_capture`) and counter-model (`capture_needed`,
+`lp_no_explosion`, `lp_material_conditionals_not_enough`,
+`lp_false_only_nihilism_has_model`). The
 trusted base is the reading above. Whether any philosopher holds the premises
 is a separate question, not settled by this file.
 -/
@@ -243,26 +256,91 @@ theorem lp_material_conditionals_not_enough :
   · intro h
     exact h
 
+/-- On any valuation where the material conditional from `a` to "it is true
+that `a`" is assertible for every `a`, some statement of the form "it is true
+that `a`" is assertible. Nihilism is not assumed. The statement is from the
+first audit by another company's model. -/
+theorem lp_capture_forces_assertible_truth (M : Valuation)
+    (capture : ∀ a, ((M.v a).imp (M.v (.tr a))).des) :
+    ∃ a, (M.v (.tr a)).des := by
+  cases h0 : M.v (.tr (.atom 0)) with
+  | t => exact ⟨.atom 0, by rw [h0]; trivial⟩
+  | b => exact ⟨.atom 0, by rw [h0]; trivial⟩
+  | f =>
+    refine ⟨.not (.tr (.atom 0)), ?_⟩
+    have hc := capture (.not (.tr (.atom 0)))
+    rw [M.v_not, h0] at hc
+    cases h1 : M.v (.tr (.not (.tr (.atom 0)))) with
+    | t => trivial
+    | b => trivial
+    | f => rw [h1] at hc; exact hc.elim
+
 /-- The valuation above counts every statement of the form "it is true that
 `a`" as both true and false, so that the nihilist asserts of each statement
-both that it is not true and that it is true. Some departure of that kind is
-needed. If every such statement is false only, the material conditional from
-`a` to "it is true that `a`" is enough by itself: every statement is then
-both true and false. The theorem does not show that every truth attribution
-has to be both true and false for the valuation above to work. (The second
-half of this comment was reworded by the session that keeps the proofs.) -/
-theorem lp_false_only_truth_capture_suffices (M : Valuation)
-    (strict : ∀ a, M.v (.tr a) = .f)
-    (capture : ∀ a, ((M.v a).imp (M.v (.tr a))).des) : ∀ c, M.v c = .b := by
-  intro c
-  have h1 := capture c
-  have h2 := capture (.not c)
-  rw [strict c] at h1
-  rw [strict (.not c), M.v_not] at h2
-  cases hv : M.v c with
-  | t => rw [hv] at h1; exact h1.elim
-  | b => rfl
-  | f => rw [hv] at h2; exact h2.elim
+both that it is not true and that it is true. Not every statement of that
+form has to get that value, but one at least does. On any valuation where
+nihilism holds and the material conditional from `a` to "it is true that `a`"
+is assertible for every `a`, some statement of the form "it is true that `a`"
+is both true and false. The hypotheses can be met: the valuation of
+`lp_material_conditionals_not_enough` meets them. -/
+theorem lp_capture_forces_some_glut (M : Valuation) (h : M.Nihilism)
+    (capture : ∀ a, ((M.v a).imp (M.v (.tr a))).des) :
+    ∃ a, M.v (.tr a) = .b := by
+  have n0 := h (.atom 0)
+  rw [M.v_not] at n0
+  cases h0 : M.v (.tr (.atom 0)) with
+  | t => rw [h0] at n0; exact n0.elim
+  | b => exact ⟨.atom 0, h0⟩
+  | f =>
+    have c1 := capture (.not (.tr (.atom 0)))
+    have n1 := h (.not (.tr (.atom 0)))
+    rw [M.v_not, h0] at c1
+    rw [M.v_not] at n1
+    cases h1 : M.v (.tr (.not (.tr (.atom 0)))) with
+    | t => rw [h1] at n1; exact n1.elim
+    | b => exact ⟨.not (.tr (.atom 0)), h1⟩
+    | f => rw [h1] at c1; exact c1.elim
+
+/-- So a nihilist who counts every statement of the form "it is true that
+`a`" as false only cannot hold the material conditional from `a` to "it is
+true that `a`" for every `a`. The instance that fails is `a` = "it is not
+true that `b`", for any `b`: that statement is true only, and the statement
+that it is true is false only. This replaces the earlier
+`lp_false_only_truth_capture_suffices`, whose two hypotheses were this
+hypothesis and that conditional for every statement, and which therefore
+held of no valuation. -/
+theorem lp_false_only_truth_excludes_capture (M : Valuation)
+    (strict : ∀ a, M.v (.tr a) = .f) (b : Sent) :
+    ¬ ((M.v (.not (.tr b))).imp (M.v (.tr (.not (.tr b))))).des := by
+  intro h
+  rw [strict, M.v_not, strict] at h
+  exact h
+
+/-- The hypothesis of `lp_false_only_truth_excludes_capture` can be met, and
+what it leaves standing is not trivial. There is a valuation on which every
+statement of the form "it is true that `a`" is false only, nihilism holds,
+the material conditional from "it is true that `a`" to `a` is assertible for
+every `a`, and some statement is not assertible. In it every atom is false
+only. This is one valuation. It does not show that a nihilist of this kind
+has to give atoms that value. -/
+theorem lp_false_only_nihilism_has_model :
+    ∃ M : Valuation, (∀ a, M.v (.tr a) = .f) ∧ M.Nihilism ∧
+      (∀ a, ((M.v (.tr a)).imp (M.v a)).des) ∧
+      ¬ (M.v (.atom 0)).des := by
+  let v : Sent → Val := fun s =>
+    Sent.rec (motive := fun _ => Val)
+      (fun _ => Val.f)
+      (fun _ ih => ih.neg)
+      (fun _ _ => Val.f) s
+  refine ⟨⟨v, fun _ => rfl⟩, fun _ => rfl, ?_, ?_, ?_⟩
+  · intro a
+    exact trivial
+  · intro a
+    show ((Val.f).neg.or (v a)).des
+    generalize v a = x
+    cases x <;> exact trivial
+  · intro h
+    exact h
 
 #print axioms nihilism_inconsistent
 #print axioms nihilism_refutes_both
@@ -275,6 +353,9 @@ theorem lp_false_only_truth_capture_suffices (M : Valuation)
 #print axioms lp_one_rule_suffices
 #print axioms transparency_gives_rule
 #print axioms lp_material_conditionals_not_enough
-#print axioms lp_false_only_truth_capture_suffices
+#print axioms lp_capture_forces_assertible_truth
+#print axioms lp_capture_forces_some_glut
+#print axioms lp_false_only_truth_excludes_capture
+#print axioms lp_false_only_nihilism_has_model
 
 end Scandal.Nihilism

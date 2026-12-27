@@ -105,11 +105,12 @@ claims:
     premises:
       - "An argument from P to Q is valid just in case there is no possible situation in which P holds and Q does not."
       - "Plurality: there are possible situations that differ in what produces experience (bodies in space, Berkeley's God, Descartes's demon, a vat and its computer), and the premise holds in each of them as the skeptic grants it."
-    logic: intuitionistic
+    logic: classical
     section: ceiling
     objections:
       - "Plurality is asserted on the face of the scenarios and is not argued for. A strong externalist denies that thoughts with our contents could have more than one kind of source."
       - "Given plurality, the claim is the definition of validity applied to the chosen situations, as the project's own audit of the formal version also found. Its content lies in plurality and in which conclusions vary across the scenarios, and the entry sorts them (existence and structure are common, material nature is not) without a full argument for each."
+      - "With validity taken as the absence of a counterexample, the second half needs classical logic. Without excluded middle, the absence of a counterexample shows only that the conclusion is not false in any source, and that it holds in each of them is equivalent to the rule that what is not false is true. The first half, that the argument cannot establish what is false in one of the sources, needs no such rule. An audit by a model from another company found this gap."
   - id: transcendental-arguments-c2
     claim: "Stroud's objection to transcendental arguments and Kant's restriction of their conclusions to appearances state the same limit: such an argument reaches objects only as they fall under the conditions of the experience from which it starts."
     level: 5
@@ -136,6 +137,7 @@ claims:
     depends_on: [transcendental-arguments-c1, semantic-externalism-c6]
     objections:
       - "Putnam's internal realism and Chalmers's structuralism are held on further grounds. Their agreement with Kant may reflect those grounds and not a limit on transcendental arguments as such."
+      - "What is left open differs. The externalist replies leave open what realizes the order we know, which could be found out. Kant leaves open a nature that no experience could present, and Husserl holds that being of that kind is nonsense (*Cartesian Meditations* §41). So the two replies do not secure quite the same thing."
   - id: transcendental-arguments-c4
     claim: "Once it is granted that the premise requires belief in the conclusion, the ambitious argument is valid exactly when the situation described by Stroud's weakening move is impossible, so the move is a claim about what is possible and needs support as much as the premise it replaces."
     level: 1
@@ -146,6 +148,7 @@ claims:
       - "The weakening move says that there is a possible situation in which P holds, Q is believed, and Q is false."
     logic: intuitionistic
     section: weakening
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The skeptic may decline to accept the necessity claim without asserting any possibility of her own. The entry answers only that this weaker refusal applies equally to the necessities Stroud grants, and does not settle who then has to argue."
       - "Given the modest result, the situation the move describes is simply a counterexample to the argument, so the equivalence restates the definition of validity. The content of the claim is the consequence it draws about who has to argue. That consequence is not a matter of logic, and nothing in the formal check bears on it."
@@ -165,20 +168,22 @@ claims:
   - id: transcendental-arguments-c6
     claim: "The weakening move fails for a conclusion, whatever the premise, exactly when that conclusion cannot be falsely believed, and every condition of there being belief at all is such a conclusion."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "The weakening move for Q describes a possible situation in which Q is believed and Q is false."
       - "Q is a condition of there being belief at all when Q holds in every possible situation in which anything is believed."
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c4]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The claim does not say which propositions are conditions of belief. Stroud's view that only trivial ones are stands until a non-trivial member is established."
       - "The first half restates what the move says. In the formal version, 'condition of belief' means only that belief entails Q, and nothing explanatory is included."
+      - "The claim takes from transcendental-arguments-c4 only its account of what the weakening move says. The proof uses the two premises listed here and not the equivalence stated in c4, which has not reached the status checked."
   - id: transcendental-arguments-c7
     claim: "The belief that some belief is false cannot itself be false, so the weakening move fails for the contrast in which it is stated, and an identity of truth with acceptance is false of any believer or community that accepts its denial."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "Propositions can be quantified over, and the proposition that belief and truth differ somewhere is among those that can be believed."
       - "Truth is taken without relativization: the thesis attacked is that what is so is exactly what is accepted, not that each claim is true for those who accept it."
@@ -186,6 +191,7 @@ claims:
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c6]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "A relativist who never speaks of truth without the qualification 'for us' is not reached. This is the old objection to Plato's argument in the *Theaetetus*."
       - "The proof applies a quantifier over propositions to a proposition that contains that quantifier, which predicative theories of propositions forbid. It also implies that a believer all of whose other beliefs are true cannot believe that one of her beliefs is false, a consequence of a kind that Prior accepted and others find paradoxical."
@@ -212,6 +218,7 @@ claims:
       - "Indispensability in the strong sense: no one can think at all without believing Q, so the act of denying Q involves believing it."
       - "A position that no thinker can hold consistently fails as a thesis offered for acceptance."
     section: denial
+    other_reading: "Read 'every thinker' as every participant in a practice. What the statements of a period presuppose is then what Foucault calls a historical a priori, 'not a condition of validity for judgements, but a condition of reality for statements' (1969 [1972: 127]), and a fourth response is open besides accepting, denying, and suspending, which is to leave the practice. Whoever has left it denies Q without believing it, and there is no contradiction. The entry accepts this reading for the conditions of a particular capacity, such as ascribing experiences to oneself, and rejects it for the conditions of there being belief at all, because there is no practice of believing that a thinker could leave (transcendental-arguments-c6)."
     objections:
       - "The denial might still be true. A thesis that nobody can consistently hold is not thereby false, which is Stroud's own point about invulnerability."
       - "An error theorist can accept that her practice and her theory conflict, and say that the conflict is no objection to the theory."
@@ -319,7 +326,7 @@ problems:
   - id: transcendental-arguments-p1
     question: "Do the logical steps of the ceiling, of the criterion for when the weakening move fails, and of the argument that belief and truth cannot be falsely believed to differ go through as stated?"
     kind: theorem
-    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. Two files, accepted by Lean 4.34.1, now do this. They were audited by AI models that saw them with their comments removed: three times by models from Anthropic, whose model drafted this entry, and once by a model from another company, Google's Gemini. The last audit judged that the formal statements match c4, c6, and c7 as worded, that is, with validity taken as the absence of a counterexample. In that form no step needs excluded middle. Where the first file states the same steps positively (wherever P holds, Q holds), five of them, asserted of every believer, are each equivalent to excluded middle. The proofs of that equivalence use a believer who believes a proposition that holds in no situation. For the step about false belief the equivalence has also been proved for believers who believe nothing of that kind, given two situations, and for the other four steps it has not. The ceiling of c1 was proved in its negative form at the last audit's suggestion, and that proof has been checked by Lean only."
+    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. Two files, accepted by Lean 4.34.1, now do this. They were audited by AI models that saw them with their comments removed: three times by models from Anthropic, whose model drafted this entry, and then by a model from another company, Google's Gemini. That model judged that the formal statements match c4, c6, and c7 as worded, that is, with validity taken as the absence of a counterexample, and in that form those three claims need no excluded middle. Of c1 it judged that only the first half matches. With validity taken that way, the second half, that a valid argument establishes only what holds in every source, is equivalent to the rule that what is not false is true, so c1 is asserted in classical logic. Where the first file states the steps positively (wherever P holds, Q holds), five of them, asserted of every believer, are each equivalent to excluded middle. The proofs of that equivalence use a believer who believes a proposition that holds in no situation. For the step about false belief the equivalence has also been proved for believers who believe nothing of that kind, given two situations, and for the other four steps it has not."
     bears_on: [transcendental-arguments-c1, transcendental-arguments-c4, transcendental-arguments-c6, transcendental-arguments-c7]
     status: claimed
   - id: transcendental-arguments-p2
@@ -421,6 +428,8 @@ All that is asked of the opponent is that he "say something which is significant
 Descartes's *cogito* has the same shape with a different act. I may doubt everything, but doubting is a way of thinking, and there is no thinking without a thinker (Descartes 1641, Second Meditation).
 
 Kant's arguments claim more than these. Aristotle's argument secures a principle of logic and Descartes's the existence of the thinker, so that each stays within what is given along with the act of thinking. Kant's arguments are meant to pass from the fact of experience to substantial claims about what is experienced: that it contains persisting things in space, standing in causal relations. Stroud's objection is aimed at this step beyond the thinker.
+
+The limit of arguments of this form was noticed before Stroud. Of the argument that whoever denies truth presupposes it, Heidegger wrote that it "stops half way," because "what it shows, as a formal argument, is simply that if anything gets judged, truth has been presupposed." He concluded: "A sceptic can no more be refuted than the Being of truth can be 'proved'" (1927: §44c [1962: 271]). His reason differs from Stroud's: the presupposition is one that anyone who judges has already made, and that there is anyone to judge cannot itself be proved. But the verdict is the one that Stroud reached about forty years later for the arguments of Kant and Strawson. The argument shows what a thinker must presuppose, and that is not a proof that the skeptic is wrong ([continental-tests-3](continental-tests-3#halfway)).
 
 ## The revival: Strawson and Shoemaker {#revival}
 
@@ -526,6 +535,8 @@ Putnam saw where this left him. The book that contains the vat argument defends 
 
 So the externalist bridge and the idealist bridge, which start from opposite accounts of how thought and world are related, deliver the same kind of result. Each secures that there is a world our thoughts are about and that it has the order our experience requires, and each leaves its ultimate nature open. Langton's name for Kant's version of that reserve, humility, fits both (Langton 1998).
 
+The two kinds of reserve are not quite the same. On the externalist view, what is left open is what realizes the order we know, such as a vat or a computer, and that is something that could in principle be found out. Kant leaves open a nature that no experience could present. Husserl held that being of that second kind, lying outside all possible evidence, is nonsense (1960: §41). His premise, that what there is cannot go beyond what could be given in evidence, is itself a bridge of the kind this section describes, and a realist need not grant it ([continental-tests-3](continental-tests-3#remainder)).
+
 *This entry takes the convergence as evidence for the ceiling of [section 3.4](#ceiling).* Each bridge works by making what our thoughts say depend on the conditions under which we have them. That dependence is what makes the conclusion follow, and it is also what limits the conclusion to what those conditions fix.
 
 ## Modest transcendental arguments {#modest}
@@ -600,7 +611,7 @@ First, it is a claim, and it needs support as much as the premise it replaces. T
 
 Second, the move assumes a theory of content. It supposes that the belief that Q, with that very content, could exist in a situation without Q. For many beliefs this is what externalism denies. If a subject who had never been in contact with trees, directly or through others, could not have beliefs about trees, then "it is enough that we believe there are trees" does not describe a situation in which there are none. This is the point at which the entry on [semantic externalism](semantic-externalism#verdict-skepticism) finds a hidden premise in the skeptical argument, and the present entry agrees: the weakening move takes internalism about content for granted.
 
-Third, there are conclusions for which the move plainly fails. Stern (2017) gives the *cogito*: it would be absurd to tell Descartes that it is enough if he believes that he exists. The reason can be generalized. The move describes a situation in which Q is believed and is false, so it fails for Q, whatever the premise, exactly when Q cannot be falsely believed. *Every condition of there being belief at all is a proposition of that kind*, since wherever Q is believed there is belief, and so Q. The move itself supplies two examples, because it is stated in terms of a contrast between what we believe and what is so. Whoever makes it holds that there are beliefs, and that a belief can be false. Neither commitment can be weakened in its turn. "It is enough that we believe that there are beliefs" grants that there are. And suppose it were only believed that some beliefs are false, and that in fact none were. Then that belief would itself be a false one, so some belief would be false after all. The argument is an old one, since it has the form of Plato's reply to Protagoras ([section 1.3](#ancestors); Burnyeat 1976), and it is a simple relative of the theorems about what can be said and thought that Prior (1961) proved.[^4] Both examples are thin, as Stroud's own trivial members were. They show that some conclusions are beyond the reach of the move, and nothing about a world outside the believer follows from them. The propositions that cannot be falsely believed because they are conditions of belief form a privileged class in Stroud's sense, with belief in the place of language. He treated the class as nearly empty and so of little interest, but nothing in his objection shows that it is nearly empty. Which propositions belong to it is the question of what thought requires, which is the question that transcendental arguments were introduced to answer.
+Third, there are conclusions for which the move plainly fails. Stern (2017) gives the *cogito*: it would be absurd to tell Descartes that it is enough if he believes that he exists. The reason can be generalized. The move describes a situation in which Q is believed and is false, so it fails for Q, whatever the premise, exactly when Q cannot be falsely believed. *Every condition of there being belief at all is a proposition of that kind*, since wherever Q is believed there is belief, and so Q. The move itself supplies two examples, because it is stated in terms of a contrast between what we believe and what is so. Whoever makes it holds that there are beliefs, and that a belief can be false. Neither commitment can be weakened in its turn. "It is enough that we believe that there are beliefs" grants that there are. And suppose it were only believed that some beliefs are false, and that in fact none were. Then that belief would itself be a false one, so some belief would be false after all. The argument is an old one, since it has the form of Plato's reply to Protagoras ([section 1.3](#ancestors); Burnyeat 1976), and it is a simple relative of the theorems about what can be said and thought that Prior (1961) proved.[^4] Both examples are thin, as Stroud's own trivial members were. They show that some conclusions are beyond the reach of the move, and nothing about a world outside the believer follows from them. They also do not carry over to arguments that look similar. Merleau-Ponty argues that we could not speak of illusion unless we had identified illusions in the light of some perception that vouched for its own truth, so that doubt itself testifies to our power of unmasking error (1945 [1962: xvi]). The belief that some belief is false cannot be false, because its own falsity would be a case of what it says. The belief that some of my perceptions were illusory has no such feature, since a false belief is not an illusory perception. So the move applies to his argument: the doubter needs only that it seemed to her that she unmasked errors ([continental-tests-3](continental-tests-3#illusion)). The propositions that cannot be falsely believed because they are conditions of belief form a privileged class in Stroud's sense, with belief in the place of language. He treated the class as nearly empty and so of little interest, but nothing in his objection shows that it is nearly empty. Which propositions belong to it is the question of what thought requires, which is the question that transcendental arguments were introduced to answer.
 
 Fourth, the move works differently on different premises. Where P reports only how things seem, or what we believe, the skeptic can apply it to the second premise, as Stroud did. Where P reports an achievement, such as knowing, remembering, perceiving, or meaning something definite by a word, and Q is one of the conditions of that achievement, belief in Q is not enough for P, since no achievement occurs merely because its conditions are believed to be met. The skeptic then has two courses. She can deny that Q is a condition of the achievement. That is a thesis about knowing, or remembering, or meaning, and it has to be argued from an account of the achievement in question, since the general difference between believing something and its being so gives it no support. Or she can apply the move to P and say that it only seems to us that we know, or remember, or mean. The second course is always open to her, but it is a different move, because each time she makes it she gives up a claim to something that her own reasoning relies on ([section 6.4](#about-us)).
 
@@ -698,6 +709,7 @@ None of this decides whether such systems think. It does suggest that the questi
 - Davidson, D., 2001, *Subjective, Intersubjective, Objective*, Oxford: Clarendon Press.
 - Descartes, R., 1641, *Meditations on First Philosophy*, in *The Philosophical Writings of Descartes*, vol. 2, trans. J. Cottingham, R. Stoothoff, and D. Murdoch, Cambridge: Cambridge University Press, 1984.
 - Dicker, G., 2008, "Kant's Refutation of Idealism," *Noûs*, 42(1): 80–108.
+- Foucault, M., 1969, *L'archéologie du savoir*, Paris: Gallimard. Translated as *The Archaeology of Knowledge* by A. M. Sheridan Smith, New York: Pantheon, 1972.
 - Glock, H.-J., 2003, "Strawson and Analytic Kantianism," in H.-J. Glock (ed.), *Strawson and Kant*, Oxford: Clarendon Press.
 - Grundmann, T. and Misselhorn, C., 2003, "Transcendental Arguments and Realism," in H.-J. Glock (ed.), *Strawson and Kant*, Oxford: Clarendon Press.
 - Guyer, P., 1987, *Kant and the Claims of Knowledge*, Cambridge: Cambridge University Press.
@@ -706,6 +718,7 @@ None of this decides whether such systems think. It does suggest that the questi
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
 - Horgan, T. and Tienson, J., 2002, "The Intentionality of Phenomenology and the Phenomenology of Intentionality," in D. J. Chalmers (ed.), *Philosophy of Mind: Classical and Contemporary Readings*, New York: Oxford University Press, 520–533.
 - Hume, D., 1739, *A Treatise of Human Nature*, London: John Noon. Cited by book, part, section, and paragraph.
+- Husserl, E., 1960, *Cartesian Meditations*, trans. D. Cairns, The Hague: Martinus Nijhoff. First published in French in 1931.
 - Illies, C., 2003, *The Grounds of Ethical Judgement: New Transcendental Arguments in Moral Philosophy*, Oxford: Clarendon Press.
 - Kant, I., 1781/1787, *Critique of Pure Reason*, trans. and ed. P. Guyer and A. W. Wood, Cambridge: Cambridge University Press, 1998. Cited by the pages of the first (A) and second (B) editions.
 - Körner, S., 1967, "The Impossibility of Transcendental Deductions," *The Monist*, 51: 317–331.
@@ -714,6 +727,7 @@ None of this decides whether such systems think. It does suggest that the questi
 - Mandelkern, M. and Linzen, T., 2024, "Do Language Models' Words Refer?," *Computational Linguistics*, 50(3): 1191–1200.
 - McDowell, J., 2006, "The Disjunctive Conception of Experience as Material for a Transcendental Argument," *Teorema*, 25(1): 19–33. Reprinted in *The Engaged Intellect: Philosophical Essays*, Cambridge, MA: Harvard University Press, 2009, 225–242.
 - McKinsey, M., 1991, "Anti-Individualism and Privileged Access," *Analysis*, 51(1): 9–16.
+- Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962.
 - Mizrahi, M., 2017, "Transcendental Arguments, Conceivability, and Global vs. Local Skepticism," *Philosophia*, 45: 735–749.
 - Peacocke, C., 1989, *Transcendental Arguments in the Theory of Content*, Oxford: Clarendon Press.
 - Plato, *Theaetetus*. Cited by Stephanus page.
@@ -755,4 +769,4 @@ None of this decides whether such systems think. It does suggest that the questi
 
 [^3]: An inference to the best explanation is not bound by the ceiling in the same way, since it can prefer one possible source of experience to another as simpler or more probable. But it claims probability and not necessity, and so is not a transcendental argument in the sense of this entry. Some recent writers read transcendental arguments themselves as inferences of this kind (Stern and Cheng 2023: §3).
 
-[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited by AI models that were shown the files with their comments removed, first by models from Anthropic, whose model drafted this entry, and then by a model from another company. No person outside the project has reviewed them. The first audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The results are stated here in a negative form: an argument is valid when there is no situation in which its premise holds and its conclusion does not, and a proposition cannot be falsely believed when there is no situation in which it is believed and is false. In that form every step holds without the law of excluded middle, which the positive forms need. The sentence in the text, "so some belief would be false after all," is in the positive form, and the statement that whoever believes that some belief of hers is false has a false belief is, when asserted of every believer, equivalent to excluded middle. It remains equivalent when it is asserted only of believers who believe nothing impossible.
+[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited by AI models that were shown the files with their comments removed, first by models from Anthropic, whose model drafted this entry, and then by a model from another company. No person outside the project has reviewed them. The first audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The results are stated here in a negative form: an argument is valid when there is no situation in which its premise holds and its conclusion does not, and a proposition cannot be falsely believed when there is no situation in which it is believed and is false. In that form the steps of this paragraph hold without the law of excluded middle. So does one form of the ceiling, that no valid argument establishes a conclusion that is false in one of the sources. Its other form, that the conclusion of a valid argument is true in every source, needs that law, because without it the absence of a counterexample shows only that the conclusion is not false in any source. The entry asserts both forms and reasons in classical logic at that point. The positive forms of the other results need the law too. The sentence in the text, "so some belief would be false after all," is in the positive form, and the statement that whoever believes that some belief of hers is false has a false belief is, when asserted of every believer, equivalent to excluded middle. It remains equivalent when it is asserted only of believers who believe nothing impossible.

@@ -14,12 +14,18 @@ related:
   - grounding-problem
   - self-knowledge
   - transcendental-idealism
+  - deleuze-guattari
 positions:
   - author: Saussure
     work: Course in General Linguistics
     year: 1916
     stance: "The community cannot control so much as a single word."
     section: limits
+  - author: Merleau-Ponty
+    work: Phenomenology of Perception
+    year: 1945
+    stance: "Speech in the speaker does not translate a ready-made thought but accomplishes it."
+    section: mixed
   - author: Merton
     work: The Self-Fulfilling Prophecy
     year: 1948
@@ -40,6 +46,11 @@ positions:
     year: 1976
     stance: "Linguistic practice creates rules, rights, and promises, but not horses."
     section: global
+  - author: Foucault
+    work: The History of Sexuality, Volume 1
+    year: 1976
+    stance: "Sexuality is a historical construct, and the century that took it for a natural given was wrong about its own practice."
+    section: critique
   - author: Goodman
     work: Ways of Worldmaking
     year: 1978
@@ -50,6 +61,11 @@ positions:
     year: 1979
     stance: "A fact is a statement that has shed its qualifications."
     section: fact-status
+  - author: Deleuze and Guattari
+    work: A Thousand Plateaus
+    year: 1980
+    stance: "A judge's sentence makes the accused a convict by an incorporeal transformation, which is distinct from anything that happens to bodies."
+    section: four-tests
   - author: Barnes
     work: Social Life as Bootstrapped Induction
     year: 1983
@@ -131,7 +147,8 @@ claims:
     section: four-tests
     objections:
       - "The tests presuppose that a change in a practice can be told apart from a change in the thing, which a universal constructionist denies."
-      - "No search has been made for a case on which the tests disagree and which cannot be divided into parts."
+      - "Two cases in the first person, confession and the avowal of what one thinks, were tried in the section on compound facts, and both divide. No general argument shows that every case divides (social-construction-p5)."
+      - "Deleuze and Guattari (1980) already identify what a statement constitutes by its being instantaneous and simultaneous with the statement, so the change test has a precedent that the first version of this entry did not cite."
   - id: social-construction-c3
     claim: "What constitutes an institutional fact is what people do and expect of one another, and a community can be ignorant of its own practice or mistaken about it."
     level: 2
@@ -221,8 +238,10 @@ claims:
       - "What a language presupposes in order to exist, it does not constitute."
     section: medium
     depends_on: [social-construction-c9]
+    other_reading: "The transcendental reading: the language that is ultimate is the condition under which anything, speakers and sounds included, appears as part of a world, so it is prior to bodies and a medium and presupposes neither. The entry rejects the reading because the thesis calls the ultimate language communal, the only language that is communal is the one people speak and hear, and that language is among the things in the world."
     objections:
-      - "On the transcendental reading, speakers and sounds are items within the world that language opens up. The entry answers with the doublet objection of the entry on language and truth and does not develop the answer."
+      - "A defender can give up the word 'communal' and hold that the language behind the world has no speakers. The claim does not reach that thesis. The entry says only that it is a different thesis and that it owes a reason for calling such a thing a language."
+      - "The reply to the transcendental reading relies on the doublet objection of the entry on language and truth and adds one step to it."
   - id: social-construction-c11
     claim: "Meaning finitism, if true, leaves a difference between concepts applied according to features of the object and concepts applied according to what else the practice has done, and it treats the community's agreement in responses as an unconstituted fact."
     level: 1
@@ -242,8 +261,11 @@ claims:
       - "Berger and Luckmann (1966): reification is the apprehension of human products as if they were things."
       - "Haslanger (2003, 2012): the debunking project shows that categories taken to be natural are social."
     section: critique
+    other_reading: "Rorty's: the critic recommends a vocabulary in which these arrangements are no longer called natural and reports no discovery, so nobody was mistaken and nothing conflicts with the denial of truth. The entry rejects it as a reading of the critics because Berger and Luckmann, Haslanger, and Foucault each describe a society that was wrong about its own practice, and on this reading no society was."
     objections:
-      - "Rorty's reply, that the critic recommends a vocabulary and reports no discovery, is consistent. The entry says what the reply gives up and does not refute it."
+      - "Taken as a position of its own, Rorty's is consistent, and the entry does not refute it. The entry says what it gives up."
+      - "No audit shows that a named author combines critique with the thesis that truth is an illusion (social-construction-p4). Foucault, the author most often credited with both, asserts his descriptions as true of the period (continental-tests-4#critique), so the claim may refute a combination that no one holds."
+      - "Foucault said in an interview of 1977 that he had written only fictions. The remark is reported from memory and from a secondary source and was not checked. If his histories are not put forward as true, *The History of Sexuality* does not confirm the claim."
   - id: social-construction-c13
     claim: "A training corpus stands in three relations to fact: it is a sample of the constituting practice for facts constituted by general usage, and it is testimony both for unconstituted facts and for particular institutional facts."
     level: 5
@@ -320,7 +342,7 @@ problems:
   - id: social-construction-p5
     question: "Is there a fact on which the four tests disagree and which cannot be divided into a constituted part and another part?"
     kind: theorem
-    test: "Such a case, with an argument that no division is available, or a derivation of all four tests from one stated definition of constitution."
+    test: "Such a case, with an argument that no division is available, or a derivation of all four tests from one stated definition of constitution. Two candidates in the first person have been tried, confession as Foucault describes it and avowal as Merleau-Ponty describes it (continental-tests-4#avowal). Both divide, and which division of the second is right depends on language-and-thought-p9."
     bears_on: [social-construction-c2]
     status: open
   - id: social-construction-p6
@@ -427,7 +449,7 @@ Searle himself supplies the plainest case. Language is an institution, the "fund
 
 The facts of a language are made by its speakers' practice, are at the disposal of none of them, and are often unknown to all of them. Speakers follow rules of grammar that no speaker can state and that linguists have had to discover by the ordinary methods of an empirical science, and the generalizations that speakers do offer about their own usage are frequently false.
 
-A community can also be wrong about what it accepts. Prentice and Miller (1993) found that students at a university believed themselves, on average, to be less comfortable with the drinking habits of the campus than the average student was, which cannot be true of the students as a group. Social psychologists call this pluralistic ignorance, and it means that a norm can persist because nearly everyone falsely believes that nearly everyone else endorses it. "What the community accepts" is thus itself a fact about which the members of the community can be mistaken, one at a time and all together.
+A community can also be wrong about what it accepts. Prentice and Miller (1993) found that students at a university believed themselves, on average, to be less comfortable with the drinking habits of the campus than the average student was, which cannot be true of the students as a group. Social psychologists call this pluralistic ignorance, and it means that a norm can persist because nearly everyone falsely believes that nearly everyone else endorses it. "What the community accepts" is thus itself a fact about which the members of the community can be mistaken, one at a time and all together.[^publicness]
 
 Two results are carried forward from this section. The first is that the word "discourse," wherever it is true that discourse constitutes something, has to be taken in the broad sense it has in Foucault, for whom discourses are practices (see [language and truth](language-and-truth#foucault)). It cannot mean what a community says about itself. Foucault's archaeology depends on that difference, since it claims to describe rules of which the speakers who followed them were unaware. The second result is that every constituted fact has a *base*, namely the fact that the relevant practice is going on, in such and such a form, among such and such people. The base is something that people can investigate, get wrong, and be surprised by. [Section 6](#base) asks what standing the base itself has.
 
@@ -487,6 +509,8 @@ The distinction carries over from justice to fact. A fact is constituted by a pr
 
 The four tests are not independent criteria that happen to agree, since each states a consequence of the one relation. If a fact's holding just is the practice's treating things so, then the verdict of the practice cannot diverge from the fact (procedure), the fact varies exactly as the practice does (change), the fact does only what the participants do (mediation), and the fact has no nature beyond the practice (depth). When the tests give different answers about a case, therefore, more than one thing is making the fact hold, and the way the tests divide shows what the several things are.
 
+Deleuze and Guattari drew the line between the third relation and the fourth in 1980, with a court as their example. What is done to the accused before the sentence and after it they call "actions-passions affecting bodies," whereas "the transformation of the accused into a convict is a pure instantaneous act or incorporeal attribute that is the expressed of the judge's sentence" (1987 [1980]: 80–81). They credit the distinction to the Stoics, who "distinguished between the actions and passions of bodies" and "incorporeal acts" (86). A transformation of this kind is, they say, "recognizable by its instantaneousness, its immediacy, by the simultaneity of the statement expressing the transformation and the effect the transformation produces" (81), which is the mark that the change test uses. Their account departs from this entry's in holding that every statement effects such a transformation, so that constituting would be what language does in general and would not be one relation among four. The entry on [Deleuze and Guattari](deleuze-guattari#incorporeal) sets out their account and [argues](deleuze-guattari#compliance) that the general thesis fails, because an order, a relayed report, and a declaration each have conditions of success, and these are conditions of truth. It also cautions that the line between conferring a status on a body and forming the body is this encyclopedia's and is not drawn in their words. The comparison was proposed in a [test of this entry](continental-tests-4#incorporeal).
+
 ### Cases {#cases}
 
 The table applies the tests to a set of examples. "Yes" in a column means that the fact behaves as a constituted fact would.
@@ -516,6 +540,14 @@ Most facts of interest are compounds, and the tests are chiefly useful for takin
 The demotion of Pluto is a clear example. Resolution 5A of the International Astronomical Union defined a planet as a body that "is in orbit around the Sun," is massive enough to have become "nearly round," and "has cleared the neighbourhood around its orbit" (IAU 2006). The definition was adopted by a vote of the astronomers present and could have been different. Resolution 6A, which declared that Pluto is a "dwarf planet" under the new definition, passed by 237 votes to 157 with 17 abstentions. That Pluto travels among many other bodies of the Kuiper belt was not voted on. The sentence "Pluto is not a planet" is thus true partly because of a decision and partly because of the Kuiper belt, and the change test separates the two parts: in August 2006 the first changed and the second did not.
 
 Race is a harder and more important example. On Haslanger's account (2012) a race is a social position: to belong to a race is to be treated in certain ways because of bodily features that are taken as signs of ancestry. On that account a person's race involves facts of three different classes. The bodily features and the ancestry are not constituted. The position, meaning the treatment that people with those features receive, is constituted by a practice, and it passes the change test in a way that the history of American law makes vivid, since a person's legal race could differ from one state to the next. And the differences in health and wealth that result from the position are caused. The society's own account of what it is doing, that it is sorting people by a natural kind, is false, which makes race the standard case of a fact that practice constitutes and that the practitioners misdescribe.
+
+The cases so far are public statuses and classifications of other people. A [test of this entry](continental-tests-4#avowal) proposed two cases in the first person on which the tests give different answers.
+
+The first is confession as Foucault describes it. In the practice he reconstructs, the truth about a person "was constituted in two stages: present but incomplete, blind to itself, in the one who spoke, it could only reach completion in the one who assimilated and recorded it" (1978 [1976]: 66), and the act of confessing was held to change the one who confessed, since it "exonerates, redeems, and purifies him" (62). The interpreter's verdict settled what the confession meant, which is how a constituted fact behaves under the procedure test. The practitioners also held that there was a hidden nature for the verdict to be right about, and the depth test counts that against constitution. The case divides into parts already described. To have been classified as a case of a kind is a status, and what the person then becomes is caused by the classification ([section 3](#looping-assessed)). Exoneration, in the sense in which a confessor can grant it, is a status conferred by someone with standing. The hidden nature that the interpreter claimed to read is the part of the practitioners' account that Foucault denies.
+
+The second case is harder. Merleau-Ponty holds that "speech, in the speaker, does not translate ready-made thought, but accomplishes it," and that until thinkers have formulated their thoughts they are "in a kind of ignorance" of them (1962 [1945]: 178, 177). Take people who say what they think on a matter that they had not yet put into words. Their sincere formulation settles what they think, as a verdict settles that a defendant stands convicted, and yet what they go on to do can show that they think otherwise, whereas nothing a defendant goes on to do can show that the verdict was not given. The obvious division is into a state that was there before the saying, which the saying reports and can misreport, and a commitment undertaken in the saying, which is a status. Merleau-Ponty denies that there was anything determinate beforehand for the saying to report.
+
+This entry's assessment is that the case divides on either view, though into different parts. If the earlier state left nothing open, the saying reports it and the obvious division stands. If it left a good deal open, as Merleau-Ponty holds, it still cannot have left everything open. Speakers reject formulations as not what they meant before they find one that they accept, and the conduct that later contradicts an avowal expresses dispositions that the speaker already had. The earlier state therefore excludes some formulations, and the speaker's acceptance of one of the others settles the matter within the range that remains, as a court's ruling settles a question that the law had left open. The range is not constituted. The settlement is a commitment, which is a status, and the words in which it is made have their meanings from general usage, so that what the speaker now thinks depends in part on a practice (see [semantic externalism](semantic-externalism)). How much the earlier state leaves open is an empirical question, and the entry on [language and thought](language-and-thought) lists the experiment that would bear on it as not yet done (its problem [language-and-thought-p9](language-and-thought#language-and-thought-p9)). Neither case is a fact that cannot be divided, so the question whether there is such a fact stays open, and it is listed with the entry's open problems.
 
 A universal constructionist will object that the tests assume we can tell a change in a practice from a change in the thing, and that this is the very point in dispute. The tests do assume it, and what they show is correspondingly limited. By the standards that any inquirer in fact uses, including the sociologist and the historian of science, the facts in the first rows of the table respond to changes in practice in a way that the facts in the last rows do not, so the distinction is at least not one that a realist brings in from outside. Whether the whole arrangement might nonetheless be constituted at some deeper level is the question of [section 6](#global-thesis).[^quine]
 
@@ -635,7 +667,7 @@ On the idealist's own account, then, the basic facts are these: that there are s
 
 The thesis that would remain is a strange one. It would say that whatever a community needs in order to exist, including bodies, air, and light, is not constituted, while whatever it does not need, such as mountains and bacilli, is constituted by its practice. No one has offered a reason for drawing a line there, and the four tests, applied case by case, put mountains and bacilli on the same side as bodies and air.
 
-A defender can retreat to the transcendental reading, on which bodies and sounds are, like everything else, items in the world that language opens up. The entry on [language and truth](language-and-truth#ancestrality) argues that this turns language into what Foucault called an "empirico-transcendental doublet" (1970 [1966]: 318), something that is at once an object in the world and the source of the world's being a world. The argument from the medium shows why the doubling cannot be avoided. The language that does the transcendental work has to be the same one that people speak aloud to each other, because no other language is communal.
+A defender can retreat to the transcendental reading, on which bodies and sounds are, like everything else, items in the world that language opens up. The entry on [language and truth](language-and-truth#ancestrality) argues that this turns language into what Foucault called an "empirico-transcendental doublet" (1970 [1966]: 318), something that is at once an object in the world and the source of the world's being a world. The argument from the medium shows why the doubling cannot be avoided. The language that does the transcendental work has to be the same one that people speak aloud to each other, because no other language is communal. A defender who answers that the language behind the world is a different thing, with no speakers, has given up the thesis under discussion, which calls that language communal and cultural, and owes a reason for calling something a language that nobody speaks or hears.
 
 The two main questions of this encyclopedia meet at this point. Linguistic idealism was attractive partly because it seemed to escape the predicament of the solitary mind by starting from the community. But a community is given to its members only by way of their senses, so that a philosophy which starts from the community has already assumed the existence of other bodies.
 
@@ -659,7 +691,9 @@ In each of these the claim is that a whole society is mistaken about what kind o
 
 The universal thesis cannot allow such work to be what it claims to be. If every fact, including the fact that race is a social position, held only by being constituted in some discourse, then the reifying society would be right according to its discourse and the critic right according to hers, and there would be no sense in which the critic had found anything out. And if truth is an illusion, the critic's claim that the society is deceived is no better placed than the belief she criticizes. This entry's claim is accordingly that local constructionism and universal constructionism are not a weaker and a stronger version of one view. The local claims are discoveries about particular facts, and they presuppose that there is an unconstructed truth about which facts are constructed. The universal thesis denies that presupposition. A constructionist therefore has to choose between them, and the critical tradition from Berger and Luckmann to Haslanger has every reason to keep the local claims. (See also the entry on [truth](truth).)
 
-A defender of the universal thesis can reply, with Rorty, that the critic is not reporting a discovery and is recommending a better vocabulary, one in which we stop calling these arrangements natural. That position is consistent. On it, premise (0) no longer describes an error, nobody was ever wrong about race or gender, and the recommendation has to be argued on grounds of usefulness to people who find the old vocabulary useful. Latour's worry in 2004 was that he had helped to teach this lesson to people he did not want to have it.
+Foucault is the author most often credited with combining critique and the denial of truth, and his best-known work of critique is a case of what the claim describes. The first volume of *The History of Sexuality* describes a century that took sexuality to be a natural fact which its science was slowly uncovering, and it says that the century was wrong about what its own practice was doing: "Sexuality must not be thought of as a kind of natural given which power tries to hold in check, or as an obscure domain which knowledge tries gradually to uncover. It is the name that can be given to a historical construct" (1978 [1976]: 105). Of a category that the period's medicine introduced he writes that sodomy "was a category of forbidden acts," whereas the homosexual of the nineteenth century "became a personage, a past, a case history, and a childhood" (43). These sentences are put forward as true of the period, against what the period believed about itself, and in *The Archaeology of Knowledge* Foucault accepts the name of positivist for descriptions of this kind (1972 [1969]: 125). The book therefore has the form that critique was said above to require, and it could not have that form if truth were an illusion. The entry on [language and truth](language-and-truth#foucault) gives his own statements that he did not deny truth, and a [test of this entry](continental-tests-4#critique) sets out the passages quoted here.
+
+A defender of the universal thesis can reply, with Rorty, that the critic is not reporting a discovery and is recommending a better vocabulary, one in which we stop calling these arrangements natural. That position is consistent, but it is not the position of the critics named above, each of whom says that a society was mistaken. On Rorty's view premise (0) no longer describes an error, nobody was ever wrong about race or gender, and the recommendation has to be argued on grounds of usefulness to people who find the old vocabulary useful. Latour's worry in 2004 was that he had helped to teach this lesson to people he did not want to have it.
 
 ## Language models {#language-models}
 
@@ -679,11 +713,13 @@ One much-cited result needs to be reclassified in this light. Li and colleagues 
 
 ### Form without standing {#standing}
 
-To constitute a fact it is not enough to produce the words. Among Austin's conditions for a successful performative is that the persons and the circumstances be appropriate for invoking the procedure (1962: 15). A verdict is a verdict only when a court delivers it, and a sentence with the form of a verdict that is produced by anyone else constitutes nothing.
+To constitute a fact it is not enough to produce the words. Among Austin's conditions for a successful performative is that the persons and the circumstances be appropriate for invoking the procedure (1962: 15). A verdict is a verdict only when a court delivers it, and a sentence with the form of a verdict that is produced by anyone else constitutes nothing. Deleuze and Guattari, who discuss Austin in the chapter cited [above](#four-tests), give the requirement in an example: "Anybody can shout, 'I declare a general mobilization,' but in the absence of an effectuated variable giving that person the right to make such a statement it is an act of puerility or insanity, not an act of enunciation" (1987 [1980]: 82).
 
 Language models produce the forms of constituting acts fluently, because the forms belong to general usage. In *Mata v. Avianca* (2023), lawyers submitted a brief containing citations to judicial decisions that a chatbot had supplied. The citations had the right form, with parties, courts, reporters, and dates. The decisions did not exist, and the court sanctioned the lawyers. The episode is usually described as a model getting its facts wrong. It is more exactly a case of the third class above. The existence of a precedent is a status made by the act of a court, and the model had only the usage that determines what a precedent looks like.
 
 The same analysis applies to what a model produces in its own name. A model can generate the text of a promise, a diagnosis, an authorization, or a grade. Whether any of these is what its text says it is depends on whether the model, or the organization that deploys it, has the standing that the practice requires, and standing is itself a status, which the practice confers and the text cannot. Whether language models can make promises or assertions is therefore not settled by examining what they produce. It is a question about what status human practices have conferred, or will confer, on what they produce, and the answer may differ from one practice to another. (The entry on [language and truth](language-and-truth#machine-subject) discusses the machine as a subject.)
+
+The entry on [Deleuze and Guattari](deleuze-guattari#hearsay) draws the same conclusion about models from their account of language, on which a statement effects nothing until an arrangement of bodies and institutions takes it up. Their account of what statements do begins from Austin's, so the agreement of the two entries is not independent support for the conclusion.
 
 ### Looping through machines {#machine-looping}
 
@@ -705,9 +741,11 @@ The case of Ramses II should be cited as a supposition and not as a finding. The
 
 The universal thesis fails on grounds that do not beg the question against it. Constitution needs a bearer, a base, and consequences that the constituting practice does not supply. A communal language needs several speakers and a medium that all of them can perceive. And the critical use of social construction needs the possibility that a whole community is wrong about what kind of fact it faces. Clause (c) of thesis 6, that truth is an illusion, would take from constructionism the one thing its critical use requires.
 
-Several questions are left open, and the ones that could be settled by a proof, an experiment, or a search of texts are listed with the entry's results. Three others are too large for that list. The first is whether consequence is at bottom a matter of practice. The argument of [section 6](#base) assumed with Quine and Popper that it is not, and a conventionalist about logic and mathematics will reject the assumption. The second is where moral facts fall. The procedure test asks whether there is a criterion of right conduct apart from the procedures of a community, which is the question in dispute between constructivists and realists in ethics, and the tests state that dispute without settling it. The third concerns the mind. Being in pain, or believing something, may be partly constituted by the practice of saying so, and if it is, some of the facts about a person's own mind are constituted by a practice and others are not. The entry on [self-knowledge](self-knowledge) takes that question up.
+Several questions are left open, and the ones that could be settled by a proof, an experiment, or a search of texts are listed with the entry's results. Three others are too large for that list. The first is whether consequence is at bottom a matter of practice. The argument of [section 6](#base) assumed with Quine and Popper that it is not, and a conventionalist about logic and mathematics will reject the assumption. The second is where moral facts fall. The procedure test asks whether there is a criterion of right conduct apart from the procedures of a community, which is the question in dispute between constructivists and realists in ethics, and the tests state that dispute without settling it. The third concerns the mind. Being in pain, or believing something, may be partly constituted by the practice of saying so, and if it is, some of the facts about a person's own mind are constituted by a practice and others are not. [Section 4](#mixed) tries the tests on two cases of this kind, confession and the avowal of what one thinks, and finds that both divide. The general question belongs to the entry on [self-knowledge](self-knowledge#avowals).
 
 [^hacking]: Quotations from Hacking 2007 follow the text of the lecture as its author circulated it. They are given without page numbers because that text is paginated differently from the *Proceedings*. In the passage on interactive kinds the circulated text reads "reject idea."
+
+[^publicness]: Heidegger gives a reason why general agreement is no evidence that a community has understood what it does. "Publicness proximally controls every way in which the world and Dasein get interpreted, and it is always right," and it is right, on his account, not because it has a privileged relation to things but "because it is insensitive to every difference of level and of genuineness" (1962 [1927]: 127 in the pagination of the German edition). The public interpretation prevails, that is, because it does not look closely. The passage was pointed out and matched against the translation in a [test of this entry](continental-tests-4#critique).
 
 [^quine]: Quine (1936) argued that the truths of logic cannot be true by convention alone, and in later work he doubted that any sentence can be divided into a part made true by language and a part made true by the world. The tests proposed here do not divide sentences. They ask what happened to a fact, or what would happen to it, when a practice changed and the rest of the world did not, and for cases such as the vote of 2006 that question has a documented answer.
 
@@ -730,10 +768,13 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Chhem, Rethy K., Pierre Schmit, and Clément Fauré, 2004, "Did Ramesses II Really Have Ankylosing Spondylitis? A Reappraisal," *Canadian Association of Radiologists Journal*, 55(4): 211–217.
 - Cooper, Rachel, 2004, "Why Hacking Is Wrong about Human Kinds," *British Journal for the Philosophy of Science*, 55(1): 73–85.
 - Davidson, Donald, 1991, "Three Varieties of Knowledge," in A. Phillips Griffiths (ed.), *A. J. Ayer: Memorial Essays*, Cambridge: Cambridge University Press, pp. 153–166.
+- Deleuze, Gilles, and Félix Guattari, 1987 [1980], *A Thousand Plateaus: Capitalism and Schizophrenia*, Brian Massumi (trans.), Minneapolis: University of Minnesota Press.
 - Desroches-Noblecourt, Christiane, 1996, *Ramsès II: La véritable histoire*, Paris: Pygmalion.
 - Einheuser, Iris, 2006, "Counterconventional Conditionals," *Philosophical Studies*, 127(3): 459–482.
 - Feldtkeller, Ernst, Ernst-Martin Lemmel, and Anthony S. Russell, 2003, "Ankylosing Spondylitis in the Pharaohs of Ancient Egypt," *Rheumatology International*, 23(1): 1–5. doi:10.1007/s00296-002-0242-7
 - Foucault, Michel, 1970 [1966], *The Order of Things: An Archaeology of the Human Sciences*, London: Tavistock.
+- Foucault, Michel, 1972 [1969], *The Archaeology of Knowledge*, A. M. Sheridan Smith (trans.), New York: Pantheon.
+- Foucault, Michel, 1978 [1976], *The History of Sexuality, Volume 1: An Introduction*, Robert Hurley (trans.), New York: Pantheon.
 - Geach, P. T., 1969, *God and the Soul*, London: Routledge & Kegan Paul.
 - Goodman, Nelson, 1978, *Ways of Worldmaking*, Indianapolis: Hackett.
 - Goodman, Nelson, 1984, "Notes on the Well-Made World," *Partisan Review*, 51(2), beginning at p. 276. First published in *Erkenntnis*, 19 (1983): 99–107. Page references are to the printing of 1984.
@@ -743,6 +784,7 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Hacking, Ian, 2007, "Kinds of People: Moving Targets," *Proceedings of the British Academy*, 151: 285–318.
 - Haslanger, Sally, 2003, "Social Construction: The 'Debunking' Project," in Frederick F. Schmitt (ed.), *Socializing Metaphysics: The Nature of Social Reality*, Lanham, MD: Rowman & Littlefield, pp. 301–325.
 - Haslanger, Sally, 2012, *Resisting Reality: Social Construction and Social Critique*, Oxford: Oxford University Press.
+- Heidegger, Martin, 1962 [1927], *Being and Time*, John Macquarrie and Edward Robinson (trans.), New York: Harper & Row. Cited by the pagination of the German edition, which the translation gives in its margins.
 - Hindriks, Frank, and Francesco Guala, 2015, "Institutions, Rules, and Equilibria: A Unified Theory," *Journal of Institutional Economics*, 11(3): 459–480.
 - Khalidi, Muhammad Ali, 2010, "Interactive Kinds," *British Journal for the Philosophy of Science*, 61(2): 335–360.
 - Khalidi, Muhammad Ali, 2015, "Three Kinds of Social Kinds," *Philosophy and Phenomenological Research*, 90(1): 96–112.
@@ -762,6 +804,7 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Mahowald, Kyle, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, and Evelina Fedorenko, 2024, "Dissociating Language and Thought in Large Language Models," *Trends in Cognitive Sciences*, 28(6): 517–540. doi:10.1016/j.tics.2024.01.011
 - Mallon, Ron, 2024, "Naturalistic Approaches to Social Construction," in Edward N. Zalta and Uri Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*. URL = <https://plato.stanford.edu/entries/social-construction-naturalistic/>
 - *Mata v. Avianca, Inc.*, 2023, 678 F. Supp. 3d 443 (S.D.N.Y. June 22, 2023).
+- Merleau-Ponty, Maurice, 1962 [1945], *Phenomenology of Perception*, Colin Smith (trans.), London: Routledge & Kegan Paul.
 - Merton, Robert K., 1948, "The Self-Fulfilling Prophecy," *The Antioch Review*, 8(2): 193–210.
 - Popper, Karl R., 1968, "Epistemology Without a Knowing Subject," in B. van Rootselaar and J. F. Staal (eds.), *Logic, Methodology and Philosophy of Science III*, Amsterdam: North-Holland, pp. 333–373.
 - Prentice, Deborah A., and Dale T. Miller, 1993, "Pluralistic Ignorance and Alcohol Use on Campus: Some Consequences of Misperceiving the Social Norm," *Journal of Personality and Social Psychology*, 64(2): 243–256.

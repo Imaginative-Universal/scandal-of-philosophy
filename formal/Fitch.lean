@@ -212,6 +212,20 @@ theorem unrestricted_collapse (R : W → W → Prop) (k : Knowledge W)
   rw [hEq] at hv
   exact (k.distrib q (fun x => x = w) w hv).1
 
+/-- The fourth limit in the opening comment, as a theorem. A proposition here
+is a set of situations, so distribution makes knowledge closed under
+entailment: if `p` entails `q` and `p` is known, then `q` is known. The proof
+uses the two axioms by which propositions true in the same situations are one
+proposition. The statement and the proof are from the first audit by another
+company's model. -/
+theorem distrib_gives_closure (k : Knowledge W) (p q : Proposition W)
+    (hpq : ∀ w, p w → q w) : ∀ w, k.K p w → k.K q w := by
+  intro w hkp
+  have heq : p = (fun x => p x ∧ q x) :=
+    funext (fun x => propext ⟨fun hp => ⟨hp, hpq x hp⟩, fun h => h.1⟩)
+  rw [heq] at hkp
+  exact (k.distrib p q w hkp).2
+
 end Scandal.Fitch
 
 /-! ## Axiom report -/
@@ -228,3 +242,5 @@ open Scandal.Fitch in
 #print axioms restriction_blocks_fitch
 open Scandal.Fitch in
 #print axioms unrestricted_collapse
+open Scandal.Fitch in
+#print axioms distrib_gives_closure

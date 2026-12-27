@@ -15,6 +15,7 @@ layout: default
 </section>
 <div class="wrap home">
   <section>
+    {% include video.html name="kants-scandal" title="The scandal of philosophy." caption="A three-minute introduction to the question that gave this encyclopedia its name." %}
     <h2>Entries</h2>
     {% assign list = site.entries | sort: "title" %}
     {% for e in list %}

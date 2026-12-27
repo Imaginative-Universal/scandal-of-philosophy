@@ -242,6 +242,29 @@ theorem regress_exit :
      rw [← h2, h1]
      exact Nat.lt_succ_self x)⟩⟩
 
+/-- The third way out without a fact that depends on itself, stated by the
+first audit from another company's model, whose proof is used here. Two facts
+and two vocabularies. Each fact holds relative to one vocabulary, and that
+vocabulary's being in use is the other fact. Conditions (1) and (2) hold, the
+dependence is not grounded, and no fact depends on itself. This is closer
+than `circle_exit` to the reply that language and world depend on each
+other. -/
+theorem mutual_circle_exit :
+    ∃ S : Setting,
+      S.EveryFactRelative ∧ S.UseIsFact ∧ ¬ S.Grounded ∧
+      (∃ _ : S.Fact, True) ∧ (∀ x, ¬ S.DependsOn x x) := by
+  let S : Setting :=
+    { Fact := Bool, Vocabulary := Bool, RelativeTo := fun x v => v = !x, useFact := some }
+  refine ⟨S, fun x => ⟨!x, rfl⟩, fun _ v _ => ⟨v, rfl⟩, ?_, ⟨true, trivial⟩, ?_⟩
+  · intro hwf
+    have hacc : ∀ b : Bool, Acc (fun y x => S.DependsOn x y) b := hwf.apply
+    have loop : ∀ b : Bool, Acc (fun y x => S.DependsOn x y) b → False := fun b h =>
+      Acc.rec (motive := fun _ _ => False)
+        (fun x _ ih => ih (!x) ⟨!x, rfl, rfl⟩) h
+    exact loop true (hacc true)
+  · rintro x ⟨v, rfl, hv⟩
+    cases x <;> injection hv with h <;> cases h
+
 end Scandal.LanguageAndTruth.Dependence
 
 /-! ## Axiom report -/
@@ -262,3 +285,5 @@ open Scandal.LanguageAndTruth.Dependence in
 #print axioms circle_exit
 open Scandal.LanguageAndTruth.Dependence in
 #print axioms regress_exit
+open Scandal.LanguageAndTruth.Dependence in
+#print axioms mutual_circle_exit
