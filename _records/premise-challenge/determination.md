@@ -10,9 +10,15 @@ The editor ruled on the three points of the ruling sheet in the project's main c
 2. **What item 3 asks: (b).** It has to be one of the great questions. The affirmative's second case therefore does not stand on an instance from outside the fifteen. By its own concession it then rests on its argument about item 2.
 3. **Whether the negative's obstacle is shown: (b).** It is not shown for all fifteen. The editor called it "a forecast even though Quine's observation is a good one."
 
+## Three of the four results, stated at 22:07 UTC
+
+The editor's words: "yes to resolved. yes to classified. no that classification alone counts as solving a question."
+
+The session that coordinates the project read these as: resolution affirmed, classification affirmed, and classification alone is not solving. The organizer records them so, and will ask the editor to confirm the first two when the rest is in, because the rules give five possible results for each and the editor's words name none of the five.
+
 ## Still to be stated
 
-The four results that the rules ask for: resolution; classification; whether classification is solving; and Conditions 1, 2, and 5.
+Conditions 1, 2, and 5: for each, that it stands, that it is false, or that the point is open.
 
 ## For the record of condition 7
 
