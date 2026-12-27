@@ -262,11 +262,22 @@ def main():
                 y = dict(zip(chrono, perm))
                 as_big += spearman(ds, [abs(y[a] - y[b]) for a, b in pairs]) >= obs - 1e-12
             p = as_big / len(perms)
+            # description only (chronogpt-sources.md): the kind of text changes at 2013
+            def block(l):
+                return years[l] >= 2013
+            within = [dist[(a, b)] for a, b in pairs if block(a) == block(b)]
+            between = [dist[(a, b)] for a, b in pairs if block(a) != block(b)]
+            mean = lambda v: sum(v) / len(v) if v else None
             B[measure] = {"spearman": obs, "p": p, "permutations": len(perms), "mean_distance": sum(ds) / len(ds),
-                          "effect": bool(obs > 0 and p <= 0.0125)}
+                          "effect": bool(obs > 0 and p <= 0.0125),
+                          "mean_within_blocks": mean(within), "mean_between_blocks": mean(between),
+                          "distances": {f"{years[a]}-{years[b]}": dist[(a, b)] for a, b in pairs}}
             print(f"- {measure}: mean distance between two models {sum(ds) / len(ds):.3f}; rank correlation of "
                   f"distance with years apart {obs:+.2f}; one-sided p = {as_big}/{len(perms)} = {p:.4f}"
-                  + (" (a date effect by the protocol's rule)" if B[measure]["effect"] else ""))
+                  + (" (a date effect by the protocol's rule; see chronogpt-sources.md for what it can show)"
+                     if B[measure]["effect"] else "")
+                  + (f"; mean distance within the blocks before and after 2013 {mean(within):.3f}, between them "
+                     f"{mean(between):.3f}" if within and between else ""))
         summary["group_b"] = B
 
     with open(os.path.join(dirname, "open-summary.json"), "w") as f:
