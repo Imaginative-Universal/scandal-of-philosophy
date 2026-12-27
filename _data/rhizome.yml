@@ -63,6 +63,12 @@ claims:
   external-world-c18: { for: "d7cc46", label: "A relay of momentary states could carry the past" }
   external-world-c19: { for: "43df22", label: "Whatever carried my past was not something I was aware of" }
   external-world-c20: { for: "a89804", label: "Stroud's substitution fails against the revised trace argument" }
+  external-world-c21: { for: "259011", label: "The doubt about existence needs my evidence to be the same if nothing else existed" }
+  external-world-c22: { for: "478ca5", label: "I do not know my own states first, and their contents depend on other things" }
+  external-world-c23: { for: "975b75", label: "If I know my past, something besides my representations differed with it" }
+  external-world-c24: { for: "acae8b", label: "Putting a belief in place of what carried the past does not block the argument" }
+  external-world-c25: { for: "36461c", label: "Demon, vat, and simulation all put something behind my experience" }
+  external-world-c26: { for: "c64929", label: "Realism follows from structure and a lifelong source, without Kant's premise about space" }
   grounding-problem-c1: { for: "bd4155", label: "'Grounding' names four different relations" }
   grounding-problem-c2: { for: "162f5a", label: "A model's words inherit their reference from us" }
   grounding-problem-c3: { for: "536fac", label: "Putnam's case against the machine conflicts with his own view of reference" }
