@@ -15,6 +15,8 @@ layout: default
 </section>
 <div class="wrap home">
   <section>
+    {% include video.html name="kants-scandal" title="The scandal of philosophy." caption="A three-minute introduction to the question that gave this encyclopedia its name." %}
+    <p class="film"><a href="{{ '/films/' | relative_url }}">All the films</a></p>
     <h2>Entries</h2>
     {% assign list = site.entries | sort: "title" %}
     {% for e in list %}
@@ -30,6 +32,7 @@ layout: default
       {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}<li><a href="{{ method.url | relative_url }}">How the project works</a></li>{% endif %}
       <li><a href="{{ '/contents/' | relative_url }}">Table of contents</a></li>
       <li><a href="{{ '/map/' | relative_url }}">Map of the arguments</a></li>
+      <li><a href="{{ '/films/' | relative_url }}">Films</a></li>
       <li><a href="{{ '/books/' | relative_url }}">Books, by date</a></li>
       <li><a href="{{ '/terms/' | relative_url }}">Terms</a></li>
       {% include show_ledger.html %}{% if show_ledger %}

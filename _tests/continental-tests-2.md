@@ -216,7 +216,7 @@ consciousness-c17 (phenomenological description cannot by itself exclude experie
 
 ## Proposed changes to the ledgers {#changes}
 
-The entry threads own their ledgers. These are proposals.
+Each entry decides for itself what to change in its ledger. These are proposals.
 
 **self-knowledge**
 

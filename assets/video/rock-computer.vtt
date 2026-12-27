@@ -1,120 +1,120 @@
 WEBVTT
 
-00:00:02.800 --> 00:00:07.810
+00:00:02.200 --> 00:00:07.120
 Some philosophers say that having a mind
 is a matter of running the right program.
 
-00:00:07.810 --> 00:00:12.000
+00:00:07.120 --> 00:00:11.380
 Then we need to know what it takes
 for a physical thing to run a program.
 
-00:00:12.000 --> 00:00:13.890
+00:00:12.140 --> 00:00:13.970
 Here is a simple answer.
 
-00:00:13.890 --> 00:00:16.680
+00:00:13.970 --> 00:00:16.650
 A program goes through a series of states.
 
-00:00:16.680 --> 00:00:20.280
+00:00:16.650 --> 00:00:20.450
 A thing runs the program if each
 of its own states can be matched
 
-00:00:20.280 --> 00:00:24.530
+00:00:20.450 --> 00:00:24.880
 with a state of the program, and they
 follow one another in the right order.
 
-00:00:24.530 --> 00:00:28.320
+00:00:25.370 --> 00:00:29.150
 Hilary Putnam proved that this
 answer allows far too much.
 
-00:00:28.320 --> 00:00:31.840
+00:00:29.150 --> 00:00:32.790
 Take a short program that
 goes through the states A, B,
 
-00:00:31.840 --> 00:00:36.450
+00:00:32.790 --> 00:00:37.080
 A, B. Now take a rock,
 and watch it for four seconds.
 
-00:00:36.450 --> 00:00:39.630
+00:00:37.080 --> 00:00:40.260
 The rock is never in exactly
 the same state twice,
 
-00:00:39.630 --> 00:00:42.500
+00:00:40.260 --> 00:00:43.110
 because light and heat
 keep changing it a little.
 
-00:00:42.500 --> 00:00:46.760
+00:00:43.640 --> 00:00:47.940
 Use the letter A for the states of the
 rock in the first second and the third.
 
-00:00:46.760 --> 00:00:50.370
+00:00:47.940 --> 00:00:51.410
 Use the letter B for its states
 in the second and the fourth.
 
-00:00:50.370 --> 00:00:56.030
+00:00:51.410 --> 00:00:56.950
 Now the rock goes through A, B,
 A, B, and so it runs the program.
 
-00:00:56.030 --> 00:00:58.980
+00:00:56.950 --> 00:00:59.900
 The same trick works for
 any program of this kind.
 
-00:00:58.980 --> 00:01:02.590
+00:00:59.900 --> 00:01:03.750
 If having a mind were only that,
 every rock would have one.
 
-00:01:02.590 --> 00:01:04.960
+00:01:04.640 --> 00:01:07.080
 So something has to be added.
 
-00:01:04.960 --> 00:01:08.490
+00:01:07.080 --> 00:01:10.670
 A real computer does more than
 pass through a series of states.
 
-00:01:08.490 --> 00:01:12.320
+00:01:10.670 --> 00:01:14.480
 Its program also says what it would
 do if the input were different.
 
-00:01:12.320 --> 00:01:15.170
+00:01:14.480 --> 00:01:17.180
 If you press another key,
 something else happens.
 
-00:01:15.170 --> 00:01:17.010
+00:01:17.180 --> 00:01:19.040
 Nothing like that is true of the rock,
 
-00:01:17.010 --> 00:01:19.910
+00:01:19.040 --> 00:01:21.910
 because its letters were
 written down afterward.
 
-00:01:19.910 --> 00:01:22.510
+00:01:22.480 --> 00:01:25.030
 David Chalmers added a further condition.
 
-00:01:22.510 --> 00:01:24.090
+00:01:25.030 --> 00:01:26.630
 The program has parts,
 
-00:01:24.090 --> 00:01:27.680
+00:01:26.630 --> 00:01:30.130
 and each part must be matched with
 a separate part of the machine.
 
-00:01:27.680 --> 00:01:29.780
+00:01:30.130 --> 00:01:32.300
 The rock fails this as well.
 
-00:01:29.780 --> 00:01:32.160
+00:01:33.220 --> 00:01:35.560
 Now look at what the conditions are about.
 
-00:01:32.160 --> 00:01:36.310
+00:01:35.560 --> 00:01:39.750
 They concern how the thing would behave,
 and what separate parts it has.
 
-00:01:36.310 --> 00:01:41.040
+00:01:39.750 --> 00:01:44.590
 Those are facts about the physical object,
 and the program does not supply them.
 
-00:01:41.040 --> 00:01:43.650
+00:01:45.280 --> 00:01:47.940
 So the essay concludes
 that a program alone
 
-00:01:43.650 --> 00:01:46.310
+00:01:47.940 --> 00:01:50.560
 does not settle which things have a mind.
 
-00:01:46.310 --> 00:01:50.830
+00:01:50.560 --> 00:01:55.350
 Someone who says that it does must
 also say what counts as running it.

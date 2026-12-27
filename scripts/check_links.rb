@@ -13,6 +13,7 @@ pages.each do |file, html|
     next if link =~ /\A(?:[a-z]+:|\/\/)/i
     count += 1
     path, anchor = link.split("#", 2)
+    path = path.sub(/\?v=\h+\z/, "")  # the mark from _plugins/fingerprint.rb
     if path.to_s.empty?
       target = file
     elsif path.start_with?("#{base}/")

@@ -166,6 +166,16 @@ connections:
   why: "Two replies to the charge that discussion adds nothing to philosophy, one from what a disputation can and cannot test and one from what any ordered argument has to assume."
 - between: [disputation#proposals, historicism#changes]
   why: "Two entries that end by proposing changes to this project's method, one from the history of the disputation and one from the objection that questions have dates."
+- between: [functionalism#counterfactuals, quaestio-language-model-consciousness#n1]
+  why: "Maudlin's machine with idle parts, explained in one entry. In the other, two models argue over a new version of it, a recorded run with a routine that is never called."
+- between: [consciousness#indicators, quaestio-language-model-consciousness#a2]
+  why: "One section sets out which marks of consciousness have been found in language models. In the other, one side argues that having them is enough and the other side disputes it."
+- between: [consciousness#verdict, quaestio-language-model-consciousness#answer]
+  why: "The essay's own verdict on present language models, beside the result of a disputation that ended with neither side having made out its case."
+- between: [functionalism#replacement, quaestio-language-model-consciousness#a1]
+  why: "Two extensions of the argument from gradual replacement, one from a person to a lookup machine and the other from a network that learned by acting to one trained on text."
+- between: [disputation#concessions, quaestio-language-model-consciousness#method]
+  why: "One section asks what it is worth when a language model concedes a point. The other reports a disputation in which one side tested its concessions first and the other side did not."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

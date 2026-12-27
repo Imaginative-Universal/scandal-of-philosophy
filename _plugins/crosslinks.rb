@@ -15,8 +15,8 @@ module Crosslinks
   # Text where a term is never linked: headings, links, quotations, tables, code, rollover notes,
   # and words in italics that open a paragraph, which label it.
   CLOSED = %r{<(script|style|a|button|table|h[1-6]|blockquote|figure|figcaption|pre|code|sup|strong)\b.*?</\1>|(?<=<p>)<em>.*?</em>|<span class="gloss">.*?</span></span>}m
-  # The end matter of an entry: its ledger, positions, bibliography and notes.
-  BACK = '<section class="back'
+  # Where the text of an entry ends and its end matter begins: ledger, positions, bibliography, notes.
+  BACK = %r{</div>\s*(?:<p class="explicit"|<div class="after">)}
   HEADING = %r{<h([234]) id="([^"]+)"[^>]*>(.*?)</h\1>}m
 
   Page = Struct.new(:slug, :title, :url, :head, :parts, :tail)

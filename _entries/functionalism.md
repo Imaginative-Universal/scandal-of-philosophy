@@ -1,10 +1,10 @@
 ---
 title: "Minds and Machines: Functionalism and Computation"
 slug: functionalism
-summary: "Functionalism says that a mind is a matter of organization and could be realized in a machine. This entry sets out the doctrine and the arguments about it, from Leibniz's mill and the Chinese room to Gödel, and argues that everything turns on two choices the doctrine leaves open: the grain of organization and the relation of realization."
+summary: "Functionalism says that a mind is a matter of organization and could be realized in a machine. This entry sets out the doctrine and the arguments about it, from Leibniz's mill and the Chinese room to Gödel, and argues that everything turns on three choices the doctrine leaves open: the grain of organization, where the organization ends, and the relation of realization."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-27
 authors: []
 related:
   - consciousness
@@ -12,6 +12,7 @@ related:
   - self-knowledge
   - language-and-thought
   - semantic-externalism
+  - phenomenology
   - structuralism
 positions:
   - author: Leibniz
@@ -19,6 +20,16 @@ positions:
     year: 1714
     stance: "No machine perceives, at any scale; perception belongs to a simple substance."
     section: mill
+  - author: Husserl
+    work: Ideas
+    year: 1913
+    stance: "Consciousness would remain if the world of things were nullified; immanent being needs no thing in order to exist."
+    section: extent
+  - author: Merleau-Ponty
+    work: Phenomenology of Perception
+    year: 1945
+    stance: "The subject of perception is a body with capacities for dealing with things, and consciousness is first an 'I can.'"
+    section: extent
   - author: Turing
     work: Computing Machinery and Intelligence
     year: 1950
@@ -29,6 +40,11 @@ positions:
     year: 1951
     stance: "Either the mind surpasses every machine or some arithmetical problems are absolutely unsolvable."
     section: disjunction
+  - author: Gödel
+    work: The Modern Development of the Foundations of Mathematics in the Light of Philosophy
+    year: 1961
+    stance: "New axioms keep becoming evident from the meaning of the basic concepts, and a machine cannot imitate that."
+    section: godel-verdict
   - author: Lucas
     work: "Minds, Machines and Gödel"
     year: 1961
@@ -45,6 +61,11 @@ positions:
     stance: "If I am a machine, I cannot know which machine I am."
     reply: Rejects Lucas
     section: lucas
+  - author: Dreyfus
+    work: What Computers Can't Do
+    year: 1972
+    stance: "Intelligent behavior needs a body with needs in a situation that matters to it, so programs of rules and stored facts will fail at common sense."
+    section: finer-grain
   - author: Block
     work: Troubles with Functionalism
     year: 1978
@@ -62,6 +83,11 @@ positions:
     stance: "Intelligence depends on internal processing, and a lookup machine has none."
     reply: Rejects Turing
     section: china-brain
+  - author: Block
+    work: Advertisement for a Semantics for Psychology
+    year: 1986
+    stance: "The roles that fix a thought's narrow content stop at the skin, and reference is a second factor."
+    section: extent
   - author: Putnam
     work: Representation and Reality
     year: 1988
@@ -137,6 +163,7 @@ claims:
     objections:
       - "Scope, whether the thesis concerns thought or experience, is a third index, and some disputes turn on it."
       - "A functionalist may hold that the right grain and relation are fixed by the true psychology, so that there is one thesis after all, not yet fully stated."
+      - "A test from the phenomenological tradition found a place that the claim does not name, the extent of the organization (continental-tests-4#extent). The entry accepts the finding and states it as functionalism-c13. The claim stands for the disputes it lists."
   - id: functionalism-c2
     claim: "Every condition that makes implementation non-trivial is a condition on the physical system that the computation does not supply, so that \"the right computation suffices for mind\" is in every case the claim that some physical structure suffices."
     level: 1
@@ -222,6 +249,8 @@ claims:
       - "Chalmers (1996a: 258–259): to place belief below the grain of organization is to tie content to substrate by an arbitrary rule. The entry accepts this as a reason from the theory of judgment, external to the replacement argument."
       - "If concepts of experience are partly constituted by experience, sameness of judgment cannot be established before sameness of experience, and the reduction is circular for judgments so understood."
       - "The premise that sound judgment and experience do not come apart on a large scale is disputed (Block 2023; Schwitzgebel 2024)."
+      - "From the encyclopedia's disputation on language models, by the side arguing that a model cannot be conscious: the third premise counts the costs of letting experience vary where judgment is fixed and none of holding it fixed there. A system has an organization only through what its parts would have done on inputs that did not occur, so if judgment is fixed by organization and experience goes with judgment, being conscious during an interval depends on what did not happen, which Maudlin's supervenience thesis denies (1989: 409). The reasoning then shows only that one of three must go: the dependence of judgment on organization, its tie to experience, or the thesis (quaestio-language-model-consciousness-c1). The entry accepts this. The objection holds against the reasoning at every grain alike, Chalmers's included, so the claim that the argument carries a grain over and cannot choose one stands, and what the argument yields at any grain is conditional on giving up the thesis. The entry has no argument that the thesis is the one to give up. An answer to quaestio-language-model-consciousness-p1 would bear on it."
+      - "The same objection offers the anesthetized brain, which keeps its structure and loses an activity, as support for the thesis. The entry does not accept that part. The case shows that the activity is needed, which the functionalist also holds, and no observed case has the activity without the structure."
   - id: functionalism-c8
     claim: "A view that places mind below the grain of cognitive architecture holds either that the fine-grained property is needed for the function, which engineering can test, or that it is not, in which case the view must accept systems of sound judgment with no experience or place judgment at the fine grain with no account of why judgment depends on it."
     level: 5
@@ -235,6 +264,7 @@ claims:
     objections:
       - "A biological theorist may hold that there is no judgment without experience, so that no separate account of judgment is owed."
       - "The fine-grained property may be needed for the function in practice though not in principle, a third reading the fork does not separate."
+      - "The phenomenological critique of artificial intelligence (Dreyfus 1972) is an earlier case of the first reading, and its forecast was tested as the claim says (continental-tests-4#forecast). For views about extent the second reading costs less, since they can say why judgment belongs where they place it (functionalism-c14)."
   - id: functionalism-c9
     claim: "A language model shares no complete organization with a person at any grain, so the principle of organizational invariance and the replacement arguments do not apply to it; and the premise that made the step from judgment to experience plausible is undercut for a system whose reports of experience are explained by training on human reports."
     level: 5
@@ -249,6 +279,9 @@ claims:
     objections:
       - "Nobody yet knows what organization a model's activity has at the grain of architecture, and it may prove closer to ours than its construction suggests."
       - "An explanation of the reports by training does not exclude their also being caused by states of the kind they report."
+      - "From the encyclopedia's disputation on language models, by the side arguing that a model can be conscious: the second premise ignores evidence of a workspace and of the monitoring of beliefs inside pretrained models (Gurnee et al. 2026; Steinmetz Yalon et al. 2026). The premise cites the first of these and counts such findings as properties shared with a brain, which fall short of a complete organization at a grain. The first objection above grants that more may be found. The entry has read only the abstract of the second study."
+      - "From the same side: the fourth premise concerns what a system says, and an inference to experience can rest on a system's monitoring of its own perceptual states (Lau 2022). That inference is an argument from a theory of consciousness and no part of the replacement argument, so the claim does not exclude it. Whether such monitoring is the organization that matters is the question of grain, which the claim leaves where it was."
+      - "A third point from that side, that a model distilled from a conscious digital agent would share its states, assumes an exact match that its author had conceded its sources do not supply, as the organizer of the disputation notes."
   - id: functionalism-c10
     claim: "The argument of Lucas and Penrose is valid given three premises: that the idealized mathematician's output is sound, that the mathematician knows this under every correct specification of what produces the output, and that the mathematician could know of a machine that it produces the output. No ground has been given for the second that does not assume the mind is no machine, and no mathematical act the argument cites is beyond a machine."
     level: 1
@@ -264,6 +297,7 @@ claims:
       - "Penrose: to doubt the soundness of the whole of mathematical conviction is to doubt mathematics."
       - "Lucas: the argument is a contest with a particular machine and needs no idealization. The entry's reply is in section 6.3."
       - "The three-premise form is the entry's reconstruction and has not been checked against a formal system of epistemic arithmetic."
+      - "Husserl's principle that every originary intuition is a source of authority for knowledge (Ideas, section 24), to which Gödel looked after 1959, might ground the second premise without any assumption about machines. The reply is that the principle warrants each proposition within the limits in which it is given and never the whole of what would be accepted, and that it gives nothing under the description 'the output of this machine' (continental-tests-4#evidence)."
   - id: functionalism-c11
     claim: "A mathematical system made of a fallible proposer and a proof checker separates the two properties that the Gödel argument requires of a single system, being the whole source of what is asserted and being sound; the theorems apply to the checker and not to the proposer, and human mathematics is divided in the same way."
     level: 5
@@ -289,6 +323,43 @@ claims:
     objections:
       - "Whether a model has the capacity or only its outputs is disputed (see the entry on the grounding problem)."
       - "A linear fit to brain responses can arise for reasons other than shared representation."
+  - id: functionalism-c13
+    claim: "The functionalist schema has a third place, the extent of the organization: whether its inputs and outputs are taken at the nerves, at the surface of the body, or at the things a person deals with. No choice of grain fills it, and read with narrow extent the schema is false of beliefs about outer things at every grain."
+    level: 5
+    status: claimed
+    premises:
+      - "Coarsening an organization groups components and merges states, and neither operation moves the boundary at which inputs and outputs are taken."
+      - "A person looking at a cup, and a brain supplied from a recording with the same signals, have one organization at the neural grain with inputs taken at the nerves and different organizations with inputs taken at the things perceived (continental-tests-4#extent)."
+      - "Block (1986: 636) distinguishes conceptual roles that are \"long-armed\" from the \"short-armed\" roles of a two-factor theory, and the distinction can be drawn at any grain."
+      - "semantic-externalism-c1 and semantic-externalism-c3: what a speaker's words are true of is not fixed by the speaker's internal states alone, and a brain that had always been in a vat would not have the beliefs I have."
+    section: extent
+    depends_on: [semantic-externalism-c1, semantic-externalism-c3]
+    objections:
+      - "A two-factor theorist confines the schema to a narrow component of content and treats reference as a further relation (Block 1986). The claim then holds only of beliefs as individuated by what they are about."
+      - "The example assumes that an organization can be specified with inputs at the nerves. A functionalist who denies that such a specification gives an organization will reject it (continental-tests-4#limits)."
+      - "Sprevak (2009) argues that a grain coarse enough to admit Martians cannot stop at the skin, so grain may constrain extent though it does not fix it."
+  - id: functionalism-c14
+    claim: "The replacement argument does not settle the extent at which experience is fixed. A view that makes experience depend on a system's surroundings has what the views that place it at a fine grain lack, an independently supported account of why judgment would change when the surroundings are replaced, so neither horn of Chalmers's dilemma is implausible for it."
+    level: 5
+    status: claimed
+    premises:
+      - "Chalmers (1996a: 259): fading qualia would require \"a bizarre relationship between belief contents and physical states\" or beings \"massively mistaken about their own conscious experiences despite being fully rational.\""
+      - "A series that replaces a person's surroundings by a device delivering the same signals leaves the organization inside the body unchanged at every step."
+      - "On externalist accounts what a judgment is about depends on the judger's surroundings and history (semantic-externalism-c1). A subject that has always been supplied by the device has judgments about other things than the person's (semantic-externalism-c3), and the difference follows a rule that was argued for on other grounds."
+      - "At the steps just after a replacement the subject's words keep their reference, so a subject who judges that a cup is before it is mistaken as the subject of a hallucination is, and the absence of the cup explains the mistake."
+      - "The replacement argument yields the sufficiency of an organization only where that organization fixes judgment (functionalism-c7)."
+    section: extent
+    depends_on: [functionalism-c7, functionalism-c13]
+    objections:
+      - "Judgments about one's own experience may be narrow even if judgments about cups are wide, and the argument would then apply to them as before."
+      - "Block's Inverted Earth (1990) is a direct argument that what experience is like stays fixed while surroundings and content change. The claim concerns the replacement argument and does not answer Block's."
+      - "Dreams give experience with the body nearly cut off from its surroundings, which favors narrow extent at a time and leaves the historical form of the wide view standing."
+      - "The asymmetry with views about grain is as strong as the externalism it borrows and no stronger."
+      - "The entry made no search of the literature for this argument, and it may have been given before."
+      - "Said of one judgment at one time, the third and fourth premises conflict. A test assigned them to different steps of the series: the error to the steps just after a replacement, and the difference of content to a subject long or always supplied by the device (continental-tests-4#extent-claims). The premises now say so, and the wording of the claim is unchanged."
+      - "Husserl held that consciousness would remain if the world of things were nullified (Ideas, section 49), so the phenomenological tradition is divided about extent, and its founder is against the wide view (continental-tests-4#extent-claims)."
+      - "In the encyclopedia's disputation on language models the side arguing that a model can be conscious pressed the first and third objections above: externalism fixes what beliefs about outer things are true of and not judgments about the present quality of experience, and in dreams and hallucination experience remains while the objects are absent. The entry's answers are as before. The claim leaves the first open. The second favors narrow extent at a time and does not decide against the views on which a history of dealings with things is what matters."
+      - "From the same side: a model coupled to sensors and effectors does not end at text, and selection in training gives the states of a text-trained model the function of tracking outer things (Coelho Mollo and Millière 2026). The claim concerns what the replacement argument settles and denies neither. The first is the case that functionalism-p12 asks about. On the second, the tie to things still runs through text, and the entry's section on language models now says so."
 problems:
   - id: functionalism-p1
     question: "Can the merging series be stated and proved for networks of finite-state components: that replacing any block by a device with the same interface behavior preserves the behavior of the whole, and that the series ends in a machine of one component?"
@@ -350,22 +421,35 @@ problems:
     test: "Check the Latin of the Commentatio de anima brutorum (1710) against Latta's translation, and survey the letters to Bayle and the New Essays. A passage restricting the argument to coarse machines would remove the first premise of functionalism-c4."
     bears_on: [functionalism-c4]
     status: open
+  - id: functionalism-p11
+    question: "Does Gödel, in the draft of 1961, the lecture of 1951, or the conversations that Wang reports, argue from the evidence with which axioms are given to the soundness of everything the mind would accept, or does he only assert it?"
+    kind: textual
+    test: "The passages, with their premises listed. In the draft of 1961 (Collected Works III: 385) he says that the becoming evident of new axioms is what a machine cannot imitate, and he gives no argument in that place. An argument that did not assume the mind is no machine would supply the second premise of functionalism-c10."
+    bears_on: [functionalism-c10]
+    status: open
+  - id: functionalism-p12
+    question: "Is there a capacity that a system whose inputs and outputs are text lacks, that the same system gains when it is given sensors and effectors, and that training on more text does not supply?"
+    kind: experiment
+    test: "Compare matched models with and without dealings with things on tasks about what objects can be used for, of the kind reviewed in the entry on phenomenology (its section on Dreyfus). A lasting difference would support the reading on which wide extent is needed for the function. Its absence would leave the wide views with the second reading alone."
+    bears_on: [functionalism-c8, functionalism-c14]
+    status: open
 ---
 
 Functionalism is the view that a mental state is the kind of state it is because of what it does: what brings it about, what it brings about, and how it is connected with the other states of the same system. The view took its modern form in the 1960s from the computing machine, whose states are defined by a table of transitions and can be built out of relays, valves, or transistors. If functionalism is true, a mind could be made of something other than nerve cells, and whether a machine thinks, understands, or feels would depend on how the machine is organized and on nothing else about it. Since 2022 that question has been asked about systems that exist.
 
 This entry sets out the doctrine and the main arguments about it: the argument from multiple realizability, the problem of saying when a physical system implements a computation, Leibniz's mill, Searle's Chinese room and Block's nation of China, the replacement arguments of Chalmers, and the argument of Lucas and Penrose from Gödel's theorems. It supports the entry on [consciousness](consciousness), which treats the hard problem and the scientific theories and reaches a verdict on machines. The question of what a language model's words mean, to which Searle's argument has also been applied, belongs to the entry on [the grounding problem](grounding-problem).
 
-The entry takes a side on a question that the literature usually leaves implicit, namely at what grain of organization the mind is supposed to be preserved. A person can be described as a single device with inputs and outputs, as a cognitive architecture of a few dozen interacting parts, as a network of some eighty-six billion neurons, or as a chemical system, and each description gives an organization that another system might share. Functionalism says nothing definite until one of these is chosen, and until it is said what relation a physical system must bear to an organization in order to have it. The entry argues for six claims of its own, which are marked where they occur:
+The entry takes a side on a question that the literature usually leaves implicit, namely at what grain of organization the mind is supposed to be preserved. A person can be described as a single device with inputs and outputs, as a cognitive architecture of a few dozen interacting parts, as a network of some eighty-six billion neurons, or as a chemical system, and each description gives an organization that another system might share. Functionalism says nothing definite until one of these is chosen, until it is said where the organization ends (at the nerves, at the skin, or at the things a person deals with), and until it is said what relation a physical system must bear to an organization in order to have it. The entry argues for seven claims of its own, which are marked where they occur:
 
-1. "Functionalism" names a family of theses indexed by those two choices, and the disputes over the Chinese room, the nation of China, digital simulation, and machine consciousness are disputes about one or both of them ([section 6.1](#family)).
+1. "Functionalism" names a family of theses indexed by those choices, and the disputes over the Chinese room, the nation of China, digital simulation, and machine consciousness are disputes about one or both of them ([section 6.1](#family)).
 2. No condition that makes implementation more than trivial is computational. Each is a constraint on the physical system, so that "the right computation suffices for mind" always says that some physical structure suffices ([section 2.5](#physical-constraint)). The same problem has reappeared in the study of neural networks, where it limits what can be meant by saying that a model has a given internal organization ([section 2.4](#abstraction)).
 3. The mill, the room, and the nation give the same result at every grain, the grain of neurons included, as Leibniz said of his own argument. They are therefore no evidence about which grain suffices ([section 3.5](#inspection)).
 4. Chalmers's replacement argument, the strongest argument that some organization suffices for experience, shows that experience is fixed at whatever grain a subject's judgments are fixed, and it cannot show which grain that is. The entry argues this with a series of systems, here called the merging series, that leads by small steps from a person to Block's lookup machine with behavior preserved throughout ([section 4.3](#replacement)).
 5. The argument from Gödel fails, for a reason that can be stated exactly ([section 5.4](#godel-verdict)).
-6. A language model shares no complete organization with a person at any grain. What it shares are partial properties, so the question about it is one of similarity, and no argument for the invariance of mind under sameness of organization applies to it ([section 4.7](#language-models)).
+6. A language model shares no complete organization with a person at any grain. What it shares are partial properties, so the question about it is one of similarity, and no argument for the invariance of mind under sameness of organization applies to it ([section 4.8](#language-models)).
+7. Where the organization ends is a third choice, and no choice of grain makes it. For thought, the externalism argued elsewhere in this encyclopedia has made it already. For experience it is open, and the replacement argument does not close it ([section 4.6](#extent)).
 
-Sections 1 to 3 and section 5 mostly report, and the entry's own assessments are marked. Section 4 contains a test of four claims made by the entry on consciousness, which was written at the same time.
+Sections 1 to 3 and section 5 mostly report, and the entry's own assessments are marked. Section 4 contains a test of four claims made by the entry on consciousness, which was written at the same time. The entry has in turn been tested from the phenomenological tradition ([continental-tests-4](continental-tests-4#functionalism)). No claim failed. The seventh claim was added in response and was then tested itself ([continental-tests-4](continental-tests-4#extent-claims)), and the passages that changed say so. Three of its claims have also drawn objections from the two sides of the encyclopedia's disputation on language models. They are recorded in the ledger, and the one the entry cannot answer is in [section 6.3](#objections).
 
 ## Functionalism {#functionalism}
 
@@ -387,7 +471,7 @@ The versions of functionalism differ first in where the specification of roles c
 
 *Analytic functionalism* is the version of Lewis and Armstrong, in which the roles are fixed by what everyone knows about the mind. *Psychofunctionalism*, a name due to Block (1978), takes the roles from scientific psychology instead, so that the states are whatever the best theory of human cognition says they are. The first is tied to common sense and the second to one species, and Block's dilemma of [section 4.1](#liberalism-chauvinism) starts from that difference.
 
-A further question is what the mental state is: the role, or what occupies it. On the first answer, pain is the property of having some state or other that does the work of pain, and a Martian with a hydraulic nervous system has the same property we have. On the second, pain in us is a neural state and pain in the Martian is a hydraulic one, and the word picks out different things in different populations (Lewis 1980). The difference matters in [section 4.6](#grain-test), where it gives the identity theorist a reply to an argument about self-knowledge.
+A further question is what the mental state is: the role, or what occupies it. On the first answer, pain is the property of having some state or other that does the work of pain, and a Martian with a hydraulic nervous system has the same property we have. On the second, pain in us is a neural state and pain in the Martian is a hydraulic one, and the word picks out different things in different populations (Lewis 1980). The difference matters in [section 4.7](#grain-test), where it gives the identity theorist a reply to an argument about self-knowledge.
 
 *Teleological* versions understand "function" as biologists do, as what a thing was selected for, and hold that a state has its role only in a system with the right history (Lycan 1987). They connect with the theories of content discussed in the entry on [the grounding problem](grounding-problem#teleosemantics).
 
@@ -467,7 +551,9 @@ Maudlin concludes that three claims cannot all be true: that implementing the co
 
 Some accept this. Colin Klein (2008) argues that the dispositions of a system are grounded in its actual structure, so that the idle copies are part of how Olympia actually is. Chalmers's account implies the same, since it defines implementation by what the system would do. Integrated information theory, which is no form of functionalism, agrees on this one point, since it holds that an inactive neuron that could have fired contributes to experience (Tononi and Koch 2015). Mark Bishop (2009) presses the other way. If what happens during the run is all that matters, then by Putnam's construction every open system implements the run, and the functionalist is committed to a mind in every rock.
 
-The same question arises for a recording. A film of a brain's activity passes through the same sequence of states and supports no counterfactuals. Nobody holds that the film is conscious. What excludes it is the difference between a state that is computed from its predecessors and a state that is merely displayed after them, and the counterfactual requirement is the only statement of that difference the functionalist has. [Section 4.7](#language-models) returns to the point, because the systems now in use are routinely run in ways that replace computing with retrieval.
+The same question arises for a recording. A film of a brain's activity passes through the same sequence of states and supports no counterfactuals. Nobody holds that the film is conscious. What excludes it is the difference between a state that is computed from its predecessors and a state that is merely displayed after them, and the counterfactual requirement is the only statement of that difference the functionalist has. [Section 4.8](#language-models) returns to the point, because the systems now in use are routinely run in ways that replace computing with retrieval.
+
+This encyclopedia's [disputation on whether a language model can be conscious](quaestio-language-model-consciousness#premise) came down to the third of Maudlin's claims. The side arguing that a model cannot be conscious affirmed it. The other side held that the dispositions its condition requires are exercised during a run, as when a transistor is held off by the numbers being added, and the first side answered that what such a transistor exercises is its not conducting under those numbers. The exchange stopped there. The disputation's first open problem asks whether carrying out a computation can be told from replaying one by what takes place during the run alone. The same claim of Maudlin's is an objection to the reasoning of [section 4.3](#replacement), and [section 6.3](#objections) takes it up.
 
 ### The same problem inside a network {#abstraction}
 
@@ -621,7 +707,9 @@ Integrated information theory does not fit in one row. It is liberal about what 
 
 Block (1978) gave the first statement of the problem. A functional theory must specify the organization that suffices for mind, and it can take the specification from common sense or from scientific psychology. Taken from common sense, the organization is abstract enough to be realized by the nation of China, and the theory is too liberal. Taken from the psychology of human beings, it includes details of human memory, attention, and learning that a Martian of evident intelligence might lack, and the theory is chauvinist, in that it denies minds to things that have them. The same difficulty arises for inputs and outputs. If they are specified physically, as light on a retina and the movement of limbs, creatures with other senses and other bodies are excluded. If they are specified abstractly, an economy with the right pattern of transactions is included. Block concluded that functionalism has no evident way between the two errors.
 
-The dilemma is a dilemma about grain, and it has been restated several times since. Shevlin's specificity problem ([section 2.4](#abstraction)) is the same dilemma for scientific theories of consciousness. Mark Sprevak (2009) showed that it bears on the extent of the mind as well: an organization coarse enough to count a Martian's stored memories as beliefs also counts the contents of a notebook as beliefs of the person who carries it. In each form the question is which features of the one organization known to go with mind are essential and which are details of how we happen to be built, and the difficulty is that we have one case to go on.
+The dilemma about the organization is a dilemma about grain, and it has been restated several times since. Shevlin's specificity problem ([section 2.4](#abstraction)) is the same dilemma for scientific theories of consciousness. Mark Sprevak (2009) showed that it bears on the extent of the mind as well: an organization coarse enough to count a Martian's stored memories as beliefs also counts the contents of a notebook as beliefs of the person who carries it. In each form the question is which features of the one organization known to go with mind are essential and which are details of how we happen to be built, and the difficulty is that we have one case to go on.
+
+The difficulty about inputs and outputs is only partly one of grain. An abstract specification merges inputs that a physical one keeps apart, and to that degree it is a coarser description. A specification also has to say where the inputs and outputs lie, and no coarsening settles that. The first version of this entry ran the two together, and [section 4.6](#extent) separates them.
 
 ### Organizational invariance {#invariance}
 
@@ -679,7 +767,7 @@ The second consequence is the main result of this section. The replacement argum
 
 The argument is therefore a way of carrying a grain over from judgment to experience, and it does not determine one. A theorist who places experience below the neural grain will place judgment there as well, as Searle does in the passage quoted above, and will say of the system of chips what Chalmers says of the lookup machine: that it works by a different mechanism and does not judge at all. Chalmers calls that position bizarre, on the ground that a change which preserves organization does not change enough to alter what a system believes. The merging series shows what this judgment rests on. Between the person and the lookup machine belief does change while behavior stays the same, and Chalmers accepts the change because the mechanism is different. His opponent says that between the person and the system of chips the mechanism is different too. Which differences of mechanism alter belief is the matter on which the two disagree, and it is a disagreement about grain. The positions are symmetrical, and the replacement argument cannot break the symmetry, because each side accepts its premise for the grain it favors and denies it for the other.
 
-This is progress of a definite kind, and the credit for it is Chalmers's. A question about experience, on which evidence is hard to come by, has been made to depend on a question about judgment, which is a topic in the theory of cognition. Where judgment is fixed is the question Block's psychologism addressed, and the lookup machine settles one case of it. The entry's own view is that there is no reason arising from the nature of judgment to place it below the grain of cognitive architecture. To judge that something is so is to be in a state that is formed by perception and inference, is available to guide speech and action, and is open to revision, and these are relations among a system's states that can hold whatever the states are made of. The theorists who place judgment lower do so because they hold that judgment requires consciousness and that consciousness requires the tissue, which is the thesis in dispute and cannot support itself. If that is right, the replacement argument favors the grain of cognitive architecture over the neural grain as the place where experience is fixed, subject to its premise that sound judgment does not come apart from experience on a large scale. That premise has been questioned by Block and Schwitzgebel, and [section 4.7](#language-models) argues that it fails for one class of systems.
+This is progress of a definite kind, and the credit for it is Chalmers's. A question about experience, on which evidence is hard to come by, has been made to depend on a question about judgment, which is a topic in the theory of cognition. Where judgment is fixed is the question Block's psychologism addressed, and the lookup machine settles one case of it. The entry's own view is that there is no reason arising from the nature of judgment to place it below the grain of cognitive architecture. To judge that something is so is to be in a state that is formed by perception and inference, is available to guide speech and action, and is open to revision, and these are relations among a system's states that can hold whatever the states are made of. The theorists who place judgment lower do so because they hold that judgment requires consciousness and that consciousness requires the tissue, which is the thesis in dispute and cannot support itself. If that is right, the replacement argument favors the grain of cognitive architecture over the neural grain as the place where experience is fixed, subject to its premise that sound judgment does not come apart from experience on a large scale. That premise has been questioned by Block and Schwitzgebel, and [section 4.8](#language-models) argues that it fails for one class of systems.
 
 ### The case for a finer grain {#finer-grain}
 
@@ -690,6 +778,8 @@ Searle's view has been described. Biological views of a more specific kind have 
 *The entry's claim.* Every such view has to say which of two things it holds, and the two have different costs.
 
 On the first, the fine-grained property is needed for the function. Nothing without metabolism, or without the fine structure of neurons, could do what a brain does: perceive, learn, reason, and regulate itself as an animal does. This is a claim about what can be engineered, and it is open to test in the ordinary way. Language models count against its strongest form for language and reasoning, since they do much that had been held to require a body (see the entry on [the grounding problem](grounding-problem)), and they have left it standing for the capacities they lack, such as maintaining a body in a changing environment over a lifetime.
+
+The first reading has an older instance than any of the views just listed, and a clear one, because its author drew the consequence himself. Hubert Dreyfus argued from Heidegger and Merleau-Ponty that intelligent behavior requires a body with needs, in a situation that matters to it, and he forecast that programs built from rules and stored facts would fail wherever a task calls for a sense of what is relevant (Dreyfus 1972). In the introduction to the edition of 1992 he extended a more cautious forecast to neural networks (Dreyfus 1992). The forecast was open to test in the way the first reading requires, and it held for the programs it was first aimed at. A test of this entry identified the critique as a case of the fork ([continental-tests-4](continental-tests-4#forecast)). The entry on [phenomenology](phenomenology#dreyfus) reviews how the forecast has fared since, and finds that the thesis is false of each system taken singly and unrefuted as a thesis about where the competence comes from, since the text a language model learns from was written by people with bodies. On that finding the thesis has become one about the history a system's organization must have, which is a question of extent ([section 4.6](#extent)).
 
 On the second, the fine-grained property is not needed for the function. A system could match us in behavior and in coarse organization without it and would have no experience. This is consistent, and it meets the dilemma that the entry on [consciousness](consciousness#grain) states. Such a view allows two systems alike at the grain of architecture to differ in experience. If the two have the same judgments, the one without experience is the being Chalmers thought implausible, sincere and rational and wrong about everything it takes itself to feel. If they do not have the same judgments, judgment has been placed at the fine grain along with experience. The view then needs an account of why believing that one sees red, as distinct from seeing it, should depend on metabolism or on ion channels, and none of the views listed offers one.
 
@@ -705,6 +795,28 @@ The considerations against are the two halves of Block's dilemma. Read abstractl
 
 The lookup machine and the merging series bear on that last step. For any bounded period a person does have a substitute with the same input and output, though not one that could be built, and Block's machine already takes account of learning within the period, since each reply depends on the whole history. The difference between people and language models on which Hoel's argument rests is thus a difference in whether the substitute is feasible. Whether feasibility should matter to a theory of consciousness is the question Shieber and Aaronson raised about intelligence ([section 3.4](#china-brain)).
 
+### Where the organization ends {#extent}
+
+The dispute about grain takes for granted which system's organization is in question. An organization has inputs and outputs, and the definition at the head of this section does not say where they lie. For a person there are at least three candidates. The inputs can be taken at the nervous system, as the signals that arrive along the sensory nerves, which is where the replacement arguments take them. They can be taken at the surface of the body, as light at the retina and pressure on the skin. Or they can be taken at the things the person deals with, so that an input is a cup within reach and an output is the picking up of it. Call the choice among these the *extent* of the organization, narrow in the first two cases and wide in the third. The distinction has been drawn before under other names. Block, contrasting his own account of content with that of Gilbert Harman (1982, 1987), wrote: "One might speak of Harman's conceptual roles as 'long-armed,' as opposed to the 'short-armed' conceptual roles of the two-factor theorist" (Block 1986: 636).
+
+*The entry's claim.* Extent is a third place in the functionalist schema, and no choice of grain fills it. Coarsening an organization groups components and merges states, and neither operation moves the boundary at which inputs and outputs are taken. At every grain, moreover, there are systems that are alike with narrow extent and unlike with wide. A person looking at a cup, and a brain supplied from a recording with the signals that person's brain receives, have one organization at the neural grain when inputs are taken at the nerves. When inputs are taken at the things perceived the two differ, since no cup figures in the second. The first version of this entry did not mark the place, and it treated the difficulty about inputs and outputs as one of grain. The place was found by a test of the entry from the phenomenological tradition, and the example is the test's ([continental-tests-4](continental-tests-4#extent)).
+
+For thought, this encyclopedia has already filled the place. The entry on [semantic externalism](semantic-externalism#evidence) holds that what a speaker's words are true of is not fixed by the speaker's internal states alone (semantic-externalism-c1), and that a brain which had always been in a vat would have beliefs about other things than mine (semantic-externalism-c3). In Putnam's case of [Twin Earth](semantic-externalism#twin-earth), two speakers are alike in everything that a psychology confined to the body could record, and they mean different things by "water" and so believe different things. If that is right, the schema read with narrow extent is false of beliefs about outer things at every grain, the finest included. Davidson (1987) drew the consequence for history as well. A molecular duplicate of him that came into being by chance would, he held, have no thoughts, because it had no history of acquiring its words in dealings with things and with other speakers. A functionalist about thought therefore has two courses. One is Harman's, on which the roles that define a thought reach to the things it is about. The other is the one Block took in 1986, on which the schema covers a narrow component of content and reference is a second factor, a relation between that component and the world. The second course gives up the claim that organization inside the skin suffices for a person's beliefs.
+
+For experience the place has not been filled, and the positions divide. Chalmers states his principle for narrow extent: "What counts is the brain's abstract causal organization" (1996a: 247). Block's Inverted Earth (1990) is the best-known argument that extent makes no difference to what experience is like. A traveler is fitted with lenses that invert colors and is taken to a planet where the colors of things are inverted and the color words are inverted too, so that he notices nothing. As the years pass, what his words and his states are about comes to be fixed by his new surroundings, and what his experience is like, Block holds, stays as it was. On the other side are views that make experience wide. Representational theories identify what an experience is like with what it represents, and they take what it represents to depend on the surroundings and the history of the system (Dretske 1995; Tye 1995). Sensorimotor theories hold that seeing is a way of exploring one's surroundings, which consists in a grasp of how stimulation changes as one moves (O'Regan and Noë 2001). For standing beliefs, Andy Clark and Chalmers (1998) argued that the realizer can lie partly outside the body, in a notebook that its owner consults as others consult memory, and Clark (2009) has argued that the machinery of experience probably does not extend in the same way.
+
+In the phenomenological tradition the wide view is that of Heidegger and Merleau-Ponty. A knower, in Heidegger's words, is "always 'outside' alongside entities which it encounters" (1927: 62). For Merleau-Ponty the subject of perception is a body occupied with things: "Consciousness is in the first place not a matter of 'I think that' but of 'I can'" (1945 [1962: 137]). The entry on [phenomenology](phenomenology#body) sets these views out. The founder of the tradition is on the other side. Husserl imagined the course of experience ceasing to agree with itself, so that no enduring things were given in it any longer, and concluded that consciousness would be altered and would still exist: immanent being "*nulla 're' indiget ad existendum*," it needs no thing in order to exist (Husserl 1913, section 49). He was no functionalist, and his claim covers the body along with every other thing, but it denies what the wide views assert. Merleau-Ponty denied in turn that the operation on which Husserl's conclusion rests can be carried through: "The most important lesson which the reduction teaches us is the impossibility of a complete reduction" (1945 [1962: xiv]). The first version of this section spoke of the tradition as if it were agreed on the point, and a test of the section corrected it ([continental-tests-4](continental-tests-4#extent-claims)).
+
+The objection to artificial intelligence that Dreyfus drew from Heidegger and Merleau-Ponty has several parts ([section 4.4](#finer-grain)), and one of them is a thesis about extent. It says that the organization that matters has its inputs and outputs at the things dealt with, and that an organization cut off at the surface of the body, or at a stream of symbols, is a different organization however fine its grain. That part of the objection concerns neither grain nor realization, and the schema as this entry first gave it had no place for it.
+
+*The entry's claim.* The replacement argument does not settle extent, and the reason marks a difference between views about extent and views about grain. A series like that of [section 4.3](#replacement) can be made for extent. Replace a person's surroundings, a part at a time, by a device that delivers to the body the signals the surroundings would have delivered. The organization inside the body is the same at every step, and the series ends with the subject of the skeptical arguments, whose whole surroundings are a device. Chalmers's reasoning asks whether experience could change along such a series while the system's judgments stay the same, and it finds both answers unacceptable: either what the system believes is tied to its physical condition by a bizarre rule, or a rational system is massively wrong about its own experience and nothing explains the error. Against a view that puts experience at a fine grain the reasoning has force, because such a view has no account of why judgment should depend on what a system is made of.
+
+Against a view that makes experience wide the reasoning has little force, because such a view has a reply for each part of the series. Take first the steps just after the cup has been replaced. The subject acquired its words and concepts in dealings with cups, so they still refer to cups, and its judgment that a cup is before it is false ([semantic externalism](semantic-externalism#vat-objections)). If seeing a cup involves the cup, the subject's experience has changed as well, and it takes a hallucination for a seeing. This is the second of Chalmers's alternatives, a rational subject mistaken about its own experience, and here the mistake has the explanation that every hallucination has: the cup is absent and the signals are as they would be if it were present. On the representational theories that tie what a state represents to its history, the experience at these steps is unchanged, and the subject is wrong only about the cup. Take next a subject that has always been supplied by such a device, or the subject at the end of the series once it has stayed there for years, if what a subject's states are about shifts with time as Block's own case assumes. Its judgments are about what the device supplies and are true of that, as the entry on semantic externalism holds of a brain that has always been in a vat ([its verdict](semantic-externalism#verdict-skepticism)). This is the first alternative, a difference in what is believed with no difference inside the body. The rule that connects the difference to the surroundings is the conclusion of the externalist arguments, which were given on other grounds, so it is not bizarre. The two replies have to be assigned to different steps, since a judgment that has come to be about what the device supplies is not mistaken about the cup. A test of this claim made the point, and the first version of the paragraph ran the two together ([continental-tests-4](continental-tests-4#extent-claims)).
+
+The fork of [section 4.4](#finer-grain) comes out differently for the same reason. A view on which dealings with things are needed for experience, and are not needed for the function, can place judgment where it places experience and can say why judgment belongs there.
+
+The conclusion is limited. On its premise, the replacement argument shows that experience is fixed wherever judgment is fixed, and this holds for extent as it does for grain. If the judgments at issue are wide, the argument yields the sufficiency of an organization only when the organization is taken with wide extent, and it leaves open whether anything narrower suffices. A defender of narrow extent can reply that judgments about one's own experience, as distinct from judgments about cups, are narrow, and if so the argument applies to them as before. Other considerations bear on the question. Dreams, in which there is experience while the body is nearly cut off from its surroundings, count for narrow extent at a time, and they leave standing the views on which what matters is a history of dealings with things. The entry does not decide the question for experience. Its claim is that the arguments for the sufficiency of organization at the grain of architecture have concerned systems placed as we are, with bodies among things, and that they carry over to a system whose inputs and outputs are text only with a premise about extent that those arguments do not supply.
+
 ### A test of the consciousness entry's claims {#grain-test}
 
 The entry on [consciousness](consciousness) was drafted alongside this one, and it makes four claims about grain that this entry was asked to test. The test was carried out on the claims as first worded, that entry revised three of them in response, and what follows reports the outcome for the revised claims. The identifiers are those of that entry's ledger.
@@ -713,7 +825,7 @@ The entry on [consciousness](consciousness) was drafted alongside this one, and 
 
 *Who denies that a simulation would report as we do (consciousness-c9).* The first wording said that among views denying experience to a digital simulation of a person, only Penrose's denies that the simulation would report experience as the person does. The test found two faults. Interactionist dualism also denies it, since on that view the physical processes that produce speech are not closed under physical law and a simulation of the physics would go wrong. And Penrose's own argument concerns mathematical insight ([section 5.3](#penrose)), so it gives no ground for counting reports of experience among the things a computer could not produce. The revised claim incorporates both points and is correct as it stands.
 
-*The reach of the replacement arguments (consciousness-c10).* The first wording said that the arguments establish invariance only for replacements made in small units. The merging series shows that the size of the unit is not what matters, since a series of the smallest steps can end at a lookup machine. What limits the arguments is whether the organization that constitutes noticing and judging survives the replacement. The revised claim is stated in those terms and draws the consequence that the arguments yield nothing about a system whose reports resemble ours and whose organization of judgment is different. This entry agrees and argues the same point in [section 4.7](#language-models).
+*The reach of the replacement arguments (consciousness-c10).* The first wording said that the arguments establish invariance only for replacements made in small units. The merging series shows that the size of the unit is not what matters, since a series of the smallest steps can end at a lookup machine. What limits the arguments is whether the organization that constitutes noticing and judging survives the replacement. The revised claim is stated in those terms and draws the consequence that the arguments yield nothing about a system whose reports resemble ours and whose organization of judgment is different. This entry agrees and argues the same point in [section 4.8](#language-models).
 
 *What experiment can decide (consciousness-c11).* The claim is that three things cannot be held together: that it is a determinate fact whether a system has experience, that for a system like us at a coarse grain and unlike us at finer ones the fact can be found by experiment alone, and that reports and behavior are fixed at the coarse grain. The test left the claim standing, with a correction to one premise and one limit on its scope. The premise said that every confirmed case of experience is alike at all grains. No two people are alike at the neural grain, so the confirmed cases are alike in kind at each grain and identical at none, and the revision says so. The limit is that views of the first kind distinguished in [section 4.4](#finer-grain), on which the fine grain is needed for the function, do predict differences in behavior, and experiment can test them. The claim holds for views that agree about what every system will do and say.
 
@@ -733,9 +845,11 @@ His sketch imagines a gradual change to a person's organization under which the 
 
 For intelligence, Block's psychologism tells in the model's favor, because a language model is no lookup machine. Its replies are computed, by processes that interpretability research has begun to describe, and it generalizes to cases its makers never listed. The verdict that the machine "has the intelligence of a toaster" depended on the fact that all the work had been done beforehand by the programmers, and that is not true here in the same way: the training data are the work of other minds, and the model's capacity to deal with new cases is its own. Whether the reports a model gives about its own states are connected with those states is a separate question, which has begun to be studied by experiment and is reviewed in the entry on [self-knowledge](self-knowledge#language-models).
 
+Extent adds a further difference ([section 4.6](#extent)). The inputs and outputs of a bare model are strings of text, and the things the text is about never figure among them. Whether its words are nevertheless about those things is treated in the entries on [the grounding problem](grounding-problem#deference) and [semantic externalism](semantic-externalism#language-models). One answer is inheritance: the text was written by people who dealt with the things, and a word can be taken over from them. Another is function: training may select a model's states for tracking what the text describes ([the grounding problem](grounding-problem#teleosemantics)). On either answer the tie to things runs through the text, since nothing else reaches a bare model, and its own organization ends there. A model that is given cameras, tools, or a body has inputs and outputs of another kind, and what extent its organization then has is an empirical matter, as its architecture is.
+
 One feature of these systems makes the problem of [section 2.3](#counterfactuals) a practical one. A deployed model is not always computing. The same prompt can be answered from a stored copy of an earlier answer, parts of a computation are saved and reused, and with the same random seed a whole run can in principle be repeated exactly. An answer served from storage is the recording of Maudlin's argument: the same sequence of symbols appears, and nothing at the time of serving implements the computation. On any account of implementation that requires counterfactuals, a functionalist who held that a model's computation gave rise to experience would have to say that the stored answer does not, though no user could tell the two apart. The case also forces a choice about what the candidate subject is. A file of weights is a program in Searle's sense and in Chalmers's, and both agree that no mere program has a mind. The candidates are particular runs on particular hardware, of which there may be thousands at once, and the characters that a run sustains for the length of a conversation (Shanahan, McDonell, and Reynolds 2023).
 
-What this entry can say about language models is conditional. If mind is fixed at the bottom grain, a model is not a behavioral duplicate of anyone, and the question is how much similarity is enough. If it is fixed at the grain of architecture, the question is empirical and unfinished: which architectural properties a model has, under a stated constraint on the map used to find them ([section 2.4](#abstraction)), and whether those properties are the ones that matter. If it is fixed at a finer grain, or if realization cannot be stacked, no system running on present digital hardware qualifies, whatever its architecture. The best argument the functionalist tradition has does not decide among these. The entry on [consciousness](consciousness#verdict) weighs them and gives a verdict.
+What this entry can say about language models is conditional. If mind is fixed at the bottom grain, a model is not a behavioral duplicate of anyone, and the question is how much similarity is enough. If it is fixed at the grain of architecture, the question is empirical and unfinished: which architectural properties a model has, under a stated constraint on the map used to find them ([section 2.4](#abstraction)), and whether those properties are the ones that matter. If it is fixed at a finer grain, or if realization cannot be stacked, no system running on present digital hardware qualifies, whatever its architecture. On any of the three, if the organization that matters is wide, a model whose inputs and outputs are text lacks part of it whatever goes on inside. The best argument the functionalist tradition has does not decide among these. The entry on [consciousness](consciousness#verdict) weighs them and gives a verdict.
 
 ## Gödel and the mechanist {#godel}
 
@@ -757,7 +871,7 @@ Gödel stated his own conclusion in a lecture of 1951 that was not published in 
 
 The reasoning is as follows. Consider the mathematical statements that the human mind could ever come to know with certainty. If these are exactly the output of some machine, then, since what is known is true, the machine's output is consistent, and the statement of its consistency is a true statement of arithmetic that is not in the output. The mind could then never know it, and the statement would pose a problem that is unsolvable absolutely, by any proof the mind could accept. So either no machine produces what the mind can know, or some arithmetical problems are beyond the mind altogether.
 
-Gödel believed the first alternative, and he was careful to say that the theorems establish only the disjunction. He allowed that there might exist a machine "which in fact is equivalent to mathematical intuition, but cannot be proved to be so" (reported in Wang 1974: 324). The qualification is the point on which the later arguments fail.
+Gödel believed the first alternative, and he was careful to say that the theorems establish only the disjunction. His own ground for the belief was a view about how axioms come to be known, which [section 5.4](#godel-verdict) examines. He allowed that there might exist a machine "which in fact is equivalent to mathematical intuition, but cannot be proved to be so" (reported in Wang 1974: 324). The qualification is the point on which the later arguments fail.
 
 ### Lucas {#lucas}
 
@@ -811,6 +925,16 @@ Nor is any particular mathematical act that the argument cites beyond a machine.
 
 The entry's verdict is that the incompleteness theorems establish Gödel's disjunction, under his idealizations, and Benacerraf's conditional: if my mathematical competence is that of a machine, I cannot know which machine. They do not show that it is not. To show that, one would need an argument that the mind knows its own soundness under every correct description of itself, and the argument would have to be one that does not already assume the mind is no machine. Lucas's appeal to what "we must in any case assume" and Penrose's appeal to the trust on which mathematics depends are the two attempts, and both establish less: that a mathematician is entitled to stand behind each of her proofs. An author can stand behind every sentence of a book and still expect that it contains an error somewhere. A mathematician can be in the same position with respect to the whole of what she will ever claim to have proved, and that position does not conflict with being a machine.
 
+There is a third place to look for a ground, and Gödel looked there. He began to study Husserl in 1959 (Føllesdal 1995: 367), and in a lecture drafted about 1961 and never given he wrote that "there exists today the beginning of a science which claims to possess a systematic method for such a clarification of meaning, and that is the phenomenology founded by Husserl" (Gödel 1961: 383). The meaning to be clarified is that of the basic concepts of mathematics, and Gödel connected the method with the first alternative of his disjunction. In the systematic establishment of the axioms of mathematics, he wrote, new axioms "again and again become evident," and he went on:
+
+> It is not at all excluded by the negative results mentioned earlier that nevertheless every clearly posed mathematical yes-or-no question is solvable in this way. For it is just this becoming evident of more and more new axioms on the basis of the meaning of the primitive notions that a machine cannot imitate. (Gödel 1961: 385)
+
+The passage asserts the first alternative and gives no argument for it. What it adds is an account of where the mind's advantage is supposed to lie, which is in evidence, the givenness of a truth to someone who grasps the concepts in it.
+
+A defender of the second premise could try to build on that account, and a test of this entry from the phenomenological tradition made the attempt ([continental-tests-4](continental-tests-4#evidence)). Husserl's principle is "that every primordial dator Intuition is a source of authority (Rechtsquelle) for knowledge" (Husserl 1913, section 24, in Boyce Gibson's translation). Each proposition the mathematician asserts is given with evidence, the argument runs, so the mathematician knows each to be true, and that knowledge owes nothing to any view about what kind of thing a mathematician is. The argument stops short of the premise at two points. The principle carries a restriction of its own, that what presents itself is to be accepted "only within the limits in which it then presents itself." What is given with evidence is each proposition as it is considered, and the premise concerns the whole of what the mathematician would ever accept, which is never given. The premise also requires knowledge of soundness under a description, as the output of a certain machine. Evidence for each proposition I consider tells me nothing about whether the set a given machine would produce is the set I would accept, and that identity is what Benacerraf showed I could not know.
+
+*The entry's assessment.* Gödel's sentence asks two things of evidence: that it never misleads over the whole series of axioms that will ever become evident, and that the series decides every question. The first is the second premise over again, restricted to axioms, and Husserl's principle does not give it, for the reason just stated. The second Gödel himself puts no higher than "not at all excluded." Without them, what remains is a difference in how axioms are given. A machine of the kind described in [section 5.5](#machine-mathematicians) can also adopt axioms that do not follow from its old ones. On Gödel's account such axioms are evident to the mathematician, and to the machine they are proposals. That is a difference in understanding or experience, which is the question of [section 3](#thought-experiments), and it need not appear in anything that either of them proves.
+
 ### Machine mathematicians {#machine-mathematicians}
 
 When Lucas wrote, a machine that did mathematics was a hypothesis, and he pictured it as a formal system set in motion: it would produce theorems one after another from fixed axioms, and it would be consistent or it would be worthless. Machines that do mathematics now exist, and they are built on a different plan.
@@ -829,11 +953,11 @@ None of this shows that the machines understand what they prove, which is the qu
 
 ### A family of theses {#family}
 
-*The entry's claim.* There is no one thesis that is functionalism. There is a schema with two places to fill:
+*The entry's claim.* There is no one thesis that is functionalism. There is a schema with three places to fill:
 
-> Any system that stands in relation R to the organization a person has at grain g has the mental states of that person.
+> Any system that stands in relation R to the organization a person has at grain g and extent e has the mental states of that person.
 
-The first place takes a grain, from behavior at the bottom to the chemistry of cells. The second takes a relation of realization, from the bare mapping that Putnam showed to be empty, through mappings that must hold counterfactually, between natural states, and component by component, to relations that add a requirement of function or forbid stacking. A third choice, whether the mental states in question are thoughts or experiences, has always been recognized. The first two have usually been left to context.
+The first place takes a grain, from behavior at the bottom to the chemistry of cells. The second takes an extent, from an organization whose inputs and outputs lie at the nerves to one whose inputs and outputs are the things a person deals with. The third takes a relation of realization, from the bare mapping that Putnam showed to be empty, through mappings that must hold counterfactually, between natural states, and component by component, to relations that add a requirement of function or forbid stacking. A further choice, whether the mental states in question are thoughts or experiences, has always been recognized. The three places have usually been left to context. The first version of this entry gave the schema two places, and the place for extent was added after a test of the entry from the phenomenological tradition ([section 4.6](#extent)).
 
 Each of the standing disputes is about one of the places.
 
@@ -847,10 +971,13 @@ Each of the standing disputes is about one of the places.
 | Simulation and duplication; integrated information theory | Relation | Whether realization can be stacked on general-purpose hardware |
 | Biological and metabolic views | Grain | Whether mind is fixed below the neuron |
 | The specificity problem; liberalism and chauvinism | Grain | How much of the human organization is essential |
+| Twin Earth; the brain in a vat | Extent | Whether a duplicate of what is inside the skin shares a person's beliefs |
+| Inverted Earth; representational, sensorimotor, and phenomenological accounts of experience | Extent | Whether what experience is like is fixed inside the skin |
+| The extended mind | Extent, reached from grain | Whether the realizer of a belief can include things outside the body |
 
-At its extremes the schema is false or empty. With the bottom grain it is behaviorism, and Block's machine is a counterexample to that as an account of intelligence. With the bare mapping it holds of everything. With the finest grain and the strictest relation it says that a physical duplicate of a person has that person's mind, which nobody disputes. The theses worth arguing about lie between, and an argument for or against "functionalism" has to say which of them it concerns. Much of the literature on machine consciousness since 2022 consists of authors who accept different instances of the schema and describe their disagreement as one about whether functionalism is true.
+At its extremes the schema is false or empty. With the bottom grain it is behaviorism, and Block's machine is a counterexample to that as an account of intelligence. With the bare mapping it holds of everything. With the finest grain, the widest extent, and the strictest relation it says that a physical duplicate of a person in a duplicate of that person's world, its past included, has that person's mind, which hardly anyone disputes. With narrow extent in place of wide it says that a duplicate of the body would do, and the externalist denies that for thought. The theses worth arguing about lie between, and an argument for or against "functionalism" has to say which of them it concerns. Much of the literature on machine consciousness since 2022 consists of authors who accept different instances of the schema and describe their disagreement as one about whether functionalism is true.
 
-The schema also shows why the case of language models is hard. The schema speaks of a system that has a person's organization at some grain. A language model has part of one, and the question of how much resemblance at which grain is enough is one the schema does not address.
+The schema also shows why the case of language models is hard. The schema speaks of a system that has a person's organization at some grain. A language model has part of one, and the question of how much resemblance at which grain is enough is one the schema does not address. Extent makes a second difficulty. A model's inputs and outputs are text, and if the organization that matters is wide, a model lacks part of it whatever its architecture ([section 4.8](#language-models)).
 
 ### What each argument settles {#scorecard}
 
@@ -866,6 +993,7 @@ The table gives the entry's judgment on each of the arguments reviewed.
 | Fading and dancing qualia | That experience is fixed at whatever grain judgment is fixed, given that the two do not come apart on a large scale | At what grain judgment is fixed |
 | The merging series | That small steps with behavior preserved lead from a person to a lookup machine, so that smallness of steps does not select a grain | Nothing about where judgment is lost along the way |
 | Unfolding and substitution | That experiments on behavior and report cannot support a grain finer than behavior against a rival that predicts the same reports | Whether other evidence can (see the entry on [consciousness](consciousness#underdetermination)) |
+| Twin Earth and the vat | That organization inside the skin does not fix what a person believes about outer things | Whether it fixes what experience is like |
 | Gödel | The disjunction, and that a machine could not know which machine it is | Whether the mind is a machine |
 
 Two of the rows record results that the entry counts as progress beyond the survey. The first is the reduction that the replacement argument achieves once the merging series is set beside it: the question of the grain of experience becomes, on one disputed premise, the question of the grain of judgment. The second is the identification of the implementation problem with the problem of identifying algorithms in neural networks, which makes a thirty-year-old body of philosophical work available to a new science and gives that work its first experimental tests.
@@ -884,15 +1012,19 @@ Two of the rows record results that the entry counts as progress beyond the surv
 
 *Lucas's argument is a challenge and needs no idealization.* Lucas presents his argument as a contest: the mechanist is to produce a machine, and Lucas will find what it cannot prove. On this reading no premise about an idealized mathematician is needed. The reply is that the contest can be won only against a machine known to be consistent. A machine that models Lucas as he is, errors included, is inconsistent, and an inconsistent system proves its own Gödel sentence along with everything else. A machine that models Lucas with his errors removed is one whose consistency neither he nor the mechanist can establish.
 
+*Extent is a matter of content, and functionalism is a theory of states.* It may be said that the schema was only ever meant for states narrowly individuated, and that what those states are about is a further question for the theory of reference. The reply is that the schema speaks of a person's mental states, and a person's beliefs are individuated by what they are about. A functionalism confined to narrow states is a consistent position, and it is the one Block took in 1986. It is a different thesis from the one usually stated, since it no longer says that a system with the right organization believes what we believe ([section 4.6](#extent)).
+
+*The replacement reasoning counts the costs on one side only.* The step from judgment to experience weighs what it would cost to let experience vary where judgment is fixed. It does not weigh what it costs to hold experience fixed there. A system has an organization only through what its parts would have done on inputs that did not arrive ([section 2.3](#counterfactuals)). If judgment is fixed by organization and experience goes with judgment, then whether a system is conscious during an interval depends in part on what did not happen in it, and the third of Maudlin's claims denies that. The objection was put to this entry in that form by the side that argued, in the encyclopedia's [disputation on language models](quaestio-language-model-consciousness#entries), that a model cannot be conscious. Its conclusion is that the reasoning shows only that one of three must be given up: that judgment depends on organization, that experience goes with judgment, or that experience depends only on what takes place. The entry accepts the conclusion. Chalmers's dilemma compares the first two, and a philosopher who holds the third fixed has a reason to let judgment and experience come apart that owes nothing to biology. The objection holds at every grain alike, the neural grain included, so it leaves standing the claim of [section 4.3](#replacement) that the argument carries a grain over from judgment to experience and cannot choose one. What the argument yields at any grain becomes conditional on giving up Maudlin's third claim, as [section 2.3](#counterfactuals) says a functionalist must. The entry does not accept the evidence offered for that claim. A brain under anesthesia keeps its structure and loses experience when it loses an activity, and this shows that the activity is needed, which the functionalist also holds. No observed case has the activity without the structure. A criterion that told carrying out a computation from replaying one by what takes place alone would remove the objection, because an organization would then need nothing that did not happen. The disputation lists the question as its first open problem. The entry has no such criterion and has not shown that there is none.
+
 *A character sustained by a language model may share a person's organization of judgment.* The entry says that a model shares no complete organization with a person. It may be replied that nobody knows what organization a model's activity has at the grain of architecture, and that it may prove to be closer to ours than its construction suggests. The entry agrees that this is open, and two of the problems listed below would bear on it. Its claim is that the arguments for invariance need sameness of organization, which is not on offer, and that the evidential argument from a system's own reports is weakened where the reports were learned from ours.
 
 ### Open questions {#open-questions}
 
-The results ledger at the end of the entry lists ten problems with the tests that would settle them. Four are for proof. The merging series should be formalized and checked by machine, with an audit of whether the formal statement says what [section 4.3](#replacement) says, and the same should be done for the claim that the bottom grain is the coarsest organization that fixes behavior, for Reinhardt's theorem, and for the question of which restrictions on the alignment map make causal abstraction determinate.
+The results ledger at the end of the entry lists twelve problems with the tests that would settle them. Four are for proof. The merging series should be formalized and checked by machine, with an audit of whether the formal statement says what [section 4.3](#replacement) says, and the same should be done for the claim that the bottom grain is the coarsest organization that fixes behavior, for Reinhardt's theorem, and for the question of which restrictions on the alignment map make causal abstraction determinate.
 
-Three are textual. Whether Chalmers states a criterion of grain stronger than the one quoted in [section 4.2](#invariance) anywhere in his work on the subject (1994, 1995a, 1996a, 2011); whether Lucas or Penrose gives an argument for self-known soundness that does not assume the mind is no machine; and whether Leibniz's texts support the claim that his argument was meant to hold at every scale, beyond the one passage quoted here from Latta's notes.
+Four are textual. Whether Chalmers states a criterion of grain stronger than the one quoted in [section 4.2](#invariance) anywhere in his work on the subject (1994, 1995a, 1996a, 2011); whether Lucas or Penrose gives an argument for self-known soundness that does not assume the mind is no machine; whether Gödel, in the draft of 1961 or in the conversations that Wang reports, argues from the evidence of axioms to the soundness of everything the mind would accept; and whether Leibniz's texts support the claim that his argument was meant to hold at every scale, beyond the one passage quoted here from Latta's notes.
 
-Three are for experiment. How much organization does behavior force in systems of feasible size? Block's machine shows that in principle it forces none. If language models of different architecture, trained in different ways to the same competence, turn out to share organization under one fixed constraint on the map, then in practice behavior forces a good deal, and the gap between the bottom grain and the grain of architecture is narrower for real systems than for possible ones. Does the workspace reported in one family of models appear in others under the same method? And can a system without metabolism be built that does what the biological views say requires it, which would decide between the two forms of those views distinguished in [section 4.4](#finer-grain)?
+Four are for experiment. How much organization does behavior force in systems of feasible size? Block's machine shows that in principle it forces none. If language models of different architecture, trained in different ways to the same competence, turn out to share organization under one fixed constraint on the map, then in practice behavior forces a good deal, and the gap between the bottom grain and the grain of architecture is narrower for real systems than for possible ones. Does the workspace reported in one family of models appear in others under the same method? And can a system without metabolism be built that does what the biological views say requires it, which would decide between the two forms of those views distinguished in [section 4.4](#finer-grain)? The fourth is the same question asked about extent: whether a system whose inputs and outputs are text lacks capacities that it gains when it is given dealings with things and that more text does not supply.
 
 ## Bibliography
 
@@ -908,6 +1040,8 @@ Three are for experiment. How much organization does behavior force in systems o
 - Block, N., 1978, "Troubles with Functionalism," in C. W. Savage (ed.), *Perception and Cognition: Issues in the Foundations of Psychology* (Minnesota Studies in the Philosophy of Science, 9), Minneapolis: University of Minnesota Press, 261–325.
 - –––, 1980, "Are Absent Qualia Impossible?" *The Philosophical Review*, 89(2): 257–274.
 - –––, 1981, "Psychologism and Behaviorism," *The Philosophical Review*, 90(1): 5–43.
+- –––, 1986, "Advertisement for a Semantics for Psychology," *Midwest Studies in Philosophy*, 10: 615–678.
+- –––, 1990, "Inverted Earth," *Philosophical Perspectives*, 4: 53–79.
 - –––, 2023, *The Border Between Seeing and Thinking*, New York: Oxford University Press.
 - –––, 2026, "Can Only Meat Machines Be Conscious?" *Trends in Cognitive Sciences*, 30(4): 298–308.
 - Block, N. and J. A. Fodor, 1972, "What Psychological States Are Not," *The Philosophical Review*, 81(2): 159–181.
@@ -925,36 +1059,50 @@ Three are for experiment. How much organization does behavior force in systems o
 - –––, 2011, "A Computational Foundation for the Study of Cognition," *Journal of Cognitive Science*, 12(4): 325–359.
 - Chandaria, S., and thirteen others, 2026, "From Cacophony to Hierarchy: A Principled Framework for Assessing AI Consciousness," arXiv:2609.35618.
 - Churchland, P. M. and P. S. Churchland, 1990, "Could a Machine Think?" *Scientific American*, 262(1): 32–37.
+- Clark, A., 2009, "Spreading the Joy? Why the Machinery of Consciousness Is (Probably) Still in the Head," *Mind*, 118(472): 963–993.
+- Clark, A. and D. J. Chalmers, 1998, "The Extended Mind," *Analysis*, 58(1): 7–19.
+- Coelho Mollo, D. and R. Millière, 2026, "The Vector Grounding Problem," *Philosophy and the Mind Sciences*, 7(1).
 - Cole, D., 1991, "Artificial Intelligence and Personal Identity," *Synthese*, 88(3): 399–417.
 - Copeland, B. J., 1993, "The Curious Case of the Chinese Gym," *Synthese*, 95(2): 173–186.
 - –––, 1996, "What Is Computation?" *Synthese*, 108(3): 335–359.
+- Davidson, D., 1987, "Knowing One's Own Mind," *Proceedings and Addresses of the American Philosophical Association*, 60(3): 441–458.
 - Davis, M., 1993, "How Subtle Is Gödel's Theorem? More on Roger Penrose," *Behavioral and Brain Sciences*, 16(3): 611–612.
 - Dehaene, S. and L. Naccache, 2026, "Does Claude Possess a Conscious Global Workspace?" commentary on Gurnee et al. 2026, manuscript.
 - Dennett, D. C., 1980, "The Milk of Human Intentionality," *Behavioral and Brain Sciences*, 3(3): 428–430.
 - –––, 1987, *The Intentional Stance*, Cambridge, MA: MIT Press.
 - –––, 1991, *Consciousness Explained*, Boston: Little, Brown.
 - Doerig, A., A. Schurger, K. Hess, and M. H. Herzog, 2019, "The Unfolding Argument: Why IIT and Other Causal Structure Theories Cannot Explain Consciousness," *Consciousness and Cognition*, 72: 49–59.
+- Dretske, F., 1995, *Naturalizing the Mind*, Cambridge, MA: MIT Press.
+- Dreyfus, H. L., 1972, *What Computers Can't Do: A Critique of Artificial Reason*, New York: Harper & Row.
+- –––, 1992, *What Computers Still Can't Do: A Critique of Artificial Reason*, Cambridge, MA: MIT Press.
 - Duncan, S., 2012, "Leibniz's Mill Arguments Against Materialism," *The Philosophical Quarterly*, 62(247): 250–272.
 - Feferman, S., 1962, "Transfinite Recursive Progressions of Axiomatic Theories," *The Journal of Symbolic Logic*, 27(3): 259–316.
 - –––, 1995, "Penrose's Gödelian Argument: A Review of *Shadows of the Mind* by Roger Penrose," *Psyche*, 2(7).
 - Findlay, G., W. Marshall, L. Albantakis, I. David, W. G. P. Mayner, C. Koch, and G. Tononi, 2024, "Dissociating Artificial Intelligence from Artificial Consciousness," arXiv:2412.04571.
 - Fodor, J. A., 1974, "Special Sciences (or: The Disunity of Science as a Working Hypothesis)," *Synthese*, 28(2): 97–115.
+- Føllesdal, D., 1995, "Introductory Note to *1961/?," in K. Gödel, *Collected Works, Volume III: Unpublished Essays and Lectures*, S. Feferman and others (eds.), New York: Oxford University Press, 364–373.
 - Geiger, A., D. Ibeling, A. Zur, M. Chaudhary, S. Chauhan, J. Huang, A. Arora, Z. Wu, N. Goodman, C. Potts, and T. Icard, 2025, "Causal Abstraction: A Theoretical Foundation for Mechanistic Interpretability," *Journal of Machine Learning Research*, 26(83): 1–64.
 - Gödel, K., 1931, "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I," *Monatshefte für Mathematik und Physik*, 38: 173–198.
 - –––, 1951, "Some Basic Theorems on the Foundations of Mathematics and Their Implications," in *Collected Works, Volume III: Unpublished Essays and Lectures*, S. Feferman and others (eds.), New York: Oxford University Press, 1995, 304–323.
+- –––, 1961, "The Modern Development of the Foundations of Mathematics in the Light of Philosophy," in *Collected Works, Volume III: Unpublished Essays and Lectures*, S. Feferman and others (eds.), New York: Oxford University Press, 1995, 374–387. A draft of about 1961 for a lecture that was not given, cited by the pages of the English translation.
 - Godfrey-Smith, P., 2009, "Triviality Arguments against Functionalism," *Philosophical Studies*, 145(2): 273–295.
 - –––, 2016, "Mind, Matter, and Metabolism," *The Journal of Philosophy*, 113(10): 481–506.
 - Good, I. J., 1967, "Human and Machine Logic," *The British Journal for the Philosophy of Science*, 18(2): 144–147.
 - Gurnee, W., N. Sofroniew, A. Pearce, and others, 2026, "Verbalizable Representations Form a Global Workspace in Language Models," *Transformer Circuits Thread*, July 2026.
 - Hameroff, S. and R. Penrose, 2014, "Consciousness in the Universe: A Review of the 'Orch OR' Theory," *Physics of Life Reviews*, 11(1): 39–78.
+- Harman, G., 1982, "Conceptual Role Semantics," *Notre Dame Journal of Formal Logic*, 23(2): 242–256.
+- –––, 1987, "(Nonsolipsistic) Conceptual Role Semantics," in E. LePore (ed.), *New Directions in Semantics*, London: Academic Press, 55–81.
+- Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper & Row, 1962. Cited by the pages of the German edition.
 - Hoel, E., 2025, "A Disproof of Large Language Model Consciousness: The Necessity of Continual Learning for Consciousness," arXiv:2512.12802.
 - Hubert, T., R. Mehta, L. Sartran, M. Horváth, G. Žužić, E. Wieser, and others, 2025, "Olympiad-Level Formal Mathematical Reasoning with Reinforcement Learning," *Nature*, 651(8106): 607–613.
+- Husserl, E., 1913, *Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie. Erstes Buch*, Halle: Niemeyer. Translated as *Ideas: General Introduction to Pure Phenomenology* by W. R. Boyce Gibson, London: Allen & Unwin, 1931. Cited by section.
 - Kim, J., 1992, "Multiple Realization and the Metaphysics of Reduction," *Philosophy and Phenomenological Research*, 52(1): 1–26.
 - Klein, C., 2008, "Dispositional Implementation Solves the Superfluous Structure Problem," *Synthese*, 165(1): 141–153.
 - Kleiner, J. and E. Hoel, 2021, "Falsification and Consciousness," *Neuroscience of Consciousness*, 2021(1): niab001.
 - Koellner, P., 2018a, "On the Question of Whether the Mind Can Be Mechanized, I: From Gödel to Penrose," *The Journal of Philosophy*, 115(7): 337–360.
 - –––, 2018b, "On the Question of Whether the Mind Can Be Mechanized, II: Penrose's New Argument," *The Journal of Philosophy*, 115(9): 453–484.
 - Latta, R., 1898: see Leibniz 1898.
+- Lau, H., 2022, *In Consciousness We Trust: The Cognitive Neuroscience of Subjective Experience*, Oxford: Oxford University Press.
 - Leibniz, G. W., 1710, *Commentatio de anima brutorum*, quoted in translation in Leibniz 1898: 228n.
 - –––, 1714, *Monadology*, in Leibniz 1898: 215–271.
 - –––, 1898, *The Monadology and Other Philosophical Writings*, R. Latta (trans.), Oxford: Clarendon Press. Cited from the reprint of 1925.
@@ -972,6 +1120,7 @@ Three are for experiment. How much organization does behavior force in systems o
 - Marr, D., 1982, *Vision*, San Francisco: W. H. Freeman.
 - Maudlin, T., 1989, "Computation and Consciousness," *The Journal of Philosophy*, 86(8): 407–432.
 - Méloux, M., S. Maniu, F. Portet, and M. Peyrard, 2025, "Everything, Everywhere, All at Once: Is Mechanistic Interpretability Identifiable?" in *Proceedings of the Thirteenth International Conference on Learning Representations*; arXiv:2502.20914.
+- Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge & Kegan Paul, 1962.
 - Milinkovic, B. and J. Aru, 2026, "On Biological and Artificial Consciousness: A Case for Biological Computationalism," *Neuroscience & Biobehavioral Reviews*, 181: 106524.
 - Mogensen, A. L., 2025, "How to Resist the Fading Qualia Argument," *Synthese*, 206(5).
 - Moore, E. F., 1956, "Gedanken-Experiments on Sequential Machines," in C. E. Shannon and J. McCarthy (eds.), *Automata Studies*, Princeton: Princeton University Press, 129–153.
@@ -979,6 +1128,7 @@ Three are for experiment. How much organization does behavior force in systems o
 - Nagel, T., 1974, "What Is It Like to Be a Bat?" *The Philosophical Review*, 83(4): 435–450.
 - Nerode, A., 1958, "Linear Automaton Transformations," *Proceedings of the American Mathematical Society*, 9(4): 541–544.
 - Nieder, A., L. Wagener, and P. Rinnert, 2020, "A Neural Correlate of Sensory Consciousness in a Corvid Bird," *Science*, 369(6511): 1626–1629.
+- O'Regan, J. K. and A. Noë, 2001, "A Sensorimotor Account of Vision and Visual Consciousness," *Behavioral and Brain Sciences*, 24(5): 939–973.
 - Penrose, R., 1989, *The Emperor's New Mind*, Oxford: Oxford University Press.
 - –––, 1994, *Shadows of the Mind: A Search for the Missing Science of Consciousness*, Oxford: Oxford University Press.
 - –––, 1996, "Beyond the Doubting of a Shadow: A Reply to Commentaries on *Shadows of the Mind*," *Psyche*, 2(23).
@@ -1016,6 +1166,7 @@ Three are for experiment. How much organization does behavior force in systems o
 - Smart, J. J. C., 1959, "Sensations and Brain Processes," *The Philosophical Review*, 68(2): 141–156.
 - Sprevak, M., 2009, "Extended Cognition and Functionalism," *The Journal of Philosophy*, 106(9): 503–527.
 - –––, 2018, "Triviality Arguments about Computational Implementation," in M. Sprevak and M. Colombo (eds.), *The Routledge Handbook of the Computational Mind*, London: Routledge, 175–191.
+- Steinmetz Yalon, N., A. Goldstein, L. Mudrik, and M. Geva, 2026, "Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models," arXiv:2602.02467.
 - Sutter, D., J. Minder, T. Hofmann, and T. Pimentel, 2025, "The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?" in *Advances in Neural Information Processing Systems 38*; arXiv:2507.08802.
 - Thompson, E., 2007, *Mind in Life: Biology, Phenomenology, and the Sciences of Mind*, Cambridge, MA: Harvard University Press.
 - Tononi, G. and C. Koch, 2015, "Consciousness: Here, There and Everywhere?" *Philosophical Transactions of the Royal Society B*, 370(1668): 20140167.
@@ -1023,6 +1174,7 @@ Three are for experiment. How much organization does behavior force in systems o
 - –––, 1939, "Systems of Logic Based on Ordinals," *Proceedings of the London Mathematical Society*, s2-45(1): 161–228.
 - –––, 1947, "Lecture to the London Mathematical Society on 20 February 1947," in B. E. Carpenter and R. W. Doran (eds.), *A. M. Turing's ACE Report of 1946 and Other Papers*, Cambridge, MA: MIT Press, 1986, 106–124.
 - –––, 1950, "Computing Machinery and Intelligence," *Mind*, 59(236): 433–460.
+- Tye, M., 1995, *Ten Problems of Consciousness: A Representational Theory of the Phenomenal Mind*, Cambridge, MA: MIT Press.
 - Wang, H., 1974, *From Mathematics to Philosophy*, London: Routledge & Kegan Paul.
 - Wiese, W., 2024, "Artificial Consciousness: A Perspective from the Free Energy Principle," *Philosophical Studies*, 181(8): 1947–1970.
 

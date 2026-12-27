@@ -105,11 +105,12 @@ claims:
     premises:
       - "An argument from P to Q is valid just in case there is no possible situation in which P holds and Q does not."
       - "Plurality: there are possible situations that differ in what produces experience (bodies in space, Berkeley's God, Descartes's demon, a vat and its computer), and the premise holds in each of them as the skeptic grants it."
-    logic: intuitionistic
+    logic: classical
     section: ceiling
     objections:
       - "Plurality is asserted on the face of the scenarios and is not argued for. A strong externalist denies that thoughts with our contents could have more than one kind of source."
       - "Given plurality, the claim is the definition of validity applied to the chosen situations, as the project's own audit of the formal version also found. Its content lies in plurality and in which conclusions vary across the scenarios, and the entry sorts them (existence and structure are common, material nature is not) without a full argument for each."
+      - "With validity taken as the absence of a counterexample, the second half needs classical logic. Without excluded middle, the absence of a counterexample shows only that the conclusion is not false in any source, and that it holds in each of them is equivalent to the rule that what is not false is true. The first half, that the argument cannot establish what is false in one of the sources, needs no such rule. An audit by a model from another company found this gap."
   - id: transcendental-arguments-c2
     claim: "Stroud's objection to transcendental arguments and Kant's restriction of their conclusions to appearances state the same limit: such an argument reaches objects only as they fall under the conditions of the experience from which it starts."
     level: 5
@@ -147,6 +148,7 @@ claims:
       - "The weakening move says that there is a possible situation in which P holds, Q is believed, and Q is false."
     logic: intuitionistic
     section: weakening
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The skeptic may decline to accept the necessity claim without asserting any possibility of her own. The entry answers only that this weaker refusal applies equally to the necessities Stroud grants, and does not settle who then has to argue."
       - "Given the modest result, the situation the move describes is simply a counterexample to the argument, so the equivalence restates the definition of validity. The content of the claim is the consequence it draws about who has to argue. That consequence is not a matter of logic, and nothing in the formal check bears on it."
@@ -166,20 +168,22 @@ claims:
   - id: transcendental-arguments-c6
     claim: "The weakening move fails for a conclusion, whatever the premise, exactly when that conclusion cannot be falsely believed, and every condition of there being belief at all is such a conclusion."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "The weakening move for Q describes a possible situation in which Q is believed and Q is false."
       - "Q is a condition of there being belief at all when Q holds in every possible situation in which anything is believed."
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c4]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "The claim does not say which propositions are conditions of belief. Stroud's view that only trivial ones are stands until a non-trivial member is established."
       - "The first half restates what the move says. In the formal version, 'condition of belief' means only that belief entails Q, and nothing explanatory is included."
+      - "The claim takes from transcendental-arguments-c4 only its account of what the weakening move says. The proof uses the two premises listed here and not the equivalence stated in c4, which has not reached the status checked."
   - id: transcendental-arguments-c7
     claim: "The belief that some belief is false cannot itself be false, so the weakening move fails for the contrast in which it is stated, and an identity of truth with acceptance is false of any believer or community that accepts its denial."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "Propositions can be quantified over, and the proposition that belief and truth differ somewhere is among those that can be believed."
       - "Truth is taken without relativization: the thesis attacked is that what is so is exactly what is accepted, not that each claim is true for those who accept it."
@@ -187,6 +191,7 @@ claims:
     logic: intuitionistic
     section: weakening
     depends_on: [transcendental-arguments-c6]
+    proof: formal/TranscendentalArgumentsClassical.lean
     objections:
       - "A relativist who never speaks of truth without the qualification 'for us' is not reached. This is the old objection to Plato's argument in the *Theaetetus*."
       - "The proof applies a quantifier over propositions to a proposition that contains that quantifier, which predicative theories of propositions forbid. It also implies that a believer all of whose other beliefs are true cannot believe that one of her beliefs is false, a consequence of a kind that Prior accepted and others find paradoxical."
@@ -321,7 +326,7 @@ problems:
   - id: transcendental-arguments-p1
     question: "Do the logical steps of the ceiling, of the criterion for when the weakening move fails, and of the argument that belief and truth cannot be falsely believed to differ go through as stated?"
     kind: theorem
-    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. Two files, accepted by Lean 4.34.1, now do this. They were audited by AI models that saw them with their comments removed: three times by models from Anthropic, whose model drafted this entry, and once by a model from another company, Google's Gemini. The last audit judged that the formal statements match c4, c6, and c7 as worded, that is, with validity taken as the absence of a counterexample. In that form no step needs excluded middle. Where the first file states the same steps positively (wherever P holds, Q holds), five of them, asserted of every believer, are each equivalent to excluded middle. The proofs of that equivalence use a believer who believes a proposition that holds in no situation. For the step about false belief the equivalence has also been proved for believers who believe nothing of that kind, given two situations, and for the other four steps it has not. The ceiling of c1 was proved in its negative form at the last audit's suggestion, and that proof has been checked by Lean only."
+    test: "A Lean file that derives each from its stated premises and reports which steps need classical logic. Two files, accepted by Lean 4.34.1, now do this. They were audited by AI models that saw them with their comments removed: three times by models from Anthropic, whose model drafted this entry, and then by a model from another company, Google's Gemini. That model judged that the formal statements match c4, c6, and c7 as worded, that is, with validity taken as the absence of a counterexample, and in that form those three claims need no excluded middle. Of c1 it judged that only the first half matches. With validity taken that way, the second half, that a valid argument establishes only what holds in every source, is equivalent to the rule that what is not false is true, so c1 is asserted in classical logic. Where the first file states the steps positively (wherever P holds, Q holds), five of them, asserted of every believer, are each equivalent to excluded middle. The proofs of that equivalence use a believer who believes a proposition that holds in no situation. For the step about false belief the equivalence has also been proved for believers who believe nothing of that kind, given two situations, and for the other four steps it has not."
     bears_on: [transcendental-arguments-c1, transcendental-arguments-c4, transcendental-arguments-c6, transcendental-arguments-c7]
     status: claimed
   - id: transcendental-arguments-p2
@@ -764,4 +769,4 @@ None of this decides whether such systems think. It does suggest that the questi
 
 [^3]: An inference to the best explanation is not bound by the ceiling in the same way, since it can prefer one possible source of experience to another as simpler or more probable. But it claims probability and not necessity, and so is not a transcendental argument in the sense of this entry. Some recent writers read transcendental arguments themselves as inferences of this kind (Stern and Cheng 2023: §3).
 
-[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited by AI models that were shown the files with their comments removed, first by models from Anthropic, whose model drafted this entry, and then by a model from another company. No person outside the project has reviewed them. The first audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The results are stated here in a negative form: an argument is valid when there is no situation in which its premise holds and its conclusion does not, and a proposition cannot be falsely believed when there is no situation in which it is believed and is false. In that form every step holds without the law of excluded middle, which the positive forms need. The sentence in the text, "so some belief would be false after all," is in the positive form, and the statement that whoever believes that some belief of hers is false has a false belief is, when asserted of every believer, equivalent to excluded middle. It remains equivalent when it is asserted only of believers who believe nothing impossible.
+[^4]: The steps of this paragraph and of [section 3.4](#ceiling) that are matters of logic are elementary, and they have been checked by machine in the proof assistant Lean. The formal statements were then audited by AI models that were shown the files with their comments removed, first by models from Anthropic, whose model drafted this entry, and then by a model from another company. No person outside the project has reviewed them. The first audit found that most of them unfold the definitions of a valid argument and of a counterexample, which is all that the text claims for them. The check treats a proposition as a set of possible situations and covers validity only: it shows that the conclusions follow from the stated premises, and it does not show that any premise is true. The results are stated here in a negative form: an argument is valid when there is no situation in which its premise holds and its conclusion does not, and a proposition cannot be falsely believed when there is no situation in which it is believed and is false. In that form the steps of this paragraph hold without the law of excluded middle. So does one form of the ceiling, that no valid argument establishes a conclusion that is false in one of the sources. Its other form, that the conclusion of a valid argument is true in every source, needs that law, because without it the absence of a counterexample shows only that the conclusion is not false in any source. The entry asserts both forms and reasons in classical logic at that point. The positive forms of the other results need the law too. The sentence in the text, "so some belief would be false after all," is in the positive form, and the statement that whoever believes that some belief of hers is false has a false belief is, when asserted of every believer, equivalent to excluded middle. It remains equivalent when it is asserted only of believers who believe nothing impossible.
