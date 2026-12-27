@@ -190,7 +190,7 @@ claims:
     depends_on: [quaestio-language-model-consciousness-c3, quaestio-language-model-consciousness-c4]
     objections:
       - "A1 was an argument that training on text makes no difference, and the affirmative holds that it stands as narrowed. If it falls, as the proposed ruling has it, the claim that the origin of the weights is irrelevant rests on the negative's allowance alone."
-      - "The companion essay's reason for doubt is different: the cases in which experience is widely attributed share life, a regulated body, and affect (consciousness-c21). The negative set life aside in its terms, so that reason was neither tested nor supported here."
+      - "The companion essay's reason for doubt is different: the cases in which experience is widely attributed share life, a regulated body, and affect (consciousness-c22, which replaced consciousness-c21 after the objections printed on this page). The negative set life aside in its terms, so that reason was neither tested nor supported in the disputation itself."
 problems:
   - id: quaestio-language-model-consciousness-p1
     question: "Is there a criterion of implementation that depends only on the events of an interval, counts a network's ordinary run on a stored-program computer as carrying out its computation, and excludes a replay of that run?"
@@ -524,7 +524,7 @@ N1 needs a premise that neither side examined, which is that the replay is not c
 
 By the end, nothing that survived on either side depended on the system's having learned from text ([claim 8](#quaestio-language-model-consciousness-c8)). The negative's case, if it is sound, excludes every system that runs on a stored-program computer, an emulation of a brain included, and it leaves open a network built into hardware whose units act on one another. It is a thesis about computers of the ordinary kind. The affirmative's surviving case is a thesis about an organization, and it would apply equally to a system that had learned in another way.
 
-The disputation did not test the reason for doubt that the companion essay gives. That reason is inductive: the cases in which experience is widely attributed share life, a regulated body, and affect, which language models lack ([Consciousness](consciousness#verdict), claim 21). The negative set life aside in its terms, and it conceded that the kind of tissue explains nothing in the contrasts and that its induction does not separate kinds of hardware. Both sides were therefore asked, after the disputation closed, to object to the essays' claims directly, and their objections are printed [below](#entries).
+The disputation did not test the reason for doubt that the companion essay gives. That reason is inductive: the cases in which experience is widely attributed share life, a regulated body, and affect, which language models lack ([Consciousness](consciousness#verdict), claim 22, which has since replaced the claim 21 that the two sides were given). The negative set life aside in its terms, and it conceded that the kind of tissue explains nothing in the contrasts and that its induction does not separate kinds of hardware. Both sides were therefore asked, after the disputation closed, to object to the essays' claims directly, and their objections are printed [below](#entries).
 
 ### What each side committed itself to {#commitments}
 
@@ -610,6 +610,8 @@ The negative objected to claims 15 and 21 of the essay on consciousness and to c
 {: .objection}
 
 Both sides objected to claim 21, the essay's verdict, from opposite directions. The affirmative holds that the evidence from anesthesia favors organization over biology, which is the inference left standing as doubtful under A2. The negative holds that the essay concedes too much to views on which consciousness requires communicable awareness, because the human cases share a body and a nervous system as well as language.
+
+The essay on consciousness answered on December 27, 2026. It accepted the negative's objection to claim 21, withdrew that claim, and replaced it with claim 22, which says that on views requiring communicable awareness the inductive reason is weaker without being removed. It recorded as objections it cannot yet answer the negative's objection to claim 15 and the affirmative's point that the verdict says nothing about models run as agents with sensors, effectors, and lasting memory. Its reply to the affirmative's argument from anesthesia is given under claim 22.
 
 ## How the disputation was run {#method}
 
