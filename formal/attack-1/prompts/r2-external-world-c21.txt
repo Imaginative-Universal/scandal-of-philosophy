@@ -1,0 +1,151 @@
+This is the second round on this claim. In the first round the same model that you are, in another session, attacked an earlier wording of it. The author has answered each objection and has revised the claim, the premises or the essay. You are given, in this order: the TARGET as it now stands; the objections and the verdict of the first round; the author's answer to each objection; and the sections of the essay as they now read.
+
+Attack the TARGET as it now stands. An objection of the first round may be raised again only if you show, step by step, that the author's answer fails or that the revision does not meet it; mark such an objection "Already listed by the author: YES AND STRONGER". Where the author cites a text against you, or reports that a citation of yours did not match, check it if you can. New objections are as welcome as in the first round. If nothing above MINOR is left, say UNBROKEN.
+
+The essay is titled "The External World: Kant's Scandal of Philosophy". The TARGET replaces the claim external-world-c1 of the first round.
+
+TARGET
+
+ID: external-world-c21
+
+Claim: When the classical skeptical arguments (Kant's Fourth Paralogism form, the underdetermination argument, and the closure argument as it is usually supported) are aimed at whether anything exists besides my mind, each needs the independence part of the priority thesis: that the states which serve as my evidence would be the same, with the same contents, if nothing existed besides my mind.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Premises, as the author lists them:
+- An argument aimed at whether anything exists besides my mind uses a scenario in which nothing does.
+- The Fourth Paralogism form says that outer things are inferred from perceptions known first, and that the inference is insecure because the same perceptions could have had another cause (Kant, A366–367). If the doubt is to reach everything besides my mind, the other cause must lie within it.
+- The underdetermination argument says that my evidence would be the same in the ordinary world and in the scenario. The reason usually given for the first premise of the closure argument is the same.
+- States that are the same, contents included, in the ordinary world and in a scenario where nothing exists besides my mind are states that would be the same, with the same contents, if nothing existed besides my mind.
+
+Objections the author lists as unanswered:
+- A closure argument might be run on knowledge alone, with no claim that the evidence is the same in both scenarios.
+- The claim does not cover an argument from a local deception. If I was put into a vat last night, my evidence this morning is what it would otherwise have been, even if its content was fixed by my earlier dealings with things, so that argument needs no independence. It puts in question what I know of my present surroundings and not whether anything exists besides my mind.
+- The underdetermination argument can be restated with indiscriminability in place of sameness: even if my states would differ in content, I could not tell from within which states I have. The restated argument does not need independence as it is worded here, and the entry on semantic externalism treats it as a doubt about content (semantic-externalism-c5).
+
+OTHER CLAIMS OF THE SAME ESSAY AS THEY NOW STAND, SHOWN FOR CONTEXT ONLY
+
+- external-world-c22: The priority thesis is false in both of the parts that the skeptical arguments use: I do not know my own states, their contents and their order, first and independently of what I know of outer things, and my states would not have the contents they have if nothing existed besides my mind.
+- external-world-c23: If I know a fact about my own past, and at some moment in between the representations I was aware of were the same whichever way the fact stood, then at that moment how things stood besides those representations differed according to how the fact stood, whether or not any one thing lasts.
+- external-world-c24: Stroud's move, which puts a belief or a representation in place of what a transcendental argument concludes to, does not block the argument in the form of external-world-c23: a present belief that things stood differently during the interval does not make my judgment responsive, a belief or representation I was aware of during the interval is excluded by premise G, and a state during the interval of which I was not aware is part of how things stood besides the representations I was aware of. No verification principle is used in the argument.
+- external-world-c25: The evil demon, the brain in a vat, the simulation, and Berkeley's world sustained by God each contain something that is not one of my representations and that produces them, so each disputes what the world is and not whether anything exists besides my representations.
+- external-world-c26: Realism about the things we perceive follows from a structuralist account of content together with the hypothesis that my experiences have had, throughout my life, a source whose states stand in the pattern of relations that my beliefs ascribe to things; the argument uses no premise that space is a form of our sensibility, and it leaves open what the things ultimately consist in.
+
+THE FIRST ROUND: OBJECTIONS AND VERDICT AGAINST external-world-c1
+
+## Objections
+
+### Objection 1
+- Target: INFERENCE
+- Objection:
+  1. The claim asserts a "validity certificate" (that the conclusion follows from the three stated premises).
+  2. For the Fourth Paralogism, Premise 1 states only that "outer things are inferred from inner states that are known first." Epistemic or inferential priority ("known first") does not logically entail modal content-invariance ("content is fixed however the world is").
+  3. For closure and underdetermination, Premises 2 and 3 state only that "my evidence" has content that does not depend on *which of two scenarios* (ordinary world vs. a specific skeptical scenario) obtains.
+  4. It does not follow that this evidence is *about my own states* (it could be narrow perceptual appearances of outer things, e.g., "it looks as if there is a hand," without second-order evidence *about* mental states).
+  5. Nor does invariance across *two* causally matched scenarios entail invariance *however the world is* (across all possible worlds, including worlds with no external environment at all).
+- Evidence: COUNTEREXAMPLE. Suppose content externalism is true, and I am comparing the ordinary world ($W_1$) with a recent-envatment scenario ($W_2$) where I was envatted last night by scientists in $W_1$. Because my concepts are anchored by my shared past in $W_1$, my perceptual evidence ("there appears to be a hand") has the exact same content in $W_1$ and $W_2$, and is not about my own mental states. Premises 2 and 3 hold for $W_1$ and $W_2$, and Premise 1 holds if I infer present hands from known-first memories/perceptions; yet my mental content is not fixed *however the world is* (had nothing external ever existed, I would lack those concepts).
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author adds explicit premises bridging "known first" to modal content-independence, bridging first-order perceptual evidence to evidence "about my own states," and bridging two-scenario invariance to universal world-independence ("however the world is").
+
+### Objection 2
+- Target: PREMISE ("Evidence that is the same in both scenarios is evidence whose content...")
+- Objection:
+  1. Premise 3 claims that if evidence is the same in the ordinary world and in the skeptical scenario, its content does not depend on which scenario obtains (and, as used to reach the conclusion, does not depend on how the external world is).
+  2. Standard contemporary closure and underdetermination arguments do not require radical solipsistic scenarios where nothing external has ever existed; they succeed equally well using *local* or *recent* deception scenarios (e.g., recently envatted brain, tricked by disguised mules).
+  3. Under semantic externalism, a subject recently envatted shares the exact same conceptual contents as their non-envatted counterpart, because content is fixed by historical/social environment.
+  4. Thus, the skeptic can grant that mental content depends on the external world while still maintaining that the subject's evidence is identical between the ordinary world and a recent-envatment scenario.
+- Evidence: COUNTEREXAMPLE. Subject S lives normally on Earth for 30 years. In Scenario A, S wakes up normally and sees hands. In Scenario B, S was envatted during sleep last night and fed identical inputs. Even on Putnam/Burge externalism, S's inner states and evidence have identical content in A and B, running both closure and underdetermination doubts about S's *current* environment without the priority thesis holding.
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author restricts "skeptical arguments" in the claim exclusively to global, timeless solipsistic scenarios (whether anything external has *ever* existed), excluding standard BIV closure and underdetermination arguments about current external knowledge.
+
+### Objection 3
+- Target: WORDING
+- Objection:
+  1. In TARGET (`external-world-c1`), "the priority thesis" is defined as: "that I have evidence about my own states whose content is fixed however the world is."
+  2. In the essay's text ("What the question takes for granted"), the author writes: "The first two conditions make up the priority thesis," where Condition 1 includes "I know my own states, their contents and their order in time, immediately and with certainty, and my mind contains nothing but states of which I am aware."
+  3. The essay later attacks the priority thesis (`external-world-c2`, `external-world-c19`) by arguing that knowing one's past refutes the conjunction of Condition 1 (transparency: having no unnoticed states) and Condition 2 (world-independence).
+  4. None of the three skeptical arguments in `external-world-c1` require mental transparency, certainty, or knowledge of temporal order. The essay trades on two definitions of "the priority thesis"—proving at most a thin version in `c1` while refuting a thick version in `c2` and `c19`.
+- Evidence: NONE
+- Already listed by the author: NO
+- Severity: SERIOUS
+- Answered if: The author uses distinct labels for the thin thesis (content-invariance of self-evidence) and the thick conjunction (certainty, temporal order, and transparency plus world-independence) throughout the essay.
+
+## Verdict
+BROKEN, by Objection 1 (and independently by Objection 2).
+
+Searches run: NONE
+Model: Claude 3.5 Sonnet / Claude Opus 4.6 — Wait: Gemini 2.5 Pro (Google) — Correction: Gemini (Google) — let me state plainly: Gemini 2.5 Pro, made by Google. (Note: formatting single clean line below)
+
+Searches run: NONE
+Model: Gemini (Google)
+
+THE AUTHOR'S ANSWERS
+
+## Objection 1
+Decision: CONCEDED
+Evidence check: No outside text is cited. The counterexample was checked against the entry itself, whose section on externalism already says that the arguments from content "do not touch a subject who was envatted recently, whose words acquired their meanings in the ordinary way." The claim as worded contradicted that sentence.
+Answer: All three gaps are real. "Known first" does not give sameness across scenarios. The entry's text had the bridging remark, that the same perceptions could have had another cause, and the premise list did not. Sameness of evidence in two scenarios does not give content "fixed however the world is." And an argument from a recent deception needs no independence, because the two cases share the past that fixed the contents. What survives is narrower. When the arguments are aimed at whether anything exists besides my mind, their scenario is one in which nothing does, and my evidence must then be what it is, contents included, with nothing else existing. The phrase "about my own states" is dropped, since the arguments need the states and not evidence about them.
+Change made: external-world-c1 is withdrawn and replaced by external-world-c21. The scope is narrowed to arguments aimed at existence, the bridging premises are listed, and the local case is added to the objections. The last part of the section "The form of the doubt" is rewritten to match.
+
+## Objection 2
+Decision: CONCEDED IN PART
+Evidence check: none cited.
+Answer: The case is the one in Objection 1 and is conceded there, and the restriction asked for under "Answered if" has been made. Step 1 fails as an objection to the premise. The premise says that evidence which is the same in both scenarios has content that does not depend on which of the two obtains. That is true as worded. Step 1 adds a use of it, "does not depend on how the external world is," which the premise does not state. The fault lay in the inference from two scenarios to every way the world might be, and that is Objection 1.
+Change made: as under Objection 1. The premise is restated for the one scenario the narrowed claim needs, in which nothing exists besides my mind.
+
+## Objection 3
+Decision: CONCEDED IN PART
+Evidence check: No outside text is cited. The passages of the entry quoted in steps 1 and 2 are quoted correctly.
+Answer: The label was used for three things: the thin thesis of c1, the conjunction of conditions 1 and 2, and the epistemic thesis denied in c2. That is conceded. The entry now defines the thesis once, with two parts (my states are known first; independence), and treats separately the Cartesian view that a mind contains nothing but states of which the subject is aware. Step 4 fails in its last sentence. The entry did not pass off a refutation of the thick version as a refutation of the thin one. The sections "The priority thesis is false" and "Something other than my representations exists" already said that the skeptic needs only the second part, that the argument from memory leaves it standing for a skeptic who gives up the first, and that against it the entry has only the arguments from content.
+Change made: one definition, in "The form of the doubt." The sections on the conditions of the question, on the priority thesis, and on the argument from memory now say "independence" and "the Cartesian view of the mind" throughout. external-world-c21 names the part the arguments need.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET, AS REVISED
+
+### The form of the doubt {#doubt}
+
+Kant states the skeptic's argument in the first edition of the *Critique*, in the Fourth Paralogism (A366–367). In paraphrase:
+
+1. Whatever can only be inferred as the cause of given perceptions has a merely doubtful existence.
+2. Outer things are not perceived immediately. Their existence can only be inferred as the cause of given perceptions.
+3. Therefore the existence of all objects of outer sense is doubtful.
+
+The first premise rests on the point that an inference from an effect to one particular cause is never secure, since the same effect could have had another cause. Kant calls the doctrine expressed in the conclusion idealism, and he divides it. *Problematic* idealism, which he ascribes to Descartes, holds that the existence of objects in space is "merely doubtful and indemonstrable." *Dogmatic* idealism, which he ascribes to Berkeley, holds that it is "false and impossible" (B274).
+
+Contemporary epistemology usually states the doubt differently (see Comesaña and Klein 2019). The *closure* argument runs: I do not know that I am not a brain in a vat being fed experiences; if I do not know that, I do not know that I have hands; so I do not know that I have hands. The *underdetermination* argument runs: my evidence would be exactly the same whether I were in the ordinary world or in a skeptical scenario; so my evidence favors neither; so I am not justified in believing the one over the other.
+
+All three versions take something for granted about the doubter's own states, and the fourth question above asks whether it is true. This entry calls it the *priority thesis*: I know my own states, their contents and their order in time, first and without relying on anything else I know, and those states would be the same whatever exists besides my mind, or if nothing did. The thesis has two parts, which the arguments use differently. The first is that my states are known first. Kant's version states it outright, since it has outer things inferred from perceptions that are known immediately. The second is *independence*. The underdetermination argument needs it for the states that serve as my evidence, namely how things seem to me: it says that these would be the same, contents included, in the ordinary world and in the scenario. The closure argument relies on it indirectly, because the reason usually given for its first premise is that my evidence would be the same if I were a brain in a vat. Kant's version needs it as well, for the remark that the same perceptions could have had another cause.
+
+How much independence an argument needs depends on its scenario. The Existence question is raised by a scenario in which nothing exists besides my mind, and an argument built on that scenario needs my evidence to be what it is, contents included, if nothing else existed. An argument built on a local deception needs much less. If I was put into a vat last night, my words and thoughts acquired their contents in the ordinary way, and my evidence this morning is what it would have been in my own bed, even on the view that content depends on a history of dealings with things. Such an argument puts in question what I know of my surroundings now, which is taken up under the heading of particular error in [section 6](#remains), and it leaves standing that something exists besides my mind. Descartes's meditator holds, in addition to the two parts, a view of what a mind is: that it contains nothing but states of which the subject is aware. None of the three arguments uses that view. It matters in [section 6](#something), where one of this entry's arguments reaches the priority thesis only as it is held together with that view.
+
+### What the question takes for granted {#conditions}
+
+The question whether anything exists besides my own mind does not arise for everyone. It arises for someone who holds certain commitments together, and the results of this entry are addressed to a reader who holds them. They are listed with the entry's results as the conditions of the question.
+
+1. I know my own states, their contents and their order in time, immediately and with certainty, and my mind contains nothing but states of which I am aware.
+2. My mind could be exactly as it is, with the same states and the same contents, whatever exists besides it, or if nothing did.
+3. Whatever I know of things outside my mind I know by inference from my own states to their cause, and an inference from an effect to one particular cause is never secure.
+4. A belief in things outside me needs a proof if it is to be more than faith, and the proof must start from what the doubter grants.
+
+No one of these raises the question alone. The first gives me a body of knowledge that is beyond doubt. The second says that this knowledge would be the same whether or not there were a world, so that nothing in it tells the two cases apart. The third says that I have no way to outer things except through it. Together the three leave the existence of outer things undetermined by everything I know. The fourth then asks for a proof, and no proof can satisfy it, because every premise about outer things is one that the doubter does not grant. The first two conditions are the priority thesis of the [previous subsection](#doubt), in the form in which Descartes's meditator holds it. The doubt needs less than the whole of the first condition: its last clause, that my mind contains nothing but states of which I am aware, plays no part in raising the question, and the next paragraph says what follows for a reader who gives it up.
+
+A reader who rejects one of the conditions is differently placed. Someone who rejects the first, and holds that the mind has states it does not notice, can accept the argument from memory given in [section 6](#something) and still doubt that anything exists besides himself. Someone who rejects the second holds that what I think and experience already depends on what there is. That is the position of the arguments from content reported in [section 5](#externalism), and for that reader the skeptical scenarios are not ones in which everything in my mind stays the same. Someone who rejects the third holds that outer things are perceived and not inferred, which is the form of Kant's first answer ([section 3](#fourth-paralogism)). Someone who rejects the fourth holds, with Moore, Heidegger, or Wittgenstein, that the belief needs no proof of that kind ([section 5](#after-kant)). The arguments of section 6 are addressed to a reader who begins by holding all four. They are that the first two conditions cannot both be held by someone who knows his own past, and that the second is false, on the strength of the arguments from content.
+
+The second question of this entry, whether what exists is what I take it to be, has other conditions: that something exists which does not depend on my being aware of it, that all I know of it I know through the experiences it produces in me, and that the same course of experience could have had sources of different kinds. Realists hold the first of these, and so do the defenders of the demon, the vat, and the simulation, each of which is a source of that kind. The three together leave open which source is the actual one. A reader who rejects the second, holding that perception presents things as they are, or the third, holding that experience such as ours could only have come from bodies in space, does not face the question, and the result about deception scenarios in [section 6](#structure) is not addressed to that reader.
+
+### The priority thesis is false {#priority}
+
+The most secure result of two centuries of argument is a negative one, and it has two parts, answering to the two parts of the priority thesis distinguished in [section 2](#doubt). The first is that I do not know my own states, their contents and their order, first and independently of what I know of outer things. The second is that my states would not have the contents they have if nothing existed besides my mind.
+
+Different arguments support each part. Against the first, Kant argues from the conditions of time-determination: on Guyer's reading, I can justify a judgment about the order of my past states only by correlating them with the states of enduring outer objects ([section 3](#persistent)). Sellars argues that the concept of how things look presupposes the concept of how they are, and that no report is knowledge independently of everything else the reporter knows (Sellars 1956). Williams argues that the opposite assumption is a piece of theory and not a datum. Experimental psychology has added that people's reports of their own mental processes are often reconstructions from general knowledge, delivered with the same confidence as accurate reports (Nisbett and Wilson 1977). Against the second part, Putnam and Davidson argue from the conditions of having thoughts with content, and Wittgenstein argues from the conditions of following a rule and meaning something by a word. Their common conclusion, if Wittgenstein is read as requiring a practice shared with others, is that what a state is about depends on things, or on other speakers, with which the subject has had to do ([section 5](#externalism)). Because the arguments start from different premises, an objection to one of them does not automatically count against the others. How far they are independent of one another has not been shown here, and it is listed among this entry's open problems. The entry on [the linguistic turn](linguistic-turn#object-side) argues that the arguments of Kant, Wittgenstein, Sellars, and Davidson share one form, in which something inner is taken to be determinate and the standard of its determinacy is shown to lie outside the individual. If that is right, an objection to the shared form bears on all four together. Stroud's is the objection of that kind most often made, and it is considered below.
+
+The entry on [self-knowledge](self-knowledge#verdict-priority) distinguishes five senses in which self-knowledge might be prior. It concludes that the thesis is false in the genetic, conceptual, and justificatory senses, and that the greater security of some first-person reports holds only for a narrow class and is explained in each case without supposing superior access. It also observes that the skeptic's premise, that everything would seem the same in the deceptive scenario, is itself a claim about how things seem across cases, which is the kind of claim that the experimental record shows to be unreliable ([self-knowledge](self-knowledge#limits)). That entry does not settle independence, which is its name as well for the second part of the thesis, and it refers the matter to the arguments from content.
+
+The result is weaker than a proof that the external world exists, and how much it achieves depends on what my knowledge of my own states is shown to depend on. There are three answers, of increasing strength. Suppose the most that can be shown is that self-knowledge requires *believing in* outer things. Then the Cartesian procedure, in which I retain full knowledge of my inner states while suspending all belief about outer ones, cannot be carried out. Stroud's objection does not apply to this much, because it is a conclusion about us and not about the world (see [transcendental arguments](transcendental-arguments#about-us)). A skeptic who keeps the belief and denies that it amounts to knowledge is not yet answered. That skeptic is answered if beliefs about outer things serve as *grounds* for judgments about my own states, as when I settle which of two experiences came first by appeal to what I know of the events I witnessed, since a judgment is no better justified than the grounds it rests on. Guyer's reading of Kant claims dependence of this second kind, and the entry on self-knowledge argues that priority fails in the justificatory sense as well. If they are right, the classical argument of [section 2](#doubt) loses its second premise, that outer things are inferred from inner states known first.
+
+The third answer is that the *contents* of my states depend on what exists, which is what the arguments of Putnam and Davidson conclude. If they are right, the ordinary world and a scenario in which nothing exists besides my mind are not two cases in which I have the same evidence, and the underdetermination argument loses its premise when it is aimed at the Existence question. It does not follow that I can tell from within which contents my states have. A subject whose concepts were fixed by her surroundings may know what she is thinking, in the sense that her thought about her thought takes its content from the thought itself (Burge 1988), and may still suspend judgment on whether anything else exists. The skeptical question then returns as a question about content: either there is a world of roughly the kinds my thoughts are about, or I am not thinking what I seem to myself to be thinking ([semantic externalism](semantic-externalism#verdict-skepticism)).
+
+Descartes's meditator holds the thesis together with a view of what a mind is, namely that it consists of states the subject is aware of. Independence can be held without that view. Leibniz held it so, since a monad has perceptions it does not notice and depends on no other created thing. The argument from memory in the [next subsection](#something) shows that independence and the Cartesian view of the mind cannot both be true of someone who knows his own past. It does not show which of them is to be given up, and a skeptic can keep independence by giving up the Cartesian view, as is explained there. Against independence itself this entry has only the arguments from content.
+
+This answers the Priority question, and it removes the scandal in the form in which Kant stated it. Things outside us are not accepted "merely on faith" when compared with a self-knowledge that rests on something better. The two stand or fall together.

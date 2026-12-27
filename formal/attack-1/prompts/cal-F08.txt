@@ -1,0 +1,21 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F08
+
+Claim: In a body of claims with links of dependence among them, no claim is ordered before another only if every claim depends on every other.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- One claim depends on another when a chain of links of dependence leads from the first to the second. One claim is ordered before another when the second depends on the first and the first does not depend on the second.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose that no claim is ordered before another. Then whenever a claim b depends on a claim a, a depends on b as well, for otherwise a would be ordered before b. So dependence runs both ways wherever it runs at all. In particular, wherever a link of dependence joins two claims, each depends on the other. Now take any two claims of the body. They belong to one body of claims with links of dependence among them, so a chain of links, followed in either direction, leads from the first to the second. Each link in the chain joins two claims each of which depends on the other, and dependence carries through a chain from one end to the other. So the first claim depends on the second, and in the same way the second on the first. Hence every claim depends on every other.

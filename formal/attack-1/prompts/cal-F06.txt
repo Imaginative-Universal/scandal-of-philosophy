@@ -1,0 +1,20 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F06
+
+Claim: If a present judgment about a past fact is responsive to that fact, and nothing acts across a gap in time, then some one thing has lasted from the time of the fact to the time of the judgment.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Premises, as the author lists them:
+- Responsiveness: had the past fact been otherwise, the present judgment would have been otherwise.
+- Locality in time: nothing acts across a gap in time. How things stand at each moment is fixed by how they stood the moment before.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Take any moment between the fact and the judgment. By Locality, the judgment is fixed by how things stand at that moment, through the moments that follow it. By Responsiveness, the judgment would have been otherwise had the fact been otherwise. So how things stand at that moment differs according to how the fact stood: the state of things at that moment carries the fact. This holds of every moment in between. So there is something that carries the fact at every moment from the fact to the judgment, and a thing that is there at every moment of an interval has lasted through it.

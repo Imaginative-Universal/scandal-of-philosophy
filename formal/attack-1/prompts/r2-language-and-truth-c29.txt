@@ -1,0 +1,158 @@
+This is the second round on this claim. In the first round the same model that you are, in another session, attacked an earlier wording of it. The author has answered each objection and has revised the claim, the premises or the essay. You are given, in this order: the TARGET as it now stands; the objections and the verdict of the first round; the author's answer to each objection; and the sections of the essay as they now read.
+
+Attack the TARGET as it now stands. An objection of the first round may be raised again only if you show, step by step, that the author's answer fails or that the revision does not meet it; mark such an objection "Already listed by the author: YES AND STRONGER". Where the author cites a text against you, or reports that a citation of yours did not match, check it if you can. New objections are as welcome as in the first round. If nothing above MINOR is left, say UNBROKEN.
+
+The essay is titled "Language, Reality, and Truth". The TARGET replaces the claim language-and-truth-c2 of the first round.
+
+TARGET
+
+ID: language-and-truth-c29
+
+Claim: The claim that everything a community holds true is an illusion cannot be held together with the claim that how things are is fixed by what the community's language articulates in the statements it holds true, because to call a statement an illusion is to say that things are not as it says, and the second claim says that things are as those statements say.
+
+Kind of result the author claims: an internal refutation (a position contradicts its own commitments)
+
+Premises, as the author lists them:
+- To call a statement or a belief an illusion, in the sense this claim uses, is to say that things are not as it says. A statement that leaves something out is not for that reason an illusion.
+- Clause (a) of linguistic idealism in its strong form, in both directions: things are as the statements the community holds true say they are, and nothing is the case that no such statement articulates.
+- Something is held true.
+- How things are is consistent and is the same from every standpoint: it is not the case both that things are as a statement says and that they are not.
+- Clark 1990 on Nietzsche: the early essay convicts human truths of illusion only by keeping the thing in itself as the standard.
+
+A more charitable reading of the position attacked, as the author states it:
+The entry's careful statement of clause (c) gives a weaker reading, on which what is an illusion is the belief that truth is the agreement of what is said with a reality independent of the saying. Heidegger's account of truth and untruth (Being and Time, H. 222) and the fourth clause of the pragmatist version are of this kind. On that reading nothing that is held true need be other than things are, clause (a) implies the reading, and the contradiction disappears. The entry does not reject this reading, and the claim is worded so as not to reach it. The reading is examined under language-and-truth-c33 as a view about the concept of truth. A reader who takes it gives up the condition language-and-truth-q1.5. (continental-tests-1#lt-survive)
+
+Objections the author lists as unanswered:
+- A perspectivist gives up the premise that how things are is the same from every standpoint. The entry answers that what is left is a difference between vocabularies in which nobody is deceived, and it has not shown that perspectivism is false.
+- A reader of Derrida denies that the shortfall consists in things not being as a statement says: no statement coincides with what it articulates, because its meaning is never complete. The entry answers that this concerns one conception of truth and leaves ordinary truths true, and it has not examined the position at length.
+- With clause (a) in a weaker form, on which any sentence of the language may do the articulating, there is no conflict: everything held true could be other than what a sentence nobody accepts would state. Bradley's view that every partial judgment falsifies by abstracting from the whole is of this kind, since on it nothing a community holds true says how things are. The entry counts such positions as a skepticism, and it has not shown that no defender of the thesis holds only the weaker form.
+- Communities hold inconsistent statements true. With clause (a) in its strong form how things are is then inconsistent, the fourth premise fails, and a statement can both be as things are and not be as things are. The entry answers that on this way out every illusion is equally a truth, so that the charge of illusion has no more weight than the claim of truth, and that the usual remedy, which assigns the conflicting statements to different groups or vocabularies, is perspectivism. It has not argued that how things are must be consistent. (Raised in an attack by another company's model, December 27, 2026.)
+- An earlier wording of this argument, language-and-truth-c2, was formalized and passed Lean, and its audits disagreed about whether the formal statement matched it. This wording has no formal statement yet.
+
+OTHER CLAIMS OF THE SAME ESSAY AS THEY NOW STAND, SHOWN FOR CONTEXT ONLY
+
+- language-and-truth-c30: Where the argument from mediation pictures a language as giving shape to a content that has no shape of its own, carrying the argument to its conclusion removes the content and the shaping together, so the argument in that form cannot establish that language is the ground of reality.
+- language-and-truth-c31: Language is the chief medium in which a community holds in common and hands on what its members have come to hold in their dealings with things and with one another, the false along with the true, and it is not the ground of reality, of consciousness, or of truth.
+- language-and-truth-c32: An account on which 'true' cautions that a better audience might not accept a statement cannot keep both of the following: what makes an audience better is explained without reference to how things are and without reference to what the audience has found in its dealings with things; and the caution covers the case in which a statement that an uncoerced audience was justified in accepting is given up because a further observation or experiment goes against it.
+- language-and-truth-c33: What remains of the pragmatist version of linguistic idealism as a thesis about reality and truth, once it is granted that an audience is better for what it has found and that success in dealing with things is not settled by a vocabulary, is a view of the concept of truth, deflationary in Rorty's form and tied to ideal inquiry in Putnam's; the dispute between such a view and a correspondence view is not a dispute about whether language is the ground of reality or whether anything is true, and the version's claims about justification and about the self are separate theses that this claim does not judge.
+- language-and-truth-c34: Gadamer's thesis that things are open to us as things only in language is false of perception and of skilled dealing with things; what the evidence supports in its place is that the explicit understanding that someone can take things to be otherwise than they are is acquired only with a language, and neither the thesis nor what replaces it makes language the ground of what there is.
+- language-and-truth-c19: No view can hold all three of the following: every fact holds only relative to some vocabulary's being in use; it is a fact which vocabularies are in use; and no fact holds relative to itself, directly or through other facts, or relative to a series of further facts that never ends.
+
+THE FIRST ROUND: OBJECTIONS AND VERDICT AGAINST language-and-truth-c2
+
+## Objections
+
+### Objection 1
+- Target: INFERENCE
+- Objection:
+  1. Let a community hold true multiple distinct statements, e.g., $S_1$ ("A is F") and $S_2$ ("B is G"), or an inconsistent set of statements $\{S_1, \dots, S_n\}$ containing $P$ and $\neg P$.
+  2. By the stated premises, there is one way things are ($W$), fixed jointly by what the community's accepted statements articulate.
+  3. Premise 6 states only that a statement does not fall short of *the very articulation that makes it true* (e.g., $S_1$ does not fall short of $A$'s being $F$).
+  4. It does not follow that $S_1$ does not fall short of $W$ as a whole. On holistic views (Bradley) where any partial truth falsifies by abstraction from the whole $W$, or in an inconsistent community corpus where $W$ includes $\neg P$ alongside $P$, every statement held true falls short of $W$.
+  5. Thus all listed premises hold while every statement held true is illusory.
+- Evidence: COUNTEREXAMPLE (Case 1: Community holds true $S_1$ and $S_2$; $W$ is the totality articulated by $\{S_1, S_2\}$; "falling short of $W$" means failing to articulate the whole of $W$ without distortion by abstraction. Neither $S_1$ nor $S_2$ falls short of its own articulation, yet every statement held true falls short of $W$. Case 2: Real human communities hold mutually inconsistent statements true; $P$ matches its own articulation $P$ yet fails to match $\neg P$, which is also part of what the community's accepted statements articulate.)
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author shows both that a community's accepted statements are always mutually consistent and that a single statement's matching its own partial articulation suffices for not falling short of "the one way things are" fixed by the whole corpus.
+
+### Objection 2
+- Target: PREMISE ("To call a belief an illusion is to say that it falls")
+- Objection:
+  1. The target claim asserts that "calling what is held true illusory requires something that it fails to match."
+  2. In philosophy, a belief or phenomenon is also called an "illusion" when its genealogical or constitutive status is systematically misrecognized by those who hold it (a projective illusion), even without an external object it fails to match.
+  3. Under clause (a), how things are is fixed by the community's accepted statements.
+  4. If ordinary speakers hold statements true *as* discoveries of a language-independent world, their holding-true involves a projective illusion: mistaking their own communal constitution of facts for independent reality.
+  5. Moreover, if the community holds true the meta-belief "Facts obtain independently of our language," then by clause (a) the community's accepted corpus directly contradicts the linguistic idealist's own claim (clause a), generating an internal mismatch without any reality outside language.
+- Evidence: NONE
+- Already listed by the author: NO
+- Severity: SERIOUS
+- Answered if: The author restricts "illusion" by definition in the claim's wording to "falsehood consisting in failure to match how things are," rather than treating that restriction as a general conceptual truth about calling beliefs illusory.
+
+### Objection 3
+- Target: WORDING
+- Objection:
+  1. The TARGET speaks of "The claim that truth is an illusion," which the essay identifies as clause (c) of thesis 6.
+  2. Under "Formulations," the essay explicitly states what clause (c) says carefully formulated: "truth, understood as the agreement of what is said with a reality independent of the saying, has nothing to apply to, so that the belief in such truth is an illusion."
+  3. Later, the author dismisses this very formulation as a "charitable reading" that "the entry does not count... as the thesis that truth is an illusion," substituting the claim that *what is held true* (all accepted statements) is illusory.
+  4. Under the essay's own careful formulation of clause (c), clause (a) *entails* rather than contradicts clause (c): because reality is fixed by communal language (clause a), there is no language-independent reality for statements to agree with, rendering belief in independent agreement illusory.
+- Evidence: NONE
+- Already listed by the author: YES AND STRONGER (The author notes the correspondence-illusion reading as a charitable retreat, whereas the essay's own "Formulations" section defines clause (c) that way, exposing an equivocation in the TARGET between "truth [as independent correspondence] is an illusion" and "everything held true is false.")
+- Severity: SERIOUS
+- Answered if: The TARGET replaces "The claim that truth is an illusion" with "The claim that everything a community holds true fails to match how things are."
+
+## Verdict
+BROKEN, by Objection 1.
+
+Searches run: NONE
+Model: Claude Opus 4.6 (Anthropic)
+
+THE AUTHOR'S ANSWERS
+
+## Objection 1
+Decision: CONCEDED IN PART
+Evidence check: none cited. The objection gives a counterexample, and Bradley is named without a text.
+Answer: Step 2 fails against the premises as listed. With only one way things are and the strong clause (a), a single statement that is held true articulates the whole of it, and that statement does not fall short of it, so neither case is a model of the listed premises. What stands is that no defender accepts such a statement, so the premises fitted no real community, and that the consistency of what a community holds true was assumed without being listed. Step 4 is rejected for the first case: a statement that leaves the grass out is not an illusion about the snow. If abstraction falsifies every judgment, as Bradley held, nothing a community holds true says how things are, and that gives up clause (a), a way out the entry already lists. The second case stands as a way out the entry had missed.
+Change made: c2 withdrawn and replaced by language-and-truth-c29. The premises are restated over statements (things are, or are not, as a statement says). Consistency is a listed premise. The inconsistent corpus is a new item in `objections` and a new paragraph in the section. Bradley's view is added to the objection about the weaker form of clause (a).
+
+## Objection 2
+Decision: CONCEDED IN PART
+Evidence check: none cited. Spinoza, Hume, and Mackie are named without texts.
+Answer: Step 2 fails as a counterexample to the premise. A projective illusion is a belief about status: that a feature we project belongs to things apart from us. It is called an illusion because things are not as that belief says, so it too needs something it fails to match. What stands is step 4. The illusory belief can be the second-order one, and the claim did not say which belief it meant. That is the weaker reading of Objection 3. Step 5 tells against the thesis and not against the claim: if a community holds true that facts are independent of language, clause (a) in its strong form makes that belief correct. The entry now says so.
+Change made: the first premise is marked as the sense of "illusion" that the claim uses. The weaker reading is stated in `other_reading` and in the section. The point of step 5 is added to the section.
+
+## Objection 3
+Decision: CONCEDED
+Evidence check: MATCHED. Both passages are the entry's own: the statement of clause (c) in the section "Formulations", and the sentence in c2's `other_reading`.
+Answer: The entry stated clause (c) one way and refuted it in another. On its own careful statement clause (a) implies clause (c), so c2 as worded was false of the thesis as the entry formulates it. The stronger reading is a real one, since it is what Nietzsche's sentence about truths says, but the claim has to name it.
+Change made: the new claim says "everything a community holds true is an illusion". The sections "Formulations" and "Self-refutation" and the verdict table now distinguish the two readings, and the text no longer calls the weaker reading a retreat. Since the old wording was false on the entry's own formulation, the claim has a new ID.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET, AS REVISED
+
+## The claims distinguished {#the-claims}
+
+The phrase "the post-structuralist view of language" covers at least six theses of increasing strength. Discussion of them goes wrong chiefly by moving from one to another without notice.
+
+1. **Differential meaning.** A sign has its meaning through its differences from the other signs of a system. It does not have it by standing for a thing or an idea that was already distinct before the system existed.
+2. **Mediation.** There is no experience of things, of meanings, or of oneself that is not already articulated by signs. Nothing is simply present to the mind. Understanding is interpretation, within a context that can never be made complete.
+3. **The decentered subject.** The subject who says "I" is not the source of meaning. Subjectivity is a position that language makes available and that speakers come to occupy.
+4. **Discursive constitution.** The objects of a field of knowledge are formed by the practices of discourse that speak about them.
+5. **The politics of truth.** What counts as true in a society is produced by rule-governed procedures that are bound up with relations of power. There is no standpoint outside all such procedures from which truths can simply be read off.
+6. **Linguistic idealism.** Language, a communal and cultural formation, is the ultimate being behind (a) external reality and (b) consciousness, and (c) truth is an illusion.
+
+The phrase "the ultimate being behind" in thesis 6 can be taken causally, constitutively, transcendentally, or epistemically. On the causal reading the thesis is absurd, and nobody has held it: no one thinks that sentences raised the Andes. The epistemic reading, on which all our access to reality runs through language, is thesis 2 and falls short of thesis 6. The live readings are the other two. On the constitutive reading, for there to be objects, kinds, and facts just is for a language to be articulated in a certain way. On the transcendental reading, language is the condition under which anything can be an object for us at all, so that a reality "apart from language" is not something that can be meaningfully spoken of, let alone known. The two strongest versions of the thesis, set out [below](#strongest-version), are refinements of the transcendental reading.
+
+The words "communal and cultural" separate linguistic idealism from the subjective idealism of Berkeley, because a language is not in any individual's mind. As Saussure put it, language "is not complete in any speaker; it exists perfectly only within a collectivity" (1959 [1916]: 14). Linguistic idealism is therefore an idealism of the collective, nearer to Hegel's objective spirit than to Berkeley's ideas. It cannot be answered by pointing out that the world does not depend on what any one person thinks. It also makes the individual mind as much a product of language as the object is, which is why clauses (a) and (b) of the thesis are usually held together.
+
+As for the relations among the six, theses 1 to 5 can all be held without thesis 6. The passage from them to thesis 6 needs five further inferences: from mediation to constitution; from the differential character of meaning to the absence of reference; from the contingency of our categories to the making of what they categorize; from the public origin of our concepts of the mind to the making of the mind by language; and from the politics of what passes for true to the unreality of truth. Each is examined in [the section on objections](#objections). Much of the debate over "postmodernism" consisted of critics attacking thesis 6 while defenders retreated to theses 1 to 5, and it is one aim of this entry to keep the two apart.
+
+The question whether thesis 6 is true arises only for a reader who holds five things: that nothing can serve as a reason for a belief unless it is grasped under concepts that come with a public language; that a language is communal, historical, and learned; that it makes sense to ask what stands behind everything else as its ultimate ground; that external reality and consciousness are two domains, so that one thing could stand behind both; and that for a statement to be true is for it to answer to how things are.
+
+No one of the five raises the question alone. The first two together say that whatever can count as a reason reaches us through something that a community made and that has a history. The third and fourth ask for a single ground of reality and of consciousness, and the fifth requires that true statements answer to how things are. If the first two are right, the only candidate for that ground about which we could have reasons seems to be language itself, and nothing seems to be left with which a language could be compared in order to show that its statements answer to anything. Yet by the second condition a language is a late and contingent thing, which makes it an unlikely ground of everything else. The question is what to say when all five are held: that language is the ground and that truth as answering is an illusion, which is thesis 6, or that the first two conditions imply less than they seem to, which is what this entry argues.
+
+Each of the five has been denied. Those who hold that something is given to the mind before any concept deny the first. Those for whom "language" names an inborn faculty, or a structure that spoken languages presuppose, deny the second. Rorty and Derrida decline to speak of ultimate grounds, Heidegger held that being in a world comes before the division of consciousness from reality, and deflationists and pragmatists reject the fifth. The verdicts of this entry are addressed to a reader who accepts all five. To a reader who rejects one of them they report what follows for those who accept it, and the sections below say where a position escapes a verdict by giving one of them up. The five are recorded in the entry's ledger as the conditions of its question.
+
+### Formulations {#formulations}
+
+Stated with care, thesis 6 has three parts. On reality, it says either that what objects, kinds, and facts there are is fixed by the articulations of a language, so that there is no fact, independent of every articulation, about how the world divides (the constitutive reading), or that language is the condition under which anything can be an object at all, so that "reality apart from language" is an empty phrase (the transcendental reading). On consciousness, it says that the subject is one more thing that a language articulates. On truth, it says that truth, understood as the agreement of what is said with a reality independent of the saying, has nothing to apply to, so that the belief in such truth is an illusion. The slogan has a stronger reading as well, the one in Nietzsche's sentence that truths are illusions: whatever a community holds true is an illusion. The two readings fare differently, and they are taken in turn [below](#self-refutation).
+
+The nearest approaches to an outright statement are Lacan's sentence about the world of words, Whorf's strong version of linguistic relativity, Goodman's worldmaking, Heidegger as Lafont reads him, and Gadamer on the stronger reading of his formula. Rorty is the instructive case, because he holds something close to clause (c) while denying clause (a):
+
+> Truth cannot be out there—cannot exist independently of the human mind—because sentences cannot so exist, or be out there. The world is out there, but descriptions of the world are not. (1989: 5)
+
+He adds that "there is nothing beyond vocabularies which serves as a criterion of choice between them" (1989: 80). Rorty's case shows that the three clauses can come apart, so that each has to be assessed separately.
+
+### Self-refutation {#self-refutation}
+
+The oldest objection is that the thesis undermines itself. If "truth is an illusion" is put forward as true, it is an exception to itself; if it is not, there is no reason to accept it. Plato used an argument of this form against Protagoras (*Theaetetus* 171a–c; Burnyeat 1976), and Habermas (1987 [1985]) charged Derrida and Foucault with a "performative contradiction": their criticism of reason relies, in the act of criticizing, on the claims to validity that it disputes.
+
+There are two standard replies. One is that the thesis is not asserted as a truth but offered as a new and more useful way of speaking (Rorty 1989). The other is perspectivism, on which the thesis is put forward as true only from the standpoint of those who hold it.
+
+The objection bears on clause (c) alone, and leaves theses 1 to 5 and clauses (a) and (b) untouched. A more exact form of it was made by Clark (1990) about Nietzsche. To call truth an illusion is to say that our truths fall short of some standard. In Nietzsche's essay the standard is agreement with the thing in itself. He retains Kant's unreachable reality as the standard, and counts human truths as illusions because they fail to match it. Take the thing in itself away, as Nietzsche later did, and the charge of illusion lapses, because nothing remains for our truths to be false to. What is left are human truths, hard won and fallible, and Williams (2002) argues that the mature Nietzsche is on that account an ally of truthfulness and not its enemy.
+
+On its stronger reading, then, clause (c) is unstable, because it needs the contrast between appearance and reality that the rest of thesis 6 denies. To call a statement an illusion, in the sense at issue, is to say that things are not as it says. Clause (a), in the form in which it is usually held, says that how things are is fixed by what a community's language articulates in the statements that the community holds true, so that things are as those statements say. If anything is held true, the two clauses contradict each other, provided that how things are is consistent and is the same from every standpoint. A defender can escape by giving up any of these. The first way out keeps a way things are that differs from everything the community holds true. It makes no difference whether that way lies beyond all language or could be stated in a sentence that nobody accepts. In either case the position is a skepticism about what we hold true, and it no longer makes accepted discourse the ground of how things are. The second gives up the charge of illusion. The third is perspectivism, which denies that how things are is the same from every standpoint and says that the truths of each vocabulary fall short when they are measured by another vocabulary. Perspectivism is consistent, but on the perspectivist's own account a rival vocabulary has no authority over the one it is used to measure, and the truths of each vocabulary fall short by the other's measure and never by their own. What the position describes is a difference between vocabularies, and "illusion" is the wrong word for a difference. Nietzsche drew that consequence himself: "With the true world we have also abolished the apparent one" (1954 [1889]: 486).
+
+A fourth way out gives up consistency. Communities hold true statements that contradict one another, and if what a community holds true fixes how things are, then how things are is contradictory wherever opinion is: each of two conflicting statements is as things are and is also not as things are. A defender who accepts this can keep both clauses. The price is that every illusion is then equally a truth, so that the charge of illusion carries no more weight than the claim of truth. The usual remedy for a divided community is to assign the conflicting statements to different groups or vocabularies, which is perspectivism again.
+
+The fifth way out is the nearest to Derrida. It denies that the shortfall lies in things not being as a statement says, and holds that no statement ever coincides with what it articulates. No outside standard is needed on this view, because the shortfall is internal to language: a sign has its meaning from other signs and from uses still to come, so that what a statement means is never complete at the time it is made. The truth that philosophers have wanted, in which a meaning is fully present and fully matched by what there is, is on this view not to be had. The position is consistent, and it concerns one conception of truth. It does not imply that the statement that the Andes are older than writing is anything other than true, and Derrida drew no such conclusion. He wrote that his work does not contest the value of truth and sets it in wider contexts (1988: 146).
+
+The weaker reading of clause (c) is not touched by this argument. It is the reading given in the [careful statement](#formulations) of the thesis and in the fourth clause of [the pragmatist version](#strongest-version): only truth as correspondence with a reality independent of what is said is an illusion, and this is asserted as true in a thinner sense, on which to call a statement true is only to assert it. So read, clause (c) does not conflict with clause (a). It follows from it, since if nothing is independent of what is said there is nothing for such correspondence to hold with. On that thinner account the statement that nothing is true cannot be held consistently, since by the same account it commits its holder to denying every statement together with its negation (see [truth](truth#illusion-deflationism)). The statement that no sentence corresponds to anything is consistent and leaves every ordinary truth true. So far as the weaker reading rests on clause (a) it stands or falls with that clause, and apart from it the reading is a thesis about theories of truth, one that many philosophers who are not idealists accept. It has one difficulty of its own. Where a community holds true that its statements answer to a reality independent of them, clause (a) in its strong form makes that belief correct, so a defender of the weaker reading has to hold clause (a) in a weaker form, or else say that the belief belongs to a philosophical theory which few members of the community hold. The entry on [truth](truth#stateability-result) argues that "truth is an illusion" can be stated as a thesis about truth only by someone who takes truth to be correspondence, and it sets out [what the arguments from self-refutation establish](truth#verdict) and what they leave open.

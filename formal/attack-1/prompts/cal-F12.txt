@@ -1,0 +1,23 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F12
+
+Claim: The belief that some belief is false cannot itself be false, so the weakening move fails for the contrast in which it is stated, and an identity of truth with acceptance is false of any believer or community that accepts its denial.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- Propositions can be quantified over, and the proposition that belief and truth differ somewhere is among those that can be believed.
+- Truth is taken without relativization: the thesis attacked is that what is so is exactly what is accepted, not that each claim is true for those who accept it.
+- The believer or community in question does accept the denial.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+The weakening move is a skeptic's reply to an argument of the form: P; Q is a condition of P; so Q. The skeptic answers that only the belief that Q is a condition of P. The move against a conclusion needs a possible situation in which the conclusion is believed and false. Let E be the proposition that some believed proposition is false. Take any possible situation in which E is believed, and suppose E were false there. Then E would be a believed proposition that is false in that situation, so some believed proposition would be false there, which is what E says. So E would be true there after all. Hence E is not false in any situation in which it is believed, and the move has no situation to describe for E. The same holds for the proposition D that belief and truth differ somewhere, that is, that some proposition is believed and not true, or true and not believed: if D were believed and false in a situation, D would itself be believed and not true there, so belief and truth would differ there, and D would be true. Last, let I be the thesis that what is so is exactly what is accepted, and suppose a community accepts its denial, which is D. If I held of that community, then D, being accepted, would be so. But D says that I fails. So I does not hold of that community.
