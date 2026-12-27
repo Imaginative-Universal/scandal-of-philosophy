@@ -4,7 +4,7 @@ slug: historicism
 summary: "Heidegger and Gadamer argue that philosophy has no standing questions, that proof and method reach less than understanding does, and that no inquirer stands outside history. This entry turns their argument against the project that publishes this encyclopedia, separates four theses in it, and says which the project should concede, which it can answer, and what it should change."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-27
 authors: []
 related:
   - external-world
@@ -311,6 +311,15 @@ problems:
     test: "The passages of Vasubandhu's *Abhidharmakośabhāṣya* and its commentaries that Griffiths (1986) discusses, set beside external-world-c19 by a reader of the languages, with a statement of which premises each school asserts and which it denies. The problem was proposed by a test of the external world entry (continental-tests-1#abhidharma)."
     bears_on: [historicism-c6, external-world-c19]
     status: open
+questions:
+  - id: historicism-q1
+    question: "Do the questions of philosophy stay the same from one period to another, so that an answer to one of them can be a result that lasts?"
+    conditions:
+      - "Philosophy can reach results that are true and stay true (the project's method essay; Strauss 1953: 35, for whom philosophy requires that the fundamental problems always be the same)."
+      - "Every inquirer starts from an understanding formed by a history, which he cannot state in full (Heidegger, *Being and Time* §32; Gadamer, *Truth and Method* 278)."
+      - "A statement can be understood only as an answer to a question, and questions arise in particular situations (Gadamer, *Truth and Method* 363, following Collingwood)."
+    held: disputed
+    outcome: open
 ---
 
 The project that publishes this encyclopedia takes its name from a remark of Kant's, and its stated aim is to make progress on the great questions of philosophy and, where it can, to solve them. Its [method]({{ "/method/" | relative_url }}) assumes that there are such questions, that each can be stated precisely, that some answers to them can be proved, that results can be recorded and added to, and that language models can do much of the work. Martin Heidegger and Hans-Georg Gadamer give the most developed argument that every one of these assumptions is mistaken. *Being and Time* answers Kant's remark directly: "The 'scandal of philosophy' is not that this proof has yet to be given, but that such proofs are expected and attempted again and again" (BT 249/H. 205).
@@ -331,7 +340,7 @@ The [method essay]({{ "/method/" | relative_url }}) makes six assumptions that t
 2. **A question can be sharpened.** The first step of the method divides a question into precise theses and restates each dispute "without the contested word," on the assumption that what is in dispute can be separated from the vocabulary in which it arose.
 3. **Results can be stated and kept.** A result is a claim with an identifier, a level from 1 to 7, a list of premises, and a status. The claims are collected in a public ledger, and later claims cite earlier ones by identifier.
 4. **Formal proof is the strongest check.** Four of the seven levels are confirmed by a proof checker, and the essay's model of success is the machine-checked proof in mathematics.
-5. **A question can be solved.** A question counts as solved when "further rounds of objection, each from stronger critics than the last, no longer change the list of defensible positions or the premises each of them has to deny." It is then proved, dissolved, or classified.
+5. **A question can be solved.** A question counts as solved when "further rounds of objection, each from stronger critics than the last, no longer change the list of defensible positions or the premises each of them has to deny." It is then proved, dissolved, or classified. Since December 27, 2026 the essay states this definition for a question under its conditions, a change this entry proposed ([section 7](#changes)).
 6. **What a result presupposes can be listed.** Every result names its "trusted base": the premises, the logic, and the reading given to each formal symbol.
 
 The first assumption has a classic statement in the opening sentence of the *Critique of Pure Reason*, where Kant says that human reason "is burdened by questions which, as prescribed by the very nature of reason itself, it is not able to ignore" (A vii, trans. Kemp Smith). If the questions are prescribed by the nature of reason, every period has them.
@@ -510,6 +519,8 @@ A question counts as solved when stronger and stronger critics no longer change 
 
 The objection treats the three kinds of solution differently. "Proved" falls under what has just been said about formal proof. "Dissolved" is closest to what Heidegger does when he calls the problem of the external world a pseudo-question, though he dissolves it by tracing the history of its concepts and not by a test for verbal disagreement. "Classified," which the method essay expects to be the usual outcome, means that the surviving positions are listed with what each must deny. This is the conception of philosophy that Strauss defended against historicism: "awareness of the fundamental problems and, therewith, of the fundamental alternatives regarding their solution that are coeval with human thought" (Strauss 1953: 32). The method has taken the anti-historicist side of this dispute without arguing for it.
 
+The method essay changed its definition on December 27, 2026, after this entry proposed the change. A question is now called solved only under stated conditions, and a question that has stopped being asked because its conditions are no longer held is recorded as abandoned and is not counted as solved. The change answers one part of the objection, that a question which has been answered and a question which has merely been dropped would look the same. Two parts are left standing. The conditions of a question are stated by an interpreter and are never stated completely ([section 6.2](#situatedness)). And whether a list of positions that has stopped changing marks a solved question or a dead one has not been tested, which this entry registers as an open problem. The essay itself says that the conditions of the questions on its list have not yet been written down, and that until they are none of those questions can be called solved in the new sense.
+
 ### The standpoint {#neutrality}
 
 The trusted base, in which every result lists what a reader must accept in order to accept it, is the method's answer to the question of presuppositions. Gadamer's claim is that the list cannot be completed, and that the items that can be listed are the least important. An interpreter's judgments can be written down, but "the prejudices of the individual, far more than his judgments, constitute the historical reality of his being" (TM 278). The premises of an argument about the external world can be enumerated, but the understanding of what a subject is, within which those premises look like the natural candidates, is not one of the premises.
@@ -621,6 +632,8 @@ The same case sets a limit to what stating conditions can do. Both entries find 
 
 A defender of Heidegger will object that the conditions of a problem are not commitments in the sense of sentences that someone holds. An understanding of being is not a list of premises, and to state it as premises is already to narrow it. The entry grants, with the first thesis, that no statement of a problem's conditions is complete. But the conditions can be stated well enough to be argued over, as Heidegger shows when he states the condition of the external-world problem well enough to reject it.
 
+The question this entry asks has conditions of the same kind. Whether the questions of philosophy persist is a question for someone who holds three things together: that philosophy can reach results that stay true, that every inquirer starts from an understanding formed by a history that he cannot state in full, and that a statement can be understood only as an answer to a question. A reader who rejects the first has no lasting results to defend. A reader who rejects the second and third has no reason to doubt that the questions persist. Those who now work on the question are divided over all three, and the entry's verdicts hold for a reader who accepts them.
+
 ### Independent emergence {#independent}
 
 The stronger version of the second thesis also makes a prediction that can be checked. If a problem has no identity outside the questioning of one tradition, then traditions that had no contact should not arrive at the same problem with the same range of solutions. **Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis.**
@@ -681,15 +694,15 @@ What the project should concede is that its models do not ask the questions and 
 
 The last prediction suggests a control. The dispute over the plurality of substantial forms occupied leading philosophers of the thirteenth century and was abandoned when the framework of matter and form was abandoned, without either side having won. If the method, applied to that dispute, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a solved great question from a dead one, and the definition of "solved" needs another condition.
 
-**"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form.
+**"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form. Since December 27, 2026 the method essay reads each of its three outcomes in this way.
 
 ## What the project should change {#changes}
 
-The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. It reports the second as proposed and not yet applied. The third is before the project's editor, and the others are open.
+The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. On December 27 the project's editor adopted the third in the form given below. The method essay now requires the first part of the second, a statement of each question's conditions, and says that the conditions of the questions on its list have not yet been written down. This entry states the conditions of its own question at the end of [section 6.3](#conditions). The others are open.
 
 1. Add a seventh row to the method essay's table of explanations: the questions change. Record what would be observed if it were true ([section 6.8](#seventh)).
 2. Replace the test "it is old" in the list of great questions. For each question, state the commitments under which it arises, where and when they came to be held, whether they are held now, and whether the history by which they came to be held is one that vindicates them.
-3. Define "solved" for a question as posed under stated conditions. Record separately the questions that have been set aside because their conditions are no longer held, and do not count them as solved. If the reasons for giving up the conditions show them to be false, the question is dissolved, and the argument for that belongs in the ledger as a claim. If they do not, the question stays open for anyone who holds the conditions. The first version of this entry proposed "superseded" as a fourth kind of solution. Those who maintain the method essay objected that this would let a question count as solved because its assumptions had gone out of fashion, and the entry accepts the objection.
+3. Define "solved" for a question as posed under stated conditions. Record separately the questions that have been set aside because their conditions are no longer held, and do not count them as solved. If the reasons for giving up the conditions show them to be false, the question is dissolved, and the argument for that belongs in the ledger as a claim. If they do not, the question stays open for anyone who holds the conditions. The first version of this entry proposed "superseded" as a fourth kind of solution. Those who maintain the method essay objected that this would let a question count as solved because its assumptions had gone out of fashion, and the entry accepts the objection. The method essay now records such questions as abandoned.
 4. Have each ledger claim record the question it answers, so that a claim is not read as a free-standing statement.
 5. For every internal refutation, record the reading on which the contradiction disappears and the reason for rejecting it.
 6. Describe the trusted base and the statement audit as interpretation that is never complete. Add to each trusted base what is known of the situation of the inquiry: which models were used, where their training text ends, and which languages the sources were read in.

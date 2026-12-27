@@ -110,7 +110,20 @@ problems:
     test: "What would count as an answer."
     status: open              # open, claimed or solved
     bears_on: [truth-c1]      # optional
+questions:                    # optional: the questions the entry poses, shown first in its ledger
+  - id: truth-q1
+    question: "One question."
+    conditions: ["A commitment under which the question arises, and who holds it."]
+    held: disputed            # accepted, disputed or rejected: are the conditions held now
+    outcome: open             # open, proved, dissolved, classified or abandoned
+    outcome_claims: [truth-c1]  # with proved, dissolved and classified
+    condition_links:          # optional: where a condition is stated or denied elsewhere
+      - condition: 1          # its place in the list, cited as truth-q1.1; a list such as [1, 2] means these together
+        relation: denies      # same or denies
+        ids: [truth-c1]       # claims or conditions
 ```
+
+An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes.
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
 

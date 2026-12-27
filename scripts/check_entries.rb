@@ -5,7 +5,9 @@ require "date"
 
 STATUS = %w[placeholder draft published]
 CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
-errors, ids = [], Hash.new { |h, k| h[k] = [] }
+QUESTION_OUTCOME = %w[open proved dissolved classified abandoned]
+HELD = %w[accepted disputed rejected]
+errors, warnings, refs, conditions, ids = [], [], [], [], Hash.new { |h, k| h[k] = [] }
 
 Dir.glob("_entries/*.md").sort.each do |file|
   slug = File.basename(file, ".md")
@@ -40,6 +42,25 @@ Dir.glob("_entries/*.md").sort.each do |file|
     bad.("#{name} bears_on is not a list") unless q["bears_on"].nil? || q["bears_on"].is_a?(Array)
     ids[q["id"]] << file
   end
+
+  (data["questions"] || []).each do |q|
+    name = "question #{q["id"]}"
+    need.(q, name, %w[id question conditions outcome])
+    bad.("#{name} does not follow the pattern #{slug}-q1") unless q["id"].to_s =~ /\A#{slug}-q\d+\z/
+    bad.("#{name} conditions is not a list") unless q["conditions"].is_a?(Array)
+    warnings << "#{file}: #{name} held is #{q["held"].inspect}, not one of #{HELD.join(", ")}" unless HELD.include?(q["held"])
+    one_of.(q["outcome"], QUESTION_OUTCOME, "#{name} outcome")
+    bad.("#{name} is #{q["outcome"]} and names no outcome_claims") if %w[proved dissolved classified].include?(q["outcome"]) && Array(q["outcome_claims"]).empty?
+    bad.("#{name} is abandoned, so held must be rejected") if q["outcome"] == "abandoned" && q["held"] != "rejected"
+    refs.concat(Array(q["outcome_claims"]).map { |id| [file, name, id] })
+    (q["condition_links"] || []).each do |link|
+      bad.("#{name} has no condition #{link["condition"].inspect}") if Array(link["condition"]).empty? || Array(link["condition"]).any? { |n| !(1..Array(q["conditions"]).size).include?(n) }
+      one_of.(link["relation"], %w[same denies], "#{name} condition_links relation")
+      refs.concat(Array(link["ids"]).map { |id| [file, name, id] })
+    end
+    ids[q["id"]] << file
+    Array(q["conditions"]).each_index { |i| conditions << "#{q["id"]}.#{i + 1}" }
+  end
 end
 
 tests = Dir.glob("_tests/*.md").sort
@@ -63,7 +84,8 @@ videos.each do |v|
   %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
 end
 
+refs.each { |file, name, id| errors << "#{file}: #{name} names #{id}, which is not in any ledger" unless ids.key?(id) || conditions.include?(id) }
 ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }
-puts errors
-puts "#{Dir.glob("_entries/*.md").size} entries, #{tests.size} tests, #{ids.size} claims and problems, #{errors.size} errors"
+puts warnings.map { |w| "Warning: #{w}" }, errors
+puts "#{Dir.glob("_entries/*.md").size} entries, #{tests.size} tests, #{ids.size} claims, problems and questions, #{errors.size} errors"
 exit 1 unless errors.empty?

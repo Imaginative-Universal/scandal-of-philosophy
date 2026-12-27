@@ -170,6 +170,7 @@ div.after { --rule: #c3ccd6; }
 .claims ul { margin: .2rem 0 .6rem; padding-left: 1.2rem; font-size: 1rem; }
 .claims .stance { font-size: 1.1em; line-height: 1.45; }
 .claims .more, .claims .test { font: 1rem/1.6 var(--sans); color: var(--soft); }
+.claims .conditions { margin: .2rem 0 .6rem; padding-left: 1.4rem; font-size: 1rem; }
 .label { font: 600 1rem/1.6 var(--sans); }
 .claims .label { margin-top: .5rem; }
 .state { font-weight: 600; color: var(--ink); }

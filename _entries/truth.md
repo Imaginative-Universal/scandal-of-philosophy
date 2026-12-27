@@ -299,9 +299,9 @@ claims:
       - "The acceptance account takes what a community's practice accepts as the standard of truth."
       - "A practice that includes self-correction treats what the community accepts as open to being wrong, and so does not accept the acceptance account. This generalizes Putnam (1983: 239)."
     section: communal-peritrope
+    other_reading: "When a community that corrects itself says that what it accepts may be wrong, it contrasts its present acceptance with what a later or better-informed audience would accept, and with nothing beyond acceptance. The cautionary use of 'true' that Rorty allowed (1986a) can be read in this way. On that reading the practice of correction does not reject the acceptance account, so the account is not false by the practice's own standard. The entry rejects the reading because a community that corrects an estimate says that the estimate was wrong while it was accepted, and because an account on which truth is what a better audience would accept is the idealized account, a different position, which is treated under truth-c1."
     objections:
       - "A defender can say that the practice misdescribes itself and that the account corrects the description. The entry replies that such a correction needs a standard other than acceptance. That reply has not been tested against a worked-out revisionary view."
-      - "The retreat to idealized acceptance is a separate position, treated under truth-c1."
       - "The entry on language and truth states a related result about self-correction as a choice among three things that cannot be held together (language-and-truth-c17). The two were not derived independently, so their agreement is not evidence of convergence."
   - id: truth-c9
     claim: "If every fact is constituted by a community's acceptance, the fact that the community accepts a given statement must be constituted in the same way, and the series this starts can end only at a fact about acceptance that no acceptance constitutes; so the thesis that language grounds all facts requires realism about language."

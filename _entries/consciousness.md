@@ -44,6 +44,45 @@ positions:
   - { author: "Butlin, Long, and others", work: "Consciousness in Artificial Intelligence", year: 2023, stance: "No current system is a strong candidate, and no technical barrier stands in the way of one.", section: indicators }
   - { author: Seth, work: "Conscious Artificial Intelligence and Biological Naturalism", year: 2025, stance: "Consciousness depends on our nature as living organisms.", reply: "Rejects computational functionalism", section: enactivism }
   - { author: Birch, work: "AI Consciousness: A Centrist Manifesto", year: 2025, stance: "Users will misattribute consciousness to models, and alien forms of it may still be possible.", section: testimony }
+questions:
+  - id: consciousness-q1
+    question: "How could a physical description of a living body explain that there is experience when certain processes go on in it?"
+    conditions:
+      - "Things appear to subjects, so that there are experiences in at least the thin sense of section 7.1 (held by every position in the cost map of section 7.3 except illusionism in the form that denies appearing as well as qualia)."
+      - "The physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out (held by the ancient atomists and, since Galileo and Descartes, by nearly everyone who takes physics to describe all there is in nature; rejected by Aristotelians, for whom the question does not arise in this form)."
+      - "An explanation of experience would have to let the facts about experience be derived from that description (demanded by Levine 1983 and Chalmers 1996; rejected by type-B materialists, this entry among them, who accept the first two conditions and hold that no derivation is to be expected)."
+    held: disputed
+    outcome: open
+    condition_links:
+      - condition: 2
+        relation: same
+        ids: [soul-before-descartes-c3]
+      - condition: 3
+        relation: same
+        ids: [soul-before-descartes-c3]
+  - id: consciousness-q2
+    question: "Which systems have experience?"
+    conditions:
+      - "At least human beings have experience (held by all parties except eliminativists)."
+      - "Whether a given system has experience is a determinate matter of fact (assumed by the scientific theories of section 6.1; doubted by Papineau 2002, and by this entry in consciousness-c12 for the case in which revelation fails)."
+      - "Having experience depends on how a system is made or organized, so that at some level systems that are alike are alike in having it (held by physicalists, and by dualists who accept laws connecting the physical and the mental, such as Chalmers 1996)."
+    held: disputed
+    outcome: open
+  - id: consciousness-q3
+    question: "Why do people judge that experience cannot be explained in physical terms?"
+    conditions:
+      - "People make such judgments, and the judgments are events with causes that can be studied (Chalmers 2018; held by all parties)."
+      - "The causes of the judgments can be identified without first settling whether the judgments are true (Chalmers 2018; a dualist who holds that experience itself is among the causes will deny that the two can be separated)."
+    held: accepted
+    outcome: open
+  - id: consciousness-q4
+    question: "Does a language model of the present kind have experience?"
+    conditions:
+      - "The conditions of consciousness-q2."
+      - "A language model in use offers a candidate subject to which the question can be put, whether an instance, the hardware, or a persona (assumed by those who apply theories of consciousness to models, such as Butlin et al. 2023; Shanahan 2024 asks whether our concepts apply to such entities at all)."
+      - "Experience could be present in a system that is not alive, if the system were organized in the right way (held by computational functionalists such as Butlin et al. 2023 and by Chalmers 2023; rejected or doubted on the life-based views of Thompson 2007 and Seth 2025, on which the answer is no, or very probably no, from the start)."
+    held: disputed
+    outcome: open
 claims:
   - id: consciousness-c1
     claim: "Three questions are asked under the heading of the problem of consciousness: why bodily processes are accompanied by experience (explanation), which things have experience (distribution), and why people judge that experience poses a special problem (the meta-question). A full answer to the first would settle the second, and an answer to the second or the third settles neither of the others."
@@ -461,6 +500,18 @@ The *meta-question* asks why human beings say and judge that experience poses a 
 An answer to one of these does not settle the others, with one exception. A full answer to the question of explanation would settle distribution, because it would say what it is about a system that makes experience arise. The reverse does not hold. A criterion of distribution may be correct and unexplained, as a reliable correlation may be known before its cause, and most scientific work on consciousness proceeds in that way: it looks for the conditions under which experience occurs and leaves aside why those conditions suffice. An answer to the meta-question is compatible with every position on the other two. If the mechanism that produces our judgments about experience were fully known, a realist would say that the mechanism works by tracking experience, and an illusionist would say that it shows the judgments to be mistaken.
 
 Arguments about zombies and about what Mary learns concern explanation. The theories of the neuroscientists, which are theories of when a state is conscious, concern distribution within the human brain. The debate about machines is about distribution outside the class of living things, and [section 7.5](#underdetermination) argues that this is the case in which a criterion that is correct and unexplained is hardest to obtain.
+
+### The conditions of the questions {#conditions}
+
+A question arises only for someone who holds certain commitments, and the list at the end of this entry states each of its four questions together with the commitments that give rise to it. This section says how they do so, and what follows for a reader who rejects one of them.
+
+The question of explanation arises for someone who holds three things: that things appear to subjects; that the physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out; and that an explanation of experience would have to let the facts about experience be derived from that description. The three do not contradict one another. Held together, they leave experience unexplained, because the first says that there is something to explain, the second fixes what an explanation may use, and the third sets a standard that cannot be met with those means ([section 7.2](#gap)). A reader who rejects the first, as an illusionist of the strongest kind does, has nothing left to explain except why people believe otherwise. A reader who rejects the second, as an Aristotelian does, has no gap, since on that view the qualities were never left out of nature. The cost is a physics that nobody now accepts ([section 2.5](#not-ancient)). A reader who rejects the third keeps the gap and denies that it is a failure of explanation, which is the course this entry takes in [section 7.3](#cost-map). The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) argues that the second and third conditions are the two premises of the ancient argument from arrangement in a more general form. The results of sections 7.2 and 7.3 are addressed to readers who hold the first two.
+
+The question of distribution arises for someone who holds that human beings at least have experience, that whether a given system has it is a determinate matter of fact, and that having it depends on how a system is made or organized. These are consistent as well, and what they jointly leave undetermined is the level of organization on which experience depends ([section 7.4](#grain)). A reader who rejects the second will take the question about an insect or a machine to become, past some point, a question about how to extend a word, and [section 7.5](#underdetermination) argues that this reader may be right. For that reader the results about grain say what each way of extending the word would commit one to.
+
+The third question, why people judge that experience cannot be explained in physical terms, arises for anyone who grants that such judgments are made and that their causes can be studied without first deciding whether the judgments are true. A dualist who holds that experience itself is among the causes rejects the second of these. For that reader the third question is part of the first and cannot be answered apart from it.
+
+The question about language models adds two conditions to those of the question of distribution: that a model in use offers a candidate subject to which the question can be put ([section 8.2](#which-subject)), and that experience could be present in a system that is not alive. A reader who rejects the last, on the life-based views of [section 6.4](#enactivism), has an answer already. The verdict of [section 8.5](#verdict) is addressed to those who leave the matter open, and it tells the other reader what the remaining parties are entitled to claim.
 
 ## Before the problem {#before}
 

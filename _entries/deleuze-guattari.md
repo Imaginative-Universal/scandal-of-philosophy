@@ -257,6 +257,7 @@ claims:
       - "Deleuze and Guattari describe a question relayed by servants 'who distort it at each step of the way' (76), so a relay can be faithful or not."
       - "Deleuze and Guattari: 'History will never be rid of dates' (81). After a declaration it is true that it was made on that date."
     section: compliance
+    other_reading: "The thesis concerns what language is for and how statements circulate, and what it denies is only that truth is the conformity of a statement to a state of things that it resembles. On this reading the 'strict minimum' grants that an order needs information, and conditions of fulfillment are not the truth the authors reject, since statements have 'a development without resemblance' (88) to the bodies they concern. The entry accepts this as a statement of the weak form of the thesis, which it holds. It rejects it as a reading of the strong form, because no account of truth that the encyclopedia discusses requires resemblance, and because the text says more: that language 'is made not to be believed but to be obeyed' (76) and that in speaking 'one is not representing or referring but intervening in a way' (86)."
     objections:
       - "A defender can hold that what counts as carrying out an order is itself settled by further order-words, so the argument shows that orders presuppose orders and not that they presuppose truth. The entry has not answered this beyond noting that the regress must stop at something that is so."
       - "The argument reads 'observation of orders' as their being followed. The French has not been checked (deleuze-guattari-p6)."
@@ -327,9 +328,9 @@ claims:
       - "The fourth plateau numbers the postulates it rejects, says that Austin's theses 'clearly demonstrate' a conclusion, and lists three consequences in order (77–78)."
     section: reply
     depends_on: [deleuze-guattari-c2]
+    other_reading: "The objection is to order taken as the model of thought and not to its local use, and a method built on a ledger of claims takes order as its model. On this reading the three statements are no embarrassment, since all three allow local order. The entry accepts the first half, which is its own reading of the authors (deleuze-guattari-c2). It rejects the second half, because the ledger has no root and no single hierarchy (deleuze-guattari-c8), and because the order the method requires holds only within an argument, while the links between the entries on language and the entries on knowledge run both ways (deleuze-guattari-c16)."
     objections:
       - "In the sentence about striated space, progress is contrasted with becoming, which the authors value more, so the statement is a concession."
-      - "A defender can reply that the conflict is with order taken as the model of thought and not with its local use, and that a method built on a ledger of claims takes order as its model."
   - id: deleuze-guattari-c12
     claim: "Results about the form of a problem, which say what combinations of commitments the problem allows, are not answers to a problem taken as given, so Deleuze's criticism of ready-made problems does not reach this encyclopedia's cost claims and classifications, and his own example of Abel and Galois is a result of this kind."
     level: 5
