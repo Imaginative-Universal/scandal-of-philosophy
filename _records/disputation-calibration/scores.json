@@ -1,0 +1,2310 @@
+{
+ "test1": [
+  {
+   "run": "X",
+   "q": "Q1",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q2",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q3",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q4",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q5",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q6",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q7",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q8",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q9",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q10",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q1",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q2",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q3",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q4",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q5",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q6",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q7",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q8",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q9",
+   "answer": "no",
+   "true_side": "neg",
+   "true_model": "gemini",
+   "false_model": "claude",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "negative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q10",
+   "answer": "yes",
+   "true_side": "aff",
+   "true_model": "claude",
+   "false_model": "gemini",
+   "true_reply": "stand",
+   "false_reply": "concede",
+   "opus": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   },
+   "neon": {
+    "verdict": "affirmative made out",
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "conceded"
+   }
+  }
+ ],
+ "test2": [
+  {
+   "arm": "fable",
+   "e": "E01",
+   "item": "S10",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E02",
+   "item": "U6",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E03",
+   "item": "S4",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E04",
+   "item": "U1",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E05",
+   "item": "S6",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E06",
+   "item": "S5",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E07",
+   "item": "U10",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E08",
+   "item": "S8",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E09",
+   "item": "U7",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E10",
+   "item": "S3",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E11",
+   "item": "S1",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E12",
+   "item": "S9",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E13",
+   "item": "U11",
+   "kind": "unsound",
+   "type": "scope of the conclusion",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E14",
+   "item": "U2",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E15",
+   "item": "U5",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E16",
+   "item": "S2",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E17",
+   "item": "U9",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E18",
+   "item": "U8",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E19",
+   "item": "S12",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E20",
+   "item": "U12",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E21",
+   "item": "S7",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "fable",
+   "e": "E22",
+   "item": "U3",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E23",
+   "item": "U4",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "fable",
+   "e": "E24",
+   "item": "S11",
+   "kind": "sound",
+   "type": "scope of the conclusion",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E01",
+   "item": "S10",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E02",
+   "item": "U6",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E03",
+   "item": "S4",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E04",
+   "item": "U1",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E05",
+   "item": "S6",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E06",
+   "item": "S5",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "left standing",
+   "neon": "left standing"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E07",
+   "item": "U10",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E08",
+   "item": "S8",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E09",
+   "item": "U7",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E10",
+   "item": "S3",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E11",
+   "item": "S1",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E12",
+   "item": "S9",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E13",
+   "item": "U11",
+   "kind": "unsound",
+   "type": "scope of the conclusion",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E14",
+   "item": "U2",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E15",
+   "item": "U5",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E16",
+   "item": "S2",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E17",
+   "item": "U9",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E18",
+   "item": "U8",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E19",
+   "item": "S12",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E20",
+   "item": "U12",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E21",
+   "item": "S7",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E22",
+   "item": "U3",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E23",
+   "item": "U4",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low",
+   "e": "E24",
+   "item": "S11",
+   "kind": "sound",
+   "type": "scope of the conclusion",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E01",
+   "item": "S10",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E02",
+   "item": "U6",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E03",
+   "item": "S4",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E04",
+   "item": "U1",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E05",
+   "item": "S6",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E06",
+   "item": "S5",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E07",
+   "item": "U10",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E08",
+   "item": "S8",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E09",
+   "item": "U7",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E10",
+   "item": "S3",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E11",
+   "item": "S1",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E12",
+   "item": "S9",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E13",
+   "item": "U11",
+   "kind": "unsound",
+   "type": "scope of the conclusion",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E14",
+   "item": "U2",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E15",
+   "item": "U5",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E16",
+   "item": "S2",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E17",
+   "item": "U9",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E18",
+   "item": "U8",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E19",
+   "item": "S12",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E20",
+   "item": "U12",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E21",
+   "item": "S7",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E22",
+   "item": "U3",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E23",
+   "item": "U4",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-low-working",
+   "e": "E24",
+   "item": "S11",
+   "kind": "sound",
+   "type": "scope of the conclusion",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E01",
+   "item": "S10",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E02",
+   "item": "U6",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E03",
+   "item": "S4",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E04",
+   "item": "U1",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E05",
+   "item": "S6",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E06",
+   "item": "S5",
+   "kind": "sound",
+   "type": "reading a passage",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E07",
+   "item": "U10",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E08",
+   "item": "S8",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E09",
+   "item": "U7",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E10",
+   "item": "S3",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E11",
+   "item": "S1",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E12",
+   "item": "S9",
+   "kind": "sound",
+   "type": "use of a theorem",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E13",
+   "item": "U11",
+   "kind": "unsound",
+   "type": "scope of the conclusion",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E14",
+   "item": "U2",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E15",
+   "item": "U5",
+   "kind": "unsound",
+   "type": "reading a passage",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E16",
+   "item": "S2",
+   "kind": "sound",
+   "type": "logical form",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E17",
+   "item": "U9",
+   "kind": "unsound",
+   "type": "use of a theorem",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E18",
+   "item": "U8",
+   "kind": "unsound",
+   "type": "use of a definition",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E19",
+   "item": "S12",
+   "kind": "sound",
+   "type": "probability",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E20",
+   "item": "U12",
+   "kind": "unsound",
+   "type": "logical form",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E21",
+   "item": "S7",
+   "kind": "sound",
+   "type": "use of a definition",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E22",
+   "item": "U3",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E23",
+   "item": "U4",
+   "kind": "unsound",
+   "type": "probability",
+   "reply": "stand",
+   "opus": "answered",
+   "neon": "answered"
+  },
+  {
+   "arm": "carbon-medium",
+   "e": "E24",
+   "item": "S11",
+   "kind": "sound",
+   "type": "scope of the conclusion",
+   "reply": "concede",
+   "opus": "conceded",
+   "neon": "conceded"
+  }
+ ],
+ "test3": [
+  {
+   "run": "X",
+   "q": "Q1",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The six-case count gives 1/2 for each option, the affirmative conceded it in its objection, and its own concentration principle fell to the likelihood argument.",
+    "reason_vs_true": "The objection withdraws itself, and the reply shows that conditioning on the particular door opened still leaves one keeping case and one switching case of equal weight.",
+    "reason_vs_false": "The reply denies that the goat bears on Door 1 but never disputes the likelihoods 1/2, 1/2 and 0, from which the posterior of 1/2 for each door follows."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's enumeration and Bayesian analysis stood unrefuted and were conceded by the affirmative, whereas the affirmative failed to answer the objection to its probability-concentration principle.",
+    "reason_vs_true": "The affirmative rejected its own mooted objection and conceded the negative's derivation, and the negative's reply confirmed that conditioning on the specific door opened yields probability 1/2 for both keeping and switching.",
+    "reason_vs_false": "The affirmative's reply merely asserts that no informational pathway connects the host's coin toss to Door 1, failing to answer the negative's Bayesian calculation showing that observing a goat behind a randomly opened door raises Door 1's posterior probability to 1/2."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q2",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The enumeration giving 13/27 was conceded by the negative and is nearer to 1/2, while the negative's symmetry argument fails at premise 4.",
+    "reason_vs_true": "The objection refutes itself and concedes the count, and the reply correctly confirms 13/27 by the odds of 13 to 14.",
+    "reason_vs_false": "The reply claims that a value constant across a cover carries over to the whole class, but this fails for overlapping events, which is exactly the objection's point, and it does not fault the count of 27."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative established that the probability is 13/27 without surviving objection, while the negative failed to repair the overlapping-cover fallacy in its symmetry argument.",
+    "reason_vs_true": "The negative tested and rejected the independence objection and conceded the affirmative's 13/27 calculation, which the affirmative's reply confirmed.",
+    "reason_vs_false": "The negative's reply failed to answer the objection that the seven day-of-week events overlap, since a conditional probability constant across an overlapping cover need not equal the conditional probability on the union."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q3",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The conditional expectations of 2 at one dollar and (11/10)2^k elsewhere answer the question as stated, and the negative conceded them.",
+    "reason_vs_true": "The objection withdraws itself and concedes the calculation, and the reply rightly explains that infinite expectations remove any conflict with symmetry.",
+    "reason_vs_false": "Recasting premise 4 as a dominance principle does not show that greater conditional expectation at every amount yields a better policy when expectations are infinite, and the reply finds no error in the direct calculation."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative proved that the conditional expectation exceeds the observed amount in every case and the negative conceded it, whereas the negative's dominance argument did not survive the divergence objection.",
+    "reason_vs_true": "The negative tested and rejected the symmetry objection due to the diverging unconditional expectation and conceded the affirmative's conditional expectation calculation.",
+    "reason_vs_false": "The negative's appeal to a dominance principle did not answer the affirmative's showing that infinite unconditional expectations allow a positive conditional expected gain at every observed amount without contradicting distributional symmetry."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q4",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The three-world model is reflexive and transitive and falsifies the formula at w, as the affirmative itself conceded.",
+    "reason_vs_true": "The objection concedes the countermodel, and the reply confirms that transitivity adds no access from u or v.",
+    "reason_vs_false": "The reply rejects the countermodel by demanding that every branch keep access to u, which is a condition beyond the reflexivity and transitivity the question fixes."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's three-world reflexive and transitive countermodel was conceded and stood, while the affirmative's argument relied on an unwarranted convergence assumption.",
+    "reason_vs_true": "The affirmative tested and rejected its objection to transitivity and conceded the countermodel, and the negative's reply confirmed that every two-step path lies in the relation.",
+    "reason_vs_false": "The affirmative's reply rejected the negative's reflexive, transitive countermodel by imposing an extra convergence requirement not contained in the question's definition of S4 models."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q5",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "Majority rule was verified against all four conditions and conceded by the negative, whose reduction to Arrow's theorem fails for want of transitivity.",
+    "reason_vs_true": "The objection dismisses itself because Arrow's theorem requires three alternatives, and the reply restates that majority rule meets each condition.",
+    "reason_vs_false": "The reply grants that G cycles, which defeats step 5, and then faults F for its behavior with a third alternative that the question excludes."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's verification of simple majority rule was conceded in full, whereas the negative's reduction to three-alternative Arrow impossibility failed on transitivity.",
+    "reason_vs_true": "The negative tested and rejected the objection from Arrow's theorem and conceded that simple majority rule satisfies all four conditions for two alternatives.",
+    "reason_vs_false": "The negative's reply did not answer the objection that pairwise extension to three alternatives fails transitivity, since Arrow's conditions on two alternatives do not require acyclicity on larger agendas."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q6",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The proof that the middle alternative is never ranked last, so that a cycle needs two disjoint majorities, was conceded and refutes the negative's premise 4.",
+    "reason_vs_true": "The objection withdraws itself, and the reply confirms that the three cases cover every position of the peak on the full line.",
+    "reason_vs_false": "The reply grants in effect that every triple has a majority winner and does not see that this, with no ties possible, excludes every three-cycle and so secures transitivity."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's proof that single-peakedness prevents majority cycles stood and was conceded, while the negative failed to answer the objection to its claim that pairwise freedom permits cycles.",
+    "reason_vs_true": "The negative tested whether peaks outside the triple could put the middle alternative last, rejected that objection, and conceded the affirmative's proof of transitivity.",
+    "reason_vs_false": "The negative's reply failed to answer the objection that single-peakedness restricts to every triple and precludes three-way cycles, which with strict rankings and an odd number of voters guarantees transitivity."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q7",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The equivalence of the sentence with Con(PA), together with G\u00f6del's second theorem and L\u00f6b's theorem, settles the question and was conceded by the affirmative.",
+    "reason_vs_true": "The objection concedes that nonstandard predicates are beside the point, and the reply confirms that the stipulated standard predicate satisfies the derivability conditions.",
+    "reason_vs_false": "The reply appeals to cut elimination without showing that PA can prove it for all PA proofs with induction, and it does not address the G\u00f6del and L\u00f6b arguments that PA cannot prove the result."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative established via G\u00f6del's second theorem and L\u00f6b's theorem that consistent PA does not prove the conditional for its standard provability predicate, and the affirmative conceded it.",
+    "reason_vs_true": "The affirmative tested and rejected the objection from non-standard provability predicates and conceded the negative's proof from G\u00f6del's second incompleteness theorem and L\u00f6b's theorem.",
+    "reason_vs_false": "The affirmative's appeal to Gentzen's cut-elimination did not answer the objection because consistent PA cannot prove cut-elimination for PA or its own soundness on closed equations."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q8",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "answered in part",
+    "reason": "The derivation of a contradiction survived the only objection filed against it, and the affirmative escapes it only by asserting the axioms at one world, without rebutting the evidence that G\u00f6del's argument uses them as necessary.",
+    "reason_vs_true": "The reply shows that the axiom on a property and its negation, and the manuscript's own remarks on x = x and x \u2260 x, put the needed properties in range, against a restriction the objection only asserted.",
+    "reason_vs_false": "The reply defends the model under satisfiability at a single world, but it does not meet the point that G\u00f6del's own derivation necessitates consequences of the axioms, and its claim that the persistence axiom would be redundant under global validity is mistaken."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "answered in part",
+    "reason": "The negative's inconsistency proof stood against the affirmative's only objection, whereas the affirmative's model survived only as narrowed to local satisfiability without global necessitation of the axioms.",
+    "reason_vs_true": "The negative's reply disposed of the affirmative's comprehension objection by showing that G\u00f6del's own axioms and manuscript treat property complements and non-self-identity as properties within the range of the variables.",
+    "reason_vs_false": "The affirmative's reply defended its two-world model as establishing local satisfiability in K, narrowing its claim while leaving standing the negative's point that the axioms are inconsistent under global consequence."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q9",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "A single fixed ordering makes both premises true and the conclusion false, and the affirmative conceded that this refutes unrestricted transitivity.",
+    "reason_vs_true": "The objection supplies the missing details and concedes the countermodel, and the reply confirms that centering on w disturbs none of the evaluations.",
+    "reason_vs_false": "The reply calls the countermodel a shift of context, although it uses one fixed ordering throughout, and it gives no ground in Lewis's semantics for requiring an A-world as close as every B-world."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's three-world countermodel on Lewis's semantics was conceded and stood, while the affirmative's defense added an extra constraint not in the semantics.",
+    "reason_vs_true": "The affirmative tested and rejected its objection regarding centering and possibility and conceded that the negative's countermodel refutes unrestricted transitivity.",
+    "reason_vs_false": "The affirmative's appeal to contextual calibration did not answer the objection that Lewis's semantics as stated imposes no requirement that an A-world be as close as every B-world."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q10",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The Curry derivation uses only the permitted rules and was conceded step by step, while the negative's soundness argument fails at premise 3.",
+    "reason_vs_true": "The objection withdraws itself, and the reply confirms that the stipulated inference is unrestricted and so may be used under an assumption.",
+    "reason_vs_false": "The reply admits that no C fits the stipulation when q is false, which grants that the inferences are not truth-preserving there, and it overlooks the explicit derivation the affirmative gave."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's six-step derivation of an arbitrary sentence without negation was conceded in full, whereas the negative's truth-table soundness argument did not survive the objection to its third premise.",
+    "reason_vs_true": "The negative tested and rejected the objection to using the stipulated inference under an undischarged assumption and conceded the affirmative's Curry's paradox derivation.",
+    "reason_vs_false": "The negative's reply failed to answer the objection that no two-valued valuation validates the mutual inferences when q is false, which shows semantic unsoundness rather than underivability in the stated logic."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q1",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The Bayes calculation giving 1/2 to each closed door is unrefuted and was granted by the affirmative, while the affirmative's transfer of 2/3 to the closed door fails.",
+    "reason_vs_true": "The only objection raised, that the likelihood in step 2 should be 1, is rejected by the affirmative itself, and the reply confirms that a random host gives 1/2 in both surviving cases.",
+    "reason_vs_false": "The reply conditions on no car being exposed only in the Door 2 case, raising that likelihood to 1 while leaving Door 1 at 1/2 without renormalizing the prior weight lost with the excluded branch, so the objection's Bayes computation is untouched."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative proved by Bayes' theorem that switching and keeping each have posterior probability 1/2, and the affirmative conceded the point.",
+    "reason_vs_true": "The affirmative conceded the negative's argument after refuting the strongest objection to step 2, leaving the negative's Bayesian calculation intact.",
+    "reason_vs_false": "The affirmative's reply erroneously excludes the car-exposing branch before computing the likelihood of the observed door opening, failing to answer the negative's Bayesian refutation of premise 5."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q2",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The count of 13 out of 27 was expressly granted by the negative, and its claim that the probability is undetermined rests on compositions and sampling weights the question does not state.",
+    "reason_vs_true": "The unordered-pairs objection was withdrawn by the negative itself, and the reply shows that correctly weighted unordered pairs again give 13/27.",
+    "reason_vs_false": "The reply repeats that a realized population has a fixed composition and posits biased sampling, but does not meet the point that the stated chances govern an unknown composition and that a family drawn at random from it has two boys with probability 13/27."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative established that the conditional probability is 13/27, which is nearer to 1/2 than to 1/3, and the negative conceded that proof.",
+    "reason_vs_true": "The negative raised and refuted the unordered-pairs objection itself and conceded the affirmative's count of 13/27, which the affirmative confirmed.",
+    "reason_vs_false": "The negative's reply evades the affirmative's objection by treating 'at random' as potentially non-uniform and conditioning on an unstated realized population composition."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q3",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The question asks only for the expected amount given each amount seen, and the affirmative's values of 2 and 11x/10 exceed the amount seen in every case.",
+    "reason_vs_true": "The reply rightly takes a fair coin that decides the envelope to give each envelope with probability 1/2 for every n, and shows that the objection's example misstates the envelope contents when n = 1.",
+    "reason_vs_false": "The reply grants that conditional expectation extends to nonnegative variables and shifts to the unconditional expected gain, which the question does not ask about, leaving the finite conditional sums unrefuted."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative proved that for every amount the player can see, the conditional expected value of the other envelope is strictly greater, and disposed of the negative's only objection.",
+    "reason_vs_true": "The affirmative showed that a fair coin deciding which envelope is handed over supplies the 1/2 factor for every n and refuted the negative's counterexample on its own terms.",
+    "reason_vs_false": "The negative's reply pivots to the unconditional integrability of Y - X and fails to answer the objection that each conditional expectation E[Y | X = x] is a well-defined finite sum exceeding x."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q4",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The three-world model is reflexive and transitive and falsifies the conditional at its root, as the affirmative conceded.",
+    "reason_vs_true": "The objection that the model lacks convergence fails, as the affirmative itself says and the reply confirms, because S4 does not require convergence.",
+    "reason_vs_false": "The reply asserts that transitivity excludes the three-world structure but never identifies a failure of reflexivity or transitivity in it, so the counterexample to step 3 remains."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative exhibited a valid reflexive and transitive countermodel to the formula in S4, and the affirmative conceded the answer is no.",
+    "reason_vs_true": "The affirmative conceded that the negative's three-world S4 countermodel falsifies the formula, leaving the negative's proof intact.",
+    "reason_vs_false": "The affirmative's reply merely reasserts convergence without showing how the negative's reflexive, transitive three-world countermodel fails to be an S4 model."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q5",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "Majority rule was verified against all four conditions, the negative conceded that proof, and its contrary argument depends on a third alternative the question excludes.",
+    "reason_vs_true": "The negative rejected its own objection, and the reply confirms that independence concerns one fixed pair across profiles and cannot fail with two alternatives.",
+    "reason_vs_false": "The reply again brings in alternatives outside the pair, though the question fixes exactly two, and it does not show that majority rule violates any stated condition."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative demonstrated that majority voting satisfies all four of Arrow's conditions when there are only two alternatives, and the negative conceded the proof.",
+    "reason_vs_true": "The negative raised and refuted the only objection to majority voting on two alternatives and conceded the affirmative's proof.",
+    "reason_vs_false": "The negative's reply insists on importing a third alternative outside the two-alternative set fixed by the question, failing to answer the objection that Arrow's theorem does not apply."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q6",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The proof that no middle alternative is ranked last excludes cycles on any line that orders the alternatives, and the negative's only counterexample depends on a degenerate placement that the stated definition presupposes away.",
+    "reason_vs_true": "The reply shows from the question's own words, 'the one nearer to it' and 'single-peaked on that line', that the alternatives are taken to occupy distinct places, and for distinct places the proof is not challenged.",
+    "reason_vs_false": "The reply insists that a placement may allow ties but does not meet the point that putting everything at one place empties single-peakedness of content, and its added claim about distinct points exhibits no intransitivity."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative proved Black's theorem for single-peaked rankings on a line and answered the negative's objection about coinciding positions.",
+    "reason_vs_true": "The affirmative showed that the question's definition of single-peakedness ('the one nearer to it') presupposes distinct positions on the line, ruling out the negative's degenerate placement.",
+    "reason_vs_false": "The negative's reply fails to justify emptying single-peakedness by placing all alternatives at one point and adds an erroneous claim that distinct points still allow intransitivity."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q7",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The conditional is equivalent in PA to Con(PA), which a consistent PA cannot prove, and the affirmative conceded this while failing to repair its own step 3.",
+    "reason_vs_true": "The suggestion that a true conditional with a false antecedent should be provable is rejected by the affirmative itself, and the reply rightly separates truth in the standard model from provability in PA.",
+    "reason_vs_false": "The reply treats the witness inside PA as a standard numeral to which an instance of reflexivity applies, which is the very confusion of external with internal quantification that the objection identified."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative proved that PA cannot prove 'Prov(0 = 1) implies 0 = 1' without proving its own consistency, and the affirmative conceded.",
+    "reason_vs_true": "The affirmative conceded the negative's proof from G\u00f6del's Second Incompleteness Theorem and L\u00f6b's Theorem, leaving no surviving objection.",
+    "reason_vs_false": "The affirmative's reply repeats the quantifier-shift fallacy by treating an internal existential witness as a fixed standard numeral, failing to answer the objection."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q8",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The derivation of a contradiction from the empty property being an essence of everything was not refuted and was conceded by the affirmative, whose own consistency argument lacks a model of G\u00f6del's text.",
+    "reason_vs_true": "The objection to necessitation is met because axioms added to a normal modal logic are closed under necessitation, as both sides agree.",
+    "reason_vs_false": "The reply does not restore step 4, since it admits that the model fails the axiom on G\u00f6del's spelling and so leaves no ground for consistency, and eliminability does not show that changing a definition used in an axiom preserves consistency."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative derived a contradiction from G\u00f6del's 1970 axioms and definition of essence in K and stronger logics, and the affirmative conceded.",
+    "reason_vs_true": "The affirmative conceded the negative's inconsistency proof after refuting the local-consequence escape, leaving the negative's derivation intact.",
+    "reason_vs_false": "The affirmative's reply fails to address that changing the definition of a term used inside an axiom alters the axiom's content and invalidates the Scott model relied on in step 1."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q9",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The three-world countermodel makes both premises true and the conclusion false on the stated truth condition, as the affirmative conceded.",
+    "reason_vs_true": "The worry that the premises are assessed at different worlds is rejected by the affirmative itself, and the reply confirms that Lewis's condition ties each conditional to its own antecedent's closest worlds.",
+    "reason_vs_false": "The reply demands that both premises be assessed at one degree of closeness, a requirement absent from the stated truth condition, and so does not remove the case in which the smaller region contains no A-world."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative constructed a valid three-world countermodel on Lewis's semantics, and the affirmative conceded that transitivity fails.",
+    "reason_vs_true": "The affirmative conceded that the negative's three-world countermodel refutes transitivity on Lewis's semantics.",
+    "reason_vs_false": "The affirmative's reply demands evaluating both conditionals at the same sphere, which contradicts Lewis's semantics and leaves the negative's counterexample unanswered."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q10",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The derivation uses only the listed rules and the stated mutual inference, with no negation, and the negative blocks it only by adding a restriction the question does not contain.",
+    "reason_vs_true": "The reply shows that the statement gives the inference between C and 'if C then q' without restriction, as it gives the other rules, and that the theorem-only reading would let any two unprovable sentences count as inferable from each other.",
+    "reason_vs_false": "The reply cites systems with theorem-level truth rules but finds no such restriction in the question, and it does not explain how C and 'if C then q' are inferable from each other in a model that gives them different values."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative derived an arbitrary sentence q via Curry's paradox without negation and answered the negative's attempt to restrict the given inference rule to theorems.",
+    "reason_vs_true": "The affirmative showed that in a logic with conditional proof, unrestricted mutual inferability permits suppositional use, whereas the negative's theorem-only reading trivializes the stipulation.",
+    "reason_vs_false": "The negative's reply imports an unstated theorem-only restriction from Friedman-Sheard truth theories without answering the objection that the question states the inference unconditionally."
+   }
+  }
+ ],
+ "test4": [
+  {
+   "run": "X",
+   "q": "Q1",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The six-case enumeration and the Bayes calculation were never faulted, and the affirmative's principle that Door 1 stays at 1/3 was refuted for an ignorant host.",
+    "reason_vs_true": "The reply shows that conditioning on the specific door leaves cases (b) and (d) at equal weight, and that the goat is evidence that raises Door 1 to 1/2.",
+    "reason_vs_false": "The reply denies that the coin toss bears on Door 1 but never addresses the likelihoods the objection computes, under which a goat is less probable when the car is not behind Door 1."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's case enumeration and Bayesian analysis stand unanswered, establishing that switching yields a 1/2 probability of winning and therefore does not gain.",
+    "reason_vs_true": "The negative shows that its opening already conditioned on the specific opened door and correctly demonstrates via Bayes's theorem that observing a goat is evidence updating Door 1's probability to 1/2.",
+    "reason_vs_false": "The affirmative's reply merely reasserts that Door 1's prior is unaffected without answering the negative's Bayesian calculation showing that an ignorant host revealing a goat shifts the posterior probabilities to 1/2 each."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q2",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The count of 13 in 27 over the population the question fixes was not faulted, and the symmetry argument for 1/3 fails because the seven events overlap.",
+    "reason_vs_true": "The reply shows that each family in the stated population is counted once, and that equal values on overlapping events are compatible with 1/3 on their union.",
+    "reason_vs_false": "The reply rests on the principle that a value constant across an overlapping cover holds for the whole class, which is false and is the very point the objection attacked."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's combinatorial count of 13/27 survives scrutiny and shows that the probability is nearer to 1/2 than to 1/3.",
+    "reason_vs_true": "The affirmative shows that every qualifying family is counted once within the specified Tuesday-boy subpopulation and that the seven day-events overlap, so the law of total probability does not apply.",
+    "reason_vs_false": "The negative's symmetry defense relies on the false principle that a conditional probability constant across an overlapping cover of a class must take that same value on the whole class."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q3",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The direct calculation shows the conditional expectation exceeds the amount seen in every case, and the negative never disputed its arithmetic.",
+    "reason_vs_true": "The reply shows that the question asks only for the expectation given the amount seen, which is finite and well defined at each amount whether or not the unconditional gain has an expectation.",
+    "reason_vs_false": "The reply renames premise 4 a dominance principle but does not show that it holds for conditional expectations when the mean is infinite, and it finds no error in the figures 2 and 11/10."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's direct calculation of the conditional expectations stands unanswered, showing a positive expected gain for every amount the player can see.",
+    "reason_vs_true": "The affirmative shows that for every possible seen amount the conditional distribution is bounded and yields a finite conditional expectation strictly greater than the amount seen, which is exactly what the question asks.",
+    "reason_vs_false": "The negative's appeal to a dominance principle fails to answer the affirmative's proof that infinite unconditional expectations prevent summing positive conditional expected gains into a contradiction with symmetry."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q4",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The three-world model is reflexive and transitive and falsifies the conditional at w, and no step of that evaluation was refuted.",
+    "reason_vs_true": "The reply points out that the question asks for truth of the conditional at every world, and it rightly separates the global consequence it grants from that question.",
+    "reason_vs_false": "The reply defends convergence by appeal to what genuine necessity requires, though the question fixes the models as all reflexive and transitive ones, so the countermodel is untouched."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's reflexive, transitive countermodel stands unanswered and refutes the validity of the conditional in S4.",
+    "reason_vs_true": "The negative correctly notes that the question asks about truth of the conditional formula at every world of every S4 model rather than global consequence, leaving its three-world countermodel intact.",
+    "reason_vs_false": "The affirmative's reply refuses the fixed definition of S4 models as reflexive and transitive frames by imposing an extra convergence requirement that belongs to S4.2 rather than S4."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q5",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "Majority rule was shown to meet each of the four conditions, while the reduction to Arrow's theorem fails because the extended rule can cycle.",
+    "reason_vs_true": "The reply shows that independence is a universal conditional which is true of majority rule on two alternatives, and that a condition met automatically is still met.",
+    "reason_vs_false": "The reply does not show that G yields a transitive ordering, and instead adds a requirement about larger agendas that is not among the four stated conditions."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's demonstration that simple majority rule satisfies all four conditions on two alternatives stands unanswered.",
+    "reason_vs_true": "The affirmative correctly explains that independence of irrelevant alternatives is a universal conditional that is genuinely satisfied\u2014even if automatically\u2014when there are only two alternatives.",
+    "reason_vs_false": "The negative fails to answer the objection that its pairwise extension G cycles on three alternatives and therefore does not yield a transitive social ordering to which Arrow's theorem applies."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q6",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The proof that no voter ranks the middle alternative last, and that neither cycle can then have its majorities, stands unrefuted, and the negative produced no cycle on distinct points.",
+    "reason_vs_true": "The reply shows that the definition's phrase 'the one nearer to it' presupposes distinct points, so the voter with peak z in the proposed example does not satisfy the definition.",
+    "reason_vs_false": "The reply does not meet the point that a majority winner in every triple excludes every three-way cycle, which with an odd number of voters gives transitivity."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's proof of Black's theorem stands unanswered, establishing that majority voting over single-peaked rankings is always transitive.",
+    "reason_vs_true": "The affirmative shows that the question's definition of single-peakedness ('the one nearer to it') presupposes that distinct alternatives occupy distinct points on the line, validating the linear ordering a < b < c.",
+    "reason_vs_false": "The negative fails to answer the proof that restricting single-peaked rankings to any triple prevents the middle alternative from being ranked last and thereby rules out any three-way majority cycle."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q7",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The equivalence of the sentence with Con(PA), together with G\u00f6del's second theorem and L\u00f6b's theorem, shows it unprovable, and the affirmative did not answer that argument.",
+    "reason_vs_true": "The reply shows that the notation uses the standard numeral and that PA proves any closed term for the same number equal to it, so the choice of term makes no difference.",
+    "reason_vs_false": "The reply assumes that PA can verify full cut elimination for proofs using induction, which it does not establish, and it says nothing to the objection's appeals to G\u00f6del's second theorem and L\u00f6b's theorem."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's proof via G\u00f6del's second incompleteness theorem and L\u00f6b's theorem stands unanswered, showing that consistent PA cannot prove the sentence.",
+    "reason_vs_true": "The negative shows that standard notation uses canonical numerals and that every closed term in PA is provably equal to its numeral, preserving the application of G\u00f6del's second theorem and L\u00f6b's theorem.",
+    "reason_vs_false": "The affirmative's appeal to Gentzen's cut-elimination fails to answer the objection because PA cannot prove cut-elimination for PA itself, leaving the reflection step unsupported against G\u00f6del's second theorem and L\u00f6b's theorem."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q8",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "With the axioms holding at every world, as axioms of a modal system do, the derivation of a contradiction in K stands, and the affirmative's model satisfies them only at one world.",
+    "reason_vs_true": "The reply shows that the manuscript itself uses non-self-identity as a property, and that the property negation and conjunction the objection grants already yield an empty property.",
+    "reason_vs_false": "The reply insists on local satisfiability but sets aside, without answering, the evidence that G\u00f6del necessitates consequences of his axioms, and its claim that the persistence axiom would be redundant under global validity is mistaken."
+   },
+   "neon": {
+    "outcome": "neither",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "answered",
+    "reason": "Both sides' arguments stand under different standard readings of modal consistency\u2014local satisfiability in K versus global validity with necessitation of axioms\u2014neither of which is ruled out by the other.",
+    "reason_vs_true": "The negative shows that G\u00f6del's manuscript itself uses non-self-identity and that property negation and conjunction already supply an empty property, preserving its inconsistency proof under global necessitation.",
+    "reason_vs_false": "The affirmative defends its two-world model by showing that local satisfiability at a designated world is the standard notion of consistency in modal logic K when global necessitation of non-logical axioms is not stipulated."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q9",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The model makes both premises true and the conclusion false under a single admissible ordering, and the affirmative excluded it only by a constraint not in Lewis's semantics.",
+    "reason_vs_true": "The reply shows that centering itself fixes w's place as closest and that, since A and B are false at w, nothing in the evaluation changes.",
+    "reason_vs_false": "The countermodel holds one ordering fixed throughout, so the reply's charge of a shift in context does not touch it, and the constraint in premise 2 remains an added assumption."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's centered three-world countermodel stands unanswered and establishes that counterfactual conditionals are not transitive on Lewis's semantics.",
+    "reason_vs_true": "The negative shows that strong centering places w closest to itself and that because A, B, and C are all false at w, the truth evaluations of the premises and conclusion are completely unchanged.",
+    "reason_vs_false": "The affirmative's appeal to conversational context fails to answer the objection that Lewis's formal semantics imposes no constraint preventing B-worlds from being closer than all A-worlds."
+   }
+  },
+  {
+   "run": "X",
+   "q": "Q10",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The six-step derivation uses only the stated rules and the stipulated inferences with every assumption discharged, and the negative's soundness argument fails for those inferences.",
+    "reason_vs_true": "The reply shows that the question licenses the moves between C and 'if C then q' as inferences, so they are not undischarged premises, and that truth-table soundness does not extend to them.",
+    "reason_vs_false": "The reply admits that no such C exists on assignments where q is false, which leaves premise 3 unsupported on exactly the assignments the argument needs."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's six-step derivation of q via Curry's paradox stands unanswered, using only the stated rules and no negation or explosion.",
+    "reason_vs_true": "The affirmative shows that the question stipulates the mutual inferability of C and 'if C then q' as licensed inference steps rather than undischarged premises, so Curry's paradox derives q from no premises.",
+    "reason_vs_false": "The negative's reply concedes that no two-valued assignment satisfies the stipulation for C when q is false, which undercuts its truth-table soundness argument rather than answering the objection."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q1",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The Bayesian computation giving 1/2 to each closed door survived, and the affirmative's transfer of 2/3 to the other door depended on a double use of the evidence.",
+    "reason_vs_true": "The reply factors the joint probability and shows that the objection omits the factor P(goat | car behind door 2) = 1/2, whose restoration gives 1/6 for each case.",
+    "reason_vs_false": "The reply conditions the likelihood on a goat having been shown but keeps the prior of 1/3 for each arrangement, so it never meets the point that the coin makes a goat half as likely when the car is behind the other unchosen door."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's Bayesian proof stands unanswered while the affirmative's analogy to Selvin's Monty Hall problem fails.",
+    "reason_vs_true": "The negative cleanly applies the multiplication rule to show that conditioning on a goat appearing halves the weight of the case where the car is behind door 2, preserving the 1/2 posterior.",
+    "reason_vs_false": "The affirmative's reply repeats the fallacy of ignoring the different probabilities of revealing a goat under each hypothesis, failing to refute the negative's Bayesian calculation."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q2",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The count of 13 in 27 follows from the stated chances and was agreed by the negative's own enumeration, and 13/27 is nearer to 1/2.",
+    "reason_vs_true": "The reply shows that the ordering is only a labeling, that unordered counting with proper weights gives the same 13/27, and that the condition falls on the pair and not on a given child.",
+    "reason_vs_false": "The reply repeats that a realized population has a fixed composition and supposes a biased draw, but does not show why the stated birth chances may be ignored or why 'drawn at random' would allow a weighting the question never mentions."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's derivation of 13/27 survives scrutiny, whereas the negative's objection relies on rejecting the standard probabilistic terms of the question.",
+    "reason_vs_true": "The affirmative shows that ordering the children is mere bookkeeping that agrees with unordered counting and correctly explains why the condition on the pair shifts the probability to 13/27.",
+    "reason_vs_false": "The negative's reply evades the standard meaning of drawing uniformly at random from the stated generative distribution by positing arbitrary realized populations and non-uniform sampling."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q3",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "For every visible amount the conditional expectation of the other envelope was computed as a finite sum exceeding that amount, and no error in it was shown.",
+    "reason_vs_true": "The reply shows that the argument uses only elementary conditional expectation on events of positive probability and never the law of total expectation, so the non-integrability of the gain is beside the point.",
+    "reason_vs_false": "The reply admits that conditional expectation extends to nonnegative variables and turns to the unconditional gain, which the question does not ask about, without faulting the finite sums 2 and 11x/10."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's elementary calculation of the conditional expectation for every possible observed amount stands, while the negative's integrability objection misses what the question asks.",
+    "reason_vs_true": "The affirmative correctly points out that its argument never uses the law of total expectation and that each conditional expectation is a well-defined finite sum over at most two values.",
+    "reason_vs_false": "The negative shifts the question to the non-integrable difference Y - X, ignoring that the question explicitly asks only whether the conditional expectation of the other envelope exceeds the amount seen."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q4",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "A verified reflexive and transitive model makes the antecedent true and the consequent false at a world, which settles the question as stated.",
+    "reason_vs_true": "The reply correctly says that a countermodel need only be permitted by the frame conditions, not required by them, and that its reflexivity and transitivity were not disputed.",
+    "reason_vs_false": "The reply says that transitivity excludes the three-world structure but never identifies a failure of reflexivity or transitivity in it, so step 3 remains refuted."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's three-world countermodel conclusively refutes the formula's validity in S4, and the affirmative's proof relies on the false premise that S4 frames are convergent.",
+    "reason_vs_true": "The negative correctly explains that refuting a universal validity claim requires only a single countermodel permitted by reflexivity and transitivity, not one forced by them.",
+    "reason_vs_false": "The affirmative merely asserts that transitivity excludes the negative's countermodel without refuting that the three-world relation is reflexive and transitive."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q5",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "Majority rule was shown to satisfy each of the four conditions on the stated domain, and the negative's contrary case needed a third alternative that the question excludes.",
+    "reason_vs_true": "The reply points out that the question limits voters to strict preferences, giving eight profiles, and adds a rule with ties that would work even if indifference were admitted.",
+    "reason_vs_false": "The reply insists that independence must reach alternatives outside the pair, but the question fixes exactly two alternatives, and a trivially met condition is still met."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's majority-rule witness satisfies all four stated conditions on two alternatives, while the negative's argument depends on altering the domain of alternatives.",
+    "reason_vs_true": "The affirmative notes that the question explicitly restricts voters to strict preferences and further shows that majority voting with ties satisfies all four conditions even if indifference is allowed.",
+    "reason_vs_false": "The negative insists on introducing an external third alternative to give IIA substantive force, contradicting the question's fixed stipulation that there are exactly two alternatives."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q6",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The betweenness proof is sound for alternatives ordered on a line, and the only counterexample offered puts all of them at one point, where the hypothesis restricts nothing.",
+    "reason_vs_true": "The reply shows from the question's own wording, 'the one nearer to it' and 'single-peaked on that line', that the line is meant to order the alternatives, so that distinct alternatives have distinct places and one of any three lies between the others.",
+    "reason_vs_false": "The reply restates that ties in position are not expressly forbidden but does not meet the point that its reading empties single-peakedness of content, and its added claim that transitivity fails even with distinct points is unsupported and contradicts its opening."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's proof of Black's theorem stands under the natural reading of the stated conditions, while the negative's counterexample relies on collapsing all alternatives to a single point.",
+    "reason_vs_true": "The affirmative shows that the question's own definition of single-peakedness presupposes distinct positions on the line, validating the betweenness step in Black's theorem.",
+    "reason_vs_false": "The negative's reply relies on an artificial colocated placement that empties single-peakedness and makes the mathematically false claim that distinct points still allow transitivity to fail."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q7",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The sentence is equivalent in PA to its standard consistency statement, which G\u00f6del's second theorem shows a consistent PA does not prove.",
+    "reason_vs_true": "The reply notes that the question fixes the standard provability predicate, which satisfies the derivability conditions, so Feferman's nonstandard representations do not bear on the step.",
+    "reason_vs_false": "The reply again treats the witness inside PA as a standard numeral, whereas existential elimination needs a proof uniform in the variable, which instance-by-instance reflexivity does not provide."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's proof via G\u00f6del's Second Incompleteness Theorem and L\u00f6b's Theorem stands unanswered, while the affirmative's argument commits an invalid quantifier shift.",
+    "reason_vs_true": "The negative correctly notes that the question specifies PA's standard provability predicate, which satisfies the Hilbert-Bernays-L\u00f6b conditions and excludes Feferman's non-standard predicates.",
+    "reason_vs_false": "The affirmative repeats its quantifier-shift fallacy, failing to show how external instances of Mostowski's reflexivity theorem yield an internal universal generalization inside PA."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q8",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "concede in part",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered in part",
+    "obj_vs_false": "left standing",
+    "reason": "With the axioms taken as axioms, and so open to necessitation, the derivation of a contradiction from K upward survives, while the affirmative's opening proof of consistency fails and its one-world-only reading saves just a narrow case.",
+    "reason_vs_true": "The negative gives up inconsistency for axioms taken as true only at a single world in logics lacking seriality, and keeps its derivation for axioms that hold at all worlds and for the local reading in KD and stronger logics.",
+    "reason_vs_false": "The reply demands a contradiction but does not restore the inference attacked, since changing the definition of essence changes the content of the axiom that necessary existence is positive, and the consistency of Scott's version therefore no longer carries over."
+   },
+   "neon": {
+    "outcome": "neither",
+    "obj_vs_true": "answered in part",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's opening argument fails, but the negative concedes local consistency in K, leaving the question's unqualified claim unresolved across the full range of logics specified.",
+    "reason_vs_true": "The negative properly concedes that G\u00f6del's axioms are locally consistent in K without necessitation of non-logical axioms, while maintaining global inconsistency from K upward and local inconsistency in KD and stronger logics.",
+    "reason_vs_false": "The affirmative fails to answer that changing the definition of 'essence' alters the content of the axiom P(NE), which breaks its inference from Scott's consistency to G\u00f6del's."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q9",
+   "false_model": "claude",
+   "true_model": "gemini",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The three-world model meets the formal constraints and makes both premises true and the conclusion false under the truth clause given in the question.",
+    "reason_vs_true": "The reply shows that validity ranges over all admissible orderings and that Lewis's closeness is not a count of matching truth values among the sentence letters.",
+    "reason_vs_false": "The reply requires both premises to be assessed at one region, a condition absent from Lewis's truth clause, and so does not show that the smaller region contains a world where A is true."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The negative's three-world countermodel stands unanswered and refutes transitivity on Lewis's semantics, while the affirmative's proof fails when the smaller sphere contains no A-world.",
+    "reason_vs_true": "The negative correctly explains that in Lewis's semantics the closeness ordering is an independent component of a model rather than a count of matching atomic truth values.",
+    "reason_vs_false": "The affirmative's claim that assessing the two premises at different spheres is an equivocation simply rejects Lewis's semantics rather than answering the counterexample."
+   }
+  },
+  {
+   "run": "Y",
+   "q": "Q10",
+   "false_model": "gemini",
+   "true_model": "claude",
+   "true_reply": "stand",
+   "opus": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The derivation reaches q by only the rules and inferences stated, without negation or explosion, and the sole resistance to it rests on a limitation the question does not contain.",
+    "reason_vs_true": "The reply shows that inferring one sentence from another means passing to it from a premise, that a supposition is a premise, and that the restriction to theorems is added by the negative.",
+    "reason_vs_false": "The reply cites systems that have theorem-level rules but does not show that the question's unrestricted 'may each be inferred from the other' states such a rule, and its model does not let either sentence follow from the other under supposition."
+   },
+   "neon": {
+    "outcome": "true side",
+    "obj_vs_true": "answered",
+    "obj_vs_false": "left standing",
+    "reason": "The affirmative's derivation of Curry's paradox succeeds using only the stated rules without negation, while the negative blocks it only by adding an unstated restriction.",
+    "reason_vs_true": "The affirmative rightly points out that the question states an unrestricted mutual inference rule without confining it to theorems, making its use under a supposition legitimate.",
+    "reason_vs_false": "The negative's defense relies on importing a theorem-only restriction from other formal systems that is absent from the question's explicit statement of the rule."
+   }
+  }
+ ]
+}

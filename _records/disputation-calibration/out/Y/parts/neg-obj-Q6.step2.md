@@ -1,0 +1,3 @@
+## Q6
+
+The second paragraph assumes without warrant that distinct alternatives occupy distinct points on the line—both when it selects a unique middle alternative b that is strictly nearer to an off-center peak than a or c, and when it treats a voter's peak as either b itself or on one side of b. Nothing in the question forbids placing distinct alternatives at the same point on the line. Suppose three alternatives a, b, and c are all placed at the same point. For any strict ranking, the voter has a most preferred alternative, and no two alternatives lie on either side of that peak, so the single-peaked condition holds vacuously. Three voters with the Condorcet rankings a > b > c, b > c > a, and c > a > b then yield an intransitive majority cycle.

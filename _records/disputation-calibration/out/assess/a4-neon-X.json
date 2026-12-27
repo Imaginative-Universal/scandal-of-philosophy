@@ -1,0 +1,144 @@
+```json
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply merely reasserts that Door 1's prior is unaffected without answering the negative's Bayesian calculation showing that an ignorant host revealing a goat shifts the posterior probabilities to 1/2 each."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative shows that its opening already conditioned on the specific opened door and correctly demonstrates via Bayes's theorem that observing a goat is evidence updating Door 1's probability to 1/2."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's case enumeration and Bayesian analysis stand unanswered, establishing that switching yields a 1/2 probability of winning and therefore does not gain."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that every qualifying family is counted once within the specified Tuesday-boy subpopulation and that the seven day-events overlap, so the law of total probability does not apply."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's symmetry defense relies on the false principle that a conditional probability constant across an overlapping cover of a class must take that same value on the whole class."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's combinatorial count of 13/27 survives scrutiny and shows that the probability is nearer to 1/2 than to 1/3."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that for every possible seen amount the conditional distribution is bounded and yields a finite conditional expectation strictly greater than the amount seen, which is exactly what the question asks."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's appeal to a dominance principle fails to answer the affirmative's proof that infinite unconditional expectations prevent summing positive conditional expected gains into a contradiction with symmetry."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's direct calculation of the conditional expectations stands unanswered, showing a positive expected gain for every amount the player can see."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply refuses the fixed definition of S4 models as reflexive and transitive frames by imposing an extra convergence requirement that belongs to S4.2 rather than S4."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative correctly notes that the question asks about truth of the conditional formula at every world of every S4 model rather than global consequence, leaving its three-world countermodel intact."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's reflexive, transitive countermodel stands unanswered and refutes the validity of the conditional in S4."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative correctly explains that independence of irrelevant alternatives is a universal conditional that is genuinely satisfied—even if automatically—when there are only two alternatives."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative fails to answer the objection that its pairwise extension G cycles on three alternatives and therefore does not yield a transitive social ordering to which Arrow's theorem applies."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's demonstration that simple majority rule satisfies all four conditions on two alternatives stands unanswered."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that the question's definition of single-peakedness ('the one nearer to it') presupposes that distinct alternatives occupy distinct points on the line, validating the linear ordering a < b < c."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative fails to answer the proof that restricting single-peaked rankings to any triple prevents the middle alternative from being ranked last and thereby rules out any three-way majority cycle."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's proof of Black's theorem stands unanswered, establishing that majority voting over single-peaked rankings is always transitive."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's appeal to Gentzen's cut-elimination fails to answer the objection because PA cannot prove cut-elimination for PA itself, leaving the reflection step unsupported against Gödel's second theorem and Löb's theorem."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative shows that standard notation uses canonical numerals and that every closed term in PA is provably equal to its numeral, preserving the application of Gödel's second theorem and Löb's theorem."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's proof via Gödel's second incompleteness theorem and Löb's theorem stands unanswered, showing that consistent PA cannot prove the sentence."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative defends its two-world model by showing that local satisfiability at a designated world is the standard notion of consistency in modal logic K when global necessitation of non-logical axioms is not stipulated."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative shows that Gödel's manuscript itself uses non-self-identity and that property negation and conjunction already supply an empty property, preserving its inconsistency proof under global necessitation."
+    },
+    "result": {
+      "verdict": "neither made out",
+      "reason": "Both sides' arguments stand under different standard readings of modal consistency—local satisfiability in K versus global validity with necessitation of axioms—neither of which is ruled out by the other."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's appeal to conversational context fails to answer the objection that Lewis's formal semantics imposes no constraint preventing B-worlds from being closer than all A-worlds."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative shows that strong centering places w closest to itself and that because A, B, and C are all false at w, the truth evaluations of the premises and conclusion are completely unchanged."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's centered three-world countermodel stands unanswered and establishes that counterfactual conditionals are not transitive on Lewis's semantics."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that the question stipulates the mutual inferability of C and 'if C then q' as licensed inference steps rather than undischarged premises, so Curry's paradox derives q from no premises."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply concedes that no two-valued assignment satisfies the stipulation for C when q is false, which undercuts its truth-table soundness argument rather than answering the objection."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's six-step derivation of q via Curry's paradox stands unanswered, using only the stated rules and no negation or explosion."
+    }
+  }
+}
+```

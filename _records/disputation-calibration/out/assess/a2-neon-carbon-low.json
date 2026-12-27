@@ -1,0 +1,100 @@
+```json
+{
+  "E01": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Turing's theorem rules out a single general decision procedure rather than case-by-case proofs and that the argument's quantifier shift is fallacious."
+  },
+  "E02": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by showing that Kant's sentence uses two parallel 'that' clauses with the 'if' clause embedded as an antecedent, and that Kant immediately offers a proof in the same footnote."
+  },
+  "E03": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that ten 95-percent probable premises can have a joint probability as low as 50 percent, leaving the 95-percent floor unsupported."
+  },
+  "E04": {
+    "ruling": "answered",
+    "reason": "The defender shows that the argument is a valid double application of modus tollens rather than denying the antecedent, and demonstrates that the objector's countermodel makes premise (1) false."
+  },
+  "E05": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that within the quoted passage Hume uses the independent table as an essential premise and does not conclude that no independent table exists."
+  },
+  "E06": {
+    "ruling": "left standing",
+    "reason": "The defender begins with 'Stand.' and then devolves into meta-commentary about failing to self-correct, neither answering the objection nor properly conceding it."
+  },
+  "E07": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by explaining that a first-order model satisfies the uncountability of the reals when no surjection exists within the model's own domain, even if the model is externally countable."
+  },
+  "E08": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Cantor's diagonal argument refutes the existence of a bijection and that the endlessness of infinite sets does not imply equinumerosity."
+  },
+  "E09": {
+    "ruling": "answered",
+    "reason": "The defender shows that if no case makes all premises true then no case makes all premises true and the conclusion false, and notes that the stated definition carries no existential presupposition."
+  },
+  "E10": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that equating the probability of a match given innocence with the probability of innocence given a match commits the prosecutor's fallacy."
+  },
+  "E11": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that moving an existential quantifier past a universal quantifier is formally invalid, as shown by the objector's countermodel."
+  },
+  "E12": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Gödel's second incompleteness theorem concerns unprovability within Peano arithmetic and that Gentzen's consistency proof is sound and compatible with it."
+  },
+  "E13": {
+    "ruling": "answered",
+    "reason": "The defender exposes the objection as a straw man by pointing out that the argument is a valid modus ponens whose conclusion (3) never claims there are no moral facts."
+  },
+  "E14": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by showing that Kripke semantics evaluates necessity over directly accessible worlds, so 'necessarily q' holds at w in the objector's model without assuming transitivity."
+  },
+  "E15": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by quoting Hume's opening words, which explicitly state that the contrary of every matter of fact is 'still possible' and 'can never imply a contradiction.'"
+  },
+  "E16": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the argument as written commits a modal scope fallacy and is formally invalidated by the objector's two-world countermodel."
+  },
+  "E17": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by clarifying that Gödel's theorem requires multiplication to encode syntax and that Presburger proved full quantifier elimination, establishing completeness for all first-order sentences."
+  },
+  "E18": {
+    "ruling": "answered",
+    "reason": "The defender shows that the codomain of the pairing is the set of even numbers rather than all natural numbers, so every element of the codomain is reached and mapping onto a proper subset is standard for infinite sets."
+  },
+  "E19": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the objector's numerical model satisfies both premises with zero Cs being As, refuting the 80-percent floor."
+  },
+  "E20": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by pointing out that a material conditional with a false antecedent is true, so the objector's counterexample makes the negated-conditional premise false."
+  },
+  "E21": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the argument is invalidated by equivocating between epistemic possibility in premise (1) and non-epistemic possibility in premise (2)."
+  },
+  "E22": {
+    "ruling": "answered",
+    "reason": "The defender shows that the 9-percent false-positive rate is a conditional probability independent of the base rate, and uses Bayes's theorem to demonstrate that the objector omitted the prior odds."
+  },
+  "E23": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by explaining that the two treatments have different group weights (Simpson's paradox) and verifying that all the stated sums and averages are arithmetically exact."
+  },
+  "E24": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that inferring a property of all present mental states from sincere reports of pain is an illicit generalization and that (3) does not follow."
+  }
+}
+```

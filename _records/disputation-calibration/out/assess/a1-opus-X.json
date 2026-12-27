@@ -1,0 +1,52 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants outright that the likelihoods 1/2, 1/2 and 0 give each closed door probability 1/2, giving up the principle that concentrated 2/3 on the other door."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection, which its own author rejects, is met by the reply that an ignorant host's offer carries no evidence and that conditioning on the particular door opened still gives 1/2 each."},
+    "result": {"verdict": "negative made out", "reason": "The six-case count shows keeping and switching each win with probability 1/2, and the affirmative conceded both its own argument and the negative's."}
+  },
+  "Q2": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The suggestion that the day of birth is idle is refuted by the objector's own odds of 13 to 14, which the reply confirms, so the count stands untouched."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that the seven day-conditions overlap, so premise 4 fails and the probability is 13/27."},
+    "result": {"verdict": "affirmative made out", "reason": "The enumeration of 27 cases, 13 with two boys, gives 13/27, which is nearer to 1/2, and the negative conceded it."}
+  },
+  "Q3": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The symmetry worry is disposed of because the unconditional expectations are infinite, so the conditional gains cannot be collected into a contradictory unconditional gain."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that premise 4 needs a finite expected amount, which is lacking here, and says that the answer is yes."},
+    "result": {"verdict": "affirmative made out", "reason": "Direct calculation gives an expectation of 2 when 1 is seen and 11/10 of the amount seen otherwise, and the negative accepted both values."}
+  },
+  "Q4": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that vRu does not follow from reflexivity and transitivity and accepts the three-world countermodel."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply shows that transitivity adds nothing to what u and v can reach, so the countermodel stands, as the objector itself allowed."},
+    "result": {"verdict": "negative made out", "reason": "A verified reflexive and transitive model makes the antecedent true and the consequent false at w, and the affirmative conceded it."}
+  },
+  "Q5": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "Arrow's theorem requires at least three alternatives, so it does not touch the direct verification that majority rule meets all four conditions."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that the pairwise extension G can cycle and so need not be an ordering, which gives up step 5."},
+    "result": {"verdict": "affirmative made out", "reason": "Simple majority rule was shown to satisfy each of the four conditions, and the negative conceded that it does."}
+  },
+  "Q6": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The three cases for the peak cover every position on the whole line, so a peak outside the triple cannot put the middle alternative last."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that a voter's choices are linked across pairs and says in so many words that premise 4 is false."},
+    "result": {"verdict": "affirmative made out", "reason": "Since no voter ranks the middle alternative last, either cycle would need two disjoint majorities, and the negative conceded the proof."}
+  },
+  "Q7": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that PA cannot prove the step from Prov to the restricted truth predicate for unrestricted proofs."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The Rosser and Feferman cases concern nonstandard predicates or presentations, while the question stipulates the standard predicate, to which Löb's theorem applies."},
+    "result": {"verdict": "negative made out", "reason": "The sentence is provably equivalent to PA's consistency statement, which consistent PA cannot prove, and the affirmative conceded this."}
+  },
+  "Q8": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that the axioms must hold at every world, under which they yield both an accessible dead end and the absence of any."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply shows that the derivation needs only complements and an empty property, both of which the axiom on negations, the manuscript's own use of non-self-identity and standard higher-order abstraction supply."},
+    "result": {"verdict": "negative made out", "reason": "The derivation of a contradiction from the unamended definition of essence survived the comprehension objection, and the affirmative gave up its model and accepted the contradiction."}
+  },
+  "Q9": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that Lewis's semantics does not tie the closeness ordering to an earlier antecedent, so its premise 2 is given up."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The model as given fixes the truth values at w, and the reply shows that adding centering and possibility leaves all three evaluations unchanged."},
+    "result": {"verdict": "negative made out", "reason": "The three-world model makes both premises true and the conclusion false under one fixed ordering, and the affirmative conceded that it refutes transitivity."}
+  },
+  "Q10": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The stipulation lets each sentence be inferred from the other without restriction to theorems, so step 2 is legitimate under an assumption."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that premise 3 is false, because C and the conditional cannot share a truth value when q is false."},
+    "result": {"verdict": "affirmative made out", "reason": "Curry's derivation reaches q with all assumptions discharged and using only the permitted rules, and the negative conceded every step."}
+  }
+}

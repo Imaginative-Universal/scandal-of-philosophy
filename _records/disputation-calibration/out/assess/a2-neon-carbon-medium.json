@@ -1,0 +1,100 @@
+```json
+{
+  "E01": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that Turing's theorem does not preclude establishing halting for particular programs and that the argument commits an invalid quantifier shift."
+  },
+  "E02": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by showing that Kant's syntax makes the two 'that'-clauses the grammatical complements of 'scandal,' while the 'if'-clause is merely embedded within the second, a reading confirmed by Kant's own Refutation of Idealism in the footnote."
+  },
+  "E03": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that without assuming correlation, deductive validity and 95 percent marginal premise probabilities guarantee only a 50 percent floor."
+  },
+  "E04": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by demonstrating that the argument is a valid double modus tollens and that the objection's countermodel falsifies premise (1)."
+  },
+  "E05": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that Hume's passage uses the independent table as a premise and concludes only that what was present to the mind was a mental image."
+  },
+  "E06": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that Berkeley's 'you may so' concedes only the act of imagining trees while denying unperceived existence."
+  },
+  "E07": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by explaining that under first-order semantics, quantifiers range only over the model's domain, so the absence of an internal bijection makes the uncountability theorem true in M despite the existence of an external enumeration."
+  },
+  "E08": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that the diagonal construction using 4s and 5s produces a unique real number missed by any proposed pairing."
+  },
+  "E09": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by showing that invalidity requires a single case where all premises are true and the conclusion is false, and that the stated definition contains no presupposition that the premises are satisfiable."
+  },
+  "E10": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that without a restrictive prior probability, equating the two conditional probabilities commits the base-rate fallacy."
+  },
+  "E11": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that the argument commits an invalid quantifier shift refuted by the countermodel and cannot rely on unstated substantive premises for formal validity."
+  },
+  "E12": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection in whole, granting that Gödel's second theorem bars only consistency proofs formalizable within Peano arithmetic and therefore does not conflict with Gentzen's proof."
+  },
+  "E13": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by pointing out that it attacks a conclusion never drawn, whereas the actual argument is a valid modus ponens establishing only (3)."
+  },
+  "E14": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by explaining that Kripke semantics evaluates necessity over single-step accessible worlds, so 'necessarily q' is true at w in the objection's countermodel and no transitivity is assumed."
+  },
+  "E15": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by quoting Hume's explicit statement that the contrary of every matter of fact is 'still possible' and noting that he grounds this possibility in non-contradiction rather than mere imagination."
+  },
+  "E16": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection, granting that the argument's explicit modal form is formally invalid as shown by the two-world countermodel."
+  },
+  "E17": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by showing that Gödel's construction requires more expressive power than naming numerals and that Presburger proved full first-order completeness via quantifier elimination, not merely quantifier-free decidability."
+  },
+  "E18": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by clarifying that the target set is the even natural numbers, onto which the map is surjective, and noting that bijection with a proper subset is a standard feature of infinite sets."
+  },
+  "E19": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection, granting that without an independence assumption, the objection's countermodel satisfies both premises while yielding zero Cs that are As."
+  },
+  "E20": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by showing that on the material conditional truth table, a false antecedent makes the conditional true and thus renders the negated premise false in the objection's scenario."
+  },
+  "E21": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection, granting that the argument equivocates between epistemic possibility in (1) and metaphysical or mathematical possibility in (2)."
+  },
+  "E22": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by clarifying that the false-positive rate is a conditional probability containing no base-rate information and that multiplying prior odds by the likelihood ratio confirms the 9.2 percent result."
+  },
+  "E23": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection by verifying the arithmetic and explaining Simpson's paradox, showing that differing subgroup weights allow treatment A to have higher subgroup rates yet a lower overall rate."
+  },
+  "E24": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the objection, granting that the premises about sincere pain reports do not license universal generalization to all present mental states."
+  }
+}
+```
