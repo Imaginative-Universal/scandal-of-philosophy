@@ -341,15 +341,20 @@ claims:
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
   consciousness-c3: { for: "ba7331", label: "Husserl separated in 1901 the three concepts that analytic philosophy separated after 1970" }
   consciousness-c4: { for: "65a6e2", label: "The explanatory gap is no evidence about what experience is (withdrawn)" }
-  consciousness-c24: { for: "cbc018", label: "Once granted, the gap comes from how physics was built and favors neither physicalism nor its denial" }
+  consciousness-c24: { for: "cbc018", label: "Once granted, the gap comes from how physics was built and favors neither view (withdrawn)" }
+  consciousness-c30: { for: "d11048", label: "Whether the gap favors dualism depends on how the concepts of appearance work" }
   consciousness-c5: { for: "b508e7", label: "Illusionists and phenomenologists both deny qualia as inner objects" }
   consciousness-c6: { for: "3fe3de", label: "The zombie and Mary arguments need revelation (withdrawn)" }
-  consciousness-c25: { for: "df4ba0", label: "The zombie and Mary arguments need a premise; the evidence tells against revelation, not against modal rationalism" }
+  consciousness-c25: { for: "df4ba0", label: "The zombie and Mary arguments need a premise, with revelation or a priori necessity as support (withdrawn)" }
+  consciousness-c31: { for: "bd12d9", label: "The zombie and Mary arguments need a premise; the evidence tells against revelation, not against the denial of strong necessities" }
   consciousness-c7: { for: "c94349", label: "Seven claims about experience are jointly inconsistent (withdrawn)" }
-  consciousness-c26: { for: "ef9e0e", label: "Given that we report our experiences, seven claims cannot all be true, and each position denies one" }
-  consciousness-c23: { for: "e5a30f", label: "An explanation of experience need not derive it from physical description" }
+  consciousness-c26: { for: "ef9e0e", label: "Given that we report our experiences, seven claims cannot all be true (withdrawn)" }
+  consciousness-c32: { for: "9c0fc6", label: "Given what people say about their experiences, seven claims cannot all be true, and each position denies one" }
+  consciousness-c23: { for: "e5a30f", label: "An explanation of experience need not derive it from physical description (withdrawn)" }
+  consciousness-c35: { for: "fcb1bf", label: "An identification leaves nothing unexplained about why a process is accompanied by experience" }
   consciousness-c8: { for: "b52ca0", label: "At any level, a view allows experience to vary or grants it to every realization (withdrawn)" }
-  consciousness-c27: { for: "3fee81", label: "At any level experience can vary or goes with the organization; judgment about it goes where experience goes" }
+  consciousness-c27: { for: "3fee81", label: "At any level experience can vary or goes with the organization (withdrawn)" }
+  consciousness-c33: { for: "687bde", label: "Under the actual laws experience can vary at a level or goes with the organization; judgment about it goes where experience goes" }
   consciousness-c9: { for: "4717ec", label: "Penrose gives no reason to think reports of experience cannot be computed" }
   consciousness-c10: { for: "53f9cb", label: "The replacement argument reaches copies of brains and not language models" }
   consciousness-c11: { for: "519a69", label: "Experiment alone cannot fix the grain on which experience depends (withdrawn)" }
@@ -363,7 +368,8 @@ claims:
   consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
   consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness (withdrawn)" }
   consciousness-c22: { for: "87ee4b", label: "Every reason for model experience assumes a grain (withdrawn)" }
-  consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain, and an induction tells against" }
+  consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain (withdrawn)" }
+  consciousness-c34: { for: "933a7e", label: "The four reasons for model experience fail or assume a grain, and an induction in two parts tells against" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
