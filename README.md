@@ -186,7 +186,7 @@ status: draft
 date: 2026-12-26
 kind: test
 tested: [external-world, language-and-truth]    # entries attacked; each links to the report
-tested_from: [phenomenology, historicism]       # entries whose positions are used
+tested_from: [phenomenology, historicism]       # entries whose positions are used; [] if none
 ```
 
 It needs a section `{#summary}` with the verdicts and a section `{#sources}`, which says what was checked and is shown without a number. Claim ids in the text, such as `external-world-c19`, become links. In the ledger or text of an entry, a reference such as `continental-tests-1#traces` becomes a link to that section.

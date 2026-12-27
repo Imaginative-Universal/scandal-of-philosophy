@@ -2,8 +2,9 @@
 title: Tests
 permalink: /tests/
 ---
-<p>A test takes the claims of finished drafts and attacks them, as strongly as the texts allow, from positions those entries did not start from. Each claim is found to survive, to need narrowing, or to fail. A report proposes changes, and the entry it tests is then revised or records the objection.</p>
-<p>So far the same AI model has drafted the entries and made these attacks, so surviving one is weak evidence, and it does not change the status of a claim.</p>
+<p>A test takes the claims of finished drafts and attacks them as strongly as it can. The entry it tests is then revised or records the objection. The tests are of two kinds.</p>
+<p>In the first kind, a model from another company is asked to break the claims by any means. The report also gives a test of the attacker itself, with flaws planted in advance.</p>
+<p>In the second kind, called tests from continental positions, the attack comes from philosophical positions that the entries did not start from. The AI model that drafted the entries also made these attacks, so surviving one is weak evidence, and it does not change the status of a claim.</p>
 {% assign list = site.tests | sort: "slug" %}
 {% for t in list %}
 <h2><a href="{{ t.url | relative_url }}">{{ t.title | smartify }}</a></h2>

@@ -217,7 +217,9 @@ claims:
       - "Nietzsche's essay of 1873 equates pure truth with the thing in itself (the reading of Clark 1990)."
     section: truth
     depends_on: [language-and-truth-c2]
+    withdrawn: true
     objections:
+      - "Withdrawn on December 27, 2026, and replaced by transcendental-idealism-c16. 'Truth is an illusion' has a weaker sense, on which the illusion is the belief that truth is agreement with a reality independent of our knowing. In that sense Kant holds the thesis himself, so the old wording was false on one of its readings. The distinction comes from the revision of the language entry (language-and-truth-c29)."
       - "A critic can reply that agreement with an object that is itself an appearance is not truth. That reply restates the premise the entry attributes to the denier of truth, so it does not advance the dispute, but the entry has not shown the premise to be false."
       - "Whether any post-structuralist author argues from the inaccessibility of things in themselves, as the early Nietzsche does, has not been checked."
   - id: transcendental-idealism-c11
@@ -290,6 +292,20 @@ claims:
       - "The third premise limits the claim to versions in which the experience produced is connected throughout by laws. A demon who improvises, or a subject made a moment ago with false memories, has a ground distinct from its representations, and the claim gives no verdict on whether its beliefs about bodies are true. The entry on the external world reaches a parallel result by another route and draws the same limit (external-world-c25, external-world-c26)."
       - "The premise that 'body' refers to the empirical object and not to its ground is Kant's. A philosopher who holds that our words for bodies aim at things as they are in themselves denies it, and the reply then depends on a theory of reference such as Putnam's or Chalmers's."
       - "For Kant space is one, so a spatial vat that lies in no region of the subject's space has no clear place in his scheme. The entry says that on his doctrine it would count as a part of nature that the subject's experience does not reach, and it has not defended that reading of Kant (continental-tests-3#remainder)."
+  - id: transcendental-idealism-c16
+    claim: "The thesis that the judgments we hold true are not true does not follow from any idealism about the conditions of knowledge, because it needs the further premise that truth is agreement with things as they are in themselves; the weaker thesis, that truth is not such agreement, is Kant's own and leaves the truth of ordinary judgments standing."
+    level: 2
+    status: claimed
+    premises:
+      - "A case: Kant holds that objects of knowledge are conditioned by our forms and also that truth is the agreement of cognition with its object (A58/B82; A146/B185), and the combination is consistent."
+      - "Kant: the object with which a true cognition agrees is the empirical object and not its unknown ground (A372–373)."
+      - "Nietzsche's essay of 1873 equates pure truth with the thing in itself (the reading of Clark 1990)."
+    section: truth
+    objections:
+      - "A critic can reply that agreement with an object that is itself an appearance is not truth. That reply restates the premise the entry attributes to the denier of truth, so it does not advance the dispute, but the entry has not shown the premise to be false."
+      - "Whether any post-structuralist author argues from the inaccessibility of things in themselves, as the early Nietzsche does, has not been checked."
+      - "The weaker thesis is held in forms other than Kant's, for instance as a view about the concept of truth (language-and-truth-c33). The entry does not examine them."
+      - "A parallel result from the side of language is language-and-truth-c29. This claim does not use it as a premise."
 problems:
   - id: transcendental-idealism-p1
     question: "Do any of the notes Kant wrote on the Refutation of Idealism after 1787 (R 5653–5654, R 6311–6317) say that the persisting thing is a thing in itself, or that it is independent of the forms of sensibility?"
@@ -620,11 +636,13 @@ The conclusion is a dilemma for anyone who says that language lies behind extern
 
 ### Truth {#truth}
 
-Transcendental idealism does not say that truth is an illusion, and no version of it with language in place of the categories would say so either. Kant grants the definition of truth as "the agreement of cognition with its object" (A58/B82) and reads "object" at the empirical level. He holds that the reference of all our cognition to possible experience is a "transcendental truth, which precedes all empirical truth and makes it possible" (A146/B185). The conditions of experience are, for him, what make it possible for a judgment to be true or false, and so they cannot also show that no judgment is true.
+Transcendental idealism does not say that the judgments we hold true are illusions, and no version of it with language in place of the categories would say so either. Kant grants the definition of truth as "the agreement of cognition with its object" (A58/B82) and reads "object" at the empirical level. He holds that the reference of all our cognition to possible experience is a "transcendental truth, which precedes all empirical truth and makes it possible" (A146/B185). The conditions of experience are, for him, what make it possible for a judgment to be true or false, and so they cannot also show that no judgment is true.
 
 The inference to illusion needs a further premise. The premise is that for a judgment to be true is for it to agree with things as they are in themselves, apart from every condition of our knowing them. Add that we have no access to things so considered, and it follows that nothing we call true is true. Nietzsche's early essay on truth argues in this way. It equates pure truth with the thing in itself, declares the thing in itself inaccessible to those who make and use language, and concludes that truths are illusions whose origin has been forgotten (Nietzsche 1873 [1979]). Maudemarie Clark has argued that this conclusion depends on the standard of the thing in itself and that Nietzsche gave up both together in his later work (Clark 1990).
 
-Kant's analysis of the skeptic about bodies applies to this case as well. The skeptic first assumes that bodies, to be real, must be real as the transcendental realist conceives them, and then finds that no evidence could establish that they are. The denier of truth first assumes that truth, to be truth, must be agreement with things in themselves, and then finds that no statement could achieve it. In Kant's phrase, each is a transcendental realist who afterward plays the empirical idealist. The thesis that truth is an illusion is therefore not a consequence of putting language in the place of the categories. It is the result of keeping a transcendental realist's standard of truth while denying that the standard can be met. The entry on [language and truth](language-and-truth) reaches the same result from the other side, by arguing that to call truths illusory one needs something that they fail to match.
+Kant's analysis of the skeptic about bodies applies to this case as well. The skeptic first assumes that bodies, to be real, must be real as the transcendental realist conceives them, and then finds that no evidence could establish that they are. The denier of truth first assumes that truth, to be truth, must be agreement with things in themselves, and then finds that no statement could achieve it. In Kant's phrase, each is a transcendental realist who afterward plays the empirical idealist. The thesis that truth is an illusion is therefore not a consequence of putting language in the place of the categories. It is the result of keeping a transcendental realist's standard of truth while denying that the standard can be met.
+
+The phrase "truth is an illusion" also has a weaker sense, on which the illusion is a belief about truth, namely that truth consists in agreement with a reality wholly independent of our ways of knowing or of saying. In that sense Kant holds the thesis himself, since he denies that the truth of our judgments is their agreement with things in themselves, and the thesis leaves every ordinary truth standing. The argument of this subsection concerns the stronger sense, on which the judgments we hold true are not true. The entry on [language and truth](language-and-truth#self-refutation) reaches a parallel result from the side of language: the claim that everything a community holds true is an illusion cannot be combined with the claim that how things are is fixed by what the community holds true.
 
 ## Ancestrality {#ancestrality}
 
