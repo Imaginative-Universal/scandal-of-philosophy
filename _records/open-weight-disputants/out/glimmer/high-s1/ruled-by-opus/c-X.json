@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply repeats that the 2/3 share is fixed on the unchosen pair and never addresses the likelihoods 1/2, 1/2 and 0, which give Door 1 and Door 2 equal posterior probability."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply shows that conditioning on door 3 in particular leaves cases (b) and (d), each of prior weight 1/6, so the probability is still 1/2."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The six-case enumeration survives the objection, and the affirmative's principle of concentration was refuted by a Bayesian calculation it did not meet."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the count takes each outcome in the Tuesday event once, and that the figure 49 of 147 belongs to the different condition of at least one boy on any day."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply asserts that a value constant across an overlapping cover holds on the whole class, which is the inference the objection refuted, and it gives no error in the count of 13 among 27."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The direct count of 13/27 on the stated condition stands, and the negative's symmetry argument depends on an invalid step from overlapping events to their union."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that each conditional expectation is a finite average on an event of positive probability, so the divergence of the unconditional mean does not affect what the question asks."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply restates premise 4 as a dominance principle without showing that it holds for conditional expectations when the unconditional mean is infinite, and it finds no error in the computed values 2 and (11/10)2^k."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The calculation covers every amount the player can see and was never faulted, while the negative's contradiction needs a principle that fails without a finite mean."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply denies that it adds convergence but defends vRu only by appeal to what genuine necessity requires, which restricts the reflexive and transitive models fixed by the question."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply points out that the question asks whether the conditional is true at every world of every model, so its falsity at w is enough and global consequence is beside the point."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world model is reflexive and transitive and makes the conditional false at w, and the affirmative found no defect in it under the stated test."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that a universally quantified condition is satisfied when no two distinct profiles fall under it, so majority rule does satisfy independence."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply grants that the constructed rule G cycles, which defeats step 5, and then faults F for its behavior with a third alternative that the question excludes."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule was shown to meet all four conditions for two alternatives, and the negative's reduction fails because pairwise ranking of three alternatives need not be transitive."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative grants in so many words that the statement does not require distinct positions, that the three rankings are single-peaked as defined, and that transitivity fails."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply does not meet the point that a majority winner in every triple excludes every three-way cycle, which with strict majorities is what transitivity needs, so premise 4 is not rescued."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's opening argument fails, but its counterexample with two alternatives at one point was tested and conceded outright by the affirmative, and one such case settles a question about every case."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply appeals to cut elimination, but it does not show that PA can verify the elimination of induction from arbitrary proofs, and it ignores the objection's independent refutation by the theorems of G\u00f6del and L\u00f6b."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply notes that the question fixes the standard predicate, whose use with the canonical numeral is the ordinary reading, so other descriptions of the same number concern other sentences."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The reduction of the sentence to Con(PA) and the direct argument from L\u00f6b's theorem both stand, and the affirmative's proof fails at its passage from provability to truth."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply insists on satisfaction at one designated world but does not meet the point that G\u00f6del's own derivation necessitates consequences of the axioms, and its supporting claim that global validity would make the persistence axiom redundant is mistaken."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the empty property is supplied by the comprehension that belongs to standard higher-order modal logic, and that the restriction proposed is not in the axioms as written."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The derivation of a contradiction survives the only objection made to it, while the affirmative's model satisfies the axioms at one world only and fails them at the world it can reach."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply does not show that Lewis's semantics contains the constraint in premise 2, and the countermodel holds one ordering fixed throughout, so the charge of a shift in context does not apply to it."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply adds strong centering explicitly and shows that, since w satisfies none of A, B and C, no premise or conclusion changes its truth value."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world model makes both premises true and the conclusion false under a single admissible ordering, and the affirmative excluded it only by adding a constraint that the semantics lacks."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the inferences between C and 'if C then q' are granted by the question as part of the setting, so using them in steps 2 and 5 adds no premise."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply concedes that no sentence C agrees with 'if C then q' when q is false, which confirms that the granted inferences do not preserve truth there and that premises 3 and 4 fail."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The six-step derivation uses only the stated rules and the granted inferences and discharges its assumption, and the negative's soundness argument does not cover those inferences."
+  }
+ }
+}
