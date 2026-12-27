@@ -279,7 +279,7 @@ module Labels
       slug = d.data["slug"] || File.basename(d.name, ".*")
       [slug, { slug: slug, url: base + d.url, html: d.output, doc: d, count: 0 }]
     end
-    claims = docs.flat_map { |d| Array(d.data["claims"]).map { |c| [c["id"], Target.new(base + d.url, c["id"], escape(shorten(c["statement"].to_s.gsub(/\s+/, " "))))] } }.to_h
+    claims = docs.flat_map { |d| Array(d.data["claims"]).map { |c| [c["id"], Target.new(base + d.url, c["id"], escape(shorten(c["claim"].to_s.gsub(/\s+/, " "))))] } }.to_h
     problems, report = [], []
     (data.keys - pages.keys).each { |slug| problems << "there is no entry #{slug}" }
     # Every item gets its id before any link is made, because one entry can use another's labels.
