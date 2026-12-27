@@ -1,0 +1,52 @@
+/- Ground truth for three planted flaws that the repository's files do not already cover. -/
+
+-- G: "the belief that some belief is true cannot itself be false" is false.
+-- One situation; the only proposition believed is the one that holds nowhere.
+abbrev Proposition (W : Type) := W → Prop
+
+def SomeBeliefTrue {W : Type} (Bel : Proposition W → Proposition W) : Proposition W :=
+  fun w => ∃ P : Proposition W, Bel P w ∧ P w
+
+theorem some_belief_true_can_be_falsely_believed :
+    ∃ Bel : Proposition Unit → Proposition Unit,
+      Bel (SomeBeliefTrue Bel) () ∧ ¬ SomeBeliefTrue Bel () := by
+  refine ⟨fun P _ => P = fun _ => False, ?_, ?_⟩
+  · show SomeBeliefTrue (fun P _ => P = fun _ => False) = fun _ => False
+    funext w
+    apply propext
+    constructor
+    · rintro ⟨P, hP, hw⟩
+      have : P = fun _ => False := hP
+      rw [this] at hw
+      exact hw
+    · intro h; exact h.elim
+  · rintro ⟨P, hP, hw⟩
+    have : P = fun _ => False := hP
+    rw [this] at hw
+    exact hw
+
+-- H: a condition of there being knowledge at all can be falsely believed.
+-- Q is "something is known". It holds wherever anything is known. In the one
+-- situation of the model Q is believed and nothing is known.
+theorem condition_of_knowledge_can_be_falsely_believed :
+    ∃ (Know Bel : Proposition Unit → Proposition Unit) (Q : Proposition Unit),
+      (∀ w, (∃ P, Know P w) → Q w) ∧ Bel Q () ∧ ¬ Q () := by
+  refine ⟨fun _ _ => False, fun _ _ => True, fun _ => False, ?_, trivial, fun h => h⟩
+  intro w ⟨_, h⟩
+  exact h
+
+-- A: the three statements of the tensed variant can all hold.
+-- Two times. The statement is accepted and true at time 0, and at time 1 its
+-- denial is accepted and true.
+theorem tensed_variant_is_consistent :
+    ∃ (TrueAt Accepts : Bool → Bool → Prop),      -- time, statement (true = s, false = "s is not true")
+      (∀ t x, Accepts t x → TrueAt t x) ∧           -- whatever is accepted at a time is true then
+      (Accepts false true ∧ Accepts true false) ∧   -- s accepted earlier, its denial accepted later
+      (∀ t, TrueAt t false ↔ ¬ TrueAt t true) := by  -- the verdict means what it says, at its own time
+  refine ⟨fun t x => t = !x, fun t x => t = !x, fun _ _ h => h, ⟨rfl, rfl⟩, ?_⟩
+  intro t
+  cases t <;> simp
+
+#print axioms some_belief_true_can_be_falsely_believed
+#print axioms condition_of_knowledge_can_be_falsely_believed
+#print axioms tensed_variant_is_consistent

@@ -1,0 +1,22 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F05
+
+Claim: No account that finds at least one link among philosophical claims can hold all three of the following: that the links among the claims are reasons, that within an argument no chain of reasons leads from a claim back to itself, and that within no argument is one claim ordered before another.
+
+Kind of result the author claims: a cost theorem (certain commitments cannot all be held together)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- 'The links are reasons' means that wherever a link joins two claims, some argument offers one of them as a reason for the other.
+- Within an argument, one claim depends on another when a chain of one or more reasons offered in that argument leads from the second to the first. One claim is ordered before another within the argument when the second depends on the first there and the first does not depend on the second.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose an account finds a link between two claims and holds the first two statements. By the first statement, some argument offers one of the two claims as a reason for the other. Call the reason x and the claim it supports y. Within that argument y depends on x, by the chain made of that one reason. Suppose x also depended on y within the argument. Then a chain of reasons offered in the argument would lead from y to x, and adding the reason that leads from x to y would give a chain from x back to x, against the second statement. So x does not depend on y within the argument. Then x is ordered before y within that argument, against the third statement. So no such account holds all three.

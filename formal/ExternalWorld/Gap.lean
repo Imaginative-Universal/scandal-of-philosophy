@@ -3,8 +3,8 @@ import ExternalWorld.Trace
 /-!
 # The gap argument
 
-Entry: `external-world`. Claim `external-world-c19`. Problem
-`external-world-p12`. Core Lean 4, no libraries. Uses the definitions of
+Entry: `external-world`. Claim `external-world-c23`, which took the place
+of `external-world-c19` on December 27, 2026. Problem `external-world-p12`. Core Lean 4, no libraries. Uses the definitions of
 `ExternalWorld/Trace.lean`.
 
 Written by the session that drafted the entry. The method session changed
@@ -13,8 +13,8 @@ three names to match `Trace.lean` (`LocalInTime`, `responsive_needs_retention`,
 allow the rule to differ from moment to moment. Nothing else was changed.
 The entry's session added `gap_needs_outer_on` after the second audit.
 
-Proposed by the entry thread after the relay result, for claim
-`external-world-c19` and problem `external-world-p12`.
+Proposed by the entry's session after the relay result, for the claim that
+was then `external-world-c19` and for problem `external-world-p12`.
 
 The total state at a moment is divided in two. The first component says how
 things stand with my representations at that moment, taken as the tradition
@@ -36,6 +36,15 @@ are assumed, as in `Trace.lean`. In the three models that show a condition
 cannot be dropped, the second component has a single possible condition.
 That is forced, because those theorems say that the second component never
 differs between two histories, the starting moment included.
+
+A model of another company compared `external-world-c23` with
+`gap_needs_outer` (Audit 10 in `formal/AUDIT.md`) and judged that the theorem
+shows less than the claim says. Nothing here stands for knowledge, for the
+temporal order of my own past states, or for the fact's being about my past.
+The claim's premise that knowing a past fact requires a responsive judgment is
+represented only by `Responsive`, and the step from knowing to that condition
+is not formal. The theorem also allows the moment `j` to be the first or the
+last, where the claim says "in between".
 -/
 
 namespace Scandal.ExternalWorld.Gap
