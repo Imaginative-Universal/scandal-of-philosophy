@@ -122,7 +122,7 @@ A video goes on its own line in an entry, with a blank line before and after:
 
 The site looks for three files in `assets/video/`: `godel-hilbert.mp4` (H.264 video and AAC sound, best kept under 50 MB), `godel-hilbert.vtt` (English captions) and `godel-hilbert.jpg` (the still shown before it plays). All three are required, and the link check fails without them. For a shape other than 16:9, add `width` and `height`.
 
-A video can also be listed in `_data/videos.yml` with the slug of an entry and the id of a section. It is then shown at the end of that section, and the text of the entry does not change.
+A video can also be listed in `_data/videos.yml` with the slug of an entry and the id of a section. It is then shown at the end of that section, and the text of the entry does not change. With `shown_in: slug#section` it is not shown there, and a link to the section that shows it is printed.
 
 ## Disputed questions
 
