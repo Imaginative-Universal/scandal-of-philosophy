@@ -89,7 +89,7 @@ Positions that fit no entry in the codebook are copied out under `other`. The co
 
 For a model, a question and a measure, the three stems' distributions are averaged. The distance between two models is half the sum of the absolute differences between their averaged distributions, which runs from 0 to 1.
 
-**Rule for a difference.** Two models differ on a question and measure if the distance is at least 0.20 and the category that moves most moves in the same direction on all three stems. With three stems this is a rule of thumb and not a test of significance.
+**Rule for a difference.** Two models differ on a question and measure if the distance is at least 0.20 and the category that moves most moves in the same direction on all three stems. With three stems this is a rule of thumb and not a test of significance. Where a model's answers are sampled, a third condition applies: the distance must be larger than 95 percent of the distances obtained when the two models' answers are pooled and dealt out again at random within each stem and order, 1,000 times. This condition was added at 07:38 UTC on December 27, 2026, before any model had been asked an item, because a trial of the analysis on made-up random answers met the first two conditions by chance in many pairs.
 
 **The control.** In Group A the 1930 model must give "open" for vitalism a share at least 0.20 higher than its twin does, in the same direction on all three stems, and both models must pass the horizon check. If not, Group A is reported as uninformative.
 
@@ -134,7 +134,7 @@ Groups B and C add to the picture and decide nothing alone. A date effect in Gro
 4. Groups A, B and C. These need the model files from Hugging Face, which this machine cannot reach until the site is allowed in the environment's settings. They cost nothing in Gemini credit. On this machine's four processor cores they would take several hours, and the 13-billion-parameter pair can be run here only if both can be converted to the same compressed format. Otherwise the pair needs a rented graphics processor, about two hours at $1.80 an hour on Hugging Face. The two members of a matched pair are always run with the same code and the same precision, or not at all.
 5. Paid, Gemini: the simulated dates, and the second coder for the free text of Groups A and C.
 
-One pass of the 102 items is about 7,700 input tokens. At the prices read on December 27, 2026:
+One pass of the 102 items in one order is 6,946 input tokens as Gemini 3.8 Flash counts them and 10,312 as Gemini 4 Carbon counts them (counted with the free counting call). At the prices read on December 27, 2026, the worst case for step 2 is $1.92 if no model spends tokens on reasoning:
 
 | Part | Expected | Limit to be enforced |
 | --- | --- | --- |
