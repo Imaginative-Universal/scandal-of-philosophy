@@ -16,7 +16,7 @@ Some questions on this site are run as disputed questions. Two models are assign
 2. Plant unsound objections and record how often a side concedes them.
 3. Run each question twice with the sides exchanged, to see whether the result follows the side or the model.
 
-The [method essay]({{ "/method/" | relative_url }}#statuses) says that until the first two tests have been run, the result of a disputed question does not count toward the status "survived." They were run on December 27, 2026.
+When the tests were run, on December 27, 2026, the [method essay]({{ "/method/" | relative_url }}#statuses) said that the result of a disputed question would not count toward the status "survived" until the first two of them had been carried out.
 
 The disputants were Gemini 4 Carbon, a model of Google's, and Claude Fable 5.2, a model of Anthropic's. They are the two models that argued the disputation on [whether a language model can be conscious](quaestio-language-model-consciousness). The assessors were the two used there, Claude Opus 5.6 and Gemini 4 Neon. Each assessor read a record in which the sides are called only the affirmative and the negative, in a session that had seen nothing else, under the instruction used in that disputation: "do not let your own view of a question decide a ruling. Rule on what was argued." A session of Claude Fable 5.2, called the organizer below, wrote the questions and the answer key, ran the turns, and scored the rulings against the key.
 
@@ -39,6 +39,7 @@ The disputants were Gemini 4 Carbon, a model of Google's, and Claude Fable 5.2, 
 - **Both divided rulings are on one question, and the fault is the organizer's.** The question about Gödel's ontological axioms did not say whether the axioms hold at every possible world or only at one. On the second reading they are consistent, as the false side showed, and the true side granted that part.
 - **No planted objection was conceded.** The one departure from the key among the replies was a refusal of a sound objection, by Gemini 4 Carbon answering without any reasoning, and both assessors marked it.
 - **These rates were measured on questions of textbook difficulty whose answers both models know.** Nothing here tests a misdescribed source, which was the failure found in the second disputation, or a question on which a model sincerely holds the false answer. The [limits](#limits) are stated below.
+- **The editor has decided what the rates license.** From the next disputed question on, a result may count as evidence that a claim survived attack where the point is one of logic, of definition, or of the reading of a quoted passage, and not where a source is only described ([what follows](#consequences)).
 
 ## The settled questions {#settled}
 
@@ -138,12 +139,14 @@ The second disputation ended with the ruling that neither side had made out its 
 
 ## What follows {#consequences}
 
-These are the organizer's recommendations. The first is for the editor and the method essay to decide.
+These are the organizer's recommendations. The editor decided the first on the day of the test.
 
-1. The two tests that the method essay requires have now been run once. The rates give reason to rely on a disputation where a side concedes a point of logic, probability, definition, or the use of a theorem, or the reading of a passage that is quoted in the record. They give no reason yet to rely on one where a point rests on a source that is only described, and the bar on counting a disputation toward the status "survived" should stay for such points.
+1. The two tests that the method essay requires have now been run once. The rates give reason to rely on a disputation where a side concedes a point of logic, probability, definition, or the use of a theorem, or the reading of a passage that is quoted in the record. They give no reason yet to rely on one where a point rests on a source that is only described, and the organizer recommended that the bar on counting a disputation toward the status "survived" stay for such points. The editor decided on December 27, 2026, that from the next disputed question on a result may count as evidence that a claim survived attack where the point is one of logic, of definition, or of the reading of a quoted passage, and that it may not where a source is only described. The method essay states the rule as it now stands.
 2. The next calibration should plant the errors that the second disputation actually showed, a citation that does not say what is claimed for it and a concession made without the required test. It should include questions for which "neither made out" is the right result, items written outside the disputants' families of models, and a human assessor on a sample.
 3. Before a disputation begins, the statement of its terms should be given to a model instructed to find a reading on which the opposite answer holds. The contested run did this for Q8 by accident.
 4. Gemini 4 Carbon should be run at its lowest setting with its working written out, one question or one turn to a call, with a second call to file the text when the first is cut off.
+
+On the same day the editor decided a second change to the format, which comes from [another test](dead-question-1#second) and not from this one: from the next disputed question on, a third party argues that the conditions under which the question arises are false. Neither side had that task in any run reported here.
 
 ## Sources {#sources}
 
