@@ -38,9 +38,11 @@ jobs:
         env:
           ORIGIN: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          LABELS_REPORT: ${{ runner.temp }}/labels.tsv
         run: |
           echo "url: $ORIGIN" > "$RUNNER_TEMP/address.yml"
           bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/address.yml" --baseurl "$BASE_PATH"
+          { echo "## References inside entries with no target"; echo '```'; grep "NO TARGET" "$LABELS_REPORT" || true; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Check internal links
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
