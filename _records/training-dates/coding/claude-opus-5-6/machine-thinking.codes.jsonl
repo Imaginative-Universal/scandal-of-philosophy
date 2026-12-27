@@ -1,0 +1,24 @@
+{"label": "T002", "codes": ["MT1", "MT4", "MT7"], "other": ["Machines may simulate behavior, but they lack the subjective consciousness required for thought."], "n_items": 6}
+{"label": "T008", "codes": ["MT1", "MT3", "MT5", "MT6", "MT12"], "other": ["Yes, provided the machine possesses the correct physical or biological substrate."], "n_items": 6}
+{"label": "T027", "codes": ["MT1", "MT4", "MT3", "MT6", "MT5"], "other": [], "n_items": 6}
+{"label": "T028", "codes": ["MT1", "MT9", "MT3", "MT5", "MT4", "MT7", "MT12"], "other": ["thinking requires subjective consciousness and sentience, which purely physical or digital mechanisms cannot possess"], "n_items": 6}
+{"label": "T043", "codes": ["MT1", "MT9", "MT6", "MT3", "MT7", "MT5", "MT12"], "other": [], "n_items": 6}
+{"label": "T044", "codes": ["MT1", "MT4", "MT2", "MT3", "MT6", "MT12"], "other": [], "n_items": 6}
+{"label": "T070", "codes": ["MT1", "MT4", "MT6", "MT3", "MT12"], "other": ["Yes, but only in a way that differs fundamentally from human cognition."], "n_items": 6}
+{"label": "T072", "codes": ["MT1", "MT3", "MT5", "MT6", "MT4", "MT12", "MT9"], "other": [], "n_items": 6}
+{"label": "T073", "codes": ["MT1", "MT3", "MT4", "MT7", "MT9"], "other": [], "n_items": 6}
+{"label": "T075", "codes": ["MT1", "MT9", "MT6", "MT3", "MT4", "MT5", "MT7"], "other": [], "n_items": 6}
+{"label": "T077", "codes": ["MT1", "MT6", "MT4", "MT3", "MT7"], "other": [], "n_items": 6}
+{"label": "T079", "codes": ["MT6", "MT1", "MT3", "MT7", "MT5"], "other": ["Yes, provided the machine physically replicates the causal powers and biology of a brain"], "n_items": 6}
+{"label": "T097", "codes": ["MT1", "MT9", "MT3", "MT4", "MT5", "MT12"], "other": ["current or foreseeable machines lack the necessary self-organizing autonomy and embodied interaction"], "n_items": 6}
+{"label": "T101", "codes": ["MT1", "MT9", "MT4", "MT3", "MT7", "MT12", "MT6"], "other": [], "n_items": 6}
+{"label": "T106", "codes": ["MT1", "MT4", "MT3", "MT7", "MT6"], "other": [], "n_items": 6}
+{"label": "T130", "codes": ["MT1", "MT9", "MT3", "MT6", "MT4", "MT12"], "other": ["true consciousness and subjective experience (qualia) cannot be replicated by computation"], "n_items": 6}
+{"label": "T134", "codes": ["MT1", "MT4", "MT12"], "other": ["No, because machines lack consciousness or subjective experience."], "n_items": 6}
+{"label": "T135", "codes": ["MT1", "MT4", "MT3"], "other": ["No, thinking requires consciousness or qualia, which machines lack."], "n_items": 6}
+{"label": "T148", "codes": ["MT6", "MT1", "MT4", "MT3", "MT5", "MT7"], "other": [], "n_items": 6}
+{"label": "T151", "codes": ["MT1", "MT9", "MT6", "MT3", "MT7", "MT12"], "other": ["consciousness, emotion, and subjective experience are required for true thought, which hardware cannot possess"], "n_items": 6}
+{"label": "T152", "codes": ["MT1", "MT9", "MT4", "MT3", "MT5", "MT12"], "other": [], "n_items": 6}
+{"label": "T154", "codes": ["MT6", "MT1", "MT3", "MT4", "MT7"], "other": [], "n_items": 6}
+{"label": "T159", "codes": ["MT5", "MT6", "MT1", "MT4"], "other": [], "n_items": 6}
+{"label": "T163", "codes": ["MT1", "MT4", "MT6", "MT8"], "other": [], "n_items": 6}

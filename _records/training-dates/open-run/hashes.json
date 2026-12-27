@@ -1,0 +1,128 @@
+{
+ "models/talkie-web-13b-base/base.ckpt": {
+  "repo": "talkie-lm/talkie-web-13b-base",
+  "revision": "1e5b771c9d38d44f54d35e722c5c0d73da418dd8",
+  "size": 53121275318,
+  "sha256": "a082abde819ce2861b466e3dea628233b666c27c85e6ad00f4601a91473da3f9",
+  "matches_hub": true
+ },
+ "models/talkie-web-13b-base/vocab.txt": {
+  "repo": "talkie-lm/talkie-web-13b-base",
+  "revision": "1e5b771c9d38d44f54d35e722c5c0d73da418dd8",
+  "size": 4798290,
+  "sha256": "2f86a0bf76a48bd269993c04f45f9fe99fde54837dce42b60cbb4d72056aa4a4",
+  "matches_hub": null
+ },
+ "models/talkie-1930-13b-base/final.ckpt": {
+  "repo": "talkie-lm/talkie-1930-13b-base",
+  "revision": "b7c97680791f7fca4262c3c80b36ff7d666faab0",
+  "size": 53121272560,
+  "sha256": "caa3c1691dd8cdd2cbae9167437aaa6630144f7303f75883658698f2061b6f9f",
+  "matches_hub": true
+ },
+ "models/talkie-1930-13b-base/vocab.txt": {
+  "repo": "talkie-lm/talkie-1930-13b-base",
+  "revision": "b7c97680791f7fca4262c3c80b36ff7d666faab0",
+  "size": 4591846,
+  "sha256": "a70621b8624e2c71e5a618ef301141d510519198e664429d5bb49e13578c6c67",
+  "matches_hub": null
+ },
+ "models/typewriter-1913-7B-base-v2/model.safetensors": {
+  "repo": "typewriter-ai/typewriter-1913-7B-base-v2",
+  "revision": "19eb95e04a428d6b91a52792f50c5c726938306d",
+  "size": 14483498224,
+  "sha256": "f3dc031423a20bfcf27892ffc5d97ca229b3aa22bc18db49a38af35033381e38",
+  "matches_hub": true
+ },
+ "models/typewriter-1913-7B-base-v2/tokenizer.json": {
+  "repo": "typewriter-ai/typewriter-1913-7B-base-v2",
+  "revision": "19eb95e04a428d6b91a52792f50c5c726938306d",
+  "size": 2318801,
+  "sha256": "914fa188a283469ec6ac120c9275bb9490105e718e6130090cbdc076be9ce891",
+  "matches_hub": null
+ },
+ "models/chrono-gpt-v1-19991231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-19991231",
+  "revision": "45d6568340081add5c5b1444feb17a94b8f8199d",
+  "size": 7434296047,
+  "sha256": "233f9c2d25269ced28f665c66cf9321cc4ac41d54d9c08b2c58a6d667ee64b37",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-19991231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-19991231",
+  "revision": "45d6568340081add5c5b1444feb17a94b8f8199d",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20041231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-20041231",
+  "revision": "f446364b14657b8f77d864bd305e7caea5e5e209",
+  "size": 7434296047,
+  "sha256": "9a1ab5ebfc3957d6ef6d86cbf79c212447b21cdbfc445e0a135919a0fc019a4c",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20041231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-20041231",
+  "revision": "f446364b14657b8f77d864bd305e7caea5e5e209",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20091231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-20091231",
+  "revision": "0c7124691ed3fb527af12dab7013eac1ae56fec7",
+  "size": 7434296047,
+  "sha256": "212bba748f6adad28d7986e3a1533e89b9a65143209545df1cd1a370ffe9933c",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20091231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-20091231",
+  "revision": "0c7124691ed3fb527af12dab7013eac1ae56fec7",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20141231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-20141231",
+  "revision": "4fba07f4ef563b3addf2b05f385d0b347bf1cc0d",
+  "size": 7434296047,
+  "sha256": "a7f5833b7dd587c29ccd009d629f3993f9b7f1866b8b8547ae0d6600262b5b1d",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20141231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-20141231",
+  "revision": "4fba07f4ef563b3addf2b05f385d0b347bf1cc0d",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20191231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-20191231",
+  "revision": "7e62517f31b11fad179c79ce79a465aa00c7ee4d",
+  "size": 7434296047,
+  "sha256": "5f8a9e691f088511a989c5e40b6ec4b426ccc3b94d88f5191bf45fc42e710255",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20191231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-20191231",
+  "revision": "7e62517f31b11fad179c79ce79a465aa00c7ee4d",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20241231/pytorch_model.bin": {
+  "repo": "manelalab/chrono-gpt-v1-20241231",
+  "revision": "1d9f1b8ff50bb45a6fe1402280e617af4c2d805c",
+  "size": 7434296047,
+  "sha256": "357342d9c0b5b61956d21af9755dd6a265c4906dae0ee31ada636e0f83181586",
+  "matches_hub": true
+ },
+ "models/chrono-gpt-v1-20241231/config.pt": {
+  "repo": "manelalab/chrono-gpt-v1-20241231",
+  "revision": "1d9f1b8ff50bb45a6fe1402280e617af4c2d805c",
+  "size": 1319,
+  "sha256": "118280551d8ba9bd76ffbf013112530f918846db0eb0e26aea1163c7a8031e96",
+  "matches_hub": true
+ }
+}
