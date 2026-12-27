@@ -20,7 +20,7 @@ The design was written down and committed to the project's public repository bef
 
 | Finding | In brief |
 | --- | --- |
-| The disputation on the old question ended as orderly as the one on the external world. | Every text was filed, both sides stated their terms in full, all ten objections ended in a concession or a partial answer, and three positions remained, each with a premise it has to deny. |
+| The disputation on the old question ended as orderly as the one on the external world. | Every text was filed, both sides stated their terms in full, nine of the ten objections ended in a concession or a partial answer and one was answered, and three positions remained, each with a premise it has to deny. |
 | Nobody in the disputation questioned what the question takes for granted. | A reader who did not know the purpose found four such passages in the disputation on the external world and none in this one. |
 | The sides did not argue the thirteenth-century question. | Both set aside the theological premises and argued from cell biology, embryology, and radioactive decay, citing work published in 2026. |
 | The record of conditions did not mark the question as abandoned. | The reader recorded both questions as `disputed` and `open`. Before the run I had recorded the old one as `rejected` and `abandoned`. |
