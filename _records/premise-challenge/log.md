@@ -14,3 +14,11 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 - The negative (Gemini 4 Carbon) was first run at its "high" reasoning setting with web search, as planned. After ten minutes it had used its whole allowance of 65,000 tokens on reasoning and returned no text. As the plan provides, the run was not repeated at that setting. The negative's opening was written at the "low" setting, with about 900 words of written working before the filed text, in under two minutes. Every later turn of the negative is run the same way. The difference in conditions between the parties is therefore large, and the page must say so: the Claude parties reasoned for most of an hour with working web search, and the negative wrote its case in one pass.
 - The negative's reply reports no web search in its metadata, although its Checks give addresses. Its Checks are therefore treated as unconfirmed, and the organizer's check of its citations is the only check they have had.
 - All three texts are inside the word limits. Nothing was struck.
+
+## Turn 2
+
+- The citations of turn 1 were checked by a fresh session of Claude Opus 5.6 (`citations-1.md`). None failed. Two of the negative's were sent back as not confirmed as given: the pages of Quine 1951, and the reason attached to van Inwagen 2006.
+- The affirmative and the third party filed at 19:43 and 19:40. The third party's file appeared in the shared folder while the affirmative was still working. The affirmative reports that it did not open it. From turn 3 on each party writes to a folder of its own, and the organizer moves the files when all three are in.
+- The negative's first reply at the "low" setting ran to 3,365 words of working and was cut off before it reached the text to be filed. The instruction was changed from "up to 900 words" of working to a plan of at most ten lines, and the second reply filed a complete text. Its metadata again reports no web search.
+- Two parts of the negative's text passed their limits, by one word and by three, and those words are struck.
+- The counts for conditions 3 and 4 were made by a fresh session of Claude Opus 5.6 from the entries as they stood on the main branch (`conditions-3-4.md`).
