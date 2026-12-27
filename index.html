@@ -9,7 +9,7 @@ stylesheet: /assets/home.css
 {%- assign total = 0 -%}{%- assign withdrawn = 0 -%}{%- assign claimed = 0 -%}{%- assign checked = 0 -%}{%- assign survived = 0 -%}{%- assign reviewed = 0 -%}{%- assign accepted = 0 -%}{%- assign undenied = 0 -%}
 {%- for e in site.entries -%}{%- for c in e.claims -%}{%- assign total = total | plus: 1 -%}
 {%- if c.withdrawn -%}{%- assign withdrawn = withdrawn | plus: 1 -%}
-{%- else -%}{%- if c.denied_by == "nobody" or site.data.unmatched_denials.uncontested contains c.id -%}{%- assign undenied = undenied | plus: 1 -%}{%- endif -%}{%- case c.status -%}{%- when "claimed" -%}{%- assign claimed = claimed | plus: 1 -%}{%- when "checked" -%}{%- assign checked = checked | plus: 1 -%}{%- when "survived" -%}{%- assign survived = survived | plus: 1 -%}{%- when "reviewed" -%}{%- assign reviewed = reviewed | plus: 1 -%}{%- when "accepted" -%}{%- assign accepted = accepted | plus: 1 -%}{%- endcase -%}
+{%- else -%}{%- if c.denied_by == "nobody" or site.data.denials.not_counted contains c.id -%}{%- assign undenied = undenied | plus: 1 -%}{%- endif -%}{%- case c.status -%}{%- when "claimed" -%}{%- assign claimed = claimed | plus: 1 -%}{%- when "checked" -%}{%- assign checked = checked | plus: 1 -%}{%- when "survived" -%}{%- assign survived = survived | plus: 1 -%}{%- when "reviewed" -%}{%- assign reviewed = reviewed | plus: 1 -%}{%- when "accepted" -%}{%- assign accepted = accepted | plus: 1 -%}{%- endcase -%}
 {%- endif -%}{%- endfor -%}{%- endfor -%}
 <main id="main">
 <section class="night">

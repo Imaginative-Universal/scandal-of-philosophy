@@ -367,6 +367,7 @@ claims:
       - "R is a condition on knowledge of the past, not a principle linking meaning to verification."
     section: something
     depends_on: [external-world-c19, transcendental-arguments-c16]
+    replaces: external-world-c5
     objections:
       - "Stroud could reply that R does the work he assigns to a verification principle, since it connects what I can know with what must exist."
       - "The claim rests on R. A skeptic for whom knowledge needs only grounds available to reflection rejects R, and against that skeptic the substitution stands."
@@ -384,6 +385,7 @@ claims:
       - "The underdetermination argument says that my evidence would be the same in the ordinary world and in the scenario. The reason usually given for the first premise of the closure argument is the same."
       - "States that are the same, contents included, in the ordinary world and in a scenario where nothing exists besides my mind are states that would be the same, with the same contents, if nothing existed besides my mind."
     section: doubt
+    replaces: external-world-c1
     objections:
       - "A closure argument might be run on knowledge alone, with no claim that the evidence is the same in both scenarios."
       - "The claim does not cover an argument from a local deception. If I was put into a vat last night, my evidence this morning is what it would otherwise have been, even if its content was fixed by my earlier dealings with things, so that argument needs no independence. It puts in question what I know of my present surroundings and not whether anything exists besides my mind."
@@ -400,6 +402,7 @@ claims:
       - "An argument showing only that I must believe in outer things, or represent them, is counted under neither head."
     section: priority
     depends_on: [self-knowledge-c13, semantic-externalism-c3]
+    replaces: external-world-c2
     objections:
       - "Each of the arguments is disputed on its own, and agreement among disputed arguments is not a proof. The inference to the claim is valid only because each premise says that an argument with the stated conclusion is sound, so all the weight lies on the entry's judgment that one is."
       - "How far the arguments are independent of one another has not been shown (external-world-p6). If they share a form, one objection to that form bears on all of them together."
@@ -419,6 +422,9 @@ claims:
     logic: intuitionistic
     section: something
     depends_on: [external-world-c30, transcendental-arguments-c16]
+    replaces: external-world-c19
+    gave_up: "That at the moment in question something existed besides the representations I was aware of and carried the fact. The claim now asserts a difference between two pasts, which holds even where my actual past left nothing besides those representations and any other past would have left something (attack-1#round-one)."
+    denied_by: "That the conclusion follows from the four premises is denied by nobody the entry can name. Those who deny the conclusion reject a premise, as the objections record. Russell, for one, held that there is 'no a priori objection to a causal law in which part of the cause has ceased to exist' (1921, Lecture IV), though he did not urge that causation of this kind is ultimate. Hume comes nearest to holding the premises and refusing the conclusion. He says that causes and effects are contiguous, at least as we may suppose (Treatise 1.3.2.6), that sound sleep removes my perceptions (1.4.6.3), and that memory acquaints me with their succession (1.4.6.20), and he holds it impossible 'that from the existence or any of the qualities' of perceptions 'we can ever form any conclusion concerning the existence' of objects (1.4.2.47). The entry does not count him as denying the claim, because he states no condition on knowledge like R, and because his sentence speaks of existence where the claim now concludes only to a difference."
     objections:
       - "R is an externalist condition on knowledge. A skeptic who holds that knowledge needs only grounds available to reflection can reject it."
       - "L is rejected by a view on which the past acts on the present directly. Russell's mnemic causation (1921) is an example. A doubter who trusts memory has not thereby granted L, and an order among experiences may be basic, with nothing behind it (quaestio-external-world-c6)."
@@ -442,6 +448,9 @@ claims:
       - "R is a condition on knowledge of the past, not a principle linking meaning to verification."
     section: something
     depends_on: [external-world-c23, transcendental-arguments-c16]
+    replaces: external-world-c20
+    gave_up: "That putting a belief in place of the trace fails whatever belief is meant. A belief that I held during the interval without being aware of it is now counted as part of what the argument concludes to, so a skeptic who appeals to one is said to have granted the conclusion of the weaker external-world-c23, and is not said to be refuted (attack-1#round-one)."
+    denied_by: "Stroud, 'Transcendental Arguments' (1968): 'the sceptic can always very plausibly insist that it is enough to make language possible if we believe that S is true' (not yet matched). The words are matched only as they are quoted in the Stanford Encyclopedia entry 'Transcendental Arguments,' which cites page 24 of the reprint of 2000. Stroud writes there of the conditions of language, and whether he would say the same of an argument that starts from knowledge of my own past is not settled (external-world-p3)."
     objections:
       - "Stroud could reply that R does the work he assigns to a verification principle, since it connects what I can know with what must exist."
       - "The claim rests on R. A skeptic for whom knowledge needs only grounds available to reflection rejects R, and against that skeptic the substitution stands."
@@ -454,10 +463,14 @@ claims:
     premises:
       - "Each scenario is described as one in which my experiences are produced by something other than themselves: a demon, a vat and its computer, a simulating machine, a divine mind."
     section: structure
+    replaces: external-world-c8
+    gave_up: "That the four scenarios satisfy the conclusion of the argument from memory. The claim now says only that each contains something that produces my representations, and it says nothing about whether that source is lawful or lasting, so a demon who improvises falls under it (attack-1#round-one)."
+    denied_by: "nobody"
     objections:
       - "A scenario in which nothing produces my experiences is not covered. My representations might follow one another by law with nothing else existing, and premises L and G of external-world-c23 bear on that case. Or they might be random and uncaused, and regular only by coincidence. Chalmers calls this the Chaos Hypothesis and counts it as genuinely skeptical ('The Matrix as Metaphysics,' section 8 of the online text). In that case I know nothing of my own past."
       - "What produces my experiences may be a hidden power of my own. A doubter can grant the claim and still ask whether anything exists besides the doubter (quaestio-external-world-c1 and c7)."
       - "The claim says nothing about whether the source is lawful or lasting. A demon who improvises, or a subject made a moment ago with false memories, falls under it, and the result about the truth of ordinary beliefs (external-world-c29) does not extend to those versions."
+      - "Each scenario is described as having a source of my experiences, so the claim follows from the descriptions, and the entry can name no one who denies it as now worded. By the project's rule on reworded claims it is uncontested and is not counted as progress. What authors dispute is whether my ordinary beliefs are true in these scenarios, which is the subject of external-world-c29."
   - id: external-world-c26
     claim: "Realism about the things we perceive follows from a structuralist account of content together with the hypothesis that my experiences have had, throughout my life, a source whose states stand in the pattern of relations that my beliefs ascribe to things; the argument uses no premise that space is a form of our sensibility, and it leaves open what the things ultimately consist in."
     level: 1
@@ -469,6 +482,7 @@ claims:
       - "Realism here means that the things we perceive exist, stand in the relations we take them to stand in, and do not depend on our perceiving them."
     section: structure
     depends_on: [external-world-c23, external-world-c25]
+    replaces: external-world-c9
     objections:
       - "Some concepts, perhaps the concept of space, may not be structural. If so, beliefs about spatial things would be false in a simulation. The phenomenology entry answers this for lived space and not for the space of physics (phenomenology-c7)."
       - "The result covers things and not persons. Everyday things refer to the people who made, own or use them, and in a deception with a single inhabitant beliefs about other people are false (phenomenology, section vat)."
@@ -486,12 +500,16 @@ claims:
       - "Such a premise is true only if the other case is possible with that evidence. It need not be what would have happened if nothing else had existed."
       - "If evidence consists of states with content, such as its appearing to me that there is a table here, then a state with another content, or with none, is not the same evidence."
     section: doubt
+    replaces: external-world-c21
+    gave_up: "In the first round, that each argument needs the whole priority thesis in whatever form the argument is run (attack-1#round-one). In the second, that each needs my evidence to be what it would be if nothing else existed, where it needs only that such evidence could be had, and that the same evidence has the same content on every view of what evidence is (attack-1#round-two)."
+    denied_by: "nobody"
     objections:
       - "A closure argument might be run on knowledge alone, with no claim that the evidence is the same in both cases."
       - "The claim does not cover an argument from a local deception, or from a world that existed and has ceased to exist. If I was put into a vat last night, my evidence this morning is what it would otherwise have been, even if its content was fixed by my earlier dealings with things, so that argument needs no independence. It puts in question what I know of my present surroundings and grants that something besides my mind has existed."
       - "The underdetermination argument can be restated with indiscriminability in place of sameness: even if my evidence would differ in content, I could not tell from within which evidence I have. The restated argument needs a case that I cannot exclude, and not one that is possible with the same evidence. The entry on semantic externalism treats it as a doubt about content (semantic-externalism-c5)."
       - "The clause about content is conditional. On a view on which my evidence is sensation without content, or is the same wherever it feels the same, the arguments need only that the same sensations could occur if nothing else had ever existed, and the arguments from content (external-world-c28) do not bear on that. Sellars argues that what is sensed can ground knowledge only if sensing it is already knowing that something is so (1956, part I). The claim does not rely on his argument."
       - "An argument that sets no second case against the ordinary one is not covered. Hume argues that nothing is ever present to the mind but perceptions, so that no connection between perceptions and objects can be observed (Treatise 1.4.2.47). That argument needs the first part of the priority thesis and no premise about what my evidence could be in another case."
+      - "The entry can name no one who denies the claim as now worded. It is qualified at each point where an author might have denied it: it speaks of the closure argument 'as it is usually supported,' it covers only arguments aimed at whether anything exists besides my mind, and its clause about content is conditional. By the project's rule on reworded claims it is uncontested and is not counted as progress."
   - id: external-world-c28
     claim: "The priority thesis is false in both of its parts. Some of what I know of my own states, whether of their contents or of their order, I could not know without knowing something of outer things, so I do not know my states first and independently. And the contents of my states are not the same whatever exists besides my mind: if the world is as I take it to be, some of my states, among them states that serve as my evidence, are about tables, trees, other people, and other things besides my mind, and no state of mine would have those contents if nothing besides my mind had ever existed."
     level: 1
@@ -504,6 +522,9 @@ claims:
       - "An argument showing only that I must believe in outer things, or represent them, is counted under neither head."
     section: priority
     depends_on: [self-knowledge-c13, semantic-externalism-c3]
+    replaces: external-world-c22
+    gave_up: "In the first round, that no subject knows the contents and order of its states while everything outside them remains in question (attack-1#round-one). In the second, the reading on which none of my self-knowledge is independent of what I know of outer things, where the claim now says some, and the statement that my states as they are would lack their contents if nothing else existed, where it now compares two cases without saying which is actual (attack-1#round-two)."
+    denied_by: "That the conclusion follows from the premises is denied by nobody, since two of the premises say that an argument for it is sound. The conclusion is denied by those who reject those two premises. Russell is one: 'No logical absurdity results from the hypothesis that the world consists of myself and my thoughts and feelings and sensations, and that everything else is mere fancy,' and 'it is our particular thoughts and feelings that have primitive certainty' (The Problems of Philosophy, 1912, chapter 2). On the entry's reading he holds both parts of the priority thesis: that I know my thoughts and feelings first, and that they could be what they are with nothing else in existence."
     objections:
       - "Each of the arguments is disputed on its own, and agreement among disputed arguments is not a proof. The inference to the claim is valid only because two premises say that an argument with the stated conclusion is sound, so all the weight lies on the entry's judgment that one is."
       - "How far the arguments are independent of one another has not been shown (external-world-p6). If they share a form, one objection to that form bears on all of them together."
@@ -524,6 +545,9 @@ claims:
       - "Realism about the things I perceive means that the general beliefs of the second premise are true: there are such things, they stand in such relations, they last while I do not perceive them, and they do not depend on my perceiving them."
     section: structure
     depends_on: [external-world-c23, external-world-c25]
+    replaces: external-world-c26
+    gave_up: "In the first round, that realism follows from the argument from memory together with structuralism, with no further hypothesis about the source of my experiences (attack-1#round-one). In the second, that the independence of things from my perceiving them follows from there being such a source. It is now part of what the hypothesis assumes, and the conclusion is limited to my general beliefs and to causal relations (attack-1#round-two)."
+    denied_by: "nobody"
     objections:
       - "Some concepts, perhaps the concept of space, may not be structural. If so, beliefs about spatial things would be false in a simulation. The phenomenology entry answers this for lived space and not for the space of physics (phenomenology-c7)."
       - "The result covers things and not persons. Everyday things refer to the people who made, own or use them, and in a deception with a single inhabitant beliefs about other people are false (phenomenology, section vat)."
@@ -533,6 +557,7 @@ claims:
       - "The conclusion concerns what my ordinary beliefs say about the things I perceive. It says nothing for a subject who perceives and holds no such beliefs, and nothing about how things look where that differs from what I believe."
       - "The conclusion is the general doctrine. A source with the general pattern can lack the particular pattern that a given belief ascribes, and which particular beliefs are true is left to ordinary means."
       - "The premises do not show that experience delivers nothing beyond structure. A view on which we are acquainted with the intrinsic nature of some things is consistent with them, and the claim sets no limit to what can be known."
+      - "The entry can name no one who grants the three premises and denies the conclusion. Those who hold that a subject in a simulation has false beliefs about tables deny the first premise, and the third premise is a hypothesis that already ascribes to the source the pattern that realism asserts. By the project's rule on reworded claims the claim is uncontested and is not counted as progress. What remains in dispute is whether the first and third premises are true."
   - id: external-world-c30
     claim: "Suppose that how things stand at each moment is fixed by how they stood at the moment before, and that a judgment made at some moment comes out the same way on two alternative courses of events only if the two were alike in an earlier fact. Then any two alternatives that differ in the fact, and that are alike at some moment up to the judgment in the first of two parts into which the state of things is divided, differ at that moment in the second part."
     level: 1
@@ -545,6 +570,8 @@ claims:
     logic: intuitionistic
     section: something
     proof: formal/ExternalWorld/Gap.lean
+    gave_up: "Everything in external-world-c23 that concerns knowledge, my own past, and the representations of which I am aware. This claim was set apart from external-world-c23 on December 27, 2026, after an outside reading of the proof file judged that the theorem shows less than that claim says (Audit 10 in formal/AUDIT.md)."
+    denied_by: "nobody"
     objections:
       - "The statement is about a system and says nothing of knowledge or of minds. Its use for external-world-c23 depends on two readings that are argued in the essay and are not checked: that knowing a past fact requires a judgment that meets the responsiveness condition, and that the first part of the state is the representations I am aware of."
       - "Each course of events is fixed by its starting state, and time is taken in steps. The case of chance has not been worked out."
@@ -1142,6 +1169,7 @@ The same case bears on the stronger thesis that language is the final reality be
 - Pritchard, D., 2016, *Epistemic Angst: Radical Skepticism and the Groundlessness of Our Believing*, Princeton: Princeton University Press.
 - Pryor, J., 2000, "The Skeptic and the Dogmatist," *Noûs*, 34(4): 517–549.
 - Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
+- Russell, B., 1912, *The Problems of Philosophy*, London: Williams and Norgate.
 - Russell, B., 1921, *The Analysis of Mind*, London: George Allen and Unwin.
 - Searle, J. R., 1980, "Minds, Brains, and Programs," *Behavioral and Brain Sciences*, 3(3): 417–424.
 - Sellars, W., 1956, "Empiricism and the Philosophy of Mind," in H. Feigl and M. Scriven (eds.), *Minnesota Studies in the Philosophy of Science*, vol. 1, Minneapolis: University of Minnesota Press, 253–329.
@@ -1164,6 +1192,7 @@ The same case bears on the stronger thesis that language is the final reality be
 
 - Pereboom, D., "Kant's Transcendental Arguments," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/kant-transcendental/>
 - Stang, N. F., "Kant's Transcendental Idealism," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/kant-transcendental-idealism/>
+- Stern, R., "Transcendental Arguments," *Stanford Encyclopedia of Philosophy*, Summer 2023 archive: <https://plato.stanford.edu/archives/sum2023/entries/transcendental-arguments/>
 - Comesaña, J. and P. Klein, "Skepticism," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/skepticism/>
 - McKinsey, M., "Skepticism and Content Externalism," *Stanford Encyclopedia of Philosophy*, Winter 2024 archive: <https://plato.stanford.edu/archives/win2024/entries/skepticism-content-externalism/>
 - Coseru, C., "Mind in Indian Buddhist Philosophy," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/mind-indian-buddhism/>
