@@ -735,6 +735,8 @@ A reader who rejects one of the conditions is differently placed. Someone who re
 
 The second question of this entry, whether what exists is what I take it to be, has other conditions: that something exists which does not depend on my being aware of it, that all I know of it I know through the experiences it produces in me, and that the same course of experience could have had sources of different kinds. Realists hold the first of these, and so do the defenders of the demon, the vat, and the simulation, each of which is a source of that kind. The three together leave open which source is the actual one. A reader who rejects the second, holding that perception presents things as they are, or the third, holding that experience such as ours could only have come from bodies in space, does not face the question, and the result about deception scenarios in [section 6](#structure) is not addressed to that reader.
 
+The ledger records both questions as *disputed*: among those who work on them, some hold the conditions together and others reject at least one. That is a judgment about a profession, and nothing checks it. It is made here over philosophers who have published on skepticism about the external world, or on the deception scenarios, since about 1980, and it rests on the works cited in this entry and not on a count of them. For the first question, Vogel (1990) grants that the ordinary hypothesis and its skeptical rivals fit the same course of experience, and he answers the demand for a proof with an inference to the best explanation. Each condition is also rejected by someone in the same period: the second by Putnam (1981) and Davidson (1991), the third by Pryor (2000), the fourth by Wright (2004) and Pritchard (2016), and the priority of knowledge of experience, on which the first and third depend, by Williams (1991). For the second question, Chalmers (2005, 2018, 2022) holds all three conditions and argues from them, and writers in the phenomenological tradition reject the second ([phenomenology](phenomenology)). The one survey that bears on the matter asks about answers and not about conditions. Of the 1,764 philosophers who answered its question on the external world in 2020, 80 percent accepted or leaned toward non-skeptical realism, 5 percent toward skepticism, and 7 percent toward idealism (Bourget and Chalmers 2023). The figures show that the question still divides those who answer it. They do not show which conditions the respondents hold.
+
 ## Kant's two answers {#kant}
 
 ### The first answer: transcendental idealism {#fourth-paralogism}
@@ -1090,6 +1092,7 @@ The same case bears on the stronger thesis that language is the final reality be
 - Bardon, A., 2004, "Kant's Empiricism in his Refutation of Idealism," *Kantian Review*, 8: 62–88.
 - Bender, E. M. and A. Koller, 2020, "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data," in *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, 5185–5198.
 - Berkeley, G., 1710, *A Treatise Concerning the Principles of Human Knowledge*, Dublin.
+- Bourget, D. and D. J. Chalmers, 2023, "Philosophers on Philosophy: The 2020 PhilPapers Survey," *Philosophers' Imprint*, 23, doi:10.3998/phimp.2109.
 - Brueckner, A. L., 1986, "Brains in a Vat," *Journal of Philosophy*, 83(3): 148–167.
 - Burge, T., 1988, "Individualism and Self-Knowledge," *Journal of Philosophy*, 85(11): 649–663.
 - Burge, T., 2010, *Origins of Objectivity*, Oxford: Clarendon Press.
@@ -1164,5 +1167,6 @@ The same case bears on the stronger thesis that language is the final reality be
 - McKinsey, M., "Skepticism and Content Externalism," *Stanford Encyclopedia of Philosophy*, Winter 2024 archive: <https://plato.stanford.edu/archives/win2024/entries/skepticism-content-externalism/>
 - Coseru, C., "Mind in Indian Buddhist Philosophy," *Stanford Encyclopedia of Philosophy*: <https://plato.stanford.edu/entries/mind-indian-buddhism/>
 - Hume Texts Online, *A Treatise of Human Nature* 1.4.2: <https://davidhume.org/texts/t/1/4/2>
+- The 2020 PhilPapers Survey, results for all respondents: <https://survey2020.philpeople.org/survey/results/all>
 
 [^1]: Guyer and Wood translate Kant's *das Beharrliche* as "the persistent" or "that which persists." Kemp Smith translates it as "the permanent." This entry quotes the Refutation itself from Guyer and Wood and the preface footnote from Kemp Smith, so both terms appear. They render the same word.
