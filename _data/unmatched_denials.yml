@@ -1,0 +1,4 @@
+# Claims whose "denied_by" says "(not yet matched". Each one is listed here, because only a reader can tell whether the
+# unmatched text is the only evidence that anyone denies the claim. scripts/check_entries.rb stops if one is in neither list.
+uncontested: [truth-c1, language-and-truth-c30, consciousness-c31]   # nothing else is quoted, so not counted as progress
+contested: [language-and-truth-c39]   # another, matched quotation is enough

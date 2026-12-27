@@ -7,6 +7,7 @@ STATUS = %w[placeholder draft published]
 CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
 QUESTION_OUTCOME = %w[open proved dissolved classified abandoned]
 HELD = %w[accepted disputed rejected]
+UNMATCHED = YAML.safe_load(File.read("_data/unmatched_denials.yml", encoding: "UTF-8"))
 errors, warnings, refs, conditions, ids = [], [], [], [], Hash.new { |h, k| h[k] = [] }
 
 Dir.glob("_entries/*.md").sort.each do |file|
@@ -33,6 +34,8 @@ Dir.glob("_entries/*.md").sort.each do |file|
     bad.("#{name} has gave_up and no denied_by") if c["gave_up"] && c["denied_by"].to_s.strip.empty?
     %w[gave_up denied_by].each { |f| bad.("#{name} #{f} is not a text") unless c[f].nil? || c[f].is_a?(String) }
     bad.("#{name} denied_by is #{c["denied_by"].inspect}; write nobody") if c["denied_by"].is_a?(String) && c["denied_by"] =~ /\A(nobody|no one|none)\b.?\z/i && c["denied_by"] != "nobody"
+    listed = UNMATCHED.values.flatten.count(c["id"])
+    bad.("#{name} is in _data/unmatched_denials.yml #{listed} times, and its denied_by #{c["denied_by"].to_s.include?("(not yet matched") ? "has" : "has no"} \"(not yet matched\"") unless listed == (c["denied_by"].to_s.include?("(not yet matched") ? 1 : 0)
     refs.concat(Array(c["replaces"]).map { |id| [file, name, id] })
     ids[c["id"]] << file
   end

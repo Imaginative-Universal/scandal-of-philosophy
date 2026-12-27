@@ -128,7 +128,7 @@ questions:                    # optional: the questions the entry poses, shown f
 
 An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes.
 
-Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over. When an objection was the reason, fill in `gave_up` and `denied_by`; a claim with `denied_by: nobody`, or with "(not yet matched)" in that field, is marked as not counted as progress.
+Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over. When an objection was the reason, fill in `gave_up` and `denied_by`; a claim with `denied_by: nobody` is marked as not counted as progress. Where the field says "(not yet matched", list the claim in `_data/unmatched_denials.yml`, which says whether it counts.
 
 A `proof` path must name a file on `main`. While the claim is `claimed`, the link reads "Lean file"; from `checked` on, it reads "Formal proof". [formal/README.md](formal/README.md) describes the proofs and how they are audited.
 
