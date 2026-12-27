@@ -178,6 +178,8 @@ claims:
     section: weakening
     depends_on: [transcendental-arguments-c4]
     proof: formal/TranscendentalArgumentsClassical.lean
+    gave_up: "The reading on which the equivalence holds of each premise taken singly. That reading is false once the move is stated with its premise in it. On the reading that the theorem proves, the change added definitions and took nothing back (attack-1#checked-claims)."
+    denied_by: "nobody"
     objections:
       - "The claim does not say which propositions are conditions of belief. Stroud's view that only trivial ones are stands until a non-trivial member is established."
       - "The first half restates what the move says. In the formal version, 'condition of belief' means only that belief entails Q, and nothing explanatory is included."
@@ -199,6 +201,8 @@ claims:
     section: weakening
     depends_on: [transcendental-arguments-c6]
     proof: formal/TranscendentalArgumentsClassical.lean
+    gave_up: "That the move fails for 'the contrast in which it is stated'. Whoever makes the move holds that a belief can be false, which is a claim about possibility, and the present wording covers only the propositions that some belief is false and that belief and truth differ somewhere. The first clause also said 'cannot itself be false' and now says only that the proposition cannot be falsely believed (attack-1#checked-claims)."
+    denied_by: "nobody"
     objections:
       - "A relativist who never speaks of truth without the qualification 'for us' is not reached. This is the old objection to Plato's argument in the *Theaetetus*."
       - "The proof applies a quantifier over propositions to a proposition that contains that quantifier, which predicative theories of propositions forbid. It also implies that a believer all of whose other beliefs are true cannot believe that one of her beliefs is false, a consequence of a kind that Prior accepted and others find paradoxical."
@@ -315,6 +319,7 @@ claims:
       - "An achievement does not occur just because the subject believes that its conditions are met."
       - "A skeptic can always decline to grant that an achievement occurs and grant only that it seems to."
     section: weakening
+    replaces: transcendental-arguments-c8
     objections:
       - "The first option is open to anyone with a suitable account of the achievement. Someone who holds that knowledge needs only grounds available to reflection denies that knowing requires any further connection to the fact known, and the claim does not answer her."
       - "The claim is elementary, since it says only that the move, applied to the step, contradicts the premise that the conclusion states a condition. Its use is to locate where the skeptic has to argue."
@@ -329,6 +334,7 @@ claims:
     withdrawn: true
     section: refutation
     depends_on: [external-world-c19, transcendental-arguments-c16]
+    replaces: transcendental-arguments-c13
     objections:
       - "The other premises are not examined here. The external world entry lists the positions that refuse each: for the second, the view that knowledge needs only grounds available to reflection; for the third, the mnemic causation that Russell entertained; for the fourth, Leibniz's unnoticed perceptions."
       - "Whether the two ways listed are the only ways to make the move is not shown. The third and fourth premises do not state conditions of knowing, so refusing them is not an instance of it, but that depends on how the move is defined."
@@ -344,6 +350,9 @@ claims:
       - "A skeptic can grant that it seems to me that I know my past and decline to grant that I do, as Descartes's meditator does in the Second Meditation."
     section: refutation
     depends_on: [external-world-c23, transcendental-arguments-c16]
+    replaces: transcendental-arguments-c17
+    gave_up: "That anyone who accepts the other three premises must either accept that something exists beyond her representations or deny that she knows her own past. A third alternative is now allowed, that her past is the one marked by the absence of everything else (attack-1#round-one, on external-world-c19)."
+    denied_by: "nobody"
     objections:
       - "The third alternative is not excluded, and the external world entry lists it as unanswered. A doubter who takes the second may also hold that what existed was a part of her own mind that she did not notice (external-world-c24)."
       - "The other premises are not examined here. The external world entry lists the positions that refuse each: for the second, the view that knowledge needs only grounds available to reflection; for the third, the mnemic causation that Russell entertained; for the fourth, Leibniz's unnoticed perceptions."
@@ -362,6 +371,8 @@ claims:
     section: weakening
     depends_on: [transcendental-arguments-c6]
     proof: formal/TranscendentalArgumentsModal.lean
+    gave_up: "That what the skeptic says of a particular conclusion can be falsely believed, without qualification. The present wording says only that she believes it falsely where the conclusion cannot be falsely believed (attack-1#checked-claims)."
+    denied_by: "nobody"
     objections:
       - "If possibility is taken relative to a situation, and a situation need not be possible relative to itself, the result fails. A believer in a situation from which nothing is possible would falsely believe that a belief can be false."
       - "A skeptic who says only that the arguer has not excluded the situation asserts no possibility, and this claim does not reach her. This is the first objection listed under transcendental-arguments-c4."

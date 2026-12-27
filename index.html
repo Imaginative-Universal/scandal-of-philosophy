@@ -6,10 +6,10 @@ stylesheet: /assets/home.css
 ---
 {%- comment -%} The page goes from night to morning: a candlelit room at the top, the same room by daylight at the bottom. {%- endcomment -%}
 {%- assign img = "/assets/img/home/" -%}
-{%- assign total = 0 -%}{%- assign withdrawn = 0 -%}{%- assign claimed = 0 -%}{%- assign checked = 0 -%}{%- assign survived = 0 -%}{%- assign reviewed = 0 -%}{%- assign accepted = 0 -%}
+{%- assign total = 0 -%}{%- assign withdrawn = 0 -%}{%- assign claimed = 0 -%}{%- assign checked = 0 -%}{%- assign survived = 0 -%}{%- assign reviewed = 0 -%}{%- assign accepted = 0 -%}{%- assign undenied = 0 -%}
 {%- for e in site.entries -%}{%- for c in e.claims -%}{%- assign total = total | plus: 1 -%}
 {%- if c.withdrawn -%}{%- assign withdrawn = withdrawn | plus: 1 -%}
-{%- else -%}{%- case c.status -%}{%- when "claimed" -%}{%- assign claimed = claimed | plus: 1 -%}{%- when "checked" -%}{%- assign checked = checked | plus: 1 -%}{%- when "survived" -%}{%- assign survived = survived | plus: 1 -%}{%- when "reviewed" -%}{%- assign reviewed = reviewed | plus: 1 -%}{%- when "accepted" -%}{%- assign accepted = accepted | plus: 1 -%}{%- endcase -%}
+{%- else -%}{%- if c.denied_by == "nobody" -%}{%- assign undenied = undenied | plus: 1 -%}{%- endif -%}{%- case c.status -%}{%- when "claimed" -%}{%- assign claimed = claimed | plus: 1 -%}{%- when "checked" -%}{%- assign checked = checked | plus: 1 -%}{%- when "survived" -%}{%- assign survived = survived | plus: 1 -%}{%- when "reviewed" -%}{%- assign reviewed = reviewed | plus: 1 -%}{%- when "accepted" -%}{%- assign accepted = accepted | plus: 1 -%}{%- endcase -%}
 {%- endif -%}{%- endfor -%}{%- endfor -%}
 <main id="main">
 <section class="night">
@@ -73,6 +73,7 @@ stylesheet: /assets/home.css
       <div class="lit"><dt>Accepted <b>{{ accepted }}</b></dt><dd><span>Someone who held the opposite view has conceded it.{% if accepted == 0 %} None has yet.{% endif %}</span><i aria-hidden="true">{% if accepted > 0 %}{% for n in (1..accepted) %}<b></b>{% endfor %}{% endif %}</i></dd></div>
       <div class="gone"><dt>Withdrawn <b>{{ withdrawn }}</b></dt><dd><span>A flaw was found, and the claim was given up or replaced.</span><i aria-hidden="true">{% for n in (1..withdrawn) %}<b></b>{% endfor %}</i></dd></div>
     </dl>
+    {% if undenied > 0 %}<p class="lead">Passing a test is not enough to count as progress. For {{ undenied }} of these claims we can name nobody who would deny them, so we do not count them, however well they have been tested.</p>{% endif %}
     <p class="more"><a href="{{ '/results/' | relative_url }}">Read the claims</a> <a href="{{ '/problems/' | relative_url }}">Open problems</a> {% if site.tests.size > 0 %}<a href="{{ '/tests/' | relative_url }}">Reports on the tests</a>{% endif %}</p>
   </div>
 </section>
