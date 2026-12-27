@@ -18,7 +18,7 @@ Each entry is one Markdown file in `_entries/`. The file name becomes the addres
 ---
 title: The Scandal of the External World
 slug: external-world          # same as the file name
-summary: One or two sentences for the home page.
+summary: One or two sentences for search engines and link previews.
 status: draft                 # placeholder, draft or published
 first_published: 2027-01-15
 last_revised: 2027-01-15
@@ -198,7 +198,8 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 ## Where things are
 
 - `_config.yml`: site name and description
-- `index.html`, `contents.html`, `books.html`, `terms.html`, `about.md`: the pages around the entries
+- `index.html` with `assets/home.css`: the home page. It goes from night to morning: the room from the film `kants-scandal` by candlelight at the top and by daylight at the bottom. The counts of claims and entries fill themselves in. The three answers under "Three questions we began with" are written by hand, so check them when a main entry changes its conclusion. The pictures are in `assets/img/home/`; `map.webp` is a still of the map and does not update itself
+- `contents.html`, `books.html`, `terms.html`, `about.md`: the pages around the entries
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
 - `_plugins/crosslinks.rb`: links between entries, from `_data/terms.yml` and `_data/connections.yml`
