@@ -311,6 +311,15 @@ problems:
     test: "The passages of Vasubandhu's *Abhidharmakośabhāṣya* and its commentaries that Griffiths (1986) discusses, set beside external-world-c19 by a reader of the languages, with a statement of which premises each school asserts and which it denies. The problem was proposed by a test of the external world entry (continental-tests-1#abhidharma)."
     bears_on: [historicism-c6, external-world-c19]
     status: open
+questions:
+  - id: historicism-q1
+    question: "Do the questions of philosophy stay the same from one period to another, so that an answer to one of them can be a result that lasts?"
+    conditions:
+      - "Philosophy can reach results that are true and stay true (the project's method essay; Strauss 1953: 35, for whom philosophy requires that the fundamental problems always be the same)."
+      - "Every inquirer starts from an understanding formed by a history, which he cannot state in full (Heidegger, *Being and Time* §32; Gadamer, *Truth and Method* 278)."
+      - "A statement can be understood only as an answer to a question, and questions arise in particular situations (Gadamer, *Truth and Method* 363, following Collingwood)."
+    held: disputed
+    outcome: open
 ---
 
 The project that publishes this encyclopedia takes its name from a remark of Kant's, and its stated aim is to make progress on the great questions of philosophy and, where it can, to solve them. Its [method]({{ "/method/" | relative_url }}) assumes that there are such questions, that each can be stated precisely, that some answers to them can be proved, that results can be recorded and added to, and that language models can do much of the work. Martin Heidegger and Hans-Georg Gadamer give the most developed argument that every one of these assumptions is mistaken. *Being and Time* answers Kant's remark directly: "The 'scandal of philosophy' is not that this proof has yet to be given, but that such proofs are expected and attempted again and again" (BT 249/H. 205).
@@ -623,6 +632,8 @@ The same case sets a limit to what stating conditions can do. Both entries find 
 
 A defender of Heidegger will object that the conditions of a problem are not commitments in the sense of sentences that someone holds. An understanding of being is not a list of premises, and to state it as premises is already to narrow it. The entry grants, with the first thesis, that no statement of a problem's conditions is complete. But the conditions can be stated well enough to be argued over, as Heidegger shows when he states the condition of the external-world problem well enough to reject it.
 
+The question this entry asks has conditions of the same kind. Whether the questions of philosophy persist is a question for someone who holds three things together: that philosophy can reach results that stay true, that every inquirer starts from an understanding formed by a history that he cannot state in full, and that a statement can be understood only as an answer to a question. A reader who rejects the first has no lasting results to defend. A reader who rejects the second and third has no reason to doubt that the questions persist. Those who now work on the question are divided over all three, and the entry's verdicts hold for a reader who accepts them.
+
 ### Independent emergence {#independent}
 
 The stronger version of the second thesis also makes a prediction that can be checked. If a problem has no identity outside the questioning of one tradition, then traditions that had no contact should not arrive at the same problem with the same range of solutions. **Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis.**
@@ -687,7 +698,7 @@ The last prediction suggests a control. The dispute over the plurality of substa
 
 ## What the project should change {#changes}
 
-The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. On December 27 the project's editor adopted the third in the form given below. The method essay now requires the first part of the second, a statement of each question's conditions, and says that the conditions of the questions on its list have not yet been written down. The others are open.
+The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. On December 27 the project's editor adopted the third in the form given below. The method essay now requires the first part of the second, a statement of each question's conditions, and says that the conditions of the questions on its list have not yet been written down. This entry states the conditions of its own question at the end of [section 6.3](#conditions). The others are open.
 
 1. Add a seventh row to the method essay's table of explanations: the questions change. Record what would be observed if it were true ([section 6.8](#seventh)).
 2. Replace the test "it is old" in the list of great questions. For each question, state the commitments under which it arises, where and when they came to be held, whether they are held now, and whether the history by which they came to be held is one that vindicates them.
