@@ -650,7 +650,7 @@ claims:
     level: 5
     status: claimed
     premises:
-      - "Truth is the norm that marks the answerability of what is said to what it is said about (language-and-truth-c31)."
+      - "Truth is the norm that marks the answerability of what is said to what it is said about (language-and-truth-c41)."
       - "On the evidence so far the explicit understanding of false belief is not acquired without a language (language-and-truth-c39; language-and-thought-c12). The evidence comes from small groups, and the adults who had no language had not been to school either, which is why the claim is stated as a conditional (language-and-truth-c38)."
       - "Creatures without language are surprised and correct themselves, so they are sensitive to the difference without thinking of it (language and thought entry)."
       - "A condition of acquiring a concept is not for that reason a condition of what the concept applies to: exact number is acquired with a language, and there were seven of some things before anyone could count to seven."
@@ -735,16 +735,16 @@ claims:
       - "The constitutive reading needs a step from 'no world can be specified apart from some version' to 'there is no world apart from versions', and this claim says nothing about that step. Davidson accepts the first and denies the second, which shows that a further premise is needed. The entry has not shown that no such premise can be defended."
       - "An earlier wording, language-and-truth-c3, said that the argument from mediation cannot establish the thesis in any form. Its premise that linguistic idealism needs a language and something formed by it ran together a material that is worked on and a product that is made. (Shown in an attack by another company's model, December 27, 2026.)"
   - id: language-and-truth-c31
-    claim: "Language is the chief medium in which a community holds in common and hands on what its members have come to believe in their dealings with things and with one another, the false along with the true, and it is not the ground of reality, of consciousness, or of what makes statements true."
+    claim: "Language is the chief medium in which a community holds in common and hands on what its members have come to hold in their dealings with things and with one another, the false along with the true, and it is not the ground of reality, of consciousness, or of truth."
     level: 5
     status: claimed
     premises:
       - "Meaning involves three terms: individual speakers, a community, and a world they share."
       - "The structure of a language is arbitrary in its signs and constrained in its system by the world and by the kind of creature that speaks it."
       - "Most of what any speaker holds was received from other speakers, and reference and knowledge are kept by a community across generations (Putnam's division of linguistic labor)."
-      - "What is received is handed on whether or not anyone checked it, so falsehoods are handed on along with truths (the Deleuze and Guattari entry, section on compliance). Hearers do weigh what they are told by its source and by its fit with what they already believe (Sperber et al. 2010), so the two are not handed on equally well, and the claim does not need them to be."
+      - "What is received is handed on whether or not anyone checked it, so falsehoods are handed on as reliably as truths (the Deleuze and Guattari entry, section on compliance)."
       - "Truth is the norm that marks the answerability of what is said to what it is said about."
-      - "Against language as the ground of reality: language-and-truth-c19 and language-and-truth-c22. Against language as the ground of consciousness: language-and-truth-c39 and language-and-truth-c23. Against language as the ground of what makes statements true: language-and-truth-c12, language-and-truth-c13, language-and-truth-c17, and language-and-truth-c36."
+      - "Against language as the ground of reality: language-and-truth-c19 and language-and-truth-c22. Against language as the ground of consciousness: language-and-truth-c18 and language-and-truth-c23. Against language as the ground of truth: language-and-truth-c12, language-and-truth-c13, language-and-truth-c17, and language-and-truth-c32."
     section: assessment
     depends_on:
       - language-and-truth-c30
@@ -753,19 +753,20 @@ claims:
       - language-and-truth-c12
       - language-and-truth-c13
       - language-and-truth-c17
-      - language-and-truth-c39
+      - language-and-truth-c18
       - language-and-truth-c19
       - language-and-truth-c22
       - language-and-truth-c23
-      - language-and-truth-c36
+      - language-and-truth-c32
     objections:
       - "The claim is the entry's overall verdict, and it is not deduced from its premises. The first half is a description that the evidence on testimony and on language models supports. Each of the three denials is as strong as the claims listed for it and no stronger. An earlier wording, language-and-truth-c16, was marked as following from its premises. (Shown not to follow in an attack by another company's model, December 27, 2026.)"
       - "A view on which truth is what inquiry would accept in the long run is not reached by the claims listed, since language-and-truth-c12 and language-and-truth-c17 concern acceptance at a time. The entry answers that such a view grounds truth in inquiry, which includes dealing with things, and not in language, and for the costs of the view it relies on the truth entry (truth-c1)."
-      - "A view on which states without language are conscious only because they belong to a public space of reasons is not refuted by language-and-truth-c23, which denies only that conscious thought is made of language. Against it the entry has the evidence of language-and-truth-c39 that experience is found where no language was acquired, and that evidence depends on the judgment that such creatures are conscious."
-      - "Techniques are also handed on by showing and imitation, among human beings and in some other animals. The claim concerns what is believed, which can be true or false, and beliefs too are handed on by pictures, maps, and example, which is why it says 'chief'. An earlier wording said 'hold' where the claim now says 'believe'. The entry has not said what language adds to the handing on of techniques, beyond what can only be said: things that are absent, past, or general."
-      - "On a disquotational view the word 'true' is a device of a language, and truth has no nature beyond that device. The claim does not deny this, and language-and-truth-c37 leaves the view open. It denies that what makes a statement such as 'snow is white' true is something about language, and on the disquotational view too that statement is true if and only if snow is white. An earlier wording said 'the ground of truth', which did not separate the word from what makes statements true. The entry draws the same line for the concept of truth in language-and-truth-c26. (attack-1#round-two)"
+      - "A view on which states without language are conscious only because they belong to a public space of reasons is not refuted by language-and-truth-c23, which denies only that conscious thought is made of language. Against it the entry has the evidence of language-and-truth-c18 that experience is found where no language was acquired, and that evidence depends on the judgment that such creatures are conscious."
+      - "Techniques are also handed on by showing and imitation, among human beings and in some other animals, which is why the claim says 'chief'. The entry has not said what language adds to that kind of handing on, beyond what can only be said: things that are absent, past, or general."
       - "The view does not settle whether the constraint on language comes from things in themselves or from the human cognitive constitution, which is the question of the external world entry."
-      - "'Medium' has two senses, a channel for what was grasped beforehand and that in which understanding takes place, and the claim uses the first. For a limited set of things language is a medium in the second sense, so the claim understates what language contributes unless it is read with language-and-truth-c40. (continental-tests-1#supplies)"
+      - "'Medium' has two senses, a channel for what was grasped beforehand and that in which understanding takes place, and the claim uses the first. For a limited set of things language is a medium in the second sense, so the claim understates what language contributes unless it is read with language-and-truth-c35. (continental-tests-1#supplies)"
+      - "Withdrawn on December 27, 2026, and replaced by language-and-truth-c41, after the second round of an attack by another company's model. Three things were changed. 'As reliably as', in a premise, asserted an equality between the handing on of falsehoods and of truths for which the entry had no evidence. 'Hold' was said where 'believe' was meant. And 'the ground of truth' did not separate the word and the concept of truth from what makes statements true; the new wording denies only the last, which is narrower, so the rule on rewording required a new number. (attack-1#round-two)"
+    withdrawn: true
   - id: language-and-truth-c32
     claim: "An account on which 'true' cautions that a better audience might not accept a statement cannot keep both of the following: what makes an audience better is explained without reference to how things are and without reference to what the audience has found in its dealings with things; and the caution covers the case in which a statement that an uncoerced audience was justified in accepting is given up because a further observation or experiment goes against it."
     level: 4
@@ -967,7 +968,7 @@ claims:
       - "'Medium' has two senses: a channel for what was grasped beforehand, and that in which understanding takes place (Gadamer, Truth and Method, part three)."
     section: assessment
     depends_on:
-      - language-and-truth-c31
+      - language-and-truth-c41
       - language-and-truth-c39
       - language-and-truth-c24
     objections:
@@ -976,6 +977,38 @@ claims:
       - "Exact number and the understanding of false belief are kept by adults who lose language, so for those two the dependence concerns how they are acquired."
       - "The claim does not say where the boundary of the set lies or what fixes it."
       - "An earlier wording, language-and-truth-c35, listed the explicit understanding that a belief can be false without the words 'on the evidence so far', and said 'hold' where this claim says 'believe'. (attack-1#round-two)"
+  - id: language-and-truth-c41
+    claim: "Language is the chief medium in which a community holds in common and hands on what its members have come to believe in their dealings with things and with one another, the false along with the true, and it is not the ground of reality, of consciousness, or of what makes statements true."
+    level: 5
+    status: claimed
+    premises:
+      - "Meaning involves three terms: individual speakers, a community, and a world they share."
+      - "The structure of a language is arbitrary in its signs and constrained in its system by the world and by the kind of creature that speaks it."
+      - "Most of what any speaker holds was received from other speakers, and reference and knowledge are kept by a community across generations (Putnam's division of linguistic labor)."
+      - "What is received is handed on whether or not anyone checked it, so falsehoods are handed on along with truths (the Deleuze and Guattari entry, section on compliance). Hearers do weigh what they are told by its source and by its fit with what they already believe (Sperber et al. 2010), so the two are not handed on equally well, and the claim does not need them to be."
+      - "Truth is the norm that marks the answerability of what is said to what it is said about."
+      - "Against language as the ground of reality: language-and-truth-c19 and language-and-truth-c22. Against language as the ground of consciousness: language-and-truth-c39 and language-and-truth-c23. Against language as the ground of what makes statements true: language-and-truth-c12, language-and-truth-c13, language-and-truth-c17, and language-and-truth-c36."
+    section: assessment
+    depends_on:
+      - language-and-truth-c30
+      - language-and-truth-c10
+      - language-and-truth-c11
+      - language-and-truth-c12
+      - language-and-truth-c13
+      - language-and-truth-c17
+      - language-and-truth-c39
+      - language-and-truth-c19
+      - language-and-truth-c22
+      - language-and-truth-c23
+      - language-and-truth-c36
+    objections:
+      - "The claim is the entry's overall verdict, and it is not deduced from its premises. The first half is a description that the evidence on testimony and on language models supports. Each of the three denials is as strong as the claims listed for it and no stronger. An earlier wording, language-and-truth-c16, was marked as following from its premises. (Shown not to follow in an attack by another company's model, December 27, 2026.)"
+      - "A view on which truth is what inquiry would accept in the long run is not reached by the claims listed, since language-and-truth-c12 and language-and-truth-c17 concern acceptance at a time. The entry answers that such a view grounds truth in inquiry, which includes dealing with things, and not in language, and for the costs of the view it relies on the truth entry (truth-c1)."
+      - "A view on which states without language are conscious only because they belong to a public space of reasons is not refuted by language-and-truth-c23, which denies only that conscious thought is made of language. Against it the entry has the evidence of language-and-truth-c39 that experience is found where no language was acquired, and that evidence depends on the judgment that such creatures are conscious."
+      - "Techniques are also handed on by showing and imitation, among human beings and in some other animals. The claim concerns what is believed, which can be true or false, and beliefs too are handed on by pictures, maps, and example, which is why it says 'chief'. An earlier wording, language-and-truth-c31, said 'hold' where this claim says 'believe'. The entry has not said what language adds to the handing on of techniques, beyond what can only be said: things that are absent, past, or general."
+      - "On a disquotational view the word 'true' is a device of a language, and truth has no nature beyond that device. The claim does not deny this, and language-and-truth-c37 leaves the view open. It denies that what makes a statement such as 'snow is white' true is something about language, and on the disquotational view too that statement is true if and only if snow is white. The earlier wording, language-and-truth-c31, said 'the ground of truth', which did not separate the word from what makes statements true. The entry draws the same line for the concept of truth in language-and-truth-c26. (attack-1#round-two)"
+      - "The view does not settle whether the constraint on language comes from things in themselves or from the human cognitive constitution, which is the question of the external world entry."
+      - "'Medium' has two senses, a channel for what was grasped beforehand and that in which understanding takes place, and the claim uses the first. For a limited set of things language is a medium in the second sense, so the claim understates what language contributes unless it is read with language-and-truth-c40. (continental-tests-1#supplies)"
 problems:
   - id: language-and-truth-p1
     question: "Does any single text by Derrida, Foucault, Lacan, Barthes, or Baudrillard assert all three clauses of linguistic idealism?"

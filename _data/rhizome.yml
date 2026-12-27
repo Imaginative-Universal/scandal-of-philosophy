@@ -127,7 +127,7 @@ claims:
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   language-and-truth-c29: { for: "609bab", label: "Everything held true cannot be an illusion if what is held true fixes how things are" }
   language-and-truth-c30: { for: "8d13dc", label: "If language shapes a formless content, the argument from mediation removes both" }
-  language-and-truth-c31: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
+  language-and-truth-c31: { for: "1019fd", label: "Language is the chief medium in which a community hands on what it holds, not the ground of reality (withdrawn)" }
   language-and-truth-c32: { for: "6c3474", label: "'A better audience might disagree' must count what the audience has found, or miss cases where new evidence decides (withdrawn)" }
   language-and-truth-c33: { for: "ec8f8c", label: "What survives of the pragmatist version, on reality and truth, is a view of the concept of truth (withdrawn)" }
   language-and-truth-c34: { for: "a974e6", label: "Gadamer's thesis fails of perception; grasping that others can be wrong is what needs language to acquire (withdrawn)" }
@@ -137,6 +137,7 @@ claims:
   language-and-truth-c38: { for: "95b533", label: "Gadamer's priority of language fails for recognition without language and holds only of what is stated" }
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
+  language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }

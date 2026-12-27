@@ -547,8 +547,8 @@ claims:
     objections:
       - "The statement is about a system and says nothing of knowledge or of minds. Its use for external-world-c23 depends on two readings that are argued in the essay and are not checked: that knowing a past fact requires a judgment that meets the responsiveness condition, and that the first part of the state is the representations I am aware of."
       - "Each course of events is fixed by its starting state, and time is taken in steps. The case of chance has not been worked out."
-      - "The moment at which the two alternatives are alike in the first part may be the first moment or the moment of the judgment. At the first moment the conclusion is trivial, since the fact is a property of the starting state."
-      - "A theorem with this content is in formal/ExternalWorld/Gap.lean (gap_needs_outer_on, and gap_needs_outer for the case in which every course of events counts as an alternative), and Lean reports no axiom for either beyond propositional extensionality. This wording has not yet been read against the file by a model of another company, so the claim carries no proof path. An earlier outside reading judged that the file answers external-world-p12."
+      - "The moment at which the two alternatives are alike in the first part may be the first moment or the moment of the judgment. At the first moment the conclusion is trivial, since the fact is a property of the starting state. For the same reason the words 'an earlier fact' are loose where the judgment is made at the first moment, as the outside reader of the claim noted."
+      - "Two theorems with this content are in formal/ExternalWorld/Gap.lean: gap_needs_outer_on_of_differ, and gap_needs_outer_of_differ for the case in which every course of events counts as an alternative. Lean reports no axiom for either. A model of another company read this wording against the file twice on December 27, 2026 (a supplement to Audit 10 in formal/AUDIT.md). Its first reading found that 'differ in the fact' says less than the theorem then assumed, and that the proof used one axiom. The file was changed on both points and the claim was not. Its second reading judged that the two theorems match the claim. The claim takes a proof path once the theorems and the record of the readings are in the project's repository."
 problems:
   - id: external-world-p1
     question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
@@ -619,9 +619,9 @@ problems:
   - id: external-world-p12
     question: "Does the conclusion of external-world-c23 follow from responsiveness, locality in time, and the gap premise, and is each of the three needed?"
     kind: theorem
-    test: "A Lean proof that two histories which are alike in my representations at a moment, and which a later responsive judgment tells apart, differ at that moment in the rest of the state; and, for each of the three premises, a model in which the other two hold and the rest of the state never differs."
+    test: "A Lean proof that two histories which are alike in my representations at a moment, and which a later responsive judgment tells apart, differ at that moment in the rest of the state; and, for each of the three premises, a model in which the other two hold and the rest of the state never differs. The file formal/ExternalWorld/Gap.lean has the proof and the three models, and a model of another company judged on December 26, 2026 that the file answers this problem as worded (formal/AUDIT.md, Audit 5). The problem was marked solved on December 27, 2026, with two cautions. That a premise is needed means what this test says, that there is a model in which the other two hold and the conclusion fails, and not that no weaker premise would do. And what is proved is the formal step stated in external-world-c30, not the step from knowing a past fact to responsiveness."
     bears_on: [external-world-c23, external-world-c30]
-    status: claimed
+    status: solved
   - id: external-world-p13
     question: "Can the skeptical argument be restated for a subject whose mind includes states it does not notice, and which argument of this entry then answers it?"
     kind: theorem
