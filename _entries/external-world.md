@@ -416,8 +416,9 @@ claims:
       - "R: knowing a past fact requires a present judgment that is responsive to it."
       - "L: nothing acts across a gap in time. How things stand at any moment is fixed by how they stood at any earlier moment, so two courses of events that are alike at one moment are alike at every later one."
       - "G: at some moment between the past fact and my present judgment, the representations I was aware of were the same whichever way the fact stood. Dreamless sleep is the plainest case."
+    logic: intuitionistic
     section: something
-    depends_on: [transcendental-arguments-c16]
+    depends_on: [external-world-c30, transcendental-arguments-c16]
     objections:
       - "R is an externalist condition on knowledge. A skeptic who holds that knowledge needs only grounds available to reflection can reject it."
       - "L is rejected by a view on which the past acts on the present directly. Russell's mnemic causation (1921) is an example. A doubter who trusts memory has not thereby granted L, and an order among experiences may be basic, with nothing behind it (quaestio-external-world-c6)."
@@ -425,7 +426,7 @@ claims:
       - "What carries the fact may be the subject's own body. On that reading the argument tells against a conception of the subject and shows nothing yet about a world other than the subject (phenomenology-c22)."
       - "Merleau-Ponty rejects the account of memory in whose terms L is stated: no physiological or psychic trace makes consciousness of the past intelligible (Phenomenology of Perception, p. 413 of Smith's translation). The reply is that he shows a trace to be insufficient for having a past, and the argument claims only that one is necessary for getting a particular past fact right (continental-tests-1#traces)."
       - "Whether dreamless sleep is an interval in which I am aware of nothing is disputed (Windt, Nielsen, and Thompson 2016). The premise then rests on the waking cases (continental-tests-1#abhidharma)."
-      - "In the Lean statement (formal/ExternalWorld/Gap.lean) the fact is a property of the state at the first moment and not an order among several past states. Responsiveness there is taken across every history considered, which comes to this: the judgment or its denial is correct in every one of them, unless the fact never varies. That is a stronger condition than the counterfactual one that premise R states (outside audit of December 26, 2026). The theorem's conclusion is the one this claim states, that the two histories differ at the moment in question in the part of the state that is not my representations."
+      - "The step from R, L and G to the conclusion is stated in formal terms as external-world-c30 and proved in formal/ExternalWorld/Gap.lean. Two readings of that file by another company's model (December 26 and 27, 2026) judged that the theorem shows less than this claim says. Nothing in it stands for knowing, for an order among my past states, or for the fact's being about my own past: the fact is any property of the state at the first moment. Premise R appears only as a condition on every pair of alternative courses of events, that two on which the judgment comes out the same way are alike in the fact. Taken over every course of events, that comes to this: the judgment or its denial is correct in all of them, unless the fact never varies. It is more than the counterfactual about one judgment that R states. The step from K and R to that condition is argued in the essay and is not formal. The theorem's conclusion is the one this claim states, that the two histories differ at the moment in question in the part of the state that is not my representations."
       - "The claim does not say that anything besides my representations existed on my actual past. It holds if my actual past left nothing besides them at that moment and any other past would have left something, so that the absence marks the fact. Of the pasts that left my representations alike at that moment and that I can now tell apart, at most one can have left nothing, but the argument does not show that mine is not that one. The claim this one replaces spoke of something that carried the fact, and the case was a counterexample to it (attack of December 27, 2026, by another company's model). Whether the case is excluded for a subject that has twice been aware of exactly the same things is an open problem (phenomenology-p9)."
       - "Each course of events is taken to be fixed by how it starts. The case of chance has not been worked out."
       - "The formal statement divides the state of things into two parts by label only, with nothing left over. Nothing in it marks the first part as representations of which I am aware, so the reading of the gap premise is not itself checked."
@@ -532,6 +533,22 @@ claims:
       - "The conclusion concerns what my ordinary beliefs say about the things I perceive. It says nothing for a subject who perceives and holds no such beliefs, and nothing about how things look where that differs from what I believe."
       - "The conclusion is the general doctrine. A source with the general pattern can lack the particular pattern that a given belief ascribes, and which particular beliefs are true is left to ordinary means."
       - "The premises do not show that experience delivers nothing beyond structure. A view on which we are acquainted with the intrinsic nature of some things is consistent with them, and the claim sets no limit to what can be known."
+  - id: external-world-c30
+    claim: "Suppose that how things stand at each moment is fixed by how they stood at the moment before, and that a judgment made at some moment comes out the same way on two alternative courses of events only if the two were alike in an earlier fact. Then any two alternatives that differ in the fact, and that are alike at some moment up to the judgment in the first of two parts into which the state of things is divided, differ at that moment in the second part."
+    level: 1
+    status: claimed
+    premises:
+      - "A course of events is fixed by its starting state, and moments are counted in whole steps."
+      - "Locality in time: the state at each moment is fixed by the state at the moment before. The rule that fixes it may differ from moment to moment."
+      - "Responsiveness: among the courses of events that count as alternatives, any two on which the judgment comes out the same way are alike in the fact. The fact is any property of the starting state."
+      - "The state at a moment has two parts. Nothing in the statement says what either part is."
+    logic: intuitionistic
+    section: something
+    objections:
+      - "The statement is about a system and says nothing of knowledge or of minds. Its use for external-world-c23 depends on two readings that are argued in the essay and are not checked: that knowing a past fact requires a judgment that meets the responsiveness condition, and that the first part of the state is the representations I am aware of."
+      - "Each course of events is fixed by its starting state, and time is taken in steps. The case of chance has not been worked out."
+      - "The moment at which the two alternatives are alike in the first part may be the first moment or the moment of the judgment. At the first moment the conclusion is trivial, since the fact is a property of the starting state."
+      - "A theorem with this content is in formal/ExternalWorld/Gap.lean (gap_needs_outer_on, and gap_needs_outer for the case in which every course of events counts as an alternative), and Lean reports no axiom for either beyond propositional extensionality. This wording has not yet been read against the file by a model of another company, so the claim carries no proof path. An earlier outside reading judged that the file answers external-world-p12."
 problems:
   - id: external-world-p1
     question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
@@ -603,7 +620,7 @@ problems:
     question: "Does the conclusion of external-world-c23 follow from responsiveness, locality in time, and the gap premise, and is each of the three needed?"
     kind: theorem
     test: "A Lean proof that two histories which are alike in my representations at a moment, and which a later responsive judgment tells apart, differ at that moment in the rest of the state; and, for each of the three premises, a model in which the other two hold and the rest of the state never differs."
-    bears_on: [external-world-c23]
+    bears_on: [external-world-c23, external-world-c30]
     status: claimed
   - id: external-world-p13
     question: "Can the skeptical argument be restated for a subject whose mind includes states it does not notice, and which argument of this entry then answers it?"
@@ -917,7 +934,7 @@ Whether a relay contains a persisting thing depends on what persistence is taken
 4. (G) At some moment between the past fact and my present judgment, the representations I was aware of were the same whichever way the fact stood.
 5. Therefore, at that moment, how things stood besides those representations differed according to how the fact stood.
 
-The step to 5 is the reasoning already given. By G there are two possible pasts, differing in the fact, that leave my representations exactly alike at some moment. If they left everything else alike at that moment too, then by L they would leave my present judgment alike, and by R that judgment would not be knowledge. So the two pasts differ at that moment in something that is not a representation of mine. Apart from a limiting case taken up below, this means that something other than my representations carried the fact. Premise L is stated here for any two moments, and not for a moment and its successor as it was above, so that the argument does not depend on time's being made up of discrete moments.
+The step to 5 is the reasoning already given. By G there are two possible pasts, differing in the fact, that leave my representations exactly alike at some moment. If they left everything else alike at that moment too, then by L they would leave my present judgment alike, and by R that judgment would not be knowledge. So the two pasts differ at that moment in something that is not a representation of mine. Apart from a limiting case taken up below, this means that something other than my representations carried the fact. Premise L is stated here for any two moments, and not for a moment and its successor as it was above, so that the argument does not depend on time's being made up of discrete moments. A formal version of the step has been proved with a proof assistant, for any system whose state divides into two parts and whose time is counted in steps. The proof does not cover the reading of the premises: that knowing a past fact requires a judgment of the kind R describes, and that one of the two parts is what I am aware of.
 
 Stroud's substitution fares no better against this form. Three cases have to be separated, because the belief that is put in place of the conclusion may be one I hold now or one I held during the interval. A present belief that something carried the fact does nothing for the responsiveness of my judgment, since I could hold that belief whichever way the fact stood. Premises R and L exclude it, and G is not needed. A belief or representation that I was aware of during the interval is excluded by G, since what I was aware of then was the same whichever way the fact stood. A state of mine during the interval of which I was not aware, and which differed with the fact, is no substitute for the conclusion, because it is part of how things stood besides the representations I was aware of.
 
