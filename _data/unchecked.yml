@@ -30,7 +30,7 @@ active-intellect:
     - "The one-sentence descriptions of Frede, Burnyeat, Brentano, Gerson, Wedin, Kosman, Hasse, Gutas, de Libera, Brenet, Coccia, and Ogden rest on general knowledge of the works."
     - "The studies of blind adults and of text-trained models are reported as two other entries of this encyclopedia report them, and were not reread."
 external-world:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   secondhand:
     - "Merleau-Ponty 1945, p. 413 of Smith’s translation, matched against a scan for the test report (continental-tests-1#traces) and not again for this entry."
   works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
@@ -385,6 +385,7 @@ consciousness:
     - "Brentano's term \"intentional inexistence.\""
     - "Cicero, Tusculan Disputations 1.22, on Aristotle's fifth nature (a report given from memory; paraphrased in the entry)."
   secondhand:
+    - "Merleau-Ponty 1945 [1962: xiv]: \"there is no thought which embraces all our thought\" (in the ledger, claim c25)."
     - "Husserl 1936 [1970]: \"surreptitious substitution of the mathematically substructed world of idealities for the only real world\" (pages 48–49 from memory)."
     - "Husserl 1939 [1975]: \"Time and again they speak of a 'relapse into psychologism.'\""
     - "Husserl, first edition of the Investigations: \"Phenomenology is descriptive psychology.\""
@@ -406,6 +407,7 @@ consciousness:
     - "Claim c18 was withdrawn on the same day after a test from continental positions; claim c21 replaces it. The quotations from Nietzsche, Bergson, and Merleau-Ponty (p. 413) added then were checked against scans by that test and not again for this entry. The publication details of those three works are from memory."
     - "Claim c21 was withdrawn on 2026-12-27 after an objection from the negative side of the second disputation; claim c22 replaces it. What the entry says about the disputation is taken from its page."
     - "Claim c23 was added on 2026-12-27, when the method required that an entry rejecting a condition of its own question say so in a claim. Its descriptions of Levine 1983, McGinn 1989, Block and Stalnaker 1999, and Papineau 2002 rest on general knowledge; the description of Chalmers 2002 was compared with the author's online copy."
+    - "On 2026-12-27 a model from another company attacked claims c4, c6, c7, c8, c11, c22, and c23. Six were withdrawn and restated as c24 to c29, and c23 was given a further premise. What the new text says of Chalmers 2002, 2003, and 2010 was compared with the author's online copies through a web reader; Fedorenko and Varley 2016 was matched in Crossref and its findings are given from general knowledge; the reading of the argument from exclusion is attributed to Kim 1998 from general knowledge."
     - "No claim has been formalized or audited. Claims c8 to c11, c14 to c17, c19, and c21 were put to both sides of the second disputation for objection, which is not the cross-model attack the method requires for a higher status."
 
 disputation:
