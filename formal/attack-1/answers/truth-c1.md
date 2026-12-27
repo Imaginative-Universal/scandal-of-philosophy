@@ -22,7 +22,7 @@ No objections; verdict UNBROKEN. Its remark that "come to be" is a minor impreci
 
 ## The claim as it now stands
 
-ID: truth-c1, kept. The new wording fixes in words the reading that the premises and the cited theorem already had. It is not yet applied in the entry.
+ID: truth-c1, kept. The new wording fixes in words the reading that the premises and the cited theorem already had. It is not yet applied in the entry. Audit 10 (Gemini 4 Carbon, December 27, 2026) judged that this wording matches `fitch_as_worded`. It goes into the entry when the record of that audit is in the repository.
 
 Wording: If every truth could be accepted in some possible situation, and acceptance is factive and distributes over conjunction, then every truth is accepted.
 

@@ -7,7 +7,7 @@ Written by the thread of the entry `truth`, 2026-12-27. The Opus reply (`opus/g2
 ### Objection 1
 Decision: CONCEDED
 Evidence check: COUNTEREXAMPLE, checked. With no ordinary statements and a truth operation that holds of nothing, the first premise as listed holds for want of cases and nothing is true. Lean 4.34.1 accepts the method thread's `restricted_capture_is_consistent`, run here in a file that stands alone (`/mnt/project-files/notes/truth-nihilism-instances-proposal.lean`).
-Answer: The first premise said "every ordinary statement" where the claim's line and the cited theorem say every statement. "Ordinary" was meant to set aside statements that speak of their own truth, which the third premise already does for the formal version. As listed, the premises did not give the conclusion. The argument needs less than the unrestricted principle. Capture for one statement that is the case gives the inconsistency, and the form in the section needs it for a statement and its negation. A restricted capture is consistent with the thesis exactly when no statement in its class is the case. The proposal file has these statements, accepted by Lean and not audited.
+Answer: The first premise said "every ordinary statement" where the claim's line and the cited theorem say every statement. "Ordinary" was meant to set aside statements that speak of their own truth, which the third premise already does for the formal version. As listed, the premises did not give the conclusion. The argument needs less than the unrestricted principle. Capture for one statement that is the case gives the inconsistency, and the form in the section needs it for a statement and its negation. A restricted capture is consistent with the thesis exactly when no statement in its class is the case. The proposal file has these statements, accepted by Lean and not audited. So the old premises lacked one, that some ordinary statement is the case, as the auditor's `restricted_capture_inconsistent_given_an_ordinary_truth` (`formal/Attack/Findings.lean`) also shows. The premise proposed below needs none.
 Change made: none yet to the premise in the entry. Proposed below: "ordinary" is dropped from the first premise. One line is added to the claim's objections in the entry, and the objection about the Liar says what a restriction must leave.
 
 ### Objection 2
@@ -26,7 +26,7 @@ MINOR. Conceded. The passage is quoted correctly. The section reached "everythin
 
 ## The claim as it now stands
 
-ID: truth-c4, kept. The claim's line is unchanged and is the wording the cited theorem was matched to. One premise is reworded to agree with it. The new premise is not yet applied in the entry.
+ID: truth-c4, kept. The claim's line is unchanged and is the wording the cited theorem was matched to. One premise is reworded to agree with it. The new premise is not yet applied in the entry. Audit 10 (Gemini 4 Carbon, December 27, 2026) judged that this wording matches the theorems. It goes into the entry when the record of that audit is in the repository.
 
 Wording: Given the principle that if *p* then it is true that *p*, the statement that nothing is true is inconsistent and entails every statement.
 

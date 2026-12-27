@@ -46,3 +46,22 @@ Added to the entry now, without touching the claim or its premises:
 - an objection on disputation-c2: "An attack by Gemini 4 Carbon on December 27, 2026 found that the claim is worded more widely than its proof. In Burley 'obligation' covers six kinds, and the rules in the first premise are those of positio with no stipulation attached. A narrower wording is waiting to be read against the theorem (attack-1#checked-claims)."
 - a problem, disputation-p8 (theorem): whether the consistency result extends to Burley's depositio and dubitatio, and to a positio with a stipulation attached.
 - two sentences in the section `obligation-rules` on Burley's six species and on where the rules stand in his text, and one in `consistency` on the scope of the result.
+
+## Addendum after Audit 10: the first premise against the translation, clause by clause
+
+Written December 27, 2026, at the method thread's request, from the same scan.
+
+- "positio, the kind of obligation in which a thesis is laid down to be upheld as true": agrees. "it obligates either to [B2.1] maintaining the complex as true, and then it is positio" (0.02, p. 370); "Positio ... is a prefix to something statable [indicating that the statable thing] should be held to be true" (3.01, p. 378).
+- "where no stipulation is attached to it": agrees. "sometimes there is a stipulation in a positio, and then the positio is dependent" (3.01, p. 378).
+- "concedes a proposed sentence that follows from the thesis together with what has been conceded and the contradictories of what has been denied": agrees with the first rule (3.15, p. 381), which adds that the denials were "correctly denied and known to be such". In a run that follows the rules every denial is correct.
+- "denies one whose contradictory follows": Burley says "incompatible with the positum" together with the earlier answers (3.16, p. 381). The two are the same in classical logic, and the ledger says so in an objection.
+- "otherwise concedes it if it is known to the respondent to be true, denies it if it is known to be false, and doubts it if neither is known": agrees (3.14, p. 381).
+- "while the positio lasts" (in the claim): agrees. "The respondent is obligated until 'The disputation is over' is said ... the response to what is proposed after 'The disputation is over' is said will not be altered on account of the positum" (3.04, p. 379).
+- "general rules": the word is this entry's. Burley calls them the "rules that constitute the practice of this art", as against rules that are "just useful" (3.05, p. 379; 3.33, p. 385).
+
+One clause does not agree exactly. Burley divides positio into possible and impossible (3.01, p. 378), and the rules above stand under the headings "[Possible Positio]" and "[Rules]". The selections do not give his rules for impossible positio. The premise says "positio" where his text supports only "possible positio". A thesis can be impossible in his sense and still consistent in the proof's sense, and for such a thesis he may have used other rules. The exact wording would put the word "possible" before the first "positio" in the claim and in premise 1:
+
+- Claim: "A respondent who follows Burley's general rules for possible positio never grants a contradiction while the positio lasts, if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues."
+- Premise 1: "Burley's general rules for possible positio, the kind of obligation in which a thesis is laid down to be upheld as true, where no stipulation is attached to it: ..." (the rest as above).
+
+The theorem is untouched by this, since it holds for any consistent thesis. Whether the added word needs another reading is for the method thread to say. Until it does, the wording that Audit 10 read stands as the proposed one.
