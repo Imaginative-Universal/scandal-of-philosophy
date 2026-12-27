@@ -424,7 +424,8 @@ consciousness:
     - "Bayne 2026, which bears on claim c11 by its title, has not been read."
     - "Claim c2 was withdrawn on the day of delivery after a test against the texts by the entry on the soul before Descartes; claim c20 replaces it."
     - "Claim c18 was withdrawn on the same day after a test from continental positions; claim c21 replaces it. The quotations from Nietzsche, Bergson, and Merleau-Ponty (p. 413) added then were checked against scans by that test and not again for this entry. The publication details of those three works are from memory."
-    - "No claim has been formalized, audited, or attacked by another model."
+    - "Claim c21 was withdrawn on 2026-12-27 after an objection from the negative side of the second disputation; claim c22 replaces it. What the entry says about the disputation is taken from its page."
+    - "No claim has been formalized or audited. Claims c8 to c11, c14 to c17, c19, and c21 were put to both sides of the second disputation for objection, which is not the cross-model attack the method requires for a higher status."
 
 disputation:
   as_of: 2026-12-26
@@ -453,3 +454,18 @@ disputation:
     - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
+
+quaestio-language-model-consciousness:
+  as_of: 2026-12-27
+  quotations:
+    - "Chalmers 1995, section 3: the passage on homunculi who leave written records, and the note on silicon systems that do not duplicate the original's organization, were read through a tool that paraphrases, so the wording was not seen."
+    - "Dehaene, Lau, and Kouider 2017: the negative reports that the article sets vigilance, sleep, and anesthesia aside. The article says this of vigilance, with sleep and anesthesia as examples."
+  secondhand: []
+  works: "All 42 works in the bibliography were matched against a library record, arXiv, or a conference program. Not confirmed: the page range of Chalmers 1995; that the chapters of Lau 2022 cited as 7 and 9 are those chapters and say what the affirmative reports; the journal details of Krom et al. 2020 and Kim et al. 2021, which were confirmed only as preprints. The text of Patel and Pavlick 2022 was not read."
+  notes:
+    - "The affirmative's lists of checks say that its sources were confirmed by web search. The records of its sessions show no search, so its citations rest on what the model learned in training. The organizer checked that each work exists, and checked the quotations listed in the source log."
+    - "Section numbers in the affirmative's citations were not checked, except those the negative quoted from. Seventeen works are affected, and the source log lists them."
+    - "Page and section numbers in the negative's citations of Maudlin 1989, Kim 1992, Shanahan et al. 2023, Birch 2024, Chalmers 1996, Klein 2008, Klein 2019, Lau et al. 2022, Kim et al. 2021, and Barnes 1991 were confirmed by the negative in its own sessions and not a second time."
+    - "Two reports in the affirmative's fourth text were wrong and are marked on the page: what Chalmers 1995, section 3 describes, and the figure number cited from Gidon, Aru, and Larkum 2025."
+    - "The steps labeled as new carry the disputants' own labels and have not been checked against the literature (open problem 4)."
+    - "The texts printed under \"Objections put to the companion essays\" were filed without lists of checks."

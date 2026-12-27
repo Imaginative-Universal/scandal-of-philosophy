@@ -72,7 +72,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   {%- endif -%}
 {%- endfor -%}
 {%- if quaestio -%}
-  {%- assign turns = "Objection,Reply,Rejoinder" | split: "," -%}
+  {%- assign turns = "Objection,Reply,Rejoinder,Last word" | split: "," -%}
   {%- for turn in turns -%}
     {%- capture a -%}<strong>{{ turn }} (affirmative){%- endcapture -%}{%- capture a2 -%}<strong class="para side-a">{{ turn }} (affirmative){%- endcapture -%}
     {%- capture b -%}<strong>{{ turn }} (negative){%- endcapture -%}{%- capture b2 -%}<strong class="para side-n">{{ turn }} (negative){%- endcapture -%}

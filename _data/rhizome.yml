@@ -12,6 +12,7 @@ entries:
   language-and-truth: Language, Reality, and Truth
   linguistic-turn: The Linguistic Turn
   quaestio-external-world: Can the External World Be Proved?
+  quaestio-language-model-consciousness: Can a Language Model Be Conscious?
   self-knowledge: Self-Knowledge
   semantic-externalism: Semantic Externalism
   social-construction: Social Construction
@@ -131,6 +132,14 @@ claims:
   quaestio-external-world-c7: { for: "f651ed", label: "No experience shows that its source is someone else" }
   quaestio-external-world-c8: { for: "77af82", label: "A proof from perception cannot answer this doubter" }
   quaestio-external-world-c9: { for: "b39784", label: "Reflection alone cannot show what consciousness depends on" }
+  quaestio-language-model-consciousness-c1: { for: "701efd", label: "The question comes down to whether consciousness can depend on what did not happen" }
+  quaestio-language-model-consciousness-c2: { for: "fa3f19", label: "Contrasts within brains cannot show that the organization suffices apart from its physical activity" }
+  quaestio-language-model-consciousness-c3: { for: "cbed2e", label: "The argument that training origin cannot matter does not reach a text-trained network" }
+  quaestio-language-model-consciousness-c4: { for: "3a79ff", label: "A similarity geometry learned from text does not bring the experience with it" }
+  quaestio-language-model-consciousness-c5: { for: "1462e9", label: "A run that only retrieves recorded results does not implement the arithmetic" }
+  quaestio-language-model-consciousness-c6: { for: "768fa2", label: "A transistor held off is not idle, yet an adder's generality lies in what it would do" }
+  quaestio-language-model-consciousness-c7: { for: "986c84", label: "The negative's condition names no interaction that a stored-program computer lacks" }
+  quaestio-language-model-consciousness-c8: { for: "639c5a", label: "Nothing that survived on either side depends on training on text" }
   self-knowledge-c1: { for: "e20c4f", label: "The skeptic needs three senses of priority together" }
   self-knowledge-c2: { for: "72f2c0", label: "Knowing one's own states requires representing outer things" }
   self-knowledge-c3: { for: "6b5cbf", label: "Any meaningful sign must be learnable by another person" }
@@ -323,7 +332,8 @@ claims:
   consciousness-c16: { for: "9b44b0", label: "A model has counterparts of time, horizon, and directedness, and none of body or concern" }
   consciousness-c17: { for: "d83aa9", label: "Phenomenological description cannot by itself exclude experience in a machine" }
   consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
-  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness" }
+  consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness (withdrawn)" }
+  consciousness-c22: { for: "87ee4b", label: "Reasons for model experience assume a grain, and the induction against is weaker if experience must be communicable" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }

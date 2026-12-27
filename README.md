@@ -137,16 +137,18 @@ sides:
 determination: { by: Name, status: proposed, verdict: "One sentence." }  # proposed, accepted or overturned
 ```
 
-The sections have the ids `question`, `affirmative`, `negative`, `determination`, `replies` and `method`. Each argument is a `###` heading with the id `a1`, `a2` or `n1`, `n2`, and the site prints that label. Each paragraph of an argument has its kind on the next line:
+The sections have the ids `question`, `affirmative`, `negative`, `determination`, `replies` and `method`, with `entries` before `method` if the sides also objected to other entries. Each argument is a `###` heading with the id `a1`, `a2` or `n1`, `n2`, and the site prints that label. Each paragraph of an argument has its kind on the next line:
 
 ```
 **Reply.** The text of the reply.
 {: .reply}
 ```
 
-The kinds are `.objection`, `.reply`, `.rejoinder`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
+The kinds are `.objection`, `.reply`, `.rejoinder`, `.last-word`, and `.ruling` with one of `.standing`, `.answered`, `.answered-in-part` or `.conceded`.
 
 Write the first words of each turn as `**Objection (negative).**`, `**Reply (affirmative).**` and so on. The site colors them by side: blue for the affirmative, red for the negative.
+
+A remark by the organizer inside the record begins with `*Organizer's note.*` and has `{: .organizer-note}` on the next line. Words struck from a turn stay in the text between `<del>` and `</del>`.
 
 These pages have a look of their own, taken from scholastic manuscripts: red headings, red and blue initials with penwork in the margin, paragraph marks, and ruled lines. The styles are under "Disputed questions" in `assets/style.css`, and any entry with `format: quaestio` gets them.
 
