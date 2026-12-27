@@ -375,3 +375,12 @@
   home: disputation#dialogue-logic
   also: [disputation#proposals]
   gloss: "In Hamblin's formal dialectic, the running list of statements that a participant in a dialogue has asserted or conceded and has not withdrawn."
+- term: necessary connection
+  match: ["necessary connections?"]
+  home: cause#hume
+  also: [cause#occasionalism, cause#kant]
+  gloss: "The tie supposed to hold between a cause and its effect, so that given the one the other must follow. Hume found no impression of it in objects and traced the idea to a habit of the mind."
+- term: occasionalism
+  match: ["occasionalis(?:m|ts?)"]
+  home: cause#occasionalism
+  gloss: "The view that only God truly acts, and that natural things are occasions on which God acts and not true causes. Held by many Ash'arite theologians and by Malebranche."

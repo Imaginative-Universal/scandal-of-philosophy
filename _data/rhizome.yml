@@ -27,6 +27,7 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
   disputation: Medieval Disputation
+  cause: What Is a Cause?
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -397,3 +398,9 @@ claims:
   disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
   disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
   disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }
+  cause-c1: { for: "751983", label: "An old answer that leaves a later question unsettled may deny what that question assumes" }
+  cause-c2: { for: "5c8f0c", label: "Whether an indispensable condition is thereby a cause has been disputed from Plato to Lewis" }
+  cause-c3: { for: "520d3f", label: "Collingwood's history of cause contradicts his own account of how presuppositions change" }
+  cause-c4: { for: "4aa030", label: "The theorem on interventions leaves the nature of causing open" }
+  cause-c5: { for: "c360a1", label: "Two situations can agree in all that is observed and differ in what intervening would do" }
+  cause-c6: { for: "b0e371", label: "Hume and Kant changed the question by accepting part of the earlier answer" }

@@ -176,6 +176,12 @@ connections:
   why: "Two extensions of the argument from gradual replacement, one from a person to a lookup machine and the other from a network that learned by acting to one trained on text."
 - between: [disputation#concessions, quaestio-language-model-consciousness#method]
   why: "One section asks what it is worth when a language model concedes a point. The other reports a disputation in which one side tested its concessions first and the other side did not."
+- between: [cause#kant, transcendental-arguments#kant]
+  why: "Kant's question by what right we apply the concept of cause, taken in one place as a new version of Hume's question and in the other as the model for a kind of argument."
+- between: [cause#collingwood, historicism#question-and-answer]
+  why: "Gadamer takes from Collingwood the view that there are no permanent problems. The case of cause tests that view on Collingwood's own example."
+- between: [cause#test-fails, historicism#conditions]
+  why: "If a problem binds whoever holds its conditions, two periods can also disagree about the conditions, and this looks from outside like a change of subject."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
