@@ -4,9 +4,11 @@
 Entry: `truth`, section "The retreat to ideal agreement". Claim `truth-c1`.
 Written with that entry, after the first outside audit found that
 `Fitch.lean` assumes more than the claim lists. Core Lean 4, no libraries.
-Read twice with its comments removed: by a model of the company that wrote
-it (audit 6) and by a model of another company (audit 7). The theorems that
-come from those readings say so.
+Parts 1 to 7 were read twice with their comments removed: by a model of the
+company that wrote the file (audit 6) and by a model of another company
+(audit 7). Part 8 was added later and has been read only by models of the
+company that wrote it (audit 8, in two stages). The theorems that come from
+those readings say so.
 
 Why a second file. In `Fitch.lean` a proposition is a set of possible
 situations. Two consequences follow there that Fitch did not assume: whatever
@@ -70,6 +72,12 @@ What the file contains.
 7. Two models that mark what the file does not cover: the three premises
    with a set of situations that no sentence expresses, and acceptance
    indexed by moments.
+8. Acceptance indexed by moments in a language that can say "accepted at
+   some moment", for sentences whose truth does not change with time. The
+   argument then gives that every truth is accepted at some moment of the
+   same history, and it does not give a moment at which every truth is
+   accepted. Without the operator for "accepted at some moment" the result
+   can fail.
 
 Limits.
 
@@ -99,12 +107,16 @@ Limits.
    The file does not cover knowability indexed in that way.
    `indexed_acceptance_escapes` in part 7 is a model in which acceptance is
    indexed by moments, the three premises hold in the indexed form, and a
-   truth is not accepted at moment 0 (audit 7).
+   truth is not accepted at moment 0 (audit 7). Part 8 takes up one such
+   form, in which truth is not indexed by moments and the language has an
+   operator for "accepted at some moment". It does not treat a principle
+   on which what is accepted elsewhere is that the sentence is true in the
+   first situation.
 5. Whether any philosopher holds the premises is a separate question, not
    settled by this file.
 
-Ladder level: validity certificate (parts 1, 2, and 6) and counter-model
-(parts 4 and 5).
+Ladder level: validity certificate (parts 1, 2, 6, and 8) and counter-model
+(parts 4, 5, and 8).
 -/
 
 namespace Scandal.FitchSentential
@@ -883,6 +895,258 @@ theorem indexed_acceptance_escapes :
    fun h => Nat.lt_irrefl 0 h.1,
    ⟨Nat.zero_lt_one, trivial, fun h => Nat.lt_irrefl 0 h.1⟩⟩
 
+/-! ## Part 8. Acceptance at some moment
+
+Proposed in the thread of the entry `truth` after audit 7, and revised
+after audit 8. `indexed_acceptance_escapes` shows that the argument does
+not reach acceptance tied to a moment. This part asks what the argument
+still gives when acceptance is tied to moments and the language can say
+"accepted at some moment".
+
+Reading. `L` is any language with a negation `n`, a conjunction `c`, and an
+operator `k`. `T a w` says that `a` is true in the possible history `w`.
+Truth is assigned to a sentence and a history, with no moment, so the
+sentences are those whose truth does not change with time. `accAt a w t`
+says that `a` is accepted at moment `t` of history `w`. `k a` is read "`a`
+is accepted at some moment", which is the hypothesis `hk`. `accAt` has no
+place for a subject: it says that the sentence is accepted at that moment,
+by someone or other. The moments are any type, and the results assume no
+order among them. The model at the end takes the moments to be the natural
+numbers and uses their order. -/
+
+/-- The result for one history `w`. Assume that negation and conjunction
+have their usual truth conditions in every history, and that `k a` is true
+in a history exactly when `a` is accepted at some moment of it. Assume that
+in the histories possible relative to `w` what is accepted at a moment is
+true, and that if a conjunction is accepted at a moment, each part is
+accepted at some moment of the same history. Assume that every sentence
+true in `w` is accepted at some moment of some history possible relative to
+`w`. Then every sentence true in `w` is accepted at some moment of `w`. The
+proof applies `fitch_at` with `k` in the place of `acc`, so this is the
+argument of part 2 again and not a second result. The hypotheses in this
+weaker form are the auditor's (audit 8). Uses excluded middle. -/
+theorem fitch_some_moment_at {L W Tm : Type} (n : L → L) (c : L → L → L)
+    (k : L → L) (T : L → W → Prop) (accAt : L → W → Tm → Prop)
+    (R : W → W → Prop)
+    (hn : ∀ a w, T (n a) w ↔ ¬ T a w)
+    (hc : ∀ a b w, T (c a b) w ↔ (T a w ∧ T b w))
+    (hk : ∀ a w, T (k a) w ↔ ∃ t, accAt a w t) (w : W)
+    (hf : ∀ a v t, R w v → accAt a v t → T a v)
+    (hd : ∀ a b v t, R w v → accAt (c a b) v t →
+      (∃ t', accAt a v t') ∧ ∃ t', accAt b v t')
+    (know : ∀ a, T a w → ∃ v, R w v ∧ ∃ t, accAt a v t) (a : L) :
+    T a w → ∃ t, accAt a w t := by
+  intro ha
+  have h := fitch_at R
+    ⟨fun s w => T (translate n c k a s) w, fun _ _ => hn _ _,
+      fun _ _ _ => hc _ _ _⟩ w
+    (fun _ v hv h => ((hk _ v).mp h).elim (fun t ht => hf _ v t hv ht))
+    (fun _ _ v hv h => ((hk _ v).mp h).elim (fun t ht =>
+      ⟨(hk _ v).mpr (hd _ _ v t hv ht).1, (hk _ v).mpr (hd _ _ v t hv ht).2⟩))
+    (fun _ hs => (know _ hs).elim (fun v hv =>
+      ⟨v, hv.1, (hk _ v).mpr hv.2⟩))
+    (.atom 0) ha
+  exact (hk a w).mp h
+
+/-- The same with the premises as the entry states them: factivity and
+distribution at every moment of every history, with both parts of a
+conjunction accepted at the moment at which the conjunction is. It follows
+from `fitch_some_moment_at`, which assumes less. Uses excluded middle. -/
+theorem fitch_some_moment {L W Tm : Type} (n : L → L) (c : L → L → L)
+    (k : L → L) (T : L → W → Prop) (accAt : L → W → Tm → Prop)
+    (R : W → W → Prop)
+    (hn : ∀ a w, T (n a) w ↔ ¬ T a w)
+    (hc : ∀ a b w, T (c a b) w ↔ (T a w ∧ T b w))
+    (hk : ∀ a w, T (k a) w ↔ ∃ t, accAt a w t)
+    (hf : ∀ a w t, accAt a w t → T a w)
+    (hd : ∀ a b w t, accAt (c a b) w t → accAt a w t ∧ accAt b w t)
+    (w : W) (know : ∀ a, T a w → ∃ v, R w v ∧ ∃ t, accAt a v t) (a : L) :
+    T a w → ∃ t, accAt a w t :=
+  fitch_some_moment_at n c k T accAt R hn hc hk w
+    (fun a v t _ h => hf a v t h)
+    (fun a b v t _ h => ⟨⟨t, (hd a b v t h).1⟩, ⟨t, (hd a b v t h).2⟩⟩)
+    know a
+
+/-- Under the premises of `fitch_some_moment`, "`a` is accepted at some
+moment" is true in `w` exactly when `a` is. So in any model of those
+premises the operator has the same truth conditions as its argument, in
+each history of which knowability is assumed. Uses excluded middle. -/
+theorem some_moment_operator_is_truth {L W Tm : Type} (n : L → L)
+    (c : L → L → L) (k : L → L) (T : L → W → Prop)
+    (accAt : L → W → Tm → Prop) (R : W → W → Prop)
+    (hn : ∀ a w, T (n a) w ↔ ¬ T a w)
+    (hc : ∀ a b w, T (c a b) w ↔ (T a w ∧ T b w))
+    (hk : ∀ a w, T (k a) w ↔ ∃ t, accAt a w t)
+    (hf : ∀ a w t, accAt a w t → T a w)
+    (hd : ∀ a b w t, accAt (c a b) w t → accAt a w t ∧ accAt b w t)
+    (w : W) (know : ∀ a, T a w → ∃ v, R w v ∧ ∃ t, accAt a v t) (a : L) :
+    T (k a) w ↔ T a w :=
+  ⟨fun h => ((hk a w).mp h).elim (fun t ht => hf a w t ht),
+   fun h => (hk a w).mpr
+     (fitch_some_moment n c k T accAt R hn hc hk hf hd w know a h)⟩
+
+/-- The weak form, without excluded middle: no sentence is true in `w` and
+accepted at no moment of `w`. The hypotheses are only the instances that the
+argument uses, for one sentence `a`, the sentence "`a` is accepted at no
+moment", and the conjunction of the two. So a defender who says of one
+named truth that it will never be accepted is refuted from those instances
+alone. The statement and the proof are the auditor's (audit 8, second
+stage). Lean reports no axioms. -/
+theorem no_truth_is_never_accepted {L W Tm : Type} (n : L → L)
+    (c : L → L → L) (k : L → L) (T : L → W → Prop)
+    (accAt : L → W → Tm → Prop) (R : W → W → Prop) (a : L) (w : W)
+    (hn : ∀ v, T (n (k a)) v ↔ ¬ T (k a) v)
+    (hc : T a w → T (n (k a)) w → T (c a (n (k a))) w)
+    (hk : ∀ v, T (k a) v ↔ ∃ t, accAt a v t)
+    (hf : ∀ v t, R w v → accAt (n (k a)) v t → T (n (k a)) v)
+    (hd : ∀ v t, R w v → accAt (c a (n (k a))) v t →
+      (∃ t', accAt a v t') ∧ ∃ t', accAt (n (k a)) v t')
+    (know : T (c a (n (k a))) w →
+      ∃ v, R w v ∧ ∃ t, accAt (c a (n (k a))) v t) :
+    ¬ (T a w ∧ ¬ ∃ t, accAt a w t) := by
+  intro ⟨h1, h2⟩
+  obtain ⟨v, hv, t, ht⟩ :=
+    know (hc h1 ((hn w).mpr fun h => h2 ((hk w).mp h)))
+  obtain ⟨ha, t', hb⟩ := hd v t hv ht
+  exact (hn v).mp (hf v t' hv hb) ((hk v).mpr ha)
+
+/-- The operator cannot simply be left out. In this model the language has
+negation and conjunction and no operator for acceptance. There are two
+histories, each possible relative to each. Factivity and distribution hold
+at every moment, every sentence true in a history is accepted at some
+moment of some possible history, and a sentence true in one history is
+accepted at no moment of it. So the result depends on the language being
+able to say "accepted at some moment". The statement is the auditor's
+(audit 8). The language of the model is the two truth values, in one of
+its histories nothing is ever accepted, and acceptance does not vary with
+the moment. It is one model, so it shows that the result can fail without
+the operator and not that it always does. -/
+theorem some_moment_operator_needed :
+    ∃ (T : Bool → Bool → Prop) (accAt : Bool → Bool → Nat → Prop)
+      (R : Bool → Bool → Prop),
+      (∀ a w, T (!a) w ↔ ¬ T a w) ∧
+      (∀ a b w, T (a && b) w ↔ (T a w ∧ T b w)) ∧
+      (∀ a w t, accAt a w t → T a w) ∧
+      (∀ a b w t, accAt (a && b) w t → accAt a w t ∧ accAt b w t) ∧
+      (∀ a w, T a w → ∃ v, R w v ∧ ∃ t, accAt a v t) ∧
+      T true true ∧ ¬ ∃ t, accAt true true t :=
+  ⟨fun a _ => a = true, fun a w _ => a = true ∧ w = false, fun _ _ => True,
+    fun a _ => not_true_iff a,
+    fun a b _ => and_true_iff a b,
+    fun _ _ _ h => h.1,
+    fun a b _ _ h =>
+      ⟨⟨((and_true_iff a b).mp h.1).1, h.2⟩,
+        ⟨((and_true_iff a b).mp h.1).2, h.2⟩⟩,
+    fun _ _ h => ⟨false, trivial, 0, h, rfl⟩,
+    rfl,
+    fun h => h.elim (fun _ ht => absurd ht.2 (by decide))⟩
+
+/-- The greatest number of an atom in the sentence. In the model below a
+true sentence is accepted from this moment on. -/
+def firstMoment : Sent → Nat
+  | .atom n => n
+  | .not a => firstMoment a
+  | .and a b => Nat.max (firstMoment a) (firstMoment b)
+  | .acc a => firstMoment a
+
+/-- Truth in the history `w` of the model below. A history is a finite list
+of numbers. The atoms with those numbers are false in it and every other
+atom is true, and `acc a` is true exactly when `a` is. -/
+def holdsOutside (w : List Nat) : Sent → Prop
+  | .atom n => ¬ n ∈ w
+  | .not a => ¬ holdsOutside w a
+  | .and a b => holdsOutside w a ∧ holdsOutside w b
+  | .acc a => holdsOutside w a
+
+/-- Making false an atom whose number is greater than that of every atom in
+a sentence does not change whether the sentence is true. -/
+theorem later_atom_changes_nothing (N : Nat) (w : List Nat) :
+    ∀ a, firstMoment a < N →
+      (holdsOutside (N :: w) a ↔ holdsOutside w a)
+  | .atom n, h => by
+    have hne : n ≠ N := Nat.ne_of_lt h
+    simp [holdsOutside, hne]
+  | .not a, h => not_congr (later_atom_changes_nothing N w a h)
+  | .and a b, h => by
+    have h1 := Nat.lt_of_le_of_lt
+      (Nat.le_max_left (firstMoment a) (firstMoment b)) h
+    have h2 := Nat.lt_of_le_of_lt
+      (Nat.le_max_right (firstMoment a) (firstMoment b)) h
+    exact and_congr (later_atom_changes_nothing N w a h1)
+      (later_atom_changes_nothing N w b h2)
+  | .acc a, h => later_atom_changes_nothing N w a h
+
+/-- Every number beyond some bound is absent from a given finite list. -/
+theorem numbers_beyond_a_bound_are_absent :
+    ∀ w : List Nat, ∃ B, ∀ N, B < N → N ∉ w
+  | [] => ⟨0, fun _ _ h => by cases h⟩
+  | x :: w => by
+    obtain ⟨B, h⟩ := numbers_beyond_a_bound_are_absent w
+    refine ⟨Nat.max x B, fun N hN hm => ?_⟩
+    rcases List.mem_cons.mp hm with e | m
+    · exact absurd (Nat.lt_of_le_of_lt (Nat.le_max_left x B) hN)
+        (by rw [e]; exact Nat.lt_irrefl _)
+    · exact h N (Nat.lt_of_le_of_lt (Nat.le_max_right x B) hN) m
+
+/-- The premises of `fitch_some_moment` can hold together where histories
+differ, and its conclusion cannot be strengthened to a moment at which
+every truth is accepted. The language is `Sent`, with `acc` as the operator
+for "accepted at some moment", and the moments are the natural numbers.
+Truth in a history is `holdsOutside`. A sentence is accepted at a moment of
+a history when it is true there and the moment is not earlier than the
+greatest number of an atom in it. A history is possible relative to another
+when it makes one more atom false. The statement has nine clauses. Negation
+and conjunction have their usual truth conditions. The operator means
+acceptance at some moment. What is accepted is true. Both parts of an
+accepted conjunction are accepted at the same moment. Every truth of every
+history is accepted at some moment of some history possible relative to it.
+Every history possible relative to another differs from it in some truth.
+In no history is there a moment at which every truth is accepted. Nothing
+once accepted is later given up. The statement and the proof are the
+auditor's (audit 8, second stage). It replaces two models, one whose
+possible histories made the same sentences true and one with a single
+history. Here too "accepted at some moment" is true exactly when the
+sentence is, as `some_moment_operator_is_truth` requires. -/
+theorem some_moment_premises_have_a_model :
+    ∃ (T : Sent → List Nat → Prop) (accAt : Sent → List Nat → Nat → Prop)
+      (R : List Nat → List Nat → Prop),
+      (∀ a w, T (.not a) w ↔ ¬ T a w) ∧
+      (∀ a b w, T (.and a b) w ↔ (T a w ∧ T b w)) ∧
+      (∀ a w, T (.acc a) w ↔ ∃ t, accAt a w t) ∧
+      (∀ a w t, accAt a w t → T a w) ∧
+      (∀ a b w t, accAt (.and a b) w t → accAt a w t ∧ accAt b w t) ∧
+      (∀ w a, T a w → ∃ v, R w v ∧ ∃ t, accAt a v t) ∧
+      (∀ w v, R w v → ∃ a, T a w ∧ ¬ T a v) ∧
+      (∀ w t, ∃ a, T a w ∧ ¬ accAt a w t) ∧
+      (∀ a w t t', accAt a w t → t ≤ t' → accAt a w t') := by
+  refine ⟨fun a w => holdsOutside w a,
+    fun a w t => holdsOutside w a ∧ firstMoment a ≤ t,
+    fun w v => ∃ N, N ∉ w ∧ v = N :: w,
+    fun _ _ => Iff.rfl, fun _ _ _ => Iff.rfl,
+    fun a w => ⟨fun h => ⟨_, h, Nat.le_refl _⟩, fun ⟨_, h⟩ => h.1⟩,
+    fun _ _ _ h => h.1,
+    fun _ _ _ _ h =>
+      ⟨⟨h.1.1, Nat.le_trans (Nat.le_max_left _ _) h.2⟩,
+        ⟨h.1.2, Nat.le_trans (Nat.le_max_right _ _) h.2⟩⟩,
+    ?_, ?_, ?_,
+    fun _ _ _ _ h l => ⟨h.1, Nat.le_trans h.2 l⟩⟩
+  · intro w a h
+    obtain ⟨B, hB⟩ := numbers_beyond_a_bound_are_absent w
+    let N := Nat.max B (firstMoment a) + 1
+    refine ⟨N :: w,
+      ⟨N, hB N (Nat.lt_succ_of_le (Nat.le_max_left _ _)), rfl⟩,
+      firstMoment a, ?_, Nat.le_refl _⟩
+    exact (later_atom_changes_nothing N w a
+      (Nat.lt_succ_of_le (Nat.le_max_right _ _))).mpr h
+  · intro w v ⟨N, h, e⟩
+    exact ⟨.atom N, h,
+      fun h' => h' (by rw [e]; exact List.mem_cons.mpr (Or.inl rfl))⟩
+  · intro w t
+    by_cases h : t + 1 ∈ w
+    · exact ⟨.not (.atom (t + 1)), fun h' => h' h,
+        fun h' => Nat.not_succ_le_self t h'.2⟩
+    · exact ⟨.atom (t + 1), h, fun h' => Nat.not_succ_le_self t h'.2⟩
+
 #print axioms fitch_conjunction_never_accepted
 #print axioms fitch_weak
 #print axioms fitch
@@ -916,5 +1180,13 @@ theorem indexed_acceptance_escapes :
 #print axioms restricted_knowability_no_complete_situation
 #print axioms premises_leave_a_set_unexpressed
 #print axioms indexed_acceptance_escapes
+#print axioms fitch_some_moment_at
+#print axioms fitch_some_moment
+#print axioms some_moment_operator_is_truth
+#print axioms no_truth_is_never_accepted
+#print axioms some_moment_operator_needed
+#print axioms later_atom_changes_nothing
+#print axioms numbers_beyond_a_bound_are_absent
+#print axioms some_moment_premises_have_a_model
 
 end Scandal.FitchSentential
