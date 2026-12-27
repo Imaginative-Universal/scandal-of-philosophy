@@ -35,6 +35,7 @@ external-world:
     - "Merleau-Ponty 1945, p. 413 of Smith’s translation, matched against a scan for the test report (continental-tests-1#traces) and not again for this entry."
   works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
+    - "One claim is marked as checked, claim 30, the formal step of the argument from memory. Lean accepts its proof, and a model from another company judged that the theorems say what the claim says. The philosophical claim built on it, claim 23, is not checked. No person outside the project has read the file."
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
 grounding-problem:
@@ -66,10 +67,10 @@ language-and-truth:
     - "The opinion in *Mata v. Avianca* was not read. Its citation and facts were checked in search results."
     - "The descriptions of Hamann, Herder, and Humboldt, of Lafont on Heidegger, of Anscombe on Wittgenstein, of Clark and Williams on Nietzsche, of Habermas, of Latour, and of Deleuze and Guattari rest on general knowledge."
     - "So do most of the accounts in the section that states the arguments at full strength, among them those of Quine, Putnam, Goodman, Kripke, Boghossian, Sellars, Davidson, Dennett, and Lewis."
-    - "The formal versions of five claims (2, since withdrawn, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model and by a model from another company. The outside audit judged that the files for claims 2, 12, and 13 show less than the claims say. Claim 17 is marked as checked. The others are not."
+    - "The formal versions of five claims (2, since withdrawn, 12, 13, 17, and 19) have passed Lean and have been audited by a second Anthropic model and by a model from another company. The outside audit judged that the files for claims 2, 12, and 13 show less than the claims say. Claim 17 is marked as checked. Its third statement was made more exact after an attack, and the model from another company judged that the new wording matches the theorem. The others are not checked."
     - "On 2026-12-27 a model from another company attacked claims of this entry. Seven were withdrawn and replaced by claims 29 to 35. After a second round claims 18, 31, 32, 33, 34, and 35 were replaced by claims 36 to 41, and claim 29 was reworded. The newest wordings have not been attacked."
     - "No single author holds all the claims in the pragmatist version of the thesis. The entry put it together from Rorty, Putnam, and Goodman."
-    - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology."
+    - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology. MacFarlane 2014 is known only through Kölbel’s review, and its publisher is given from memory."
 self-knowledge:
   as_of: 2026-12-27
   quotations:
@@ -147,7 +148,7 @@ transcendental-arguments:
   notes:
     - "Most one-sentence accounts of what a work argues rest on general knowledge or on an encyclopedia’s summary."
     - "Passages of Kant, Heidegger, Strawson, and Descartes that the entry paraphrases were not compared with a copy of the text."
-    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6 and 7 are marked as checked. On 2026-12-27 the model from the other company attacked both. It found no error in a proof and found faults in the wording, which are being corrected. No person outside the project has reviewed the files."
+    - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6, 7, and 19 are marked as checked. On 2026-12-27 the model from the other company attacked claims 6 and 7. It found no error in a proof and found faults in the wording. The wordings were corrected, claim 19 was added, and the same model judged that all three match their theorems. No person outside the project has reviewed the files."
 
 social-construction:
   as_of: 2026-12-27
@@ -204,10 +205,10 @@ truth:
     - "Clark’s own reading of Nietzsche’s perspectivism is reported from memory."
     - "Galileo’s denial that heavier bodies fall proportionally faster is cited to the First Day of the *Two New Sciences* from general knowledge, and the details of the edition were not checked. The passage of Aristotle’s *Physics* that it answers was read in translation, and its chapter number, IV.8, is from memory."
     - "Grice’s four categories of maxims and the example of phlogiston are from general knowledge."
-    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim does not link to it. A second formal version that uses only the stated premises was found to prove the claim by a model from the same company and by a model from another company. The claim links to that file and is marked as checked. No person outside the project has read the file. The derivation that applies the argument to being accepted at some moment or other has been audited by a model from the same company and not by one from another company."
+    - "The project’s formal version of Fitch’s argument assumes more than the first claim states, as an outside audit found, so the claim does not link to it. A second formal version that uses only the stated premises was found to prove the claim by a model from the same company and by a model from another company. The claim links to that file and is marked as checked. After an attack its wording was made more exact, and the model from the other company judged that the new wording matches the theorem. No person outside the project has read the file. The derivation that applies the argument to being accepted at some moment or other has been audited by a model from the same company and not by one from another company."
     - "One theorem in the project’s Lean file on this subject (`lp_false_only_truth_capture_suffices` in `formal/Nihilism.lean`) was empty, because its two conditions could not both hold. An audit by a model from another company found this. The file now has a corrected theorem in its place. It has passed Lean, and the outside auditor saw its statement."
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
-    - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. A second Anthropic model and a model from another company found that the formal statement says what the claim says, and the claim is marked as checked. No person outside the project has read the file."
+    - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. A second Anthropic model and a model from another company found that the formal statement says what the claim says, and the claim is marked as checked. After an attack its first premise was reworded, and the model from the other company judged that the new wording matches the theorems. No person outside the project has read the file."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
 
 linguistic-turn:
@@ -324,7 +325,7 @@ deleuze-guattari:
     - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
-    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. On 2026-12-27 both models attacked the two claims. Neither found anything against the ninth, which is marked as survived. One found faults in the wording of the seventeenth, which is still marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
+    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. On 2026-12-27 both models attacked the two claims. Neither found anything against the ninth, which is marked as survived. One found faults in the wording of the seventeenth. Its premises were made more exact, the model from the other company judged that the new wording matches the theorem, and the claim is still marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
 
 functionalism:
   as_of: 2026-12-27
@@ -444,7 +445,7 @@ disputation:
     - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
-    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The claim is marked as checked. The outside model did not read every theorem of the file in full, and no person has compared the theorem with the claim."
+    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The outside model later attacked the claim and found it worded more widely than the proof, so the claim was narrowed to one kind of obligation, and the same model judged that the narrower wording matches. The claim is marked as checked. The outside model did not read every theorem of the file in full, and no person has compared the theorem with the claim."
 
 quaestio-language-model-consciousness:
   as_of: 2026-12-27

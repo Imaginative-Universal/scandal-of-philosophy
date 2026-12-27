@@ -113,7 +113,7 @@ claims:
   language-and-truth-c14: { for: "eaa3ea", label: "Modeling text well requires separating the facts from the speaker" }
   language-and-truth-c15: { for: "b4233a", label: "Training on language alone can produce an 'I'" }
   language-and-truth-c16: { for: "a33c41", label: "Language is how a community keeps what it has learned, not the ground of reality (withdrawn)" }
-  language-and-truth-c17: { for: "53fec2", label: "A practice that corrects itself cannot make its verdicts true" }
+  language-and-truth-c17: { for: "16fb3d", label: "A practice that corrects itself cannot make its verdicts true" }
   language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience (withdrawn)" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are (withdrawn)" }
@@ -232,8 +232,8 @@ claims:
   transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
   transcendental-arguments-c4: { for: "db7c97", label: "Stroud's weakening move needs support of its own" }
   transcendental-arguments-c5: { for: "603b89", label: "'Belief would be enough' assumes a theory of content" }
-  transcendental-arguments-c6: { for: "d008da", label: "The move fails for whatever cannot be falsely believed" }
-  transcendental-arguments-c7: { for: "65b0d3", label: "'Some belief is false' cannot be a false belief" }
+  transcendental-arguments-c6: { for: "cc35e6", label: "The move fails for whatever cannot be falsely believed" }
+  transcendental-arguments-c7: { for: "131d4c", label: "'Some belief is false' cannot be falsely believed" }
   transcendental-arguments-c8: { for: "7f0cb3", label: "The move cannot touch the step from an achievement (withdrawn)" }
   transcendental-arguments-c9: { for: "0168a4", label: "A modest argument rules out both denial and suspense" }
   transcendental-arguments-c10: { for: "42aaaf", label: "Every argument for doubt needs a premise about us" }
@@ -262,7 +262,7 @@ claims:
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
   transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   transcendental-idealism-c16: { for: "42e55e", label: "Idealism about knowledge does not make our judgments untrue without a further premise" }
-  truth-c1: { for: "3947a9", label: "If every truth can be accepted, every truth is accepted" }
+  truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
   truth-c4: { for: "cfb1a7", label: "'Nothing is true' entails everything" }
@@ -388,7 +388,7 @@ claims:
   soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
   soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
   disputation-c1: { for: "9f8137", label: "Three practices were called disputation, and they differ in who can win and who decides" }
-  disputation-c2: { for: "c16d79", label: "Under Burley's rules a consistent thesis can be defended forever, true or false" }
+  disputation-c2: { for: "405130", label: "Under Burley's rules for positio a consistent thesis can be defended forever, true or false" }
   disputation-c3: { for: "901f20", label: "Surviving every objection shows consistency when the objector can use only what the defender grants" }
   disputation-c4: { for: "a0ebac", label: "Without a judge a disputation yields conditionals, and a determination binds only those who accept the judge" }
   disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand" }

@@ -536,7 +536,7 @@ claims:
   - id: external-world-c30
     claim: "Suppose that how things stand at each moment is fixed by how they stood at the moment before, and that a judgment made at some moment comes out the same way on two alternative courses of events only if the two were alike in an earlier fact. Then any two alternatives that differ in the fact, and that are alike at some moment up to the judgment in the first of two parts into which the state of things is divided, differ at that moment in the second part."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "A course of events is fixed by its starting state, and moments are counted in whole steps."
       - "Locality in time: the state at each moment is fixed by the state at the moment before. The rule that fixes it may differ from moment to moment."
@@ -544,11 +544,12 @@ claims:
       - "The state at a moment has two parts. Nothing in the statement says what either part is."
     logic: intuitionistic
     section: something
+    proof: formal/ExternalWorld/Gap.lean
     objections:
       - "The statement is about a system and says nothing of knowledge or of minds. Its use for external-world-c23 depends on two readings that are argued in the essay and are not checked: that knowing a past fact requires a judgment that meets the responsiveness condition, and that the first part of the state is the representations I am aware of."
       - "Each course of events is fixed by its starting state, and time is taken in steps. The case of chance has not been worked out."
       - "The moment at which the two alternatives are alike in the first part may be the first moment or the moment of the judgment. At the first moment the conclusion is trivial, since the fact is a property of the starting state. For the same reason the words 'an earlier fact' are loose where the judgment is made at the first moment, as the outside reader of the claim noted."
-      - "Two theorems with this content are in formal/ExternalWorld/Gap.lean: gap_needs_outer_on_of_differ, and gap_needs_outer_of_differ for the case in which every course of events counts as an alternative. Lean reports no axiom for either. A model of another company read this wording against the file twice on December 27, 2026 (a supplement to Audit 10 in formal/AUDIT.md). Its first reading found that 'differ in the fact' says less than the theorem then assumed, and that the proof used one axiom. The file was changed on both points and the claim was not. Its second reading judged that the two theorems match the claim. The claim takes a proof path once the theorems and the record of the readings are in the project's repository."
+      - "Two theorems with this content are in the linked proof file: gap_needs_outer_on_of_differ, and gap_needs_outer_of_differ for the case in which every course of events counts as an alternative. Lean 4.34.1 accepts the file and reports no axiom for either. A model of another company (Gemini 4 Carbon) read this wording against the file twice on December 27, 2026 (a supplement to Audit 10 in formal/AUDIT.md). Its first reading found that 'differ in the fact' says less than the theorem then assumed, and that the proof used one axiom. The file was changed on both points and the claim was not. Its second reading judged that the two theorems match the claim. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the conclusion follows from the premises listed. It does not cover the two readings named in the first objection, on which external-world-c23 depends, and no person outside the project has read the file."
 problems:
   - id: external-world-p1
     question: "Is the trace argument valid as stated, and does it stop being valid when premise T is weakened to require only a belief that there is a trace?"
