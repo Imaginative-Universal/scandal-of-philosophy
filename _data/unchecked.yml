@@ -32,10 +32,13 @@ active-intellect:
 external-world:
   as_of: 2026-12-27
   secondhand:
+    - "Alston 1986, reported from Senor 2005, and Martin and Deutscher 1966, reported from De Brigard 2020. Neither paper was read."
     - "Stroud 1968 (“the sceptic can always very plausibly insist”), quoted in the ledger under claim 24, matched only as the Stanford Encyclopedia entry “Transcendental Arguments” quotes it."
     - "Merleau-Ponty 1945, p. 413 of Smith’s translation, matched against a scan for the test report (continental-tests-1#traces) and not again for this entry."
-  works: "Allison 2004; Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1912 (publisher) and 1921 (place and publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
+  works: "Allison 2004; Alston 1986 and Martin and Deutscher 1966 (the last page of each); Bader 2012 (page range); Berkeley 1710; Caranti 2007; Carnap 1950; Chalmers 2005 and 2022; Chignell 2017 (the volume it appears in); Comesaña and Klein 2019 (year of the revision); Davidson 1983; Descartes (including the page cited from the Second Meditation); Evans 1980; Guyer 1987; Heidegger 1927; Jacobi 1787; Kant 2005; Griffiths 1986; Leibniz 1714 (publication details of the translation); McDowell 1994; Merleau-Ponty 1945; Pritchard 2016; Russell 1912 (publisher) and 1921 (place and publisher); Santayana 1923 (publisher); Sellars 1956; Stern 2000; Strawson 1959, 1966, and 1985; Williams 1991."
   notes:
+    - "Schwitzgebel and Moore 2015, De Brigard 2020, and Hasan 2021 are quoted from the authors' drafts and were matched there, not in the journals."
+    - "The credits to earlier authors come from a search of the literature in December 2026 that could not open most journals."
     - "One claim is marked as checked, claim 30, the formal step of the argument from memory. Lean accepts its proof, and a model from another company judged that the theorems say what the claim says. The philosophical claim built on it, claim 23, is not checked. No person outside the project has read the file."
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
