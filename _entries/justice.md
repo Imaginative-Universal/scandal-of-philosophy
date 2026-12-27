@@ -1,0 +1,561 @@
+---
+title: "What Is Justice? One Question or Several"
+slug: justice
+summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares depends on modern beliefs, and that Rawls's version excludes some answers without calling them false."
+status: draft
+first_published: 2026-12-27
+last_revised: 2026-12-27
+authors: []
+related:
+  - cause
+  - soul-and-mind
+  - free-will
+  - changing-questions
+  - historicism
+  - social-construction
+positions:
+  - author: Hesiod
+    work: Works and Days
+    year: -700
+    stance: "Zeus punishes crooked judgments, and a city whose judges are straight will flourish."
+    section: judgments
+  - author: Plato
+    work: Republic
+    year: -375
+    stance: "Justice is each part of the city, and of the soul, doing its own work, and it is good for the one who has it whether or not anyone sees."
+    section: glaucon
+  - author: Aristotle
+    work: Nicomachean Ethics
+    year: -340
+    stance: "Justice concerns our dealings with others, and the just share is the proportionate one. People disagree about the measure."
+    reply: Calls Plato's inner justice a metaphor
+    section: shares
+  - author: Cicero
+    work: De re publica
+    year: -51
+    stance: "There is one law for all peoples, right reason in agreement with nature."
+    reply: Answers Carneades
+    section: empire
+  - author: Augustine
+    work: The City of God
+    year: 415
+    stance: "Without justice kingdoms are great robberies, and there is no justice where God is not given what is due to him."
+    section: empire
+  - author: Anselm
+    work: Proslogium; Cur Deus Homo
+    year: 1078
+    stance: "God can spare the wicked justly because what they owe has been paid by one who was both God and man."
+    section: god
+  - author: Hobbes
+    work: Leviathan
+    year: 1651
+    stance: "Injustice is the breaking of covenants, and there are no valid covenants without a common power."
+    section: covenant
+  - author: Hume
+    work: A Treatise of Human Nature
+    year: 1740
+    stance: "Justice is an invention that answers to limited generosity and scarce goods."
+    section: covenant
+  - author: Mill
+    work: Utilitarianism
+    year: 1861
+    stance: "Society should treat equally well all who have deserved equally well of it, and its institutions should be judged by that standard."
+    section: social
+  - author: Rawls
+    work: A Theory of Justice
+    year: 1971
+    stance: "Justice is the first virtue of social institutions, and its principles are those that people would choose without knowing their own place."
+    section: rawls
+  - author: Hayek
+    work: The Mirage of Social Justice
+    year: 1976
+    stance: "To call the outcome of a market unjust is a kind of nonsense, because only conduct can be just or unjust."
+    reply: Denies a condition of the social question
+    section: hayek
+  - author: Rawls
+    work: Political Liberalism
+    year: 1993
+    stance: "Principles for free and equal citizens who disagree about the good must not rest on any one view of it."
+    reply: Revises the argument of 1971
+    section: rawls
+claims:
+  - id: justice-c1
+    claim: "The relation between Plato's version of the question and Rawls's is not symmetrical: the whole answer of the Republic, if true, would settle in outline what shares a just society has, while Rawls's principles, if true, leave open why someone who could be unjust without being found out should be just."
+    level: 5
+    status: claimed
+    premises:
+      - "Plato, Republic 416d and 421d-422a: the rulers have no private property beyond what is necessary, and craftsmen are to be kept from both wealth and poverty."
+      - "Rawls, A Theory of Justice (1999), pp. 497-498 and 504: the argument is not addressed to an egoist, and justifying a conception of justice does not require that everyone have a sufficient reason to keep to it."
+      - "Rawls's principles are meant to hold independently of any full account of the good of a person."
+      - "An answer settles a question when the answer, together with its author's other beliefs, entails a complete answer to the question or the falsity of something that the question assumes."
+    objections:
+      - "The definition of justice in the Republic says nothing directly about economic shares (Santas 2018), so the result depends on counting the city as part of the answer."
+      - "That entailment between questions need not be symmetrical is a familiar formal point (Groenendijk and Stokhof 1984). What is claimed is its application."
+    section: test-applied
+  - id: justice-c2
+    claim: "A question can change although nothing changes in what would make an answer to it true, because a requirement is added that an answer must meet besides being true. Rawls's question of 1993 is an example: Plato's answer would settle it if true, and Rawls excludes that answer without claiming that it is false."
+    level: 2
+    status: claimed
+    premises:
+      - "If only those who know the good may rule justly, then citizens who are divided about the good and equal in power cannot form a just society, which answers the question at Political Liberalism, p. 4."
+      - "Political liberalism does not call reasonable comprehensive doctrines false, and declines to use them as a basis for principles because reasonable citizens could reject them (Rawls 1993, as reported by Raz 1990 of the earlier articles and by Estlund 1998)."
+    objections:
+      - "The word 'free and equal' in Rawls's question may already assume that Plato is wrong, so that they disagree about a condition of the question."
+      - "It may be that the later question should be stated so that acceptability is part of its content, and then the change is in what makes an answer true after all."
+    section: admissible
+  - id: justice-c3
+    claim: "Collingwood's pair of books, the Republic and Leviathan, contains a question that is asked in both: why a person who would gain by injustice and would not be harmed for it should be just. So the pair does not support his general conclusion that such texts share no question, whatever is true of their theories of the state."
+    level: 5
+    status: claimed
+    premises:
+      - "Plato, Republic 358b-361d: Glaucon asks for a comparison of the just and unjust lives with reputation and punishment removed."
+      - "Hobbes, Leviathan xv.4: the fool asks whether injustice may not sometimes stand with reason when it puts a man in a condition to neglect the dispraise and the power of others."
+      - "Two askings are of one question when they have the same conditions and the same open point, although the askers differ about what justice requires."
+    denied_by: "Collingwood, An Autobiography, ch. VII, for the general conclusion, known through Strauss's reading of the passage in his lectures of 1961 (not yet matched). He speaks there of the theory of the state and not of this question."
+    objections:
+      - "Hobbes means by injustice the breach of covenant and Glaucon means taking more than one's share, so the two may be asking about different things."
+      - "Hobbes knew the Republic, so the recurrence may show influence and not the persistence of a problem."
+      - "The kinship of the shepherd, the fool, and the knave is already in print (Vanderschraaf 2010, 2018). Only its use against Collingwood is claimed."
+    section: recurs
+  - id: justice-c4
+    claim: "Hobbes's reply to the fool does not answer the question in Glaucon's form, because it depends on the chance that the injustice will be found out."
+    level: 1
+    status: claimed
+    premises:
+      - "Hobbes, Leviathan xv.5: the covenant breaker can stay in society only by the errors of other men, which he could not foresee or reckon upon."
+      - "In Glaucon's form it is stipulated that the injustice is not found out."
+      - "A reason that depends on a possibility gives no reason where that possibility is excluded."
+    objections:
+      - "Hobbes may be denying that such a case can ever be known in advance, so that the stipulation is idle for anyone who has to act."
+      - "The point is familiar in the literature on Hobbes and is not new here (see Hoekstra 1997)."
+    section: recurs
+  - id: justice-c5
+    claim: "The meaning of the question changed within the Republic, from conduct toward others to the order of a soul, and readers of very different periods noticed the change and rejected the second meaning. So differences in what is asked do not follow the borders between periods."
+    level: 5
+    status: claimed
+    premises:
+      - "Plato, Republic 443c-d: justice does not concern the outward doing of one's own business but what is within."
+      - "Aristotle, Nicomachean Ethics 1138b5-6; Aquinas, Summa Theologiae II-II 58.2; Hobbes, Leviathan xiii.13: justice relates one person to others, and justice within one person is at most a metaphor."
+    objections:
+      - "Plato argues that the two coincide (442e-443a), and if he is right the meaning has been explained and not changed. Sachs (1963) holds that the argument has a gap."
+    section: changed-subject
+  - id: justice-c6
+    claim: "The social question depends on three beliefs held together: that a society's shares depend on arrangements people could change, that those who keep up the arrangements answer for them, and that people have a claim to a share as members. Each can be found separately before 1700, and what is recent is the combination."
+    level: 5
+    status: claimed
+    premises:
+      - "Aristotle, Politics 1266a37-40: Phaleas proposed equal possessions, in order to prevent faction."
+      - "Plato, Republic 421e-422a: the rulers must see that neither wealth nor poverty slips into the city."
+      - "Aquinas, Summa Theologiae II-II 66.7: what some have in excess is due by natural law to the poor, and taking it in extreme need is not theft."
+      - "Fleischacker 2004: that the state should guarantee a distribution of property to everyone is an idea of the last two centuries or so."
+    objections:
+      - "A single earlier text that holds all three would refute the claim, and only a few texts were examined."
+      - "The date is Fleischacker's result. The entry adds only its statement in terms of conditions."
+    section: social-dated
+  - id: justice-c7
+    claim: "Hayek's argument that only conduct can be just or unjust does not dissolve the social question, because making and enforcing the rules of property, inheritance, and tax is conduct, and the pattern of shares that a set of rules can be expected to produce may be held against it."
+    level: 3
+    status: claimed
+    premises:
+      - "Hayek 1976, pp. 31-33: only human conduct, and situations created by human will, can be called just or unjust."
+      - "The rules under which a market works are made and enforced by people who could make others (Rawls 1999, p. 87)."
+      - "Those who make rules can foresee the range of outcomes that the rules tend to produce, though not who will get what."
+    other_reading: "Hayek may mean only that a pattern of incomes cannot be called unjust apart from the rules that led to it. He says that there is a genuine problem of justice in the design of institutions (1976, p. 100, as reported by Lister). On that reading there is no contradiction, and he answers the social question instead of denying it. The entry thinks that this is his considered view and that only the remark about nonsense is refuted."
+    denied_by: "Hayek 1976, p. 78, read by itself: social justice belongs 'to that of nonsense, like the term a moral stone,' as quoted by Lister and others (not yet matched). By his remark on p. 100 he appears to accept most of the claim."
+    objections:
+      - "The argument is already in print (Lister 2013) and is not new here."
+    section: hayek
+  - id: justice-c8
+    claim: "That every version uses the formula of giving each his due does not show that the versions share a question, because parties who disagree about every case, such as Aristotle's democrats and oligarchs, all accept the formula."
+    level: 2
+    status: claimed
+    premises:
+      - "Aristotle, Nicomachean Ethics 1131a25-29: all agree that shares must accord with merit, and they do not mean the same by merit."
+      - "Augustine, The City of God XIX.21, uses the formula to deny that Rome was just."
+      - "Hobbes, Leviathan xv.3, accepts the formula of the Schools and gives it the opposite use."
+    denied_by: "nobody"
+    objections:
+      - "That the formula is empty is an old charge (Kelsen 1957). A defender of one lasting question need not rest it on the formula."
+    section: due
+  - id: justice-c9
+    claim: "The versions differ in what counts as having answered them as well as in what they ask: a verdict in the case, a reason that a tempted person could act on, a direction to change something, or terms that people who disagree could accept. A true definition of justice would be enough for hardly any of them."
+    level: 5
+    status: claimed
+    premises:
+      - "Aristotle, Nicomachean Ethics 1103b27-28: the inquiry is made in order to become good and not to know what virtue is."
+      - "Rawls 1993, p. 4, asks how a stable and just society of divided citizens is possible, which an unaccepted answer does not show."
+    objections:
+      - "One can separate the truth of an answer from its use, and hold that only the first belongs to philosophy."
+    section: practical
+problems:
+  - id: justice-p1
+    question: "Did any author before 1700 hold together the three conditions of the social question?"
+    kind: textual
+    test: "Search canon law on the poor, Vives's On Assistance to the Poor (1526), the debates on poor laws, and Chinese and Islamic writings on land and alms. A passage counts if it says that the arrangement of property is alterable, that rulers answer for it, and that the poor have a claim to a share as members."
+    bears_on: [justice-c6]
+    status: open
+  - id: justice-p2
+    question: "What exactly does Collingwood conclude from the Republic and Leviathan in chapter VII of the Autobiography?"
+    kind: textual
+    test: "Read the chapter in print and see whether the conclusion covers every question the two books raise or only the theory of the state."
+    bears_on: [justice-c3]
+    status: open
+  - id: justice-p3
+    question: "Do language models tell the versions of the question apart when the context calls for one?"
+    kind: experiment
+    test: "Write short contexts, each of which calls for one of the versions of the question, end each with 'What is justice?', and have readers who do not know the design say which version each reply addresses. Compare with replies to the bare question. The versions are being merged if replies to different contexts cannot be told apart better than chance."
+    bears_on: [justice-c9]
+    status: open
+  - id: justice-p4
+    question: "Can the difference between a true answer and an admissible one be added to the logic of questions?"
+    kind: theorem
+    test: "Define a question as a partition of possibilities together with a set of admissible grounds for an answer, define entailment for such pairs, and prove or refute that a question can entail another in the ordinary sense and fail to do so in the extended one, with Plato and Rawls as the intended model."
+    bears_on: [justice-c1, justice-c2]
+    status: open
+  - id: justice-p5
+    question: "Is the doubt in the forest dialogue of the Mahabharata the one that Glaucon raises?"
+    kind: textual
+    test: "Have a reader of Sanskrit compare Vana Parva 30-31 in the critical edition with Republic 358-367 on two points: whether dharma there covers what one person owes another, and whether any speaker considers wrongdoing that no god or person would see."
+    bears_on: [justice-c3]
+    status: open
+questions:
+  - id: justice-q1
+    question: "Why should someone be just when injustice would pay and would never be found out or punished?"
+    conditions:
+      - "Justice sometimes requires a person to give up something that the person wants (Glaucon, Hobbes's fool, Hume's knave)."
+      - "An injustice can sometimes go undetected and unpunished by anyone, including a god (Glaucon by stipulation; denied by many theists)."
+      - "A person has reason to do what is good for that person (Plato, Aristotle, Hobbes)."
+      - "That an act is unjust does not by itself show that the person has most reason to avoid it (Glaucon; denied by Prichard 1912 or by a view close to Prichard's)."
+    held: disputed
+    outcome: open
+  - id: justice-q2
+    question: "Are the shares that a society gives its members just?"
+    conditions:
+      - "The shares depend on arrangements that people could change (Mill, Rawls)."
+      - "Those who make and keep up the arrangements are answerable for the shares that result (Mill, Rawls; denied by Nozick, and by Hayek of the shares taken apart from the rules)."
+      - "People have a claim to a share as members of the society, and not only a need that others would do well to relieve (Rawls; denied by Smith and Nozick)."
+    held: disputed
+    outcome: open
+    condition_links:
+      - condition: 2
+        relation: same
+        ids: [justice-c7]
+  - id: justice-q3
+    question: "On what principles could free and equal citizens agree, given that they will go on disagreeing about how to live?"
+    conditions:
+      - "Citizens are free and equal, so that no one has authority over the others by nature (Rawls; denied by Plato and Aristotle)."
+      - "Reasonable people will go on disagreeing about the good (Rawls)."
+      - "The use of political power has to be justified to those subject to it in terms that they could accept (Rawls; denied by Plato)."
+    held: disputed
+    outcome: open
+---
+
+The question "What is justice?" is the usual example of a question that philosophy has always asked. It is also a good example of one whose meaning has changed. When Socrates puts it in Plato's *Republic*, the people he is talking to want to know whether a person who could get away with injustice would have any reason to avoid it. When John Rawls takes it up in 1971, he wants to know by what principles a society should distribute rights, opportunities, and income. A reader who has been persuaded by Rawls may still have no answer for Plato's characters, and Rawls says so himself.
+
+Both sides of the modern argument about whether philosophical questions last have used this case. Leo Strauss, who thought that they do, wrote that "the fundamental problems, such as the problems of justice, persist or retain their identity in all historical change" (1953: 32). R. G. Collingwood, who thought that they do not, took as his example the political theory of the *Republic* and of Hobbes's *Leviathan*. They do not give two accounts of one thing, he said, "because Plato's 'state' is the Greek *polis*, and Hobbes' is the absolutist state of the seventeenth century" (1939, ch. VII, as Strauss read it to a class in 1961). The entry on [historicism](historicism#persistence) considers the dispute in general. This one goes through the case.
+
+It distinguishes eight versions of the question, gives each a date, says what brought it up, and asks what would follow for the later versions if the best answer to an earlier one were true. The result supports neither side as it stands. One version, the one put to Socrates by Glaucon, has been asked again in societies very unlike Plato's, and it occurs in both of the books that Collingwood chose. Another, about the shares that a whole society gives its members, needed a belief about what governments can change and answer for, and became a common question only in the last two or three centuries. A third, Rawls's, narrows what may be offered as an answer, so that a reply can be true and still not count.
+
+## Eight versions {#versions}
+
+The table lists the versions in the order in which their clearest texts were written. The list is a selection made for a purpose. Each version is included because somebody asked it in so many words and because an answer to its neighbor would have left the asker with something still to find out. It is drawn almost wholly from European writers, and one Indian text is considered [later](#elsewhere).
+
+| Version | Text and date | What is being asked | What brought it up |
+| --- | --- | --- | --- |
+| [Judgments](#judgments) | Hesiod, *Works and Days*, about 700 BCE | Are the judges giving straight verdicts, and does it pay to deal straight if they are not? | A lawsuit, and lords who took bribes |
+| [The hidden wrongdoer](#glaucon) | Plato, *Republic*, about 375 BCE | Is it better to be just, even for someone whose injustice would never be found out? | Teachers and politicians who said that justice serves the strong |
+| [Shares among citizens](#shares) | Aristotle, *Ethics* and *Politics*, about 340 BCE | Equals should get equal shares, but equal in what? | Fighting between rich and poor over who should rule |
+| [Beyond the city](#empire) | Carneades, 155 BCE; Cicero, 51 BCE; Augustine, about 415 CE | Is there a justice that holds between peoples, and could an empire afford it? | Rome's conquests |
+| [The just God](#god) | Paul, about 57 CE; Anselm, 1078; Luther, 1545 | How can God be just and forgive the unjust? | The doctrine that sinners are saved |
+| [Covenant and property](#covenant) | Hobbes, 1651; Hume, 1740 | What is justice where people do not agree about the good, and why keep to it? | Religious and civil war; trade among strangers |
+| [The social question](#social) | Babeuf, Taparelli, Mill, Marx: about 1790 to 1875 | Are the shares that a society gives its members just? | Revolution, industry, and the discovery that poverty could be reduced |
+| [Terms for people who disagree](#rawls) | Rawls, 1971 and 1993 | On what principles could free and equal citizens agree, given that they will go on disagreeing about how to live? | Civil rights, war, and lasting religious and moral diversity |
+
+The versions overlap, and none simply replaced the one before. Judges are still accused of taking bribes, and the hidden wrongdoer is still discussed in introductory courses.
+
+One may ask how versions of a question can be counted at all. This entry uses the test described in the entry on [the soul and the mind](soul-and-mind#test): suppose that an answer to the older question is true, together with what its author believed, and see whether the later question is thereby answered. If it is, there was only one question, or the later was contained in the older. If it is not, the reason has to be looked for. The entry on [cause](cause#test-fails) shows that an old answer sometimes leaves a new question open because its author would have rejected something that the new question assumes. Then the two authors disagree, and the change of subject is only apparent.
+
+## From verdicts to the soul {#ancient}
+
+### Straight and crooked judgments {#judgments}
+
+Hesiod says that he and his brother Perses divided their father's land and that Perses went to law and bribed the lords who judged the case. Justice in the poem, *dikē*, is first of all what judges give or fail to give. She is a goddess who can be mistreated: "There is a noise when Justice is being dragged in the way where those who devour bribes and give sentence with crooked judgements, take her" (*Works and Days* 220–221). The question that arises in this setting is about particular verdicts. Nobody in the poem asks what justice is, since everybody knows a crooked verdict from a straight one. The difficulty is that crooked ones are given.
+
+Hesiod draws two further conclusions that later versions take up. One is that a whole city does well or badly by its justice: where people "give straight judgements to strangers and to the men of the land," the city flourishes (225–227). The other is a doubt about whether justice pays. If the more unjust man is to have the better of it, he says, he would not want himself or his son to be just, "for then it is a bad thing to be righteous" (270–272). He expects that Zeus will not let things come to that. The doubt depends on what happens to the just and the unjust, and Zeus is supposed to see to it. Justice is also what separates us from animals. Fish and beasts and birds eat one another, "for right is not in them; but to mankind he gave right" (276–280).
+
+### The hidden wrongdoer {#glaucon}
+
+The *Republic* begins with ordinary answers. Cephalus suggests that justice is telling the truth and paying what one owes, and is refuted in a few lines by the case of a friend who has lent you his weapons, has since gone mad, and asks for them back (331c). Thrasymachus then says that "the just is nothing else than the advantage of the stronger" (338c). He means that whoever rules makes laws to suit himself and calls obedience to them justice, so that the just person is always serving someone else. By the end of Book I the discussion has run together two matters, what justice is and whether it is worth having, and Socrates complains that he has been trying to settle the second first: "if I don't know what the just is, I shall hardly know whether it is a virtue or not, and whether its possessor is or is not happy" (354c).
+
+Glaucon and Adeimantus give the question the form that the rest of the book answers. Most people, Glaucon says, practice justice "reluctantly, regarding it as something necessary and not as a good." They would like best to do wrong without being punished, they fear most being wronged without being able to retaliate, and laws are a compromise between the two (358c–359b). Give anyone a ring that makes him invisible and he will do what Gyges' ancestor did, who used one to seduce a queen and take a kingdom. To find out whether justice is good in itself, we have to compare a perfectly unjust man who is thought to be just with a just man who is thought to be unjust. The second, Glaucon says, "does not wish to seem but be good," so "we must deprive him of the seeming" (361b–c). He will be whipped, racked, and in the end crucified. Adeimantus adds that no one has ever shown what justice and injustice each do "within the soul of the possessor," whether or not they escape "the eyes of gods and men" (366e).
+
+This differs from Hesiod's doubt in one respect. Hesiod asks whether justice pays, and trusts Zeus to make it pay. Glaucon stipulates that nothing outside the person will make it pay, not the police, not reputation, and not the gods. Plato's characters know that they are asking for something else. Adeimantus complains that fathers recommend justice for the sake of its rewards, and he names "the worthy Hesiod and Homer" as their authorities (363a–b). Suppose Hesiod's answer is true and Zeus punishes every crooked judge. Glaucon's question is then without an answer, because we have been told why it is imprudent to be unjust and not whether there is anything else against it.
+
+What brought the question up was partly an argument then current in Athens. Thrasymachus and Glaucon both say that they are reporting what many people think, and Glaucon traces it to an account of law as an agreement that suits the weak. The conditions that a person has to accept for the question to arise can be stated without any reference to Athens, and they matter for what follows. **Glaucon's question arises for anyone who believes four things: that justice sometimes requires giving up something one wants, that an injustice can sometimes go undetected and unpunished, that a person has reason to do what is good for that person, and that calling an act unjust does not by itself show that this person has most reason to avoid it.** If the first were false there would be no temptation. If the second were false, prudence would be an adequate answer. Without the third, the good of the agent would be beside the point, and without the fourth the question would have been answered as soon as the act was described.
+
+Each has been denied. Many theists deny the second, at least as regards God. H. A. Prichard, in "Does Moral Philosophy Rest on a Mistake?" (1912), denied the fourth, or something close to it. To ask for a reason to do what one already sees to be a duty is on his view a mistake, and he thought that Plato had made it.
+
+### Whether Plato changed the subject {#changed-subject}
+
+Socrates' answer goes by way of a city. Justice is easier to read in large letters, and "there is a justice of one man, we say, and, I suppose, also of an entire city" (368e). A city is just when each of its three classes does its own work: "to do one's own business and not to be a busybody is justice" (433a). A soul also has three parts, and a person is just when reason rules in him, spirit supports it, and appetite obeys. Justice, on this account, is "not in regard to the doing of one's own business externally, but with regard to that which is within" (443c–d). It is then something like health, and no one would want to live with a diseased soul in exchange for power or money.
+
+The answer looks strong because it does not depend on being found out. But Glaucon had asked about a man who takes what belongs to others, and David Sachs argued in 1963 that Plato had proved something about a different thing. That it is good for a person to have an orderly soul does not show that it is good to keep one's hands off other people's property, unless people with orderly souls never steal and people who never steal have orderly souls. Plato saw that the point needed to be covered. He says that the account can be confirmed by "commonplace and vulgar tests," and that no one would expect a person of this kind to embezzle a deposit, rob a temple, break an oath, or commit adultery (442e–443a). He gives little argument for this, and whether what he gives is enough has been debated ever since (Brown 2017).
+
+So the first change in the meaning of the question happened between the first book and the fourth, within one conversation. **The question what justice is moved from conduct toward others to the condition of a soul before any historical distance had opened up, and philosophers who came soon after noticed it and objected.** Aristotle, who had been Plato's student, says that the justice between the parts of a soul is justice "metaphorically and in virtue of a certain resemblance" (*Nicomachean Ethics* 1138b5–6). Aquinas, following him, holds that justice always relates one person to another, and allows justice within one man only by a figure of speech (*Summa Theologiae* II-II 58.2). Hobbes says that justice and injustice are "none of the faculties neither of the body, nor mind. If they were, they might be in a man that were alone in the world"; they are "qualities, that relate to men in society, not in solitude" (*Leviathan* xiii.13).
+
+This bears on the argument about history. If differences of meaning marked the borders between periods, one would expect readers inside a period to share one meaning and readers from later periods to miss the difference. Here the two senses stand side by side in one book, and a student of the author, a theologian sixteen centuries later, and a mechanist four centuries after that each pointed out the difference and took the same side.
+
+## Shares, empires, and God {#middle}
+
+### Equal in what? {#shares}
+
+Aristotle begins his treatment by saying that the word has more than one meaning, and that the meanings are so close that this usually goes unnoticed: "'justice' and 'injustice' seem to be ambiguous, but because their different meanings approach near to one another the ambiguity escapes notice" (1129a26–27). In one sense justice is all of virtue, so far as it concerns other people. In another it is one virtue among others, opposed to the wish to have more than one's share. The second divides again. One kind of particular justice puts right what has gone wrong in dealings between individuals. The other appears "in distributions of honour or money or the other things that fall to be divided among those who have a share in the constitution" (1130b30–32).
+
+The distributive kind raises a question that Glaucon did not ask. Everyone agrees that shares should be proportional to merit, "though they do not all specify the same sort of merit": democrats point to free birth, oligarchs to wealth or family, and supporters of aristocracy to excellence (1131a25–29). The *Politics* puts the difficulty in one phrase, "equality or inequality of what?" and calls it one that "the political philosopher has to resolve" (1282b21–23). It was a practical matter. Greek cities were torn by fighting between the many poor and the few rich, and each side had a view of justice. "All men cling to justice of some kind, but their conceptions are imperfect" (1280a9–10).
+
+Two limits on this version matter later. The shares are shares among citizens, "those who have a share in the constitution." Between a master and his slave, or a father and his young child, Aristotle recognizes no justice in the unqualified sense, since "there can be no injustice in the unqualified sense towards things that are one's own" (1134b9–10). And the things to be shared are mostly public ones: offices, honors, common money. That private wealth should be shared out more evenly was not unthinkable. Aristotle reports that some made the regulation of property "the chief point of all, that being the question upon which all revolutions turn," and that Phaleas of Chalcedon "was the first to affirm that the citizens of a state ought to have equal possessions" (1266a37–40). Aristotle criticizes the proposal, chiefly on the ground that desires need to be leveled more than possessions do. As he describes it, Phaleas recommended equality because it would prevent revolution.
+
+Aristotle has an answer to Glaucon as well. Living well is living in accordance with virtue, and justice is a virtue. But he will not follow Glaucon to the extreme case. Those who say that a good man is happy even on the rack "are, whether they mean to or not, talking nonsense" (1153b19–21). A good life, he says, needs some good fortune as well. So he does not accept the comparison on Glaucon's terms.
+
+### Beyond the city {#empire}
+
+In 155 BCE the Athenians sent three philosophers to Rome on an embassy. One of them, Carneades, is said to have argued for justice on one day and against it on the next. Cicero gave the second speech to a character in his *Republic*, and because that part of the work is damaged we know the argument mainly from summaries by Lactantius, a Christian writer of the early fourth century. According to these there is no justice by nature, since laws differ from place to place, and if there were any it would be the height of folly, because it would mean looking after other people's interests at one's own cost. Rome is the example. It had become great by taking what belonged to others, and if the Romans wished to be just they would have to give it all back and return to the huts from which they came.
+
+The argument repeats Glaucon's comparison at the level of peoples. The examples given for individuals are also of his kind: a seller who alone knows that the house he is selling is unhealthy, and a man in a shipwreck who could push a weaker one off a plank with no one to see it. The new element is the relation between cities. In the *Republic* and the *Politics*, justice held among people who belonged to one city, and dealings with outsiders were at the margin. An empire that governed many peoples made it necessary to ask whether there was any justice between them, and by whose laws. The reply in Cicero is that there is one law for everyone: "True law is right reason in agreement with nature," and "there will not be different laws at Rome and at Athens" (*De re publica* III.33). The jurists' formula, that "justice is a constant, unfailing disposition to give every one his legal due" (Ulpian, *Digest* 1.1.10), leaves open who "every one" is. Roman lawyers applied some of it to foreigners, and did not apply it to slavery.
+
+Augustine turned the argument against the empire. "Justice being taken away, then, what are kingdoms but great robberies?" (*City of God* IV.4). He then used the formula itself to deny that Rome had ever been just. If justice is "that virtue which gives every one his due," where is the justice of a man who takes himself away from God, to whom he belongs (XIX.21)?
+
+### The just God {#god}
+
+With that question the subject has changed again. A creditor may let a debt go, but a judge who releases the guilty is a bad judge. The Christian claim was that God is perfectly just and that he saves people who deserve to be condemned. Paul had said that God acted so as to be "just, and the justifier of him which believeth in Jesus" (Romans 3:26). In 1078 Anselm put the difficulty directly: "how dost thou spare the wicked, if thou art all just and supremely just?" (*Proslogium* 9). What justice is it "to give him who merits eternal death everlasting life?" His answer in *Why God Became Man* is that God's honor must either be repaid or be satisfied by punishment (I.13), that no human being can repay it, and that only someone who was both God and man could.
+
+Luther tells in his preface of 1545 how the phrase "the justice of God" had tormented him, because he took it in what the philosophers called the active sense, the justice by which God is just and punishes. He found relief by taking it as "a passive justice," the one by which God makes people just through faith, and the passage in Paul became for him "the very gate of paradise."
+
+This version shows most clearly how far the word can carry. Its background assumptions are doctrines, and someone who does not hold them has no such question. If Plato is right about the soul, or Aristotle about shares, nothing follows about how God can forgive. In the other direction, if Anselm is right about satisfaction, we still do not know how to divide offices among citizens. **The question how God can be just and forgive belongs to those who hold the doctrines that give rise to it, and to treat it as an answer or a rival to the other versions would be a mistake that the shared word invites.** It is connected with them all the same, since it takes over their definition. The problem arises only because justice was understood as giving each his due, and Luther's solution consists in denying that the word has that meaning in Paul.
+
+Medieval writers also discussed what is owed to the poor, and one passage is needed for the argument [below](#social-dated). Aquinas asks whether it is lawful to steal through need. "In cases of need all things are common property," he answers, and "whatever certain people have in superabundance is due, by natural law, to the purpose of succouring the poor" (II-II 66.7). A starving person who openly or secretly takes what is necessary does not commit theft, properly speaking.
+
+## Modern versions {#modern}
+
+### Covenant and property {#covenant}
+
+Hobbes wrote *Leviathan* during and just after a civil war in which both sides claimed that justice was with them. He starts from the premise that people do not agree about what is good and will not come to agree, and asks what justice can be under that condition. His answer is that there is none until there is an agreement and a power to enforce it: "Where there is no common power, there is no law: where no law, no injustice" (xiii.13). Injustice "is no other than the not performance of covenant" (xv.2). He says that this is what the Schools meant by "the constant will of giving to every man his own," since where there is no commonwealth nothing is anyone's own (xv.3).
+
+Hobbes then considers a fool who "hath said in his heart, there is no such thing as justice." The fool does not dispute the meaning of the word. He grants that breaking a covenant is called injustice, and asks whether injustice "may not sometimes stand with that reason, which dictateth to every man his own good; and particularly then, when it conduceth to such a benefit, as shall put a man in a condition, to neglect not only the dispraise, and revilings, but also the power of other men" (xv.4). This is the case of a man who can take a kingdom, as Gyges' ancestor did. Hobbes replies that a person who breaks faith can be received into a society, and stay there, only through "the errors of other men, which he could not foresee, nor reckon upon" (xv.5). It would be unreasonable to depend on that.
+
+Hume agreed with Hobbes that justice, by which he means chiefly the rules of property and promises, is an invention. It has its origin in "the selfishness and confin'd generosity of men, along with the scanty provision nature has made for his wants" (*Treatise* 3.2.2). If people were wholly generous, or goods unlimited, there would be no use for it. In 1751 he took up the fool's question in the person of a "sensible knave," who thinks that honesty is a good general rule and that the wisest man will observe it and profit from the exceptions. Hume says of someone who feels the force of this that "it would be a little difficult to find any which will to him appear satisfactory and convincing," meaning any answer (*Enquiry concerning the Principles of Morals* IX). He appeals to the character of people who would not want to live in that way.
+
+By the middle of the eighteenth century, then, justice meant something narrower than it had for Plato or Aristotle. It was the part of morality that can be written down as rules and enforced. For Adam Smith one can often "fulfil all the rules of justice by sitting still and doing nothing" (*Theory of Moral Sentiments* II.ii.1.9). To help the poor was a virtue, and it was called beneficence.
+
+### The social question {#social}
+
+Between about 1790 and 1875 a further question became common, whether the shares in which wealth and work are divided in a whole society are just. The French revolutionary Gracchus Babeuf demanded equal shares as a right. Luigi Taparelli, a Jesuit who taught natural law, gave a chapter of a textbook of the 1840s to the notion of *giustizia sociale*. In 1861 Mill wrote that society should treat equally well all who have deserved equally well of it, and called this "the highest abstract standard of social and distributive justice; towards which all institutions, and the efforts of all virtuous citizens, should be made in the utmost possible degree to converge" (*Utilitarianism*, ch. 5). Marx, who distrusted the vocabulary, testified to its spread by attacking a party program that used it: "What is 'a fair distribution'? Do not the bourgeois assert that the present-day distribution is 'fair'?" (*Critique of the Gotha Program*, 1875).
+
+The old words were used for this, and it is easy to miss what was new. Aristotle's distributive justice is a matter of what a public body does with things that it has to give. In the new sense, Samuel Fleischacker argues, it "calls on the state to guarantee that property is distributed throughout society" (2004: 4), and he holds that this idea is little more than two centuries old. The reasons he gives have to do with beliefs. For most of history it was supposed that poverty was part of the order of things, or fixed by God, or good for the poor, and that relieving it was a kindness on the part of the giver.
+
+#### What is dated about it {#social-dated}
+
+Fleischacker's thesis can be put in terms of conditions. To ask whether a society's shares are just, one has to hold that the shares depend on arrangements that people could change; that those who make and uphold the arrangements can be called to account for them; and that people have a claim to a share as members, and not only a need that others would do well to relieve.
+
+None of these is new when taken alone. Phaleas knew that a law could change the distribution of property, and he proposed one. Plato makes it the business of his rulers to see that neither wealth nor poverty slips into the city (421e–422a). Aquinas held that what the rich have in excess is *owed* to the poor and is theirs to take in extremity. What the examples lack is the combination. Phaleas, as Aristotle reports him, wants equality for the sake of peace, and Plato wants moderate wealth for the sake of good work and unity. Neither says that the poor have been denied something that is theirs. In Aquinas the poor have a claim, but it falls on the owner and on the occasion of need. It does not condemn the arrangement under which some are rich and others starve. **What is recent about the social question is the combination of its three conditions, and each of the three can be found separately before 1700.** That is a weaker statement than that nobody could have thought of it earlier, and a single text that holds all three would refute it. This entry has looked at only a few texts, and [problem p1](#results-and-problems) asks for a proper search.
+
+#### Hayek's denial {#hayek}
+
+If a question has conditions, one can reply to it by denying one. Robert Nozick did this in 1974. "There is no central distribution, no person or group entitled to control all the resources, jointly deciding how they are to be doled out" (1974: 149). To speak of the distribution of wealth in a free society as just or unjust is to picture somebody handing it out. Friedrich Hayek had the same thought and put it more strongly. Only what people do can be just or unjust. The pattern of incomes in a market results from countless transactions, was intended by no one, and is no more unjust than the weather. "Social justice," he said, "does not belong to the category of error but to that of nonsense, like the term 'a moral stone'" (1976: 78).
+
+If this is right, the social question is dissolved: it assumes someone who distributes, and there is nobody. But the denial reaches less far than it seems to. The rules of property, inheritance, contract, tax, and bankruptcy are made and enforced by people who could make others. Even if nobody intends the income of any particular person, legislators can know what range of incomes a set of rules tends to produce. **By Hayek's own criterion, on which conduct can be just or unjust, making and keeping up such rules can be just or unjust, and one thing that may be held against a set of rules is the pattern of shares it can be expected to produce.** Andrew Lister (2013) makes this objection, and Rawls had stated its premise in 1971: "The social system is not an unchangeable order beyond human control but a pattern of human action" (1999: 87). Hayek, it turns out, accepts more of this than his slogan suggests. He says of Rawls that there is a genuine problem of justice in the deliberate design of institutions, and regrets only that Rawls calls it social justice (1976: 100, as reported by Lister). His considered view is that a result cannot be called unjust apart from the rules that led to it. That is an answer to the social question, since it says which features of a society make its shares just.
+
+### Terms for people who disagree {#rawls}
+
+Rawls's *A Theory of Justice* opens with the sentence "Justice is the first virtue of social institutions, as truth is of systems of thought." Its subject is what Rawls calls the basic structure, the way in which the main institutions distribute rights, duties, and advantages. His method is to ask what principles people would choose if they did not know their own place in the society, their talents, or their idea of a good life. In one way this continues the social question. In another it takes up the problem of Hobbes, a common standard for people who do not share a view of the good.
+
+Rawls claims continuity with the tradition. He distinguishes the *concept* of justice, on which people agree, from the various *conceptions* that fill it in (1999: 5), and he says that his approach "may not seem to tally with tradition. I believe, though, that it does." Aristotle's idea that the unjust person takes more than his share presupposes an account of what the shares are, he argues, and this is what principles for institutions supply (1999: 9–10).
+
+He is equally clear about what he leaves aside. In the last part of the book he argues that in a well-ordered society being just will turn out to be good for the citizens, and he warns the reader not to confuse this "with that of justifying being a just man to an egoist." "Our question," he says, "concerns then only those with a certain psychology and system of desires" (1999: 497–498). Of people for whom a sense of justice is not a good, he says that "their nature is their misfortune," and that "to justify a conception of justice we do not have to contend that everyone, whatever his capacities and desires, has a sufficient reason" to keep to it (1999: 504). Glaucon had asked Socrates to contend for exactly that.
+
+By 1993 Rawls had come to think that even this limited argument relied on a view of the human good that many reasonable citizens would reject, and that a free society could not be expected to share one (Weithman 2011). He restated the question: "how is it possible for there to exist over time a just and stable society of free and equal citizens, who remain profoundly divided by reasonable religious, philosophical, and moral doctrines?" (1993: 4). Someone who asks this holds that citizens are free and equal, that some deep disagreement among them is reasonable and will not go away, and that political power has to be justified to those who are subject to it in terms they could accept. The second and third had causes that can be dated. Rawls himself points to the Reformation and the long argument about toleration that came after it.
+
+## Would the old answers settle the later questions? {#settle}
+
+### The test applied {#test-applied}
+
+The table takes the best-known answer to each version, supposes that it is true together with its author's other beliefs, and asks what becomes of the question named beside it.
+
+| Suppose this is true | Then this question | is |
+| --- | --- | --- |
+| Hesiod: Zeus punishes crooked judges | Glaucon's: why be just if nothing outside will make it pay? | left open. Glaucon has set such rewards aside. |
+| Plato: justice is an order of the soul | Aristotle's: equal in what? | left open by the definition alone |
+| Plato: the best city is ruled by those who know the good | Aristotle's: equal in what? | settled. Offices go to knowledge. |
+| Plato's city | The social question | settled in outline. Rulers own nothing privately, and craftsmen are kept from wealth and from poverty. |
+| Plato's city | Rawls's question of 1993 | answered in a form that Rawls does not admit ([below](#admissible)) |
+| Aristotle: happiness is activity in accordance with virtue | Glaucon's | settled for ordinary lives, and refused for the man on the rack |
+| Cicero: one law for all peoples | Aristotle's | left open. We learn whom justice covers and not what the shares are. |
+| Anselm: satisfaction by the God-man | Any other version | untouched |
+| Hobbes: justice is keeping covenants made under a common power | The social question | settled against the critics, since no law of the sovereign can be unjust |
+| Hobbes, and the reply to the fool | Glaucon's | left open where detection is excluded ([below](#recurs)) |
+| Hayek: only conduct is just or unjust | The social question | narrowed to a question about rules |
+| Rawls: the two principles | Glaucon's | left open, as Rawls says, except for citizens of a well-ordered society |
+| Rawls: the two principles | The social question | settled |
+
+Two rows need comment. The first concerns how much counts as Plato's answer. Gerasimos Santas (2018) points out that the definition of justice in the *Republic* says nothing directly about economic shares, and that the limits on wealth and poverty in Plato's city are there for other reasons. Wealth "brings luxury, idleness and innovation," and poverty makes for bad work (422a). So whether Plato answers the social question depends on whether one takes the sentence that defines justice or the city that is built to display it. Taken whole, the book does say what the shares should be.
+
+The second is the last but one. If the row is right, then the relation between the versions is not symmetrical. **An answer to the ancient question, given in full, would settle a good part of the modern one, while the modern answer leaves the ancient question where it was.** The reason is that Plato and Aristotle treat the good of a person and the arrangement of a city as one inquiry, so that whoever had the whole answer would know both. Rawls separated them deliberately, in order to have principles that did not depend on a view of the good. A question has been obtained from an older one by cutting away a part, and the part has not been answered by the remainder.
+
+In the logic of questions, one question entails another when every complete answer to the first also answers the second (Groenendijk and Stokhof 1984), and entailment of this sort need not run both ways. That is a familiar formal point. The application of it here is that "Is this still the same question?" has no single answer. We have to say from which side we are asking. Someone who has solved the older problem can say that the newer one was contained in it. Someone who has solved the newer one cannot say this of the older.
+
+It might be objected that what differs is only the size of the answers, since a large enough answer to any question settles many others. The objection would be good if Rawls had merely said less than Plato. But he states that his principles are meant to hold whatever the truth is about the good of the individual. The independence is part of the answer, and a longer *Theory of Justice* would not have removed it.
+
+### True and not admissible {#admissible}
+
+Rawls's later question brings out something that the test cannot see. Suppose that Plato is right: there is a good that can be known, few people know it, and a city is just only when they rule. Then the question how citizens who are deeply divided about the good can live together justly has an answer, and the answer is that they cannot, unless those who know are obeyed. By the test, the ancient answer settles the modern question.
+
+Rawls would not accept this as a reply, and his reason would not be that it is false. He declines to say that it is. Political liberalism, as he presents it, does not claim that such doctrines are untrue. Its point is that they cannot serve as a public basis for the use of power over people who may reasonably reject them. Joseph Raz (1990) criticized him for this abstinence, and David Estlund (1998) argued that at least one claim must be put forward as true, the claim that power must be acceptable in this way.
+
+**A question can therefore change without any change in what would make an answer true, because there is a change in what an answer has to do besides being true.** Glaucon's question calls for a reason that a person who will not be caught could act on. Rawls's calls for terms that people of different convictions could each accept from the others. A test that asks only what follows from the truth of an old answer will count Plato as having answered Rawls, and most readers of Rawls would say that he had not understood the request.
+
+The point has a limit. A Platonist can say that the requirement of acceptability is itself mistaken: if some people know what is good for a city, their knowledge gives them a claim to rule, whatever others can accept. Then Plato and Rawls are in direct disagreement about a condition of the later question, and the matter can be argued. This is the pattern that the entry on [cause](cause#test-fails) describes. What has changed since Plato is that the requirement has become part of the question for a great many people. Whether it ought to be is not settled by the fact that it has.
+
+## What lasts {#persists}
+
+### A question that comes back {#recurs}
+
+If Strauss is right about anything here, it ought to be possible to name the problem that persists. "To each his due" is not enough, as will appear [below](#due). The best candidate is Glaucon's.
+
+The resemblance between Glaucon's challenge and later ones has often been noticed. Peter Vanderschraaf (2010, 2018) treats the shepherd of the *Republic*, the fool of *Leviathan*, and Hume's knave as putting one challenge, and discusses which replies succeed against it. The point to be added here is what this does to Collingwood's example. **Glaucon's question is asked in both of the books that Collingwood chose to show that philosophers of different periods do not ask the same question.** His claim was about their theories of the state, and about the state he may well be right. A *polis* is not a sovereign, and a question about one is not answered by a theory of the other. But he drew from the example the general lesson that such sameness is only the sameness of a historical process, and in this respect the example goes against him.
+
+It may be said that the fool's question is not Glaucon's. By injustice Glaucon means taking more than one's share, and Hobbes means breaking a covenant. Socrates is asked to show that justice is good in itself, and Hobbes only that injustice is unreasonable. The first difference is real, and the entry takes it into account by stating the question in terms of its [four conditions](#glaucon), which say nothing about what justice requires. People who disagree about what justice requires can each ask whether they have reason to do what they think it requires when they would gain by not doing it and would not be caught. The second difference concerns what would satisfy the asker. Glaucon wants to hear that justice is good in itself, and the fool would be content to hear that it is to his advantage. So Glaucon asks for more, but the case that troubles both is the same one, and an answer that satisfied Glaucon about some way of acting would satisfy the fool about it too.
+
+The test gives a further result. Hobbes's reply says that one cannot count on the mistakes of others. **The reply depends on the chance of being found out, and so it does not meet the question as Glaucon put it, with that chance removed.** Commentators have long remarked that the reply is weakest where secrecy is certain. Kinch Hoekstra (1997) argues that it is aimed at a fool who declares his principles openly, and if that is right, then Hobbes knowingly left the silent one unanswered. The knave gets no better answer from Hume, who says that he does not expect to convince him. Two thousand years after it was first raised the question was still being raised, by writers who knew the *Republic* and wrote for very different societies, and they did not claim to have disposed of it.
+
+The other direction depends on Plato's gap. If the soul's order is what the *Republic* says it is, the fool has been answered only if people with ordered souls keep covenants, and that is the step that Sachs found missing.
+
+### Outside Greece {#elsewhere}
+
+Hobbes and Hume had read Plato, so their asking the question could be a matter of influence. It would be better evidence of persistence to find it where Plato was not read. The entry on [historicism](historicism#independent) proposes this kind of case as the way to test whether a problem depends on one tradition.
+
+The third book of the *Mahabharata* contains a conversation in the forest between Yudhishthira, a king who has lost his kingdom in a rigged game and has kept his word to go into exile, and Draupadi, his wife. She has heard that virtue protects those who protect it, "I see, however, that virtue protecteth thee not!" The unjust prosper, and he who has never departed from *dharma* sleeps on the ground. Yudhishthira answers that she speaks "the language of atheism," that he does what is right "not from the desire of reaping the fruits of virtue," and that someone who wants to reap them "is a trader in virtue" (*Vana Parva* 30–31, trans. Ganguli). In the Book of Job, Satan asks whether anyone is just for nothing: "Doth Job fear God for nought?" (1:9). God then lets the just man be deprived of everything that his justice had seemed to bring him.
+
+The likeness to the just man on the rack is plain, and so are the differences. *Dharma* covers ritual and the duties of one's station as well as what we call justice. Neither text has a ring. The gods and God see everything, so that the second of Glaucon's conditions, that wrongdoing may go unseen, is not met. What these texts share with him is the doubt whether justice is worth having for the person who has it, when what usually follows it is taken away. **That doubt arose where Greek philosophy was not in question, and so it does not depend on the Greek city.** For the sharper form with secrecy, this entry has no case that is certainly independent of Plato.
+
+### Each his due {#due}
+
+The formula that justice gives to each what is due to him occurs in nearly every author discussed. In the *Republic* a version of it is attributed to the poet Simonides (331e). Aristotle's proportion, Ulpian's definition, Augustine's, Aquinas's "perpetual and constant will to render to each one his right" (II-II 58.1), Hobbes, and Mill all repeat it or adapt it. That looks like the common subject that Strauss wanted.
+
+But the agreement is too cheap to show that. Aristotle's democrats and oligarchs both accept the formula, and so do Augustine and the Rome he condemns, and Hobbes and the Schools he mocks. Hans Kelsen (1957) concluded that it is empty, because it presupposes an answer to the question what is due to whom. **Since every party to every dispute can accept the formula, its presence in all the versions does not show that they share a question.** At most it says what kind of question they are, about claims that somebody has on somebody.
+
+It is more useful to notice what each version puts into the formula. Something is owed by someone, to someone, by some measure, and there is somebody who judges or some doubt that prompted the asking. The table shows which place each version leaves blank.
+
+| Version | What is taken as known | What is asked |
+| --- | --- | --- |
+| Hesiod | Who is owed, and what | Whether the judge will give it |
+| Glaucon | What is owed, at least roughly | Why the one who owes should pay |
+| Aristotle | That shares go to citizens in proportion | The measure |
+| Cicero | The measure, by natural reason | Whether it extends to all |
+| Anselm | What sinners are owed | How God can give something else |
+| Hobbes | That people disagree about all of it | What could make anything owed |
+| Mill, Marx | That shares are made by society | Whether they are owed as they are |
+| Rawls | That everyone has an equal claim | The measure that all could accept |
+
+The scheme is a classification made for this entry, and other people have made similar ones. Nancy Fraser (2008), for example, separates disputes about the what, the who, and the how of justice, and David Miller's article in the *Stanford Encyclopedia* treats several of the same divisions. It explains how the versions can belong together without being one question. A person who fills one blank has not filled the others. It also explains why the conversation between periods is not at cross-purposes, since what one author asks is often what another takes as known, and may have taken too quickly. Glaucon can ask Rawls's citizens why they should comply. Rawls can ask Aristotle why the claims of slaves were never considered.
+
+## What an answer would have to do {#practical}
+
+Several of the versions are practical questions, and that affects what it would be to answer them. Aristotle says of his ethics that "we are inquiring not in order to know what virtue is, but in order to become good" (1103b27–28). It does not follow that such questions have no true answers. It does follow that a true answer may fall short.
+
+Consider what would count as success in each case. Hesiod's question is answered case by case, by a court that does its work. No theory would do instead, and none is needed to recognize a bribed judge. Glaucon asks for a reason, and it has to be one that a person could have in view and act on when a good opportunity for injustice arose. An argument that is sound, but which nobody who was tempted could keep before his mind, would tell us that justice is better and would leave Glaucon's practical difficulty where it was. The social question asks whether to change something. An answer to it that does not say what is to be done, and by whom, is incomplete by its own standard. Rawls's asks for a basis on which people can live together, and so an answer that they do not in fact come to accept has partly failed, even if they ought to accept it.
+
+**So the versions differ in what they ask and also in what it takes to have answered them, and the second difference is easily hidden by the common form "What is justice?"** The form suggests a definition. A definition was wanted in Book I of the *Republic*, where the immediate purpose was to refute Thrasymachus. Among the later versions, a definition would be enough for hardly any.
+
+## What has been settled {#solved}
+
+The project counts a question as solved when an answer is proved, or when one of the question's conditions is shown to be false, for those who accept the stated conditions. By that standard very little on this list is solved, though it would be wrong to say that nothing has been.
+
+Cephalus's definition is refuted. The mad friend is a counterexample that its proposer accepts at once, and nobody has since defended the rule that justice consists simply in returning what one has borrowed. Aristotle's restriction of justice to free men who share a constitution is no longer defended either. That is a change in what almost everyone accepts, and there are good arguments for it, but it came about through long political struggle as much as through argument, and the project does not record general agreement as a solution. The claim that the social question is nonsense was answered above, and what was shown there is that one objection to a condition of the question fails.
+
+Glaucon's question is open. The answers on offer either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism. Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
+
+The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do, which became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
+
+## The question put to machines {#machines}
+
+Decisions about credit, bail, and medical care are now often guided by scores that a program computes, and people ask whether the scores are just. In the literature the question took a precise form. A score may be required to mean the same for members of different groups, so that of those given a risk of 60 percent, 60 percent in each group turn out to have the condition. It may also be required that those who will turn out to have it get the same average score in each group, and likewise those who will not. Jon Kleinberg, Sendhil Mullainathan, and Manish Raghavan proved that, apart from special cases, "there is no method that can satisfy these three conditions simultaneously" (2017). The special cases are perfect prediction and groups with equal rates.
+
+The theorem has been taken to show that fairness is impossible. In terms of the versions above it shows less than that. It is a result about Aristotle's version: people are to be treated equally, and the question is in what respect. It proves that three plausible measures of equality cannot all be satisfied. It does not say which of them justice requires, or whether anyone should be scored for the purpose, or whether the unequal rates that cause the conflict are themselves unjust. The last is the social question, and Iason Gabriel (2022) argues that it has to be asked, because such systems now shape the basic structure of society.
+
+Language models raise another difficulty. Asked "What is justice?", a model will usually give a paragraph in which fairness, desert, rights, and "giving each person their due" appear together. W. Russell Neuman (2026) sees promise in this, since a model that has absorbed many points of view might judge from all of them as Rawls's parties judge from none, although he warns that "a single moderate answer can conceal the fact that actual human judgments form multiple clusters." If the argument of this entry is right, something else is concealed as well, which is that the clusters may be answers to different questions. It could be tested whether models tell the versions apart when the context calls for one of them, and [problem p3](#results-and-problems) describes a test. The person who asks usually has one version in mind, and an adviser, human or not, ought to find out which.
+
+## Objections {#objections}
+
+**The changes are changes of topic, and there is nothing remarkable in them.** Daniel Stoljar (2017) distinguishes the topics of philosophy, which last, from its questions, many of which have been answered and followed by others. Justice would then be a topic, like motion in physics. The description fits most of the list, and this entry agrees that the social question is not Glaucon's under another name. It does not fit all of it. If only the topic persisted, there would be no reason to expect the same question with the same conditions in Plato and Hobbes. Nor is the succession here like the one that Stoljar describes, in which an earlier question is answered and a new one takes its place. Rawls did not go on from an answer to Glaucon. He set the question aside.
+
+**There is one question after all, and the versions are its parts.** Someone might say that "How should we live together?" contains all of them, and that Plato was asking it. This is the strongest consideration on the other side, and the [table](#test-applied) supports it so far as Plato's own book is concerned. But a question that contains the others is not thereby the question that the others asked. Rawls means to answer his without answering the whole, and whether he can is a point on which he and Plato differ. To say that there is only the one large question is to take Plato's side of it.
+
+**The versions have been separated by the entry and not by history.** Any history selects, and the borders could be drawn elsewhere. Aristotle's rectifying justice, punishment, just war, and justice between generations have been left out, and each might be another version. The claims made here do not depend on there being eight. They depend on a few particular relations: that Rawls's answer does not settle Glaucon's question, that Hobbes's does not either, that the two of them assume different things, and that the social question adds a combination of conditions. Each rests on passages that a reader can check.
+
+**The authors wrote about different words.** *Dikaiosynē*, *iustitia*, and "justice" do not have the same range, and *dharma* is further off. This is correct, and it is a reason not to infer sameness from translation. In the one case where the entry claims that a question persists, it has therefore stated the question without the word, by its conditions. Where it speaks of change, it has relied on what the authors say that they are asking.
+
+## Conclusions {#conclusions}
+
+"What is justice?" has been asked in at least eight ways, and an answer to one of them seldom carries over to the others. At least two of them were already present in the *Republic*, so the common picture of one ancient sense and one modern sense is too simple, both because there are more and because the first change was made by Plato in the course of his own argument.
+
+Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. The question whether the shares of a whole society are just depends on a combination of beliefs that became common in modern times. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
+
+For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
+
+## Bibliography
+
+Ancient and medieval works are cited by their standard divisions. Plato is quoted in Shorey's translation, the *Ethics* in Ross's, the *Politics* in Jowett's, and other works as listed.
+
+### Primary sources
+
+- Anselm, *Proslogium* and *Cur Deus Homo*, trans. S. N. Deane, Chicago: Open Court, 1903.
+- Aquinas, Thomas, *Summa Theologica* II-II, trans. Fathers of the English Dominican Province, London: Burns, Oates and Washbourne.
+- Aristotle, *Nicomachean Ethics*, trans. W. D. Ross, Oxford: Oxford University Press.
+- Aristotle, *Politics*, trans. B. Jowett, Oxford: Clarendon Press.
+- Augustine, *The City of God*, trans. M. Dods, 2 vols., Edinburgh: T. and T. Clark, 1871.
+- Cicero, *De re publica*, trans. C. W. Keyes, Loeb Classical Library, 1928.
+- Collingwood, R. G., 1939, *An Autobiography*, Oxford: Oxford University Press.
+- *Digest of Justinian*, trans. C. H. Monro, vol. 1, Cambridge: Cambridge University Press, 1904.
+- Hayek, F. A., 1976, *Law, Legislation and Liberty*, vol. 2: *The Mirage of Social Justice*, London: Routledge and Kegan Paul.
+- Hesiod, *Works and Days*, trans. H. G. Evelyn-White, Loeb Classical Library, 1914.
+- Hobbes, Thomas, 1651, *Leviathan*, ed. J. C. A. Gaskin, Oxford: Oxford University Press, 1996. Cited by chapter and paragraph.
+- Hume, David, 1739–40, *A Treatise of Human Nature*.
+- Hume, David, 1751, *An Enquiry concerning the Principles of Morals*.
+- Luther, Martin, 1545, "Preface to the Complete Edition of Luther's Latin Works," trans. A. Thornton.
+- *The Mahabharata*, Vana Parva, trans. K. M. Ganguli, Calcutta: P. C. Roy, 1884.
+- Marx, Karl, 1875, *Critique of the Gotha Programme*, English trans., 1933.
+- Mill, John Stuart, 1861, *Utilitarianism*.
+- Nozick, Robert, 1974, *Anarchy, State, and Utopia*, New York: Basic Books.
+- Plato, *Republic*, trans. P. Shorey, 2 vols., Loeb Classical Library, 1930–35.
+- Prichard, H. A., 1912, "Does Moral Philosophy Rest on a Mistake?," *Mind* 21(81): 21–37.
+- Rawls, John, 1971, *A Theory of Justice*, Cambridge, MA: Harvard University Press. Rev. ed., 1999, from which it is quoted.
+- Rawls, John, 1993, *Political Liberalism*, New York: Columbia University Press.
+- Smith, Adam, 1759, *The Theory of Moral Sentiments*.
+- Strauss, Leo, 1953, *Natural Right and History*, Chicago: University of Chicago Press.
+- Taparelli d'Azeglio, Luigi, 1840–43, *Saggio teoretico di dritto naturale*.
+
+### Secondary sources
+
+- Estlund, David, 1998, "The Insularity of the Reasonable: Why Political Liberalism Must Admit the Truth," *Ethics* 108(2): 252–275.
+- Fleischacker, Samuel, 2004, *A Short History of Distributive Justice*, Cambridge, MA: Harvard University Press.
+- Fraser, Nancy, 2008, *Scales of Justice: Reimagining Political Space in a Globalizing World*, Cambridge: Polity Press.
+- Gabriel, Iason, 2022, "Toward a Theory of Justice for Artificial Intelligence," *Daedalus* 151(2): 218–231.
+- Groenendijk, Jeroen, and Martin Stokhof, 1984, *Studies on the Semantics of Questions and the Pragmatics of Answers*, dissertation, University of Amsterdam.
+- Hoekstra, Kinch, 1997, "Hobbes and the Foole," *Political Theory* 25(5): 620–654.
+- Kelsen, Hans, 1957, *What Is Justice? Justice, Law, and Politics in the Mirror of Science*, Berkeley: University of California Press.
+- Kleinberg, Jon, Sendhil Mullainathan, and Manish Raghavan, 2017, "Inherent Trade-Offs in the Fair Determination of Risk Scores," in *8th Innovations in Theoretical Computer Science Conference* (ITCS 2017). arXiv:1609.05807.
+- Lister, Andrew, 2013, "The 'Mirage' of Social Justice: Hayek Against (and For) Rawls," *Critical Review* 25(3–4): 409–444.
+- Neuman, W. Russell, 2026, "Justice After Identity: Large Language Models and the View from Everywhere," arXiv:2610.09053.
+- Raz, Joseph, 1990, "Facing Diversity: The Case of Epistemic Abstinence," *Philosophy and Public Affairs* 19(1): 3–46.
+- Sachs, David, 1963, "A Fallacy in Plato's *Republic*," *The Philosophical Review* 72(2): 141–158.
+- Santas, Gerasimos, 2018, "Economic Inequalities and Justice: Plato and Rawls," *Philosophical Inquiry* 42(3): 2–27.
+- Vanderschraaf, Peter, 2010, "The Invisible Foole," *Philosophical Studies* 147(1): 37–58.
+- Vanderschraaf, Peter, 2018, *Strategic Justice: Convention and Problems of Balancing Divergent Interests*, Oxford: Oxford University Press.
+- Weithman, Paul, 2011, *Why Political Liberalism? On John Rawls's Political Turn*, Oxford: Oxford University Press.
+
+## Other Internet Resources
+
+- Brown, Eric, 2017, "Plato's Ethics and Politics in *The Republic*," *Stanford Encyclopedia of Philosophy*.
+- LeBar, Mark, "Justice as a Virtue," *Stanford Encyclopedia of Philosophy*.
+- Miller, David, "Justice," *Stanford Encyclopedia of Philosophy*.
+- Stoljar, Daniel, 2017, guest post on philosophical progress, *Daily Nous*.

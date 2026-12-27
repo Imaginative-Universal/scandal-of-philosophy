@@ -29,6 +29,8 @@ entries:
   disputation: Medieval Disputation
   cause: What Is a Cause?
   soul-and-mind: What Is the Soul, or Mind?
+  free-will: Are We Free?
+  justice: What Is Justice?
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -415,3 +417,22 @@ claims:
   soul-and-mind-c7: { for: "89a5a9", label: "The Milindapañha and Locke ask who is answerable under the same two commitments" }
   soul-and-mind-c8: { for: "fe5ea0", label: "Six authors who changed the question said that they were changing it" }
   soul-and-mind-c9: { for: "152448", label: "Arguments from one version to another about language models each need a disputed identification" }
+  free-will-c1: { for: "ab04a2", label: "Two charges: blame would be useless, and blame would be undeserved" }
+  free-will-c2: { for: "4fab3f", label: "The idle argument is invalid for every kind of settled future" }
+  free-will-c3: { for: "a32ad5", label: "Acting unforced from one's own nature does not answer Luther's question" }
+  free-will-c4: { for: "903606", label: "Without alternatives, foreknowledge is harmless and causes are only partly so" }
+  free-will-c5: { for: "1e46a4", label: "The strongest argument against desert does not need determinism" }
+  free-will-c6: { for: "d2293f", label: "Three kinds of threat; only those that fix the act share an argument" }
+  free-will-c7: { for: "e0ff8b", label: "Refutations of desert travel between versions, defenses do not" }
+  free-will-c8: { for: "bb4757", label: "Whether a settled future makes effort useless is one question throughout" }
+  free-will-c9: { for: "652dc6", label: "Whether one's own character is enough for desert is one question throughout" }
+  free-will-c10: { for: "4a0a43", label: "We are free in the sense that effort and accountability need" }
+  justice-c1: { for: "9cf8bf", label: "Plato's whole answer would settle a society's shares, and Rawls's leaves Glaucon's question open" }
+  justice-c2: { for: "f922bb", label: "A true answer can fail to be an admissible one" }
+  justice-c3: { for: "b24c93", label: "Glaucon's question is asked in both the Republic and Leviathan" }
+  justice-c4: { for: "8a6c52", label: "Hobbes's reply to the fool depends on the chance of being caught" }
+  justice-c5: { for: "14cb5d", label: "The meaning of justice shifted within the Republic, and later readers noticed" }
+  justice-c6: { for: "d8b121", label: "The social question needs three beliefs, and their combination is recent" }
+  justice-c7: { for: "4d04ec", label: "Hayek's argument does not dissolve the social question" }
+  justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
+  justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }

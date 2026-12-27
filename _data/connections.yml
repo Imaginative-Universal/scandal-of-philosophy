@@ -186,6 +186,24 @@ connections:
   why: "The change from behavior to inner organization, told in one place as a theory of mind and in the other as a new version of the question what the mind is."
 - between: [historicism#persistence, soul-and-mind#survival]
   why: "The dispute over whether philosophical problems persist, and a question about death that seems to have lasted from Plato to the present."
+- between: [free-will#test, cause#test-fails]
+  why: "Both sections ask how to tell a changed question from an old disagreement. The histories of cause and of free will give different results."
+- between: [free-will#creation, cause#occasionalism]
+  why: "If only God truly acts, it has to be asked whether a human act belongs to the person or only accompanies the person's choice."
+- between: [free-will#one, historicism#persistence]
+  why: "The complaint that a settled future would make effort useless is a candidate for a problem that persists across periods and traditions."
+- between: [free-will#neuroscience, soul-before-descartes#perennial]
+  why: "Whether conscious decisions do anything can be asked only by someone who has separated them from the rest of what the soul or brain does."
+- between: [justice#recurs, historicism#independent]
+  why: "Whether the question why a hidden wrongdoer should be just has arisen where Plato was not read is a case for the test of independent emergence."
+- between: [justice#recurs, historicism#persistence]
+  why: "Strauss's example of a problem that persists and Collingwood's example against persistence are both about justice, and are compared here."
+- between: [justice#admissible, cause#test-fails]
+  why: "Two ways in which asking whether an old answer settles a new question can mislead."
+- between: [justice#test-applied, soul-and-mind#two-readings]
+  why: "The same test, that an old answer is supposed true and applied to a later question, is used on two histories with different results."
+- between: [justice#social-dated, historicism#conditions]
+  why: "The question about a society's shares is a case of a problem whose conditions have dates."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

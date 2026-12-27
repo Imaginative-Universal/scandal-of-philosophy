@@ -46,6 +46,10 @@
 - term: conceptual scheme
   home: semantic-externalism#scheme
   gloss: "A way of organizing experience or reality that is supposed to differ between languages or periods. Davidson argued that no clear sense can be given to schemes that differ completely."
+- term: consequence argument
+  match: ["[Cc]onsequence argument"]
+  home: free-will#consequence
+  gloss: "Van Inwagen's argument that, if determinism is true, our acts follow from the past and the laws of nature, neither of which is up to us, so that our acts are not up to us."
 - term: correlationism
   match: ["correlationis(?:m|ts?)"]
   home: transcendental-idealism#meillassoux
@@ -70,6 +74,11 @@
   home: structuralism#harris
   also: [structuralism#firth]
   gloss: "The idea that words which occur in similar surroundings have similar meanings. It goes back to Harris and Firth, and vector models of language are built on it."
+- term: distributive justice
+  match: ["distributive justice"]
+  home: justice#shares
+  also: [justice#social]
+  gloss: "In Aristotle, justice in handing out honors, offices, and common goods to citizens according to merit. In modern use, justice in how property and income are spread through a society."
 - term: division of linguistic labor
   home: semantic-externalism#division
   gloss: "Putnam's observation that a speaker can refer to elms, or to gold, without being able to identify them, because others in the community can."
@@ -119,6 +128,10 @@
   home: external-world#wittgenstein
   also: [transcendental-arguments#entitlement]
   gloss: "In Wittgenstein's last notes, something exempt from doubt that our questions and doubts depend on, as a door depends on its hinges."
+- term: idle argument
+  match: ["[Ii]dle argument", "[Ll]azy argument", "Lazy Reason"]
+  home: free-will#idle
+  gloss: "The argument that if an outcome is fated, it is pointless to do anything about it. Chrysippus replied that what we do may be fated together with the outcome."
 - term: idle talk
   home: phenomenology#idle-talk
   also: [historicism#assertion]
@@ -236,6 +249,11 @@
   match: ["(?:semantic|content) externalism", "externalism about (?:content|meaning)", "externalist"]
   home: semantic-externalism#varieties
   gloss: "The view that what a word or thought is about depends in part on relations to things outside the speaker, and not only on the speaker's inner states."
+- term: social justice
+  match: ["social justice"]
+  home: justice#social
+  also: [justice#hayek]
+  gloss: "Justice in the way a whole society distributes income, work, and opportunity among its members. The phrase became common in the nineteenth century. Hayek called it meaningless."
 - term: status function
   home: social-construction#searle
   gloss: "In Searle, a function that a thing has only because people collectively accept that it has a certain status, as with money."

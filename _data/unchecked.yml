@@ -513,3 +513,36 @@ soul-and-mind:
     - "The translator of the English version of Fan Zhen is not named in the copy used."
     - "The date of the Milindapañha and the account of the Stoics rest on general knowledge and on Lorenz."
     - "The search for earlier statements of the entry's claims took one evening and covered only works readable without a subscription."
+free-will:
+  as_of: 2026-12-27
+  quotations:
+    - "Maoz et al. 2019: that the potential was absent or much reduced before deliberate choices, and that the choices concerned donations, was matched only through a tool that returns extracts."
+    - "Cicero, Luther, Hobbes, the Mozi, Bramhall, and others were matched against machine-read scans, in which single letters are often wrong. Page numbers were taken from the running heads."
+    - "Frankfurt 1969, P. F. Strawson 1962, Galen Strawson 1994, and Schurger et al. 2021 were matched on web copies, by phrases."
+  secondhand:
+    - "Van Inwagen 1983, the statement of the consequence argument (matched only where others quote it)."
+    - "Chrysippus and Carneades survive only in reports, chiefly Cicero's and Gellius's. Makkhali Gosala and the fatalists of the Mozi are known here only from their opponents."
+    - "Boulnois 2021 was not read. He is reported from a review."
+  works: "Not matched against a record: the publication details of the older translations, Boulnois 2021, Dihle 1982 (year and publisher confirmed), Fischer 2016, Frede 2011, Pereboom 2022 (confirmed to exist), van Inwagen 1983, and the dates of the two Stanford Encyclopedia entries (O'Keefe, Zagzebski)."
+  notes:
+    - "No Greek, Latin, Arabic, Pali, or Chinese text was read for its argument in the original."
+    - "The propositions of 1277 were not seen. The account follows secondary sources."
+    - "The accounts of Bobzien's thesis, Dihle, Huby, Pike, Pereboom's manipulation argument, the Mu'tazilites, Pelagius, and the critics of P. F. Strawson rest on abstracts, reviews, encyclopedia entries, or general knowledge."
+    - "The search for earlier statements of the entry's claims was limited. That something was not found is weak evidence that it is new."
+    - "The entries in the table in section 7.2 are the entry's own judgments."
+justice:
+  as_of: 2026-12-27
+  quotations:
+    - "Paul, Romans 3:26, and Job 1:9 (King James Version): matched only as quoted in later books."
+  secondhand:
+    - "Collingwood 1939, ch. VII: known only as Strauss read the passage aloud in a lecture course of 1961, in a machine-read transcript."
+    - "Rawls 1993, p. 4: matched as quoted by several later authors, not in the book."
+    - "Hayek 1976, pp. 31–33, 78, and 100: as quoted or reported by Lister 2013 and others."
+    - "Fleischacker 2004, p. 4: from an excerpt. The book was not read."
+    - "Luther 1545; Aquinas II-II 58.2; Kleinberg and others 2017; Neuman 2026: read through a web reader, not on the page."
+  works: "Fraser 2008; Taparelli 1840–43 (date of the first edition); Raz 1990 (journal pages); Sachs 1963 (last page)."
+  notes:
+    - "Prichard, Raz, Estlund, Kelsen, Fraser, and Babeuf are described from general knowledge. Hoekstra, Vanderschraaf, Sachs, Santas, and Weithman are described from abstracts, reviews, or later authors."
+    - "That Rawls declines to call other doctrines false, and that he points to the Reformation, was not matched against Political Liberalism."
+    - "The Mahabharata is quoted from an old English translation. Nothing was checked in Sanskrit, and dharma means more than justice."
+    - "The search for earlier statements of the entry's own claims was short."
