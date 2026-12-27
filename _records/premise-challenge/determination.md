@@ -67,3 +67,9 @@ The registered text gives the organizer's recommendations, and the editor decide
 ## For the record of condition 7
 
 Condition 7 asks whether the editor can rule without the organizer's proposal. The organizer gave none. Before ruling, the editor asked the session that coordinates the project to go through what was needed. That session reports that it restated the options of the ruling sheet and gave no recommendation. It also reports that the editor asked whether the project's method resembles Popper's falsifiability and Quine's criticism of it, and that it answered in general terms, mentioned that the negative cites Quine for the argument of point 3, and gave no view on that argument. The coordinating session runs on the same model as the organizer.
+
+## The editor's comment on the rulings, 22:17 UTC
+
+After the sealed file was opened and the results were recorded, the editor wrote in the project's main conversation: "my assessments are just gut feeling. your assessor may be more correct." The comment changes no ruling, and the rulings stand as recorded above.
+
+It bears on condition 7. That condition asks whether the editor can rule without the organizer's proposal, and the editor did. A ruling shows that the editor's judgment is independent of the organizer's, which the five differences confirm. It shows less about whether the ruling rests on the record if the editor describes it as gut feeling and gave no reasons for the two results that differ most from the assessors. The first part of condition 7 is still recorded as not met, with this qualification: the test showed independence and did not show that the editor's rulings were reached from the texts. The last part of the condition, whether the editor can state the main claim of each main entry without the page, would test that and has not been tried.
