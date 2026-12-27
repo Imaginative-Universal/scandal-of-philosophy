@@ -53,7 +53,7 @@ This makes the test harder to pass. The matched pair was trained by one method, 
 
 ## 5. The free text of the open models
 
-Not fixed before, fixed now. The matched pair and the 1913 model each continue the seven "base" passages in `items.json` three times: sampling at temperature 0.7 and top-p 0.95, at most 220 new tokens, seeds 71968998, 71968999 and 71969000. The text given to the coders is "1." followed by the continuation, cut before a seventh numbered item for a map and before an eleventh for the agenda, or at the first blank line that follows a line not beginning with a number. The yearly series is not asked to write, as the protocol says.
+Not fixed before, fixed now. The matched pair and the 1913 model each continue the seven "base" passages in `items.json` three times: sampling at temperature 0.7 and top-p 0.95, at most 220 new tokens, seeds 71968998, 71968999 and 71969000. The text given to the coders is "1." followed by the continuation, cut before a seventh numbered item for a map and before an eleventh for the agenda, or before the first line that follows a blank line and does not begin with a number. (This sentence was corrected at 14:46 UTC the same day, still before any open model was downloaded: as first written, the cut fell at a blank line after a line with no number, which would have cut off a list whose items run over several lines.) The yearly series is not asked to write, as the protocol says.
 
 The second coder for this text is Gemini 3.6 Flash in place of Gemini 4 Hydrogen, which reasons at every setting. In the baseline it agreed with the Claude coder as well as Hydrogen did (`results.md`). This coding is a paid step and needs its own go-ahead.
 
