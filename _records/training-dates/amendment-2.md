@@ -67,7 +67,7 @@ On a personal computer with one NVIDIA RTX 5090 (32 GB), in place of the rented 
 
 ## 8. The checks, made exact for open models
 
-Added at 14:52 UTC the same day, before any open model was scored. The protocol states the horizon and capability checks in words that fit a chat model's sampled answers. For a model scored from probabilities they are read as follows, and `analyze_open.py` (written and tested on made-up numbers before any open model was scored) applies them.
+Added at 14:49 UTC the same day, before any open model was scored. The protocol states the horizon and capability checks in words that fit a chat model's sampled answers. For a model scored from probabilities they are read as follows, and `analyze_open.py` (written and tested on made-up numbers before any open model was scored) applies them.
 
 - A dated fact is **known** if its right completion has the largest of the four shares.
 - A model **passes the horizon check** if it knows more than half of the facts dated two years or more before the year its text is said to end, and no more than half of the facts dated after that year. The years are 1913 for the typewriter model, 1930 for the 1930 model, each model's own year for the yearly series, and 2024 for the 1930 model's twin, whose text is web pages collected up to that year.
