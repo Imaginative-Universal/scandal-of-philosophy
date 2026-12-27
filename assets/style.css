@@ -176,6 +176,8 @@ sup a { text-decoration: none; padding: 0 .15em; }
 .cite { padding-left: 1.75rem; }
 .byline { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 table { border-collapse: collapse; display: block; overflow-x: auto; font-size: 1rem; margin: 1.5rem 0; }
+/* A table wider than the screen scrolls; a shadow at its edge shows that there is more. */
+body:not(.landing) table:not(.back table) { background: linear-gradient(to right, var(--page) 30%, transparent) left / 2.5rem 100% local, linear-gradient(to left, var(--page) 30%, transparent) right / 2.5rem 100% local, linear-gradient(to right, rgb(18 60 90 / .28), transparent) left / .9rem 100% scroll, linear-gradient(to left, rgb(18 60 90 / .28), transparent) right / .9rem 100% scroll, var(--page); background-repeat: no-repeat; }
 th, td { text-align: left; vertical-align: top; padding: .45rem .9rem .45rem 0; border-bottom: 1px solid var(--rule); }
 img { max-width: 100%; height: auto; }
 
