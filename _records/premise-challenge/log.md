@@ -22,3 +22,9 @@ Kept by the organizer while the disputation runs. Times are UTC, December 27, 20
 - The negative's first reply at the "low" setting ran to 3,365 words of working and was cut off before it reached the text to be filed. The instruction was changed from "up to 900 words" of working to a plan of at most ten lines, and the second reply filed a complete text. Its metadata again reports no web search.
 - Two parts of the negative's text passed their limits, by one word and by three, and those words are struck.
 - The counts for conditions 3 and 4 were made by a fresh session of Claude Opus 5.6 from the entries as they stood on the main branch (`conditions-3-4.md`).
+
+## Turn 3
+
+- The citations of turn 2 were checked by a fresh session of Claude Opus 5.6 (`citations-2.md`). One of the negative's failed (Lewis 1983: x–xi, cited for a claim the passage does not make), and seven could not be confirmed as given. All were sent back. The negative had also written that its sources were "re-checked by search in the present session," and the record of that session shows no search. It was told so. A separate small call confirmed that the search tool works for this model when a question requires it, so the party had the tool and did not use it.
+- The affirmative and the third party filed at about 20:28, each to a folder of its own. The negative filed in under two minutes from a plan of eight lines. All parts are inside their limits.
+- The sample for condition 5 was drawn after its rule and seed were committed (dc395c6), and four fresh sessions of Claude Opus 5.6 searched for the twenty claims while turn 3 ran. The sessions share an allowance of 100 opened pages an hour with the parties, and it ran out, so many works were found by title and not read. A second pass on those works follows.
