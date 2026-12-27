@@ -254,6 +254,7 @@ claims:
     objections:
       - "The first prediction can be checked only over a long time."
       - "Verdicts that vary with training date could also be explained by the sixth explanation, bias from training."
+      - "The one test of the third prediction so far used a question that turned out to have living defenders. It also found that disputants argue a present version of whatever question they are given, so the prediction may not be testable by running the method on an old question (dead-question-1#shows)."
   - id: historicism-c13
     claim: "'Classified,' the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions."
     level: 5
@@ -279,7 +280,7 @@ problems:
   - id: historicism-p3
     question: "Does the method, applied to a question that no one now regards as open, produce a stable list of positions with the premises each must deny?"
     kind: experiment
-    test: "Run the seven steps on the thirteenth-century dispute over the plurality of substantial forms. If the map stabilizes under attack, stability does not distinguish a solved question from a dead one."
+    test: "Run the method on a question that readers agree is no longer asked, such as whether all human beings share one intellect or how a quality grows more intense. If the list of positions stabilizes under attack, stability does not distinguish a solved question from a dead one. A first run, on the thirteenth-century dispute over the unity of substantial form, was not a clean control: a living school still argues that question, and both sides argued a present version of it (dead-question-1#shows)."
     bears_on: [historicism-c12, historicism-c13]
     status: open
   - id: historicism-p4
@@ -520,7 +521,7 @@ A question counts as solved when stronger and stronger critics no longer change 
 
 The objection treats the three kinds of solution differently. "Proved" falls under what has just been said about formal proof. "Dissolved" is closest to what Heidegger does when he calls the problem of the external world a pseudo-question, though he dissolves it by tracing the history of its concepts and not by a test for verbal disagreement. "Classified," which the method essay expects to be the usual outcome, means that the surviving positions are listed with what each must deny. This is the conception of philosophy that Strauss defended against historicism: "awareness of the fundamental problems and, therewith, of the fundamental alternatives regarding their solution that are coeval with human thought" (Strauss 1953: 32). The method has taken the anti-historicist side of this dispute without arguing for it.
 
-The method essay changed its definition on December 27, 2026, after this entry proposed the change. A question is now called solved only under stated conditions, and a question that has stopped being asked because its conditions are no longer held is recorded as abandoned and is not counted as solved. The change answers one part of the objection, that a question which has been answered and a question which has merely been dropped would look the same. Two parts are left standing. The conditions of a question are stated by an interpreter and are never stated completely ([section 6.2](#situatedness)). And whether a list of positions that has stopped changing marks a solved question or a dead one has not been tested, which this entry registers as an open problem. The essay itself says that the conditions of the questions on its list have not yet been written down, and that until they are none of those questions can be called solved in the new sense.
+The method essay changed its definition on December 27, 2026, after this entry proposed the change. A question is now called solved only under stated conditions, and a question that has stopped being asked because its conditions are no longer held is recorded as abandoned and is not counted as solved. The change answers one part of the objection, that a question which has been answered and a question which has merely been dropped would look the same. Two parts are left standing. The conditions of a question are stated by an interpreter and are never stated completely ([section 6.2](#situatedness)). And whether a list of positions that has stopped changing marks a solved question or a dead one is not yet known. A first test was run and was not a clean one ([section 6.8](#seventh)). The essay itself says that the conditions of the questions on its list have not yet been written down, and that until they are none of those questions can be called solved in the new sense.
 
 ### The standpoint {#neutrality}
 
@@ -693,7 +694,11 @@ What the project should concede is that its models do not ask the questions and 
 
 **The six explanations of why philosophers do not converge that the method essay first gave omit a seventh, that the questions themselves change, and the seventh makes predictions that differ from the others.** The essay added it on December 26, 2026. If it is true, maps of positions will stabilize under attack and later be set aside without having been refuted, because the commitments that produced the question are no longer held. Verdicts will differ between models trained on text from different periods, and the differences will concern which questions the models treat as live. And the method will produce an orderly classification for questions that no one now regards as open.
 
-The last prediction suggests a control. The dispute over the plurality of substantial forms occupied leading philosophers of the thirteenth century and was abandoned when the framework of matter and form was abandoned, without either side having won. If the method, applied to that dispute, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a solved great question from a dead one, and the definition of "solved" needs another condition.
+The last prediction suggests a control. The dispute over whether a human being has one substantial form or several occupied leading philosophers of the thirteenth century, and most philosophers set it aside when the framework of matter and form was given up in the seventeenth century, without either side having won. If the method, applied to a dispute of that kind, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a solved great question from a dead one, and the definition of "solved" needs another condition.
+
+The control was run once, on December 27, 2026, as a disputed question between two models ([report](dead-question-1)). It was not a clean test, because the question [turned out not to be dead](dead-question-1#dead). A small school of hylomorphists holds its conditions and argues from one of its answers in current journals (Renz 2025; Skrzypek 2026), and the first version of this entry was wrong to call the dispute abandoned without qualification. The run still found three things. The disputation ended in as orderly a state as the project's disputation on the external world, with three positions left and a premise that each has to deny. Neither side challenged what the question takes for granted, where a reader found four such challenges in the disputation on the external world. And the sides did not argue the thirteenth-century question. Both set aside its theological premises and argued a present version of it from cell biology and embryology.
+
+The last finding supports the conditional account of [section 6.3](#conditions), since each side took up the problem only under commitments it could hold. It also limits the control. Disputants will argue a present version of whatever question they are given, so running the method on an old question cannot by itself show whether the question is dead. The prediction as stated above remains untested. The report names two questions that all of its readers marked as abandoned, whether all human beings share one intellect and how a quality grows more intense, and the open problem now names them as candidates.
 
 **"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form. Since December 27, 2026 the method essay reads each of its three outcomes in this way.
 
@@ -710,7 +715,7 @@ The following are proposals to the project's editor and to those who maintain th
 7. Before the attack step, add a step in which each position is strengthened, and put each statement of a position to a person who holds it. For this entry that means a reader who holds Heidegger's view.
 8. Mark each claim as formal, textual, or descriptive. Require human testimony for descriptive claims about experience.
 9. Allow a description that changes how a question is posed to count as a result, at the fifth level of the ladder or in a kind of its own, with survival under objection as its check.
-10. Run the two tests of the method itself that this entry registers as open problems: the comparison of models with dated training text, and the application of the method to a dead question.
+10. Run the two tests of the method itself that this entry registers as open problems: the comparison of models with dated training text, and the application of the method to a dead question. The second was run once on December 27, 2026, on a question that proved to be still argued, and should be run again on one that is not ([section 6.8](#seventh)).
 11. Say in the method essay that the questions on its list are those of one tradition at one date, that the models produce candidates, and that a result is established only when people have understood it.
 
 ## Conclusions {#conclusions}
@@ -769,9 +774,11 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 - Luo, X., Z. Shinnick, N. Griesshaber, Y. Wang, J. Yu, F. Shi, P. Torr, and Y. Lu, 2026, "A Language Model from 1913: Pretraining on Historical Text," arXiv:2606.02991.
 - MacIntyre, A., 1977, "Epistemological Crises, Dramatic Narrative and the Philosophy of Science," *The Monist*, 60(4): 453–472.
 - Razeghi, B., 2026, "Human-AI Co-Interpretation for Responsible AI: A Hermeneutic Perspective," arXiv:2609.00334.
+- Renz, G., 2025, "Whence the Form?" *Australasian Journal of Philosophy*, 103(4): 926–943.
 - Rorty, R., 1979, *Philosophy and the Mirror of Nature*, Princeton: Princeton University Press.
 - Shakeri, H., 2026, "The Metaphysics We Train: A Heideggerian Reading of Machine Learning," arXiv:2602.19028.
 - Skinner, Q., 1969, "Meaning and Understanding in the History of Ideas," *History and Theory*, 8(1): 3–53.
+- Skrzypek, J. W., 2026, "Conjoined Twins Share No Parts," *Philosophical Studies*, 183(8): 2517–2535.
 - Stoljar, D., 2017, *Philosophical Progress: In Defence of a Reasonable Optimism*, Oxford: Oxford University Press.
 - Strohmaier, D., 2026, "AI for Philosophy: Progress through Capital-Intensive Philosophy," *Daily Nous*, October 8, 2026, <https://dailynous.com/2026/10/08/ai-for-philosophy-progress-through-capital-intensive-philosophy-guest-post/>.
 - Tugendhat, E., 1967, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.
