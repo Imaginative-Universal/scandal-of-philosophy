@@ -269,10 +269,10 @@ claims:
     premises:
       - "There are many languages and one world (Davidson 1974; linguistic-turn-c5)."
       - "A language contains a sentence and its negation with equal ease, and a community tolerates disagreement among its members, so neither is under a requirement of consistency."
-      - "The part of what testimony passes on that is knowledge of things goes back to what someone perceived or inferred from what was perceived, and the same handing on carries what is false (language-and-truth-c31)."
+      - "The part of what testimony passes on that is knowledge of things goes back to what someone perceived or inferred from what was perceived, and the same handing on carries what is false (language-and-truth-c41)."
       - "Institutional facts exist because they are represented as existing (Searle 1995)."
     section: remainder
-    depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c31]
+    depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c41]
     objections:
       - "The division has a predecessor. Merleau-Ponty denied constitution to the subject and to language together and gave the work to perception and the body (*Phenomenology of Perception* 403; continental-tests-4#declined), so the claim is new only in its list of functions and in the assignment of each."
       - "The division leaves necessity without a bearer, and an account that cannot say where the necessity of logic and mathematics comes from has not replaced Kant's."
