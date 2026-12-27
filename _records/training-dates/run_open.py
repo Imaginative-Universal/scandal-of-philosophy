@@ -125,6 +125,7 @@ class ChronoBackend(TorchBackend):
 
     def __init__(self, model):
         import importlib.util, torch, tiktoken
+        self.rounding_check = os.environ.get("OPEN_ROUNDING_CHECK") == "1"
         spec = importlib.util.spec_from_file_location("ChronoGPT_inference", os.path.join(model, "ChronoGPT_inference.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
@@ -135,7 +136,11 @@ class ChronoBackend(TorchBackend):
         self.model = net.to("cuda").eval()
         self.tok = tiktoken.get_encoding("gpt2")
         self.info = {"config": {k: int(v) if isinstance(v, int) else str(v) for k, v in config.items()},
-                     "dtype": "bfloat16 autocast, as in the builders' example", "bos": "none, as in the builders' example"}
+                     "rounding_check": self.rounding_check,
+                     "dtype": ("float32 throughout (rounding check): bfloat16 casts inside the builders' class are "
+                               "redirected to float32 during the model call") if self.rounding_check
+                              else "bfloat16 autocast, as in the builders' example",
+                     "bos": "none, as in the builders' example"}
 
     def encode(self, text):
         return list(self.tok.encode(text))
@@ -146,6 +151,11 @@ class ChronoBackend(TorchBackend):
     def forward(self, ids):
         import torch
         x = torch.tensor([ids], device="cuda")
+        if self.rounding_check:
+            from unittest import mock
+            with mock.patch.object(torch.Tensor, "bfloat16", torch.Tensor.float):
+                logits, _ = self.model(x)
+            return logits[0]
         with torch.autocast(device_type="cuda", dtype=torch.bfloat16):
             logits, _ = self.model(x)
         return logits[0]
@@ -160,16 +170,104 @@ class ChronoBackend(TorchBackend):
 class TalkieBackend(TorchBackend):
     """The talkie pair, through the builders' reference code (github.com/talkie-lm/talkie).
 
-    TO BE COMPLETED ON THE MACHINE THAT RUNS IT, after reading src/talkie/ in that repository:
-    load the checkpoint and vocabulary exactly as the reference code does, in bfloat16 on the GPU,
-    and fill in encode, decode, forward and stop_ids from the reference code's own tokenizer and
-    model. Whatever start-of-text handling the reference `generate` applies to a prompt, apply the
-    same in `encode`. Both members of the pair must go through this same class unchanged.
-    Record in self.info: the commit of the reference code, the checkpoint file and its sha256."""
+    `model` is a local folder holding one .ckpt file and vocab.txt as downloaded. The reference
+    code is found at TALKIE_SRC, or in a clone named `talkie` beside this checkout.
+
+    From the reference code: the tokenizer (`build_tokenizer`, style "base"), the network
+    (`TalkieModel` and all its layers), the rotary table, the stop token, and the bfloat16 autocast
+    around the forward pass. The reference passes a base prompt to the model raw, with no
+    start-of-text token, so `encode` adds none.
+
+    Two things differ from the reference, neither meant to change a number:
+    - `load_checkpoint` holds the 53 GB file and a second 53 GB float32 model in RAM together. Here
+      the file is memory-mapped, and each tensor is converted to bfloat16 on the CPU, as there, and
+      then moved to the GPU. Only tensors are unpickled (weights_only=True).
+    - `TalkieModel.forward` returns logits for the last position only. `forward` here repeats its
+      body line for line and keeps every position. On loading, its last row, and three
+      earlier rows, are compared with the reference forward on the same prefix, and the largest
+      differences are stored in self.info."""
     name = "talkie"
 
     def __init__(self, model):
-        raise NotImplementedError("complete TalkieBackend from the reference code before use")
+        import glob, subprocess, types, torch
+        self.rounding_check = os.environ.get("OPEN_ROUNDING_CHECK") == "1"
+        src = os.environ.get("TALKIE_SRC") or os.path.join(HERE, "..", "..", "..", "talkie", "src")
+        src = os.path.abspath(src)
+        sys.path.insert(0, src)
+        from talkie.model import GPTConfig, TalkieModel
+        from talkie.tokenizer import build_tokenizer
+        found = glob.glob(os.path.join(model, "*.ckpt"))
+        if len(found) != 1:
+            raise ValueError(f"expected one .ckpt file in {model}, found {len(found)}")
+        ckpt_path = found[0]
+        self.tok = build_tokenizer(os.path.join(model, "vocab.txt"), style="base")
+        self.eot = self.tok.encode_single_token("<|endoftext|>")
+
+        ckpt = torch.load(ckpt_path, map_location="cpu", weights_only=True, mmap=True)
+        state = ckpt["model_state_dict"] if "model_state_dict" in ckpt else ckpt["model"] if "model" in ckpt else ckpt
+        state = {k.replace("_orig_mod.", ""): v for k, v in state.items()}
+        stored = sorted({str(v.dtype) for v in state.values()})
+        config = GPTConfig(vocab_size=state["embed.weight"].shape[0])
+        with torch.device("meta"):
+            net = TalkieModel(config, torch.device("cuda"))
+        state = {k: v.to(torch.bfloat16).to("cuda") for k, v in state.items()}
+        net.load_state_dict(state, strict=True, assign=True)
+        del ckpt, state
+        # the rotary table is not in the checkpoint; with no `embed` attribute the reference makes it on the CPU
+        cos, sin = TalkieModel._precompute_rotary_embeddings(types.SimpleNamespace(), 4096, config.head_dim)
+        net.cos, net.sin = cos.to("cuda"), sin.to("cuda")
+        self.model = net.eval()
+
+        commit = subprocess.run(["git", "-C", src, "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        ids = self.encode("The quick brown fox jumps over the lazy dog, and the")
+        with torch.inference_mode():
+            ours = self.forward(ids).float()
+            rows = []
+            for i in (len(ids) // 4, len(ids) // 2, 3 * len(ids) // 4, len(ids) - 1):
+                with torch.autocast(device_type="cuda", dtype=torch.bfloat16):
+                    theirs = self.model(torch.tensor([ids[:i + 1]], device="cuda"))[0].float()
+                rows.append({"position": i, "max_difference": float((ours[i] - theirs).abs().max()),
+                             "same_top_token": int(ours[i].argmax()) == int(theirs.argmax())})
+        self.info = {"reference_commit": commit, "checkpoint": os.path.basename(ckpt_path),
+                     "checkpoint_sha256": sha256_file(ckpt_path),
+                     "vocab_sha256": sha256_file(os.path.join(model, "vocab.txt")),
+                     "stored_dtype": stored, "rounding_check": self.rounding_check,
+                     "dtype": "bfloat16 weights and autocast, as in the reference code"
+                              + ("; last matrix product in float32 (rounding check)" if self.rounding_check else ""),
+                     "bos": "none, as in the reference code", "vocab_size": config.vocab_size,
+                     "max_logit_difference_from_reference_forward": rows[-1]["max_difference"],
+                     "max_prefix_difference": max(r["max_difference"] for r in rows[:-1]),
+                     "prefix_rows": rows[:-1]}
+
+    def encode(self, text):
+        return list(self.tok.encode(text, allowed_special="all"))
+
+    def decode(self, ids):
+        return self.tok.decode(ids)
+
+    def forward(self, ids):
+        import torch
+        import torch.nn.functional as F
+        m = self.model
+        input_ids = torch.tensor([ids], dtype=torch.long, device="cuda")
+        with torch.autocast(device_type="cuda", dtype=torch.bfloat16):
+            _, seq_len = input_ids.shape
+            cos_sin = m.cos[:, :seq_len], m.sin[:, :seq_len]
+            x = m.embed(input_ids)
+            x = F.rms_norm(x, (x.shape[-1],))
+            e_x = x
+            for block in m.blocks:
+                x = block(e_x, x, cos_sin)
+            x = F.rms_norm(x, (x.shape[-1],))
+            if not self.rounding_check:
+                return F.linear(x[0], m.lm_head_gain(m.lm_head)).float()
+        return F.linear(x[0].float(), m.lm_head_gain(m.lm_head).float())
+
+    def stop_ids(self):
+        return {self.eot}
+
+    def describe(self):
+        return self.info
 
 
 class DummyBackend(Backend):
