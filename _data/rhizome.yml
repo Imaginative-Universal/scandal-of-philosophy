@@ -299,6 +299,7 @@ claims:
   deleuze-guattari-c14: { for: "4eff59", label: "A diagram is a map only if its use changes the entries" }
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
+  deleuze-guattari-c17: { for: "10ec7e", label: "Reasons as links, no circles, and no order within arguments cannot all hold" }
   functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
   functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
   functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
