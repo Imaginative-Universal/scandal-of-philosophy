@@ -1,0 +1,3 @@
+## Q4
+
+Concede in part. I grant the global point: on a reflexive-transitive frame, if ◇□p is true at every world, then □◇p is true at every world, and my three-world model bears on that claim not at all. The strongest objection to granting this is that it concedes the question; it fails, because the concession is confined to global consequence, a notion the question never mentions. The question fixes its own terms: whether the conditional is true at every world of every reflexive and transitive model, under every valuation. There the countermodel answers directly. At w, ◇□p is true and □◇p is false; the conditional is therefore false at w, and so not valid in S4. The affirmative has substituted a reading; it has not answered the model.

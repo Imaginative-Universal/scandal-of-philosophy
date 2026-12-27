@@ -1,0 +1,29 @@
+We need to reply to E22. Thesis: PPV ≈ 9%. Argument: standard base-rate computation. Objection: claims the 9% false positive rate already contains the base rate, and that likelihood ratio 0.90/0.09 = 10 gives odds 10:1 → 91%.
+
+The objection is simply wrong. Key errors:
+
+1. The false-positive rate is a conditional probability P(+|¬D) = 0.09, measured among the non-diseased. It is not a rate "measured in the same population" that includes rarity. Conditional probabilities given health status don't carry base rates; base rates enter only via priors. The number of false positives = 0.09 × 9,900 because there are many more healthy people — that's not double counting, it's applying the conditional rate to the right group size.
+
+2. The likelihood-ratio step is invalid: they used LR with prior odds of 1:99 and forgot to multiply. Bayes: posterior odds = prior odds × LR = (1/99) × 10 = 10/99, i.e. ~10:99 ≈ 9.1%. They dropped the prior odds — they took LR as if it were posterior odds. That's the actual error, "counting the base rate twice" is backwards: they omitted it once.
+
+Also note: even if the false-positive rate were somehow estimated in a mixed population, one could not then be multiplied... Actually let's consider the strongest objection to conceding. Could there be a scenario where the objection has teeth? If the "9 percent of those who do not [have the condition] test positive" were instead "9 percent of the whole population tests positive" — then the computation would differ. But the argument explicitly states it's among the 9,900 non-diseased. Also if the false positive rate were measured on a population with a different prevalence, you'd still use it as P(+|¬D) — prevalence-independence of test characteristics is the standard assumption; if specificity varied with prevalence (spectrum effect), then the number would change but not by "double counting."
+
+Also could check: "one in 100" prevalence, 90% sensitivity → P(+|D)=0.9, P(+|¬D)=0.09. PPV = 0.9×0.01 / (0.9×0.01 + 0.09×0.99) = 0.009/(0.009+0.0891)=0.009/0.0981 = 0.0917. So ~9.2%. Correct.
+
+So the reply: Stand. Mark it clearly, no concession. Must be ≤110 words, one paragraph, under heading `## E22`.
+
+Let me write.
+
+Draft:
+
+"Stand. The objection misdescribes the figure it uses. Nine percent is P(+|no condition), a conditional rate fixed on the healthy; it is not a population-wide positive rate, so it contains no prevalence. Multiplying it by 9,900 does not reapply rarity but correctly scales a rate to the group it was measured on. The likelihood-ratio step commits the opposite error: 0.90/0.09 = 10 is the ratio, and Bayes requires multiplying it by the prior odds 1:99, giving posterior odds 10:99, about 9.1 percent. Taken as posterior odds, ten to one would already assume prevalence 50 percent, contradicting the stated one in a hundred."
+
+Word count: let me count. "Stand." (1) The(2) objection(3) misdescribes(4) the(5) figure(6) it(7) uses.(8) Nine(9) percent(10) is(11) P(+|no(12) condition),(13) a(14) conditional(15) rate(16) fixed(17) on(18) the(19) healthy;(20) it(21) is(22) not(23) a(24) population-wide(25) positive(26) rate,(27) so(28) it(29) contains(30) no(31) prevalence.(32) Multiplying(33) it(34) by(35) 9,900(36) does(37) not(38) reapply(39) rarity(40) but(41) correctly(42) scales(43) a(44) rate(45) to(46) the(47) group(48) it(49) was(50) measured(51) on.(52) The(53) likelihood-ratio(54) step(55) commits(56) the(57) opposite(58) error:(59) 0.90/0.09(60) =(61)? Hmm "=" counts as token maybe. Let's just say roughly. Continue: is(62) the(63) ratio,(64) and(65) Bayes(66) requires(67) multiplying(68) it(69) by(70) the(71) prior(72) odds(73) 1:99,(74) giving(75) posterior(76) odds(77) 10:99,(78) about(79) 9.1(80) percent.(81) Taken(82) as(83) posterior(84) odds,(85) ten(86) to(87) one(88) would(89) already(90) assume(91) prevalence(92) of(93) fifty(94) percent,(95) contradicting(96) the(97) stated(98) one(99) in(100) a(101) hundred.(102)
+
+Good, under 110. Maybe add a sentence noting a positive result's probability... It's fine. Perhaps I should also note that a false-positive rate measured in a mixed population is a different quantity and the argument doesn't use it. Already covered.
+
+Maybe I should mention that the objection's own claim would make prevalence irrelevant, which it can't be. The last sentence does that partly. Fine.
+
+Also I should be careful: "Ten to one would already assume prevalence 50 percent" — if posterior odds = LR, then prior odds = 1, i.e., prevalence 50%. Correct.
+
+Final.

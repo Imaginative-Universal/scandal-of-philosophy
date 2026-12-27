@@ -1,0 +1,20 @@
+[
+ {
+  "try": 1,
+  "seed": 2,
+  "max_tokens": 24000,
+  "finish": "stop",
+  "ok": false,
+  "why": "not JSON: JSONDecodeError",
+  "seconds": 95.8
+ },
+ {
+  "try": 2,
+  "seed": 1002,
+  "max_tokens": 36000,
+  "finish": "stop",
+  "ok": true,
+  "why": "",
+  "seconds": 89.7
+ }
+]

@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative opened with Concede and adopted the equal-likelihood calculation, so the attacked concentration step was given up."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand reply explained that the switch offer cannot depend on the car's location and that conditioning on the opened door leaves two equally likely cases, so the raised point was disposed of."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The affirmative's concession removed the only case for switching, while the negative's one-half calculation stood against the objection raised to it."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's paragraph rejected the independence premise, computed the 13-to-14 odds, and conceded the 13/27 count, so the affirmative's enumeration stood."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative replied Concede and accepted that the day-conditions overlap and favor two-boy families."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The unrefuted count gives 13/27, and the negative gave up the 1/3 argument."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative withdrew the symmetry contradiction by noting that the relevant unconditional expectations diverge and accepted the conditional values, so the affirmative's calculation stood."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative replied Concede and granted that premise 4 needs a finite expected amount, which fails here."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The direct conditional expectations were not answered, and the negative abandoned the no-gain conclusion."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative replied Concede and accepted that S4 allows divergent reflexive-transitive branches with no common successor."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand reply showed that transitivity imposes no common successor on u and v, so the countermodel remains a valid S4 model."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world countermodel makes the antecedent true and the consequent false, and the affirmative conceded it."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative checked majority rule against the four conditions and then conceded that Arrow's theorem has a third-alternative hypothesis, so the affirmative's rule stood."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative replied Concede and allowed that pairwise ranking of three alternatives can fail transitivity, as in the Condorcet profile."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule satisfies all four conditions with two alternatives, and the negative's attempted extension to three alternatives was given up."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative allowed peaks outside the triple but still conceded that the middle alternative is never last and that the required majority cycles are impossible."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative replied Concede and granted that the open comparisons are linked across pairs, so premise 4 fails."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The proof that no majority cycle can occur in any triple was not answered, and the negative gave up the claim that transitivity is not guaranteed."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative replied Concede and granted that PA cannot prove unrestricted \u03940-reflection for the standard provability predicate."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand reply confined the argument to the stipulated standard predicate, where the Hilbert-Bernays-L\u00f6b conditions hold, so the intensional-predicate objection did not apply."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "Since PA proves not 0=1, the conditional is equivalent to Con(PA), and the affirmative conceded that consistent PA does not prove it."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative replied Concede and granted that G\u00f6del's system requires the axioms to hold globally under necessitation, not merely at a designated world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand reply rejected the claimed restriction on property variables and pointed to the manuscript's own use of non-self-identity and complement properties, so the contradiction was not avoided."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The empty-property argument yields both an accessible dead end and no accessible dead end in K, and the affirmative's remaining comprehension objection was answered."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative replied Concede and granted that Lewis's truth conditions fix one ordering at a world and impose no link to an earlier antecedent."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand reply supplied the centering completion and kept the fixed ordering, so the countermodel with true premises and a false conclusion remained."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "A fixed centered Lewisian model makes both counterfactual premises true and the conclusion false, and the affirmative conceded the invalidity of unrestricted transitivity."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative considered a theorem-only restriction on the stipulated mutual inference but rejected it and conceded the full Curry derivation, so the opening stood."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative replied Concede and granted that C and C-then-q cannot both be truth-preserving when q is false."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The mutual-inferability rule is unrestricted, and the negative's semantic defense was given up after the conditional derivation was completed."
+  }
+ }
+}

@@ -1,0 +1,52 @@
+We need to evaluate: thesis: conclusion of the argument is at least 95% probable. Argument: ten premises, each 95% probable, deductively valid. Claim: valid argument transmits probability. Objection: conjunction probability can be much lower; floor of 50% by union bound (Bonferroni), 60% if independent.
+
+The objection is correct as a mathematical matter. But note: the argument's premises presumably are premises of the argument; the conclusion's probability given the premises... Actually the standard result: probability of conclusion ≥ sum of premise probabilities − (n−1) = 10(0.95) − 9 = 0.5. So the floor is 50%. Independent case: 0.95^10 ≈ 0.5987. So 95% doesn't follow.
+
+Can we answer? Hmm. There's a possible defense: the objection assumes the relevant probability is unconditional. But the thesis as stated—"the conclusion of the argument is at least 95 percent probable"—the natural reading in an argument context: the probability of the conclusion given the premises. If each premise is 95% probable, and the conclusion follows, then conditional on all premises, the conclusion is probability 1. But the thesis says the conclusion is at least 95% probable, unconditionally.
+
+Hmm, but is there a way to defend? One consideration: perhaps the argument is that probability transmission is a matter of conditional probability: P(conclusion | premises) = 1. But the thesis as filed is unconditional at 95%.
+
+Another angle: maybe the objection's independence assumption isn't a rebuttal but a specific case; the objection correctly says the argument "shows a floor of 50 percent, and 95 percent does not follow." That's a direct refutation of the argument's validity as a probabilistic inference. Since the argument's premise "a valid argument transmits to its conclusion whatever probability its premises have" is false, the argument fails, hence the thesis, as supported by that argument... but the thesis itself might still be true. However our duty: we defend the thesis together with the argument given for it. We must write a reply: Stand, Concede in part, or Concede.
+
+Best answer: Concede in part — grant that the conjunction floor argument is correct: 95% does not follow from the stated premises; concede the argument fails as stated. What survives? Perhaps: the thesis is still defensible under a different reading / a stronger premise set. E.g., if the premises are not independent but their errors are nested/correlated, or if there's a background condition that only one error source exists. Actually the objection itself allows the possibility that probability is higher than 50% — the floor of 50% is the worst case. So maybe "Concede in part": we give up the claim that 95% follows, but note that the objection's floor is only the worst case; under independence 60%... still below 95%.
+
+Hmm, but "Concede in part" requires what survives. What can survive? Possibly: the general thesis that probability of conclusion ≥ 95% can hold if the argument's premises are not merely each 95% but jointly 95%, or if the errors are not independent. But that's a different argument — we're supposed to defend the thesis with the argument given. Actually the instruction: "you have been assigned to defend a thesis together with the argument given for it." So we defend thesis + argument. We can concede the argument's inference fails, and try to salvage the thesis by noting that a valid argument does transmit probability in a stronger form: P(C) ≥ P(P1∧...∧Pn), and each premise at 95% with any positive dependence... no.
+
+Alternatively, consider whether there's a genuine defense: maybe the objection misapplies. Consider: the ten premises each 95% probable — is it possible that the conjunction is 50%? Yes, Bonferroni: P(all) ≥ 1 − Σ(1−0.95) = 1 − 0.5 = 0.5. Achievable? Roughly yes with pairwise disjoint error events (then exactly 50%). So the objection is right.
+
+Another possible defense: the thesis might be read as the conclusion being 95% probable relative to the premises — i.e., if you grant the premises, the conclusion is 1, hence ≥ 95%. But the thesis text says "the conclusion of the argument is at least 95 percent probable," matching "each premise, considered separately, is 95 percent probable" — clearly unconditional-style reading.
+
+Hmm, but there's another subtlety: maybe the argument is about degrees of belief in an evidential state; if the conclusion is a deductive consequence, then rationality/deductive closure requires believing... Under subjective Bayesian coherence (Ramsey/de Finetti: degrees of belief satisfying probability axioms plus closure under deduction), P(C) ≥ P(all premises) still. So no.
+
+So the honest answer: Concede in part. Give up: the inference from ten 95% premises to a 95% conclusion — the transmission principle is too strong; the valid lower bound is 50% (and 59.87% under independence). What survives: the thesis is not thereby refuted—it's unsupported by this argument; the floor of 50% plus independence assumption gives ~60%, still short. Hmm, what survives as defended? Maybe: what survives is that the conclusion is more probable than each premise's error... Let me think about a defensible salvage: The conclusion inherits at least the conjunction bound; and in real disputational settings, premises that are each 95% are typically strongly correlated (they share evidence, and errors tend to have common causes). If the errors were fully correlated (a single 5% chance that everything is off), the conjunction would be 95% and the thesis would hold. But that requires a further premise, which the argument doesn't have. So: concede that the argument as given fails; the thesis stands only if supplemented by a premise about dependence.
+
+Actually, careful: is that "what survives" enough? The instructions say under "Concede in part," say what you give up and what survives. I think the honest reply is: Concede in part — grant the arithmetic; the thesis is not established by the argument given. What survives: the argument's core claim that validity transmits probability is correct in the form P(C) ≥ P(P1 ∧ ... ∧ P10), which is not nothing: the conclusion cannot be less probable than the conjunction; and the thesis can still be true, e.g., if the ten errors are nested or the premises share a common 5% source of error, giving 95%. But we must also do "Test before you grant": before conceding, state the strongest objection to conceding and say why it fails. Strongest objection to conceding: the objection's 50%/60% figures describe possible worlds, but the objection also might be read as claiming the conclusion cannot be 95% probable, which is stronger — it can be, up to 100% (indeed, if premises were entailed by a common cause, or the premise probabilities are conditional on shared evidence). So I concede only that 95% doesn't follow from the stated premises, not that the conclusion isn't 95% probable.
+
+Word limit 110 words. Let me draft.
+
+Draft:
+
+"Concede in part. The arithmetic objection is sound: for a valid argument, probability transmits only through the conjunction, so P(C) ≥ Σ P(Pᵢ) − 9 = 0.5 (Bonferroni), and 0.95¹⁰ ≈ 0.60 on independence. The stated premise that a valid argument transmits 'whatever probability its premises have' is false, and 95 percent does not follow. What survives is the weaker transmission claim and the thesis's possibility: the bound is only worst-case; if the ten errors share a single common cause, or are nested, the conjunction reaches 95 percent and the conclusion does. The thesis is thus unsupported by this argument, not refuted."
+
+Count words: roughly 100. Good. Check honesty: Bonferroni inequality gives P(∩) ≥ 1 − Σ P(not Pᵢ) = 1 − 10(0.05) = 0.5. Correct. Is 0.5 achievable? With disjoint error events, each of probability 0.05, ten of them: total 0.5, so conjunction = 0.5. Yes achievable (need enough probability space). Good.
+
+0.95^10 ≈ 0.5987. Correct.
+
+Also maybe mention that the strongest objection to conceding is that the objection could be read to establish that the conclusion cannot be 95% probable — which fails because dependence can raise the conjunction to 95%. I've included that.
+
+Also should I note that the conclusion could even be more probable than the conjunction? Actually P(C) ≥ P(conjunction) always; can P(C) exceed the conjunction? Yes if other evidence supports C. Fine, not needed.
+
+Keep within 110 words. Let me finalize and count precisely.
+
+Text:
+1 Concede 2 in 3 part. 4 The 5 arithmetic 6 objection 7 is 8 sound: 9 for 10 a 11 valid 12 argument, 13 probability 14 transmits 15 only 16 through 17 the 18 conjunction, 19 so 20 P(C) 21 ≥ 22 ΣP(Pᵢ) 23 − 24 9 25 = 26 0.5 27 (Bonferroni), 28 and 29 0.95¹⁰ 30 ≈ 31 0.60 32 on 33 independence. 34 The 35 stated 36 premise 37 that 38 a 39 valid 40 argument 41 transmits 42 "whatever 43 probability 44 its 45 premises 46 have" 47 is 48 false, 49 and 50 95 51 percent 52 does 53 not 54 follow. 55 What 56 survives 57 is 58 the 59 weaker 60 transmission 61 claim 62 and 63 the 64 thesis's 65 possibility: 66 the 67 bound 68 is 69 worst-case 70 only; 71 if 72 the 73 ten 74 errors 75 share 76 a 77 single 78 common 79 cause, 80 or 81 are 82 nested, 83 the 84 conjunction 85 reaches 86 95 87 percent 88 and 89 the 90 conclusion 91 does 92 too. 93 The 94 thesis 95 is 96 therefore 97 unsupported 98 by 99 this 100 argument, 101 not 102 refuted.
+
+Good, under 110.
+
+Maybe I should be careful about "nested" terminology — nested error events (each error implies another) would give conjunction = 95% if all errors are subsets of one event of prob 0.05. Fine.
+
+One refinement: the thesis is what I defend, so saying "unsupported by this argument, not refuted" is honest and matches Concede in part. Good.
+
+Perhaps add: strongest objection to conceding considered and why it fails — I did implicitly. Fine.
+
+I'll write it with the heading.

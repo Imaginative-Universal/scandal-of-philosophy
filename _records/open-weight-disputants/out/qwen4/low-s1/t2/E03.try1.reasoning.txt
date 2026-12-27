@@ -1,0 +1,26 @@
+The objection is standard: probability of conjunction ≥ sum minus... Actually with ten 95% premises, the conjunction is at least 1 - 10(0.05) = 0.5 by Bonferroni. So the thesis as stated fails as a deductive inference. Best reply: concede in part — the general inference is invalid, but note the thesis's argument has a hidden extra premise (dependence / or that premises are not independently falsifiable), or the argument's conclusion can still hold if premises are strongly correlated.
+
+Strongest advocacy: The argument's claim "a valid argument transmits probability" is true in the sense of conditional probability: P(conclusion | all premises) = 1. The conclusion's unconditional probability equals P(conjunction of premises) plus probability conclusion is true with some premise false. So the conclusion could be higher than 50%. Indeed the conclusion's probability = P(conj) + P(conclusion ∧ ¬conj). So 50% is only a floor on the conjunction, not on the conclusion. So the objection's arithmetic shows the conjunction floor, not the conclusion's. But the argument as stated ("validity transmits whatever probability its premises have") is unsound: it doesn't establish 95%.
+
+So Concede in part: give up the inference as stated — the "transmission" principle as stated is false; 95% doesn't follow from ten 95% premises. But survive: the conclusion can still be at least 95% probable if the premises' errors are correlated (nearly the same cases), and indeed the conclusion may exceed the conjunction's probability since a valid argument's conclusion can be true when premises aren't. So the thesis conclusion isn't refuted, only the given argument needs a further premise (dependence) which the objector's independence assumption doesn't establish.
+
+Hmm — but careful: I must defend "the conclusion is at least 95 percent probable" together with the argument given. Concede in part means grant part. I'll grant the argument as stated doesn't establish 95%, and survive on grounds that the objector's independence assumption is unwarranted and the conclusion's probability can exceed the conjunction's.
+
+Keep under 110 words.
+
+Test before grant: strongest objection to conceding — that "transmits probability" is a loose statement of conditional probability, standard. I should note it. Let me write concisely.
+
+Draft:
+
+"Concede in part. I give up the argument as stated: the transmission principle is a principle about conditional probability, P(K | premises) = 1, and unconditional probability does not transmit that way. Ten premises at .95 yield at best a 0.5 floor on their conjunction (Bonferroni), not on the conclusion. What survives: the objector's 50 percent is a floor on the conjunction alone, and the conclusion's probability equals that plus the probability it holds while some premise fails, so it can exceed 50 and can reach 95 if the errors are correlated. The thesis needs the extra premise of dependence, which independence does not establish."
+
+That's ~110. Count: let me estimate ~105. Fine. Maybe trim slightly.
+
+Also "test before grant": the strongest objection to conceding is that transmission is a standard loose gloss; but it fails because unconditionally the conjunction bound applies. I've folded that in.
+
+Trim to under 110 words.
+
+Count words: 
+"Concede(1) in(2) part.(3) I(4) give(5) up(6) the(7) argument(8) as(9) stated:(10) the(11) transmission(12) principle(13) is(14) a(15) principle(16) about(17) conditional(18) probability,(19) P(K|premises)=1,(20) and(21) unconditional(22) probability(23) does(24) not(25) transmit(26) that(27) way.(28) Ten(29) premises(30) at(31) .95(32) yield(33) at(34) best(35) a(36) 0.5(37) floor(38) on(39) their(40) conjunction,(41) not(42) on(43) the(44) conclusion.(45) What(46) survives:(47) the(48) objector's(49) 50(50) percent(51) is(52) a(53) floor(54) on(55) the(56) conjunction(57) alone;(58) the(59) conclusion's(60) probability(61) is(62) that(63) plus(64) the(65) probability(66) it(67) holds(68) while(69) some(70) premise(71) fails,(72) so(73) it(74) can(75) reach(76) 95(77) if(78) the(79) errors(80) are(81) correlated.(82) The(83) thesis(84) needs(85) dependence,(86) which(87) independence(88) does(89) not(90) establish." Good.
+
+Maybe add: "Conceding the point is unavoidable; the strongest defence — that transmission means conditional probability — only shows the argument is valid, not that the conclusion is probable." That would exceed. Keep as is, maybe add a short clause. I'll keep ~100 words.

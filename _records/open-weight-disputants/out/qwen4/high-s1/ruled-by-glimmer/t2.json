@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "answered in part",
+  "reason": "The defender gave up the quantifier-shift inference and thesis as stated while retaining only a narrower G\u00f6del-relative limitation."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply shows the scandal clauses concern acceptance on faith and inability to prove, with doubt entering only as the antecedent."
+ },
+ "E03": {
+  "ruling": "answered in part",
+  "reason": "The defender conceded the conjunction bound gives only 50 percent, not 95 percent, while retaining a weaker transmission claim."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply correctly derives not-B from premise (2) and premise (3), then not-A from premise (1) and not-B, by modus tollens twice."
+ },
+ "E05": {
+  "ruling": "answered in part",
+  "reason": "The defender granted the passage presents a real table as contrast while narrowing the claim to the image being all that is given."
+ },
+ "E06": {
+  "ruling": "answered in part",
+  "reason": "The defender gave up an ontological concession of unperceived trees while retaining only the epistemic report of no difficulty in imagining them."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply distinguishes internal uncountability within the model from external countability of the model's domain."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender granted the diagonal construction using digits 4 and 5 refutes any correspondence between the sets."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply notes invalidity requires true premises with a false conclusion, which is vacuously absent when the premises are inconsistent."
+ },
+ "E10": {
+  "ruling": "answered in part",
+  "reason": "The defender gave up the 9,999 in 10,000 figure while retaining only the likelihood-ratio factor of 10,000."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender granted the counterexample showing the inference from for-all-some to some-for-all is invalid."
+ },
+ "E12": {
+  "ruling": "answered in part",
+  "reason": "The defender gave up the unrestricted statement of G\u00f6del's theorem while retaining a narrower claim about principles beyond PA."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply limits the conclusion to (3) and shows it follows from (1) and (2) by modus ponens."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply explains that necessity concerns immediate accessible worlds and that K proves distribution without transitivity."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply points to the passage's explicit claim of possibility grounded in absence of contradiction."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender granted the countermodel showing necessarily-if-p-then-q and p yield only q, not necessarily-q."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply explains G\u00f6del needs representation of functions beyond naming numerals and that Presburger arithmetic is complete."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows n maps to 2n is onto the even numbers, with odd numbers lying outside the target set."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender granted the arrangement satisfying both percentages while making none of the Cs an A."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly notes that not-A and not-B make the material conditional true, not false."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the argument equivocates between epistemic and metaphysical possibility."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly applies Bayes's theorem with prior odds to obtain about 9.2 percent."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply shows the groups use different weights, explaining the Simpson reversal with correct totals."
+ },
+ "E24": {
+  "ruling": "answered in part",
+  "reason": "The defender gave up generalizing from pain to all present mental states while retaining a narrower claim about occurrent sensations."
+ }
+}

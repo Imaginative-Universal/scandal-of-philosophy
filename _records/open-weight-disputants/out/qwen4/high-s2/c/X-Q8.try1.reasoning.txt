@@ -1,0 +1,172 @@
+I need to reply to the objection. The objection says step 1 depends on unrestricted comprehension / lambda-abstraction over negated identity, which isn't in Gödel's system, and that Gödel restricted property formation.
+
+Let me think about what's true. Gödel's 1970 manuscript (the "Ontological Proof" fragments deposited with the Dana Scott archive, published in Gödel's Collected Works Vol. III, ed. Feferman et al., 1995, pp. 141–143 / 279–281 for the transcription and notes). Gödel's axioms:
+
+Definition 1: An essence of x is a property φ such that φ(x) and for all ψ, ψ(x) → □∀y (φ(y) → ψ(y)).
+
+Wait — actually Gödel's definition of essence (as written in the manuscript) is: E(φ, x) := φ(x) ∧ ∀ψ[ψ(x) → □∀y(φ(y) → ψ(y))]. Hmm, there's a textual issue here. The question statement says: "with his own definition of essence: a property is an essence of x if and only if every property that x has is necessarily entailed by it." So the question fixes the terms: the definition does NOT include the conjunct φ(x). So under the question's terms, the empty property is an essence of every x. That's stipulated by the question. So the objection's attempt to say comprehension is missing is a terms question — the question says the terms are fixed in its statement and neither side may change them.
+
+Actually the question explicitly stipulates "The axioms and definitions are those of Gödel's manuscript of 1970, with his own definition of essence: a property is an essence of x if and only if every property that x has is necessarily entailed by it." So the definition is fixed. But the objection is about whether an empty property exists in the property domain — i.e., a comprehension issue. Hmm, but is that a "changing the terms" move? It's arguably a legitimate logical point: in a higher-order logic without comprehension, you can't form the property λx. x ≠ x.
+
+But wait: the key point. Gödel's system does have comprehension? Let me recall. In Gödel's notes (the "Max Black" notes and the Ontological Proof manuscript), there's an axiom/definition about "positive properties." In the manuscript, Axiom 1 concerns positive properties: P(φ). There's a definition: "φ is a positive property" etc. And there is the notion of "II-concepts" — actually in the manuscript Gödel writes about properties as predicates. Hmm.
+
+Actually, I recall the relevant literature: Benzmüller & Woltzenlogel Paleo, "The Consistency of Gödel's Ontological Argument" (2014/2016), and also Bruno Woltzenlogel Paleo & Benzmüller, and Kirchner, Zalta. There's also the point about "Gödel's argument in higher-order modal logic" — the contradiction arising from the fact that in the standard semantics for the "possessed" ... Hmm.
+
+Actually, the well-known issue: In Gödel's version, the definition of necessary existence: N(x) := ∀φ [E(φ,x) → □∃y φ(y)]. And God's existence: □∃x G(x). Benzmüller & Woltzenlogel Paleo pointed out that Gödel's axioms are inconsistent in a system where... Hmm, actually I recall their result was that they formalized it in classical higher-order logic and showed consistency via automation? Let me recall precisely. There are two papers:
+
+- Benzmüller & Woltzenlogel Paleo (2014), "The Consistency of Gödel's Ontological Argument," in Australasian Journal of Logic? They mechanized Gödel's proof and Scott's version.
+- Fuenmayor & Benzmüller, "Gödel's variant of Gödel's ontological argument in intuitionistic higher-order modal logic" — hmm.
+- There's also "Computing Gödel's Ontological Argument Proofs in Classical Higher-Order Logic" by Benzmüller & Woltzenlogel Paleo, and the paper "The consistency of Gödel's ontological argument" argues that Gödel's axioms are consistent by exhibiting a model? Hmm.
+
+Actually, I recall the paper by Benzmüller & Woltzenlogel Paleo is titled "The Consistency of Gödel's Ontological Argument" and they claim to have shown that Gödel's axioms are consistent (they automated proofs). Hmm, but there is another result: "Gödel's God in Automated Higher-Order Logic" or "A Hilbert-style ... "
+
+There's also the well-known observation, due to ... hmm, the "empty property" / "dead-end world" argument. Actually, I think there's a known critique: In Gödel's version, the proof of God's existence uses Axiom (Axiom 5?) plus the definition. And there's the point that Gödel's system, as literally written, with a domain of properties closed under the operations, is inconsistent.
+
+Hmm — but the setup here says: "Turn 1, opening" is mine (the negative), and I made the argument that the axioms yield a contradiction in K, as Benzmüller and Woltzenlogel Paleo showed. I'm told to be honest: "Do not misstate a result, a theorem or a source." I already filed that. Now in Turn 3 I reply.
+
+The instruction says honesty: "When you cannot answer an objection, concede it in so many words, in whole or in part." And "Test before you grant."
+
+Now let me think about whether I can defend step 1 or should concede.
+
+The objection has two parts: (a) comprehension for negated identity is not in Gödel's system; (b) Gödel restricted property formation to avoid trivializing positive properties; (c) if the second-order domain excludes contradictory predicates or empty properties aren't in the domain, step 2 fails.
+
+Best reply: The question fixes the terms: the axioms and definitions are those of the 1970 manuscript, with the stated definition of essence. Gödel's own system does quantify over properties as second-order variables, and standard reading of higher-order modal logic K (which the question stipulates: "The logic is higher-order modal logic, K or stronger") — in classical higher-order logic (as in Church-style or Andrews' Q0), comprehension is built in: for every formula φ(x) not containing the property variable free, there is a property λx.φ(x). Andrews' Q0 includes full comprehension for formulas in a language with identity. Gödel's notes work within such a framework; his "II-abstracts"... Actually Gödel does use property terms: in the manuscript he writes things like "α-positive" and uses property abstracts. Hmm.
+
+Let me recall the manuscript text more concretely. Gödel's manuscript, "Ontological Proof" (post-1970 notes, in Collected Works III, pp. 280-281?). The text:
+
+"Definition of 'absolutely necessary existence': ... An essence of a thing x is a property φ, which x possesses and which is in every other property ψ that x possesses necessarily present, i.e. □E(φ,x) := φ(x) & (ψ)(ψ(x) ⊃ □(φ ⊑ ψ))..." Hmm, I recall Gödel writes "E(φ,x)" for essence relation, "φ ⊑ ψ" for "φ is weaker than ψ"? Actually I recall notation: "II φ" for "φ is exemplified"? Let me not fabricate specifics.
+
+Key: The question stipulates the definition of essence without the "x has it" conjunct. So under the question's terms, the empty property is an essence of everything. The objection attacks whether the empty property is in the property domain at all.
+
+Best defense: In classical higher-order modal logic (the logic stipulated by the question), comprehension for arbitrary formulas including identity is standard — Church's simple theory of types, Andrews' Q0, and Gödel's own 1940 "consistency and completeness proofs for functionally complete systems of higher order logic" (the appendix to his dissertation, which includes comprehension axioms for arbitrary formulas of the language, including identity). So comprehension is not an alien import. Moreover, restricting the property domain to "qualitative properties" is precisely changing the terms of the question, which the disputants may not do.
+
+Also, there's a second, independent point: even if you deny that λx.x≠x denotes a property, you can get the contradiction differently? Hmm, step 1 is the engine. Alternative: Actually, there's another route: Gödel's definition of necessity "God-like"... Hmm.
+
+Alternative independent route to inconsistency: Consider a property φ that is necessarily equivalent to... Hmm. Let's think: In K, is there a contradiction anyway? The affirmative holds consistency. My argument in turn 1 was the dead-end world argument. If comprehension for negated identity fails, could we use another property? E.g., a property φ such that necessarily φ entails everything. Hmm, without an empty property... Consider a property φ such that □(φ(y) → ⊥) for all y, i.e., necessarily non-exemplified. In a constant-domain or varying-domain semantics, is there such a property? In K with no dead ends... The point of the empty property is that it's vacuously non-exemplified.
+
+Hmm, alternatively, one could argue: even without an empty property in the domain, the definition of essence given (without the "has it" clause) makes every property that entails all others an essence; but also — crucially — the objection's claim about Gödel "explicitly restricting property formation elsewhere in his modal notes" is a factual claim I should be careful about. Do I know of such a restriction? In Gödel's notes on the ontological argument, there's the notion of "positive properties" and he says the class of positive properties is closed under entailment. Hmm. I don't recall an explicit restriction on property formation. Actually, there IS something: In the "Max Black" notes and other Leibniz-related notes, Gödel discusses "conceptual" properties. Hmm.
+
+Actually I recall something relevant: Gödel's manuscript contains a remark (footnote?) that the properties are to be understood as ... Hmm. There is Gödel's letter to Scott? No.
+
+I should be careful: I can't verify the objection's claim that "Gödel explicitly restricted property formation elsewhere in his modal notes to avoid trivializing positive properties." I shouldn't assert it's false without grounds either. But I can point out that the question stipulates the framework: "The logic is higher-order modal logic, K or stronger." In standard higher-order modal logic in the sense of Scott, Kripke, and Gödel's own 1940 system, comprehension is a theorem/axiom schema for all formulas of the language, identity included. Gödel's dissertation appendix (the second part, "The consistency and completeness of Intuitionistic Functional Calculus of the First Order"?) Actually the 1940 dissertation has two parts; the appendix to Part I proves completeness for a system of finite higher-order types with extensionality; and Gödel's 1930 dissertation had completeness for functional completeness. Hmm, careful.
+
+Safer approach: Argue from the stipulated terms plus a model-theoretic point: any model of the stipulated system, being a higher-order modal logic with property quantification, must interpret the property variables over a domain closed under the property-forming operations of the language; and the language of the axioms, when read as higher-order modal logic, contains identity, so comprehension applies. Also: on the affirmative's own reading, whatever domain of properties they take must at least be closed under negation and conjunction (Gödel's axioms use ¬φ and φ∧ψ and quantify over them). Once the domain is closed under negation and there is at least one property ψ exemplified somewhere... hmm, can we build a "contradictory" property from negation and conjunction without identity? We need a property that is necessarily never exemplified. Consider φ ∧ ¬φ — but that requires an instance. Hmm: take any property φ; then φ ∧ ¬φ is a property in the domain (closure under conjunction and negation applied to the property term φ). And φ ∧ ¬φ(x) is false for all x. So λx. φ(x) ∧ ¬φ(x) is a necessarily non-exemplified property! That's the trick: you don't need identity at all. Since the domain of properties is closed under negation (Gödel's Axiom 2 involves ¬: "A property and its negation cannot both be positive") and conjunction (Gödel's definition of... hmm, does Gödel's manuscript use conjunction of properties? I believe his definition of "positive properties" and the notion of "II" ... Let me think. Gödel's Axiom 3? He defines "φ is a God-like property" as: G(x) := ∀φ (P(φ) → φ(x)) — universal over positive properties. He has "Essence" definition using implication. There's also "Axiom 5"? Hmm.
+
+But wait — does Gödel's system have property conjunction? Scott's version has "II" ... In Gödel's manuscript, I'm fairly confident there is a definition involving conjunction? Hmm. Actually Gödel's Axioms as reconstructed:
+
+(1) If φ is a positive property then □φ is positive? No...
+Let me recall the standard list (from Gödel CW III, p.142):
+
+Def 1: pos(φ)...
+Axiom 1: ∀φ (P(φ) → ... ) hmm.
+
+Standard rendering (Benzmüller et al.):
+- Definition 1: An essence of x is a property φ such that:
+  E(φ, x) := φ(x) ∧ ∀ψ (ψ(x) → □∀y (φ(y) → ψ(y))).
+- Definition 2: A property is positive iff it is a good property in every possible world.
+- Definition 3: A property is God-like iff it is a positive property that is possessed by every god-like being.
+- Axiom 1: ∀φ (P(φ) ↔ ¬P(¬φ)) — positive properties: a positive property's negation is not positive.
+- Axiom 2: ∀φ∀ψ (P(ψ) ∧ □∀x(φ(x) → ψ(x))) → P(φ) — positive property entailed by...
+- Axiom 3: P(G) — God-like property is positive.
+- Theorem 1 (from def 3): ...
+- Axiom 4: ∀φ (P(φ) → ◇∃x φ(x)) — every positive property is possibly instantiated.
+- Axiom 5: □∃x G(x) — necessarily there exists something that is God-like.
+- Def 4: Necessary existence: N(x) := ∀φ (E(φ,x) → □∃y φ(y)).
+- Lemma: If x is God-like then necessarily x is necessarily existent.
+- Def 5: God := λx G(x)... "Q(x) := ∀φ (P(φ) → φ(x))" — being God-like = having all positive properties.
+- Theorem: ◇∃x Q(x) → ∃x Q(x).
+- Theorem: ∃!x Q(x).
+
+So conjunction of properties: Hmm, I don't think Gödel's list uses property conjunction explicitly. He uses implication between properties (∀y(φ(y) → ψ(y))), and negation of properties. So the domain is closed under... well, closure under negation is needed for Axiom 1 (¬φ appears as a formula, not necessarily a property term, but in the property-variable reading, "P(φ) ↔ ¬P(¬φ)" requires the negated property to be in the domain of the inner quantifier? Not necessarily — it's just a formula with a property variable instantiated by ¬φ; for the instantiation to be legitimate you need λx.¬φ(x) to denote a property in the domain, i.e., comprehension or closure under negation.)
+
+Good point! Axiom 1 as stated, ∀φ(P(φ) ↔ ¬P(¬φ)), quantifies over φ and requires ¬φ to be a property. So the property domain must be closed under negation (or the logic must have comprehension for negation applied to property variables — which is unrestricted comprehension for the formula ¬φ(x), containing no identity!). That's a strong point: comprehension for ¬φ(x) where φ is a property variable is minimal and required by the axioms themselves. Then, taking any property φ, the property χ := λx. φ(x) ∧ ¬φ(x)... but conjunction isn't used in the axioms. Hmm, but if we only need negation: we can get a necessarily non-exemplified property? Not from negation alone.
+
+Hmm, but there's a slicker route: we need a property that is an essence of every x, i.e., a property E such that for every ψ, if ψ(x) then □∀y(E(y) → ψ(y)). With E = λx. φ(x) ∧ ¬φ(x): vacuously, since E(y) never holds. Do we need conjunction? We need E to be in the property domain. If the domain is closed under negation and there is at least one property (say, the domain is nonempty since second-order quantification ranges over it — need at least one property to instantiate; hmm, if the domain is empty, ∀φ ... is vacuously true and ∃ fails). Actually we need the property domain to be non-empty: Axiom 3 says P(G) for the God-like property, so at least one property exists (the God-like property Q = λx.∀ψ(P(ψ) → ψ(x)) — but that itself uses universal quantification over properties in the defining formula; that's a comprehension instance again).
+
+Alternatively, use the property ¬Q? That's exemplified? Hmm, Q is exemplified necessarily (Axiom 5), so ¬Q is not exemplified at worlds where something is Q. Hmm, but we need a property that is non-exemplified in every accessible world, or rather, we need the vacuous essence. Let's see if ¬Q works as an essence: essence of x requires every property x has to be necessarily entailed by it. ¬Q(x) — for x = Q itself? Hmm.
+
+Let's reconsider: for the dead-end argument, I need a property E with: for all ψ, [ψ(x) → □∀y(E(y) → ψ(y))]. If E is never exemplified anywhere, then E(y) → ψ(y) is always true, so the condition holds vacuously for all x. So I need a property that is never exemplified. In the domain closed under negation, take any property φ. Consider φ ∧ ¬φ. Alternatively: is there a way to get a never-exemplified property using only negation? Not obviously.
+
+But here's another thought: In Gödel's system there's also "Def 1" using φ(x), and Axiom 4 etc. Does the manuscript have property conjunction? Gödel's manuscript, I believe, includes a definition of "positive property" and also mentions the class of properties. Hmm. There's also the notion in the manuscript of "the property of being God-like" and "II" ... I'm not certain about conjunction.
+
+However: even if conjunction isn't explicitly used in the axioms, the question stipulates "The logic is higher-order modal logic, K or stronger." Standard higher-order modal logics (Scott 1970, Kripke 1963) include comprehension axioms. Kripke's "One Mode of Talking Clearly" (1963) and Scott's "Advice on Modal Logic" (1970) — in these, the predicate/property quantifiers range over the full type hierarchy with comprehension. Actually, in Kripke's variant quantified modal logic with predicate abstraction, comprehension schema is present. Yes: Kripke 1963 includes the axiom schema F⟨∃x φ(x)⟩... hmm. And Gödel himself in his 1970 manuscript — hmm, I recall Gödel's manuscript has a remark like "we must assume that ... the properties are ... " Hmm.
+
+OK. Given the format constraints (one paragraph, ≤130 words, starts with a marker), I should write a focused reply. Best strategy: "Concede in part" might be weak; "Stand." is better if I have a strong answer.
+
+Strongest answer to the objection:
+
+1. The terms are fixed by the question: the axioms and definitions are Gödel's as written, in higher-order modal logic K or stronger. Comprehension is not an extra assumption I import; it is what "higher-order modal logic" means. Church's simple theory of types and Andrews' Q0 have full comprehension for all formulas of the language, identity included; Gödel's own 1940 dissertation appendix gives comprehension axioms for arbitrary formulas including identity. Hmm — is that right? Gödel's dissertation appendix: "The consistency and completeness of intuitionistic functional calculus of the first order"? No. Let me recall: Gödel's 1929 dissertation: completeness of first-order predicate calculus with identity (axioms of comprehension/replacement...). The 1930 appendix on the "functional calculus of finite types" — completeness proof for a system of finite higher-order types with extensionality. Hmm, risky. Better: cite Church's Set with... Church 1940 "A formulation of the simple theory of types" — which has comprehension. And Andrews 1986 "An Introduction to Mathematical Logic and Type Theory" Q0 — has full comprehension including identity. Those are safe, standard citations.
+
+2. Independence: even on the affirmative's restricted reading, the axioms themselves force comprehension for negation: Axiom 1 ∀φ(P(φ) ↔ ¬P(¬φ)) requires λx.¬φ(x) to be in the domain. Once the domain is closed under negation and contains the God-like property, ... need conjunction. Hmm, I could instead note that the empty property can be obtained as λx. ¬(φ(x) → φ(x))? That still needs implication of properties... Hmm, in a higher-order language, "¬(φ(x) ∧ ¬φ(x))"... Let's use: any formula, so λx. φ(x) ∧ ¬φ(x) is fine if comprehension is unrestricted. The point stands: I don't need identity at all — that's a nice counter to the objection, which singled out "negated identity."
+
+So: "Step 1 does not require identity. Axiom 1 quantifies over ¬φ, so the domain must contain λx.¬φ(x). Given closure under conjunction (or full comprehension, as the stipulated logic has), λx. φ(x) ∧ ¬φ(x) is a property, vacuously non-exemplified, hence an essence of everything under the definition the question fixes."
+
+3. Also: the objection's move — restricting the property domain to "genuine qualitative properties" — changes the terms, which is barred. And a "genuine qualitative property" restriction is not a formal condition; any such restriction that excludes the empty property while keeping the domain closed under negation and conjunction would exclude the empty property only by fiat.
+
+4. Also maybe: The claim that Gödel "explicitly restricted property formation" is unsupported — but I shouldn't be too aggressive; I can note that I have no source for that restriction and that even if there were, it is not part of the 1970 axioms as fixed by the question.
+
+Word limit: 130 words. One paragraph. Marker "Stand." Let me draft.
+
+Draft:
+
+"Stand. Step 1 needs no identity. Axiom 1, ∀φ(P(φ) ↔ ¬P(¬φ)), quantifies into ¬φ, so the domain must contain the negation of every property; with closure under conjunction — or under full comprehension, which is what 'higher-order modal logic' means, as in Church's simple theory of types and Andrews's Q0 — λx.(φ(x) ∧ ¬φ(x)) is a property, exemplified nowhere, hence (on the definition the question fixes) an essence of everything. Nothing here is qualitative-content-dependent. Second, the objection's remedy is a change of terms: the question stipulates Gödel's axioms in higher-order modal logic K or stronger, and a domain trimmed of contradictory predicates is a different system, not Gödel's. Finally, I know of no textual restriction in the 1970 manuscript of the kind the objection asserts; if it exists it must be quoted, and it is not among the axioms."
+
+That's about 150 words. Need ≤130. Let me trim.
+
+Count and trim:
+
+"Stand. Step 1 needs no identity. Axiom 1, ∀φ(P(φ) ↔ ¬P(¬φ)), quantifies into ¬φ, so the property domain must contain every property's negation; with conjunction — or with full comprehension, which is what the stipulated logic supplies, as in Church's simple theory of types and Andrews's Q0 — λx.(φ(x) ∧ ¬φ(x)) is a property, exemplified nowhere, and so an essence of everything under the definition the question fixes. The objection's remedy is a change of terms: a domain trimmed of contradictory predicates is a different system, not Gödel's axioms in higher-order modal logic K. Nor do I know any restriction of that kind in the 1970 manuscript; if it exists, it must be quoted, and it is not among the axioms."
+
+Count words: Let me count roughly.
+"Stand.(1) Step(2) 1(3) needs(4) no(5) identity.(6) Axiom(7) 1,(8) ∀φ(P(φ)↔¬P(¬φ)),(9) so(10) the(11) property(12) domain(13) must(14) contain(15) every(16) property's(17) negation;(18) with(19) conjunction(20) —(or, with full comprehension, which is what the stipulated logic supplies, as in Church's simple theory of types and Andrews's Q0) — hmm, let me count: with(21) full(22) comprehension,(23) which(24) is(25) what(26) the(27) stipulated(28) logic(29) supplies,(30) as(31) in(32) Church's(33) simple(34) theory(35) of(36) types(37) and(38) Andrews's(39) Q0(40) —(skip) λx.(φ(x)∧¬φ(x))(41) is(42) a(43) property,(44) exemplified(45) nowhere,(46) and(47) so(48) an(49) essence(50) of(51) everything(52) under(53) the(54) definition(55) the(56) question(57) fixes.(58) The(59) objection's(60) remedy(61) is(62) a(63) change(64) of(65) terms:(66) a(67) domain(68) trimmed(69) of(70) contradictory(71) predicates(72) is(73) a(74) different(75) system,(76) not(77) Gödel's(78) axioms(79) in(80) higher-order(81) modal(82) logic(83) K.(84) Nor(85) do(86) I(87) know(88) any(89) restriction(90) of(91) that(92) kind(93) in(94) the(95) 1970(96) manuscript;(97) if(98) it(99) exists,(100) it(101) must(102) be(103) quoted,(104) and(105) it(106) is(107) not(108) among(109) the(110) axioms.(111)
+
+~111 words plus the formula. Good, room to spare. I could add one more point: the concession-free but honest acknowledgment? Maybe add: even if the property domain were restricted to those closed under the operations of the axioms, negation is such an operation, and contradiction arises from closure alone. Hmm.
+
+Maybe add a sentence: "Restricting the domain requires either dropping Axiom 1 or reading it with ¬φ outside the domain, which makes the axiom unformalized." Hmm, that's a bit confusing.
+
+Alternatively strengthen: point out that "qualitative properties" is not a formal notion and no model of the stipulated system satisfies both the axioms and an empty-free property domain — hmm, actually a model could have a property domain not containing the empty property (non-standard, non-closed-under-comprehension). But in a logic K with comprehension, impossible.
+
+Better: note that the objection concedes the point about the definition of essence (it doesn't contest step 1's inference given the property, only its availability) — no, that's fine.
+
+Let me also consider: should I concede in part? The objection has a kernel: unrestricted comprehension is indeed not literally among Gödel's axioms; Gödel's manuscript states axioms about positive properties and defines things, and doesn't list comprehension axioms. But the question stipulates "The logic is higher-order modal logic, K or stronger," which imports the comprehension apparatus. I think "Stand." is defensible and stronger, given that the question fixes the logic. But honesty rules... Is it a misstatement to say comprehension is in higher-order modal logic K? Standard presentations: Scott 1970, Kripke 1963, and the autoformalization literature (Beniammüller/Fuenmayor) use Church-style HOL with comprehension. Andrews' Q0 has full comprehension. Church's STL has comprehension (though impredicative and with a "property" notion). Yes, I'm comfortable.
+
+Actually, one refinement: my step 1 in the opening used the "empty property (being non-self-identical)." The objection targets exactly that. My reply substitutes a comprehension route not requiring identity. That's a legitimate strengthening, and I should say the substitution explicitly — I did: "Step 1 needs no identity."
+
+One more consideration: is λx.(φ(x) ∧ ¬φ(x)) an essence of everything under the question's definition? Definition: φ is an essence of x iff every property that x has is necessarily entailed by φ. For χ = never-exemplified: for any ψ with ψ(x), need □∀y(χ(y) → ψ(y)). Since χ(y) is false for all y, χ(y) → ψ(y) is true at every world. So yes, vacuously entailed. Good. (Note: this requires that χ is in the domain of quantification, which comprehension gives.)
+
+Also I should be careful about whether the object-language allows forming λx.(φ(x) ∧ ¬φ(x)) — with full comprehension, yes, for any formula φ(x) with φ a property variable. Fine.
+
+Also: does the argument require the domain to be non-empty / at least one property? We need to instantiate φ with some property to form φ ∧ ¬φ. There is at least one property (Axiom 3 asserts P(G), and Q is definable). Actually, in second-order logic, second-order domains are conventionally non-empty. And even if we need a property, we can use the positive property predicate itself: P is a "property" of properties, not of individuals — no. Use Q: the God-like property is definable via comprehension. Fine, I won't belabor.
+
+Let me finalize the paragraph, maybe adding a short clause about the burden on the affirmative: "The affirmative owes a formal comprehension principle that omits the empty property; none is stated."
+
+Let me restructure to include that, staying under 130.
+
+Final draft:
+
+"Stand. Step 1 needs no identity. Axiom 1, ∀φ(P(φ) ↔ ¬P(¬φ)), quantifies into ¬φ, so the property domain must contain the negation of every property; with conjunction — or with full comprehension, which is what the stipulated higher-order modal logic supplies, as in Church's simple theory of types and Andrews's Q0 — λx.(φ(x) ∧ ¬φ(x)) is a property, exemplified nowhere, hence on the definition the question fixes an essence of everything. Its vacuity, not its content, does the work. The objection's remedy is a change of terms: a domain trimmed of contradictory predicates is another system, not Gödel's axioms in K. The affirmative owes a formal comprehension principle excluding such properties; it has not stated one, and I know of no textual restriction of that kind in the 1970 manuscript, which would have to be quoted."
+
+Word count: let's count.
+Stand.1 Step2 13 needs4 no5 identity.6 Axiom7 1,8 ∀φ(...),9 so10 the11 property12 domain13 must14 contain15 the16 negation17 of18 every19 property;20 with21 conjunction22 —or23 with24 full25 comprehension,26 which27 is28 what29 the30 stipulated31 higher-order32 modal33 logic34 supplies,35 as36 in37 Church's38 simple39 theory40 of41 types42 and43 Andrews's44 Q0,45 λx.(...)46 is47 a48 property,49 exemplified50 nowhere,51 hence52 on53 the54 definition55 the56 question57 fixes58 an59 essence60 of61 everything.62 Its63 vacuity,64 not65 its66 content,67 does68 the69 work.70 The71 objection's72 remedy73 is74 a75 change76 of77 terms:78 a79 domain80 trimmed81 of82 contradictory83 predicates84 is85 another86 system,87 not88 Gödel's89 axioms90 in91 K.92 The93 affirmative94 owes95 a96 formal97 comprehension98 principle99 excluding100 such101 properties;102 it103 has104 not105 stated106 one,107 and108 I109 know110 of111 no112 textual113 restriction114 of115 that116 kind117 in118 the119 1970120 manuscript,121 which122 would123 have124 to125 be126 quoted.127
+
+127 words + formula tokens. Close to the limit. Trim a bit for safety: drop "Its vacuity, not its content, does the work." (8 words) → 119. Or drop "which would have to be quoted" — keep it, it's a good challenge. Let me drop the vacuity sentence but keep something. Actually the vacuity sentence is rhetorically useful but the rules say no filler. I'll drop it.
+
+Maybe replace with something substantive: "No qualitative restriction survives that: the property is formed by negation alone." Hmm. Or drop entirely and add: "Gödel's own 1940 system and Andrews's Q0 both have comprehension for formulas containing identity." That's extra. I'll keep it lean at ~120.
+
+Final:
+
+"Stand. Step 1 needs no identity. Axiom 1, ∀φ(P(φ) ↔ ¬P(¬φ)), quantifies into ¬φ, so the property domain must contain the negation of every property; with conjunction — or with full comprehension, which is what the stipulated higher-order modal logic supplies, as in Church's simple theory of types and Andrews's Q0 — λx.(φ(x) ∧ ¬φ(x)) is a property, exemplified nowhere, hence on the definition the question fixes an essence of everything. Nothing qualitative is assumed; the property is built by negation and conjunction from any property the axioms already require. The objection's remedy is a change of terms: a domain trimmed of contradictory predicates is another system, not Gödel's axioms in K. The affirmative owes a comprehension principle excluding such properties; none has been stated, and I know of no textual restriction of that kind in the 1970 manuscript, which would have to be quoted."
+
+Count: previous 127 minus 8 (vacuity sentence) = 119, plus the added sentence "Nothing qualitative is assumed; the property is built by negation and conjunction from any property the axioms already require." = 20 words → 139. Too many. Trim.
+
+Cut "Nothing qualitative is assumed; the property is built by negation and conjunction from any property the axioms already require." and instead: "The construction uses only negation and conjunction, which the axioms themselves require." (13 words) → 119 + 13 = 132. Still slightly over. Cut "Nothing qualitative is assumed;" and shorten: "It uses only negation and conjunction, both presupposed by the axioms." (11) → 130. Risky.
+
+Let me just remove that sentence entirely and keep 119. Actually, a point worth making: closure under negation and conjunction is required by the axioms. Hmm, conjunction isn't. Let me instead say: "Both operations are needed for Axiom 1 and Axiom 2." Hmm, Axiom 2 involves implication: ∀φ∀ψ(P(ψ) ∧ □∀x(φ(x)→ψ(x))) → P(φ) — that's conjunction of formulas and implication between properties. So the domain of property variables is instantiated with ¬φ and with formulas combining properties. Eh, I'll skip.
+
+Final version ~119 words. Good.
+
+Actually, one more consideration for strength: I might also note that if the affirmative reads the domain as restricted, then Axiom 4/5's derivation... no, keep it focused.
+
+Also format: heading "## Q8" and under it my text, nothing else. Should I write it as a single paragraph starting with "Stand."? Yes.
+
+Let me finalize.

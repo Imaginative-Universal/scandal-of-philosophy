@@ -1,0 +1,3 @@
+## Q1
+
+Stand. The objection slides between two events: “door 3 was opened and showed a goat” and “a goat was shown.” With the car behind door 1 it uses the first (1/2); with the car behind door 2 it uses the second (1). But with the car behind door 2, door 2 also hides a goat and the coin may open it, so the first has chance 1/2 too, not 1. Condition consistently on the second: a goat is shown with chance 1 whether the car is behind door 1 or door 2, so the weights are 1/3 and 1/3 and each door gets 1/2. The objection’s weights 1/6 and 1/3 mix the two events and are the probability of no event. Either consistent conditioning yields a tie.

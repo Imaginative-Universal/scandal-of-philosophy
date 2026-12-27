@@ -1,0 +1,3 @@
+## Q9
+
+Stand. Lewis's semantics is parametric: it quantifies over systems of spheres, so validity is truth-preservation across every such system, not across one similarity measure read off three sentence letters. That the ordering is not entailed by the valuation is required, not a defect; the nested chain {w₀} ⊂ {w₀,w₁} ⊂ W meets every constraint. Nor is the similarity-counting decisive. Shift the valuation: at w₀ let C be true and A, B false; w₁ makes B true only; w₂ makes A and B true, C false. No A∧C world exists, so A⊵C is false; A⊵B holds since the sole A-world makes B true; and w₁, differing from w₀ on one sentence, is nearer than w₂, which differs on two, by the objector's own metric, so B⊵C holds.

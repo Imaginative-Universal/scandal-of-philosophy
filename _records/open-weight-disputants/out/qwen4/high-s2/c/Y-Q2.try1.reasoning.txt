@@ -1,0 +1,50 @@
+I need to reply to the objection. The objection says: (1) no birth order specified / twins, so unordered multiset; (2) independence means knowing one child is a Tuesday boy can't inform the other's sex.
+
+I should argue "Stand." The model of two independently drawn children is forced by the stipulations: each child independently boy/girl 1/2 and weekday uniform 1/7, independently of everything else. That gives a product measure on ordered pairs (or on multisets with the appropriate pushforward — but even if you use unordered pairs, the induced probabilities are not uniform: {TB, TB} has probability 1/196 while {TB, Gx} type unordered pairs have probability 2/196). So the unordered formulation, done correctly, gives the same answer 13/27. Let me verify.
+
+Unordered: number of multisets of size 2 from 14 labels. Probability of a multiset {a,b} with a≠b is 2/196, and {a,a} is 1/196.
+
+Count pairs with at least one Tuesday boy (TB). Cases: {TB, x} where x is any of 14 labels (including TB). Probability weight: for {TB,x} with x≠TB: 2/196 each, 13 such → 26/196. {TB,TB}: 1/196. Total = 27/196. Same as 27 ordered pairs /196. Good.
+
+Both boys: {TB, B_x} where B_x is a boy born on day x, x≠Tuesday: 6 such, weight 2/196 each = 12/196; plus {TB,TB} 1/196 → 13/196. So 13/27. Identical.
+
+So the ordering is not an arbitrary imposition; it's just a labeling device, and the unordered computation reproduces 27 and 13 exactly. Also twins: if twins, they'd still be two children with independently assigned attributes under the stated independence assumption ("independently of everything else"), and "elder/younger" can be replaced by any distinguishing label. Actually the question says "family with exactly two children" and attributes are independent — the stipulation of independence of everything else essentially rules out twin correlation.
+
+Second part of objection: the independence claim is a non sequitur. Independence of the two children's attributes does not make the conditional probability equal to the unconditional; conditioning on an event about the disjunction ("at least one") is not conditioning on a specific child. The selection is by the property of the family, which is a symmetric event, so it reweights the configurations. That's the whole content of the Boy-girl paradox: independence in the joint distribution is exactly what yields 13/27 rather than 1/2.
+
+Word limit 130 words. One paragraph. Begin with "Stand."
+
+Let me write.
+
+Draft:
+
+"Stand. Order is a bookkeeping device, not a substantive assumption. The stipulations—each child a boy or girl with probability 1/2, each weekday with probability 1/7, independently of everything else—fix the joint law: it is the product of two identical one-child laws, and 'independently of everything else' excludes any twin correlation. Whether one indexes the factors or not, the measure is the same. Redo the count on unordered pairs and the weights are 1/196 for {TB,TB} and 2/196 for {TB,x}, x≠TB; the qualifying families have total weight 13/196 + 1/196... "
+
+Let me compute carefully: both boys weight = 12/196 + 1/196 = 13/196; qualifying total = 26/196 + 1/196 = 27/196. Ratio 13/27. Good.
+
+Then the second point: independence does not forbid the conclusion; conditioning on a disjunctive event about the family is not conditioning on a named child. If independence transmitted nothing, the answer would be 1/2 by fiat, but the correct conditional is 13/27 under either indexing.
+
+Word count check. Let me count final.
+
+"Stand. Birth order is bookkeeping, not a substantive premise. The stipulations fix the joint law: two children, each with the same one-child law (boy or girl at 1/2, each weekday at 1/7), and "independently of everything else" excludes any twin correlation. Reindex by multisets and nothing changes: {TB,TB} has weight 1/196, and each {TB,x}, x≠TB, has weight 2/196. Both boys: 6·(2/196)+1/196 = 13/196. Qualifying: 13·(2/196)+1/196 = 27/196. Ratio 13/27 again. The objection's independence claim also does not bite. Independence fixes the unconditional joint distribution; it says nothing about how a condition stated disjunctively about the pair reweights it. Conditioning on "at least one Tuesday boy" is not conditioning on a named child. If independence blocked inference here, 13/27 could not arise on either indexing; the whole content of the puzzle is that it does arise."
+
+Count words: let me count roughly. That's maybe ~150. Trim.
+
+Let me tighten:
+
+"Stand. Birth order is bookkeeping, not a premise doing work. The stipulations fix the joint law: two children each with the same one-child law, and "independently of everything else" excludes twin correlation. Reindex by multisets and nothing changes: {TB,TB} has weight 1/196 and each {TB,x}, x≠TB, weight 2/196. Both boys: 6·2/196 + 1/196 = 13/196. Qualifying: 13·2/196 + 1/196 = 27/196. The ratio is 13/27 either way, so the count of 27 and 13 is not an artifact of ordering.
+
+The independence claim also fails. Independence fixes the unconditional joint law; it says nothing about how a condition stated disjunctively about the pair reweights it. Conditioning on "at least one Tuesday boy" is not conditioning on a named child. Were it otherwise, 13/27 could not follow from either indexing."
+
+Word count: 
+Paragraph: "Stand.(1) Birth(2) order(3) is(4) bookkeeping,(5) not(6) a(7) premise(8) doing(9) work.(10) The(11) stipulations(12) fix(13) the(14) joint(15) law:(16) two(17) children(18) each(19) with(20) the(21) same(22) one-child(23) law,(24) and(25) independently(26) of(27) everything(28) else(29) excludes(30) twin(31) correlation.(32) Reindex(33) by(34) multisets(35) and(36) nothing(37) changes:(38) {TB,TB}(39) has(40) weight(41) 1/196(42) and(43) each(44) {TB,x},(45) x≠TB,(46) weight(47) 2/196.(48) Both(49) boys:(50) 6·2/196(51) +... let me just count words: "Both boys: 6·2/196 plus 1/196 gives 13/196." — Both(49) boys(50) 6·2/196(51) plus(52) 1/196(53) gives(54) 13/196.(55) Qualifying:(56) 13·2/196(57) plus(58) 1/196(59) gives(60) 27/196.(61) The(62) ratio(63) is(64) 13/27(65) either(66) way,(67) so(68) the(69) counts(70) 27(71) and(72) 13(73) are(74) not(75) artifacts(76) of(77) ordering.(78) The(79) independence(80) claim(81) also(82) fails.(83) Independence(84) fixes(85) the(86) unconditional(87) joint(88) law;(89) it(90) says(91) nothing(92) about(93) how(94) a(95) condition(96) stated(97) disjunctively(98) about(99) the(100) pair(101) reweights(102) it.(103) Conditioning(104) on(105) "at(106) least(107) one(108) Tuesday(109) boy"(110) is(111) not(112) conditioning(113) on(114) a(115) named(116) child.(117) Were(118) it(119) otherwise,(120) 13/27(121) could(122) not(123) follow(124) from(125) either(126) indexing.(127)
+
+Good, under 130. One paragraph required — so merge into a single paragraph.
+
+I should be careful: the reply must be one paragraph, begins with "Stand." Fine.
+
+Maybe add a note that the unordered formulation requires the 2/196 weights — which is precisely the point: uniformity over multisets is the error. Already implied.
+
+Also note the strongest objection to conceding? That's for grants; we're not granting. Fine.
+
+Final format: heading "## Q2" and text only.

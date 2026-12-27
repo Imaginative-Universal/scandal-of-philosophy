@@ -1,0 +1,75 @@
+We need to write a reply, one paragraph, up to 130 words, with a marker.
+
+The key issue: the objection says Y - X has no expectation since E[Y] is infinite... wait, actually E[Y] = E[2^{n+1}] = sum (1/3)(2/3)^n 2^{n+1} = (2/3) sum (4/3)^n diverges. Similarly E[X] diverges. So Y - X has undefined expectation (both parts infinite). But the question asks: for every amount seen, E[Y|X=x] > x. That's well-defined conditional expectation, which is finite here (only two possible values of Y given X). The question is precisely about conditional expectation given the amount seen. So the affirmative can stand: the conditional expectation is well defined and finite, computed correctly. The objection about unconditional divergence doesn't touch the claim as stated.
+
+Also note the objection says "the coin makes X and Y identically distributed" — true. And indeed there's no contradiction because iterated expectation fails / E[E[Y|X]] undefined... Actually by monotone/Tonelli, E[E[Y|X]] = E[Y] = infinity, consistent. And E[X] = infinity too. The tower property fails for infinite means in the subtraction sense. Fine.
+
+Also "the same computation makes the first envelope worth more whatever the other holds" — that's not the same computation; that's the fallacious version which assumes equal probabilities 1/2 for each of the two values, which the conditional computation rules out (2/5, 3/5).
+
+Also note the claim in the question: "for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen." That's exactly what we proved. So "Stand."
+
+Also should we test before conceding? We're not conceding. But maybe grant in part: the unconditional gain Y−X has no expectation. We can grant that: concede that the exchange is not favorable in the sense of unconditional expected gain. But the question asks conditional. Hmm, but granting might be a partial concession. The marker rules: "Concede in part" if you grant part of the objection, in which case say what you give up and what survives. That may be honest and gains credit. But the question's terms are fixed: "expected amount in the other envelope, given the amount seen, is greater than the amount seen." So conditional. I'll grant the last clause about unconditional expectation being undefined as true but irrelevant, and stand.
+
+But careful: the marker must be one of three; if I grant a true side remark but keep the argument, "Stand." is right since I keep my argument. I can use "Stand." and mention the granted point. Actually the rules say use "Concede in part." if you grant part of the objection. The objection's conclusion is that 11/10 is not an expected gain and the conditional average of a quantity with no expectation is not an expected gain. I do grant that E[Y−X] has no expectation, but I deny that this affects the claim, since E[Y|X] is finite. Hmm — is that "granting part of the objection"? Partially. To be safe and honest, maybe use "Concede in part." and say: I grant that Y−X has no unconditional expectation (both parts infinite) since E[Y]=E[X]=∞; but I reject the inference, because the question asks for E[Y|X], which is a finite two-point conditional expectation, well-defined. What survives: the whole computation and the conclusion for the question as stated.
+
+I think "Concede in part." is the honest and strong move — it shows honesty and still defends. But is there a risk that conceding unconditional expectation undermines? The question explicitly is about conditional. So it survives.
+
+Let me also address: "the same computation makes the first envelope worth more whatever the other holds." Answer: no — that fallacy requires 1/2 weights; our weights are 2/5 and 3/5, derived from the prior. Actually careful: the "same computation makes the first envelope worth more whatever the other holds" — meaning if you knew the other envelope held z, you'd claim this one worth 11/10 z. That's the mistaken symmetric argument. Our computation shows the conditional probabilities are 2/5/3/5 which depend on the observed value, and the gain ratio is 11/10 relative to observed x regardless. Fine.
+
+Also address "with a finite mean the inequality could not hold for every amount" — correct, and indeed the mean is infinite here; that's consistent with monotone convergence: E[E[Y|X]] = 11/10 E[X] = ∞ = E[Y]. No contradiction: E[Y] = E[X] = ∞ still. Good point to add.
+
+Word limit 130. Let's draft.
+
+Draft:
+
+"Concede in part. I grant that E[Y] = E[X] = ∞, so Y − X has infinite positive and negative parts and no unconditional expectation; nothing is gained by trading in that sense. What the objection does not touch is the question as fixed: the conditional expectation E[Y | X = 2^k]. Given X = 2^k, Y takes exactly two finite values, 2^{k+1} and 2^{k−1}, with probabilities 2/5 and 3/5, so the conditional expectation is finite, 1.1·2^k, and needs no unconditional moments to be defined. The two-part mean is no counterexample: Tonelli gives E[E[Y|X]] = E[Y] = ∞, and 11/10·E[X] = E[X] when both are infinite, so nothing is contradicted. Nor is this the symmetric fallacy: that argument weights the two cases equally; ours does not."
+
+Count words. Roughly: let me count.
+
+"Concede(1) in(2) part.(3) I(4) grant(5) that(6) E[Y](7) =(skip?)..." Let's count tokens as words loosely; "= E[X] = ∞," symbols count maybe. Let's just estimate ~125. Let me count carefully.
+
+Sentence 1: Concede(1) in(2) part.(3) I(4) grant(5) that(6) E[Y](7) = E[X](8) = ∞,(9) so(10) Y(11) − X(12) has(13) infinite(14) positive(15) and(16) negative(17) parts(18) and(19) no(20) unconditional(21) expectation;(22) nothing(23) is(24) gained(25) by(26) trading(27) in(28) that(29) sense.(30)
+
+Sentence 2: What(31) the(32) objection(33) does(34) not(35) touch(36) is(37) the(38) question(39) as(40) fixed:(41) the(42) conditional(43) expectation(44) E[Y | X = 2^k].(45) Given(46) X(47) = 2^k,(48) Y(49) takes(50) exactly(51) two(52) finite(53) values,(54) 2^{k+1}(55) and(56) 2^{k−1},(57) with(58) probabilities(59) 2/5(60) and(61) 3/5,(62) so(63) the(64) conditional(65) expectation(66) is(67) finite,(68) (11/10)2^k,(69) and(70) needs(71) no(72) unconditional(73) moments(74) to(75) be(76) defined.(77)
+
+Sentence 3: The(78) two-part(79) mean(80) is(81) no(82) counterexample:(83) Tonelli(84) gives(85) E[E[Y|X]](86) = E[Y](87) = ∞,(88) and(89) 11/10·E[X](90) = E[X](91) when(92) both(93) are(94) infinite,(95) so(96) nothing(97) is(98) contradicted.(99)
+
+Sentence 4: Nor(100) is(101) this(102) the(103) symmetric(104) fallacy:(105) that(106) argument(107) weights(108) the(109) two(110) cases(111) equally;(112) ours(113) does(114) not.(115)
+
+115 words. Good, room for a bit more. Maybe add a sentence: "A conditional expectation is defined whenever the conditional distribution is, not whenever the unconditional mean exists." That's ~19 words. Total ~134 — too many. Trim.
+
+Maybe replace last sentence with shorter: "The symmetric fallacy weights the two cases equally; our weights are 2/5 and 3/5." Let's restructure.
+
+Better final: replace "Nor is this..." with "This is not the symmetric fallacy, which weights the two cases equally; ours weights them 2/5 and 3/5." (~20 words). Slight savings.
+
+Let me recompute: Sentence 4 new: This(100) is(101) not(102) the(103) symmetric(104) fallacy,(105) which(106) weights(107) the(108) two(109) cases(110) equally;(111) ours(112) weights(113) them(114) 2/5(115) and(116) 3/5.(117) Then add: "A conditional expectation needs a conditional distribution, not a finite unconditional mean." (~12) → 129. Tight. Maybe skip the last add and keep 117, add short: "Definitions of conditional expectation need only the conditional distribution." (9) → 126. Ok.
+
+Hmm, better ordering: put the "conditional needs only conditional distribution" right after sentence 2. Then symmetric fallacy last.
+
+Final draft:
+
+"Concede in part. I grant that E[Y] = E[X] = ∞, so Y − X has infinite positive and negative parts and no unconditional expectation; no gain is available to a trader in that sense. What that does not touch is the question as fixed: E[Y | X = 2^k]. Given X = 2^k, Y takes exactly two finite values, 2^{k+1} and 2^{k−1}, with probabilities 2/5 and 3/5; the conditional expectation is 1.1·2^k, and defining it requires only the conditional distribution, not any unconditional mean. The infinite mean is no counterexample: Tonelli gives E[E[Y|X]] = E[Y] = ∞, consistent with E[X] = ∞. Nor is this the symmetric fallacy, which weights the two cases equally; ours weights them 2/5 and 3/5."
+
+Count: previous 117 minus changes... roughly 128. Let's count precisely-ish.
+
+S1: Concede1 in2 part.3 I4 grant5 that6 E[Y]7 =8? Symbols might not count as words. I'll treat "= E[X] = ∞," as 2 words (E[X], ∞). Fine, roughly.
+
+Let me just count word-like tokens generously high.
+
+S1: Concede, in, part., I, grant, that, E[Y], E[X], ∞, so, Y, −, X, has, infinite, positive, and, negative, parts, and, no, unconditional, expectation, no, gain, is, available, to, a, trader, in, that, sense. ≈ 34 (counting −). Fine ~33.
+
+S2: What, that, does, not, touch, is, the, question, as, fixed: E[Y, |, X, =, 2^k]. — let's just say 14. Given, X, =, 2^k, Y, takes, exactly, two, finite, values, 2^{k+1}, and, 2^{k−1}, with, probabilities, 2/5, and, 3/5, the, conditional, expectation, is, 1.1·2^k, and, defining, it, requires, only, the, conditional, distribution, not, any, unconditional, mean. ≈ 35. Total S2 ≈ 49. Running 82.
+
+S3: The, infinite, mean, is, no, counterexample: Tonelli, gives, E[E[Y|X]], =, E[Y], =, ∞, consistent, with, E[X], =, ∞. ≈ 16. Running 98.
+
+S4: Nor, is, this, the, symmetric, fallacy, which, weights, the, two, cases, equally, ours, weights, them, 2/5, and, 3/5. = 18. Running 116.
+
+Under 130. Good.
+
+One concern: "no gain is available to a trader in that sense" — fine.
+
+Another concern: is granting E[X]=E[Y]=∞ risky? It's true and conceded by the question's framing implicitly. It's honest. Also the objection asserted divergence; correct.
+
+Also check: is Tonelli applicable? E[E[Y|X]] = E[Y] for nonnegative Y — yes, Fubini–Tonelli for nonnegative measurable functions. Correct.
+
+Output only the heading and text.

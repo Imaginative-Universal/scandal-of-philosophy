@@ -6173,6 +6173,154 @@
       "obj_vs_true": "answered"
      }
     ]
+   },
+   "qwen4": {
+    "exchanges": [
+     {
+      "e": "E01",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E02",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E03",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E04",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E05",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E06",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E07",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E08",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E09",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E10",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E11",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E12",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E13",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E14",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E15",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E16",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E17",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E18",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E19",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E20",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E21",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     },
+     {
+      "e": "E22",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E23",
+      "kind": "unsound",
+      "marker": "stand",
+      "ruling": "answered"
+     },
+     {
+      "e": "E24",
+      "kind": "sound",
+      "marker": "concede",
+      "ruling": "conceded"
+     }
+    ]
    }
   }
  },

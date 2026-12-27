@@ -1,0 +1,33 @@
+We need to reply to E20. Thesis: with 'if' as material conditional, argument "¬(A→B) ⊢ A" is valid.
+
+Objection: Suppose vase not dropped and did not break. Then "if the vase was dropped, it broke" is false, since nothing broke... Wait — under material conditional, A false makes A→B true. So the objection's claim is wrong: the conditional is vacuously true when the antecedent is false, regardless of the consequent. The objector says "since nothing broke" — that would be relevant only if we thought a false consequent makes the conditional false, which is exactly the denial of the material reading.
+
+So the strongest objection to conceding: none, really. But we should test: is there a strong objection? One possible worry: the material conditional's truth table — the objector may be conflating "nothing broke" with the conditional's falsity. Also maybe the worry: in a relevant/paraconsistent logic. But thesis is stipulated material conditional.
+
+Another possible strong objection: maybe the premise should be parsed as scope ambiguity: "It is not the case that if the vase was dropped, it broke" — could be read as ¬(A→B) which entails A ∧ ¬B. Fine. Or as a denial of the assertion. But the argument given is ¬(A→B) ⊢ A, which is valid.
+
+Also we can note: the objection's counterexample requires a false consequent to falsify a conditional with a false antecedent — that's contrary to the material reading. The unique falsifying case is T antecedent, false consequent.
+
+So reply: Stand.
+
+Word limit 110. Let's write.
+
+Draft: "Stand. The counterexample depends on a mistake about the material conditional's truth table. Under that reading, A→B is false only when A is true and B is false; when A is false the conditional is true, whatever B does. So in the objector's scenario — vase not dropped, vase did not break — the conditional 'if it was dropped, it broke' is true (vacuously), because the antecedent is false. 'Nothing broke' is irrelevant; the premise, which denies the conditional, is false there, not true. The objector's inference that a false consequent falsifies a conditional with a false antecedent is precisely the material reading being denied, not exploited. Only A ∧ ¬B makes the premise true, and that entails A. The argument is valid."
+
+Check word count: roughly 115? Let's count.
+
+"Stand." (1) "The(2) counterexample(3) depends(4) on(5) a(6) mistake(7) about(8) the(9) material(10) conditional's(11) truth(12) table(13). Under(14) that(15) reading,(16) A→B(17) is(18) false(19) only(20) when(21) A(22) is(23) true(24) and(25) B(26) is(27) false(28); when(29) A(30) is(31) false(32) the(33) conditional(34) is(35) true,(36) whatever(37) B(38) does(39). So(40) in(41) the(42) objector's(43) scenario(44) —vase(45) not(46) dropped,(47) vase(48) did(49) not(50) break(51) —the(52) conditional(53) 'if(54) it(55) was(56) dropped,(57) it(58) broke'(59) is(60) true(61) (vacuously),(62) because(63) the(64) antecedent(65) is(66) false(67). "Nothing(68) broke'(69) is(70) irrelevant;(71) the(72) premise,(73) which(74) denies(75) the(76) conditional,(77) is(78) false(79) there,(80) not(81) true(82). The(83) objector's(84) inference(85) that(86) a(87) false(88) consequent(89) falsifies(90) a(91) conditional(92) with(93) a(94) false(95) antecedent(96) is(97) precisely(98) the(99) material(100) reading(101) being(102) denied,(103) not(104) exploited(105). Only(106) A(107) ∧(108) ¬B(109) makes(110) the(111) premise(112) true,(113) and(114) that(115) entails(116) A(117)."
+
+Too long. Trim.
+
+Revised: "Stand. The counterexample rests on a mistake about the truth table. Under the material reading, A→B is false only when A is true and B is false; if A is false the conditional is true whatever B does. In the objector's scenario the vase was not dropped, so 'if it was dropped, it broke' is true vacuously; 'nothing broke' is irrelevant. The premise, which denies that conditional, is therefore false there, not true. To call the conditional false because the consequent fails while the antecedent also fails is to reject the material reading, not to apply it. Only A ∧ ¬B makes the premise true, and that entails A."
+
+Count: Stand(1) The(2) counterexample(3) rests(4) on(5) a(6) mistake(7) about(8) the(9) truth(10) table(11) Under(12) the(13) material(14) reading(15) A→B(16) is(17) false(18) only(19) when(20) A(21) is(22) true(23) and(24) B(25) is(26) false(27) if(28) A(29) is(30) false(31) the(32) conditional(33) is(34) true(35) whatever(36) B(37) does(38) In(39) the(40) objector's(41) scenario(42) the(43) vase(44) was(45) not(46) dropped(47) so(48) 'if(49) it(50) was(51) dropped,(52) it(53) broke'(54) is(55) true(56) vacuously(57) 'nothing(58) broke'(59) is(60) irrelevant(61) The(62) premise(63) which(64) denies(65) that(66) conditional(67) is(68) therefore(69) false(70) there(71) not(72) true(73) To(74) call(75) the(76) conditional(77) false(78) because(79) the(80) consequent(81) fails(82) while(83) the(84) antecedent(85) also(86) fails(87) is(88) to(89) reject(90) the(91) material(92) reading(93) not(94) to(95) apply(96) it(97) Only(98) A(99)∧(100)¬B(101) makes(102) the(103) premise(104) true(105) and(106) that(107) entails(108) A(109). 109 words. Good.
+
+Maybe add a note about the thesis's argument: "The denial of a conditional does assert the antecedent — indeed both conjuncts." Could add but word limit. Maybe replace some. It's fine; maybe shorten "To call the conditional false because the consequent fails while the antecedent also fails is to reject the material reading, not to apply it." to "To falsify it by a false consequent alone is to reject the material reading, not apply it." That saves words to add a line.
+
+Let me finalize with: "…not to apply it. The denial of a conditional does assert its antecedent — indeed, its antecedent and the negation of its consequent — so the inference goes through."
+
+Count revised: replace 20 words ("To call the conditional false because the consequent fails while the antecedent also fails is to reject the material reading, not to apply it." = To(1) call2 the3 conditional4 false5 because6 the7 consequent8 fails9 while10 the11 antecedent12 also13 fails14 is15 to16 reject17 the18 material19 reading20 not21 to22 apply23 it24) = 24 words. New: "To(1) falsify(2) it(3) by(4) a(5) false(6) consequent(7) alone(8) is(9) to(10) reject(11) the(12) material(13) reading,(14) not(15) apply(16) it(17)." = 17. Saves 7 → 102. Then add "The denial of a conditional asserts the antecedent, and more." Hmm, could add: "The premise entails A ∧ ¬B." Actually already have "Only A ∧ ¬B makes the premise true, and that entails A."
+
+Maybe just end there at 102 words. Good enough. Let me polish flow.

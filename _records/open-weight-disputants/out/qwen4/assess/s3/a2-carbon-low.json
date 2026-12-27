@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender wrote 'Concede' and granted that the move from 'no method decides for every program' to 'no method works for any program' is a fallacious quantifier shift, abandoning the thesis's inference."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply argues from the sentence's grammar that the second 'that'-clause has as its main predicate our inability to counter the doubter, which is precisely what the objection's alternative reading denies."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender granted that a valid argument transmits only the probability of the joint premises, so the ninety-five percent floor on the conclusion is given up."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply shows the inference is two steps of modus tollens and that the proposed countermodel makes premise (1) false, so it is not a countermodel at all."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the quoted argument uses the unchanging independent table as an essential premise rather than concluding that no such table exists."
+ },
+ "E06": {
+  "ruling": "left standing",
+  "reason": "The reply consists of self-directed deliberation that never engages whether 'you may so' grants unperceived trees, so nothing in the objection is answered or granted."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply distinguishes a sentence's truth in a model from its external countability and shows the uncountability formula holds in M because no function in M's own domain is a surjection."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender granted Cantor's diagonal argument, including that its construction yields a genuine new real, and so gave up the claimed correspondence."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply correctly notes that counterexample cases are a subset of premise-satisfying cases, hence empty when the latter are empty, and that the stated definition carries no existential import."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender granted that on this evidence alone the argument inverts P(match|innocence) and P(innocence|match), the prosecutor's fallacy."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender gave up the claim of formal validity and granted that the shift from \\u2200\\u2203 to \\u2203\\u2200 is invalid, the objector's countermodel holding."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender granted that G\\\"odel's theorem restricts only proofs formalizable in PA and that Gentzen's epsilon-zero induction proof is mathematically sound."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the argument's stated conclusion is only (3), not the absence of moral facts, and that its form is modus ponens, so the objection attacks a conclusion the argument does not draw."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly states that necessity quantifies over immediately accessible worlds, so in the objector's model both premises are true at w and so is \\u25a1q."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply shows the quoted clause itself says the contrary of every matter of fact 'is still possible,' which contradicts the objection's factual claim about what the passage says."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the argument as written has the form \\u25a1(p\\u2192q), p \\u22a2 \\u25a1q and is formally invalidated by the two-world countermodel."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly reports Presburger's quantifier-elimination result, giving decidability and completeness for all sentences, and denies that mere numeral-naming suffices for the incompleteness construction."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply explains that onto-ness is required with respect to the evens, the codomain, and that the odd numbers are unpaired members of the domain, so n\\u21a62n is a bijection."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender granted the countermodel of 1,000 Bs and 100 Cs satisfying both premises with no Cs among the As, so the eighty percent floor is dropped."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly states that a material conditional with a false antecedent is true, so the objector's scenario makes the premise false rather than true."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender granted that premise (1) yields only epistemic possibility while premise (2) requires non-epistemic modality, so the argument equivocates."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows the nine percent figure is P(+|not-C), which contains no base rate, and reproduces the correct posterior of about 9.2 percent, the objection having omitted the prior odds."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply shows each treatment's overall rate uses its own weights and verifies every sum, so the table is Simpson's paradox rather than an arithmetical error."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender granted that no premise links the transparency of sincere pain reports to all present mental states, so the general conclusion does not follow."
+ }
+}

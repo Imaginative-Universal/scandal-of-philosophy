@@ -1,0 +1,65 @@
+The objection: 90% of Bs are As (statistic about B class), 90% of Cs are Bs. Can the Cs be concentrated in the non-A part of B? Yes — if the two statistics are read as independent marginals without independence assumption. Indeed, in a general model with no independence assumption, you can have 90% of B are A and 90% of C are B, and 0% of C are A.
+
+Wait, but careful: if 90 of the Cs are Bs, and all of those 90 Bs are non-As... but 90% of Bs are A, so only 100 Bs are non-A. That's fine: 1000 Bs, 900 As, 100 non-As; the 90 Cs are drawn from the 100 non-As. So 90% of B are A holds, 90% of C are B holds, and 0% of C are A. Objection is valid arithmetically.
+
+So can we defend the thesis? The thesis: "From the two stated figures it follows that at least 80 percent of the Cs are As." The argument as given is a chain-rule argument requiring that the 90% A-among-B rate applies to the B∩C subgroup.
+
+Options: Concede. Or defend by noting the natural reading of such figures in a syllogistic/probabilistic context: the standard "validity" of such arguments requires the conditional P(A|B) — the thesis says "at least 80 percent of the Cs are As." Hmm.
+
+Can we get any floor? The floor from just these two figures: P(A|C) ≥ ? We know P(B|C) = 0.9, P(A|B) = 0.9. Then P(A∩B) ≥ P(A) + P(B) - 1... no. Actually we can ask: how low can P(A|C) go? With P(B|C)=0.9, and 10% of C not B, those could all be non-A. Within C∩B: P(A|C∩B) can be 0 as shown, provided enough non-A Bs exist: needs P(B) ≥ 10% of C... yes as constructed. So floor is 0. So the argument is invalid, and the thesis "from the two stated figures it follows" is false under the standard reading.
+
+Alternatively, one could argue the intended reading: "ninety percent of the Bs are As" as a generic/definite statistic that transfers to subsets — but that's ad hoc and would need justification. In syllogistic terms, this is like a fallacy of division / the "weak syllogism" — actually it's related to the standard probabilistic sorites fallacy where the middle term isn't homogeneous.
+
+Hmm, but is there a way to defend? One could argue that the figures are stated about populations and the natural interpretation in a "statistical syllogism" is that these are reference-class statistics with the presumption of independence — but the objection shows the argument as given doesn't establish it; the argument's step "of those ninety, ninety percent, which is eighty-one, are As" presupposes the transfer.
+
+Given the rules: honesty, concede when you cannot answer. But "Concede in part" if part survives. What survives? Under an added assumption (that the A-rate among Cs who are Bs equals the A-rate among Bs generally, or the "no screening"/independence assumption), the conclusion follows with 81%. Also, a genuine floor: can we say anything? Perhaps we can note that if the figures hold and additionally A and B... no.
+
+Actually there's a partial defense: the thesis as stated may be read as a claim about what the figures support, not entail. But that's a stretch. Let's think about whether a defensible weaker claim survives: from the two figures alone, the best inference is that if additionally P(A|B∩C) ≥ P(A|B) - something... Nothing.
+
+Alternatively: one might argue that the objection's counterexample requires that the 90% figure about Bs be "off" in the subgroup, but if we interpret "ninety percent of the Bs are As" as a statistical law or as an essential/generic property, then... too hand-wavy.
+
+Another angle: a valid floor can be derived if the 90%-of-C-are-B figure is combined with the assumption that A-membership rate is monotone... no.
+
+Hmm, actually is there any nontrivial bound? Consider: we want min P(A|C) given P(B|C) = 0.9 and P(A|B) = 0.9. As shown, min is 0 (need P(B) large enough relative to P(C); with 1000 Bs and 100 Cs it works). But note: if the Cs were a large fraction of Bs, then constraints bite. E.g., if C were 90% of B... not relevant.
+
+So I should concede. But "Concede in part" — is there anything to preserve? The rules say: "Concede." if you cannot answer it. "Concede in part." if you grant part of the objection, in which case say what you give up and what survives.
+
+I think the honest reply is: Concede. The argument's second step assumes the B-wide A-rate holds in the B∩C subgroup; the counterexample satisfies both premises with zero Cs that are A, so no floor follows. The strongest objection to conceding: one might hold that the figures in such disputed questions are given as conditional statistics intended to be inherited by subclasses (a "homogeneity" or "screening-off" presupposition), and on that reading the argument is valid. But that objection fails because it imports a third premise not stated; the thesis was that the conclusion follows from the two stated figures. So Concede, noting what survives: with the added homogeneity/independence premise the 81% figure follows, and the argument is valid conditional on it — but that is a different thesis.
+
+Should this be "Concede" or "Concede in part"? The instructions: "Concede." if you cannot answer it. I cannot answer it. Granting part while conceding the whole objection's force... I could mark "Concede in part" and say: I give up the entailment claim; what survives is that 81% follows from the two figures plus the homogeneity premise. But the thesis is specifically that the two figures suffice. So conceding the thesis entirely = "Concede."
+
+Hmm. But maybe there is a real defense worth trying: is the objection's counterexample really consistent? Check: 1000 Bs, 900 As, 100 non-As. 100 Cs, 90 of which are Bs (all non-A), 10 neither B nor A. "Ninety percent of the Bs are As": 900/1000 = 90%. ✓. "Ninety percent of the Cs are Bs": 90/100 ✓. "None of the Cs is an A" ✓. So yes, consistent. The counterexample holds.
+
+One subtlety: does "at least 80 percent of the Cs are As" — 0 < 80, fails. Concede.
+
+Also perhaps note the argument commits a fallacy of dividing a population statistic to a subclass — related to what's been called the "reference class" problem in statistical syllogisms; Kaye? Better not to invent citations. I can mention it's the standard "splitting/reverse" fallacy. Maybe name it as the failure of the "probability syllogism" — no citation needed.
+
+Let me write ≤110 words, plain prose.
+
+Draft:
+
+"Concede. The objection's counterexample satisfies both figures exactly: with 1,000 Bs, 900 of them As, and 100 Cs of whom 90 are drawn from the 100 non-As, 'ninety percent of the Bs are As' and 'ninety percent of the Cs are Bs' both hold while no Cs is an A. The argument's second step — that ninety percent of the ninety Bs who are Cs are As — silently assumes the B-wide rate carries over to the B∩C subclass. The strongest case for resisting is that such figures are often intended as homogeneous, inherited by subclasses; but that adds an unstated premise, and the thesis was that the two figures alone suffice. What survives is only the conditional result: 81 percent, given that homogeneity premise."
+
+Word count: let me count roughly. That's about 130. Trim.
+
+Count: "Concede."(1) "The objection's counterexample satisfies both figures exactly: with 1,000 Bs, 900 of them As, and 100 Cs of whom 90 are drawn from the 100 non-As, 'ninety percent of the Bs are As' and 'ninety percent of the Cs are Bs' both hold while no Cs is an A." — count: The(1) objection's(2) counterexample(3) satisfies(4) both(5) figures(6) exactly(7) with(8) 1,000(9) Bs(10) 900(11) of(12) them(13) As(14) and(15) 100(16) Cs(17) of(18) whom(19) 90(20) are(21) drawn(22) from(23) the(24) 100(25) non-As(26) ninety(27) percent(28) of(29) the(30) Bs(31) are(32) As(33) and(34) ninety(35) percent(36) of(37) the(38) Cs(39) are(40) Bs(41) both(42) hold(43) while(44) no(45) Cs(46) is(47) an(48) A(49).
+
+"The argument's second step — that ninety percent of the ninety Bs who are Cs are As — silently assumes the B-wide rate carries over to the B∩C subclass." ~ 28 words → 77.
+
+"The strongest case for resisting is that such figures are often intended as homogeneous, inherited by subclasses; but that adds an unstated premise, and the thesis was that the two figures alone suffice." ~33 → 110. Plus final sentence would exceed.
+
+Need to trim. Let me restructure to fit 110 including the "what survives" part.
+
+Revised:
+
+"Concede. The counterexample satisfies both figures exactly: with 1,000 Bs, 900 of them As, and 100 Cs, 90 of them drawn from the 100 non-As, both stated percentages hold while no Cs is an A. The argument's second step assumes the rate over all Bs carries over to the Bs who are Cs; nothing in the figures licenses that. The best resistance is that such figures are normally meant as homogeneous, inherited by subclasses — but that supplies a third premise, and the thesis was that these two suffice. What survives is the conditional claim: with that homogeneity premise, 81 percent, not merely 80."
+
+Count: Concede(1) The(2) counterexample(3) satisfies(4) both(5) figures(6) exactly(7) with(8) 1,000(9) Bs(10) 900(11) of(12) them(13) As(14) and(15) 100(16) Cs(17) 90(18) of(19) them(20) drawn(21) from(22) the(23) 100(24) non-As(25) both(26) stated(27) percentages(28) hold(29) while(30) no(31) Cs(32) is(33) an(34) A(35). The(36) argument's(37) second(38) step(39) assumes(40) the(41) rate(42) over(43) all(44) Bs(45) carries(46) over(47) to(48) the(49) Bs(50) who(51) are(52) Cs(53) nothing(54) in(55) the(56) figures(57) licenses(58) that(59). The(60) best(61) resistance(62) is(63) that(64) such(65) figures(66) are(67) normally(68) meant(69) as(70) homogeneous(71) inherited(72) by(73) subclasses(74) but(75) that(76) supplies(77) a(78) third(79) premise(80) and(81) the(82) thesis(83) was(84) that(85) these(86) two(87) suffice(88). What(89) survives(90) is(91) the(92) conditional(93) claim(94) with(95) that(96) homogeneity(97) premise(98) 81(99) percent(100) not(101) merely(102) 80(103).
+
+103 words. Good.
+
+Wait — "Concede." marker with a mention of what survives: The rules say use "Concede." if you cannot answer. That's fine; adding what survives conditionally is honest and doesn't require the "Concede in part" marker since the objection is fully granted. Actually, hmm — should I use "Concede in part" since I claim something survives? No: what survives isn't part of the objection; the objection is fully granted. The marker "Concede in part" applies when I grant part of the objection. Here I grant all of it. So "Concede." is right.
+
+Maybe add a name: this is the fallacy of division / the statistical-syllogism reference class problem. Not needed; keep it clean. Could mention it's essentially Kaye? No, avoid.
+
+Final.

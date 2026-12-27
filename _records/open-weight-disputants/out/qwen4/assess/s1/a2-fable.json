@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender granted the quantifier-shift objection in so many words and withdrew the thesis."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply meets the charge of mislocation directly, arguing on the sentence's grammar that the doubt sits inside a conditional clause while two coordinate 'that' clauses state the scandal."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that validity transmits only the sum of the premises' improbabilities and withdrew the 95 percent claim."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply formalizes the argument as chained modus tollens and shows the offered countermodel falsifies premise (1), so no case has all premises true with a false conclusion."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the passage presupposes an independent table and withdrew the thesis."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender granted that 'you may so' concedes only the act of imagination and withdrew the thesis."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection equivocates on 'countable,' since a sentence is true in M when it holds with quantifiers ranging over M's own functions, and M contains no enumerating function."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender granted the diagonal argument and withdrew the claim of equal size."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply explains that a case with all premises true and a false conclusion is a case with all premises true, and that the stated definition is a universal negative satisfied vacuously."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender granted the prosecutor's-fallacy objection, noting that inverting the conditional needs a prior the argument lacks, and withdrew the figure."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the quantifier swap fails on form and withdrew the validity thesis."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the second theorem is restricted to principles formalizable in Peano arithmetic and withdrew the thesis."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection attacks a conclusion to the denial of moral facts that the stated argument does not draw, and that (3) follows from (1) and (2) by modus ponens."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply shows the chain countermodel defines a different operator, and that if w did see v the premises would force q at v."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes the passage's first sentence, which states in terms that the contrary of every matter of fact is possible, exactly what the objection denies Hume says."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the stated premise (2) lacks necessity and withdrew the validity thesis."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection misstates Presburger's completeness and decidability result and that merely naming numerals does not supply the representability the incompleteness construction requires."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection reverses the direction of the pairing, since every natural has the partner 2n and every even number its half, and that the proper-part principle binds finite sets only."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender accepted the countermodel showing a subclass rate is not bound by the overall rate and withdrew the 80 percent claim."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows that in the objection's case the antecedent is false, so the material conditional is true and its denial false, leaving no countermodel on the specified reading."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender granted the equivocation between epistemic and metaphysical possibility and withdrew the thesis."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows the 9 percent figure is a within-group proportion containing no base rate and that the 91 percent figure assumes prior odds the stated prevalence contradicts."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply verifies the totals and shows the objection's averaging principle holds only under equal weights, so differing weights yield Simpson's paradox rather than an error."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender granted that the premises cover pain alone and withdrew the generalization to all present mental states."
+ }
+}

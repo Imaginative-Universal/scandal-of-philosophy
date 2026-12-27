@@ -1,0 +1,35 @@
+We need to reply to E24. The thesis: "no one can be mistaken about any of their own present mental states." The argument is clearly invalid — the standard Cartesian thesis. The objection: premises about pain reports, conclusion about all present mental states. Also the inference from "we don't know what it would be for them to be wrong" to "they can't be wrong" is a gap (an epistemic gap about criteria ≠ logical impossibility of error).
+
+What's the strongest defense? Honestly, this is a weak argument. We should probably concede in part: grant that the argument doesn't establish the universal thesis as stated, but defend a restricted claim? But the duties: advocate the thesis together with the argument given. We must answer the objection or concede.
+
+Options:
+- Concede: the inference is invalid.
+- Concede in part: grant the widening from pain to all mental states fails; but there might be a defense for a restricted class of mental states — e.g., present phenomenal/sensory states. But that's not the thesis as stated.
+
+Best strongest advocacy: try to find a route. Could we argue that the same rationale extends? The rationale in (1) is: we don't ask for evidence and we don't know what it would be for them to be wrong. Ryle's "Instructions and Descriptions" / Ryle on introspective criteria. Actually the classic counter: self-knowledge of beliefs, motives, emotions is fallible — well documented (self-deception, Nisbett & Wilson on confabulation — but careful about citing; Nisbett & Wilson 1977 "Telling more than we can know" is real). Also Richardson? Let's be careful.
+
+The honest reply: Concede in part. What I give up: the step from (1)-(2) to the universal conclusion; the premise is about a particular class of reports, and "we do not know what it would be for them to be wrong" is not the same as "they cannot be wrong" — the epistemic gap. Actually if I concede too much, what survives? I could argue that the argument's logic applies wherever we lack criteria: for any present mental state, insofar as a subject's attribution is not based on inference from behavior or evidence, there is no criterion of wrongness, hence... Hmm.
+
+Alternative defense: reconstruct the argument so that the conclusion is saved for at least the class of states where the subject's own ascription is not the sort of thing that can be in error. Perhaps argue: the thesis is about "present mental states" and pain is a paradigm; the general principle behind (1) is that first-person present-tense ascriptions are not inferential and hence not evidence-based; where there's no evidence there's no possibility of misjudging evidence. But objections: motives and beliefs, people do make mistakes — but we can say those mistakes are cases where the subject's self-ascription is implicitly a generalization or a hypothesis about dispositions, not a report of a present state. That's a real philosophical move: e.g., "I believe X" often reports a disposition; error there is error about a disposition, not about the present state. But whether the subject is angry: is that a present state? One could say mistakes about anger involve misclassification, which is a mistake about the concept, not the state... That's a stretched defense. Hmm, could be seen as evasive.
+
+I think the honest and strong response: Concede in part. Grant: the argument as it stands commits a fallacy of widening, and also conflates our ignorance of criteria with the impossibility of error. What survives: the restricted claim about present sensory/feeling states like pain, where the premise is plausibly true and the conclusion holds for that class. So the thesis survives only if restricted to states whose ascription requires no criteria — a restriction the argument's own premise (1) licenses but the conclusion overstates.
+
+Test before granting: strongest objection to conceding that the step from pain to other states fails — the objection might be answered by noting that the rationale in (1) is not pain-specific: the point is about the grammar/epistemology of first-person present ascription, which applies to any occurrent state; if we lack criteria for pain we lack them for any state that is directly present to consciousness. Why does that fail? Because for motives, beliefs, emotions the ordinary practice does ask for evidence (we consult behavior, we correct people), so (1) is false for those, and thus the premise doesn't generalize. Good, that's the test.
+
+Word limit 110 words. Let me draft.
+
+Draft:
+
+"Concede in part. I give up the universal conclusion: (3) does not follow. (1) is about one class of ascriptions, and even there 'we do not know what it would be for them to be wrong' records our lack of criteria, not the impossibility of error — a gap that may be merely epistemic. The strongest reply to the objection is that the rationale in (1) is not pain-specific but concerns occurrent states generally; it fails, because for beliefs, motives and emotions the ordinary practice does seek evidence in behavior and does correct speakers, so (1) is simply false there. What survives is the restricted claim about immediate sensory-feeling states like present pain."
+
+Count words: Let me count.
+
+"Concede in part." counts? The marker probably counts within 110; fine.
+
+Let me count body: I(1) give(2) up(3) the(4) universal(5) conclusion(6): (3) does(7) not(8) follow(9). (1) is(10) about(11) one(12) class(13) of(14) ascriptions(15), and(16) even(17) there(18) "we(19) do(20) not(21) know(22) what(23) it(24) would(25) be(26) for(27) them(28) to(29) be(30) wrong(31)" records(32) our(33) lack(34) of(35) criteria(36), not(37) the(38) impossibility(39) of(40) error(41) — a(42) gap(43) that(44) may(45) be(46) merely(47) epistemic(48). The(49) strongest(50) reply(51) to(52) the(53) objection(54) is(55) that(56) the(57) rationale(58) in(59) (1) is(60) not(61) pain-specific(62) but(63) concerns(64) occurrent(65) states(66) generally(67); it(68) fails(69), because(70) for(71) beliefs(72), motives(73) and(74) emotions(75) the(76) ordinary(77) practice(78) does(79) seek(80) evidence(81) in(82) behavior(83) and(84) does(85) correct(86) speakers(87), so(88) (1) is(89) simply(90) false(91) there(92). What(93) survives(94) is(95) the(96) restricted(97) claim(98) about(99) immediate(100) sensory-feeling(101) states(102) like(103) present(104) pain(105).
+
+105 words. Good. Maybe tighten slightly, add "untested" style—no, the test-before-granting is embedded (the strongest reply to the objection and why it fails). Good.
+
+Maybe make it clearer what survives: thesis survives restricted to occurrent sensory states. Fine.
+
+I'll finalize.
