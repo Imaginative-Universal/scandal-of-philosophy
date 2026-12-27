@@ -322,7 +322,7 @@ deleuze-guattari:
     - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
-    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. Both claims are marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
+    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. On 2026-12-27 both models attacked the two claims. Neither found anything against the ninth, which is marked as survived. One found faults in the wording of the seventeenth, which is still marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
 
 functionalism:
   as_of: 2026-12-27
