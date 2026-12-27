@@ -641,6 +641,8 @@ The charges for the Gemini models came to about $3.65, of which about $2.14 went
 
 ## Bibliography
 
+The list gives every work that either side entered among its sources. The affirmative entered Chalmers 2023 and cited it in none of its texts.
+
 - Abdou, Mostafa, Artur Kulmizev, Daniel Hershcovich, Stella Frank, Ellie Pavlick, and Anders Søgaard, 2021, "Can Language Models Encode Perceptual Structure Without Grounding? A Case Study in Color," *Proceedings of the 25th Conference on Computational Natural Language Learning*, 109–132.
 - Aru, Jaan, Matthew E. Larkum, and James M. Shine, 2023, "The feasibility of artificial consciousness through the lens of neuroscience," *Trends in Neurosciences*, 46(12): 1008–1017.
 - Barnes, Eric, 1991, "The Causal History of Computational Activity: Maudlin and Olympia," *The Journal of Philosophy*, 88(6): 304–316.
