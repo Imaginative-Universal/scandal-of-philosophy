@@ -379,7 +379,8 @@ claims:
   consciousness-c22: { for: "87ee4b", label: "Every reason for model experience assumes a grain (withdrawn)" }
   consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain (withdrawn)" }
   consciousness-c34: { for: "933a7e", label: "The four reasons for model experience fail or assume a grain, and an induction in two parts tells against" }
-  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
+  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence (withdrawn)" }
+  consciousness-c37: { for: "8f03a2", label: "Ability and experience each occur without the other, so a machine's ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
   soul-before-descartes-c3: { for: "2640d4", label: "The hard problem is the ancient objection to atomism, and it depends on a premise about matter" }

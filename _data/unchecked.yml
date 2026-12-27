@@ -143,11 +143,13 @@ method:
 transcendental-arguments:
   as_of: 2026-12-27
   quotations:
+    - "Schwitzgebel and Moore 2015, De Brigard 2020, and Hasan 2021 are quoted from the authors’ drafts, which the entry links, and were read there in short pieces through a web reader. They have not been compared with the printed articles."
     - "Davidson 1983 [2001: 146], “belief is in its nature veridical.” Two attempts to find a readable copy failed."
     - "Page numbers from memory: Stroud 1968, pp. 245–247; Strawson 1966, Part Two, ch. 2; Strawson 1985, ch. 1; Stroud 1984, ch. 4; Guyer 1987, Part IV; Kant A366–367; the line numbers in Aristotle."
     - "Page numbers taken from an encyclopedia and not checked against the books: Stroud 1999a, p. 168; Strawson 1985, pp. 21–23; Cassam 1987, pp. 356–357; Glock 2003, pp. 38–39; Sacks 2000, pp. 276–285."
     - "Page numbers in Wright 2004, seen only in a summary of the paper."
   secondhand:
+    - "Martin and Deutscher 1966, reported from De Brigard 2020. The paper was not read, and its last page is given from memory."
     - "Strawson 1959, p. 35; Stroud 1968, p. 255, and 1994; Wittgenstein, *On Certainty* §§115, 341, and 343; Putnam 1981, p. 60."
     - "Foucault 1969 [1972: 127], and the passages of Husserl 1960, §41, and Merleau-Ponty 1945 [1962: xvi] that are paraphrased. The test report (continental-tests-3#sources) matched them against scans."
   works: "Aristotle (the 1908 edition); Descartes 1641 (the Cambridge translation); Heidegger 1927; Horgan and Tienson 2002 (pages); Langton 1998; Plato (page references); Williams 1991; the page ranges of Davidson 1983 and Stroud 1999b."
@@ -425,6 +427,10 @@ consciousness:
     - "For the third question (why people judge that experience cannot be explained), the conditions are recorded as disputed. What the entry knows of who holds them comes from Chalmers 2018, the paper that posed the question; the published replies to it were not read."
     - "Seven claims say who still denies them. The quotations given there were matched through a web reader in the authors' online copies (Chalmers 2007; Chalmers and Jackson 2001; Howell 2015; the abstract of Goff 2011) and in the publisher's record of an abstract (Tononi and Koch 2015). Goff 2017 is named under claim c31 without a quotation matched in his text, so that claim counts as denied by no one until it is."
     - "The argument of section 7.5 (claim c28) was presented as the entry's own until 2026-12-27, when a search for earlier statements found Prinz 2003. The section now credits Prinz and McClelland 2025. The words quoted from both were matched through a web reader, Prinz in a copy on academia.edu and McClelland in the arXiv version, and neither paper was read in full."
+    - "A search of the literature on 2026-12-27 compared the passages marked as the entry's own with earlier work. It was done once, by a language model that could not open most journals. Six claims now name a source they did not name before (Penrose 1994 for c9; Hadid, Jerbi, and Krakauer 2026, VanRullen 2025, and Seth 2025 for c37, which replaces c19; Niikawa 2020 for c5; Shanahan 2025 for c16; Schwitzgebel 2026 for c17; Ludwig 2003 for c32). The words quoted from these were matched through a web reader, and none of the works was read in full."
+    - "Penrose's wording of his third position was matched in search excerpts of lending-only scans of Shadows of the Mind and in Chalmers's review of the book. The chapter is given and the page was not read."
+    - "The sentence quoted from Schwitzgebel 2026 was matched in the draft of October 2025 and not in the published book."
+    - "For claim c3 the search could read no work likely to contain the comparison, so the absence of an earlier statement is not evidence that the comparison is new."
     - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still “claimed”. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
