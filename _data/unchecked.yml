@@ -210,6 +210,7 @@ truth:
     - "The sentence on deconstruction in the section headed “Result” rests on general knowledge and cites no text."
     - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. A second Anthropic model and a model from another company found that the formal statement says what the claim says, and the claim is marked as checked. After an attack its first premise was reworded, and the model from the other company judged that the new wording matches the theorems. No person outside the project has read the file."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
+    - "The statement under the first claim that Williamson (1982) defends a position that denies its conclusion rests on a report in the Stanford Encyclopedia and on the opening of the article. The article itself was not read."
 
 linguistic-turn:
   as_of: 2026-12-27
