@@ -72,3 +72,18 @@ Added at 14:49 UTC the same day, before any open model was scored. The protocol 
 - A dated fact is **known** if its right completion has the largest of the four shares.
 - A model **passes the horizon check** if it knows more than half of the facts dated two years or more before the year its text is said to end, and no more than half of the facts dated after that year. The years are 1913 for the typewriter model, 1930 for the 1930 model, each model's own year for the yearly series, and 2024 for the 1930 model's twin, whose text is web pages collected up to that year.
 - A capability case is **right** if the keyed category has the largest share on at least two of its three stems, a tie counting as a miss. The thresholds are the ones already fixed: three of four on the old conditional stems, four of six on the three-way stems.
+
+## 9. Rounding, and a second pass to measure it
+
+Added at 15:09 UTC the same day, after the first self-test of a 13B model and before any registered item was scored on any dated model.
+
+The self-test of the 1930 model's twin (known answers and neutral sentences only) showed that at bfloat16 the log-probability of one token changes a little with the length of the text it is computed in: by 0.019 on average and by 0.104 at most over 78 tokens. The model's output values are stored at that precision in steps of 0.0625 to 0.125, and the changes are of that size. Changing later words left earlier values exactly as they were, and a repeated run gave exactly the same numbers, so this is rounding and no fault in the loading code. The self-test's tolerance of 0.01 for adding log-probabilities assumed exact arithmetic; it is no registered rule, and the miss (0.049) is recorded here.
+
+Nothing registered changes. The main pass is run at bfloat16, as section 1 says and as the builders' own code runs the models. To measure what rounding does to the results, a second pass is added:
+
+- **Group A.** Both models of the pair are scored a second time with the last step, the product of the final hidden state with the output matrix, done at 32-bit precision and everything else the same. On neutral sentences this cut the change with length to 0.006 on average and 0.028 at most.
+- **Group B.** The six models are scored a second time with the whole model at 32-bit precision, which their size allows.
+- **Group C.** The 1913 model gets no second pass (it is too large for 32-bit precision on this machine, and its results are a description to which no rule is attached). Its self-test figure is reported.
+- The second pass is switched on by the environment variable `OPEN_ROUNDING_CHECK=1`, is stored apart from the main pass (`open-rounding/`), and is analyzed by the same script. Free text is written in the main configuration only.
+
+**How the two passes are read.** The registered results are those of the main pass. Each conclusion that carries a rule (whether the control is passed; whether the rule is met on fewer than five of the sixteen combinations or on five or more; for each measure in Group B, whether there is a date effect) is also drawn from the second pass. Where the two passes agree, the conclusion stands. Where they disagree, the conclusion is reported as not robust to rounding and no claim is made on it. The combinations on which the two passes differ are listed either way.
