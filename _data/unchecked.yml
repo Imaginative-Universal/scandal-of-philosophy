@@ -334,7 +334,7 @@ deleuze-guattari:
     - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
-    - "The ninth claim links to a Lean file. A model from the same company as the author found that the formal statement says what the claim says. No model from another company has audited it, so the claim is still marked as claimed."
+    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. The record of the outside reading is not yet in the repository, so both claims are still marked as claimed. No person outside the project has read the file."
 
 functionalism:
   as_of: 2026-12-27
@@ -450,13 +450,13 @@ disputation:
   notes:
     - "No medieval text was read whole in Latin. The Paris statute of April 1, 1272 is the exception: its three provisions were read in the Chartularium."
     - "The account of the ordinary disputation, the quodlibet, and the degree exercises is the standard one from encyclopedia articles and was not checked against Bazàn et al. 1985 or the statutes."
-    - "Burley's rules for obligations are taken from the Stanford Encyclopedia's report of them. His treatise was not read, and the entry's first claim is a theorem about those rules."
+    - "Burley's rules for obligations, his example, and his rule about proving any compatible falsehood were matched in the English selections of Kretzmann and Stump 1988 (pages 379 to 391), in a scan. The Latin was not read."
     - "Godfrey of Fontaines's quodlibet on the bishop of Paris, the revocation of 1325, and the details of the disputations of Paris, Barcelona, Tortosa, and Leipzig are from memory, with dates confirmed on Wikipedia."
     - "That the Fifth Lateran Council in 1513 ordered teachers of philosophy to refute conclusions contrary to the faith is repeated from the entry on the active intellect, where it is a paraphrase from memory."
     - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
-    - "The second claim links to a Lean file. A model from the same company as the author found that the formal statement says what the claim says. No model from another company has audited it, so the claim is still marked as claimed."
+    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The record of the outside reading is not yet in the repository, so the claim is still marked as claimed."
 
 quaestio-language-model-consciousness:
   as_of: 2026-12-27

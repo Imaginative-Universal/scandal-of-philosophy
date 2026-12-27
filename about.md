@@ -14,7 +14,7 @@ All three questions bear on large language models. These systems are trained on 
 
 The aim is to make progress on these questions, beyond surveying what has been said about them. An entry therefore takes a side. It breaks its conclusion into separate claims, gives the premises of each, and lists the objections it has not answered. It also states the smaller questions that a proof, an experiment, or a close reading could settle, with what would count as an answer.
 {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}
-The reasons for working this way, and the checks planned, are set out in the essay [{{ method.title }}]({{ method.url | relative_url }}).
+The reasons for working this way, and the checks planned, are set out in the essay [{{ method.title }}]({{ method.url | relative_url }}). It opens with a three-minute film on what progress can look like here.
 {% endif %}
 ## Who writes the entries
 
