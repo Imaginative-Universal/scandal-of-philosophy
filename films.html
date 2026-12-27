@@ -1,0 +1,30 @@
+---
+title: Films
+permalink: /films/
+summary: Every film on the site, in one place.
+---
+{%- assign known = "" | split: "" -%}
+{%- for g in site.data.films -%}{%- for f in g.films -%}{%- assign name = f.name | default: f -%}{%- assign known = known | push: name -%}{%- endfor -%}{%- endfor -%}
+{%- assign more = "" | split: "" -%}
+{%- for v in site.data.videos -%}{%- unless v.shown_in or known contains v.name -%}{%- assign more = more | push: v.name -%}{%- endunless -%}{%- endfor -%}
+<p>Short films that go with the entries. Each one explains a single argument or idea in two to four minutes, and the link under it leads to the place in the encyclopedia where the point is argued in full, with its sources and the objections to it.</p>
+<p>Claude, the AI model that drafts the entries, wrote the scripts, and the narration is a synthetic voice. All of the films have captions.</p>
+{% for g in site.data.films %}
+<h2 id="{{ g.heading | slugify }}">{{ g.heading }}</h2>
+<div class="films">{% for f in g.films %}{% include film.html film=f %}{% endfor %}</div>
+{% endfor %}
+{% if more.size > 0 %}
+<h2 id="more">More films</h2>
+<div class="films">{% for f in more %}{% include film.html film=f %}{% endfor %}</div>
+{% endif %}
+<script>
+// Loads a still only when its film comes near the window, and stops one film when another starts.
+const films = [...document.querySelectorAll('.films video')];
+const near = new IntersectionObserver(seen => {
+  for (const { isIntersecting, target } of seen) if (isIntersecting) { target.poster = target.dataset.poster; near.unobserve(target); }
+}, { rootMargin: '600px' });
+for (const film of films) {
+  near.observe(film);
+  film.addEventListener('play', () => films.forEach(other => other !== film && other.pause()));
+}
+</script>

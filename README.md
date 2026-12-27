@@ -145,6 +145,8 @@ The site looks for three files in `assets/video/`: `godel-hilbert.mp4` (H.264 vi
 
 A video can also be listed in `_data/videos.yml` with the slug of an entry and the id of a section. It is then shown at the end of that section, and the text of the entry does not change. With `shown_in: slug#section` it is not shown there, and a link to the section that shows it is printed.
 
+The page `/films/` shows every film in `_data/videos.yml`, in the groups and order of `_data/films.yml`. A film named in no group appears at its end.
+
 ## Disputed questions
 
 An entry can also be a quaestio, in which two sides argue and a third rules. It uses the same file format, with these extra keys:

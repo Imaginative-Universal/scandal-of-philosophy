@@ -50,6 +50,9 @@ blockquote { margin: 1.5rem 0; padding: 0 2rem; }
 
 .plain { padding-top: 2.5rem; }
 .plain > * { max-width: 42rem; }
+.plain > .films { max-width: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2rem 1.75rem; margin: 1.25rem 0 0; }
+.films .video { margin: 0; }
+.films .length { margin-left: .3rem; }
 .az { list-style: none; padding: 0; margin-top: 1.5rem; }
 .az li { padding: .5rem 0; }
 .status { font: 600 .85rem/1 var(--sans); color: var(--mark); white-space: nowrap; margin-left: .35rem; }

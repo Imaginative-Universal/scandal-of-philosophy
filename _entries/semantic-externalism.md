@@ -475,7 +475,7 @@ The first chapter of *Reason, Truth and History* (1981) applies the causal pictu
 
 Putnam's answer is that the supposition "cannot possibly be true, because it is, in a certain way, self-refuting" (1981: 7). Words do not refer by any intrinsic power, and a mental image of a tree no more refers to trees by resembling them than a line traced by an ant in the sand depicts Churchill. Reference requires an appropriate causal connection. The envatted brains have never been connected in that way with trees, brains, or vats. If their word "tree" refers to anything, it refers to what their uses of it are connected with: trees in the image, or "the electronic impulses that cause tree experiences," or the features of the program responsible for those impulses (1981: 14). The same holds for "brain" and "vat." So when an envatted brain thinks "we are brains in a vat," it thinks something about vats in the image or about states of the machine, and what it thinks is false, since it is not a brain in a vat in the image. The beings in that world "cannot think or say that they are brains in a vat" (1981: 8). Putnam concludes:
 
-> So, if we are brains in a vat, then "We are brains in a vat" is false. So it is (necessarily) false. (1981: 15)
+> In short, if we are brains in a vat, then "We are brains in a vat" is false. So it is (necessarily) false. (1981: 15)
 
 The argument has been reconstructed in several ways (Brueckner 1986, 1992; Tymoczko 1989; Wright 1992; Warfield 1998; McKinsey 2018 and Ebbs 2025 survey them). The simplest version has two premises:
 
