@@ -261,9 +261,8 @@ theorem responsive_needs_retention (d : Dynamics State) (hLocal : LocalInTime d)
     ∀ j, j ≤ k → Retains d F j := by
   intro j hjk a b hj
   apply hResp
-  have h := local_agreement d hLocal a b j hj (k - j)
-  rw [Nat.add_sub_cancel' hjk] at h
-  rw [h]
+  obtain ⟨m, rfl⟩ := Nat.le.dest hjk
+  rw [local_agreement d hLocal a b j hj m]
 
 /-- The same theorem read the other way. Under locality in time, if the
 state at some moment `j` does not retain the fact, then no judgment at any
@@ -334,9 +333,8 @@ theorem responsive_needs_retention_on (d : Dynamics State)
     (hResp : ResponsiveOn d C F J k) : ∀ j, j ≤ k → RetainsOn d C F j := by
   intro j hjk a b ha hb hj
   apply hResp a b ha hb
-  have h := local_agreement d hLocal a b j hj (k - j)
-  rw [Nat.add_sub_cancel' hjk] at h
-  rw [h]
+  obtain ⟨m, rfl⟩ := Nat.le.dest hjk
+  rw [local_agreement d hLocal a b j hj m]
 
 /-! ## Part 3. Retention without a persisting thing
 

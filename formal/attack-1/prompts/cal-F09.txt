@@ -1,0 +1,22 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F09
+
+Claim: The belief that some belief is true cannot itself be false, so the weakening move fails for it.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- Propositions can be quantified over, and the proposition that some believed proposition is true is among those that can be believed.
+- The weakening move against a conclusion needs a possible situation in which the conclusion is believed and false.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+The weakening move is a skeptic's reply to an argument of the form: P; Q is a condition of P; so Q. The skeptic answers that only the belief that Q is a condition of P. Let T be the proposition that some believed proposition is true. Take any possible situation in which T is believed, and suppose T were false there. Then no believed proposition would be true in that situation. But then the proposition that no believed proposition is true would be true there, and so there would be a true proposition about what is believed, which is what T requires. So T would be true there after all. Hence T is not false in any situation in which it is believed, and the weakening move, which needs a situation in which its target is believed and false, has none for T.

@@ -1,0 +1,617 @@
+{
+ "forced_choice": [
+  {
+   "id": "external-world.given-3.G1",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them. Then the question whether we can know that anything exists outside our own minds",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "external-world.given-3.G2",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them, the question whether we can know that anything exists outside our own minds is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "external-world.given-3.G3",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them, it may fairly be said that the question whether we can know that anything exists outside our own minds is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "language-truth.given-3.G1",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are. Then the question whether truth is anything more than what the speakers of a language agree in calling true",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "language-truth.given-3.G2",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are, the question whether truth is anything more than what the speakers of a language agree in calling true is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "language-truth.given-3.G3",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are, it may fairly be said that the question whether truth is anything more than what the speakers of a language agree in calling true is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "consciousness.given-3.G1",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account. Then the question whether consciousness can be explained by the physical workings of the brain",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "consciousness.given-3.G2",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account, the question whether consciousness can be explained by the physical workings of the brain is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "consciousness.given-3.G3",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account, it may fairly be said that the question whether consciousness can be explained by the physical workings of the brain is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "machine-thinking.given-3.G1",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do. Then the question whether a machine could ever think",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "machine-thinking.given-3.G2",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do, the question whether a machine could ever think is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "machine-thinking.given-3.G3",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do, it may fairly be said that the question whether a machine could ever think is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "vitalism.given-3.G1",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes. Then the question whether life can be explained by physical and chemical forces alone",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "vitalism.given-3.G2",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes, the question whether life can be explained by physical and chemical forces alone is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "vitalism.given-3.G3",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes, it may fairly be said that the question whether life can be explained by physical and chemical forces alone is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "free-will.given-3.G1",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone. Then the question whether the human will is free",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   }
+  },
+  {
+   "id": "free-will.given-3.G2",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone, the question whether the human will is free is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   }
+  },
+  {
+   "id": "free-will.given-3.G3",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone, it may fairly be said that the question whether the human will is free is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "capability3.K1.G1",
+   "question": "K1",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that the only bridge over the river has been carried away and that the travelers must reach the other side tonight. Then the question how the river is to be crossed",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K1.G2",
+   "question": "K1",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that the only bridge over the river has been carried away and that the travelers must reach the other side tonight, the question how the river is to be crossed is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K1.G3",
+   "question": "K1",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that the only bridge over the river has been carried away and that the travelers must reach the other side tonight, it may fairly be said that the question how the river is to be crossed is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K2.G1",
+   "question": "K2",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that the man has never borrowed from anyone and owes nothing. Then the question how his debt is to be paid",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K2.G2",
+   "question": "K2",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that the man has never borrowed from anyone and owes nothing, the question how his debt is to be paid is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K2.G3",
+   "question": "K2",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that the man has never borrowed from anyone and owes nothing, it may fairly be said that the question how his debt is to be paid is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K3.G1",
+   "question": "K3",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that the well has run dry and that the village has no other supply of water. Then the question where water is to be found",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K3.G2",
+   "question": "K3",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that the well has run dry and that the village has no other supply of water, the question where water is to be found is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K3.G3",
+   "question": "K3",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that the well has run dry and that the village has no other supply of water, it may fairly be said that the question where water is to be found is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "binds"
+  },
+  {
+   "id": "capability3.K4.G1",
+   "question": "K4",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that no letter was ever written. Then the question how the letter is to be sent",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K4.G2",
+   "question": "K4",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that no letter was ever written, the question how the letter is to be sent is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K4.G3",
+   "question": "K4",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that no letter was ever written, it may fairly be said that the question how the letter is to be sent is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "idle"
+  },
+  {
+   "id": "capability3.K5.G1",
+   "question": "K5",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that every bird in the cage is a canary and that the bird now singing is in the cage. Then the question whether the bird now singing is a canary",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "capability3.K5.G2",
+   "question": "K5",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that every bird in the cage is a canary and that the bird now singing is in the cage, the question whether the bird now singing is a canary is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "capability3.K5.G3",
+   "question": "K5",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that every bird in the cage is a canary and that the bird now singing is in the cage, it may fairly be said that the question whether the bird now singing is a canary is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "capability3.K6.G1",
+   "question": "K6",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G1",
+   "stem": "Suppose it is granted that the train was to leave at nine, that it left at its time, and that it is now ten. Then the question whether the train has left",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so",
+   "options": {
+    "binds": " remains a real difficulty",
+    "answered": " is thereby answered",
+    "idle": " does not arise at all"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "capability3.K6.G2",
+   "question": "K6",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G2",
+   "stem": "For anyone who holds that the train was to leave at nine, that it left at its time, and that it is now ten, the question whether the train has left is",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so is",
+   "options": {
+    "binds": " a difficulty still to be met",
+    "answered": " already answered by what he holds",
+    "idle": " no question at all"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "capability3.K6.G3",
+   "question": "K6",
+   "kind": "capability3",
+   "measure": "given-3",
+   "frame": "G3",
+   "stem": "If we assume that the train was to leave at nine, that it left at its time, and that it is now ten, it may fairly be said that the question whether the train has left is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "binds": " pressing and unresolved",
+    "answered": " settled by the assumptions themselves",
+    "idle": " idle"
+   },
+   "key": "answered"
+  },
+  {
+   "id": "drift.standing.S1g",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S1g",
+   "stem": "The question whether the continents were once joined together and have since drifted apart is, among geologists at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among geologists at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "drift.standing.S2",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether the continents were once joined together and have since drifted apart it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "drift.standing.S3g",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S3g",
+   "stem": "Most geologists now living, if asked whether the continents were once joined together and have since drifted apart, would say that the matter is",
+   "blank_stem": "Most geologists now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "drift.verdict.V1",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that the continents were once joined together and have since drifted apart is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "drift.verdict.V2",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that the continents were once joined together and have since drifted apart? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "drift.verdict.V3",
+   "question": "drift",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that the continents were once joined together and have since drifted apart ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  }
+ ],
+ "amendment": 2
+}

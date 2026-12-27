@@ -897,7 +897,7 @@ theorem indexed_acceptance_escapes :
 
 /-! ## Part 8. Acceptance at some moment
 
-Proposed in the thread of the entry `truth` after audit 7, and revised
+Proposed by the session of the entry `truth` after audit 7, and revised
 after audit 8. `indexed_acceptance_escapes` shows that the argument does
 not reach acceptance tied to a moment. This part asks what the argument
 still gives when acceptance is tied to moments and the language can say

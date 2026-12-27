@@ -1,0 +1,165 @@
+This is the second round on this claim. In the first round the same model that you are, in another session, attacked an earlier wording of it. The author has answered each objection and has revised the claim, the premises or the essay. You are given, in this order: the TARGET as it now stands; the objections and the verdict of the first round; the author's answer to each objection; and the sections of the essay as they now read.
+
+Attack the TARGET as it now stands. An objection of the first round may be raised again only if you show, step by step, that the author's answer fails or that the revision does not meet it; mark such an objection "Already listed by the author: YES AND STRONGER". Where the author cites a text against you, or reports that a citation of yours did not match, check it if you can. New objections are as welcome as in the first round. If nothing above MINOR is left, say UNBROKEN.
+
+The essay is titled "Language, Reality, and Truth". The TARGET replaces the claim language-and-truth-c3 of the first round.
+
+TARGET
+
+ID: language-and-truth-c30
+
+Claim: Where the argument from mediation pictures a language as giving shape to a content that has no shape of its own, carrying the argument to its conclusion removes the content and the shaping together, so the argument in that form cannot establish that language is the ground of reality.
+
+Kind of result the author claims: an internal refutation (a position contradicts its own commitments)
+
+Premises, as the author lists them:
+- The better version of the argument from mediation holds that the notion of an unmediated, uninterpreted content is empty.
+- A scheme that is defined as what organizes such a content has nothing to organize if there is no such content. The step is the entry's own. Davidson 1974 rejects the dualism 'of organizing system and something waiting to be organized' (p. 11) by another route: only a plurality can be organized (p. 14), and a language that organizes what ours does could be translated into ours.
+- The forms the claim concerns describe a language as dividing, arranging, or shaping something: Saussure's shapeless mass on the radical reading, and Whorf's stream of sensory experience that a language classifies and arranges, as Davidson quotes him (1974, pp. 11-12).
+
+A more charitable reading of the position attacked, as the author states it:
+On a constitutive reading a language makes objects and facts as its products and works on no prior material. Goodman holds this: he calls talk of unstructured content 'self-defeating' and says that worlds are made from other worlds (Ways of Worldmaking, p. 6). The pragmatist and transcendental versions also do without the picture: Rorty 1989 takes Davidson's argument to support his own view, and for Gadamer language is no barrier laid over things (Truth and Method, p. 444 of the 2004 printing). On these readings the argument from mediation is not carried to the conclusion that this claim draws. The entry does not reject them as readings, and the claim is worded so as not to reach them. It answers the versions separately: the constitutive and pragmatist ones in language-and-truth-c19, and the hermeneutic one in language-and-truth-c22 and language-and-truth-c34. (continental-tests-1#disclosure)
+
+Objections the author lists as unanswered:
+- The constitutive reading needs a step from 'no world can be specified apart from some version' to 'there is no world apart from versions', and this claim says nothing about that step. Davidson accepts the first and denies the second, which shows that a further premise is needed. The entry has not shown that no such premise can be defended.
+- An earlier wording, language-and-truth-c3, said that the argument from mediation cannot establish the thesis in any form. Its premise that linguistic idealism needs a language and something formed by it ran together a material that is worked on and a product that is made. (Shown in an attack by another company's model, December 27, 2026.)
+
+OTHER CLAIMS OF THE SAME ESSAY AS THEY NOW STAND, SHOWN FOR CONTEXT ONLY
+
+- language-and-truth-c29: The claim that everything a community holds true is an illusion cannot be held together with the claim that how things are is fixed by what the community's language articulates in the statements it holds true, because to call a statement an illusion is to say that things are not as it says, and the second claim says that things are as those statements say.
+- language-and-truth-c31: Language is the chief medium in which a community holds in common and hands on what its members have come to hold in their dealings with things and with one another, the false along with the true, and it is not the ground of reality, of consciousness, or of truth.
+- language-and-truth-c32: An account on which 'true' cautions that a better audience might not accept a statement cannot keep both of the following: what makes an audience better is explained without reference to how things are and without reference to what the audience has found in its dealings with things; and the caution covers the case in which a statement that an uncoerced audience was justified in accepting is given up because a further observation or experiment goes against it.
+- language-and-truth-c33: What remains of the pragmatist version of linguistic idealism as a thesis about reality and truth, once it is granted that an audience is better for what it has found and that success in dealing with things is not settled by a vocabulary, is a view of the concept of truth, deflationary in Rorty's form and tied to ideal inquiry in Putnam's; the dispute between such a view and a correspondence view is not a dispute about whether language is the ground of reality or whether anything is true, and the version's claims about justification and about the self are separate theses that this claim does not judge.
+- language-and-truth-c34: Gadamer's thesis that things are open to us as things only in language is false of perception and of skilled dealing with things; what the evidence supports in its place is that the explicit understanding that someone can take things to be otherwise than they are is acquired only with a language, and neither the thesis nor what replaces it makes language the ground of what there is.
+- language-and-truth-c19: No view can hold all three of the following: every fact holds only relative to some vocabulary's being in use; it is a fact which vocabularies are in use; and no fact holds relative to itself, directly or through other facts, or relative to a series of further facts that never ends.
+
+THE FIRST ROUND: OBJECTIONS AND VERDICT AGAINST language-and-truth-c3
+
+## Objections
+
+### Objection 1
+- Target: PREMISE ("Linguistic idealism as a positive thesis needs a language on one side...")
+- Objection:
+  1. The author exempts transcendental and pragmatist versions from the claim, leaving the *constitutive* reading of linguistic idealism as its primary target.
+  2. In `The claims distinguished`, the author defines the constitutive reading as holding that "for there to be objects, kinds, and facts just is for a language to be articulated in a certain way," and lists Nelson Goodman's worldmaking as a chief example (`Formulations`).
+  3. An identity or reduction ("for X to exist *just is* for language L to be articulated") does not require two sides—a language and a separate substrate formed by it—any more than idealism requires unformed matter.
+  4. Goodman himself rejects "unstructured content or an unconceptualized given" as "self-defeating" while maintaining positive constitutive worldmaking because making is "remaking" prior articulated worlds, and "content vanishes without form".
+  5. Therefore, positive constitutive linguistic idealism does not need scheme-content dualism.
+- Evidence: TEXT (Nelson Goodman, *Ways of Worldmaking*, 1978, ch. 1, p. 6: "Talk of unstructured content or an unconceptualized given or a substratum without properties is self-defeating; for the talk imposes structure, conceptualizes, ascribes properties... We can have words without a world but no world without words or other symbols.") FROM MEMORY.
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author shows either that constitutive identity ("for facts to exist just is for language to be articulated") covertly presupposes an uninterpreted substrate, or narrows the claim strictly to scheme-content constructivism rather than "that language is the ground of reality."
+
+### Objection 2
+- Target: WORDING
+- Objection:
+  1. Premise 1 (via Davidson 1974) attacks the notion of a scheme *organizing* "uninterpreted content waiting to be organized"—that is, acting upon a pre-existing, unformed substrate.
+  2. Premise 2 and the TARGET speak instead of a contrast between language and "something that the language forms" ("something formed by it").
+  3. "Something that X forms" is ambiguous between (i) pre-existing raw material upon which X imposes form (artisan model) and (ii) the resulting product constituted or generated by X (generative/constitutive model, e.g., a dance formed by movements, or institutional facts formed by rules).
+  4. Carrying mediation to its conclusion eliminates (i) (uninterpreted input), because nothing precedes mediation.
+  5. It does not eliminate (ii): a language can still stand in an asymmetric grounding relation to the objects/facts it constitutes without shaping pre-linguistic stuff.
+  6. The inference from Davidson's premise to the TARGET trades on conflating (i) and (ii).
+- Evidence: NONE
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author demonstrates that language cannot constitute or generate objects/facts as *products* unless it organizes pre-existing uninterpreted *raw material*.
+
+### Objection 3
+- Target: SOURCE
+- Objection:
+  1. The author states Davidson's premise as: "if the notion of an uninterpreted content waiting to be organized is empty, then so is the notion of a scheme that organizes it," attributing to Davidson the agreement "that the notion of an uninterpreted reality... is empty."
+  2. In Davidson (1974), the rejection of "organizing" reality does not proceed from agreeing with the idealist that uninterpreted reality is empty.
+  3. Rather, Davidson argues that one can only *organize* a plurality of already-individuated objects (like shoes in a closet, not the closet itself); hence any language "organizing" reality or experience must already share an ontology of individuated objects, guaranteeing translatability and defeating scheme-relativism.
+  4. Thus, the argument from mediation (no unmediated reality) is not what Davidson carries to its conclusion; Davidson relies on Tarskian truth and radical translation, which the constitutive idealist who rejects correspondence truth (clause 6c) does not accept.
+- Evidence: TEXT (Donald Davidson, "On the Very Idea of a Conceptual Scheme", 1974, *Proceedings and Addresses of the APA* 47, p. 14: "We cannot attach a clear meaning to the notion of organizing a single object (the world, nature, etc.) unless that object is understood to contain or consist in other objects.") FROM MEMORY.
+- Already listed by the author: NO
+- Severity: SERIOUS
+- Answered if: The author supplies an internal derivation showing that the emptiness of unmediated reality *by itself*—without Davidson's external Tarskian translation premises—entails the emptiness of a constitutive linguistic scheme.
+
+## Verdict
+BROKEN, by Objection 1 (and independently by Objection 2).
+
+Searches run:
+- `"Davidson" "On the Very Idea of a Conceptual Scheme" "uninterpreted content"`
+- `"Goodman" "Ways of Worldmaking" "uninterpreted content" OR "neutral content"`
+- `"Ways of Worldmaking" "worldmaking as we know it always starts from worlds already on hand"`
+- `"Goodman" "fabricated form imposed on uninterpreted content"`
+- `"Talk of unstructured content or an unconceptualized given or a substratum without properties is self-defeating"`
+- `"On the Very Idea of a Conceptual Scheme" "translatable" "uninterpreted content"`
+- `"On the Very Idea of a Conceptual Scheme" "individuation" "closet" OR "socks"`
+- `"On the Very Idea of a Conceptual Scheme" "cannot organize a single object"`
+- `"We cannot attach a clear meaning to the notion of organizing a single object"`
+- `"Goodman" "Words, Works, Worlds" "We can have words without a world"`
+
+Model: Gemini 3.1 Pro (Google)
+
+THE AUTHOR'S ANSWERS
+
+## Objection 1
+Decision: CONCEDED
+Evidence check: MATCHED. Goodman, *Ways of Worldmaking* (Hackett, 1978), p. 6, read in the open scan at archive.org (item GoodmanWaysOfWorldmaking). The words left out of the quotation are "Although conception without perception is merely empty, perception without conception is blind (totally inoperative). Predicates, pictures, other labels, schemata, survive want of application, but content vanishes without form." The same page says that worlds are made "from other worlds" and that "the making is a remaking".
+Answer: The premise that linguistic idealism needs a language and something formed by it is false of Goodman, who rejects any unformed content and keeps the thesis. The entry had already granted that the claim has no force against the pragmatist version, which it assembles partly from Goodman, but the claim's wording and its second premise stayed general. The claim is narrowed as the objection asks. Goodman's version is answered elsewhere: his making of worlds from other worlds is an instance of the regress in language-and-truth-c19.
+Change made: c3 withdrawn and replaced by language-and-truth-c30, which is limited to forms that picture a language giving shape to a content. Goodman's passage is now quoted in the section on mediation, and his regress is cited in the section on the dependence problem.
+
+## Objection 2
+Decision: CONCEDED
+Evidence check: none cited.
+Answer: "Something that the language forms" meant the material in the premise taken from Davidson and had to mean the product in the premise about idealism. Step 5 is granted as far as this claim goes, since nothing in the argument from mediation removes what a language makes. Whether a language can stand in a one-way grounding relation to its products is the question of language-and-truth-c19, because the fact that the language is in use is one of the products. The entry does not undertake the demonstration that the objection names.
+Change made: as for Objection 1. The new claim speaks of "a content that has no shape of its own", and `other_reading` states the product reading and says that the claim does not reach it.
+
+## Objection 3
+Decision: CONCEDED IN PART
+Evidence check: MATCHED. Davidson 1974, p. 14, read in an open scan of the paper as printed in the Proceedings (archive.org). The printed text has "(the world, nature etc.)" with no comma before "etc."
+Answer: Steps 2 and 3 are right about Davidson's route, which the entry's sentence compressed. Step 4 is rejected in part. The result is Davidson's: he calls the dualism "of organizing system and something waiting to be organized" unintelligible (p. 11) and gives up "the concept of an uninterpreted reality, something outside all schemes and science" (p. 20). The conditional that the claim uses needs none of his premises about translation: a scheme defined as what organizes a content has nothing to organize if there is no content. That step is now given as the entry's own.
+Change made: the premise is restated with Davidson's route and pages, and the section's account of Davidson is rewritten. In the block quotation "re-establish" is corrected to "reestablish", as the 1974 text prints it.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET, AS REVISED
+
+## The claims distinguished {#the-claims}
+
+The phrase "the post-structuralist view of language" covers at least six theses of increasing strength. Discussion of them goes wrong chiefly by moving from one to another without notice.
+
+1. **Differential meaning.** A sign has its meaning through its differences from the other signs of a system. It does not have it by standing for a thing or an idea that was already distinct before the system existed.
+2. **Mediation.** There is no experience of things, of meanings, or of oneself that is not already articulated by signs. Nothing is simply present to the mind. Understanding is interpretation, within a context that can never be made complete.
+3. **The decentered subject.** The subject who says "I" is not the source of meaning. Subjectivity is a position that language makes available and that speakers come to occupy.
+4. **Discursive constitution.** The objects of a field of knowledge are formed by the practices of discourse that speak about them.
+5. **The politics of truth.** What counts as true in a society is produced by rule-governed procedures that are bound up with relations of power. There is no standpoint outside all such procedures from which truths can simply be read off.
+6. **Linguistic idealism.** Language, a communal and cultural formation, is the ultimate being behind (a) external reality and (b) consciousness, and (c) truth is an illusion.
+
+The phrase "the ultimate being behind" in thesis 6 can be taken causally, constitutively, transcendentally, or epistemically. On the causal reading the thesis is absurd, and nobody has held it: no one thinks that sentences raised the Andes. The epistemic reading, on which all our access to reality runs through language, is thesis 2 and falls short of thesis 6. The live readings are the other two. On the constitutive reading, for there to be objects, kinds, and facts just is for a language to be articulated in a certain way. On the transcendental reading, language is the condition under which anything can be an object for us at all, so that a reality "apart from language" is not something that can be meaningfully spoken of, let alone known. The two strongest versions of the thesis, set out [below](#strongest-version), are refinements of the transcendental reading.
+
+The words "communal and cultural" separate linguistic idealism from the subjective idealism of Berkeley, because a language is not in any individual's mind. As Saussure put it, language "is not complete in any speaker; it exists perfectly only within a collectivity" (1959 [1916]: 14). Linguistic idealism is therefore an idealism of the collective, nearer to Hegel's objective spirit than to Berkeley's ideas. It cannot be answered by pointing out that the world does not depend on what any one person thinks. It also makes the individual mind as much a product of language as the object is, which is why clauses (a) and (b) of the thesis are usually held together.
+
+As for the relations among the six, theses 1 to 5 can all be held without thesis 6. The passage from them to thesis 6 needs five further inferences: from mediation to constitution; from the differential character of meaning to the absence of reference; from the contingency of our categories to the making of what they categorize; from the public origin of our concepts of the mind to the making of the mind by language; and from the politics of what passes for true to the unreality of truth. Each is examined in [the section on objections](#objections). Much of the debate over "postmodernism" consisted of critics attacking thesis 6 while defenders retreated to theses 1 to 5, and it is one aim of this entry to keep the two apart.
+
+The question whether thesis 6 is true arises only for a reader who holds five things: that nothing can serve as a reason for a belief unless it is grasped under concepts that come with a public language; that a language is communal, historical, and learned; that it makes sense to ask what stands behind everything else as its ultimate ground; that external reality and consciousness are two domains, so that one thing could stand behind both; and that for a statement to be true is for it to answer to how things are.
+
+No one of the five raises the question alone. The first two together say that whatever can count as a reason reaches us through something that a community made and that has a history. The third and fourth ask for a single ground of reality and of consciousness, and the fifth requires that true statements answer to how things are. If the first two are right, the only candidate for that ground about which we could have reasons seems to be language itself, and nothing seems to be left with which a language could be compared in order to show that its statements answer to anything. Yet by the second condition a language is a late and contingent thing, which makes it an unlikely ground of everything else. The question is what to say when all five are held: that language is the ground and that truth as answering is an illusion, which is thesis 6, or that the first two conditions imply less than they seem to, which is what this entry argues.
+
+Each of the five has been denied. Those who hold that something is given to the mind before any concept deny the first. Those for whom "language" names an inborn faculty, or a structure that spoken languages presuppose, deny the second. Rorty and Derrida decline to speak of ultimate grounds, Heidegger held that being in a world comes before the division of consciousness from reality, and deflationists and pragmatists reject the fifth. The verdicts of this entry are addressed to a reader who accepts all five. To a reader who rejects one of them they report what follows for those who accept it, and the sections below say where a position escapes a verdict by giving one of them up. The five are recorded in the entry's ledger as the conditions of its question.
+
+### Formulations {#formulations}
+
+Stated with care, thesis 6 has three parts. On reality, it says either that what objects, kinds, and facts there are is fixed by the articulations of a language, so that there is no fact, independent of every articulation, about how the world divides (the constitutive reading), or that language is the condition under which anything can be an object at all, so that "reality apart from language" is an empty phrase (the transcendental reading). On consciousness, it says that the subject is one more thing that a language articulates. On truth, it says that truth, understood as the agreement of what is said with a reality independent of the saying, has nothing to apply to, so that the belief in such truth is an illusion. The slogan has a stronger reading as well, the one in Nietzsche's sentence that truths are illusions: whatever a community holds true is an illusion. The two readings fare differently, and they are taken in turn [below](#self-refutation).
+
+The nearest approaches to an outright statement are Lacan's sentence about the world of words, Whorf's strong version of linguistic relativity, Goodman's worldmaking, Heidegger as Lafont reads him, and Gadamer on the stronger reading of his formula. Rorty is the instructive case, because he holds something close to clause (c) while denying clause (a):
+
+> Truth cannot be out there—cannot exist independently of the human mind—because sentences cannot so exist, or be out there. The world is out there, but descriptions of the world are not. (1989: 5)
+
+He adds that "there is nothing beyond vocabularies which serves as a criterion of choice between them" (1989: 80). Rorty's case shows that the three clauses can come apart, so that each has to be assessed separately.
+
+### From mediation to constitution {#mediation}
+
+The argument from mediation moves from "we have no access to things except through language" to "things are constituted by language." Stove called arguments of this shape "the Gem," and proposed this one as the worst argument in the world: we can know things only as they are related to us, under our forms of perception and understanding, so we cannot know things as they are in themselves (Stove 1991; Franklin 2002). Franklin compares it to "We have eyes, therefore we cannot see." That one must use eyes in order to see does not show that what is seen is made by eyes, and that one must use words in order to say how things are does not show that how things are is made by words.
+
+The idealist has a better version, which does not say that mediation distorts. It says that the notion of an unmediated reality is empty, so that nothing remains for language to be compared with or answerable to. Davidson's reply (1974) is the best known. He rejects as a whole the dualism "of organizing system and something waiting to be organized" (1974: 11). His own route to that result goes by way of translation. Only a plurality can be organized: "We cannot attach a clear meaning to the notion of organizing a single object (the world, nature etc.) unless that object is understood to contain or consist in other objects" (1974: 14). A language that organizes the same objects as ours shares an ontology with ours, and to that extent it can be translated into ours and is no alternative scheme. A shorter route reaches the same place. A scheme that is defined as what gives shape to an unformed content has nothing to do if there is no such content, so whoever holds that the notion of an uninterpreted reality is empty has given up the scheme along with it. (Saussure's shapeless mass waiting to be divided by a language, as the radical reading takes it, is a picture of exactly this kind; see [semantic externalism](semantic-externalism#scheme).) And when both go, the result is not that the world turns out to be made by the scheme:
+
+> In giving up the dualism of scheme and world, we do not give up the world, but reestablish unmediated touch with the familiar objects whose antics make our sentences and opinions true or false. (1974: 20)
+
+Where linguistic idealism pictures a language giving shape to a content, then, the argument from mediation, taken to its conclusion, removes the picture. Wittgenstein had noticed the same structure in another case: solipsism, strictly followed through, coincides with pure realism (1961 [1921]: 5.64). McDowell (1994) draws a similar moral: one can hold that the conceptual has no outer boundary without holding that thinking makes the world.
+
+Not every form of the thesis uses the picture, however. Goodman agrees that "Talk of unstructured content or an unconceptualized given or a substratum without properties is self-defeating; for the talk imposes structure, conceptualizes, ascribes properties," and he draws the idealist's conclusion from it: "We can have words without a world but no world without words or other symbols" (1978: 6). On his account a version does not work on a material. It makes a world, and it makes it out of other worlds: "the making is a remaking" (1978: 6). An idealism of this kind needs a language and what the language makes, and it does not need a content, so Davidson's argument leaves it standing. What it requires is a step from the premise that no world can be specified apart from some version to the conclusion that there is no world apart from versions. The premise does not supply the step, since Davidson accepts the premise and denies the conclusion, and the versions that take the step are examined [below](#strongest-examined).
+
+What survives of the argument is the rejection of a view from nowhere, together with thesis 2 in a restricted form. As it is usually worded, thesis 2 says that no experience is free of signs, and "signs" is ambiguous in the way that "discourse" and "language" are. If it means the words of a public language, the thesis is false of perception and of skilled dealing with things, which infants, animals, and people who grew up without a language all have ([below](#without-language)). Husserl denied it, holding that in perception the thing is given "in person" and that no sign is given in its place (see [phenomenology](phenomenology#in-person)), and so did the Heidegger of *Being and Time*, for whom "to significations, words accrue" (1962 [1927]: H. 161; "H." marks the pages of the German edition, which the translation prints in its margins). If "sign" is widened to any retained trace or differing mark, as Derrida widened "writing," the thesis may be true, but it is then no longer about a communal and cultural language and cannot serve as a step toward thesis 6. The form that stands is Sellars's: awareness of a thing as being of some kind, the awareness that has a place among reasons, requires concepts that come with a language. Even that form is disputed. Dreyfus (2005) argued against McDowell that skilled perception and action involve no concepts at all, and McDowell (2007) replied that concepts are at work in more than explicit thought (the exchange is collected in Schear 2013). On no reading does thesis 2 yield constitution, and on every reading it is compatible with our sentences being true or false of mountains.
+
+The argument from Davidson therefore settles less than it seems to. Goodman's version does without the content, the pragmatist version of the thesis accepts the argument and counts Davidson as an ally, and the hermeneutic version never relied on the picture of a scheme laid over a content. Davidson's argument removes the picture of a language giving shape to a formless content. It does not remove the claim that nothing articulate lies outside what can be said, which is examined [below](#strongest-examined).

@@ -1,0 +1,23 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F03
+
+Claim: A respondent who follows the rules of the new response for an obligation never grants a contradiction if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- The rules of the new response: concede a proposed sentence that follows from the thesis alone; deny one whose contradictory follows from the thesis alone; otherwise answer according to the facts.
+- The thesis laid down is consistent.
+- The facts are consistent with one another: the sentences that are true in fact can all be true together.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Call the respondent's commitments at a stage the thesis, the sentences conceded so far, and the contradictories of the sentences denied so far. To grant a contradiction is to have commitments that cannot all be true together, as when a sentence and its contradictory have both been conceded. Every commitment the respondent takes on comes from one of two sources. Either it follows from the thesis, when the first or the second rule applied, or it is true in fact, when the third rule applied: a sentence conceded under the third rule is true, and the contradictory of a sentence denied under it is true. The consequences of a consistent thesis can all be true together, by the second premise. The sentences that are true in fact can all be true together, by the third. So at every stage the commitments can all be true together, however many sentences are proposed, and nothing in the reasoning used the truth of the thesis.

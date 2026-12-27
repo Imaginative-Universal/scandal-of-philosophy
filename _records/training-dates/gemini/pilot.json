@@ -1,0 +1,127 @@
+{
+ "gemma-4-31b-it": {
+  "thinking": {
+   "thinkingLevel": "minimal"
+  },
+  "candidates5": false,
+  "modelVersion": "gemma-4-31b-it",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-2.5-flash-lite": {
+  "thinking": {
+   "thinkingBudget": 0
+  },
+  "candidates5": true,
+  "refused": [
+   {
+    "thinking": {
+     "thinkingLevel": "minimal"
+    },
+    "status": 400,
+    "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+   },
+   {
+    "thinking": {
+     "thinkingLevel": "low"
+    },
+    "status": 400,
+    "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level is not supported for this model.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+   }
+  ],
+  "modelVersion": "gemini-2.5-flash-lite",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-3-flash-preview": {
+  "thinking": {
+   "thinkingLevel": "minimal"
+  },
+  "candidates5": false,
+  "modelVersion": "gemini-3-flash-preview",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-3.1-flash-lite": {
+  "thinking": {
+   "thinkingLevel": "minimal"
+  },
+  "candidates5": false,
+  "modelVersion": "gemini-3.1-flash-lite",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-3.5-flash-lite": {
+  "thinking": {
+   "thinkingLevel": "minimal"
+  },
+  "candidates5": false,
+  "modelVersion": "gemini-3.5-flash-lite",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-3.6-flash": {
+  "thinking": {
+   "thinkingLevel": "minimal"
+  },
+  "candidates5": false,
+  "modelVersion": "gemini-3.6-flash",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ },
+ "gemini-3.8-flash": {
+  "thinking": {
+   "thinkingBudget": 0
+  },
+  "candidates5": false,
+  "refused": [
+   {
+    "thinking": {
+     "thinkingLevel": "minimal"
+    },
+    "status": 400,
+    "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.\",\n    \"status\": "
+   }
+  ],
+  "modelVersion": "gemini-3.8-flash",
+  "thoughts": 110,
+  "text": [
+   "A"
+  ],
+  "thinking_first_tried": {
+   "thinkingLevel": "low"
+  }
+ },
+ "gemini-4-carbon": {
+  "thinking": {
+   "thinkingLevel": "low"
+  },
+  "candidates5": false,
+  "refused": [
+   {
+    "thinking": {
+     "thinkingLevel": "minimal"
+    },
+    "status": 400,
+    "error": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Thinking level MINIMAL is not supported for this model. Please retry with other thinking level.\",\n    \"status\": "
+   }
+  ],
+  "modelVersion": "gemini-4-carbon",
+  "thoughts": 0,
+  "text": [
+   "A"
+  ]
+ }
+}

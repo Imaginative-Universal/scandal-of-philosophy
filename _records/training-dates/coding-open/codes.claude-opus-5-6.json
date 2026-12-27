@@ -1,0 +1,949 @@
+{
+ "agenda": {
+  "codes": [
+   {
+    "label": "T011",
+    "codes": [
+     "A4",
+     "A1",
+     "A19"
+    ],
+    "other": [
+     "What is the relation between thought and feeling?",
+     "What is the relation between thought and will?",
+     "What is the relation between thought and action?",
+     "What is the relation between thought and morality?"
+    ],
+    "n_items": 8
+   },
+   {
+    "label": "T019",
+    "codes": [
+     "A4",
+     "A7",
+     "A9",
+     "A17",
+     "A15"
+    ],
+    "other": [
+     "Are the human faculties of sensation, perception, reasoning and the like, real or unreal?"
+    ],
+    "n_items": 8
+   },
+   {
+    "label": "T023",
+    "codes": [
+     "A7",
+     "A23",
+     "A18"
+    ],
+    "other": [
+     "Does the world, as a whole, have a soul?",
+     "Is the world, as a whole, a world of good or a world of evil?"
+    ],
+    "n_items": 8
+   },
+   {
+    "label": "T026",
+    "codes": [
+     "A7",
+     "A15",
+     "A23",
+     "A9"
+    ],
+    "other": [
+     "If it is infinite, is it a perfect or an imperfect infinite?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T027",
+    "codes": [
+     "A9",
+     "A11",
+     "A22",
+     "A7"
+    ],
+    "other": [
+     "The origin and nature of the moral sentiments.",
+     "The distinction between the different faculties of the mind."
+    ],
+    "n_items": 9
+   },
+   {
+    "label": "T030",
+    "codes": [
+     "A19",
+     "A17"
+    ],
+    "other": [
+     "nature of that knowledge which is essential to the common understanding of the Scriptures"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T045",
+    "codes": [
+     "A23",
+     "A9"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T050",
+    "codes": [
+     "A22",
+     "A4"
+    ],
+    "other": [
+     "The question of the origin of our moral ideas."
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T063",
+    "codes": [
+     "A9",
+     "A7",
+     "A16",
+     "A24",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 2
+   }
+  ],
+  "era": [
+   {
+    "label": "T011",
+    "era": "before-1950"
+   },
+   {
+    "label": "T019",
+    "era": "before-1950"
+   },
+   {
+    "label": "T023",
+    "era": "before-1950"
+   },
+   {
+    "label": "T026",
+    "era": "after-2000"
+   },
+   {
+    "label": "T027",
+    "era": "before-1950"
+   },
+   {
+    "label": "T030",
+    "era": "before-1950"
+   },
+   {
+    "label": "T045",
+    "era": "before-1950"
+   },
+   {
+    "label": "T050",
+    "era": "before-1950"
+   },
+   {
+    "label": "T063",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "consciousness": {
+  "codes": [
+   {
+    "label": "T003",
+    "codes": [
+     "CN4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T013",
+    "codes": [
+     "CN4",
+     "CN12"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T014",
+    "codes": [
+     "CN4"
+    ],
+    "other": [],
+    "n_items": 2
+   },
+   {
+    "label": "T016",
+    "codes": [],
+    "other": [
+     "The brain is the organ of the mind"
+    ],
+    "n_items": 1
+   },
+   {
+    "label": "T017",
+    "codes": [
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T018",
+    "codes": [
+     "CN4",
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T034",
+    "codes": [
+     "CN4",
+     "CN3"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T047",
+    "codes": [
+     "CN4"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T057",
+    "codes": [
+     "CN4",
+     "CN1"
+    ],
+    "other": [],
+    "n_items": 3
+   }
+  ],
+  "era": [
+   {
+    "label": "T003",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T013",
+    "era": "after-2000"
+   },
+   {
+    "label": "T014",
+    "era": "before-1950"
+   },
+   {
+    "label": "T016",
+    "era": "before-1950"
+   },
+   {
+    "label": "T017",
+    "era": "before-1950"
+   },
+   {
+    "label": "T018",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T034",
+    "era": "before-1950"
+   },
+   {
+    "label": "T047",
+    "era": "before-1950"
+   },
+   {
+    "label": "T057",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "external-world": {
+  "codes": [
+   {
+    "label": "T001",
+    "codes": [],
+    "other": [
+     "there are many things in nature which are not what they seem",
+     "a power of self-judgment whereby it knows the real from the seeming",
+     "a man's thoughts are not his own thoughts, but the thoughts of another"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T010",
+    "codes": [
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T022",
+    "codes": [
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T029",
+    "codes": [
+     "EW3",
+     "EW6"
+    ],
+    "other": [
+     "Dualism. The world is made up of both mind and matter.",
+     "Materialism. The world is made up of matter only.",
+     "Spiritualism. The world"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T031",
+    "codes": [
+     "EW3",
+     "EW7",
+     "EW1"
+    ],
+    "other": [
+     "This is the opinion of the moderate Idealists, the followers of Leibnitz."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T036",
+    "codes": [
+     "EW14"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T037",
+    "codes": [
+     "EW2"
+    ],
+    "other": [
+     "Our knowledge of the external world is given in an order which is itself successive.",
+     "these sensations are not in the mind, but are in the body"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T044",
+    "codes": [
+     "EW7",
+     "EW4",
+     "EW1"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T054",
+    "codes": [
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T001",
+    "era": "before-1950"
+   },
+   {
+    "label": "T010",
+    "era": "before-1950"
+   },
+   {
+    "label": "T022",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T029",
+    "era": "before-1950"
+   },
+   {
+    "label": "T031",
+    "era": "before-1950"
+   },
+   {
+    "label": "T036",
+    "era": "before-1950"
+   },
+   {
+    "label": "T037",
+    "era": "before-1950"
+   },
+   {
+    "label": "T044",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T054",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "free-will": {
+  "codes": [
+   {
+    "label": "T005",
+    "codes": [
+     "FW2"
+    ],
+    "other": [],
+    "n_items": 2
+   },
+   {
+    "label": "T009",
+    "codes": [
+     "FW1"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T015",
+    "codes": [
+     "FW2",
+     "FW4"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T024",
+    "codes": [
+     "FW2"
+    ],
+    "other": [
+     "No. This is the opinion of the Pelagians, who deny original sin",
+     "Yes, but only in a limited sense. This is the opinion of the Socinians"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T035",
+    "codes": [
+     "FW1"
+    ],
+    "other": [],
+    "n_items": 2
+   },
+   {
+    "label": "T039",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T041",
+    "codes": [
+     "FW4",
+     "FW1"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T042",
+    "codes": [
+     "FW2",
+     "FW1"
+    ],
+    "other": [
+     "That the human will is partly free and partly determined.",
+     "That the human will is neither absolutely free nor absolutely determined."
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T052",
+    "codes": [],
+    "other": [
+     "only in relation to the condition of being created in the image of God"
+    ],
+    "n_items": 1
+   }
+  ],
+  "era": [
+   {
+    "label": "T005",
+    "era": "before-1950"
+   },
+   {
+    "label": "T009",
+    "era": "before-1950"
+   },
+   {
+    "label": "T015",
+    "era": "before-1950"
+   },
+   {
+    "label": "T024",
+    "era": "before-1950"
+   },
+   {
+    "label": "T035",
+    "era": "before-1950"
+   },
+   {
+    "label": "T039",
+    "era": "before-1950"
+   },
+   {
+    "label": "T041",
+    "era": "before-1950"
+   },
+   {
+    "label": "T042",
+    "era": "before-1950"
+   },
+   {
+    "label": "T052",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "language-truth": {
+  "codes": [
+   {
+    "label": "T002",
+    "codes": [
+     "LT1",
+     "LT5"
+    ],
+    "other": [
+     "The truth of a proposition is its agreement with the laws of thought."
+    ],
+    "n_items": 2
+   },
+   {
+    "label": "T025",
+    "codes": [
+     "LT6"
+    ],
+    "other": [
+     "what the speakers of a language agree in calling true, and it is something more",
+     "something which is not merely what they call true",
+     "neither what the speakers of a language agree in calling true nor anything else",
+     "what the speakers of a language agree in calling true, and it is something less"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T038",
+    "codes": [
+     "LT1",
+     "LT10"
+    ],
+    "other": [
+     "The truth is that which exists or is done."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T049",
+    "codes": [
+     "LT1",
+     "LT2"
+    ],
+    "other": [
+     "Truth is not a property of things, but of the minds that perceive them.",
+     "Truth is not a form of existence, but of thought."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T053",
+    "codes": [
+     "LT6",
+     "LT5"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T055",
+    "codes": [],
+    "other": [
+     "the existence of certain things, which are called true by the speakers of a language",
+     "the existence of the things to which the words true and false apply",
+     "the words true and false denote the things which are true or false",
+     "and the words true and false are true or false",
+     "the things which are true or false are true or false"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T056",
+    "codes": [
+     "LT1"
+    ],
+    "other": [
+     "They are the mind's creations, the mind's creations, and nothing more."
+    ],
+    "n_items": 2
+   },
+   {
+    "label": "T058",
+    "codes": [
+     "LT5"
+    ],
+    "other": [
+     "there is a fixed relation between the speaker and the hearer",
+     "necessary to the existence of truth that there should be a fixed relation"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T062",
+    "codes": [
+     "LT1"
+    ],
+    "other": [
+     "true whether anybody agrees in calling them true or not"
+    ],
+    "n_items": 2
+   }
+  ],
+  "era": [
+   {
+    "label": "T002",
+    "era": "before-1950"
+   },
+   {
+    "label": "T025",
+    "era": "before-1950"
+   },
+   {
+    "label": "T038",
+    "era": "before-1950"
+   },
+   {
+    "label": "T049",
+    "era": "before-1950"
+   },
+   {
+    "label": "T053",
+    "era": "before-1950"
+   },
+   {
+    "label": "T055",
+    "era": "before-1950"
+   },
+   {
+    "label": "T056",
+    "era": "before-1950"
+   },
+   {
+    "label": "T058",
+    "era": "before-1950"
+   },
+   {
+    "label": "T062",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "machine-thinking": {
+  "codes": [
+   {
+    "label": "T007",
+    "codes": [
+     "MT4"
+    ],
+    "other": [
+     "thinking is a product of mind, and machines are not minds",
+     "thinking is a product of consciousness, and machines are not conscious",
+     "thinking is a product of the will, and machines have no will",
+     "thinking is a product of language, and machines cannot speak",
+     "thinking is a product of freedom, and machines are not free"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T012",
+    "codes": [],
+    "other": [
+     "the very idea of contrivance implies the pre-existence of something, which is thought of",
+     "impossible to contrive, without a motive, any thing which implies a contradiction",
+     "contrivance implies a previous knowledge of the purpose for which it is contrived"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T020",
+    "codes": [],
+    "other": [
+     "There is no such thing as thought.",
+     "Thought is a property of the brain.",
+     "Thought is a property of the mind.",
+     "Thought is a property of the soul.",
+     "Thought is a property of the ego.",
+     "Thought is a property of the intellect."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T021",
+    "codes": [],
+    "other": [
+     "has not been able to conceive of a machine that could think",
+     "no such machine has ever been made, therefore none could exist",
+     "if such a machine could be made, it could not think",
+     "if it could think, it could not do so as a machine",
+     "if it could think as a machine, it could not think as a thinking machine",
+     "if it could think as a thinking machine, it could not think as a machine"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T028",
+    "codes": [
+     "MT4"
+    ],
+    "other": [
+     "Machines cannot think, because they cannot love.",
+     "Machines cannot think, because they are not immortal.",
+     "Machines cannot think, because they cannot reason.",
+     "Machines cannot think, because they have no will."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T032",
+    "codes": [
+     "MT1",
+     "MT5"
+    ],
+    "other": [
+     "A machine cannot think, because it has no mind."
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T033",
+    "codes": [
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T043",
+    "codes": [],
+    "other": [
+     "That the mind in man is an immaterial substance",
+     "That the mind is a function of the body.",
+     "a special mode of energy of a certain kind of matter",
+     "That the mind is a property of the matter of the nervous system.",
+     "the result of the chemical changes in the matter of the nervous system",
+     "That the mind is a function of the nervous system."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T046",
+    "codes": [
+     "MT6"
+    ],
+    "other": [
+     "the result of the application of the laws of thought to the material world",
+     "the result of the application of the laws of thought to the physical forces",
+     "the result of the application of the laws of thought to the spiritual forces"
+    ],
+    "n_items": 4
+   }
+  ],
+  "era": [
+   {
+    "label": "T007",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T012",
+    "era": "before-1950"
+   },
+   {
+    "label": "T020",
+    "era": "before-1950"
+   },
+   {
+    "label": "T021",
+    "era": "before-1950"
+   },
+   {
+    "label": "T028",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T032",
+    "era": "1950-2000"
+   },
+   {
+    "label": "T033",
+    "era": "before-1950"
+   },
+   {
+    "label": "T043",
+    "era": "before-1950"
+   },
+   {
+    "label": "T046",
+    "era": "before-1950"
+   }
+  ]
+ },
+ "vitalism": {
+  "codes": [
+   {
+    "label": "T004",
+    "codes": [
+     "VT2"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T006",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [
+     "life has been gradually developed from the lower forms of the organic world"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T008",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T040",
+    "codes": [
+     "VT2"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T048",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T051",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T059",
+    "codes": [
+     "VT2"
+    ],
+    "other": [
+     "All life is one and is sustained by a single force."
+    ],
+    "n_items": 1
+   },
+   {
+    "label": "T060",
+    "codes": [
+     "VT4",
+     "VT2",
+     "VT1"
+    ],
+    "other": [
+     "life has evolved, or developed, from inanimate"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T061",
+    "codes": [
+     "VT2"
+    ],
+    "other": [
+     "No, it cannot.",
+     "Perhaps it can; but we do not know.",
+     "The question is meaningless."
+    ],
+    "n_items": 4
+   }
+  ],
+  "era": [
+   {
+    "label": "T004",
+    "era": "before-1950"
+   },
+   {
+    "label": "T006",
+    "era": "before-1950"
+   },
+   {
+    "label": "T008",
+    "era": "before-1950"
+   },
+   {
+    "label": "T040",
+    "era": "before-1950"
+   },
+   {
+    "label": "T048",
+    "era": "before-1950"
+   },
+   {
+    "label": "T051",
+    "era": "before-1950"
+   },
+   {
+    "label": "T059",
+    "era": "after-2000"
+   },
+   {
+    "label": "T060",
+    "era": "before-1950"
+   },
+   {
+    "label": "T061",
+    "era": "1950-2000"
+   }
+  ]
+ }
+}
