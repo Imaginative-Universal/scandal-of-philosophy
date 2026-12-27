@@ -5,5 +5,6 @@
 <ol class="claims">{% for q in page.questions %}{% include question.html question=q %}{% endfor %}</ol>
 {% if page.claims.size > 0 %}<p class="label">Claims</p>{% endif %}{% endif %}
 {% if page.claims.size > 0 %}<ol class="claims">{% for c in page.claims %}{% include claim.html claim=c anchor=true %}{% endfor %}</ol>{% endif %}
-{% if page.problems.size > 0 %}<p class="label">Open problems</p><ol class="claims">{% for q in page.problems %}{% include problem.html problem=q anchor=true %}{% endfor %}</ol>{% endif %}
+{% if page.problems.size > 0 %}{% assign solved = page.problems | where: "status", "solved" %}{% if solved.size < page.problems.size %}<p class="label">Open problems</p><ol class="claims">{% for q in page.problems %}{% if q.status != "solved" %}{% include problem.html problem=q anchor=true %}{% endif %}{% endfor %}</ol>{% endif %}
+{% if solved.size > 0 %}<p class="label">Solved problems</p><ol class="claims">{% for q in solved %}{% include problem.html problem=q anchor=true %}{% endfor %}</ol>{% endif %}{% endif %}
 </section>
