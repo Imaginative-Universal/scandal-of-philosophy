@@ -30,6 +30,10 @@ Dir.glob("_entries/*.md").sort.each do |file|
     one_of.(c["logic"], %w[informal classical intuitionistic], "#{name} logic") if c["logic"]
     %w[premises objections depends_on].each { |f| bad.("#{name} #{f} is not a list") unless c[f].nil? || c[f].is_a?(Array) }
     bad.("#{name} proof #{c["proof"]} is not in the repository") if c["proof"] && !File.file?(c["proof"])
+    bad.("#{name} has gave_up and no denied_by") if c["gave_up"] && c["denied_by"].to_s.strip.empty?
+    %w[gave_up denied_by].each { |f| bad.("#{name} #{f} is not a text") unless c[f].nil? || c[f].is_a?(String) }
+    bad.("#{name} denied_by is #{c["denied_by"].inspect}; write nobody") if c["denied_by"].is_a?(String) && c["denied_by"] =~ /\A(nobody|no one|none)\b.?\z/i && c["denied_by"] != "nobody"
+    refs.concat(Array(c["replaces"]).map { |id| [file, name, id] })
     ids[c["id"]] << file
   end
 

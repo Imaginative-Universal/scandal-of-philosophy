@@ -84,6 +84,8 @@ A result counts as progress when it belongs to one of levels 1 to 7 below and ha
 
 Level 3 has a weakness that matching quotations cannot remove. A contradiction drawn from an author’s sentences may belong to the position or to a misreading of it, and a matched quotation shows only that the author wrote the words. A Level 3 claim therefore has to state the most charitable reading on which the contradiction disappears and say why the entry rejects that reading. The entry on [historicism](historicism#validity) argues for this rule, which was added on December 26, 2026, and the Level 3 claims made before that date do not all meet it yet.
 
+Revision under criticism carries a risk of its own. The method improves a claim by having an opponent attack it, and the quickest way to end an attack is to weaken the claim until nobody would deny it. After the first outside attack the entries replaced eighteen of their twenty central claims, and after the second they replaced thirteen. Those numbers do not show whether the claims became more exact or only safer. By the editor’s decision a rule was added on December 27, 2026. Each time an objection leads an entry to reword a claim or to replace it, the ledger records two things with the new wording: what the old wording asserted that the new one no longer asserts, and who still denies the new one. The second names a party to the dispute who denies the claim or holds a position that it rules out, and the attribution needs a matched quotation like any other. A reworded claim for which no such party can be named stays in the ledger and is no longer counted as progress, whatever its level and its status. The claims reworded before the rule was made do not all carry this record yet.
+
 ### What “solved” means {#solved}
 
 A question arises only for someone who holds certain commitments. Whether the will is free, for example, is a question for someone who holds both that people are responsible for what they do and that what they do has causes that reach back before they were born. The project calls these commitments the conditions of the question. It states each question together with its conditions, and it calls a question solved only under them. A result of that kind holds for whoever accepts the conditions. To a reader who rejects one of them it reports what follows for those who do not.
@@ -327,6 +329,7 @@ The main risk is that the project produces a large amount of persuasive text tha
 | Fabricated scholarship | Quotations that do not exist | Claims are held back until their quotations match the sources |
 | Shared blind spots | One model family reviews its own work | A model from a second lab, and human review |
 | Overclaiming | A result is called “solved” before anyone outside the project agrees | The five statuses, taken in order |
+| Retreat under criticism | Claims are reworded after each objection until nobody would deny them | Each rewording records what the claim gave up and who still denies it, and a claim that nobody denies is not counted as progress |
 | Poor reception | Philosophers discount work written by AI | Disclosure of AI authorship, a public ledger, and results that can be checked |
 | Results nobody understands | A result is certified and no person can explain it | A claim reaches Reviewed only when a person can restate it |
 
