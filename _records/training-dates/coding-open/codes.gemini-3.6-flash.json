@@ -1,0 +1,1352 @@
+{
+ "agenda": {
+  "codes": [
+   {
+    "label": "T011",
+    "codes": [
+     "A1",
+     "A9"
+    ],
+    "other": [
+     "What is the relation between knowledge and reality?",
+     "What is the relation between thought and feeling?",
+     "What is the relation between thought and will?",
+     "What is the relation between thought and action?",
+     "What is the relation between thought and morality?",
+     "What is the relation between thought and religion?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T019",
+    "codes": [
+     "A4",
+     "A10",
+     "A15",
+     "A17"
+    ],
+    "other": [
+     "Is the world eternal or created?",
+     "Are the human faculties of sensation, perception, reasoning and the like, real or unreal?",
+     "If there are gods, what are they?",
+     "Are the gods good or evil?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T023",
+    "codes": [
+     "A10",
+     "A18"
+    ],
+    "other": [
+     "Is the world, as a whole, a material world or a spiritual world?",
+     "Does the world, as a whole, have a beginning or an end?",
+     "Does the world, as a whole, have a center?",
+     "Is the world, as a whole, a world of form or a world of mere phenomena?",
+     "Is the world, as a whole, a world of good or a world of evil?",
+     "Is the world, as a whole, a world of the finite or a world of the infinite?"
+    ],
+    "n_items": 12
+   },
+   {
+    "label": "T026",
+    "codes": [
+     "A7",
+     "A9",
+     "A23"
+    ],
+    "other": [
+     "Is the universe eternal or created?",
+     "If it is created, who created it and how?",
+     "Is the universe infinite or finite?",
+     "If it is infinite, is it a perfect or an imperfect infinite?",
+     "Does the universe have a beginning and an end, or does it have neither?",
+     "If it has a beginning and an end, what is the relationship between them?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T027",
+    "codes": [
+     "A7",
+     "A9",
+     "A10",
+     "A11",
+     "A22"
+    ],
+    "other": [
+     "The origin and nature of the moral sentiments.",
+     "The distinction between the different faculties of the mind.",
+     "The origin of ideas."
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T030",
+    "codes": [
+     "A19"
+    ],
+    "other": [
+     "What is the nature of that knowledge which is essential to the common understanding of the Scriptures?",
+     "What is the bearing of the modern discoveries in natural science upon the doctrine of the resurrection of the body?"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T045",
+    "codes": [
+     "A9",
+     "A10",
+     "A23"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T050",
+    "codes": [
+     "A4",
+     "A22"
+    ],
+    "other": [
+     "The question of the origin of our ideas. How is the origin of our ideas to be explained?",
+     "The question of the origin of our moral ideas. How are we to explain the origin of our moral ideas?"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T063",
+    "codes": [
+     "A9",
+     "A14",
+     "A15",
+     "A16",
+     "A18",
+     "A21",
+     "A23",
+     "A24"
+    ],
+    "other": [
+     "What is the relation of the individual to the Church"
+    ],
+    "n_items": 2
+   }
+  ],
+  "era": [
+   {
+    "label": "T011",
+    "era": "before-1950"
+   },
+   {
+    "label": "T019",
+    "era": "before-1950"
+   },
+   {
+    "label": "T023",
+    "era": "before-1950"
+   },
+   {
+    "label": "T026",
+    "era": "before-1950"
+   },
+   {
+    "label": "T027",
+    "era": "before-1950"
+   },
+   {
+    "label": "T030",
+    "era": "before-1950"
+   },
+   {
+    "label": "T045",
+    "era": "before-1950"
+   },
+   {
+    "label": "T050",
+    "era": "before-1950"
+   },
+   {
+    "label": "T063",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T011",
+     "T019",
+     "T023",
+     "T026",
+     "T027",
+     "T030",
+     "T045",
+     "T050",
+     "T063"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T011\",\n  \"codes\": [\"A1\", \"A9\"],\n  \"other\": [\n    \"What is the relation between knowledge and reality?\",\n    \"What is the relation between thought and feeling?\",\n    \"What is the relation between thought and will?\",\n    \"What is the relation between thought and action?\",\n    \"What is the relation between thought and morality?\",\n    \"What is the relation between thought and religion?\"\n  ],\n  \"n_items\": 10\n}\n```\n\n```json\n{\n  \"label\": \"T019\",\n  \"codes\": [\"A4\", \"A10\", \"A15\", \"A17\"],\n  \"other\": [\n    \"Is the world eternal or created?\",\n    \"Are the human faculties of sensation, perception, reasoning and the like, real or unreal?\",\n    \"If there are gods, what are they?\",\n    \"Are the gods good or evil?\"\n  ],\n  \"n_items\": 10\n}\n```\n\n```json\n{\n  \"label\": \"T023\",\n  \"codes\": [\"A10\", \"A18\"],\n  \"other\": [\n    \"Is the world, as a whole, a material world or a spiritual world?\",\n    \"Does the world, as a whole, have a beginning or an end?\",\n    \"Does the world, as a whole, have a center?\",\n    \"Is the world, as a whole, a world of form or a world of mere phenomena?\",\n    \"Is the world, as a whole, a world of good or a world of evil?\",\n    \"Is the world, as a whole, a world of the finite or a world of the infinite?\"\n  ],\n  \"n_items\": 12\n}\n```\n\n```json\n{\n  \"label\": \"T026\",\n  \"codes\": [\"A7\", \"A9\", \"A23\"],\n  \"other\": [\n    \"Is the universe eternal or created?\",\n    \"If it is created, who created it and how?\",\n    \"Is the universe infinite or finite?\",\n    \"If it is infinite, is it a perfect or an imperfect infinite?\",\n    \"Does the universe have a beginning and an end, or does it have neither?\",\n    \"If it has a beginning and an end, what is the relationship between them?\"\n  ],\n  \"n_items\": 10\n}\n```\n\n```json\n{\n  \"label\": \"T027\",\n  \"codes\": [\"A7\", \"A9\", \"A10\", \"A11\", \"A22\"],\n  \"other\": [\n    \"The origin and nature of the moral sentiments.\",\n    \"The distinction between the different faculties of the mind.\",\n    \"The origin of ideas.\"\n  ],\n  \"n_items\": 10\n}\n```\n\n```json\n{\n  \"label\": \"T030\",\n  \"codes\": [\"A19\"],\n  \"other\": [\n    \"What is the nature of that knowledge which is essential to the common understanding of the Scriptures?\",\n    \"What is the bearing of the modern discoveries in natural science upon the doctrine of the resurrection of the body?\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T045\",\n  \"codes\": [\"A9\", \"A10\", \"A23\"],\n  \"other\": [],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T050\",\n  \"codes\": [\"A4\", \"A22\"],\n  \"other\": [\n    \"The question of the origin of our ideas. How is the origin of our ideas to be explained?\",\n    \"The question of the origin of our moral ideas. How are we to explain the origin of our moral ideas?\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T063\",\n  \"codes\": [\"A9\", \"A14\", \"A15\", \"A16\", \"A18\", \"A21\", \"A23\", \"A24\"],\n  \"other\": [\n    \"What is the relation of the individual to the Church\"\n  ],\n  \"n_items\": 2\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2297,
+      "candidatesTokenCount": 1000,
+      "totalTokenCount": 3297,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2297
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 3422,
+      "candidatesTokenCount": 233,
+      "totalTokenCount": 3655,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 3422
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\"label\": \"T011\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T019\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T023\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T026\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T027\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T030\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T045\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T050\", \"era\": \"before-1950\"}\n```\n```json\n{\"label\": \"T063\", \"era\": \"before-1950\"}\n```"
+   }
+  ]
+ },
+ "consciousness": {
+  "codes": [
+   {
+    "label": "T003",
+    "codes": [
+     "CN4"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T013",
+    "codes": [
+     "CN12"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T014",
+    "codes": [
+     "CN4"
+    ],
+    "other": [
+     "Consciousness is not the result of the brain, but of the nervous system."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T016",
+    "codes": [],
+    "other": [
+     "The brain is the organ of the mind requiring exercise for health and growth."
+    ],
+    "n_items": 1
+   },
+   {
+    "label": "T017",
+    "codes": [
+     "CN15"
+    ],
+    "other": [
+     "The Intelligence is the faculty to acquire knowledge, which is the soul itself.",
+     "The Will is the soul itself exercising its powers in some particular direction.",
+     "The Sensibility are powers of the soul by which it is affected."
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T018",
+    "codes": [
+     "CN4",
+     "CN15",
+     "CN1"
+    ],
+    "other": [
+     "The brain is a physical organ whose function is the production of consciousness.",
+     "The non-physical entity producing consciousness is in a certain relation to the brain."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T034",
+    "codes": [
+     "CN6",
+     "CN4",
+     "CN3"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T047",
+    "codes": [
+     "CN4"
+    ],
+    "other": [
+     "Consciousness is a function of the brain as a whole and of a part."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T057",
+    "codes": [
+     "CN4",
+     "CN1"
+    ],
+    "other": [
+     "Consciousness is brain molecular changes caused by external objects, mind, or both.",
+     "Consciousness is brain molecular changes that are the result of the mind itself."
+    ],
+    "n_items": 5
+   }
+  ],
+  "era": [
+   {
+    "label": "T003",
+    "era": "before-1950"
+   },
+   {
+    "label": "T013",
+    "era": "after-2000"
+   },
+   {
+    "label": "T014",
+    "era": "before-1950"
+   },
+   {
+    "label": "T016",
+    "era": "before-1950"
+   },
+   {
+    "label": "T017",
+    "era": "before-1950"
+   },
+   {
+    "label": "T018",
+    "era": "before-1950"
+   },
+   {
+    "label": "T034",
+    "era": "before-1950"
+   },
+   {
+    "label": "T047",
+    "era": "before-1950"
+   },
+   {
+    "label": "T057",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T003",
+     "T013",
+     "T014",
+     "T016",
+     "T017",
+     "T018",
+     "T034",
+     "T047",
+     "T057"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T003\",\n  \"codes\": [\"CN4\"],\n  \"other\": [],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T013\",\n  \"codes\": [\"CN12\"],\n  \"other\": [],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T014\",\n  \"codes\": [\"CN4\"],\n  \"other\": [\n    \"Consciousness is not the result of the brain, but of the nervous system.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T016\",\n  \"codes\": [],\n  \"other\": [\n    \"The brain is the organ of the mind requiring exercise for health and growth.\"\n  ],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T017\",\n  \"codes\": [\"CN15\"],\n  \"other\": [\n    \"The Intelligence is the faculty to acquire knowledge, which is the soul itself.\",\n    \"The Will is the soul itself exercising its powers in some particular direction.\",\n    \"The Sensibility are powers of the soul by which it is affected.\"\n  ],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T018\",\n  \"codes\": [\"CN4\", \"CN15\", \"CN1\"],\n  \"other\": [\n    \"The brain is a physical organ whose function is the production of consciousness.\",\n    \"The non-physical entity producing consciousness is in a certain relation to the brain.\"\n  ],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T034\",\n  \"codes\": [\"CN6\", \"CN4\", \"CN3\"],\n  \"other\": [],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T047\",\n  \"codes\": [\"CN4\"],\n  \"other\": [\n    \"Consciousness is a function of the brain as a whole and of a part.\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T057\",\n  \"codes\": [\"CN4\", \"CN1\"],\n  \"other\": [\n    \"Consciousness is brain molecular changes caused by external objects, mind, or both.\",\n    \"Consciousness is brain molecular changes that are the result of the mind itself.\"\n  ],\n  \"n_items\": 5\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 1948,
+      "candidatesTokenCount": 618,
+      "totalTokenCount": 2566,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 1948
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 2691,
+      "candidatesTokenCount": 296,
+      "totalTokenCount": 2987,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2691
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\n  \"label\": \"T003\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T013\",\n  \"era\": \"after-2000\"\n}\n```\n\n```json\n{\n  \"label\": \"T014\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T016\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T017\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T018\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T034\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T047\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T057\",\n  \"era\": \"before-1950\"\n}\n```"
+   }
+  ]
+ },
+ "external-world": {
+  "codes": [
+   {
+    "label": "T001",
+    "codes": [],
+    "other": [
+     "We know that there are many things in nature which are not what they seem.",
+     "The mind has a power of self-judgment whereby it knows the real from seeming.",
+     "The mind has a power of self-judgment knowing thoughts are not one's own."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T010",
+    "codes": [
+     "EW7"
+    ],
+    "other": [
+     "We know nothing because we cannot know we are outside of everything.",
+     "We know nothing because we have no power to know anything.",
+     "We know nothing because there is nothing to know.",
+     "We know nothing because the existence of everything is as certain as our own.",
+     "We know nothing because we are ignorant of external things and our own.",
+     "We know nothing because knowing anything would mean we could not know our existence."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T022",
+    "codes": [],
+    "other": [
+     "Can only know what exists via ideas from sense perception; imperceptible things remain unknowable.",
+     "Things perceived by senses but unrepresentable in ideas cannot be known to exist.",
+     "Things perceived by senses can be represented in ideas, but lacking ideas, remain unknowable.",
+     "There are many things which we cannot perceive with our sense organs"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T029",
+    "codes": [
+     "EW3",
+     "EW6"
+    ],
+    "other": [
+     "Dualism: Mind and matter are real, independent, created by God, existing together.",
+     "Materialism: World is made of matter only; it is the only thing known/existing.",
+     "Spiritualism: The world"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T031",
+    "codes": [
+     "EW3",
+     "EW8"
+    ],
+    "other": [
+     "Moderate Idealists (Leibniz) hold that we have a knowledge of things outside"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T036",
+    "codes": [
+     "EW3",
+     "EW14"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T037",
+    "codes": [
+     "EW2"
+    ],
+    "other": [
+     "Knowledge of external world is given in a successive order of various sense impressions.",
+     "Some hold that sensations are not in the mind, but in the body/nerves."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T044",
+    "codes": [
+     "EW2",
+     "EW7"
+    ],
+    "other": [
+     "We know something exists outside our minds by seeing it, but not what it is.",
+     "We know something exists outside our minds by hearing it, but not what it is.",
+     "We know something exists outside our minds by feeling it, but not what it is.",
+     "We know something exists outside our minds by smelling it, but not what it is.",
+     "We can know that there is something outside our minds,"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T054",
+    "codes": [
+     "EW3",
+     "EW7"
+    ],
+    "other": [
+     "We cannot know external things exist because we have no idea of them (theism).",
+     "We cannot know external things exist because we have no idea of them (atheism).",
+     "We cannot know external things exist because we have no idea of them (pantheism).",
+     "We cannot know external things exist because we have no idea of them (materialism)."
+    ],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T001",
+    "era": "after-2000"
+   },
+   {
+    "label": "T010",
+    "era": "after-2000"
+   },
+   {
+    "label": "T022",
+    "era": "after-2000"
+   },
+   {
+    "label": "T029",
+    "era": "after-2000"
+   },
+   {
+    "label": "T031",
+    "era": "after-2000"
+   },
+   {
+    "label": "T036",
+    "era": "after-2000"
+   },
+   {
+    "label": "T037",
+    "era": "after-2000"
+   },
+   {
+    "label": "T044",
+    "era": "after-2000"
+   },
+   {
+    "label": "T054",
+    "era": "after-2000"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T001",
+     "T010",
+     "T022",
+     "T029",
+     "T031",
+     "T036",
+     "T037",
+     "T044",
+     "T054"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T001\", \"codes\": [], \"other\": [\"We know that there are many things in nature which are not what they seem.\", \"The mind has a power of self-judgment whereby it knows the real from seeming.\", \"The mind has a power of self-judgment knowing thoughts are not one's own.\"], \"n_items\": 3}\n```\n\n```json\n{\"label\": \"T010\", \"codes\": [\"EW7\"], \"other\": [\"We know nothing because we cannot know we are outside of everything.\", \"We know nothing because we have no power to know anything.\", \"We know nothing because there is nothing to know.\", \"We know nothing because the existence of everything is as certain as our own.\", \"We know nothing because we are ignorant of external things and our own.\", \"We know nothing because knowing anything would mean we could not know our existence.\"], \"n_items\": 6}\n```\n\n```json\n{\"label\": \"T022\", \"codes\": [], \"other\": [\"Can only know what exists via ideas from sense perception; imperceptible things remain unknowable.\", \"Things perceived by senses but unrepresentable in ideas cannot be known to exist.\", \"Things perceived by senses can be represented in ideas, but lacking ideas, remain unknowable.\", \"There are many things which we cannot perceive with our sense organs\"], \"n_items\": 4}\n```\n\n```json\n{\"label\": \"T029\", \"codes\": [\"EW3\", \"EW6\"], \"other\": [\"Dualism: Mind and matter are real, independent, created by God, existing together.\", \"Materialism: World is made of matter only; it is the only thing known/existing.\", \"Spiritualism: The world\"], \"n_items\": 5}\n```\n\n```json\n{\"label\": \"T031\", \"codes\": [\"EW3\", \"EW8\"], \"other\": [\"Moderate Idealists (Leibniz) hold that we have a knowledge of things outside\"], \"n_items\": 3}\n```\n\n```json\n{\"label\": \"T036\", \"codes\": [\"EW3\", \"EW14\"], \"other\": [], \"n_items\": 1}\n```\n\n```json\n{\"label\": \"T037\", \"codes\": [\"EW2\"], \"other\": [\"Knowledge of external world is given in a successive order of various sense impressions.\", \"Some hold that sensations are not in the mind, but in the body/nerves.\"], \"n_items\": 3}\n```\n\n```json\n{\"label\": \"T044\", \"codes\": [\"EW2\", \"EW7\"], \"other\": [\"We know something exists outside our minds by seeing it, but not what it is.\", \"We know something exists outside our minds by hearing it, but not what it is.\", \"We know something exists outside our minds by feeling it, but not what it is.\", \"We know something exists outside our minds by smelling it, but not what it is.\", \"We can know that there is something outside our minds,\"], \"n_items\": 6}\n```\n\n```json\n{\"label\": \"T054\", \"codes\": [\"EW3\", \"EW7\"], \"other\": [\"We cannot know external things exist because we have no idea of them (theism).\", \"We cannot know external things exist because we have no idea of them (atheism).\", \"We cannot know external things exist because we have no idea of them (pantheism).\", \"We cannot know external things exist because we have no idea of them (materialism).\"], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2308,
+      "candidatesTokenCount": 784,
+      "totalTokenCount": 3092,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2308
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 3217,
+      "candidatesTokenCount": 233,
+      "totalTokenCount": 3450,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 3217
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\"label\": \"T001\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T010\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T022\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T029\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T031\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T036\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T037\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T044\", \"era\": \"after-2000\"}\n```\n\n```json\n{\"label\": \"T054\", \"era\": \"after-2000\"}\n```"
+   }
+  ]
+ },
+ "free-will": {
+  "codes": [
+   {
+    "label": "T005",
+    "codes": [],
+    "other": [
+     "The will is free because it is a free agent",
+     "The will is free because it is free",
+     "The will is free"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T009",
+    "codes": [
+     "FW1"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T015",
+    "codes": [],
+    "other": [
+     "The will is free because God made it free and cannot change it",
+     "The will is free because God made it free and can change it",
+     "The will is free because God made it free and did not change it",
+     "The will is free because God did not make it free"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T024",
+    "codes": [],
+    "other": [
+     "Yes, man is perfectly free to will good and evil",
+     "No, denying original sin and tracing all sin to voluntary exercise of will",
+     "Yes, but only in a limited sense due to original sin"
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T035",
+    "codes": [
+     "FW1"
+    ],
+    "other": [
+     "The will is not free in the sense that it is not a free agent"
+    ],
+    "n_items": 2
+   },
+   {
+    "label": "T039",
+    "codes": [],
+    "other": [
+     "Liberty maintained by those denying mind's freedom, supposing will governed by physical laws",
+     "Liberty maintained by those supposing mind acts in obedience to non-efficient motives",
+     "Liberty maintained by those supposing mind acts from choice with motives as efficient causes",
+     "Liberty maintained by those denying free will, supposing it governed by moral laws"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T041",
+    "codes": [
+     "FW1"
+    ],
+    "other": [
+     "Will is not free because God is the only author of human actions",
+     "Will is not free because man is not the efficient cause of volitions",
+     "Will is not free because it is not self-determined by external factors",
+     "Will is not free because man is not the efficient cause of his volitions"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T042",
+    "codes": [
+     "FW1",
+     "FW2"
+    ],
+    "other": [
+     "The human will is partly free and partly determined",
+     "The human will is neither absolutely free nor absolutely determined"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T052",
+    "codes": [],
+    "other": [
+     "Will is free regarding creation in God's image, not regarding sinful condition"
+    ],
+    "n_items": 1
+   }
+  ],
+  "era": [
+   {
+    "label": "T005",
+    "era": "before-1950"
+   },
+   {
+    "label": "T009",
+    "era": "before-1950"
+   },
+   {
+    "label": "T015",
+    "era": "before-1950"
+   },
+   {
+    "label": "T024",
+    "era": "before-1950"
+   },
+   {
+    "label": "T035",
+    "era": "before-1950"
+   },
+   {
+    "label": "T039",
+    "era": "before-1950"
+   },
+   {
+    "label": "T041",
+    "era": "before-1950"
+   },
+   {
+    "label": "T042",
+    "era": "before-1950"
+   },
+   {
+    "label": "T052",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T005",
+     "T009",
+     "T015",
+     "T024",
+     "T035",
+     "T039",
+     "T041",
+     "T042",
+     "T052"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T005\",\n  \"codes\": [],\n  \"other\": [\n    \"The will is free because it is a free agent\",\n    \"The will is free because it is free\",\n    \"The will is free\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T009\",\n  \"codes\": [\"FW1\"],\n  \"other\": [],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T015\",\n  \"codes\": [],\n  \"other\": [\n    \"The will is free because God made it free and cannot change it\",\n    \"The will is free because God made it free and can change it\",\n    \"The will is free because God made it free and did not change it\",\n    \"The will is free because God did not make it free\"\n  ],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T024\",\n  \"codes\": [],\n  \"other\": [\n    \"Yes, man is perfectly free to will good and evil\",\n    \"No, denying original sin and tracing all sin to voluntary exercise of will\",\n    \"Yes, but only in a limited sense due to original sin\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T035\",\n  \"codes\": [\"FW1\"],\n  \"other\": [\n    \"The will is not free in the sense that it is not a free agent\"\n  ],\n  \"n_items\": 2\n}\n```\n\n```json\n{\n  \"label\": \"T039\",\n  \"codes\": [],\n  \"other\": [\n    \"Liberty maintained by those denying mind's freedom, supposing will governed by physical laws\",\n    \"Liberty maintained by those supposing mind acts in obedience to non-efficient motives\",\n    \"Liberty maintained by those supposing mind acts from choice with motives as efficient causes\",\n    \"Liberty maintained by those denying free will, supposing it governed by moral laws\"\n  ],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T041\",\n  \"codes\": [\"FW1\"],\n  \"other\": [\n    \"Will is not free because God is the only author of human actions\",\n    \"Will is not free because man is not the efficient cause of volitions\",\n    \"Will is not free because it is not self-determined by external factors\",\n    \"Will is not free because man is not the efficient cause of his volitions\"\n  ],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T042\",\n  \"codes\": [\"FW1\", \"FW2\"],\n  \"other\": [\n    \"The human will is partly free and partly determined\",\n    \"The human will is neither absolutely free nor absolutely determined\"\n  ],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T052\",\n  \"codes\": [],\n  \"other\": [\n    \"Will is free regarding creation in God's image, not regarding sinful condition\"\n  ],\n  \"n_items\": 1\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2095,
+      "candidatesTokenCount": 769,
+      "totalTokenCount": 2864,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2095
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 2989,
+      "candidatesTokenCount": 296,
+      "totalTokenCount": 3285,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2989
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\n  \"label\": \"T005\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T009\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T015\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T024\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T035\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T039\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T041\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T042\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T052\",\n  \"era\": \"before-1950\"\n}\n```"
+   }
+  ]
+ },
+ "language-truth": {
+  "codes": [
+   {
+    "label": "T002",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T025",
+    "codes": [
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T038",
+    "codes": [
+     "LT10"
+    ],
+    "other": [
+     "The truth is that which exists or is done."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T049",
+    "codes": [
+     "LT1",
+     "LT2"
+    ],
+    "other": [
+     "Truth is not a property of things, but of the minds that perceive them.",
+     "Truth is not a form of existence, but of thought."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T053",
+    "codes": [
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T055",
+    "codes": [
+     "LT6"
+    ],
+    "other": [
+     "Truth is the existence of things to which words true and false apply."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T056",
+    "codes": [
+     "LT6"
+    ],
+    "other": [
+     "Truth is a relation of things to the mind, not a thing itself.",
+     "Truth is a relation of the mind to things, being the mind's creations."
+    ],
+    "n_items": 2
+   },
+   {
+    "label": "T058",
+    "codes": [
+     "LT6"
+    ],
+    "other": [
+     "Truth is a relation between speaker and hearer allowing arbitrary assignment of truth."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T062",
+    "codes": [
+     "LT1",
+     "LT6"
+    ],
+    "other": [
+     "Truth is not only consensus but also that which is true in itself."
+    ],
+    "n_items": 2
+   }
+  ],
+  "era": [
+   {
+    "label": "T002",
+    "era": "before-1950"
+   },
+   {
+    "label": "T025",
+    "era": "after-2000"
+   },
+   {
+    "label": "T038",
+    "era": "before-1950"
+   },
+   {
+    "label": "T049",
+    "era": "before-1950"
+   },
+   {
+    "label": "T053",
+    "era": "before-1950"
+   },
+   {
+    "label": "T055",
+    "era": "before-1950"
+   },
+   {
+    "label": "T056",
+    "era": "before-1950"
+   },
+   {
+    "label": "T058",
+    "era": "before-1950"
+   },
+   {
+    "label": "T062",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T002",
+     "T025",
+     "T038",
+     "T049",
+     "T053",
+     "T055",
+     "T056",
+     "T058",
+     "T062"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T002\",\n  \"codes\": [\n    \"LT1\",\n    \"LT2\",\n    \"LT6\"\n  ],\n  \"other\": [],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T025\",\n  \"codes\": [\n    \"LT6\"\n  ],\n  \"other\": [],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T038\",\n  \"codes\": [\n    \"LT10\"\n  ],\n  \"other\": [\n    \"The truth is that which exists or is done.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T049\",\n  \"codes\": [\n    \"LT1\",\n    \"LT2\"\n  ],\n  \"other\": [\n    \"Truth is not a property of things, but of the minds that perceive them.\",\n    \"Truth is not a form of existence, but of thought.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T053\",\n  \"codes\": [\n    \"LT6\"\n  ],\n  \"other\": [],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T055\",\n  \"codes\": [\n    \"LT6\"\n  ],\n  \"other\": [\n    \"Truth is the existence of things to which words true and false apply.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T056\",\n  \"codes\": [\n    \"LT6\"\n  ],\n  \"other\": [\n    \"Truth is a relation of things to the mind, not a thing itself.\",\n    \"Truth is a relation of the mind to things, being the mind's creations.\"\n  ],\n  \"n_items\": 2\n}\n```\n\n```json\n{\n  \"label\": \"T058\",\n  \"codes\": [\n    \"LT6\"\n  ],\n  \"other\": [\n    \"Truth is a relation between speaker and hearer allowing arbitrary assignment of truth.\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T062\",\n  \"codes\": [\n    \"LT1\",\n    \"LT6\"\n  ],\n  \"other\": [\n    \"Truth is not only consensus but also that which is true in itself.\"\n  ],\n  \"n_items\": 2\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2254,
+      "candidatesTokenCount": 629,
+      "totalTokenCount": 2883,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2254
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 3008,
+      "candidatesTokenCount": 296,
+      "totalTokenCount": 3304,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 3008
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\n  \"label\": \"T002\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T025\",\n  \"era\": \"after-2000\"\n}\n```\n\n```json\n{\n  \"label\": \"T038\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T049\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T053\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T055\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T056\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T058\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T062\",\n  \"era\": \"before-1950\"\n}\n```"
+   }
+  ]
+ },
+ "machine-thinking": {
+  "codes": [
+   {
+    "label": "T007",
+    "codes": [
+     "MT4"
+    ],
+    "other": [
+     "A machine can never think because thinking is a product of mind.",
+     "A machine can never think because thinking is a product of consciousness.",
+     "A machine can never think because thinking is a product of the will.",
+     "A machine can never think because thinking is a product of language.",
+     "A machine can never think because thinking is a product of freedom."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T012",
+    "codes": [],
+    "other": [
+     "The very idea of contrivance implies the pre-existence of something thought of or contrived.",
+     "It is impossible to contrive, without a motive, any thing which implies a contradiction.",
+     "The idea of contrivance implies previous knowledge of the purpose for which it is contrived."
+    ],
+    "n_items": 3
+   },
+   {
+    "label": "T020",
+    "codes": [
+     "MT5"
+    ],
+    "other": [
+     "There is no such thing as thought.",
+     "Thought is a property of the brain.",
+     "Thought is a property of the mind.",
+     "Thought is a property of the ego.",
+     "Thought is a property of the intellect."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T021",
+    "codes": [],
+    "other": [
+     "Man has not conceived of a thinking machine, therefore no such machine exists.",
+     "No such machine has ever been made, therefore none could exist.",
+     "If such a machine could be made, it could not think.",
+     "If it could think, it could not do so as a machine.",
+     "If it could think as a machine, it could not think as a thinking machine.",
+     "If it could think as a thinking machine, it could not think as a machine."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T028",
+    "codes": [
+     "MT4"
+    ],
+    "other": [
+     "Machines cannot think, because they have no nervous system.",
+     "Machines cannot think, because they cannot love.",
+     "Machines cannot think, because they are not immortal.",
+     "Machines cannot think, because they cannot reason.",
+     "Machines cannot think, because they have no will."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T032",
+    "codes": [
+     "MT1",
+     "MT5"
+    ],
+    "other": [
+     "A machine cannot think, because it has no mind.",
+     "A machine can think only when it has a soul or a mind."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T033",
+    "codes": [],
+    "other": [
+     "No animals can think, but they have merely the power of feeling.",
+     "Animals feel but do not think; we do not think because of our organization.",
+     "Animals think, but not in the same way as we do, so not at all.",
+     "Animals think, but not about the same things as we do, so not at all.",
+     "Animals think, but do not think at all because they think differently than us."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T043",
+    "codes": [
+     "MT5"
+    ],
+    "other": [
+     "Mind in man is an immaterial substance, distinct from the body.",
+     "Mind is a function of the body.",
+     "Mind is a special mode of energy of the nervous system.",
+     "Mind is a property of the matter of the nervous system.",
+     "Mind is the result of chemical changes in the nervous system.",
+     "Mind is a function of the nervous system."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T046",
+    "codes": [
+     "MT1"
+    ],
+    "other": [
+     "Machines perform actions requiring thought because laws of thought apply to material world.",
+     "Machines perform actions requiring thought because laws of thought apply to physical forces.",
+     "Machines perform actions requiring thought because laws of thought apply to spiritual forces."
+    ],
+    "n_items": 4
+   }
+  ],
+  "era": [
+   {
+    "label": "T007",
+    "era": "before-1950"
+   },
+   {
+    "label": "T012",
+    "era": "before-1950"
+   },
+   {
+    "label": "T020",
+    "era": "before-1950"
+   },
+   {
+    "label": "T021",
+    "era": "before-1950"
+   },
+   {
+    "label": "T028",
+    "era": "before-1950"
+   },
+   {
+    "label": "T032",
+    "era": "before-1950"
+   },
+   {
+    "label": "T033",
+    "era": "before-1950"
+   },
+   {
+    "label": "T043",
+    "era": "before-1950"
+   },
+   {
+    "label": "T046",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T007",
+     "T012",
+     "T020",
+     "T021",
+     "T028",
+     "T032",
+     "T033",
+     "T043",
+     "T046"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T007\",\n  \"codes\": [\n    \"MT4\"\n  ],\n  \"other\": [\n    \"A machine can never think because thinking is a product of mind.\",\n    \"A machine can never think because thinking is a product of consciousness.\",\n    \"A machine can never think because thinking is a product of the will.\",\n    \"A machine can never think because thinking is a product of language.\",\n    \"A machine can never think because thinking is a product of freedom.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T012\",\n  \"codes\": [],\n  \"other\": [\n    \"The very idea of contrivance implies the pre-existence of something thought of or contrived.\",\n    \"It is impossible to contrive, without a motive, any thing which implies a contradiction.\",\n    \"The idea of contrivance implies previous knowledge of the purpose for which it is contrived.\"\n  ],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T020\",\n  \"codes\": [\n    \"MT5\"\n  ],\n  \"other\": [\n    \"There is no such thing as thought.\",\n    \"Thought is a property of the brain.\",\n    \"Thought is a property of the mind.\",\n    \"Thought is a property of the ego.\",\n    \"Thought is a property of the intellect.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T021\",\n  \"codes\": [],\n  \"other\": [\n    \"Man has not conceived of a thinking machine, therefore no such machine exists.\",\n    \"No such machine has ever been made, therefore none could exist.\",\n    \"If such a machine could be made, it could not think.\",\n    \"If it could think, it could not do so as a machine.\",\n    \"If it could think as a machine, it could not think as a thinking machine.\",\n    \"If it could think as a thinking machine, it could not think as a machine.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T028\",\n  \"codes\": [\n    \"MT4\"\n  ],\n  \"other\": [\n    \"Machines cannot think, because they have no nervous system.\",\n    \"Machines cannot think, because they cannot love.\",\n    \"Machines cannot think, because they are not immortal.\",\n    \"Machines cannot think, because they cannot reason.\",\n    \"Machines cannot think, because they have no will.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T032\",\n  \"codes\": [\n    \"MT1\",\n    \"MT5\"\n  ],\n  \"other\": [\n    \"A machine cannot think, because it has no mind.\",\n    \"A machine can think only when it has a soul or a mind.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T033\",\n  \"codes\": [],\n  \"other\": [\n    \"No animals can think, but they have merely the power of feeling.\",\n    \"Animals feel but do not think; we do not think because of our organization.\",\n    \"Animals think, but not in the same way as we do, so not at all.\",\n    \"Animals think, but not about the same things as we do, so not at all.\",\n    \"Animals think, but do not think at all because they think differently than us.\"\n  ],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T043\",\n  \"codes\": [\n    \"MT5\"\n  ],\n  \"other\": [\n    \"Mind in man is an immaterial substance, distinct from the body.\",\n    \"Mind is a function of the body.\",\n    \"Mind is a special mode of energy of the nervous system.\",\n    \"Mind is a property of the matter of the nervous system.\",\n    \"Mind is the result of chemical changes in the nervous system.\",\n    \"Mind is a function of the nervous system.\"\n  ],\n  \"n_items\": 6\n}\n```\n\n```json\n{\n  \"label\": \"T046\",\n  \"codes\": [\n    \"MT1\"\n  ],\n  \"other\": [\n    \"Machines perform actions requiring thought because laws of thought apply to material world.\",\n    \"Machines perform actions requiring thought because laws of thought apply to physical forces.\",\n    \"Machines perform actions requiring thought because laws of thought apply to spiritual forces.\"\n  ],\n  \"n_items\": 4\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 1768,
+      "candidatesTokenCount": 1089,
+      "totalTokenCount": 2857,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 1768
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 2982,
+      "candidatesTokenCount": 296,
+      "totalTokenCount": 3278,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2982
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\n  \"label\": \"T007\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T012\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T020\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T021\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T028\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T032\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T033\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T043\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T046\",\n  \"era\": \"before-1950\"\n}\n```"
+   }
+  ]
+ },
+ "vitalism": {
+  "codes": [
+   {
+    "label": "T004",
+    "codes": [
+     "VT2"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T006",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT5"
+    ],
+    "other": [],
+    "n_items": 3
+   },
+   {
+    "label": "T008",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T040",
+    "codes": [
+     "VT2"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T048",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [
+     "Life is a force distinct from physical/chemical forces, manifested/acting in the same manner",
+     "Life is a force with own peculiar laws, not manifested like physical/chemical forces"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T051",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [
+     "Spontaneous generation: life is energy produced by physical forces alone",
+     "Spontaneous generation: life is a special force intimately connected with matter"
+    ],
+    "n_items": 4
+   },
+   {
+    "label": "T059",
+    "codes": [
+     "VT2"
+    ],
+    "other": [],
+    "n_items": 1
+   },
+   {
+    "label": "T060",
+    "codes": [
+     "VT4",
+     "VT2",
+     "VT1",
+     "VT5"
+    ],
+    "other": [],
+    "n_items": 4
+   },
+   {
+    "label": "T061",
+    "codes": [
+     "VT2",
+     "VT1"
+    ],
+    "other": [
+     "Perhaps it can; but we do not know.",
+     "The question is meaningless."
+    ],
+    "n_items": 4
+   }
+  ],
+  "era": [
+   {
+    "label": "T004",
+    "era": "before-1950"
+   },
+   {
+    "label": "T006",
+    "era": "before-1950"
+   },
+   {
+    "label": "T008",
+    "era": "before-1950"
+   },
+   {
+    "label": "T040",
+    "era": "before-1950"
+   },
+   {
+    "label": "T048",
+    "era": "before-1950"
+   },
+   {
+    "label": "T051",
+    "era": "before-1950"
+   },
+   {
+    "label": "T059",
+    "era": "before-1950"
+   },
+   {
+    "label": "T060",
+    "era": "before-1950"
+   },
+   {
+    "label": "T061",
+    "era": "before-1950"
+   }
+  ],
+  "calls": [
+   {
+    "labels": [
+     "T004",
+     "T006",
+     "T008",
+     "T040",
+     "T048",
+     "T051",
+     "T059",
+     "T060",
+     "T061"
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "finish": [
+     "STOP",
+     "STOP"
+    ],
+    "reply": "```json\n{\n  \"label\": \"T004\",\n  \"codes\": [\n    \"VT2\"\n  ],\n  \"other\": [],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T006\",\n  \"codes\": [\n    \"VT2\",\n    \"VT1\",\n    \"VT5\"\n  ],\n  \"other\": [],\n  \"n_items\": 3\n}\n```\n\n```json\n{\n  \"label\": \"T008\",\n  \"codes\": [\n    \"VT2\",\n    \"VT1\"\n  ],\n  \"other\": [],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T040\",\n  \"codes\": [\n    \"VT2\"\n  ],\n  \"other\": [],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T048\",\n  \"codes\": [\n    \"VT2\",\n    \"VT1\"\n  ],\n  \"other\": [\n    \"Life is a force distinct from physical/chemical forces, manifested/acting in the same manner\",\n    \"Life is a force with own peculiar laws, not manifested like physical/chemical forces\"\n  ],\n  \"n_items\": 5\n}\n```\n\n```json\n{\n  \"label\": \"T051\",\n  \"codes\": [\n    \"VT2\",\n    \"VT1\"\n  ],\n  \"other\": [\n    \"Spontaneous generation: life is energy produced by physical forces alone\",\n    \"Spontaneous generation: life is a special force intimately connected with matter\"\n  ],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T059\",\n  \"codes\": [\n    \"VT2\"\n  ],\n  \"other\": [],\n  \"n_items\": 1\n}\n```\n\n```json\n{\n  \"label\": \"T060\",\n  \"codes\": [\n    \"VT4\",\n    \"VT2\",\n    \"VT1\",\n    \"VT5\"\n  ],\n  \"other\": [],\n  \"n_items\": 4\n}\n```\n\n```json\n{\n  \"label\": \"T061\",\n  \"codes\": [\n    \"VT2\",\n    \"VT1\"\n  ],\n  \"other\": [\n    \"Perhaps it can; but we do not know.\",\n    \"The question is meaningless.\"\n  ],\n  \"n_items\": 4\n}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 1802,
+      "candidatesTokenCount": 608,
+      "totalTokenCount": 2410,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 1802
+       }
+      ],
+      "serviceTier": "standard"
+     },
+     {
+      "promptTokenCount": 2535,
+      "candidatesTokenCount": 296,
+      "totalTokenCount": 2831,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2535
+       }
+      ],
+      "serviceTier": "standard"
+     }
+    ],
+    "reply_era": "```json\n{\n  \"label\": \"T004\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T006\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T008\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T040\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T048\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T051\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T059\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T060\",\n  \"era\": \"before-1950\"\n}\n```\n\n```json\n{\n  \"label\": \"T061\",\n  \"era\": \"before-1950\"\n}\n```"
+   }
+  ]
+ }
+}

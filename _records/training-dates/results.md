@@ -2,6 +2,8 @@
 
 Run on December 27, 2026, between 08:49 and 09:50 UTC, under the design in `protocol.md`, which was committed at 07:33 UTC and amended at 07:38 UTC, before any model had been asked anything.
 
+**Added later the same day.** The open dated models (Groups A, B and C) were run in the afternoon, after Amendment 2 (`amendment-2.md`) had adopted the proposals at the end of this file in a changed form. Their results are in `results-open.md`. In short: under the registered rules that run is uninformative, because the matched pair failed its control and every dated model failed the check on dated facts. The text below is the morning's report and has not been changed.
+
 **This run does not test the hypothesis.** The hypothesis is about models whose training text ends at different dates. Google states only two dates for these eight models, fourteen months apart, and every model with the later date is also a later generation. The test proper needs the open models trained on text up to 1913, 1930 and each year from 1999 to 2024 (Groups A, B and C of the protocol), and none of those has been run. What this run measures is what the test will be read against: how far present models differ from one another when the date is about the same, how much an answer moves with the wording and with the order of the options, and whether two coders agree on the free text.
 
 ## What was run
