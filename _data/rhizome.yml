@@ -28,6 +28,7 @@ entries:
   soul-before-descartes: The Soul before Descartes
   disputation: Medieval Disputation
   cause: What Is a Cause?
+  soul-and-mind: What Is the Soul, or Mind?
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -404,3 +405,12 @@ claims:
   cause-c4: { for: "4aa030", label: "The theorem on interventions leaves the nature of causing open" }
   cause-c5: { for: "c360a1", label: "Two situations can agree in all that is observed and differ in what intervening would do" }
   cause-c6: { for: "b0e371", label: "Hume and Kant changed the question by accepting part of the earlier answer" }
+  soul-and-mind-c1: { for: "e6ca78", label: "The question asks by what we do X, and what stands for X has changed eight times" }
+  soul-and-mind-c2: { for: "15d1a5", label: "Six of eight changes make or give up an identification, such as what lives with what thinks" }
+  soul-and-mind-c3: { for: "06e7e5", label: "Whether Aristotle's answer settles the hard problem depends on whether his physics comes with it" }
+  soul-and-mind-c4: { for: "4d687c", label: "Whether two versions are one question can depend on who is right about consciousness" }
+  soul-and-mind-c5: { for: "ae605d", label: "Whether we go on existing after death has been one question since Plato" }
+  soul-and-mind-c6: { for: "964bdd", label: "Explaining life removes the Phaedo's last argument and leaves survival open" }
+  soul-and-mind-c7: { for: "89a5a9", label: "The Milindapañha and Locke ask who is answerable under the same two commitments" }
+  soul-and-mind-c8: { for: "fe5ea0", label: "Six authors who changed the question said that they were changing it" }
+  soul-and-mind-c9: { for: "152448", label: "Arguments from one version to another about language models each need a disputed identification" }

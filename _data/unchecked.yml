@@ -493,3 +493,19 @@ cause:
     - "Page numbers were read from the running heads of scans and may be off by one."
     - "The accounts of Woodward 2003, of Lewis's later theory, and of the law on omissions rest on articles in the Stanford Encyclopedia."
     - "Whether the entry's claims are already in print was searched for only briefly."
+soul-and-mind:
+  as_of: 2026-12-27
+  quotations:
+    - "James, Principles of Psychology, vol. 1, ch. 10: matched in a scan, but the page numbers were not confirmed, so only the chapter is given."
+    - "Nagel 1974, Turing 1950, Brentano 1874, and Fan Zhen: quoted phrases were matched on web copies through a tool that returns short passages, and the works were not read whole."
+    - "The Stanford articles by Lorenz and Mariscal, the Poṭṭhapāda Sutta, and the Pew figures were read the same way."
+  secondhand:
+    - "Aquinas, \"anima mea non est ego\" (commentary on 1 Corinthians 15), known only as Hewitt 2022 quotes it."
+    - "Plato, Republic 353d, as reported by Lorenz."
+    - "The 2020 PhilPapers figures, as reported on the survey's web pages."
+  works: "Described from abstracts, reviews, or general knowledge: Burnet 1916 (the thesis was read in a scan, and the dispute about its novelty comes from Lorenz); Makari 2015; Martin and Barresi 2006; Rorty 1979; Ryle 1949 (one phrase matched); Place 1956; Smart 1959; Putnam 1967; Stoljar 2017 (known through his papers); Slezak 2018 (extracts); Swinburne 2019 and Martin and Augustine 2015 (cited for their theses only)."
+  notes:
+    - "No Greek, Latin, Pali, or Chinese text was read in the original."
+    - "The translator of the English version of Fan Zhen is not named in the copy used."
+    - "The date of the Milindapañha and the account of the Stoics rest on general knowledge and on Lorenz."
+    - "The search for earlier statements of the entry's claims took one evening and covered only works readable without a subscription."

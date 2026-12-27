@@ -9,7 +9,7 @@ authors: []
 related:
   - free-will
   - justice
-  - soul
+  - soul-and-mind
   - changing-questions
   - historicism
   - grounding-problem
