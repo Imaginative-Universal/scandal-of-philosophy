@@ -1,0 +1,15 @@
+{%- comment -%} One film on /films/. "film" is a name from _data/videos.yml, or an item with its own title, caption and place. {%- endcomment -%}
+{%- assign v = include.film -%}{%- assign place = v.place -%}{%- assign of = v.of -%}
+{%- unless v.name -%}
+{%- for item in site.data.videos -%}{%- if item.name == include.film -%}{%- unless item.shown_in -%}{%- assign v = item -%}{%- endunless -%}{%- endif -%}{%- endfor -%}
+{%- assign host = site.entries | where: "slug", v.entry | first -%}
+{%- assign place = host.url | append: "#" | append: v.section -%}{%- assign of = host.title -%}
+{%- endunless -%}
+{%- assign base = "/assets/video/" | append: v.name -%}
+<figure class="video" id="{{ v.name }}">
+<video controls preload="none" playsinline width="1920" height="1080" data-poster="{{ base | append: '.jpg' | fingerprint | relative_url }}" aria-label="{{ v.title | escape }}">
+<source src="{{ base | append: '.mp4' | fingerprint | relative_url }}" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="{{ base | append: '.vtt' | fingerprint | relative_url }}" default>
+</video>
+<figcaption><strong>{{ v.title | smartify }}</strong> <span class="length">{{ base | append: '.mp4' | film_length }}</span><br>{{ v.caption | smartify }}<br><a href="{{ place | relative_url }}">{{ of | smartify }}</a></figcaption>
+</figure>

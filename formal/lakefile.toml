@@ -18,4 +18,6 @@ roots = [
   "LanguageAndTruth.Acceptance",
   "LanguageAndTruth.Illusion",
   "LanguageAndTruth.Dependence",
+  "Disputation.Obligation",
+  "DeleuzeGuattari.Order",
 ]
