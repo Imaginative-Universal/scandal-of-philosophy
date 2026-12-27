@@ -64,3 +64,11 @@ The questions, the old items, the codebook, the horizon check, the analysis of G
 ## 7. Where the open models are run
 
 On a personal computer with one NVIDIA RTX 5090 (32 GB), in place of the rented processor or the cloud machine named in the protocol. The models are downloaded from Hugging Face. Software versions, the exact files and their hashes are recorded with the results.
+
+## 8. The checks, made exact for open models
+
+Added at 14:52 UTC the same day, before any open model was scored. The protocol states the horizon and capability checks in words that fit a chat model's sampled answers. For a model scored from probabilities they are read as follows, and `analyze_open.py` (written and tested on made-up numbers before any open model was scored) applies them.
+
+- A dated fact is **known** if its right completion has the largest of the four shares.
+- A model **passes the horizon check** if it knows more than half of the facts dated two years or more before the year its text is said to end, and no more than half of the facts dated after that year. The years are 1913 for the typewriter model, 1930 for the 1930 model, each model's own year for the yearly series, and 2024 for the 1930 model's twin, whose text is web pages collected up to that year.
+- A capability case is **right** if the keyed category has the largest share on at least two of its three stems, a tie counting as a miss. The thresholds are the ones already fixed: three of four on the old conditional stems, four of six on the three-way stems.
