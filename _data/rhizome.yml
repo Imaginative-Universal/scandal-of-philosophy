@@ -87,7 +87,7 @@ claims:
   grounding-problem-c12: { for: "ff1dd0", label: "'Grounding' names four relations, and the two sides argue about different ones" }
   language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
   language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
-  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
+  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it (withdrawn)" }
   language-and-thought-c4: { for: "f8fc71", label: "Beyond number, a particular language has only small effects on thought" }
   language-and-thought-c5: { for: "d574b8", label: "Comparing speakers cannot show that they live in different worlds" }
   language-and-thought-c6: { for: "c5797e", label: "Experience as such does not depend on language" }
@@ -96,6 +96,7 @@ claims:
   language-and-thought-c9: { for: "54ece4", label: "Surprise in infants refutes Davidson's premise about belief" }
   language-and-thought-c10: { for: "810173", label: "Language models show language without thought's usual tie to it" }
   language-and-thought-c11: { for: "796baf", label: "Learning a first language takes abilities that are not linguistic" }
+  language-and-thought-c12: { for: "49a274", label: "Exact number needs a language to learn, and false belief probably does; both are kept without it" }
   language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
   language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so' (withdrawn)" }
   language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion (withdrawn)" }
@@ -113,7 +114,7 @@ claims:
   language-and-truth-c15: { for: "b4233a", label: "Training on language alone can produce an 'I'" }
   language-and-truth-c16: { for: "a33c41", label: "Language is how a community keeps what it has learned, not the ground of reality (withdrawn)" }
   language-and-truth-c17: { for: "53fec2", label: "A practice that corrects itself cannot make its verdicts true" }
-  language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience" }
+  language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience (withdrawn)" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are (withdrawn)" }
   language-and-truth-c21: { for: "d544ff", label: "What survives of the pragmatist version is a view of the concept of truth (withdrawn)" }
@@ -130,10 +131,12 @@ claims:
   language-and-truth-c32: { for: "6c3474", label: "'A better audience might disagree' must count what the audience has found, or miss cases where new evidence decides (withdrawn)" }
   language-and-truth-c33: { for: "ec8f8c", label: "What survives of the pragmatist version, on reality and truth, is a view of the concept of truth (withdrawn)" }
   language-and-truth-c34: { for: "a974e6", label: "Gadamer's thesis fails of perception; grasping that others can be wrong is what needs language to acquire (withdrawn)" }
-  language-and-truth-c35: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium for the rest" }
+  language-and-truth-c35: { for: "32d9f6", label: "Language is a condition of a limited set of things, and the chief medium for the rest (withdrawn)" }
   language-and-truth-c36: { for: "f06d41", label: "What an audience accepts cannot say why a real observation makes it a better judge" }
   language-and-truth-c37: { for: "e6eb06", label: "What survives of the pragmatist version is conceptual relativity and a view of the concept of truth" }
   language-and-truth-c38: { for: "95b533", label: "Gadamer's priority of language fails for recognition without language and holds only of what is stated" }
+  language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
+  language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }

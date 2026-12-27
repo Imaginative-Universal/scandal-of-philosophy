@@ -304,7 +304,7 @@ claims:
     objections:
       - "A critic can reply that agreement with an object that is itself an appearance is not truth. That reply restates the premise the entry attributes to the denier of truth, so it does not advance the dispute, but the entry has not shown the premise to be false."
       - "Whether any post-structuralist author argues from the inaccessibility of things in themselves, as the early Nietzsche does, has not been checked."
-      - "The weaker thesis is held in forms other than Kant's, for instance as a view about the concept of truth (language-and-truth-c33). The entry does not examine them."
+      - "The weaker thesis is held in forms other than Kant's, for instance in the views of the concept of truth that the entry on language and truth finds in Rorty and in Putnam (language-and-truth-c37). The entry does not examine them."
       - "A parallel result from the side of language is language-and-truth-c29. This claim does not use it as a premise."
 problems:
   - id: transcendental-idealism-p1
