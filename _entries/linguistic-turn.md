@@ -203,12 +203,14 @@ claims:
       - "The language of the *Tractatus* has no history and needs no second speaker (5.6–5.64)."
       - "Apel's presuppositions of argument belong to an ideal and unlimited community of communication."
       - "Carnap's frameworks are chosen and replaced on practical grounds, and Gadamer's prior judgments are tested against the subject matter of a text (*Truth and Method*, pp. 270 and 294 of the 2004 Continuum printing; continental-tests-4#targets)."
+      - "Gadamer calls every verbal world 'of itself always open to every possible insight and hence to every expansion of its own world picture' (*Truth and Method*, p. 444 of the 2004 printing), so the conditions that a historical language supplies are open to correction on his account."
       - "Merleau-Ponty: subjectivity 'does not constitute the world,' and 'nor does it constitute the word' (*Phenomenology of Perception* 403). Deleuze and Guattari: content 'has a form of its own' (*A Thousand Plateaus* 86). Both keep a public language (continental-tests-4#declined)."
       - "Rorty treats 'our language, our conscience, our community' as 'products of time and chance' (1986)."
     section: trilemma
     depends_on: [linguistic-turn-c2]
     objections:
       - "Each placement rests on a disputed reading. Most interpreters of Heidegger reject the strong reading (Wrathall 2025), Gadamer's sentence about being and language has a strong and a modest reading, and Kuhn's later work qualifies his earlier claims."
+      - "Gadamer also writes that 'our verbal experience of the world is prior to everything that is recognized and addressed as existing' (p. 447 of the 2004 printing) and that the criterion for expanding a world picture is not given by a world in itself beyond all language (p. 444). The entry reads this priority as belonging to verbal experience as such, which puts that part of his account with the positions that give up publicity, and it reads the placement in this claim as concerning historical languages. A reader for whom verbal experience as such is nothing over and above the historical languages will say that Gadamer keeps priority and denies only that correction comes from outside language, and on that reading the placement is wrong. The passages were raised by an outside model's attack on the entry on language and truth (language-and-truth-c38)."
       - "The later Wittgenstein has no single place in the sorting, since the reading of Williams puts him with the first group and the natural-history reading with the last."
       - "Derrida's repeatability of signs is placed with the positions that give up publicity on the strength of one argument in *Speech and Phenomena* (continental-tests-4#husserl), and the entry has not examined his other works for this purpose."
       - "Saussure's own *langue* is learned, inherited, and deposited by use, so it keeps publicity. The abstraction from speakers and history belongs to the editors' closing sentence of the *Course* and to Hjelmslev (structuralism-c4). The claim therefore names structuralism after Saussure, and which structuralists that covers is a question for the entry on structuralism."
@@ -222,7 +224,7 @@ claims:
       - "An argument whose conclusion is that something inner depends on an outer standard has no consequence about whether outer things depend on that standard."
       - "A fifth argument, which the entry did not choose, has the same form: Derrida's argument against Husserl makes the presence of an experience depend on retention and repeatability and implies nothing about objects (*Speech and Phenomena* 50, 64, 67; continental-tests-4#husserl)."
     section: object-side
-    depends_on: [external-world-c22, self-knowledge-c2]
+    depends_on: [external-world-c28, self-knowledge-c2]
     objections:
       - "Arguments of the Deduction's form have been given for language, among them the argument from differences of classification and the picture theory of the *Tractatus*. The claim concerns the arguments that were widely accepted, and which those were is a matter of judgment."
       - "Wittgenstein holds that grammar tells what kind of object anything is, and a reader may take that to follow from his account of rules and to need no separate argument."
@@ -267,10 +269,10 @@ claims:
     premises:
       - "There are many languages and one world (Davidson 1974; linguistic-turn-c5)."
       - "A language contains a sentence and its negation with equal ease, and a community tolerates disagreement among its members, so neither is under a requirement of consistency."
-      - "The part of what testimony passes on that is knowledge of things goes back to what someone perceived or inferred from what was perceived, and the same handing on carries what is false (language-and-truth-c31)."
+      - "The part of what testimony passes on that is knowledge of things goes back to what someone perceived or inferred from what was perceived, and the same handing on carries what is false (language-and-truth-c41)."
       - "Institutional facts exist because they are represented as existing (Searle 1995)."
     section: remainder
-    depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c31]
+    depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c41]
     objections:
       - "The division has a predecessor. Merleau-Ponty denied constitution to the subject and to language together and gave the work to perception and the body (*Phenomenology of Perception* 403; continental-tests-4#declined), so the claim is new only in its list of functions and in the assignment of each."
       - "The division leaves necessity without a bearer, and an account that cannot say where the necessity of logic and mathematics comes from has not replaced Kant's."
@@ -454,7 +456,11 @@ Hans-Georg Gadamer's *Truth and Method* (1960) gives the German line its most ca
 
 The Kantian structure is plain. There are conditions that precede any act of understanding and that cannot be turned wholly into objects of knowledge, because whoever examined them would be relying on them. But Gadamer's conditions are historical, and he insists that they are tested. An interpreter's prior judgments are put at risk by the subject matter of the text, and some of them fail. A horizon is not a closed circle of the kind Humboldt's metaphor suggests, since a horizon moves as its occupant moves.
 
-Gadamer's sentence about being and language can be read in two ways. On the strong reading everything that exists is linguistic. On the modest reading whatever we understand, we understand in language. Gadamer's later comments favor the modest reading (Malpas and Keane 2026). Jürgen Habermas objected to the account as a whole that an appeal to tradition provides no position from which to criticize a tradition that has been distorted by power or ideology.
+Gadamer's sentence about being and language can be read in two ways. On the strong reading everything that exists is linguistic. On the modest reading whatever we understand, we understand in language. Gadamer's later comments favor the modest reading (Malpas and Keane 2026), and so does the book. He writes that "no one doubts that the world can exist without man and perhaps will do so," and that the verbal world in which we live "is not a barrier that prevents knowledge of being-in-itself" (2004: 444). Every such world, he says, is "of itself always open to every possible insight and hence to every expansion of its own world picture" (2004: 444).
+
+He nevertheless claims a priority for language. "Our verbal experience of the world is prior to everything that is recognized and addressed as existing," and "the object of knowledge and statements is always already enclosed within the world horizon of language" (2004: 447). On the reading taken here, the two claims are about different things. What is open to correction is each historical language and tradition, with the prior judgments it hands to its members. What is prior is verbal experience as such, "whatever language we use" (2004: 444). Correction, on his account, always takes place in some language, and he says accordingly that the criterion for expanding a world picture "is not given by a 'world in itself' that lies beyond all language" (2004: 444). The difference between the two claims decides where he stands in the [trilemma](#trilemma) below.
+
+Jürgen Habermas objected to the account as a whole that an appeal to tradition provides no position from which to criticize a tradition that has been distorted by power or ideology.
 
 ## The exchange stated and questioned {#stated}
 
@@ -549,10 +555,12 @@ Three positions result, one for each statement given up.
 
 *Giving up constitution.* A language is then a practice of human beings among the things they deal with. It is necessary for many kinds of thought and for all inherited knowledge, and it does not supply the conditions under which there are objects. Quine, Davidson, Rorty, Putnam after he abandoned internal realism (1994), and Habermas after 1999 hold versions of this. Merleau-Ponty and Deleuze and Guattari held it earlier and for other reasons: Merleau-Ponty because perception has ordered the world before anyone speaks, and Deleuze and Guattari because bodies have a form of their own. The cost is the one Rorty stated: philosophy gains no subject matter of its own and no special method by attending to language. The necessity that grammar seemed to explain also has to be explained in another way or given up.
 
+Gadamer's account falls under two of these positions. He allows each historical language to be corrected, and he claims priority for verbal experience as such ([above](#gadamer)). The second claim is about what any language has, so it belongs to the first position and bears that position's fourth cost: it supports no thesis about what a particular language does to the world of its speakers. Gadamer accepts as much when he says that a verbal world is no barrier to knowledge of what is. About historical languages he holds the second position with correction allowed, on which constitution weakens to mediation.
+
 | Statement given up | Positions | Main cost |
 |---|---|---|
-| Publicity | *Tractatus*; structuralism after Saussure; later Heidegger (strong reading); Apel; Williams's "we"; Derrida's repeatability | Kant's position under a new name, with the gains of the turn forfeited |
-| Priority, with correction allowed | Gadamer (modest reading); Carnap as read by Friedman; Lafont | constitution weakens to mediation |
+| Publicity | *Tractatus*; structuralism after Saussure; later Heidegger (strong reading); Apel; Williams's "we"; Derrida's repeatability; Gadamer on verbal experience as such | Kant's position under a new name, with the gains of the turn forfeited |
+| Priority, with correction allowed | Gadamer on historical languages; Carnap as read by Friedman; Lafont | constitution weakens to mediation |
 | Priority, with correction denied | Humboldt (strong reading); Kuhn at his most radical; Heidegger as read by Lafont | many worlds, none identifiable from another; empirical idealism |
 | Constitution | Merleau-Ponty; Deleuze and Guattari; Quine; Davidson; Rorty; later Putnam; later Habermas; Williamson | no special subject matter for philosophy; necessity unexplained |
 
@@ -576,7 +584,7 @@ Wittgenstein answers the suggestion that an interpretation of a rule would fix h
 
 A fifth argument, from the [French line](#french), has the same form. Derrida's argument against Husserl makes the presence of an experience to its subject depend on retention and on the repeatability of signs, which are not present, and it implies nothing about whether objects depend on language. Derrida himself goes on to say that "the thing itself always escapes" (1973: 104), which is a conclusion about objects that the argument does not support. The case differs from the other four in that what the mind is made to depend on is repeatability in general and not a public language.
 
-The first consequence is that these arguments establish the dependence of the individual mind on public language, which is a conclusion about the mind. They tell against what the entry on the [external world](external-world#priority) calls the priority thesis. That thesis has two parts: that I know my own states first, independently of what I know of other things, and that those states would have the contents they have if nothing existed besides my mind. Sellars's argument is directed at the first part. Triangulation is directed at the second, and so is the private language argument when it is read as requiring a practice shared with others.
+The first consequence is that these arguments establish the dependence of the individual mind on public language, which is a conclusion about the mind. They tell against what the entry on the [external world](external-world#priority) calls the priority thesis. That thesis has two parts: that I know my own states first, independently of what I know of other things, and that the contents of those states are the same whatever exists besides my mind. Sellars's argument is directed at the first part. Triangulation is directed at the second, and so is the private language argument when it is read as requiring a practice shared with others.
 
 The second is that they do not establish constitution. To infer from "meaning is public and prior to the individual mind" to "objects are what language makes them" is to read the conclusion of a Refutation as if it were the conclusion of a Deduction. Arguments of the Deduction's form have been offered for language. The best known is the argument from classification: languages sort things differently, so the sorting comes from the language (Humboldt, Saussure, Whorf). It shows that things alone do not dictate how they are classified. It does not show that the things classified owe their existence or their properties to the classification, and it has to identify the same things across languages in order to show that they are sorted differently. The entry on [language and truth](language-and-truth#arguments-for) examines such arguments at length.
 
@@ -674,7 +682,7 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Foucault, M., 1969, *L'Archéologie du savoir*, Paris: Gallimard. Translated as *The Archaeology of Knowledge* by A. M. Sheridan Smith, New York: Pantheon, 1972. Cited by the pages of the translation.
 - Frege, G., 1884, *Die Grundlagen der Arithmetik*, Breslau: Koebner. Translated as *The Foundations of Arithmetic* by J. L. Austin, Oxford: Blackwell, 1950. Cited by section.
 - Friedman, M., 2001, *Dynamics of Reason*, Stanford: CSLI Publications.
-- Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, New York: Crossroad, 1989.
+- Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, New York: Crossroad, 1989. Pages marked 2004 are those of the printing of the same translation by Continuum, London, 2004, in which the sentence cited from p. 474 of the 1989 edition is on p. 470.
 - Griffith-Dickson, G., 2026, "Johann Georg Hamann," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), substantive revision of September 23, 2026, <https://plato.stanford.edu/entries/hamann/>.
 - Habermas, J., 1985, *Der philosophische Diskurs der Moderne*, Frankfurt: Suhrkamp. Translated as *The Philosophical Discourse of Modernity* by F. Lawrence, Cambridge, MA: MIT Press, 1987.
 - Habermas, J., 1999, *Wahrheit und Rechtfertigung*, Frankfurt: Suhrkamp. Translated as *Truth and Justification* by B. Fultner, Cambridge, MA: MIT Press, 2003.

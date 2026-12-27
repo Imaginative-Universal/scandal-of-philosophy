@@ -289,7 +289,7 @@ claims:
       - "A vat or a computer could be presented in the experience of its builders, or of the subject after release."
     section: skeptic
     objections:
-      - "The third premise limits the claim to versions in which the experience produced is connected throughout by laws. A demon who improvises, or a subject made a moment ago with false memories, has a ground distinct from its representations, and the claim gives no verdict on whether its beliefs about bodies are true. The entry on the external world reaches a parallel result by another route and draws the same limit (external-world-c25, external-world-c26)."
+      - "The third premise limits the claim to versions in which the experience produced is connected throughout by laws. A demon who improvises, or a subject made a moment ago with false memories, has a ground distinct from its representations, and the claim gives no verdict on whether its beliefs about bodies are true. The entry on the external world reaches a parallel result by another route and draws the same limit (external-world-c25, external-world-c29)."
       - "The premise that 'body' refers to the empirical object and not to its ground is Kant's. A philosopher who holds that our words for bodies aim at things as they are in themselves denies it, and the reply then depends on a theory of reference such as Putnam's or Chalmers's."
       - "For Kant space is one, so a spatial vat that lies in no region of the subject's space has no clear place in his scheme. The entry says that on his doctrine it would count as a part of nature that the subject's experience does not reach, and it has not defended that reading of Kant (continental-tests-3#remainder)."
   - id: transcendental-idealism-c16
@@ -304,7 +304,7 @@ claims:
     objections:
       - "A critic can reply that agreement with an object that is itself an appearance is not truth. That reply restates the premise the entry attributes to the denier of truth, so it does not advance the dispute, but the entry has not shown the premise to be false."
       - "Whether any post-structuralist author argues from the inaccessibility of things in themselves, as the early Nietzsche does, has not been checked."
-      - "The weaker thesis is held in forms other than Kant's, for instance as a view about the concept of truth (language-and-truth-c33). The entry does not examine them."
+      - "The weaker thesis is held in forms other than Kant's, for instance in the views of the concept of truth that the entry on language and truth finds in Rorty and in Putnam (language-and-truth-c37). The entry does not examine them."
       - "A parallel result from the side of language is language-and-truth-c29. This claim does not use it as a premise."
 problems:
   - id: transcendental-idealism-p1

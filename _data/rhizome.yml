@@ -47,7 +47,7 @@ claims:
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt (withdrawn)" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
   external-world-c4: { for: "b300a8", label: "If I know my own past, something outside my representations persists" }
-  external-world-c5: { for: "d7a233", label: "A belief in a trace cannot stand in for the trace" }
+  external-world-c5: { for: "d7a233", label: "A belief in a trace cannot stand in for the trace (withdrawn)" }
   external-world-c6: { for: "86c04f", label: "The remaining skeptic knows only the present moment" }
   external-world-c7: { for: "59533f", label: "The trace argument does not show that what persists is in space" }
   external-world-c8: { for: "bb9781", label: "Demon, vat, and simulation are disputes about what the world is (withdrawn)" }
@@ -63,12 +63,16 @@ claims:
   external-world-c18: { for: "d7cc46", label: "A relay of momentary states could carry the past" }
   external-world-c19: { for: "43df22", label: "Whatever carried my past was not something I was aware of (withdrawn)" }
   external-world-c20: { for: "a89804", label: "Stroud's substitution fails against the revised trace argument (withdrawn)" }
-  external-world-c21: { for: "259011", label: "The doubt about existence needs my evidence to be the same if nothing else existed" }
-  external-world-c22: { for: "478ca5", label: "I do not know my own states first, and their contents depend on other things" }
+  external-world-c21: { for: "259011", label: "The doubt about existence needs my evidence to be the same if nothing else existed (withdrawn)" }
+  external-world-c22: { for: "478ca5", label: "I do not know my own states first, and their contents depend on other things (withdrawn)" }
   external-world-c23: { for: "975b75", label: "If I know my past, something besides my representations differed with it" }
   external-world-c24: { for: "acae8b", label: "Putting a belief in place of what carried the past does not block the argument" }
   external-world-c25: { for: "36461c", label: "Demon, vat, and simulation all put something behind my experience" }
-  external-world-c26: { for: "c64929", label: "Realism follows from structure and a lifelong source, without Kant's premise about space" }
+  external-world-c26: { for: "c64929", label: "Realism follows from structure and a lifelong source, without Kant's premise about space (withdrawn)" }
+  external-world-c27: { for: "34de0e", label: "The doubt about existence needs a possible case with the same evidence and nothing else" }
+  external-world-c28: { for: "3d9444", label: "I do not know my own states first, and what they are about is not the same whatever exists" }
+  external-world-c29: { for: "608016", label: "Realism follows from structure and a source that keeps the pattern our beliefs ascribe to things" }
+  external-world-c30: { for: "a630b3", label: "If a judgment tracks a past fact across a moment when one part was alike, the other part differed" }
   grounding-problem-c1: { for: "bd4155", label: "'Grounding' names four different relations" }
   grounding-problem-c2: { for: "162f5a", label: "A model's words inherit their reference from us" }
   grounding-problem-c3: { for: "536fac", label: "Putnam's case against the machine conflicts with his own view of reference" }
@@ -83,7 +87,7 @@ claims:
   grounding-problem-c12: { for: "ff1dd0", label: "'Grounding' names four relations, and the two sides argue about different ones" }
   language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
   language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
-  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
+  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it (withdrawn)" }
   language-and-thought-c4: { for: "f8fc71", label: "Beyond number, a particular language has only small effects on thought" }
   language-and-thought-c5: { for: "d574b8", label: "Comparing speakers cannot show that they live in different worlds" }
   language-and-thought-c6: { for: "c5797e", label: "Experience as such does not depend on language" }
@@ -92,6 +96,7 @@ claims:
   language-and-thought-c9: { for: "54ece4", label: "Surprise in infants refutes Davidson's premise about belief" }
   language-and-thought-c10: { for: "810173", label: "Language models show language without thought's usual tie to it" }
   language-and-thought-c11: { for: "796baf", label: "Learning a first language takes abilities that are not linguistic" }
+  language-and-thought-c12: { for: "49a274", label: "Exact number needs a language to learn, and false belief probably does; both are kept without it" }
   language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
   language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so' (withdrawn)" }
   language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion (withdrawn)" }
@@ -109,7 +114,7 @@ claims:
   language-and-truth-c15: { for: "b4233a", label: "Training on language alone can produce an 'I'" }
   language-and-truth-c16: { for: "a33c41", label: "Language is how a community keeps what it has learned, not the ground of reality (withdrawn)" }
   language-and-truth-c17: { for: "53fec2", label: "A practice that corrects itself cannot make its verdicts true" }
-  language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience" }
+  language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience (withdrawn)" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are (withdrawn)" }
   language-and-truth-c21: { for: "d544ff", label: "What survives of the pragmatist version is a view of the concept of truth (withdrawn)" }
@@ -120,13 +125,19 @@ claims:
   language-and-truth-c26: { for: "27b0ab", label: "Acquiring the explicit concept of truth may need language; truth does not" }
   language-and-truth-c27: { for: "a5a8f4", label: "Gadamer's thesis fails of perception and holds of the concept of truth (withdrawn)" }
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
-  language-and-truth-c29: { for: "ee9480", label: "Everything held true cannot be an illusion if what is held true fixes how things are" }
+  language-and-truth-c29: { for: "609bab", label: "Everything held true cannot be an illusion if what is held true fixes how things are" }
   language-and-truth-c30: { for: "8d13dc", label: "If language shapes a formless content, the argument from mediation removes both" }
-  language-and-truth-c31: { for: "1019fd", label: "Language is the chief medium in which a community hands on what it holds, true and false, not the ground of reality" }
-  language-and-truth-c32: { for: "6c3474", label: "'A better audience might disagree' must count what the audience has found, or miss cases where new evidence decides" }
-  language-and-truth-c33: { for: "ec8f8c", label: "What survives of the pragmatist version, on reality and truth, is a view of the concept of truth" }
-  language-and-truth-c34: { for: "a974e6", label: "Gadamer's thesis fails of perception; grasping that others can be wrong is what needs language to acquire" }
-  language-and-truth-c35: { for: "32d9f6", label: "Language is a condition of a limited set of things, and the chief medium for the rest" }
+  language-and-truth-c31: { for: "1019fd", label: "Language is the chief medium in which a community hands on what it holds, not the ground of reality (withdrawn)" }
+  language-and-truth-c32: { for: "6c3474", label: "'A better audience might disagree' must count what the audience has found, or miss cases where new evidence decides (withdrawn)" }
+  language-and-truth-c33: { for: "ec8f8c", label: "What survives of the pragmatist version, on reality and truth, is a view of the concept of truth (withdrawn)" }
+  language-and-truth-c34: { for: "a974e6", label: "Gadamer's thesis fails of perception; grasping that others can be wrong is what needs language to acquire (withdrawn)" }
+  language-and-truth-c35: { for: "32d9f6", label: "Language is a condition of a limited set of things, and the chief medium for the rest (withdrawn)" }
+  language-and-truth-c36: { for: "f06d41", label: "What an audience accepts cannot say why a real observation makes it a better judge" }
+  language-and-truth-c37: { for: "e6eb06", label: "What survives of the pragmatist version is conceptual relativity and a view of the concept of truth" }
+  language-and-truth-c38: { for: "95b533", label: "Gadamer's priority of language fails for recognition without language and holds only of what is stated" }
+  language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
+  language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
+  language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -223,18 +234,18 @@ claims:
   transcendental-arguments-c5: { for: "603b89", label: "'Belief would be enough' assumes a theory of content" }
   transcendental-arguments-c6: { for: "d008da", label: "The move fails for whatever cannot be falsely believed" }
   transcendental-arguments-c7: { for: "65b0d3", label: "'Some belief is false' cannot be a false belief" }
-  transcendental-arguments-c8: { for: "7f0cb3", label: "The move cannot touch the step from an achievement" }
+  transcendental-arguments-c8: { for: "7f0cb3", label: "The move cannot touch the step from an achievement (withdrawn)" }
   transcendental-arguments-c9: { for: "0168a4", label: "A modest argument rules out both denial and suspense" }
   transcendental-arguments-c10: { for: "42aaaf", label: "Every argument for doubt needs a premise about us" }
   transcendental-arguments-c11: { for: "a2b7b1", label: "As a proof of things apart from experience, the Refutation is invalid" }
   transcendental-arguments-c12: { for: "ebdaca", label: "As an argument about self-knowledge, the Refutation escapes Stroud" }
-  transcendental-arguments-c13: { for: "c959d3", label: "The trace argument is exposed only at its first premise" }
+  transcendental-arguments-c13: { for: "c959d3", label: "The trace argument is exposed only at its first premise (withdrawn)" }
   transcendental-arguments-c14: { for: "1b0bfd", label: "That there is something besides my states cannot be merely believed" }
   transcendental-arguments-c15: { for: "895e17", label: "A model cannot tell a world from a program by coherence" }
   transcendental-arguments-c16: { for: "5c3251", label: "For an achievement, belief in its condition is not enough" }
   transcendental-arguments-c17: { for: "18b3f4", label: "Either something is out there, or I do not know my own past (withdrawn)" }
   transcendental-arguments-c18: { for: "ff2309", label: "Grant three of the premises and you must give up your past, admit something else, or be the one past that leaves nothing" }
-  transcendental-arguments-c19: { for: "91418f", label: "Whoever makes the weakening move grants that a belief can be false" }
+  transcendental-arguments-c19: { for: "3ab871", label: "Whoever makes the weakening move grants that a belief can be false" }
   transcendental-idealism-c1: { for: "cac4a4", label: "A transcendental dependence is formal and has no date" }
   transcendental-idealism-c2: { for: "69bc09", label: "The Refutation excludes the phenomenalist reading of Kant" }
   transcendental-idealism-c3: { for: "46cae5", label: "The Refutation does not show that things are spatial in themselves" }
@@ -338,15 +349,21 @@ claims:
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
   consciousness-c3: { for: "ba7331", label: "Husserl separated in 1901 the three concepts that analytic philosophy separated after 1970" }
   consciousness-c4: { for: "65a6e2", label: "The explanatory gap is no evidence about what experience is (withdrawn)" }
-  consciousness-c24: { for: "cbc018", label: "Once granted, the gap comes from how physics was built and favors neither physicalism nor its denial" }
+  consciousness-c24: { for: "cbc018", label: "Once granted, the gap comes from how physics was built and favors neither view (withdrawn)" }
+  consciousness-c30: { for: "d11048", label: "Whether the gap favors dualism depends on how the concepts of appearance work" }
   consciousness-c5: { for: "b508e7", label: "Illusionists and phenomenologists both deny qualia as inner objects" }
   consciousness-c6: { for: "3fe3de", label: "The zombie and Mary arguments need revelation (withdrawn)" }
-  consciousness-c25: { for: "df4ba0", label: "The zombie and Mary arguments need a premise; the evidence tells against revelation, not against modal rationalism" }
+  consciousness-c25: { for: "df4ba0", label: "The zombie and Mary arguments need a premise, with revelation or a priori necessity as support (withdrawn)" }
+  consciousness-c31: { for: "bd12d9", label: "The zombie and Mary arguments need a premise; the evidence tells against revelation, not against the denial of strong necessities" }
   consciousness-c7: { for: "c94349", label: "Seven claims about experience are jointly inconsistent (withdrawn)" }
-  consciousness-c26: { for: "ef9e0e", label: "Given that we report our experiences, seven claims cannot all be true, and each position denies one" }
-  consciousness-c23: { for: "e5a30f", label: "An explanation of experience need not derive it from physical description" }
+  consciousness-c26: { for: "ef9e0e", label: "Given that we report our experiences, seven claims cannot all be true (withdrawn)" }
+  consciousness-c32: { for: "9c0fc6", label: "Given what people say about their experiences, seven claims cannot all be true, and each position denies one" }
+  consciousness-c23: { for: "e5a30f", label: "An explanation of experience need not derive it from physical description (withdrawn)" }
+  consciousness-c35: { for: "fcb1bf", label: "An identification leaves nothing unexplained about why a process is accompanied by experience" }
   consciousness-c8: { for: "b52ca0", label: "At any level, a view allows experience to vary or grants it to every realization (withdrawn)" }
-  consciousness-c27: { for: "3fee81", label: "At any level experience can vary or goes with the organization; judgment about it goes where experience goes" }
+  consciousness-c27: { for: "3fee81", label: "At any level experience can vary or goes with the organization (withdrawn)" }
+  consciousness-c33: { for: "687bde", label: "Under the actual laws experience can vary at a level or goes with the organization (withdrawn)" }
+  consciousness-c36: { for: "84a05d", label: "A system with a given organization could lack experience or none could; on two versions judgment about experience goes where experience goes" }
   consciousness-c9: { for: "4717ec", label: "Penrose gives no reason to think reports of experience cannot be computed" }
   consciousness-c10: { for: "53f9cb", label: "The replacement argument reaches copies of brains and not language models" }
   consciousness-c11: { for: "519a69", label: "Experiment alone cannot fix the grain on which experience depends (withdrawn)" }
@@ -360,7 +377,8 @@ claims:
   consciousness-c18: { for: "4b01e4", label: "Every reason for model experience assumes a grain, and one induction counts against (withdrawn)" }
   consciousness-c21: { for: "f36532", label: "Reasons for model experience assume a grain, and the induction against assumes a view of self-awareness (withdrawn)" }
   consciousness-c22: { for: "87ee4b", label: "Every reason for model experience assumes a grain (withdrawn)" }
-  consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain, and an induction tells against" }
+  consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain (withdrawn)" }
+  consciousness-c34: { for: "933a7e", label: "The four reasons for model experience fail or assume a grain, and an induction in two parts tells against" }
   consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }

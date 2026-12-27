@@ -147,7 +147,7 @@ claims:
       - "Heidegger rejects the first and second: Dasein is always already outside alongside entities (SZ 62), and belief, proof, and presupposition alike assume a worldless subject (SZ 206)."
       - "Merleau-Ponty rejects the first by identifying the perceiver with the body and replaces the second with perceptual faith."
     section: refusals
-    depends_on: [external-world-c21, self-knowledge-c1]
+    depends_on: [external-world-c27, self-knowledge-c1]
     objections:
       - "Merleau-Ponty holds that the reduction and being-in-the-world belong together (PhP xiv), so that Husserl's and Heidegger's replies are at bottom one."
       - "On Zahavi's reading Husserl's rejection of the third assumption is a claim about sense and carries no metaphysical idealism, which brings him close to Heidegger."
@@ -218,11 +218,12 @@ claims:
       - "Heidegger: what entities are as present-at-hand can remain concealed (SZ 203)."
       - "The inhabitant's things occupy the same places in the same whole of assignments as ours."
     section: vat
-    depends_on: [external-world-c25, external-world-c26]
+    depends_on: [external-world-c25, external-world-c29]
     objections:
       - "Equipment refers to other people (SZ 117–118), so in a solitary vat most of those references fail and the verdict does not hold in full."
       - "Heidegger grants for the sake of argument that only by reason of something present-at-hand is there anything ready-to-hand (SZ 71), and a critic may take the concession to require the right underlying thing."
       - "The verdict does not cover recent or temporary envatment."
+      - "A source might keep no state for a thing while it is not perceived and compute one when it is looked at again. The external world entry has no reply to that case on the structural account (external-world-c29). On Heidegger's account the thing stays available throughout, and whether that suffices for a real thing, given his view that entities are independent of their being discovered, is not examined here."
   - id: phenomenology-c7
     claim: "The objection that space is not structural fails for lived space, which Heidegger and Merleau-Ponty describe as a structure of possible action and which is preserved in the vat; it stands for the space of physics."
     level: 5
@@ -232,7 +233,7 @@ claims:
       - "Merleau-Ponty: orientation is fixed by the body as a system of possible actions (PhP 249–250)."
       - "The inhabitant of the vat has the same field of possible actions."
     section: vat
-    depends_on: [external-world-c26]
+    depends_on: [external-world-c29]
     objections:
       - "Merleau-Ponty holds that the lived body and the organism are one body, and the vat separates them."
   - id: phenomenology-c8
@@ -444,7 +445,7 @@ claims:
       - "Heidegger's criticisms at SZ 203–205 apply to the inferential reading of the Refutation."
       - "Heidegger answers Leibniz's monad with a counter-description (Heidegger 1928 [1984: 209–210])."
     section: refutation-and-diagnosis
-    depends_on: [external-world-c22, external-world-c3, external-world-c23, phenomenology-c3]
+    depends_on: [external-world-c28, external-world-c3, external-world-c23, phenomenology-c3]
     objections:
       - "Heidegger holds that to construct any such argument is already to take the worldless subject as a starting point."
       - "The excepted case is not answered. A skeptic who says that for all he knows his past is the one that left nothing else keeps a mind that consists of what it is aware of and may exist alone (external-world-c23; phenomenology-p9)."
@@ -536,7 +537,7 @@ problems:
     question: "Do the writings of Heidegger or Merleau-Ponty contain an argument, as distinct from a counter-description, against a subject that is sufficient to itself and has states or properties it does not witness, such as Leibniz's monad or Husserl's Ego as substrate of habitualities?"
     kind: textual
     test: "A passage that argues from premises Leibniz or Husserl accepts, with the premises identified. Candidates are Heidegger's treatment of the monad in the lectures of 1928 (*The Metaphysical Foundations of Logic*, pages 209–210 of the translation and the sections on transcendence around them) and Merleau-Ponty's chapters on the body and on temporality in the *Phenomenology of Perception*. Failing that, a showing that each candidate rests on description (continental-tests-1#two-senses)."
-    bears_on: [phenomenology-c3, phenomenology-c21, phenomenology-c23, external-world-c22]
+    bears_on: [phenomenology-c3, phenomenology-c21, phenomenology-c23, external-world-c28]
     status: open
   - id: phenomenology-p9
     question: "Is a mind that consists of what it is aware of and exists alone, which is the case the argument from memory leaves open, excluded when the same state of awareness occurs twice in its life?"
@@ -574,7 +575,7 @@ A skeptical argument needs all three. Without the first there is no common stock
 
 The first assumption joins two claims, and the assessment in [section 8](#refutation-and-diagnosis) depends on keeping them apart. One concerns awareness: the domain consists of states I am aware of, so that nothing in my mind escapes me. This entry calls it *transparency*. The other concerns dependence: my mind, whatever it contains, could be exactly as it is if nothing else existed. This entry calls it *self-sufficiency*. Descartes held both. Leibniz held the second without the first, since his monad has perceptions it does not notice and is acted on by no other created thing. The skeptical argument needs self-sufficiency, because the scenario of experience without a world is the scenario of a mind that exists alone. Of transparency it needs only that what I have to go on is what I am aware of. It does not need the claim that my mind contains nothing else.
 
-The external world entry divides what it calls the priority thesis along nearly the same line. One part concerns knowledge, that I know my own states first, and it belongs with transparency. The other, which that entry calls independence, is that the states that serve as my evidence would be the same if nothing existed besides my mind, and it is self-sufficiency as it bears on evidence. Kant's Refutation of Idealism attacks the first assumption on the side of knowledge, by arguing that I could not know the order of my own states without perceiving something outside me. It leaves the second assumption alone, since a proof is a warrant and Kant thinks one is owed. It deals with the third through transcendental idealism, on which the world whose existence is proved is the world of appearances ([transcendental idealism](transcendental-idealism#skeptic)).
+The external world entry divides what it calls the priority thesis along nearly the same line. One part concerns knowledge, that I know my own states first, and it belongs with transparency. The other, which that entry calls independence, is that the evidence I have is evidence I could have, exactly the same, if nothing besides my mind had ever existed, and it is self-sufficiency as it bears on evidence. Kant's Refutation of Idealism attacks the first assumption on the side of knowledge, by arguing that I could not know the order of my own states without perceiving something outside me. It leaves the second assumption alone, since a proof is a warrant and Kant thinks one is owed. It deals with the third through transcendental idealism, on which the world whose existence is proved is the world of appearances ([transcendental idealism](transcendental-idealism#skeptic)).
 
 ### Three refusals {#refusals}
 
@@ -996,7 +997,7 @@ If the trilemma is correct, the complaint that Heidegger assumes what the skepti
 
 The external world entry holds that the demon, the vat, and the simulation are hypotheses about the nature of what exists, and that a person who has always lived in one of them has mostly true beliefs. Its argument uses a structuralist account of content taken from Chalmers, and it records as an open objection that space may be more than structure ([there](external-world#structure)). The verdict can be tested from Heidegger's premises, which owe nothing to structuralism about physics.
 
-For Heidegger the things of everyday life are equipment, and what a piece of equipment is, is given by its place in a whole of assignments. He states this as a claim about what such things are and not about how we regard them: readiness-to-hand is "the way in which entities as they are 'in themselves' are defined" (SZ 71). What they are as present-at-hand, their material constitution, is the thing that "can remain concealed" (SZ 203). Apply this to a being that has lived its whole life in a vat or a simulation. It hammers, and the hammer drives the nail, and the shelf holds. On Heidegger's ontology the thing it hammers with is a hammer, since it occupies that place in that whole. The being is ignorant or mistaken about what underlies its hammer, which is the kind of thing Heidegger says can remain concealed in any case. **Heidegger's account of equipment yields the verdict of the external world entry on an independent premise: a lifelong inhabitant of a vat or a simulation has a world of real equipment with a constitution it does not know.** This is the Dreyfuses' reading of *The Matrix*, and it explains their agreement with Chalmers. Both hold that everyday things are individuated by a role. They differ over which role, a role in practice for the one and in causal and mathematical structure for the other.
+For Heidegger the things of everyday life are equipment, and what a piece of equipment is, is given by its place in a whole of assignments. He states this as a claim about what such things are and not about how we regard them: readiness-to-hand is "the way in which entities as they are 'in themselves' are defined" (SZ 71). What they are as present-at-hand, their material constitution, is the thing that "can remain concealed" (SZ 203). Apply this to a being that has lived its whole life in a vat or a simulation. It hammers, and the hammer drives the nail, and the shelf holds. On Heidegger's ontology the thing it hammers with is a hammer, since it occupies that place in that whole. The being is ignorant or mistaken about what underlies its hammer, which is the kind of thing Heidegger says can remain concealed in any case. **Heidegger's account of equipment yields the verdict of the external world entry on an independent premise: a lifelong inhabitant of a vat or a simulation has a world of real equipment with a constitution it does not know.** This is the Dreyfuses' reading of *The Matrix*, and it explains their agreement with Chalmers. Both hold that everyday things are individuated by a role. They differ over which role, a role in practice for the one and in causal and mathematical structure for the other. The difference may matter in a case that the external world entry leaves without a reply, in which the source keeps no state for a thing while it is not perceived and computes one when it is looked at again. On the structural account the belief that the thing lasted in the meantime is then false. On Heidegger's account the thing was available throughout, and whether that is enough for it to have been there is not examined in this entry.
 
 The same premises bear on the objection about space. Heidegger and Merleau-Ponty hold that the space we live in is first an articulation of practice. Things are near or far by their availability, and up, down, left, and right are fixed by what the body can do (SZ §§22–24; PhP 249–250). The envatted being has all of that. Its lived space is the same structure of possible action that ours is. **For lived space the objection to structuralism fails, since lived space is a structure of practice and is preserved in the scenario.** For the space of physics the objection stands, and so does the external world entry's answer that this belongs to the question of nature. Merleau-Ponty's phrase for the body that orients perception, "a virtual body," fits the envatted being exactly, and it creates a difficulty for him. He holds that the lived body and the body physiology describes are one. In the vat they come apart almost entirely, as they do in a small way in the phantom limb. Whether his account allows a lived body with no corresponding organism is listed as an open problem.
 
