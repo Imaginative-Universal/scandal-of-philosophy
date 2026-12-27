@@ -31,6 +31,7 @@ entries:
   soul-and-mind: What Is the Soul, or Mind?
   free-will: Are We Free?
   justice: What Is Justice?
+  changing-questions: Questions That Change
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -436,3 +437,11 @@ claims:
   justice-c7: { for: "4d04ec", label: "Hayek's argument does not dissolve the social question" }
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
+  changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
+  changing-questions-c2: { for: "49d954", label: "A question stated only by a name has no single set of conditions to be solved under" }
+  changing-questions-c3: { for: "7f5fec", label: "The questions that last can be put by describing a case" }
+  changing-questions-c4: { for: "09ff73", label: "The nearest solution in each case leaves a lasting question open" }
+  changing-questions-c5: { for: "7277fd", label: "Changing questions do not excuse failure on the questions that last" }
+  changing-questions-c6: { for: "d6f8f1", label: "New versions come from outside, so a named question cannot be closed" }
+  changing-questions-c7: { for: "364db2", label: "Whether two versions are one question can be the point in dispute" }
+  changing-questions-c8: { for: "3520d2", label: "The list of fifteen states one of the five lasting questions found" }

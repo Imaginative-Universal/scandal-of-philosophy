@@ -204,6 +204,10 @@ connections:
   why: "The same test, that an old answer is supposed true and applied to a later question, is used on two histories with different results."
 - between: [justice#social-dated, historicism#conditions]
   why: "The question about a society's shares is a case of a problem whose conditions have dates."
+- between: [cause#solved, changing-questions#solved]
+  why: "The rules for calculating the effects of actions are proved complete, given a causal diagram. This is the example of a version of a question that can be solved while the question under the same name stays open."
+- between: [changing-questions#list, justice#solved]
+  why: "Both sections use the survey figures on political philosophy, and ask which version of the question about justice the figures concern."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

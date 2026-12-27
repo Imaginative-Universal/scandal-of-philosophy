@@ -535,7 +535,7 @@ justice:
   quotations:
     - "Paul, Romans 3:26, and Job 1:9 (King James Version): matched only as quoted in later books."
   secondhand:
-    - "Collingwood 1939, ch. VII: known only as Strauss read the passage aloud in a lecture course of 1961, in a machine-read transcript."
+    - "Collingwood 1939, ch. VII: the English words are quoted as Strauss read them aloud in a lecture course of 1961, in a machine-read transcript. The chapter was read in the published Spanish translation, not in English."
     - "Rawls 1993, p. 4: matched as quoted by several later authors, not in the book."
     - "Hayek 1976, pp. 31–33, 78, and 100: as quoted or reported by Lister 2013 and others."
     - "Fleischacker 2004, p. 4: from an excerpt. The book was not read."
@@ -546,3 +546,15 @@ justice:
     - "That Rawls declines to call other doctrines false, and that he points to the Reformation, was not matched against Political Liberalism."
     - "The Mahabharata is quoted from an old English translation. Nothing was checked in Sanskrit, and dharma means more than justice."
     - "The search for earlier statements of the entry's own claims was short."
+changing-questions:
+  as_of: 2026-12-27
+  quotations:
+    - "Chalmers 2015, section 6.1, and the phrase from Nussbaum: read through a tool that reports a page, not matched character by character. The phrase from Nussbaum was read in the working paper and not in the article of 1988."
+    - "Collingwood 1940: page 72 is inferred from the next page's running head."
+  secondhand:
+    - "Collingwood 1939: described from a Spanish translation and from quotations in other authors. The English text was not available."
+  works: "Not matched against a record: Blumenberg 1966 [1983]; Collingwood 1939 and 1940; Kleinberg, Mullainathan, and Raghavan 2017; Nussbaum 1988; Strauss 1953."
+  notes:
+    - "The findings about justice, the soul, cause, and free will are taken from those four entries, which are drafts that nobody outside the project has reviewed."
+    - "Bokulich 2001, Lamb 2009, Slezak 2018, and Stoljar 2017 are described from abstracts, reviews, or a related article."
+    - "Searches for earlier statements of the entry's claims were short."

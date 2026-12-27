@@ -111,7 +111,7 @@ claims:
       - "Plato, Republic 358b-361d: Glaucon asks for a comparison of the just and unjust lives with reputation and punishment removed."
       - "Hobbes, Leviathan xv.4: the fool asks whether injustice may not sometimes stand with reason when it puts a man in a condition to neglect the dispraise and the power of others."
       - "Two askings are of one question when they have the same conditions and the same open point, although the askers differ about what justice requires."
-    denied_by: "Collingwood, An Autobiography, ch. VII, for the general conclusion, known through Strauss's reading of the passage in his lectures of 1961 (not yet matched). He speaks there of the theory of the state and not of this question."
+    denied_by: "Collingwood, An Autobiography, ch. VII, matched in the published Spanish translation (pp. 66-74): he introduces the pair of books to show that philosophers of different periods were not answering the same questions, and concludes that what is taken for one permanent problem is really a number of passing ones. He discusses the theory of the state and does not mention this question."
     objections:
       - "Hobbes means by injustice the breach of covenant and Glaucon means taking more than one's share, so the two may be asking about different things."
       - "Hobbes knew the Republic, so the recurrence may show influence and not the persistence of a problem."
@@ -197,9 +197,9 @@ problems:
   - id: justice-p2
     question: "What exactly does Collingwood conclude from the Republic and Leviathan in chapter VII of the Autobiography?"
     kind: textual
-    test: "Read the chapter in print and see whether the conclusion covers every question the two books raise or only the theory of the state."
+    test: "Read the chapter in print and see whether the conclusion covers every question the two books raise or only the theory of the state. The published Spanish translation has been read, and there the conclusion is general. The English text has still to be compared."
     bears_on: [justice-c3]
-    status: open
+    status: claimed
   - id: justice-p3
     question: "Do language models tell the versions of the question apart when the context calls for one?"
     kind: experiment
@@ -421,7 +421,7 @@ The point has a limit. A Platonist can say that the requirement of acceptability
 
 If Strauss is right about anything here, it ought to be possible to name the problem that persists. "To each his due" is not enough, as will appear [below](#due). The best candidate is Glaucon's.
 
-The resemblance between Glaucon's challenge and later ones has often been noticed. Peter Vanderschraaf (2010, 2018) treats the shepherd of the *Republic*, the fool of *Leviathan*, and Hume's knave as putting one challenge, and discusses which replies succeed against it. The point to be added here is what this does to Collingwood's example. **Glaucon's question is asked in both of the books that Collingwood chose to show that philosophers of different periods do not ask the same question.** His claim was about their theories of the state, and about the state he may well be right. A *polis* is not a sovereign, and a question about one is not answered by a theory of the other. But he drew from the example the general lesson that such sameness is only the sameness of a historical process, and in this respect the example goes against him.
+The resemblance between Glaucon's challenge and later ones has often been noticed. Peter Vanderschraaf (2010, 2018) treats the shepherd of the *Republic*, the fool of *Leviathan*, and Hume's knave as putting one challenge, and discusses which replies succeed against it. The point to be added here is what this does to Collingwood's example. **Glaucon's question is asked in both of the books that Collingwood chose to show that philosophers of different periods do not ask the same question.** His claim was about their theories of the state, and about the state he may well be right. A *polis* is not a sovereign, and a question about one is not answered by a theory of the other. But he presents the pair as the first case that showed him that philosophers of different periods were not trying to answer the same questions, and he goes on to say that what is taken for one permanent problem is really a number of passing ones, which look alike to a shortsighted reader (1939, ch. VII). In this respect the example goes against him. He allows that a chain of problems linked by historical change may loosely be given one name, and he would no doubt describe the case in that way. The reply is that a chain of different problems should show different conditions at each link, and here the conditions are the same.
 
 It may be said that the fool's question is not Glaucon's. By injustice Glaucon means taking more than one's share, and Hobbes means breaking a covenant. Socrates is asked to show that justice is good in itself, and Hobbes only that injustice is unreasonable. The first difference is real, and the entry takes it into account by stating the question in terms of its [four conditions](#glaucon), which say nothing about what justice requires. People who disagree about what justice requires can each ask whether they have reason to do what they think it requires when they would gain by not doing it and would not be caught. The second difference concerns what would satisfy the asker. Glaucon wants to hear that justice is good in itself, and the fool would be content to hear that it is to his advantage. So Glaucon asks for more, but the case that troubles both is the same one, and an answer that satisfied Glaucon about some way of acting would satisfy the fool about it too.
 
