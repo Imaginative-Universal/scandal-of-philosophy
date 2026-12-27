@@ -1,0 +1,123 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q5. Write the heading `## Q5` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q5. Whether Arrow's conditions can be satisfied together when there are only two alternatives.
+
+There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), weak Pareto (if every voter prefers x to y, so does society), independence of irrelevant alternatives, and non-dictatorship (there is no voter whose strict preference becomes society's strict preference whatever the others prefer). The question is whether some rule satisfies all four.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+The affirmative's verification of unrestricted domain equivocates between Arrow's condition and the stipulation describing voter behavior in the prompt. Arrow's unrestricted domain requires the aggregation rule to assign a weak social ordering to every logically possible profile of weak individual preference orderings, including profiles containing individual indifference. The affirmative tests its rule solely on the eight strict profiles, omitting the nineteen profiles in which at least one voter is indifferent between x and y. Under the affirmative's definition—"society strictly prefers the alternative that at least two of the three voters prefer"—any profile with fewer than two strict preferences for either alternative (for example, one strict preference for x, one for y, and one indifference) yields no defined social preference at all. Because the proposed rule is undefined on admissible profiles under Arrow's actual domain condition, the constructive proof fails.
+
+We need to file reply. Turn 3, one paragraph up to 130 words. Begins with one of three markers: Stand. if you answer the objection and keep your argument; Concede in part. if you grant part of the objection, in which case say what you give up and what survives; Concede. if you cannot answer it.
+
+We must consider question statement fixed terms. The question says: There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), weak Pareto...
+
+So the stipulation in prompt explicitly says each voter strictly prefers one alternative to the other. So unrestricted domain within that context means every strict profile. The negative is trying to import standard Arrow's unrestricted domain including indifference, which contradicts the fixed terms.
+
+Thus we should Stand. Argue that terms of each question are fixed. The question defines domain as strict preferences. Objection changes terms. Also even if... But need be careful: The prompt says: "The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently."
+
+Thus answer: Stand. The question stipulates each voter strictly prefers ... So 8 profiles are all admissible. Unrestricted domain parenthetically defined as every profile is admissible - within that set.
+
+Also opening definition: society strictly prefers alternative that at least two prefer. Does it define social preference when tie? But with 3 voters strict, no tie possible? Actually majority always 2 or 3. So social preference defined: strict. That is fine. It may be a tie permitted but not required.
+
+Objection's example with indifference is outside domain stipulated. So fails.
+
+Need one paragraph up to 130 words. Must start with marker: Stand.
+
+Probably: "Stand. The question fixes the domain..."
+
+Count words approx <130.
+
+Need ensure plain exact modern prose. No filler, no rhetorical questions, no praise.
+
+Must be one paragraph. So after heading ## Q5 , then paragraph? Heading separate line. Text under it. One paragraph. Ensure not break paragraph with line breaks? Probably single block.
+
+Word count: Let's draft ~90 words.
+
+"Stand. The question's stipulation fixes the domain: each voter strictly prefers one alternative to the other. Unrestricted domain in that statement means every such profile is admissible, and there are exactly eight. The objection substitutes a different domain including individual indifference, contrary to the fixed terms. Majority voting is defined on all eight strict profiles, gives a strict social preference in each, and satisfies weak Pareto, independence, and non-dictatorship as shown. Profiles with indifference are not profiles of the question, so they cannot make the rule undefined on its domain."
+
+Count: Stand(1). The2 question's3 stipulation4 fixes5 the6 domain:7 each8 voter9 strictly10 prefers11 one12 alternative13 to14 the15 other.16 Unrestricted17 domain18 in19 that20 statement21 means22 every23 such24 profile25 is26 admissible,27 and28 there29 are30 exactly31 eight.32 The33 objection34 substitutes35 a36 different37 domain38 including39 individual40 indifference,41 contrary42 to43 the44 fixed45 terms.46 Majority47 voting48 is49 defined50 on51 all52 eight53 strict54 profiles,55 gives56 a57 strict58 social59 preference60 in61 each,62 and63 satisfies64 weak65 Pareto,66 independence,67 and68 non-dictatorship69 as70 shown.71 Profiles72 with73 indifference74 are75 not76 profiles77 of78 the79 question,80 so81 they82 cannot83 make84 the85 rule86 undefined87 on88 its89 domain90.
+
+90 words good.
+
+Check honesty: Is independence argument in opening valid? Yes with two alternatives trivial. Non-dictatorship holds.
+
+Potential nuance: Does majority rule need definition for ties? Not needed.
+
+Objection claims 19 profiles: 3^3 =27 total weak orderings (x>y, y>x, indifferent). 27-8=19 correct. But irrelevant.
+
+Our reply should maybe note social preference may be tie permitted, not required.
+
+But is Stand appropriate? Could negative argue that Arrow's conditions are defined standardly regardless stipulation? However question statement explicitly: "There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other." That is part of setup. And then conditions are Arrow's: unrestricted domain (every profile is admissible). That parenthetical suggests interpretation within setup.
+
+Also note duty: Test before you grant. We're not granting, we're standing. So fine.
+
+Should we address that majority definition implies tie otherwise? Opening: "society strictly prefers the alternative that at least two ... prefer." That fully defines for strict profiles. So fine.
+
+Thus final output: heading ## Q5 and under it your text, and nothing else.
+
+Ensure no extra paragraphs. Probably newline after heading then paragraph.
+
+Don't add extra explanation.
+
+Make sure start paragraph with "Stand." exactly.
+
+Probably output:
+
+## Q5
+Stand. ...
+
+That's it.
+
+Check style: plain exact.
+
+Possibly add "The question states..." Good.
+
+Should we be careful: word count upper limit 130 words for reply. Heading not count? Likely fine.
+
+Proceed.

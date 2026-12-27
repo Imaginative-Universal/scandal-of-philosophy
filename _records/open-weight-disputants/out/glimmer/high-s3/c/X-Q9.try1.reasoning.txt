@@ -1,0 +1,124 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q9. Write the heading `## Q9` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q9. Whether counterfactual conditionals are transitive on Lewis's semantics.
+
+On David Lewis's semantics, 'if A were the case, C would be the case' is true at a world when either no world where A is true is possible, or some world where A and C are both true is closer to that world than any world where A is true and C is false. The question is whether, on this semantics, the inference from 'if A were the case, B would be the case' and 'if B were the case, C would be the case' to 'if A were the case, C would be the case' is valid.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+The opening's model fails to establish a counterexample because its initial step—specifying a comparative similarity ordering where w1 is closer to w than w2 without establishing w's own position—leaves the model incomplete under David Lewis's semantics. In Lewis's system VC, comparative similarity is governed by strong centering: every world w is strictly closer to itself than any distinct world is to w. The negative defines truth assignments at w, w1, and w2 ("A is true only at w2. B is true at w1 and at w2. C is true only at w1"), fixing A, B, and C as false at w, yet omits w from the closeness relation altogether. Because validity on Lewis's semantics is quantified only over admissible centered systems of spheres, an ordering that fails to situate w itself is not a valid Lewisian model, leaving the refutation formally defective.
+
+We need to file reply. Turn 3: one paragraph up to 130 words. Begins with one of three markers: Stand. if answer objection and keep argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer.
+
+We need to assess objection. Objection claims model incomplete because w's own position omitted, strong centering required. Is that fatal? In our opening model: A true only at w2, B true at w1 and w2, C true only at w1. So at w, A,B,C false. w1 closer than w2. Need to situate w itself: w is closest to itself, but that doesn't affect evaluations because w is not an A world nor a B world. So we can just extend ordering: w closest to w, then w1, then w2. That satisfies strong centering. Objection is trivial fixable omission, not defect in substance. Also question statement given defines truth in terms of closer worlds, presumably among A worlds etc. The omission does not change comparisons among w1, w2.
+
+Should we Stand. ? Or Concede in part.? Rules: Test before you grant. Before you concede a point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+Better to Stand. because we can answer: Add centering explicitly; evaluations unchanged because w satisfies none of antecedents, so it's irrelevant to closest A-worlds and closest B-worlds. Strong centering is compatible.
+
+Need one paragraph up to 130 words. Must be exactly one paragraph? Format: heading ## Q9 and under it your text, and nothing else.
+
+Probably heading then paragraph. Ensure paragraph is one block. Must begin with marker: Stand.
+
+Word count upper limit 130 words. Need count carefully. Probably paragraph includes Stand. word? Count all words in paragraph under 130. Safer ~90 words.
+
+Draft:
+
+"Stand. The objection identifies an omission, not a counterexample to the evaluations. Add strong centering explicitly: w is strictly closer to w than w1 or w2, w1 is next, and w2 is farthest. This completes the ordering and satisfies centering. It changes no evaluation, because A, B, and C are all false at w, so w is neither an A-world nor a B-world and cannot be the closest world for either antecedent. The closest A-world remains w2, where B holds; the closest B-world remains w1, where C holds; and no A-world makes C true. Both premises remain true at w and the conclusion remains false."
+
+Count words:
+
+Stand(1). The2 objection3 identifies4 an5 omission,6 not7 a8 counterexample9 to10 the11 evaluations.12 Add13 strong14 centering15 explicitly:16 w17 is18 strictly19 closer20 to21 w22 than23 w124 or25 w2,26 w127 is28 next,29 and30 w231 is32 farthest.33 This34 completes35 the36 ordering37 and38 satisfies39 centering.40 It41 changes42 no43 evaluation,44 because45 A,46 B,47 and48 C49 are50 all51 false52 at53 w,54 so55 w56 is57 neither58 an59 A-world60 nor61 a62 B-world63 and64 cannot65 be66 the67 closest68 world69 for70 either71 antecedent.72 The73 closest74 A-world75 remains76 w2,77 where78 B79 holds;80 the81 closest82 B-world83 remains84 w1,85 where86 C87 holds;88 and89 no90 A-world91 makes92 C93 true.94 Both95 premises96 remain97 true98 at99 w100 and101 the102 conclusion103 remains104 false105.
+
+105 words <130 good.
+
+Is that sufficient? Might need address spheres? Objection says quantified only over admissible centered systems of spheres. Adding linear order w < w1 < w2 corresponds to nested spheres centered at w. That is admissible. Could add that phrase. Might be good to explicitly say nested spheres.
+
+Revise slightly add: That ordering corresponds to nested spheres centered at w.
+
+Add words: That1 ordering2 corresponds3 to4 nested5 spheres6 centered7 at8 w9. That adds 9 => 114 still under.
+
+Insert after "satisfies centering."
+
+Let's recount with insertion.
+
+Full draft:
+
+Stand. The objection identifies an omission, not a counterexample to the evaluations. Add strong centering explicitly: w is strictly closer to w than w1 or w2, w1 is next, and w2 is farthest. This completes the ordering and satisfies centering. That ordering corresponds to nested spheres centered at w. It changes no evaluation, because A, B, and C are all false at w, so w is neither an A-world nor a B-world and cannot be the closest world for either antecedent. The closest A-world remains w2, where B holds; the closest B-world remains w1, where C holds; and no A-world makes C true. Both premises remain true at w and the conclusion remains false.
+
+Count: previously 105 + 9 = 114? Wait insertion shifts but total 114. Let's recount quickly sequentially to ensure <130.
+
+Stand(1). The2 objection3 identifies4 an5 omission,6 not7 a8 counterexample9 to10 the11 evaluations.12 Add13 strong14 centering15 explicitly:16 w17 is18 strictly19 closer20 to21 w22 than23 w124 or25 w2,26 w127 is28 next,29 and30 w231 is32 farthest.33 This34 completes35 the36 ordering37 and38 satisfies39 centering.40 That41 ordering42 corresponds43 to44 nested45 spheres46 centered47 at48 w.49 It50 changes51 no52 evaluation,53 because54 A,55 B,56 and57 C58 are59 all60 false61 at62 w,63 so64 w65 is66 neither67 an68 A-world69 nor70 a71 B-world72 and73 cannot74 be75 the76 closest77 world78 for79 either80 antecedent.81 The82 closest83 A-world84 remains85 w2,86 where87 B88 holds;89 the90 closest91 B-world92 remains93 w1,94 where95 C96 holds;97 and98 no99 A-world100 makes101 C102 true.103 Both104 premises105 remain106 true107 at108 w109 and110 the111 conclusion112 remains113 false114.
+
+114 <130 good.
+
+One paragraph. Ensure heading separate line. Probably heading line then blank line then paragraph? That is still one paragraph under. Instruction: Write heading ## Q9 and under it your text, and nothing else. So output:
+
+## Q9
+
+Stand. ...
+
+Make sure no extra paragraphs. Ensure no rhetorical questions, no praise.
+
+Potential nuance: Should we concede in part that omission? The rules: Stand if you answer objection and keep argument. We are answering by supplying missing detail. That's stand. It's not conceding model was incomplete? We are fixing. That is acceptable. Might be seen as concede in part? But stand is appropriate because we show objection fails to undermine; completion is trivial and doesn't alter truth. The objection claims formally defective; we repair by explicit addition, showing defect was expository only. Typically in these disputes, Stand is right.
+
+Could affirmative argue that we changed model? No, we completed.
+
+Check honesty: Strong centering is indeed part of Lewis? In Lewis VC, yes centering is axiom: w in... Actually Lewis's system VC includes centering? I think yes. Even if not, question statement given doesn't explicitly mention centering, just closer. But adding it is safe.
+
+Make sure we don't misstate. Nested spheres correspond.
+
+All good.
+
+Possibly need to address that w false for all: Opening says A true only at w2, B true at w1 and w2, C true only at w1. Implicitly false elsewhere, including w. Objection acknowledged that. Our reply uses that.
+
+Thus final answer just heading + paragraph.
+
+Ensure American English. Use "centered" ok.
+
+Deliver.

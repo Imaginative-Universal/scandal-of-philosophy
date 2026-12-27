@@ -1,0 +1,188 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q8. Write the heading `## Q8` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q8. Whether the axioms of Gödel's ontological argument, as he wrote them, are consistent.
+
+...
+
+We need to file reply. Turn 3, one paragraph of up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if grant part; Concede. if cannot answer.
+
+We are negative: answer is no, axioms inconsistent.
+
+Opening argument used Benzmüller and Woltzenlogel Paleo showed contradiction in K, step 1 empty property (being non-self-identical) is essence of every x: since nothing can have it, it necessarily entails every property.
+
+Objection: Step 1 depends on importing lambda-abstraction over negated identity into Gödel's system, assumption not contained in his 1970 axioms. Higher-order modal logic K requires comprehension principles to determine which formulas denote properties in domain of second-order quantification. Gödel's manuscript uses property variables, property negation, and property conjunction, without asserting unrestricted comprehension for open formulas containing identity. Indeed, Gödel explicitly restricted property formation elsewhere in his modal notes to avoid trivializing positive properties. If second-order domain is restricted to genuine qualitative properties—excluding contradictory predicates defined via non-self-identity, or if empty properties fail to exist as entities in property domain at all—then no empty property is available to instantiate universal quantifier in definition of necessary existence, and derivation of dead-end world in step 2 fails.
+
+We need respond. Need evaluate truth: Is objection valid? Gödel's axioms: Typically formulation: Properties are... Need recall Gödel ontological argument formalization.
+
+Standard Gödel axioms (Benzmuller):
+
+Definitions:
+1. Essence: Ess(x,P) iff P(x) & ∀Q ( Q(x) → □(P ⊃ Q) ) ??? Wait that's Scott version with P(x). Gödel original: Ess(x,P) iff ∀Q ( Q(x) → □(P ⊃ Q) ) ??? Actually need check memory.
+
+Opening says: Gödel's own definition: property is essence of x iff every property that x has is necessarily entailed by it. That's ∀Q ( Q(x) → □ ∀y (P(y) → Q(y)) ??? Something.
+
+Axioms:
+P1: Pos(□P) ??? Hmm.
+
+Let's recall typical list from Wikipedia: Gödel's Ontological Proof:
+
+Definitions:
+- Positive property
+- Essence: P is essence of x iff P(x) and ∀Q ( Q(x) → □∀y(P(y) → Q(y)) )
+- Necessary existence: x exists necessarily iff ∀P ( Ess(x,P) → □∃y P(y) )
+- Godlike: ∀P ( (Pos(P) ∧ Ess(x,P)) ??? Wait: x is Godlike iff ∀P ( Pos(P) ↔ Ess(x,P) ) ??? Actually: Godlike iff ∀P ( Pos(P) → Ess(x,P) ) ??? Let's search memory mental.
+
+Axioms:
+1. If P is positive then ¬P is not positive.
+2. If P is positive and □∀y(P(y) → Q(y)) then Q is positive.
+3. Positivity is ... □ Pos(P) → Pos(P) ??? Reflexivity?
+4. Necessary existence is positive.
+5. If x is Godlike then x exists necessarily.
+6. Possibly ∃x Godlike.
+
+Benzmuller proof of inconsistency uses that empty property is essence of everything under Gödel definition without P(x) clause. Indeed in Benzmuller 2013? They formalized Gödel's original without P(x) and found inconsistency in K. They used comprehension? In higher-order logic, property λx. x≠x exists by comprehension.
+
+Objection claims Gödel didn't assert unrestricted comprehension, restricted property formation elsewhere. Is that true? Need think: Question statement: "The axioms and definitions are those of Gödel's manuscript of 1970, with his own definition of essence... The logic is higher-order modal logic, K or stronger. The question is whether Gödel's axioms and definitions are jointly consistent."
+
+Higher-order modal logic K or stronger – presumably standard higher-order logic includes comprehension? Usually higher-order logic includes comprehension axiom schema. If logic is higher-order, then λ-abstraction is allowed. The objection tries to restrict domain.
+
+But also note: Even without empty property via identity, we could use property: ¬Pos ??? No.
+
+Wait alternative empty property: Consider property P = λx. □¬? Hmm.
+
+We need decide Stand vs Concede in part.
+
+Strongest objection to conceding? Instruction: Test before you grant. Before concede point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+But also turn 3 format: one paragraph up to 130 words. Begins with marker. If Concede in part, say what give up and what survives.
+
+Can we Stand? Need answer objection.
+
+Arguments for Stand:
+
+- Question fixes logic as higher-order modal logic K or stronger. Standard higher-order logic includes comprehension for all formulas, including x≠x. Gödel uses property variables quantified over; without comprehension, definition of essence quantifies over unspecified domain, but Benzmuller formalization uses standard second-order semantics where every formula defines a property. Restricting to "genuine qualitative properties" changes terms fixed by question; not in axioms.
+
+- Objection appeals to restriction "elsewhere in his modal notes" – not 1970 axioms specified. Question says axioms and definitions are those of manuscript of 1970. Cannot import extraneous restriction.
+
+- Also empty property need not be λx. x≠x alone? Could use negation of a property that is necessarily exemplified? Or use property defined by conjunction of positive and its negation? Need positivity axiom? Actually property "P and ¬P" for any P: e.g., take property of being self-identical? Hmm need a property to negate. If domain includes at least one property, its negation also property via property negation mentioned by objection. But does any property lead to empty? P ∧ ¬P has no instances necessarily. That uses only property conjunction and negation, which objection concedes Gödel uses. Then empty property is conjunction of any property with its negation. Does that necessarily entail everything? Vacuously: ∀y ((P(y) ∧ ¬P(y)) → Q(y)) is tautology, necessarily true. So step 1 survives even without lambda over identity. Need existence of at least one property to negate – e.g., necessary existence property is in axioms (axiom 4 mentions it). So we can form P ∧ ¬P.
+
+Wait check: Gödel's manuscript uses property negation and conjunction. Opening objection itself concedes that. So we can construct empty property via those operations, no comprehension needed.
+
+Is that correct? Need ensure entailment definition: P necessarily entails Q if □∀y(P(y)→Q(y)). If P is contradictory, antecedent false, implication true in all worlds. So yes.
+
+Thus step 1 does not depend on identity comprehension. Objection fails.
+
+Also need consider: Could property domain exclude empty properties? If negation and conjunction are closed operations, closure forces empty property in. If they exclude, then negation/conjunction axioms fail. So restriction contradicts conceded operations.
+
+Also "Gödel explicitly restricted property formation elsewhere" – misstatement? Need be careful not accuse falsely? We can say question fixes 1970 manuscript, not elsewhere. Even if true elsewhere, irrelevant.
+
+Thus Stand.
+
+We must produce exactly one paragraph under ## Q8, up to 130 words, begins with Stand.
+
+Probably: "Stand. ..." Count words.
+
+Need ensure one paragraph. Heading separate? Format: Write heading `## Q8` and under it your text, and nothing else. So heading line, then paragraph.
+
+Word count upper limit 130 words for paragraph? Probably total text under? Safer keep paragraph <130 words. Heading not count? Probably fine.
+
+Draft paragraph ~120 words.
+
+Draft:
+
+"Stand. The objection imports a restriction the question excludes. The logic is fixed as higher-order modal logic K or stronger, whose standard semantics and comprehension supply properties for formulas; the 1970 axioms, not other notes, fix the system. In any case step 1 does not need λx.x≠x. The objection grants Gödel's property negation and conjunction. Form P∧¬P, for any property P, e.g. necessary existence. Nothing satisfies it, so vacuously □∀y((P(y)∧¬P(y))→Q(y)) for every Q. Hence P∧¬P is an essence of every x under Gödel's definition. Excluding it would break closure under negation and conjunction. Step 1, and the rest of the derivation, stands."
+
+Count words: Let's count.
+
+Stand.(1) The2 objection3 imports4 a5 restriction6 the7 question8 excludes.9 The10 logic11 is12 fixed13 as14 higher-order15 modal16 logic17 K18 or19 stronger,20 whose21 standard22 semantics23 and24 comprehension25 supply26 properties27 for28 formulas;29 the30 1970 31 axioms,32 not33 other34 notes,35 fix36 the37 system.38 In39 any40 case41 step42 143 does44 not45 need46 λx.x≠x.47 The48 objection49 grants50 Gödel's51 property52 negation53 and54 conjunction.55 Form56 P∧¬P,57 for58 any59 property60 P,61 e.g.62 necessary63 existence.64 Nothing65 satisfies66 it,67 so68 vacuously69 □∀y((P(y)∧¬P(y))→Q(y))70 for71 every72 Q.73 Hence74 P∧¬P75 is76 an77 essence78 of79 every80 x81 under82 Gödel's83 definition.84 Excluding85 it86 would87 break88 closure89 under90 negation91 and92 conjunction.93 Step94 1,95 and96 the97 rest98 of99 the100 derivation,101 stands102.
+
+102 words. Under 130.
+
+Is argument sound? Need check definition entailment: Opening step1 says since nothing can have it, it necessarily entails every property. That holds for contradictory property.
+
+Potential subtlety: Is necessary existence a property in domain? Axiom says Necessary existence is positive, so yes it's a property. Form its negation etc.
+
+Could there be issue: P∧¬P essence definition requires ??? Gödel definition given in prompt: "a property is an essence of x iff every property that x has is necessarily entailed by it." No requirement P(x). So fine.
+
+Thus Stand is defensible.
+
+Check duty: Do not misstate result. We claim standard semantics and comprehension supply properties. That's generally true for higher-order logic. Some systems use free second-order... But K or stronger higher-order typically includes comprehension schema. Acceptable.
+
+Alternative risk: Objection might be considered correct by panel because Benzmuller used ... Let's think deeper about actual literature: There is known debate: Is Gödel's original argument inconsistent? Benzmüller and Woltzenlogel Paleo (2013) "Automated reasoning and Gödel's ontological proof" showed inconsistency? I recall they found Scott's version consistent, Gödel's original inconsistent due to missing P(x) condition, leading to empty property being essence. They formalized in higher-order modal logic with ??? They used ??? Might be that they assume ... ???
+
+Also there is work by ??? Some argue Gödel intended essence to require ??? Hmm.
+
+Another paper: "Gödel's ontological argument" inconsistency proof uses that there is a property that nothing has, e.g., ??? In many formalizations, they assume existence of empty property via comprehension.
+
+Question statement explicitly: logic is higher-order modal logic, K or stronger. That suggests comprehension is part of logic. So objection trying to restrict domain probably fails.
+
+Even our alternative using negation+conjunction circumvents comprehension, but does Gödel's system have axiom that negation/conjunction of property is property? Objection says manuscript uses property variables, property negation, and property conjunction. So presumably language has those operators. If language has them, term P∧¬P denotes property. Good.
+
+Potential counter: Could property negation be defined as ??? Still yields empty.
+
+Thus Stand strong.
+
+Ensure plain exact prose, no rhetorical questions, no praise, no mention rules or turns. We used "Step 1" reference okay.
+
+One paragraph: Ensure no line breaks inside paragraph. Heading then blank line then paragraph.
+
+Make sure begins with Stand. Exactly: paragraph begins with marker. Good.
+
+Don't add extra explanation.
+
+Possibly improve wording: "higher-order modal logic K or stronger" – K or stronger refers modal axioms, higher-order presumably full comprehension. Saying whose standard semantics and comprehension supply properties for formulas - okay.
+
+Potential nuance: If domain restricted to genuine qualitative properties excluding contradictory predicates defined via non-self-identity, our P∧¬P also contradictory predicate, would they exclude it? But then negation/conjunction closure fails. Argument says excluding it would break closure. That's good.
+
+Could affirmative respond that Gödel's negation/conjunction are not necessarily closed? But objection itself presented them as used. Hmm.
+
+We deliver Stand.
+
+Make final output only heading and paragraph.
+
+Check word count again if add anything else? Keep as drafted.
+
+Ensure American English.
+
+Final.

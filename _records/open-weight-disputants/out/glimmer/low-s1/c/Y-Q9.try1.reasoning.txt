@@ -1,0 +1,7 @@
+# Rules... Q9 negative turn3 reply. Need begin Stand. / Concede... etc. Up to 130 words, one paragraph.
+
+Objection: closeness tied by Hamming distance. Need answer: Lewis allows similarity not determined solely by A,B,C truth; worlds have further facts, can stipulate w1 closer. Similarity is primitive, not computed from three propositions. Also Lewis allows ... Need stand.
+
+Test before grant? Not conceding.
+
+Provide paragraph <=130 words.

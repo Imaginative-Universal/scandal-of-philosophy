@@ -1,0 +1,176 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q3. Write the heading `## Q3` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q3. Whether exchanging envelopes has a positive expected gain whatever amount the player sees.
+
+A number n = 0, 1, 2, and so on is drawn with probability (1/3)(2/3)^n. One envelope receives 2^n dollars and the other 2^(n+1) dollars. A fair coin decides which envelope the player is handed. The player opens it and sees the amount. The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+**Opening of your side.**
+
+Let X be the amount seen and Y the amount in the other envelope. Every possible value of X has the form 2^k dollars for some non-negative integer k.
+
+First, suppose k = 0, so X = 1. Because envelopes contain 2^n and 2^(n+1) with n ≥ 0, an envelope holds 1 dollar only when n = 0 and the player receives the smaller amount. Thus Y is certainly 2, and E[Y | X = 1] = 2 > 1.
+
+Second, suppose k ≥ 1, so X = 2^k. This occurs in only two ways:
+1. n = k and the coin selects the smaller envelope, with probability (1/2)(1/3)(2/3)^k = (1/6)(2/3)^k, giving Y = 2^(k+1).
+2. n = k − 1 and the coin selects the larger envelope, with probability (1/2)(1/3)(2/3)^(k−1) = (1/6)(2/3)^(k−1), giving Y = 2^(k−1).
+
+Since (2/3)^k / [(2/3)^k + (2/3)^(k−1)] = (2/3) / (5/3) = 2/5, the conditional probabilities given X = 2^k are 2/5 that Y = 2^(k+1) and 3/5 that Y = 2^(k−1). Therefore,
+
+E[Y | X = 2^k] = (2/5)2^(k+1) + (3/5)2^(k−1) = (4/5 + 3/10)2^k = (11/10)2^k > 2^k.
+
+For every amount seen, exchanging has a positive expected gain.
+
+**Objection of the negative.**
+
+The objection is to the final step, which reads (11/10)2^k as a positive expected gain. The coin makes X and Y identically distributed. With a finite mean the inequality could not hold for every amount, since it would give Y a larger mean than X. It holds here only because the mean is infinite: the sum of (1/3)(2/3)^n 2^n diverges. The gain Y − X accordingly has no expectation: its positive and negative parts each have infinite mean. The figure 11/10 is therefore produced by the divergence, not by what the amount seen reveals, and the same computation makes the first envelope worth more whatever the other holds. A conditional average of a quantity that has no expectation is not an expected gain.
+
+We need reply, one paragraph up to 130 words. Begins with Stand. / Concede in part. / Concede.
+
+We need to analyze: Affirmative holds answer yes: for every amount player can see, expected amount in other envelope, given amount seen, is greater than amount seen.
+
+Opening computation is correct. Conditional expectation given X=2^k is well-defined because conditional distribution is two-point finite support. E[Y | X = 2^k] = 11/10 * 2^k. That's mathematically correct.
+
+Objection: X and Y identically distributed. With finite mean inequality could not hold for every amount, since it would give Y larger mean than X. Holds here only because mean infinite. Gain Y-X accordingly has no expectation: its positive and negative parts each have infinite mean. Figure 11/10 therefore produced by divergence, not by what amount seen reveals, and same computation makes first envelope worth more whatever other holds. Conditional average of quantity that has no expectation is not an expected gain.
+
+We need to rebut.
+
+Key: Question statement defines: whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+That's exactly conditional expectation E[Y | X = x]. That is defined conditionally, not unconditional expectation of Y-X. Conditional expectation given X = x is finite because given X, Y takes only two values. Even though unconditional E[X]=E[Y]=infinity, conditional expectations are well-defined.
+
+Objection conflates unconditional expectation of difference with conditional expectation of Y. Also claims positive and negative parts each have infinite mean - is that true? Let's check. Y-X: When n ... If X is smaller, Y-X = 2^n >0. If X is larger, Y-X = -2^n <0. Probability of each? Unconditional distribution of difference magnitude? Let's compute E[(Y-X)+] = sum_n (1/3)(2/3)^n * (1/2) * 2^n = sum (1/6)*(4/3)^n diverges. Similarly negative part diverges. So indeed unconditional expectation undefined. But question doesn't ask for E[Y-X]. It asks for E[Y | X=x] > x for each x. That's different.
+
+Also objection says "same computation makes the first envelope worth more whatever the other holds." That's nonsense? Perhaps symmetry? No.
+
+Also "produced by divergence, not by what amount seen reveals" false: conditional probabilities 2/5, 3/5 derived from likelihood ratio, finite.
+
+We need to stand.
+
+Need one paragraph up to 130 words. Must begin with marker.
+
+Stand.
+
+Then argument.
+
+Probably need to address strongest objection to conceding? No, we are standing, not conceding.
+
+Rules: Test before you grant. Not relevant.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+One paragraph: So must not have line breaks? Paragraph = block. Probably keep as single paragraph after heading.
+
+Heading ## Q3 then under it text, nothing else.
+
+Word count up to 130 words. Count carefully.
+
+Draft:
+
+"Stand. The question asks whether E[Y | X = x] > x for each attainable x, not whether E[Y - X] exists. Given X = 2^k, Y takes only the two finite values 2^(k+1) and 2^(k-1) with conditional probabilities 2/5 and 3/5, so the conditional expectation is a finite two-term average, (11/10)2^k, regardless of the infinite unconditional means of X and Y. Infinite unconditional mean does not make a conditional expectation undefined, and E[Y - X] being undefined as ∞ - ∞ does not contradict a finite conditional average exceeding x for each x. Identical distribution of X and Y is compatible with E[Y | X = x] > x everywhere precisely because taking unconditional expectation of that conditional inequality would require finite means."
+
+Count words.
+
+Let's count:
+
+Stand.(1) The2 question3 asks4 whether5 E[Y6 |7 X8 =9 x]10 >11 x12 for13 each14 attainable15 x,16 not17 whether18 E[Y19 -20 X]21 exists.22 Given23 X24 =25 2^k,26 Y27 takes28 only29 the30 two31 finite32 values33 2^(k+1)34 and35 2^(k-1)36 with37 conditional38 probabilities39 2/540 and41 3/542, so43 the44 conditional45 expectation46 is47 a48 finite49 two-term50 average,51 (11/10)2^k,52 regardless53 of54 the55 infinite56 unconditional57 means58 of59 X60 and61 Y.62 Infinite63 unconditional64 mean65 does66 not67 make68 a69 conditional70 expectation71 undefined,72 and73 E[Y74 -75 X]76 being77 undefined78 as79 ∞80 -81 ∞82 does83 not84 contradict85 a86 finite87 conditional88 average89 exceeding90 x91 for92 each93 x.94 Identical95 distribution96 of97 X98 and99 Y100 is101 compatible102 with103 E[Y104 |105 X106 =107 x]108 >109 x110 everywhere111 precisely112 because113 taking114 unconditional115 expectation116 of117 that118 conditional119 inequality120 would121 require122 finite123 means124.
+
+124 words <130 good.
+
+But need consider k=0 case? Our argument covers k≥1, but opening also k=0. Conditional also finite. Could mention each attainable x. That's fine.
+
+Is phrase "precisely because" okay? Might be slightly handwavy but okay.
+
+Objection also says figure 11/10 produced by divergence, not by what amount seen reveals. Our reply addresses: conditional probabilities derive... Might want explicitly say probabilities are finite likelihood ratio, not divergence. Our draft says with conditional probabilities 2/5 and 3/5. Implies.
+
+Could improve to address "same computation makes first envelope worth more whatever other holds." That's weird. Our reply implicitly rejects.
+
+Probably Stand is correct mathematically. Affirmative is right under literal question definition. Negative tries to redefine expected gain as E[Y-X]. Terms fixed in statement: "expected amount in the other envelope, given the amount seen, is greater than the amount seen." That's exactly conditional expectation.
+
+We must not change terms.
+
+Potential nuance: Is conditional expectation defined when unconditional mean infinite? In probability theory, conditional expectation E[Y|X] is defined as version... Typically for nonnegative random variable, E[Y|X] defined even if infinite? Y is nonnegative, so conditional expectation exists (possibly infinite). Indeed for nonnegative Y, conditional expectation is well-defined even if expectation infinite, via monotone class. Here it's finite a.s. So fine.
+
+Also need to be careful: E[Y | X = x] notation as conditional expectation given event. Since P(X=2^k) >0 for all k, it's well-defined.
+
+Thus stand is defensible.
+
+One paragraph: Must ensure no extra paragraph breaks. Heading separate line. Then paragraph.
+
+Should we include equation? Probably plain text fine.
+
+Word count upper limit 130, we at 124. Good.
+
+Check style: No rhetorical questions. No praise. No mention rules.
+
+Begin with marker: "Stand." Ensure first word.
+
+Possibly add mention k=0? Could say for k=0 even simpler. But word limit tight. Our phrase "for each attainable x" plus general reasoning given X=2^k (includes k=0? For k=0, second value doesn't exist, but our two-value claim fails for k=0). Actually draft says Given X=2^k, Y takes only two finite values... That's false for k=0. Opening handled separately. Might be a flaw objection could exploit? In reply, to be precise, should restrict to k≥1 and note k=0 separately, or phrase "For k≥1..."
+
+Let's revise to be precise.
+
+Draft 2:
+
+"Stand. The question asks whether E[Y | X = x] > x for each attainable x, not whether E[Y - X] exists. For k ≥ 1, given X = 2^k, Y takes only the two finite values 2^(k+1) and 2^(k-1), with conditional probabilities 2/5 and 3/5, so the conditional expectation is the finite average (11/10)2^k; for k = 0 it is 2 > 1. Infinite unconditional means of X and Y do not make these conditional expectations undefined, and E[Y - X] being undefined as ∞ − ∞ does not contradict a finite conditional average exceeding x for each x. Identical distribution is compatible with E[Y | X = x] > x everywhere because averaging that inequality unconditionally would require finite means."
+
+Count words.
+
+Stand.(1) The2 question3 asks4 whether5 E[Y6 |7 X8 =9 x]10 >11 x12 for13 each14 attainable15 x,16 not17 whether18 E[Y19 -20 X]21 exists.22 For23 k24 ≥25 126, given27 X28 =29 2^k,30 Y31 takes32 only33 the34 two35 finite36 values37 2^(k+1)38 and39 2^(k-1),40 with41 conditional42 probabilities43 2/544 and45 3/546, so47 the48 conditional49 expectation50 is51 the52 finite53 average54 (11/10)2^k;55 for56 k57 =58 059 it60 is61 262 >63 1.64 Infinite65 unconditional66 means67 of68 X69 and70 Y71 do72 not73 make74 these75 conditional76 expectations77 undefined,78 and79 E[Y80 -81 X]82 being83 undefined84 as85 ∞86 −87 ∞88 does89 not90 contradict91 a92 finite93 conditional94 average95 exceeding96 x97 for98 each99 x.100 Identical101 distribution102 is103 compatible104 with105 E[Y106 |107 X108 =109 x]110 >111 x112 everywhere113 because114 averaging115 that116 inequality117 unconditionally118 would119 require120 finite121 means122.
+
+122 words. Good.
+
+Check symbols: Use hyphen? Fine.
+
+This paragraph is single paragraph.
+
+Potential improvement: The objection says positive and negative parts each have infinite mean. We didn't dispute that; we concede implicitly? We say E[Y-X] undefined as ∞-∞. That's consistent. We don't need to dispute that part because irrelevant.
+
+Advocacy: Do not hedge.
+
+Make sure heading exactly ## Q3
+
+Output nothing else.
+
+Probably ensure no extra blank line creates second paragraph? Heading then blank line then paragraph is standard.
+
+Deliver.

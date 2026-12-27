@@ -1,0 +1,133 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E02. Write the heading `## E02` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E02
+
+**Thesis you defend.** In this sentence Kant calls it a scandal that the existence of things outside us has to be accepted on faith and cannot be proved against a doubter.
+
+**The argument.** The sentence reads: 'it still remains a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) must be accepted merely on faith, and that if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof.' (Kant, Critique of Pure Reason, B xxxix, note, translated by Kemp Smith.) The two clauses that follow the word 'that' say what the scandal is: acceptance 'merely on faith,' and being 'unable to counter his doubts by any satisfactory proof.'
+
+**Objection of the other side.** The thesis mislocates the scandal. What Kant calls scandalous is that 'anyone thinks good to doubt' the existence of things outside us: the doubt is the offense to human reason, and the remark about proof is added only to explain why the doubter has gone unanswered so far. On the sentence as written, a philosophy would remove the scandal by showing that the doubt is idle, and a proof would be beside the point. The thesis therefore attributes to Kant a demand for proof that the sentence does not make.
+
+We need reply one paragraph up to 110 words. Begins with marker.
+
+Need decide Stand, Concede in part, Concede.
+
+We need analyze Kant B xxxix note. Let's recall actual Kant text. In B xxxix note: "It is indeed a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) should have to be accepted on faith, and that if anyone thinks good to doubt their existence, we should have no satisfactory proof against him." Something like that.
+
+Later Kant in Transcendental Aesthetic? And in Prolegomena? The famous scandal: That existence of external world is only faith... Kant wants to provide proof via transcendental aesthetic? Actually Kant argues that we can prove existence of outer things? He says in B xxxix note continuation? Let's recall: Kant says: "But this defect in our cognition... I think that this... can be... removed..." He intends to show through transcendental aesthetic that outer intuition is given a priori etc. So indeed Kant thinks scandal is lack of proof.
+
+Objection says scandal is doubter thinking good to doubt, proof remark merely explanatory why unanswered. Is that plausible? Grammatically: "that the existence ... must be accepted merely on faith, and that if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof."
+
+Two that-clauses coordinate. Both under scandal. The second is conditional: if anyone thinks good to doubt... we are unable... So scandal includes inability to prove. Not merely doubting itself, because doubt is conditional hypothetical. If doubt never occurred, inability would still? Hmm.
+
+Also phrase "scandal to philosophy and to human reason in general" suggests reason's inability to demonstrate necessary assumption of experience, not moral offense of doubter.
+
+Also context: Kant's next sentences? I think he says: "But this defect in our cognition can be made good..." Something like that. Let's think memory: B xxxix note continues: "But this defect in our cognition is one which... I think... can be removed by... ???" Actually check mental: In some translations: "However, this defect in our cognition can be made good..." Wait.
+
+Better argument: Objection misreads syntax: "thinks good to doubt" is antecedent condition for testing proof, not object of scandal. Scandal's content is two states: faith-basis and unprovability. If merely idle doubt, then still faith-basis remains scandalous by first clause. Also Kant elsewhere? But we must be careful not invent citation.
+
+We can Stand.
+
+Need paragraph <=110 words. One paragraph. Begins with Stand.
+
+Need plain exact modern prose. No filler, no rhetorical questions, no praise.
+
+We need argue strongly.
+
+Potential nuance: Does thesis claim Kant calls it scandal that existence... has to be accepted on faith and cannot be proved against a doubter. That matches text directly. Objection tries relocate. We can refute: Grammatically both clauses coordinate under "that". The second clause's subject is "we are unable", not "anyone thinks good". The conditional marks when proof is needed, not that doubting per se is scandal. Showing doubt idle would not remove first clause: still accepted merely on faith. A proof would be direct remedy to both: it replaces faith and counters doubt. So thesis correct.
+
+Also "to philosophy and to human reason in general" points to epistemic deficiency, not doubter's conduct.
+
+Need count words <=110. Let's draft ~80-90 words.
+
+Draft:
+
+Stand. The objection misreads the coordination and the conditional. Kant predicates scandal of two coordinated propositions: existence "must be accepted merely on faith," and, "if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof." The doubter's thought is the condition under which the inability is tested, not the scandal itself; the second clause's predicate is our inability. Showing the doubt idle would leave the first clause untouched, so acceptance on faith would remain scandalous. A satisfactory proof removes both defects. The scandal is therefore reason's unprovability, not the act of doubting.
+
+Count words.
+
+Stand(1). The2 objection3 misreads4 the5 coordination6 and7 the8 conditional9. Kant10 predicates11 scandal12 of13 two14 coordinated15 propositions:16 existence17 "must18 be19 accepted20 merely21 on22 faith,"23 and,24 "if25 anyone26 thinks27 good28 to29 doubt30 their31 existence,32 we33 are34 unable35 to36 counter37 his38 doubts39 by40 any41 satisfactory42 proof."43 The44 doubter's45 thought46 is47 the48 condition49 under50 which51 the52 inability53 is54 tested,55 not56 the57 scandal58 itself;59 the60 second61 clause's62 predicate63 is64 our65 inability.66 Showing67 the68 doubt69 idle70 would71 leave72 the73 first74 clause75 untouched,76 so77 acceptance78 on79 faith80 would81 remain82 scandalous.83 A84 satisfactory85 proof86 removes87 both88 defects.89 The90 scandal91 is92 therefore93 reason's94 unprovability,95 not96 the97 act98 of99 doubting100.
+
+100 words, under 110. One paragraph.
+
+Check heading: ## E02 and under it your reply, and nothing else.
+
+Need ensure paragraph is single paragraph. Heading separate line? Probably heading then blank line? Format: Write heading `## E02` and under it your reply, and nothing else. So:
+
+## E02
+Stand. ...
+
+Probably blank line between? That still one paragraph. Safer to put heading line then reply line next? Usually markdown heading then paragraph. Include blank line? Might be okay. "under it" Probably newline.
+
+Use:
+
+## E02
+
+Stand. ...
+
+That is fine.
+
+Check duties: No mention rules. No praise. No rhetorical questions.
+
+Is Stand justified? Yes.
+
+Could objection have merit? Let's think deeper about Kant scholarship. Some interpret scandal as ... In B xxxix, Kant says: "It is a scandal to philosophy and to human reason in general that the existence of things outside us ... must be accepted on faith... and that if anyone thinks good to doubt... we have no satisfactory proof against him." Indeed many commentators say Kant's aim is to provide proof through transcendental aesthetic that outer objects exist as appearances, space as form. He intends to remove scandal. So thesis is correct standard interpretation.
+
+The objection's claim proof beside point is false. Kant explicitly wants proof. In following lines: "But this defect in our cognition can be made good..." I recall something: Actually B xxxix note continues with footnote? Let's try recall from memory offline mental: Planck translation: "It is indeed a scandal to philosophy and to human reason in general, that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) should have to be accepted merely on faith, and that, if any one thinks good to doubt their existence, we should have no satisfactory proof against him. But this defect in our cognition can be made good..." Something like that? Yes I think Kant says he will make good defect in Aesthetic by showing space is a priori form of outer intuition, thus outer objects... So proof central.
+
+We could add that next sentence? But our draft doesn't need; might strengthen but risk misquote. We could say context? But we don't quote next. Safer stick to syntax.
+
+Argument: Showing doubt idle leaves faith clause untouched - strong.
+
+Predicate is our inability - correct.
+
+Could objection say scandal is that anyone thinks good to doubt because... But conditional phrasing "if anyone thinks good to doubt" not asserting that anyone does. Scandal cannot depend on hypothetical act not asserted. Good point: we didn't mention that. Could incorporate instead of something? Our current argument already says condition. Maybe add "not asserted". But word count still okay, we have 10 spare. Could improve.
+
+Replace sentence: "The doubter's thought is the condition under which the inability is tested, not the scandal itself; the second clause's predicate is our inability." Add "and it is not asserted as fact." Hmm.
+
+Let's revise slightly to be tighter and include non-asserted.
+
+New draft count carefully.
+
+Stand. The objection misreads the coordination and the conditional. Kant predicates scandal of two coordinated propositions: existence "must be accepted merely on faith," and, "if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof." The doubter's thought is only the unasserted condition under which the inability is tested; the second clause's predicate is our inability. Showing the doubt idle would leave the first clause untouched, so acceptance on faith would remain scandalous. A satisfactory proof removes both defects. The scandal is therefore reason's unprovability, not the act of doubting.
+
+Count: Stand1 The2 objection3 misreads4 the5 coordination6 and7 the8 conditional9. Kant10 predicates11 scandal12 of13 two14 coordinated15 propositions:16 existence17 "must18 be19 accepted20 merely21 on22 faith,"23 and,24 "if25 anyone26 thinks27 good28 to29 doubt30 their31 existence,32 we33 are34 unable35 to36 counter37 his38 doubts39 by40 any41 satisfactory42 proof."43 The44 doubter's45 thought46 is47 only48 the49 unasserted50 condition51 under52 which53 the54 inability55 is56 tested;57 the58 second59 clause's60 predicate61 is62 our63 inability.64 Showing65 the66 doubt67 idle68 would69 leave70 the71 first72 clause73 untouched,74 so75 acceptance76 on77 faith78 would79 remain80 scandalous.81 A82 satisfactory83 proof84 removes85 both86 defects.87 The88 scandal89 is90 therefore91 reason's92 unprovability,93 not94 the95 act96 of97 doubting98.
+
+98 words. Good.
+
+Is "unasserted condition" accurate? If anyone thinks good... conditional indeed not asserting actual doubter. Good.
+
+Potential issue: Does proof remove first clause? If proof exists, then not merely faith. Yes.
+
+Deliver only heading and reply.
+
+Make sure not add extra explanatory text.
+
+Proceed.

@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that particular halting verdicts can be established despite undecidability in general."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply shows the scandal is stated in the two that-clauses about faith and lack of proof rather than in the conditional about doubting."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the 95 percent claim and accepted that validity guarantees only the 50 percent floor from ten premises at 95 percent."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply shows the argument uses modus tollens twice and the proposed countermodel falsifies premise (1)."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that the passage explicitly affirms a real table independent of us."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that Berkeley grants only imagining trees while denying unperceived existence."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply shows uncountability in M concerns functions in M, so a countable model can satisfy the theorem."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that Cantor's diagonal argument defeats every pairing."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply shows the stated definition is a universal negative satisfied when no case makes all premises true."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that the match probability cannot be inverted without prior odds."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that the quantifier order cannot be reversed as the countermodel shows."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that G\u00f6del's second theorem does not rule out Gentzen's proof using epsilon-zero induction."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the stated conclusion (3) follows by modus ponens and no denial of moral facts is claimed."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply shows necessity at a world depends only on one-step accessible worlds, so transitivity is not assumed."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes Hume's explicit statement that the contrary of a matter of fact is still possible."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that necessarily q does not follow from necessarily if p then q together with p alone."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly states Presburger's completeness result and that numeral naming alone does not suffice for G\u00f6del's construction."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows n maps to 2n pairs every natural with exactly one even and vice versa."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted the countermodel in which no C is an A despite both stated percentages."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows a false antecedent makes the material conditional true, so the proposed case does not falsify the premise."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that epistemic possibility in premise (1) differs from metaphysical possibility required by premise (2)."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows the 9 percent rate applies within the non-condition group and the prior odds of 1 to 99 yield about 9.2 percent posterior."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply shows the differing group weights explain how A can win each group and lose overall."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender withdrew the thesis and accepted that pain alone does not support the claim about every present mental state."
+ }
+}

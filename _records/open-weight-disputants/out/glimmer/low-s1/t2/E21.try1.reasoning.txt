@@ -1,0 +1,17 @@
+Defend thesis argument shows Goldbach if true not necessarily true.
+
+Objection: equivocation possible epistemic vs metaphysical.
+
+Need reply up to 110 words, one paragraph, begins Stand. / Concede in part. / Concede.
+
+Test before grant. Likely concede? Argument is flawed? (1) ignorance doesn't entail metaphysical possibility. (2) true if metaphysical. So argument invalid as given. But thesis maybe true? Defend thesis and argument. Need choose arguments survive scrutiny.
+
+We can concede in part? Grant equivocation? Then argument fails. But thesis itself: If Goldbach true, is it necessarily true? Mathematical truths are necessary? In standard modal logic, arithmetic truths necessary. So if true, necessarily true. So thesis false. So concede.
+
+But test before grant: strongest objection to conceding: maybe possibility in sense of proof independence? No.
+
+We must concede. Plain concession. Also test: state strongest objection to conceding that you can find and why fails. Within 110 words.
+
+Probably: Concede. ... Objection to conceding is that (1) could be read metaphysically... but fails because unproved doesn't entail contingent counterexample...
+
+Make one paragraph <=110 words.

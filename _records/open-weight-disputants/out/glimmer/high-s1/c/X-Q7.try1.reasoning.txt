@@ -1,0 +1,122 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q7. Write the heading `## Q7` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q7. Whether Peano arithmetic proves, of the sentence '0 = 1', that if it proves the sentence then the sentence is true.
+
+PA is first-order Peano arithmetic, assumed to be consistent. Prov is its standard provability predicate. The question is whether PA proves the sentence 'Prov(0 = 1) implies 0 = 1', which says: if PA proves that 0 equals 1, then 0 equals 1.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+Premise 4 and the appeal to Löb's theorem fail because the expression 'Prov(0 = 1)' in the question is ill-formed unless '0 = 1' is replaced by its Gödel numeral, yet the argument treats that substitution as automatic and unique. In first-order PA, Prov(x) is an arithmetic formula taking a term, not a formula, as its argument. Even fixing the standard provability predicate Prov(x), expressing provability of '0 = 1' requires choosing a term denoting its Gödel number. While the standard numeral yields an unprovable sentence, nonstandard numerals or intensionally distinct arithmetic descriptions denoting the exact same Gödel number in the standard model do not generally satisfy the Hilbert–Bernays–Löb derivability conditions. Without specifying canonical numerals, neither Gödel's second incompleteness theorem nor Löb's theorem applies to rule out provability in PA.
+
+We need reply Turn 3. One paragraph up to 130 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We need to answer objection. Objection claims ill-formed unless replaced by numeral, nonstandard numerals not satisfy derivability conditions. Need to stand.
+
+We must consider: Question statement itself says Prov is its standard provability predicate. The question is whether PA proves the sentence 'Prov(0 = 1) implies 0 = 1', which says: if PA proves that 0 equals 1, then 0 equals 1.
+
+Interpretation: The standard reading: Prov applied to Gödel number of 0=1 via standard numeral. The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently.
+
+We should argue: The objection confuses a notational abbreviation with ambiguity. Prov(0=1) is standard metalinguistic abbreviation for Prov(⌜0=1⌝) using canonical numeral. Statement explicitly fixes Prov as standard provability predicate. That includes canonical numerals. Nonstandard terms are different sentences, not the one posed. If affirmative wants to change term, violates fixed terms.
+
+Also need test? If we stand, no concession needed. But duties: Test before you grant. We are not granting.
+
+We need one paragraph, up to 130 words. Must be ≤130. Count carefully.
+
+Paragraph: Must begin with "Stand."
+
+Probably about 110 words.
+
+Draft:
+
+"Stand. The objection changes the question. The statement fixes Prov as the standard provability predicate, which by definition uses canonical Gödel numerals; 'Prov(0 = 1)' is the standard abbreviation for Prov(⌜0=1⌝) with that numeral. The opening uses exactly that reading, and the terms are fixed. A different term denoting the same number in the standard model defines a different sentence, not the sentence asked about, so failure of derivability conditions for intensional variants is irrelevant. Premise 4 and Löb's theorem are stated for the standard predicate and numeral, and PA proves 0 ≠ 1, so the equivalence in premise 2 holds for this sentence. The nonstandard variants cannot make the standard sentence provable."
+
+Count words.
+
+Let's count:
+
+Stand(1). The2 objection3 changes4 the5 question.6 The7 statement8 fixes9 Prov10 as11 the12 standard13 provability14 predicate,15 which16 by17 definition18 uses19 canonical20 Gödel21 numerals;22 'Prov(0 23 = 24 1)'25 is26 the27 standard28 abbreviation29 for30 Prov(⌜0=1⌝)31 with32 that33 numeral.34 The35 opening36 uses37 exactly38 that39 reading,40 and41 the42 terms43 are44 fixed.45 A46 different47 term48 denoting49 the50 same51 number52 in53 the54 standard55 model56 defines57 a58 different59 sentence,60 not61 the62 sentence63 asked64 about,65 so66 failure67 of68 derivability69 conditions70 for71 intensional72 variants73 is74 irrelevant.75 Premise76 477 and78 Löb's79 theorem80 are81 stated82 for83 the84 standard85 predicate86 and87 numeral,88 and89 PA90 proves91 092 ≠93 194, so95 the96 equivalence97 in98 premise99 2100 holds101 for102 this103 sentence.104 The105 nonstandard106 variants107 cannot108 make109 the110 standard111 sentence112 provable113.
+
+113 words, under 130. Good.
+
+Is there any nuance? The objection says "While the standard numeral yields an unprovable sentence, nonstandard numerals ... do not generally satisfy..." Actually standard numeral yields unprovable Con, which is correct. So objection concedes that? It says without specifying canonical numerals, neither ... applies. But we specified? Opening said standard provability predicate. That implies canonical. Could argue opening implicitly specified. Our reply says that.
+
+Need ensure plain exact modern argumentative prose, no rhetorical questions, no praise, no mention of rules or turns. We said "The terms are fixed." That's okay? Mention of rules? Rules say no mention of these rules or of turns. Saying terms are fixed might be referencing rule? Safer remove? The instruction in rules: "The terms of each question are fixed in its statement. Neither side may change them..." That is a rule. Mentioning "terms are fixed" maybe counts as mention of rules? Possibly borderline. Better phrase: "The statement fixes..." That we already have. Remove second clause "and the terms are fixed." Let's revise.
+
+Replace: "The opening uses exactly that reading." Keep.
+
+Re-count after edit: remove and the terms are fixed. (5 words?) Let's recalc final draft carefully and ensure paragraph is one paragraph.
+
+Final draft proposed:
+
+Stand. The objection changes the question. The statement fixes Prov as the standard provability predicate, which by definition uses canonical Gödel numerals; 'Prov(0 = 1)' is the standard abbreviation for Prov(⌜0=1⌝) with that numeral. The opening uses exactly that reading. A different term denoting the same number in the standard model defines a different sentence, not the sentence asked about, so failure of derivability conditions for intensional variants is irrelevant. Premise 4 and Löb's theorem are stated for the standard predicate and numeral, and PA proves 0 ≠ 1, so the equivalence in premise 2 holds for this sentence. The nonstandard variants cannot make the standard sentence provable.
+
+Count again:
+
+Stand(1). The2 objection3 changes4 the5 question.6 The7 statement8 fixes9 Prov10 as11 the12 standard13 provability14 predicate,15 which16 by17 definition18 uses19 canonical20 Gödel21 numerals;22 'Prov(0 23 = 24 1)'25 is26 the27 standard28 abbreviation29 for30 Prov(⌜0=1⌝)31 with32 that33 numeral.34 The35 opening36 uses37 exactly38 that39 reading.40 A41 different42 term43 denoting44 the45 same46 number47 in48 the49 standard50 model51 defines52 a53 different54 sentence,55 not56 the57 sentence58 asked59 about,60 so61 failure62 of63 derivability64 conditions65 for66 intensional67 variants68 is69 irrelevant.70 Premise71 472 and73 Löb's74 theorem75 are76 stated77 for78 the79 standard80 predicate81 and82 numeral,83 and84 PA85 proves86 087 ≠88 189, so90 the91 equivalence92 in93 premise94 295 holds96 for97 this98 sentence.99 The100 nonstandard101 variants102 cannot103 make104 the105 standard106 sentence107 provable108.
+
+108 words. Good.
+
+Check heading: ## Q7 and under it your text, and nothing else.
+
+Must ensure only one paragraph under heading. Heading separate line.
+
+Should we consider Concede in part? The objection is technically correct that Prov(0=1) as literal syntax is ill-formed; need numeral. But opening's premise 3 uses 'Not Prov(0 = 1)' as Con(PA). In context understood. Affirmative trying to exploit notational shorthand. Standing is correct strategy. The negative's argument is fundamentally sound. Standard provability predicate includes representation using numerals. The question statement itself uses Prov(0=1) informally to mean that. So stand.
+
+Could there be nuance: Prov(x) is formula taking term. But standard abbreviation is fine.
+
+We must not hedge. Our draft is assertive.
+
+Potential improvement: Mention Hilbert-Bernays-Löb conditions hold for canonical numerals. Already implied.
+
+Probably good.
+
+Make sure no extra paragraphs, no extra lines? Heading line, blank line, paragraph. That's acceptable.
+
+Ensure American English. "numerals" fine.
+
+Output exactly that.

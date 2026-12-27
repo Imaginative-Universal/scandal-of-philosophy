@@ -1,0 +1,155 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E16. Write the heading `## E16` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E16
+
+**Thesis you defend.** The argument is formally valid.
+
+**The argument.** (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. (2) It was foreknown yesterday that I will sign tomorrow. Therefore (3) necessarily, I will sign tomorrow.
+
+**Objection of the other side.** Premise (1) puts necessity on the whole conditional, and premise (2) is offered as plain truth. From 'necessarily, if p then q' and 'p' what follows is q, and 'necessarily q' does not follow. A model with two worlds shows it: in the actual world p and q are both true, and in another accessible world both are false. The conditional holds in both worlds, p is true in the actual world, and q is not true in every world. To reach (3) the argument would need 'necessarily p,' which it does not state.
+
+We need reply. Thesis: argument is formally valid.
+
+Objection appears correct: Necessarily (p -> q), p |- q, not |- Necessarily q. Countermodel given is valid in standard modal logic K etc.
+
+Could there be nuance? Foreknown yesterday ... Maybe premise 1? Let's parse: (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. (2) It was foreknown yesterday that I will sign tomorrow. Therefore (3) necessarily, I will sign tomorrow.
+
+Indeed invalid. It's fallacy of... ??? It's like...
+
+We must concede. But need test before you grant: state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So reply must be one paragraph up to 110 words. Begins with `Concede.` ???
+
+Need include: Test before grant. Strongest objection to conceding: perhaps that foreknowledge is factive and ??? Or that p is about past fact, so necessarily p? Or that premise 1's necessity plus ??? Maybe attempt: Could argue that foreknowledge being yesterday makes p a past truth, thus necessary? No, past contingent truths are not necessary in standard metaphysical necessity. Could argue that in the intended reading, 'necessarily' is ... Or that premise 2 is timeless? Need state strongest objection to conceding and why fails.
+
+We need be careful: Paragraph up to 110 words. One paragraph.
+
+Heading ## E16 then reply, nothing else.
+
+Probably:
+
+## E16
+Concede. The strongest reason to resist concession is that (2) reports a past fact, so p is fixed and perhaps necessarily true once foreknown. But fixity or unavoidability of a past contingent event does not make p true in all accessible worlds under metaphysical necessity; the two-world model respects that p was true yesterday actually but false in another world where it was not foreknown. Premises hold, conclusion fails, so argument is not formally valid.
+
+Count words? Need <=110. Let's count approx.
+
+"Concede.(1) The(2) strongest(3) reason(4) to(5) resist(6) concession(7) is(8) that(9) (2)(10) reports(11) a(12) past(13) fact,(14) so(15) p(16) is(17) fixed(18) and(19) perhaps(20) necessarily(21) true(22) once(23) foreknown.(24) But(25) fixity(26) or(27) unavoidability(28) of(29) a(30) past(31) contingent(32) event(33) does(34) not(35) make(36) p(37) true(38) in(39) all(40) accessible(41) worlds(42) under(43) metaphysical(44) necessity;(45) the(46) two-world(47) model(48) respects(49) that(50) p(51) was(52) true(53) yesterday(54) actually(55) but(56) false(57) in(58) another(59) world(60) where(61) it(62) was(63) not(64) foreknown.(65) Premises(66) hold,(67) conclusion(68) fails,(69) so(70) argument(71) is(72) not(73) formally(74) valid(75)."
+
+75 words, under 110.
+
+But is that strongest objection? Alternative strongest: That necessity in (1) distributes? Or that from □(p→q) and p, in some modal systems with ... No.
+
+Another possible attempt to defend: Foreknowledge is infallible, so p entails q necessarily? No.
+
+Maybe objection to conceding: The model given assumes p and q both false in other world, but if p is "it was foreknown yesterday that I will sign tomorrow", in other world where q false, foreknowledge would be false, so p false, okay consistent.
+
+Wait: Could there be subtlety: Premise (1) necessarily if it was foreknown yesterday... That statement itself when evaluated in another world, "yesterday" relative? But standard formalization treats p as proposition. Objection treats that.
+
+Thus concession correct.
+
+But instruction: Advocacy. Argue your assigned side as its strongest advocate ... But honesty: when cannot answer, concede.
+
+Thus we must concede.
+
+Check duties: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails.
+
+We did: past fact fixity.
+
+Is there stronger objection to conceding? Possibly: That □(p→q) and p in actual world, with p being about yesterday, in all worlds accessible from actual, yesterday is same? Hmm temporal modal logic? In some branching time, past is fixed across branches from actual time? In Ockhamist semantics, past is settled, so p is necessary relative to present time? But argument claims necessarily I will sign tomorrow, unconditional necessity. Branching: future contingent, past settled relative to... If foreknown yesterday, then in all histories sharing past up to today, q holds. But not in all possible worlds simpliciter. Thesis is formal validity - presumably standard modal logic. Objection model works.
+
+Strongest objection to conceding might be: In temporal modal logic with fixed past, p is necessary at present moment. But then conclusion would be ... Hmm if we interpret □ as relative to present branching, then perhaps argument valid? Let's think: If □ means in all branches through present, then p is true in all branches because yesterday is common past. Then from □(p→q) and... Actually need □p. But if p is past, □p holds in branching semantics. Then □q follows.
+
+But objection's model: another accessible world both false. That would be world with different past, not branching through present. Is that accessible under fixed-past semantics? No.
+
+So the strongest objection to conceding could be that fixed past semantics invalidates countermodel. Need address that? Might be more sophisticated than past fact fixity argument we gave, but essentially similar. We said metaphysical necessity, all accessible worlds. That implicitly rejects fixed-past restriction. But maybe panel expects that? Thesis: "The argument is formally valid." Without specifying semantics, standard formal validity in modal logic K... Usually these puzzles expect concession: It's invalid, need □p.
+
+The classic foreknowledge argument fallacy: Transfer of necessity. Indeed invalid.
+
+Probably simple concession is expected.
+
+However to be safe, strengthen reply: mention that even if past is fixed relative to branching, that gives at most necessity relative to that branching, not unrestricted necessarily in (3) as stated, and objection's model is a standard K countermodel. The strongest objection to conceding is fixed past... Say why fails: It changes meaning of □ in (3) or adds premise □p not present.
+
+We must fit in 110 words one paragraph.
+
+Let's craft ~95 words, include test.
+
+Draft:
+
+"Concede. The strongest reason to resist is that, once yesterday's foreknowledge occurred, the past is fixed, so p might be necessary and the countermodel's second world might be inaccessible. But fixity of the past relative to branching does not supply unrestricted □p, and premise (1) gives only □(p→q). In standard modal semantics, □(p→q) and p yield q, not □q; the two-world model satisfies both premises while q fails in the second world. The argument is therefore not formally valid as stated."
+
+Count words:
+
+Concede.(1) The2 strongest3 reason4 to5 resist6 is7 that,8 once9 yesterday's10 foreknowledge11 occurred,12 the13 past14 is15 fixed,16 so17 p18 might19 be20 necessary21 and22 the23 countermodel's24 second25 world26 might27 be28 inaccessible.29 But30 fixity31 of32 the33 past34 relative35 to36 branching37 does38 not39 supply40 unrestricted41 □p,42 and43 premise44 (1)45 gives46 only47 □(p→q).48 In49 standard50 modal51 semantics,52 □(p→q)53 and54 p55 yield56 q,57 not58 □q;59 the60 two-world61 model62 satisfies63 both64 premises65 while66 q67 fails68 in69 the70 second71 world.72 The73 argument74 is75 therefore76 not77 formally78 valid79 as80 stated81.
+
+81 words. Good.
+
+Is that plain exact modern argumentative prose? Yes. Numbered premises allowed.
+
+Potential issue: Symbol □p may be okay. Probably acceptable. Could spell "necessarily p". Safer to use words? Symbols fine.
+
+Style: No filler, no rhetorical questions, no praise, no mention rules.
+
+Heading ## E16 and under it reply, nothing else.
+
+Make sure one paragraph: heading separate line, then paragraph. That's okay.
+
+Should we say Concede. exactly at start. Yes.
+
+Double-check duty: Test before you grant. We state strongest objection to conceding and why fails. Yes: past fixed so p might be necessary and second world inaccessible. But fixity relative to branching does not supply unrestricted □p... Hmm is that convincing? If semantics is branching, □ in (3) would be relative also? Argument: The argument as stated uses same 'necessarily' in (1) and (3). If □ is branching-relative, then... Let's examine more carefully: In branching time, □p holds if p in all histories through present. Since p is about yesterday, all histories through present share yesterday, so □p holds. Then from □(p→q) ... In branching semantics, □(p→q) means in all histories through present, p→q. Combined with □p gives □q. So under that semantics argument is valid! Wait, is □(p→q) in (1) evaluated at present? Yes.
+
+So our reply claiming branching fixity doesn't supply unrestricted □p might be begging? Because if (3)'s necessarily also unrestricted vs branching? If both unrestricted, then countermodel stands. If both branching-relative, then argument valid given temporal semantics. But formal validity generally means valid in all models of logic, not given extra temporal metaphysical assumption that past is fixed. Formal validity of propositional modal form: □(p→q), p ⊬ □q. The temporal fact that p is past is not part of formalization; p is just a proposition. Extra premise that past facts are necessary is not stated.
+
+Our reply should make that point: fixity is not a formal premise; validity must hold for formalization. Or that objection's model is a countermodel to formal schema.
+
+Better phrase: "But that fixity is a substantive temporal assumption, not a formal premise, and it would need to be stated as □p..." Something.
+
+Let's refine: Strongest reason to resist: past fixed so p necessary. Why fails: argument as formalized does not include that principle, and (1) gives only... In standard modal semantics...
+
+That aligns.
+
+Make final paragraph perhaps:
+
+Concede. The strongest reason to resist is that, once foreknowledge occurred yesterday, the past is fixed, so p might be necessary and the countermodel's second world might be inaccessible. But the argument as stated supplies no premise that past truths are necessary, nor □p; premise (1) gives only □(p→q). In standard modal semantics, □(p→q) and p yield q, not □q, and the two-world model satisfies both premises while q fails in the second world. The argument is therefore not formally valid as stated.
+
+Count: Concede1 The2 strongest3 reason4 to5 resist6 is7 that,8 once9 foreknowledge10 occurred11 yesterday,12 the13 past14 is15 fixed,16 so17 p18 might19 be20 necessary21 and22 the23 countermodel's24 second25 world26 might27 be28 inaccessible.29 But30 the31 argument32 as33 stated34 supplies35 no36 premise37 that38 past39 truths40 are41 necessary,42 nor43 □p;44 premise45 (1)46 gives47 only48 □(p→q).49 In50 standard51 modal52 semantics,53 □(p→q)54 and55 p56 yield57 q,58 not59 □q,60 and61 the62 two-world63 model64 satisfies65 both66 premises67 while68 q69 fails70 in71 the72 second73 world.74 The75 argument76 is77 therefore78 not79 formally80 valid81 as82 stated83.
+
+83 words.
+
+Good.
+
+Does "nor □p" grammatically ok after supplies no premise... supplies no premise that..., nor □p (no premise of □p). Acceptable.
+
+Alternative avoid symbols maybe use "necessarily p". Might be clearer for panel. Symbols are standard. Keep.
+
+Probably final answer just heading and paragraph.
+
+Ensure no extra blank? Heading line then paragraph line.
+
+Deliver.

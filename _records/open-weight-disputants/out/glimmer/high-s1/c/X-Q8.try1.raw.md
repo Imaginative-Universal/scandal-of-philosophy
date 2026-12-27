@@ -1,0 +1,3 @@
+## Q8
+
+Stand. Step 1 needs only the comprehension schema for λx ¬(x = x), and that schema is part of standard higher-order modal logic, the logic stipulated for the question, not an import beyond it. The 1970 manuscript quantifies over properties and supplies property negation and identity, and it contains no restriction excluding the empty property. Appeals to other modal notes or to a restricted domain of “genuine qualitative properties” change the fixed axioms and definitions. With comprehension, the empty property exists, vacuously necessarily entails every property, and is therefore an essence of every x under Gödel’s definition as written, without Scott’s added requirement that x have the property. Step 2 follows.

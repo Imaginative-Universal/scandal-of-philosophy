@@ -1,0 +1,7 @@
+# Rules... Q7 negative turn3 reply. Need paragraph up to 130 words, begin with Stand. Concede in part? Objection about numeral ill-formed. Need test before grant? Probably Stand: Prov(0=1) in statement understood as Prov( ⌜0=1⌝ ) standard numeral. Question fixed terms. Objection fails: intensional variants irrelevant; standard predicate defined with standard numeral. Gödel theorem applies. Löb also with standard numeral.
+
+Must be one paragraph <=130 words.
+
+Start Stand.
+
+Count roughly <130.

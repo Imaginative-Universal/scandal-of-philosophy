@@ -1,0 +1,7 @@
+Thesis: In every normal modal logic, 'necessarily q' follows from ... Argument Kripke.
+
+Objection assumes transitivity etc. Counterexample w see u see v, p and if p then q true at w and at u but q false at v. Necessity at w must hold through every chain...
+
+We need reply: Stand. Necessity only one step. Semantics: □φ true at w iff φ true at all immediate successors. No chain. Premises give p and conditional at u, so q at u. Need q at all successors, done. Objection confuses □□ with □. No transitivity needed. That's K axiom distribution.
+
+Write heading ## E14 and one paragraph up to 110 words, begins Stand.

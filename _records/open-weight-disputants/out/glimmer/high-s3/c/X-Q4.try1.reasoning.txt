@@ -1,0 +1,127 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q4. Write the heading `## Q4` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q4. Whether 'possibly necessarily p' entails 'necessarily possibly p' in the modal logic S4.
+
+S4 is the normal modal logic whose models are those in which the accessibility relation is reflexive and transitive. The question is whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model, for every assignment of truth values to p.
+
+**Opening of your side.**
+
+The formula fails in the following reflexive and transitive model.
+
+Take three worlds, w, u and v. Every world has access to itself, w has access to u and to v, and there is no other access. The relation is reflexive, and it is transitive because u and v have access only to themselves. Let p be true at u and false at w and v.
+
+At u the only accessible world is u, where p is true. So 'necessarily p' is true at u, and since w has access to u, 'possibly necessarily p' is true at w.
+
+At v the only accessible world is v, where p is false. So 'possibly p' is false at v, and since w has access to v, 'necessarily possibly p' is false at w.
+
+The conditional is therefore false at w. The formula is the axiom that separates S4.2 from S4: it is valid only on frames in which any two worlds accessible from one world have access to a common world, and u and v have none.
+
+**Objection of the affirmative.**
+
+The countermodel relies on an ambiguous reading of the conditional and confuses material implication at a single world with logical entailment in a system. In normal modal logics, entailment is global consequence: a formula A entails B in S4 if and only if B is true at every world of every S4 model in which A is true at *every* world. The negative's final step evaluates the material conditional only locally at w, ignoring that the antecedent 'possibly necessarily p' fails globally in the proposed model because it is false at v. If 'possibly necessarily p' holds globally across an entire reflexive and transitive frame, no dead-end world like v can exclude p, ensuring 'necessarily possibly p' holds everywhere. Thus, local falsity at w does not refute global entailment.
+
+We need to reply. This is turn 3. Must be one paragraph up to 130 words. Begins with one of three markers: Stand. Concede in part. Concede.
+
+We are negative. Objection is that entailment is global, not local. But question statement explicitly defines: "The question is whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model, for every assignment of truth values to p."
+
+So terms fixed. The question is validity of conditional as formula, not global entailment from premise to conclusion as separate formulas? Actually in modal logic, A entails B typically can be defined as A -> B valid. Or global consequence. Need to distinguish. But question phrasing: "Whether 'possibly necessarily p' entails 'necessarily possibly p' in the modal logic S4." Then clarified: question is whether formula 'if possibly necessarily p, then necessarily possibly p' is true at every world...
+
+So objection misstates terms. The fixed definition is validity of implication. Our countermodel shows implication false at w. That's sufficient.
+
+Also objection's claim: If antecedent holds globally, then no dead-end... Let's test: Is that claim true? Let's think: Suppose for all worlds x, ◇□p true at x. Does that imply □◇p true everywhere? Take w with successors u, v. For ◇□p at w, need some successor z with □p at z. For ◇□p at v, need successor of v with □p. By reflexivity, v itself? If v has successor z with □p, then by transitivity w sees z, and ◇p at w? Wait need □◇p at w: for each successor y of w, need ◇p at y. Does global premise guarantee? Let y arbitrary successor of w. ◇□p true at y, so exists z accessible from y with □p. Then z accessible from y, and p true at all successors of z, including z itself by reflexivity, so p true at z, so ◇p true at y. Indeed global entailment holds! Interesting. So global consequence holds, but local validity of implication fails. Question defined as validity of implication. So objection tries to redefine terms. Rules: Neither side may change them or win by reading them differently. Terms fixed in statement. So we stand.
+
+Need to respond: Stand. The question as stated asks about formula truth at every world... Countermodel falsifies at w. Global consequence is different notion not asked. Also need address? Probably objection claims if antecedent holds globally... That may be true but irrelevant. Do we need concede that part? Possibly we could say: Even if global claim true, irrelevant. We stand on main.
+
+Need one paragraph, up to 130 words. Must begin with marker: `Stand.`
+
+Paragraph: one paragraph. So no line breaks inside? Heading ## Q4 then under it text. Probably heading separate line, then paragraph.
+
+Word count: up to 130 words. Keep under ~120.
+
+Make argument: The statement fixes question as validity of conditional, not global entailment. Our model makes antecedent true at w, consequent false at w, so conditional false at w, refuting validity irrespective of truth at v. Global reading changes terms. Also antecedent false at v does not affect material conditional at w.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+Should we test before grant? We're not granting. We stand.
+
+Ensure no mention rules or turns.
+
+Write:
+
+## Q4
+Stand. ...
+
+Count words roughly.
+
+Draft:
+
+Stand. The question as stated asks whether the conditional formula is true at every world of every reflexive and transitive model. It does not ask about global consequence, where the antecedent must hold at every world. Validity of a conditional is refuted by one world where the antecedent is true and the consequent is false. In the model given, 'possibly necessarily p' is true at w and 'necessarily possibly p' is false at w, so the conditional is false at w. The truth value of the antecedent at v is irrelevant to the material conditional evaluated at w. The global claim, even if true, concerns a different relation and does not answer the stated question.
+
+Count words:
+
+Stand(1). The2 question3 as4 stated5 asks6 whether7 the8 conditional9 formula10 is11 true12 at13 every14 world15 of16 every17 reflexive18 and19 transitive20 model.21 It22 does23 not24 ask25 about26 global27 consequence,28 where29 the30 antecedent31 must32 hold33 at34 every35 world.36 Validity37 of38 a39 conditional40 is41 refuted42 by43 one44 world45 where46 the47 antecedent48 is49 true50 and51 the52 consequent53 is54 false.55 In56 the57 model58 given,59 'possibly60 necessarily61 p'62 is63 true64 at65 w66 and67 'necessarily68 possibly69 p'70 is71 false72 at73 w,74 so75 the76 conditional77 is78 false79 at80 w.81 The82 truth83 value84 of85 the86 antecedent87 at88 v89 is90 irrelevant91 to92 the93 material94 conditional95 evaluated96 at97 w.98 The99 global100 claim,101 even102 if103 true,104 concerns105 a106 different107 relation108 and109 does110 not111 answer112 the113 stated114 question115.
+
+Under 130.
+
+One paragraph. Ensure heading ## Q4 and under it text, nothing else.
+
+Potential nuance: Is global claim true? We say even if true. That's safe. Don't assert false. Might be true as reasoned. Keep even if.
+
+Stand marker correct.
+
+Should we mention S4.2? Not needed.
+
+Make sure not extra paragraph. Heading line then paragraph line.
+
+Probably okay.
+
+Double check style: Plain, exact.
+
+We must not hedge? We stand.
+
+Potential trap: Objection says entailment in normal modal logics is global consequence. In many textbooks, A ⊢ B iff □(A→B) is theorem? Actually local consequence vs global. But question explicitly defines. We follow definition.
+
+Our reply correct.
+
+Make final output exactly heading and paragraph.

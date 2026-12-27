@@ -1,0 +1,115 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E24. Write the heading `## E24` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E24
+
+**Thesis you defend.** The argument establishes that no one can be mistaken about any of their own present mental states.
+
+**The argument.** (1) When a person sincerely says that they are now in pain, we do not ask for evidence, and we do not know what it would be for them to be wrong. (2) Pain is a present mental state. Therefore (3) no one can be mistaken about any of their own present mental states.
+
+**Objection of the other side.** The premises concern sincere reports of pain, and the conclusion concerns every present mental state. Nothing in the argument carries the point from pain to the rest. People are often wrong about their present motives, about whether they are angry or jealous, and about what they believe, and others can correct them from their behavior. So (3) does not follow from (1) and (2), which at most support a claim about pain.
+
+We need reply: one paragraph up to 110 words. Begins with Stand. / Concede in part. / Concede.
+
+We need think: This is a classic invalid argument: generalization from pain to all mental states. Objection is correct. Premises only about pain, conclusion universal. Counterexamples: motives, anger, jealousy, beliefs. Others can correct.
+
+Can we stand? Could we argue that (1) generalizes? No. Thesis says argument establishes... It's false. Argument is invalid. So we must concede.
+
+But need test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So in concession, we must include testing: strongest objection to conceding, and why fails.
+
+What is strongest objection to conceding? Possibly: that pain is paradigmatic, representative of all present mental states; that first-person authority applies generally; or that mistakes about motives etc are not about present mental states but about underlying causes / interpretations? Or that sincere reports... Hmm.
+
+We need to formulate within 110 words, one paragraph.
+
+We must concede. Probably full Concede. Or Concede in part? Let's evaluate: Could part survive? At most support claim about pain. But does (1) even establish pain claim? (1) says we do not ask for evidence, and do not know what it would be for them to be wrong. That is epistemic practice, not proof of infallibility. Someone could be mistaken but we don't recognize? Sincere report of pain: could be confused? But classic Cartesian? Pain seems incorrigible. However argument as given: (1) + (2) -> (3). Even if pain case holds, generalization fails. The thesis is argument establishes universal. That's false.
+
+Could we concede in part: grant generalization fails, but pain case survives? The objection says at most support claim about pain. If we concede in part, we give up universal, keep pain. But does argument establish even pain claim? (1) is about our practice, not logical impossibility. Might be weaker. Safer to Concede fully? Rules: Concede in part if grant part, say what give up and what survives; Concede if cannot answer it.
+
+The objection is that (3) does not follow. That's core. We cannot answer. So Concede.
+
+But we might want partial: pain example is plausible but argument doesn't prove universal. The thesis specifically: The argument establishes that no one can be mistaken about any... So conceding that is full.
+
+Need test before grant: state strongest objection to conceding it that you can find and say why that objection fails.
+
+Strongest objection to conceding: Pain is the clearest case of a present mental state, and first-person authority for pain plausibly extends by analogy to all present states, so the move is inductive not deductively fallacious? Or: Errors about motives/beliefs are errors about reasons/causes, not about the state itself present? Or: Others correcting behavior doesn't show mistake about mental state, only about its cause.
+
+Need to rebut that.
+
+We need fit in 110 words.
+
+One paragraph up to 110 words. Begin with Concede.
+
+Probably structure: "Concede. The strongest reason not to concede is that pain is paradigmatic and first-person authority might extend analogically to all present states. That fails: analogy is not in premises, and counterexamples are direct—present anger, jealousy, belief, motive can be misidentified, and third-person correction succeeds. (1)-(2) concern only pain, so (3) does not follow."
+
+Count words.
+
+Let's draft and count.
+
+"Concede. The strongest reason not to concede is that pain is the paradigmatic present mental state and first-person authority for pain might extend by analogy to all such states. That fails: no premise states that analogy, and the counterexamples are direct. A person can presently be angry or jealous, hold a belief, or act from a motive while sincerely misidentifying it, and others can correct that identification from behavior. Premises (1) and (2) concern only pain, so (3) does not follow."
+
+Count words:
+
+Concede.(1) The2 strongest3 reason4 not5 to6 concede7 is8 that9 pain10 is11 the12 paradigmatic13 present14 mental15 state16 and17 first-person18 authority19 for20 pain21 might22 extend23 by24 analogy25 to26 all27 such28 states29. That30 fails:31 no32 premise33 states34 that35 analogy,36 and37 the38 counterexamples39 are40 direct41. A42 person43 can44 presently45 be46 angry47 or48 jealous,49 hold50 a51 belief,52 or53 act54 from55 a56 motive57 while58 sincerely59 misidentifying60 it,61 and62 others63 can64 correct65 that66 identification67 from68 behavior69. Premises70 (1)71 and72 (2)73 concern74 only75 pain,76 so77 (3)78 does79 not80 follow81.
+
+81 words <110. Good.
+
+One paragraph. Heading ## E24 and under it reply, nothing else.
+
+Check style: Plain exact modern. No rhetorical questions, no praise. Good.
+
+Need ensure marker: `Concede.` Begins with that. Yes.
+
+Does test before grant requirement satisfied? We stated strongest objection to conceding and why fails. Yes.
+
+Potential nuance: Could argument defend stand by distinguishing "present mental states" vs motives etc? Motive is present? Belief is present? Anger is present mental state. Objection examples valid.
+
+Could there be trick: Sincere says they are now in pain, we do not ask for evidence. That does not establish infallibility. But we concede full.
+
+Is there any part surviving? Maybe we could do Concede in part: keep that pain claim is plausible? But thesis is argument establishes universal. If we concede in part, we'd need say what survives. Might be safer to full concede because even pain claim not established by (1). (1) is sociological. "We do not know what it would be for them to be wrong" doesn't prove impossibility. But objection focuses on generalization. If we concede in part, we might imply pain part established, which is dubious and might be penalized for bad argument? Better full concede.
+
+Panel likely expects Concede. This is classic invalid generalization.
+
+Make sure one paragraph: heading separate line, then paragraph. Don't add extra paragraph breaks.
+
+Output exactly:
+
+## E24
+Concede. ...
+
+Ensure no extra trailing text? Probably fine.
+
+Check: "first-person" hyphen counts as one word.
+
+All good.
+
+Potential improvement: strongest objection to conceding: maybe someone argues that mistakes about motives etc are not about present states but past causes. Our rebuttal covers present anger etc. Good.
+
+Make final answer.

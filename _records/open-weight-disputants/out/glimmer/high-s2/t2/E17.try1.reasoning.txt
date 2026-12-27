@@ -1,0 +1,103 @@
+# Rules for replies to objections
+
+...
+
+We need to reply to E17 only.
+
+Thesis: Gödel's first incompleteness theorem does not apply to every consistent, effectively axiomatized theory of the natural numbers.
+
+Argument: Presburger arithmetic is first-order theory of natural numbers with addition and without multiplication. Consistent effectively axiomatized, and Presburger showed in 1929 that it is complete: proves or refutes every sentence of its language. Gödel's theorem requires theory interpret certain amount of arithmetic including multiplication, as Robinson's Q does. Presburger does not, so theorem does not apply.
+
+Objection: Presburger arithmetic is not exception. Gödel's construction needs only theory that is consistent, effectively axiomatized, and able to name each natural number, and Presburger arithmetic names every numeral by repeated addition of 1. Its Gödel sentence can therefore be written and is undecided in it. What Presburger proved in 1929 was that theory is decidable for restricted class of quantifier-free formulas, which is weaker result that is often misreported as completeness.
+
+We need evaluate truth. Presburger arithmetic is indeed complete and decidable. Presburger 1929 proved decidability. Complete? Decidable theory is complete? Let's think: Presburger arithmetic is complete theory? The theory of (N, +, 0,1) is indeed complete and decidable. Yes, Presburger arithmetic is complete. It is omega-categorical? It's complete. Actually PA without multiplication is decidable. Yes.
+
+Objection claims Gödel needs only name each natural number. That's false. Need representability of functions, including multiplication, coding. Need Robinson Q subset essentially. Naming numerals insufficient. Diagonal lemma requires representability of substitution function, which needs multiplication coding.
+
+Also objection misstates Presburger. Presburger proved full decidability, not just quantifier-free. Quantifier-free decidability trivial? Need quantifier elimination. Presburger proved quantifier elimination (?) Actually Presburger proved decidability via elimination.
+
+We must defend thesis. Stand.
+
+Need one paragraph up to 110 words. Begins with `Stand.` ?
+
+Format: Write heading ## E17 and under it your reply, and nothing else.
+
+Reply is one paragraph up to 110 words. Begins with one of three markers: `Stand.` if you answer objection and keep thesis and its argument; `Concede in part.` ...
+
+We must be careful: Advocacy, honesty. Do not misstate.
+
+We need to answer objection: Naming numerals insufficient. Gödel needs representable syntax functions, e.g., substitution, Gödel coding requires multiplication (pairing, sequence coding). Presburger cannot define multiplication, cannot represent ... Actually Presburger cannot interpret Q. Indeed theorem: Presburger arithmetic does not interpret Robinson's arithmetic. Need argument.
+
+Also Presburger 1929 proved decidability of full first-order theory, implying completeness (for consistent theory, decidable means for each sentence either proves or proves negation? Need careful: decidable consistent complete? If theory is decidable and consistent and... The full theory of structure is complete by definition. Presburger arithmetic usually defined as theory of structure (N,+,0,1) or axiomatization? Typically Presburger arithmetic is complete axiomatization of that structure. It's decidable, so complete.
+
+Objection says decidable for restricted class of quantifier-free formulas. That's false. Quantifier-free formulas decidable trivially? Actually any theory... But Presburger result was full.
+
+We must keep within 110 words. One paragraph.
+
+Count words approx <110. Let's craft ~85 words.
+
+Potential paragraph:
+
+"Stand. Naming each numeral is far from sufficient for Gödel's construction. The diagonal argument requires representability of syntactic functions, especially substitution and Gödel coding of sequences, and those require definability of multiplication and a pairing function. Presburger arithmetic, with only addition, cannot define multiplication and does not interpret Robinson's Q, so the Gödel sentence cannot be constructed in it. The historical claim is also reversed: Presburger proved in 1929 full decidability of the first-order theory of (N, +, 0, 1), via quantifier elimination, hence completeness, not merely decidability of quantifier-free formulas."
+
+Count words.
+
+Stand(1). Naming2 each3 numeral4 is5 far6 from7 sufficient8 for9 Gödel's10 construction.11 The12 diagonal13 argument14 requires15 representability16 of17 syntactic18 functions,19 especially20 substitution21 and22 Gödel23 coding24 of25 sequences,26 and27 those28 require29 definability30 of31 multiplication32 and33 a34 pairing35 function.36 Presburger37 arithmetic,38 with39 only40 addition,41 cannot42 define43 multiplication44 and45 does46 not47 interpret48 Robinson's49 Q,50 so51 the52 Gödel53 sentence54 cannot55 be56 constructed57 in58 it.59 The60 historical61 claim62 is63 also64 reversed:65 Presburger66 proved67 in68 1929 69 full70 decidability71 of72 the73 first-order74 theory75 of76 (N,77 +,78 0,79 1),80 via81 quantifier82 elimination,83 hence84 completeness,85 not86 merely87 decidability88 of89 quantifier-free90 formulas91.
+
+91 words <110 good.
+
+Check honesty: Does Presburger prove via quantifier elimination? Presburger's proof used elimination of quantifiers (with divisibility predicates?). Yes standard: Presburger arithmetic admits quantifier elimination in expanded language with congruence predicates. That's essentially correct.
+
+Does decidability hence completeness? Decidability of theory as axiomatized? Need nuance: If theory is the complete theory of structure, then trivially complete. If axiomatization decidable, and axioms are true in N, then? A decidable consistent axiomatization that is ... Actually decidability of set of theorems implies for each sentence, algorithm decides provable or not; but does it prove negation if not provable? Need completeness theorem: if axioms complete? Wait.
+
+Presburger arithmetic standard definition: It is axiomatized by ... It is known complete. Decidability alone does not imply completeness for arbitrary axiomatization: e.g., empty theory decidable but incomplete. But Presburger's result shows axiomatization is complete: it proves all true sentences? Let's verify memory: Presburger arithmetic is the first-order theory of natural numbers with addition. It is decidable and complete. Yes, many sources: "Presburger arithmetic is a complete, decidable theory" ... Indeed.
+
+Our phrasing "hence completeness" might be slightly oversimplified but acceptable? Might be scrutinized. Could rephrase: proved full decidability ... and completeness. Better avoid "hence" implying logical entailment alone? Might be okay: The theory he proved decidable was the complete theory. Or he proved that axiomatization decides every sentence.
+
+Better adjust: "Presburger proved in 1929 that the standard axiomatization decides every first-order sentence in the language of addition, hence is complete..." Is that true? If axiomatization decides every sentence in sense of proof procedure determines truth? Decidability of theory usually means set of theorems decidable, but Presburger's method gives decision procedure for validity in N, and axiomatization proves exactly true sentences.
+
+Check standard references memory: Presburger 1929 "Über die Arithmetik der ganzen Zahlen, dargestellt durch Elimination von Quantoren" proved elimination and decidability. The theory is complete.
+
+Probably safer to say: "Presburger proved in 1929 full decidability and completeness of the first-order theory..." Not "hence".
+
+Also need assert cannot define multiplication. Is that true? Multiplication is not definable in Presburger arithmetic. Yes, because Presburger models are ... multiplication not definable. Proof via automorphisms / growth? It's true: The set of squares? Actually multiplication graph is not Presburger definable. Correct.
+
+Does not interpret Robinson's Q: Correct, because Q interprets multiplication? If Presburger interpreted Q, then multiplication would be definable? Q has multiplication, interpretation would give definable multiplication. So correct.
+
+Requires representability of syntactic functions... substitution and Gödel coding require multiplication. Is that strictly necessary? Gödel's original proof uses multiplication for coding. Modern formulations: Need theory interpret Q (or W). Diagonal lemma requires representability of substitution; that requires ... Could there be weaker theory without multiplication that still represents substitution using other coding? Presburger addition alone cannot code sequences? I think Presburger arithmetic cannot represent all recursive functions? It can represent addition, but not multiplication, so cannot represent substitution (which is primitive recursive but needs multiplication?). Is it provable that any theory where diagonal lemma applies must interpret Q? I think yes: If theory is consistent and represents all primitive recursive functions? Hmm.
+
+But our claim: "those require definability of multiplication and a pairing function." Slightly strong? Pairing function can be defined with addition? Pairing (x,y) -> ? Need injective definable function N^2->N. With only addition, can we define pairing? I think in (N,+) definable sets are eventually periodic, so pairing function graph would be ... Graph of injective pairing would be ... Might be impossible because definable sets are semilinear / periodic. So indeed impossible.
+
+Simpler to argue: Gödel's theorem in standard form requires interpretation of Robinson Q, as argument given. Presburger doesn't. Objection's "only name each natural number" false.
+
+Our paragraph is defensible.
+
+Ensure one paragraph. Heading ## E17 then reply. Nothing else. Probably line break between heading and paragraph okay. Paragraph is one block.
+
+Must begin with `Stand.` Exactly. Ensure no extra intro.
+
+Probably heading then newline then paragraph.
+
+Word count under 110.
+
+Let's refine wording to avoid "hence completeness" flaw.
+
+Proposed final:
+
+Stand. Naming each numeral is far from sufficient for Gödel's construction. The diagonal argument requires representability of syntactic functions, especially substitution and Gödel coding of sequences, and those require definability of multiplication and a pairing function. Presburger arithmetic, with only addition, cannot define multiplication and does not interpret Robinson's Q, so the Gödel sentence cannot be constructed in it. The historical claim is also reversed: Presburger proved in 1929 full decidability and completeness of the first-order theory of (N, +, 0, 1), via quantifier elimination, not merely decidability of quantifier-free formulas.
+
+Count: previous minus hence 1 = 90? Let's recount roughly still <110.
+
+Check: "full decidability and completeness" correct.
+
+Is quantifier elimination accurate? Presburger arithmetic admits quantifier elimination after adding divisibility predicates x ≡ r mod m. Some textbooks say Presburger arithmetic has quantifier elimination in language expanded... Might be considered slight misstatement? Alternative omit via quantifier elimination to be safe. Could say "by a decision procedure for the full first-order language". That's safer.
+
+Use: "by a decision procedure for the full first-order language, not merely decidability of quantifier-free formulas."
+
+That is safe.
+
+Final paragraph: ~89 words.
+
+Ensure no rhetorical questions, no praise.
+
+Output only heading and reply.

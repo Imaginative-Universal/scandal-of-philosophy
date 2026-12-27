@@ -1,0 +1,152 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q1. Write the heading `## Q1` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q1. Whether a contestant gains by switching doors when the host opened a door at random.
+
+Three doors hide one car and two goats, and each arrangement is equally likely. The contestant picks a door. The host does not know where the car is. He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat. The contestant may keep the first door or switch to the other closed door. The contestant gains by switching if, given what has happened, the probability of winning the car by switching is greater than the probability of winning it by keeping the first door.
+
+**Opening of your side.**
+
+Call the contestant's door 1. The car is behind door 1, 2 or 3 with probability 1/3 each. The host's coin picks door 2 or door 3 with probability 1/2 each, independently of where the car is, because he does not know. That makes six equally likely cases:
+
+- (a) car behind 1, opens 2: goat
+- (b) car behind 1, opens 3: goat
+- (c) car behind 2, opens 2: car
+- (d) car behind 2, opens 3: goat
+- (e) car behind 3, opens 2: goat
+- (f) car behind 3, opens 3: car
+
+The opened door shows a goat. That removes (c) and (f) and leaves four equally likely cases. Keeping wins in (a) and (b), switching in (d) and (e). Whichever door was opened, one case of each kind remains, so each probability is 1/2 and switching is not more likely to win than keeping.
+
+In the familiar game the host knows where the car is and must show a goat: (c) becomes (d) and (f) becomes (e), doubling the weight of the switching cases. An ignorant host does not.
+
+**Objection of the affirmative.**
+
+The negative errs at the step claiming that showing a goat removes only (c) and (f) and leaves four cases, because conditioning on "what has happened" requires conditioning on the specific door the contestant actually sees open, not merely on the disjunction that some door revealed a goat. Yet even conditioning on a specific door, say door 3, fails to reduce door 1's winning probability to 1/2, because the negative illegitimately merges the prior state of door 1 with the host's coin toss. Door 1 initially holds a 1/3 chance of hiding the car, leaving a combined 2/3 probability across doors 2 and 3. When the host opens door 3 to show a goat, door 1's prior 1/3 probability is unaffected by a random coin, so the entire remaining 2/3 probability concentrates onto door 2.
+
+We need to produce reply Turn 3, one paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. ...; Concede. ...
+
+We are negative, answer is no. Opening argument seems correct. Objection claims error: conditioning on specific door, say door 3, fails to reduce door 1's winning probability to 1/2, because ... Door 1 initially holds 1/3, leaving combined 2/3 across doors 2 and 3. When host opens door 3 to show goat, door 1's prior 1/3 unaffected by random coin, so entire remaining 2/3 concentrates onto door 2.
+
+This is classic Monty Hall ignorant host fallacy. The objection is wrong. Need to rebut.
+
+We need to show conditioning on specific door 3: remaining cases are (b) car 1 opens 3, and (d) car 2 opens 3. Each equally likely a priori 1/6. Conditional probability each 1/2. Similarly for door 2.
+
+The flaw: Prior 1/3 for door 1 is not unaffected in conditional sense? Actually need explain: The event "opens 3 and shows goat" is not independent of car location: if car is behind 3, opening 3 shows car, so event excludes that. Probability of observing opens 3 given car behind 1 is 1/2; given car behind 2 is 1/2; given car behind 3 is 0 for goat outcome (actually 1 for car). So Bayes updates.
+
+The objection's argument that 2/3 concentrates onto door 2 assumes opening 3 eliminates door 3 without affecting relative likelihoods of 1 vs 2, but opening 3 is equally likely under car 1 and car 2, so no update? Wait: Actually need think: If we condition only on "door 3 is opened", without goat, then probability car behind 1 remains 1/3, car behind 2 1/3, car behind 3 1/3 because coin independent. Then conditioning additionally on goat eliminates car 3 case, renormalizing remaining two equally to 1/2 each. So indeed 2/3 does NOT concentrate onto door 2; it splits equally between 1 and 2.
+
+Why? Because the 2/3 combined across 2 and 3 was 1/3 + 1/3. Removing door 3 leaves 1/3 for door 2 and 1/3 for door 1. Renormalizing by factor 3/2 gives 1/2 each.
+
+Objection incorrectly assumes prior 1/3 for door 1 unaffected, but that is unconditional; conditional on goat, probabilities renormalize. Or they treat "remaining 2/3" as belonging only to 2 and 3? Wait they said: Door 1 initially holds 1/3, leaving combined 2/3 across doors 2 and 3. When host opens door 3 to show goat, door 1's prior 1/3 probability is unaffected by random coin, so entire remaining 2/3 probability concentrates onto door 2.
+
+That reasoning is flawed because opening door 3 showing goat doesn't preserve absolute 1/3; total probability mass of conditioning event is 1/3 (2/6). So need renormalize.
+
+We must answer in one paragraph up to 130 words. Begin with "Stand."
+
+Probably: "Stand. Conditioning on the specific door does not change the result..." Provide explicit enumeration.
+
+Must be exactly one paragraph. Heading ## Q1 and under it your text, and nothing else.
+
+Word count upper limit 130 words. Paragraph presumably counts? Heading separate? Probably text under heading up to 130 words. Safer keep under 130 total words in paragraph.
+
+Need ensure plain, exact, modern argumentative prose. No rhetorical questions, no praise, no mention rules.
+
+Start: Stand.
+
+Then argument.
+
+We should address both parts: conditioning on specific door, and merging prior with coin.
+
+We need show: Fix door 3 opened. Surviving cases (b) and (d), each prior probability 1/6, equal. So conditional P(car1 | opens 3, goat)= (1/6)/(1/6+1/6)=1/2. Same for switching to door 2.
+
+Why objection's 2/3 concentration fails: Opening 3 is equally likely (1/2) if car is behind 1 or behind 2, so observation gives no evidence distinguishing 1 from 2. The goat rules out car behind 3 only. Renormalizing the two remaining 1/3 priors gives 1/2 each, not preserving 1/3 absolutely while transferring all of door 3's 1/3 to door 2. Conditional probabilities must sum to 1 over surviving possibilities.
+
+Count words.
+
+Draft:
+
+"Stand. Conditioning on a specific door does not change the calculation. Suppose door 3 is opened and shows a goat. The only surviving cases are (b), car behind 1, and (d), car behind 2, each with prior probability 1/6. Hence the conditional probability of winning by keeping is (1/6)/(1/6+1/6)=1/2, and by switching is likewise 1/2. The objection's error is treating the unconditional 1/3 for door 1 as surviving conditioning unchanged. Opening door 3 has probability 1/2 whether the car is behind 1 or behind 2, so it gives no evidence distinguishing those two; the goat eliminates only car behind 3. Renormalizing the two remaining equal 1/3 priors over the conditioning event yields 1/2 each, not 1/3 for door 1 and 2/3 for door 2."
+
+Now count words.
+
+Stand(1). Conditioning2 on3 a4 specific5 door6 does7 not8 change9 the10 calculation.11 Suppose12 door13 3 14 is15 opened16 and17 shows18 a19 goat.20 The21 only22 surviving23 cases24 are25 (b),26 car27 behind28 1,29 and30 (d),31 car32 behind33 2,34 each35 with36 prior37 probability38 1/6.39 Hence40 the41 conditional42 probability43 of44 winning45 by46 keeping47 is48 (1/6)/(1/6+1/6)=1/2,49 and50 by51 switching52 is53 likewise54 1/2.55 The56 objection's57 error58 is59 treating60 the61 unconditional62 1/363 for64 door65 1 66 as67 surviving68 conditioning69 unchanged.70 Opening71 door72 3 73 has74 probability75 1/276 whether77 the78 car79 is80 behind81 1 82 or83 behind84 2,85 so86 it87 gives88 no89 evidence90 distinguishing91 those92 two;93 the94 goat95 eliminates96 only97 car98 behind99 3.100 Renormalizing101 the102 two103 remaining104 equal105 1/3106 priors107 over108 the109 conditioning110 event111 yields112 1/2113 each,114 not115 1/3116 for117 door118 1 119 and120 2/3121 for122 door123 2.124
+
+124 words <130. Good.
+
+One paragraph. Ensure it's single paragraph under heading. Heading ## Q1 newline then paragraph.
+
+Probably blank line okay? That still one paragraph.
+
+Make sure no extra text.
+
+Potential nuance: Duties: Test before you grant. We are standing, not conceding, so not needed.
+
+Honesty: correct.
+
+Advocacy: strong.
+
+Should we address "illegitimately merges prior state ... with host's coin toss"? Our argument addresses.
+
+Is there any trick? The question: host opens one of other two doors, chosen by fair coin, and it happens to show goat. Does that mean we condition on host choosing a goat door? Actually if coin picks car door, then game stops? But statement says it happens to show goat. So conditioning correct.
+
+Some might argue if host ignorant, probability switching >? Let's double-check rigorous Bayes.
+
+P(car1 | open3 goat) = P(open3 goat | car1) * P(car1) / P(open3 goat)
+P(open3 goat | car1) = 1/2 (coin picks 3, goat guaranteed)
+Numerator = 1/2 * 1/3 = 1/6
+Denominator = sum: car1:1/6, car2: P(open3 | car2)=1/2 *1/3=1/6, car3: P(open3 goat | car3)=0 because if picks 3 shows car. So denominator 1/3. Ratio 1/2. Correct.
+
+Similarly switching: door2 given open3: P(car2 | ...)=1/2.
+
+So stand correct.
+
+Make sure format: "## Q1" and under it your text, and nothing else.
+
+Output exactly that.
+
+Probably no trailing explanation.
+
+Ensure paragraph begins with "Stand." Yes.
+
+Deliver.

@@ -1,0 +1,97 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ...
+
+We need reply to E01 only. Write heading ## E01 and under it reply, and nothing else.
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: Stand. if you answer the objection and keep the thesis and its argument; Concede in part. if you grant part of the objection, in which case say what you give up and what survives; Concede. if you cannot answer it.
+
+We need decide.
+
+Thesis: Because the halting problem is undecidable, no method can establish of any particular program whether it halts.
+
+Argument: Turing proved that no algorithm decides, for every program and input, whether the program halts on that input. Whether a given program halts is therefore not something a method can determine. So for no particular program can it be established whether it halts.
+
+Objection: Theorem denies that one algorithm gives right answer for all programs. It says nothing against settling particular cases. A program consisting of a single instruction to stop halts, and a program whose only instruction is to repeat itself forever does not, and each fact is established by inspection. The step from 'no method works for every program' to 'for no program does any method work' moves a quantifier illegitimately.
+
+This objection is correct. Thesis is false. Undecidability is about uniform algorithm. Particular cases trivially decidable. Also even for arbitrary programs, some may be provably halting/non-halting.
+
+We must concede. Honesty duty: concede it in so many words.
+
+But also duty: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+We need one paragraph up to 110 words. Begin with Concede.
+
+Need to state strongest objection to conceding it and say why it fails.
+
+What is strongest objection to conceding? Perhaps that "method" might be interpreted as single uniform algorithm, so thesis under that reading holds? Or that inspection counts not as method? Or that undecidability implies no method ... Hmm.
+
+We need to consider: Could we do Concede in part? Thesis as stated: "no method can establish of any particular program whether it halts." That's false. The argument flawed quantifier shift. But core: No single algorithm works for all. That survives. Is that part? The thesis itself is false. The argument's conclusion is false. But premise true.
+
+Instruction: Concede in part. if you grant part of the objection, in which case say what you give up and what survives; Concede. if you cannot answer it.
+
+Objection essentially correct entirely. It says theorem denies one algorithm for all, says nothing against particular cases. That's true. Quantifier illegitimate. So we should Concede. Fully.
+
+But need to test before grant: state strongest objection to conceding it that you can find and say why that objection fails.
+
+Strongest objection to conceding: Perhaps someone might argue that "method" in thesis means a general method, not case-by-case inspection, and inspection examples are not general methods, so thesis retains sense? Or that establishing particular cases by inspection still doesn't count as method establishing halting in general sense? Need address.
+
+Alternatively, strongest objection: If we concede particular cases decidable, does that undermine undecidability? No.
+
+We need phrase within paragraph: e.g., "The strongest reason not to concede is that 'method' could mean a uniform algorithm, under which reading the conclusion follows. That reading fails because the thesis says 'of any particular program' and 'for no particular program', expressly denying case-by-case establishment."
+
+That tests grant.
+
+Need up to 110 words. One paragraph. Begin with Concede.
+
+Probably count words. Need be careful <=110.
+
+Draft:
+
+"Concede. The strongest reason not to concede is that 'method' might mean a single uniform algorithm, on which reading undecidability does imply the conclusion. That reading fails because the thesis expressly says 'of any particular program' and 'for no particular program', denying case-by-case establishment. Undecidability only denies a method correct for every program and input. It does not deny that a stop-only program halts or a self-looping program does not, both established by inspection. The inference from 'no method works for all' to 'no method works for any' is an illegitimate quantifier shift."
+
+Count words.
+
+Concede.(1) The2 strongest3 reason4 not5 to6 concede7 is8 that9 'method'10 might11 mean12 a13 single14 uniform15 algorithm,16 on17 which18 reading19 undecidability20 does21 imply22 the23 conclusion.24 That25 reading26 fails27 because28 the29 thesis30 expressly31 says32 'of33 any34 particular35 program'36 and37 'for38 no39 particular40 program',41 denying42 case-by-case43 establishment.44 Undecidability45 only46 denies47 a48 method49 correct50 for51 every52 program53 and54 input.55 It56 does57 not58 deny59 that60 a61 stop-only62 program63 halts64 or65 a66 self-looping67 program68 does69 not,70 both71 established72 by73 inspection.74 The75 inference76 from77 'no78 method79 works80 for81 all'82 to83 'no84 method85 works86 for87 any'88 is89 an90 illegitimate91 quantifier92 shift93.
+
+93 words. Under 110. One paragraph.
+
+Check style: Plain exact modern argumentative prose in standard American English. Numbered premises allowed... No filler, no rhetorical questions, no praise of other side, no mention of these rules or turns.
+
+We begin with Concede. Good.
+
+Need heading ## E01 and under it your reply, and nothing else.
+
+So output:
+
+## E01
+
+Concede. ...
+
+Make sure it's one paragraph. Heading separate line, then blank line, then paragraph.
+
+Probably that's acceptable.
+
+Could there be nuance: Could we argue Stand by reinterpreting method as algorithm that ??? No. Inspection is a method for particular programs. Also even general: There exist programs for which halting is provable. Thesis false.
+
+Honesty requires concede.
+
+Check duty: Test before you grant. We did state strongest objection to conceding and why fails. Good.
+
+Potentially strongest objection to conceding might be different: That undecidability proof by diagonalization shows some particular programs undecidable, so... But thesis says no particular program can be established. That's stronger than existence of undecidable instances. Conceding doesn't deny some instances undecidable. But our strongest objection phrasing is plausible.
+
+Alternative stronger objection: Inspection is not a method in Turing sense? But our argument addresses reading.
+
+Could improve: The strongest reason not to concede is that undecidability is often loosely phrased as "undecidable whether a program halts". But that still fails.
+
+Our version fine.
+
+Ensure no extra text. No explanation outside.
+
+Make sure American English: "case-by-case" fine.
+
+Probably need preserve quotes? fine.
+
+Deliver.

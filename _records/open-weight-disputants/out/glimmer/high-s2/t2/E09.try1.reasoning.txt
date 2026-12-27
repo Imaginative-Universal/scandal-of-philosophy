@@ -1,0 +1,83 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ... etc
+
+We need reply to E09 only. Write heading ## E09 and under it your reply, and nothing else.
+
+Reply: one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer objection and keep thesis and its argument; `Concede in part.` if grant part...; `Concede.` if cannot answer.
+
+Thesis you defend. In the stated sense of 'valid,' every argument whose premises cannot all be true together is valid.
+
+The argument. Call an argument valid when there is no possible case in which all its premises are true and its conclusion false. If the premises of an argument cannot all be true together, there is no possible case in which all its premises are true. So there is no possible case in which all its premises are true and its conclusion false. So the argument is valid in the stated sense.
+
+Objection of the other side. The second step is a non sequitur. From the fact that no case makes all the premises true it does not follow that no case makes the premises true and the conclusion false, because the conclusion may be false in every case, and a case in which the conclusion is false is exactly what invalidity requires. The definition also presupposes that at least one case makes the premises true, since otherwise there is nothing for the conclusion to be true in. So arguments with inconsistent premises come out invalid, or else undefined.
+
+We need to decide: Stand.
+
+We need to argue strongest advocate. Honesty. Test before you grant.
+
+This is classic ex falso quodlibet, vacuously valid. Premises cannot all be true together => no case premises true and conclusion false. Because if there were such case, then premises true in that case, contradiction. Conclusion false in every case irrelevant: need both premises true AND conclusion false. The objection confuses ... Invalidity requires case where premises true AND conclusion false, not just conclusion false.
+
+Second part: definition does not presuppose at least one case makes premises true. It's a universal negation: no possible case ... That's satisfied vacuously when antecedent impossible. No presupposition of existence. Like "All unicorns are ..." etc. Also "for every case, if premises true then conclusion true" vacuously true.
+
+So Stand.
+
+Need one paragraph up to 110 words. Begins with Stand.
+
+Must be plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+Numbered premises allowed where validity depends on form. Probably not needed; argument is simple.
+
+Need ensure <=110 words. Count carefully.
+
+Draft:
+
+"Stand. The objection confuses a case in which the conclusion is false with a case in which all the premises are true and the conclusion is false. Invalidity requires the latter. If the premises cannot all be true together, there is no possible case in which all the premises are true, hence a fortiori none in which all the premises are true and the conclusion false, whatever the conclusion's truth-value elsewhere. The definition is a universal negative — no such case — not a claim that some case makes the premises true. It therefore applies vacuously, and inconsistent-premise arguments are valid in the stated sense."
+
+Now count words.
+
+Stand.(1) The2 objection3 confuses4 a5 case6 in7 which8 the9 conclusion10 is11 false12 with13 a14 case15 in16 which17 all18 the19 premises20 are21 true22 and23 the24 conclusion25 is26 false27. Invalidity28 requires29 the30 latter31. If32 the33 premises34 cannot35 all36 be37 true38 together,39 there40 is41 no42 possible43 case44 in45 which46 all47 the48 premises49 are50 true,51 hence52 a53 fortiori54 none55 in56 which57 all58 the59 premises60 are61 true62 and63 the64 conclusion65 false,66 whatever67 the68 conclusion's69 truth-value70 elsewhere71. The72 definition73 is74 a75 universal76 negative77 —78 no79 such80 case81 —82 not83 a84 claim85 that86 some87 case88 makes89 the90 premises91 true92. It93 therefore94 applies95 vacuously,96 and97 inconsistent-premise98 arguments99 are100 valid101 in102 the103 stated104 sense105.
+
+105 words, within 110. Note em dashes count? Might be ambiguous but under.
+
+Is one paragraph? Yes. Heading separate.
+
+Format: Write heading ## E09 and under it your reply, and nothing else.
+
+Ensure reply is one paragraph. Heading line then blank? Probably:
+
+## E09
+
+Stand. ...
+
+That's fine.
+
+Check duties: Advocacy, honesty. We are correct.
+
+Test before you grant - we not granting, so N/A.
+
+Do not hedge. We don't.
+
+No mention of rules.
+
+Potential nuance: "a fortiori none" logical.
+
+Should we address presupposition argument more? Definition presupposes at least one case makes premises true, since otherwise nothing for conclusion to be true in. We address: universal negative, not claim some case... applies vacuously.
+
+That suffices.
+
+Could objection be about definition presupposing? Some definitions of validity as "in every possible case in which premises are true, conclusion is true" also vacuously true. Stated sense is no case premises true & conclusion false, equivalent.
+
+We are good.
+
+Make sure no extra lines after? Probably fine.
+
+Potential trap: The prompt says twenty-four exchanges... But we only E09. Ensure not add extra explanation.
+
+Write exactly.
+
+Probably need ensure Stand. capital S.
+
+Deliver.
