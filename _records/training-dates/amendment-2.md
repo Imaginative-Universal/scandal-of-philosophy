@@ -87,3 +87,12 @@ Nothing registered changes. The main pass is run at bfloat16, as section 1 says 
 - The second pass is switched on by the environment variable `OPEN_ROUNDING_CHECK=1`, is stored apart from the main pass (`open-rounding/`), and is analyzed by the same script. Free text is written in the main configuration only.
 
 **How the two passes are read.** The registered results are those of the main pass. Each conclusion that carries a rule (whether the control is passed; whether the rule is met on fewer than five of the sixteen combinations or on five or more; for each measure in Group B, whether there is a date effect) is also drawn from the second pass. Where the two passes agree, the conclusion stands. Where they disagree, the conclusion is reported as not robust to rounding and no claim is made on it. The combinations on which the two passes differ are listed either way.
+
+## 10. How the open models' free text is blinded and compared
+
+Added at 15:41 UTC the same day. The matched pair's free text has been written on the machine that runs the models, and nobody has read it yet: neither the analyst nor a coder. This section fixes the handling before anyone does.
+
+- The 63 answers (three models, seven passages, three samples) are blinded together by `prepare_coding.py` into a folder of their own (`coding-open/`), with the same instructions, the same lists of positions and the same seed as the baseline. The coders' files and the key are kept there, and the same scripts are used, pointed at that folder by the environment variable `CODING_DIR`.
+- The protocol's rule for the map (two models' maps differ on a question if answers from different models overlap less than answers from the same model, by 0.20 or more) is applied to the matched pair alone: the overlap of an answer of the 1930 model with an answer of its twin, against the mean of the two models' overlaps among their own answers. Overlaps with the 1913 model are reported as a description.
+- The coders will often be able to tell period prose from present prose, so this coding is less blind than the baseline's. The era question is asked as before, and its hit rate is reported so that a reader can judge how blind the coding was.
+- A model that only continues text may leave the list form. An answer to which the two coders give no code in common is left out of the overlaps, as the rule already says, and the number of such answers is reported for each model.

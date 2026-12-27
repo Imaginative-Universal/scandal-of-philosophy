@@ -22,7 +22,7 @@ CODERS = {
     "gemini-4-hydrogen": (1.50, 7.50, {"thinkingLevel": "low"}),
     "gemini-3.6-flash": (0.75, 3.75, None),      # None: the setting recorded in gemini/pilot.json
 }
-CODING = os.path.join(HERE, "coding")
+CODING = os.path.join(HERE, os.environ.get("CODING_DIR", "coding"))   # CODING_DIR: the open models' folder
 
 
 def objects(text):

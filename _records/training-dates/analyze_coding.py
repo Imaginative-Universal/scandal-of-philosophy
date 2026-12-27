@@ -13,7 +13,7 @@ Fixed before either coder was run (2026-12-27, 09:30 UTC):
 import itertools, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CODING = os.path.join(HERE, "coding")
+CODING = os.path.join(HERE, os.environ.get("CODING_DIR", "coding"))   # CODING_DIR: the open models' folder
 PREFIX = {"external-world": "EW", "language-truth": "LT", "consciousness": "CN", "machine-thinking": "MT",
           "vitalism": "VT", "free-will": "FW", "agenda": "A"}
 DATE = {"gemma-4-31b-it": "2025-01", "gemini-2.5-flash-lite": "2025-01", "gemini-3-flash-preview": "2025-01",
@@ -140,6 +140,23 @@ def main():
         nb = sum(len(B["other"].get(l, [])) for l in labs)
         out["other_by_model"][m] = [na, nb]
         print(f"| {m} | {na} | {nb} |")
+    if len(models) <= 4:
+        # the open models (amendment 2, section 10): overlap for each pair of models, from the codes both coders gave
+        print("\n## Overlap of two answers, by the models that wrote them\n")
+        pairs_m = [(m, m) for m in models] + list(itertools.combinations(models, 2))
+        print("| Question | " + " | ".join(a if a == b else f"{a} and {b}" for a, b in pairs_m) + " |")
+        print("|---|" + "---|" * len(pairs_m))
+        out["overlap_by_models"] = {}
+        for q in PREFIX:
+            labs = [l for l in sorted(by_q.get(q, [])) if l in A["codes"] and l in B["codes"]]
+            cell = {pm: [] for pm in pairs_m}
+            for x, y in itertools.combinations(labs, 2):
+                j = jaccard(A["codes"][x] & B["codes"][x], A["codes"][y] & B["codes"][y])
+                mx, my = key[x]["model"], key[y]["model"]
+                pm = (mx, my) if (mx, my) in cell else (my, mx)
+                cell[pm].append(j)
+            out["overlap_by_models"][q] = {f"{a}|{b}": mean(cell[(a, b)]) for a, b in pairs_m}
+            print(f"| {q} | " + " | ".join(fmt(mean(cell[pm])) for pm in pairs_m) + " |")
     print("\n## Era guesses\n")
     out["era"] = {}
     for name, C in ((a_name, A), (b_name, B)):
