@@ -1,0 +1,177 @@
+# What each entry numbers or letters, so that "thesis 6", "clause (c)" or "premise K" links to
+# the place where it is stated. See "References inside an entry" in the README.
+#
+# <slug of the entry that uses the labels>:
+# - name: thesis          the noun used with the number. Leave it out if the label stands alone.
+#   at: the-claims        the section that states them, or slug#section for another entry
+#   items: 1              the first list of that section (the default), or the second,
+#                         or the words with which each item begins, in order
+#   labels: [K, T, F]     for items that have letters. Without it they are numbered 1, 2, 3.
+#   bare: [K, T]          letters that are also used without the noun or parentheses
+#   letters: clause       the noun for parts (a), (b), (c) of an item
+#   bare_letters: true    also link "(a)" without the noun, if the entry uses it for nothing else
+#   ordinals: true        also link "the third thesis"
+#   tables: true          also link a label that opens a row of a table, such as "6c."
+#   in, not_in: [ids]     only in, or never in, these sections of the entry
+# - name: claim           "claim 8" links to a claim in the results ledger of the entry named
+#   ledger: grounding-problem
+#   only: [2, 8]          only these numbers
+# - sections_of_another_work: [ids]   where a plain "section 6" means a section of a book
+# - words: "..."          any other words, linked to a section
+#   to: section-id
+#
+# Section numbers ("section 3.2") and the arguments A1, N1 of a disputed question need no line here.
+
+active-intellect:
+- name: statement
+  at: cost-map
+  labels: [U, R, I, P]
+  bare: [U, R, P]           # not I, which is also a pronoun
+  in: [cost-map, results-and-problems]
+
+consciousness:
+- at: cost-map
+  labels: [R, C, E, G, M1, M2, X]
+  bare: [R, C, E, G, X]
+  in: [cost-map, results-and-problems]
+
+deleuze-guattari:
+- name: thesis
+  at: tree-theses
+  ordinals: true
+  in: [tree-theses, self-application, results-and-problems]
+- name: thesis
+  at: language-and-truth#the-claims
+  letters: clause
+  ordinals: true
+  tables: true
+  in: [six-theses, consequences]
+
+external-world:
+- name: question
+  at: questions
+  ordinals: true
+  in: [questions, doubt, self]
+- name: step
+  at: refutation
+- name: premise
+  at: something
+  labels: [K, T, F]
+  bare: [K, T, F]
+  in: [something, remains, results-and-problems]
+- name: premise
+  at: something
+  items: 2
+  labels: [~, R, L, G]
+  bare: [R, L, G]
+  in: [something, remains, results-and-problems]
+
+grounding-problem:
+- name: question
+  at: four-questions
+  ordinals: true
+  not_in: [results-and-problems]
+- name: claim
+  ledger: grounding-problem
+
+historicism:
+- name: thesis
+  at: four-theses
+  ordinals: true
+- sections_of_another_work: [destruction, crisis]
+
+language-and-truth:
+- name: thesis
+  at: the-claims
+  letters: clause
+  tables: true
+
+linguistic-turn:
+- name: statement
+  at: trilemma
+
+phenomenology:
+- name: assumption
+  at: assumptions
+  ordinals: true
+
+quaestio-external-world:
+- name: step
+  at: a1
+- at: a4
+  items: ["(S) our concepts"]
+  labels: [S]
+
+quaestio-language-model-consciousness:
+- name: step
+  at: a1
+- at: question
+  items: ["Language model."]
+  letters: condition
+  bare_letters: true
+- at: question
+  items: ["C1 and C2, in the", "C1 and C2, in the"]
+  labels: [C1, C2]
+- name: claim
+  ledger: quaestio-language-model-consciousness
+  only: [1]
+- name: claim
+  ledger: consciousness
+  only: [10, 15, 21, 22]
+- name: claim
+  ledger: functionalism
+  only: [7, 9, 14]
+
+self-knowledge:
+- name: sense
+  at: senses
+  ordinals: true
+  in: [skeptic]
+- name: thesis
+  at: what-is-public
+  items: ["Shareable standards.", "Shared standards.", "Communal constitution."]
+  ordinals: true
+
+semantic-externalism:
+- at: triangulation
+  items: ["(T1)", "(T2)"]
+  labels: [T1, T2]
+
+social-construction:
+- name: thesis
+  at: language-and-truth#the-claims
+  letters: clause
+- name: premise
+  at: objects
+  items: ["(0)", "(1)", "(2)", "(3)"]
+  labels: ["0", "1", "2", "3"]
+
+soul-before-descartes:
+- name: question
+  at: four-questions
+  items: ["The first question is", "The second is", "The third is", "The fourth is"]
+  ordinals: true
+
+structuralism:
+- name: thesis
+  at: four-theses
+  ordinals: true
+- name: claim
+  at: autonomy
+  ordinals: true
+  in: [autonomy]
+
+transcendental-idealism:
+- name: thesis
+  at: three-theses
+  items: ["The condition thesis.", "The constitution thesis.", "The ultimacy thesis."]
+  ordinals: true
+- name: sense
+  at: b-edition
+  items: ["A representation in one sense", "A representation in the other sense"]
+  ordinals: true
+  in: [more-than-appearances]
+
+method:
+- name: step
+  at: method

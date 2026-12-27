@@ -1,16 +1,22 @@
 /-!
 # Order among claims that depend on one another
 
-Entry: `deleuze-guattari`. Claims `deleuze-guattari-c9` and
-`deleuze-guattari-c10`. Problem `deleuze-guattari-p2`. Core Lean 4, no
-libraries.
+Entry: `deleuze-guattari`. Claims `deleuze-guattari-c9`,
+`deleuze-guattari-c10`, which the entry has withdrawn, and
+`deleuze-guattari-c17`, which replaced it. Problem `deleuze-guattari-p2`.
+Core Lean 4, no libraries.
 
 The entry claims that in a body of claims held together by links of
 dependence, no claim is ordered before another only if every claim depends
 on every other (`c9`). It also claims that no account can hold all three of
 the following: that the links among philosophical claims are reasons, that
 within an argument reasons are asymmetric, and that no claim is ordered
-before any other (`c10`).
+before any other (`c10`). On December 27, 2026, after the first audit of
+this file, the entry withdrew `c10` and put `c17` in its place: no account
+that finds at least one link among philosophical claims can hold all three
+of the following: that the links are reasons, that within an argument no
+chain of reasons leads from a claim back to itself, and that within no
+argument is one claim ordered before another. Part 4 proves `c17`.
 
 Reading of the formal terms in parts 1 and 2, for `c9`.
 
@@ -76,7 +82,8 @@ Contents.
    argument meets all three statements, so with this reading the third
    premise is false and the result fails (`three_step_circle`). The result
    holds if "asymmetric" is strengthened to "no circle of reasons of any
-   length within one argument" (`circle_free_reasons_cost`), and with this
+   length within one argument" (`circle_free_reasons_cost`), which is `c17`
+   (`circle_free_reasons_incompatibility` has its form), and with this
    reading that condition is the same as asymmetry together with the third
    premise (`no_circle_iff_asymmetry_and_third_premise`). Order within
    each argument does not give an order among the claims of the account
@@ -123,8 +130,8 @@ Limits.
 9. A docstring that says "uses excluded middle" reports what Lean lists for
    that theorem. The full report is printed at the end of the file.
 
-Ladder level: validity certificate (`c9`, part 1) and cost theorem (`c10`,
-parts 3 and 4), with counter-models in parts 2, 3, and 4.
+Ladder level: validity certificate (`c9`, part 1) and cost theorem (`c10`
+in part 3, `c17` in part 4), with counter-models in parts 2, 3, and 4.
 -/
 
 namespace Scandal.Order
@@ -568,6 +575,18 @@ theorem circle_free_reasons_cost (R : Reasons) (h : NoCircle R)
         | inl hr => exact ⟨g, x, y, reason_orders_without_circles R h g x y hr⟩
         | inr hr => exact ⟨g, y, x, reason_orders_without_circles R h g y x hr⟩
 
+/-- `deleuze-guattari-c17` in its own form. An account with at least one
+link cannot hold all three of the following: that the links are reasons,
+that within an argument no chain of reasons leads from a claim back to
+itself, and that within no argument is one claim ordered before another.
+The statement and its proof are the outside reader's (audit 9). -/
+theorem circle_free_reasons_incompatibility (R : Reasons)
+    (hlink : ∃ x y, R.link x y) :
+    ¬ (LinksAreReasons R ∧ NoCircle R ∧ NothingOrdered R (OrderedIn R)) :=
+  fun ⟨hl, hc, hn⟩ =>
+    let ⟨g, x, y, ho⟩ := circle_free_reasons_cost R hc hl hlink
+    hn g x y ho
+
 /-- With the order of part 1, the three statements of `c10` can be held
 together. In this account one argument offers the first of three claims as
 a reason for the third, the third for the second, and the second for the
@@ -642,7 +661,11 @@ another among the links, there is a link, every link is a reason, and the
 reasons are asymmetric and free of circles within each argument. So the
 third statement of `c10`, read as the absence of order among the links in
 the sense of `c9`, does not conflict with the other two. The statement is
-the auditor's (audit 8, second stage). Uses excluded middle. -/
+the auditor's (audit 8, second stage). The two arguments are not needed
+for it. One argument with one reason would do, because `LinksAreReasons`
+does not use the direction of a link; the outside reader of audit 9
+pointed this out, and the proof is in the record of that audit. Uses
+excluded middle. -/
 theorem no_order_among_links_with_circle_free_reasons :
     ∃ R : Reasons, HeldTogether R.link ∧ NoOrder R.link ∧
       (∃ x y, R.link x y) ∧ LinksAreReasons R ∧ Asymmetric R ∧ NoCircle R := by
@@ -703,6 +726,7 @@ theorem no_circle_iff_asymmetry_and_third_premise (R : Reasons) :
 #print axioms no_circle_gives_asymmetry
 #print axioms reason_orders_without_circles
 #print axioms circle_free_reasons_cost
+#print axioms circle_free_reasons_incompatibility
 #print axioms three_step_circle
 #print axioms order_within_arguments_is_not_order_overall
 #print axioms without_links_or_reasons_all_three_hold

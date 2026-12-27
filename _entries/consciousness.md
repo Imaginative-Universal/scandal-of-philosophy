@@ -44,6 +44,48 @@ positions:
   - { author: "Butlin, Long, and others", work: "Consciousness in Artificial Intelligence", year: 2023, stance: "No current system is a strong candidate, and no technical barrier stands in the way of one.", section: indicators }
   - { author: Seth, work: "Conscious Artificial Intelligence and Biological Naturalism", year: 2025, stance: "Consciousness depends on our nature as living organisms.", reply: "Rejects computational functionalism", section: enactivism }
   - { author: Birch, work: "AI Consciousness: A Centrist Manifesto", year: 2025, stance: "Users will misattribute consciousness to models, and alien forms of it may still be possible.", section: testimony }
+questions:
+  - id: consciousness-q1
+    question: "How could a physical description of a living body explain that there is experience when certain processes go on in it?"
+    conditions:
+      - "Things appear to subjects, so that there are experiences in at least the thin sense of section 7.1 (held by every position in the cost map of section 7.3 except illusionism in the form that denies appearing as well as qualia)."
+      - "The physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out (held by the ancient atomists and, since Galileo and Descartes, by nearly everyone who takes physics to describe all there is in nature; rejected by Aristotelians, for whom the question does not arise in this form)."
+      - "An explanation of experience would have to let the facts about experience be derived from that description (demanded by Levine 1983 and Chalmers 1996; rejected by type-B materialists, this entry among them, who accept the first two conditions and hold that no derivation is to be expected)."
+    held: disputed
+    outcome: open
+    condition_links:
+      - condition: 2
+        relation: same
+        ids: [soul-before-descartes-c3]
+      - condition: 3
+        relation: same
+        ids: [soul-before-descartes-c3]
+      - condition: 3
+        relation: denies
+        ids: [consciousness-c23]
+  - id: consciousness-q2
+    question: "Which systems have experience?"
+    conditions:
+      - "At least human beings have experience (held by all parties except eliminativists)."
+      - "Whether a given system has experience is a determinate matter of fact (assumed by the scientific theories of section 6.1; doubted by Papineau 2002, and by this entry in consciousness-c12 for the case in which revelation fails)."
+      - "Having experience depends on how a system is made or organized, so that at some level systems that are alike are alike in having it (held by physicalists, and by dualists who accept laws connecting the physical and the mental, such as Chalmers 1996)."
+    held: disputed
+    outcome: open
+  - id: consciousness-q3
+    question: "Why do people judge that experience cannot be explained in physical terms?"
+    conditions:
+      - "People make such judgments, and the judgments are events with causes that can be studied (Chalmers 2018; held by all parties)."
+      - "The causes of the judgments can be identified without first settling whether the judgments are true (Chalmers 2018; a dualist who holds that experience itself is among the causes will deny that the two can be separated)."
+    held: accepted
+    outcome: open
+  - id: consciousness-q4
+    question: "Does a language model of the present kind have experience?"
+    conditions:
+      - "The conditions of consciousness-q2."
+      - "A language model in use offers a candidate subject to which the question can be put, whether an instance, the hardware, or a persona (assumed by those who apply theories of consciousness to models, such as Butlin et al. 2023; Shanahan 2024 asks whether our concepts apply to such entities at all)."
+      - "Experience could be present in a system that is not alive, if the system were organized in the right way (held by computational functionalists such as Butlin et al. 2023 and by Chalmers 2023; rejected or doubted on the life-based views of Thompson 2007 and Seth 2025, on which the answer is no, or very probably no, from the start)."
+    held: disputed
+    outcome: open
 claims:
   - id: consciousness-c1
     claim: "Three questions are asked under the heading of the problem of consciousness: why bodily processes are accompanied by experience (explanation), which things have experience (distribution), and why people judge that experience poses a special problem (the meta-question). A full answer to the first would settle the second, and an answer to the second or the third settles neither of the others."
@@ -159,6 +201,26 @@ claims:
       - "Howell 2015 argues that Russellian monism must in the end deny E or C, so its place in the table is unstable."
       - "Positions that deny more than one of the seven, such as an idealism that denies C and M2 together, do not appear in the table."
       - "Bergson (Matter and Memory, 1896) rejects the question that the seven claims answer, on the ground that the brain does not produce representations. He is most plausibly placed with those who deny C, and the table does not show a position that refuses the question (continental-tests-2#bergson)."
+  - id: consciousness-c23
+    claim: "An account that identifies experience with a physical process can explain experience without letting the facts about experience be derived from the physical description. If the identification is true, nothing about why the process is accompanied by experience remains to be derived. The account explains when and in whom experience occurs by explaining the process, and it explains why no derivation is available by the history of physical description given in consciousness-c4. Derivation is therefore not a condition on explaining experience."
+    level: 1
+    status: claimed
+    premises:
+      - "consciousness-c4: from statements about magnitudes and their relations only such statements can be derived, so no derivation of how anything appears is to be expected whether or not experience is a physical process."
+      - "The demand for derivation is drawn from cases such as heat and water. Each of those derivations worked by assigning the appearance to the mind (Nagel 1974; Searle 1992, ch. 5), so the cases give no precedent for deriving the appearances themselves."
+      - "An identity is not a regularity between two things. If experience is a physical process, the question why that process is accompanied by experience has the form of the question why a thing is accompanied by itself, and identities are not facts of the kind that receive an explanation (Block and Stalnaker 1999; Papineau 2002)."
+      - "A standard of explanation that could not be met even if an account were true and complete, for a reason that is itself understood, does not show the account to be incomplete."
+      - "consciousness-c6: the arguments from the failure of derivation to the distinctness of experience need revelation, so the failure does not show the identification false."
+      - "The grounds for the identification are the dependence of experience on the state of the brain and its evolutionary history (section 7.2), and the costs of the alternatives in consciousness-c7."
+    section: cost-map
+    depends_on: [consciousness-c4, consciousness-c6, consciousness-c7]
+    objections:
+      - "Levine 1983 grants that the arguments from conceivability do not show the identification false, and holds that if it is true it still leaves unexplained why the process feels as it does. The reply is that an identity leaves nothing of that form to explain. A reader for whom Levine's question stays open will find that the reply restates the claim."
+      - "Chalmers 2002: elsewhere identifications are grounded in explanations, and principles accepted without derivation are acknowledged as fundamental laws. An identification that cannot be derived therefore gives the account the explanatory structure of the theories that add such laws, under another name. The reply that an identity is not a law, because there are not two things to connect, assumes the identification that is in question."
+      - "McGinn 1989 holds that there is a property of the brain from which experience would follow intelligibly and that human concepts cannot reach it. On that view the standard is correct, and consciousness-c4 shows a limit of the vocabulary we have."
+      - "Chalmers 2007, listed under consciousness-c4, applies here as well."
+      - "The entry does not supply the identification, since sections 7.4 and 7.5 leave open which physical processes are the ones. Until one is given, the claim says only what form an explanation would take and cannot be tested against a case."
+      - "A Russellian monist accepts consciousness-c4 and gives up the second condition of consciousness-q1 instead, holding that physical description leaves out part of nature. The premises do not decide between that course and this one."
   - id: consciousness-c8
     claim: "For any level of organization L, a view on which experience depends on something that can vary while L is fixed must allow two systems alike at L to differ in experience, and a view on which it depends on L alone must allow that every realization of L has it. With L as the level that fixes reports, the second horn is behaviorism. With L as the level that fixes judgment, a view escapes both horns only by placing judgment itself at the grain where it places experience, as Searle does."
     level: 4
@@ -461,6 +523,18 @@ The *meta-question* asks why human beings say and judge that experience poses a 
 An answer to one of these does not settle the others, with one exception. A full answer to the question of explanation would settle distribution, because it would say what it is about a system that makes experience arise. The reverse does not hold. A criterion of distribution may be correct and unexplained, as a reliable correlation may be known before its cause, and most scientific work on consciousness proceeds in that way: it looks for the conditions under which experience occurs and leaves aside why those conditions suffice. An answer to the meta-question is compatible with every position on the other two. If the mechanism that produces our judgments about experience were fully known, a realist would say that the mechanism works by tracking experience, and an illusionist would say that it shows the judgments to be mistaken.
 
 Arguments about zombies and about what Mary learns concern explanation. The theories of the neuroscientists, which are theories of when a state is conscious, concern distribution within the human brain. The debate about machines is about distribution outside the class of living things, and [section 7.5](#underdetermination) argues that this is the case in which a criterion that is correct and unexplained is hardest to obtain.
+
+### The conditions of the questions {#conditions}
+
+A question arises only for someone who holds certain commitments, and the list at the end of this entry states each of its four questions together with the commitments that give rise to it. This section says how they do so, and what follows for a reader who rejects one of them.
+
+The question of explanation arises for someone who holds three things: that things appear to subjects; that the physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out; and that an explanation of experience would have to let the facts about experience be derived from that description. The three do not contradict one another. Held together, they leave experience unexplained, because the first says that there is something to explain, the second fixes what an explanation may use, and the third sets a standard that cannot be met with those means ([section 7.2](#gap)). A reader who rejects the first, as an illusionist of the strongest kind does, has nothing left to explain except why people believe otherwise. A reader who rejects the second, as an Aristotelian does, has no gap, since on that view the qualities were never left out of nature. The cost is a physics that nobody now accepts ([section 2.5](#not-ancient)). A reader who rejects the third keeps the gap and denies that it is a failure of explanation, which is the course this entry takes in [section 7.3](#cost-map). The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) argues that the second and third conditions are the two premises of the ancient argument from arrangement in a more general form. The results of sections 7.2 and 7.3 are addressed to readers who hold the first two.
+
+The question of distribution arises for someone who holds that human beings at least have experience, that whether a given system has it is a determinate matter of fact, and that having it depends on how a system is made or organized. These are consistent as well, and what they jointly leave undetermined is the level of organization on which experience depends ([section 7.4](#grain)). A reader who rejects the second will take the question about an insect or a machine to become, past some point, a question about how to extend a word, and [section 7.5](#underdetermination) argues that this reader may be right. For that reader the results about grain say what each way of extending the word would commit one to.
+
+The third question, why people judge that experience cannot be explained in physical terms, arises for anyone who grants that such judgments are made and that their causes can be studied without first deciding whether the judgments are true. A dualist who holds that experience itself is among the causes rejects the second of these. For that reader the third question is part of the first and cannot be answered apart from it.
+
+The question about language models adds two conditions to those of the question of distribution: that a model in use offers a candidate subject to which the question can be put ([section 8.2](#which-subject)), and that experience could be present in a system that is not alive. A reader who rejects the last, on the life-based views of [section 6.4](#enactivism), has an answer already. The verdict of [section 8.5](#verdict) is addressed to those who leave the matter open, and it tells the other reader what the remaining parties are entitled to claim.
 
 ## Before the problem {#before}
 
@@ -888,7 +962,13 @@ The cost of denying E has risen with the meta-problem. If experience does not ca
 
 Russellian monism faces an old objection. If the experience of a person is composed of the experiential natures of its smallest parts, it has to be explained how many small subjects make one large one. Lucretius used the point against those who gave sensation to atoms: such atoms, he said, would make only "a crowd and mob of living things" (2.920–923, trans. Bailey). The position also has difficulty saying what the intrinsic natures contribute to causation if the structure described by physics already suffices (Howell 2015), so that on closer inspection it seems to require the denial of E or C.
 
-*The entry's position* is to deny M1. It holds that experience is real, that it is a process in living bodies, and that the impossibility of deriving it from physical description has the source given in section 7.2. This is a form of type-B materialism whose account of the gap is historical where the usual account is psychological. The position leaves the question of distribution entirely open, because it does not say which physical processes are the ones. The remaining sections concern that question.
+*The entry's position* is to deny M1. It holds that experience is real, that it is a process in living bodies, and that the impossibility of deriving it from physical description has the source given in section 7.2. This is a form of type-B materialism whose account of the gap is historical where the usual account is psychological.
+
+*The entry's own claim.* The denial of M1 brings with it a view about explanation, and the entry states the view as a claim so that it can be denied. Levine (1983) and Chalmers (1996) hold that to explain experience in physical terms would be to let the facts about experience be derived from the physical description. The entry holds that an account identifying experience with a physical process can explain it without such a derivation. The demand is drawn from cases such as heat and water, and [section 7.2](#gap) showed that each of those derivations succeeded because the appearance had first been assigned to the mind, so they are no precedent for deriving appearances. If the identification is true, the question why the process is accompanied by experience has the form of the question why a thing is accompanied by itself, and an identity is not the kind of fact that receives an explanation (Block and Stalnaker 1999; Papineau 2002). Two things are then explained: when and in whom experience occurs, by explaining the process, and why no derivation is to be had, by the history of physical description.
+
+The objections to the claim that the entry cannot answer are listed with it among the results at the end of the entry. Two of them are these. Levine granted that the identification might be true and held that it would still leave unexplained why the process feels as it does. The reply available to the entry is that an identity leaves nothing of that form to explain, and a reader for whom Levine's question stays open will find that this restates the claim. Chalmers (2002) objects that elsewhere in science identifications are grounded in explanations, and that a principle accepted without derivation is a fundamental law under another name, so that the account has the explanatory structure of the nonreductive theories it rejects.
+
+The position leaves the question of distribution entirely open, because it does not say which physical processes are the ones. Until that is said, the claim about explanation gives only the form that an explanation would take. The remaining sections concern that question.
 
 ### The grain {#grain}
 
@@ -1149,6 +1229,7 @@ The questions below are the ones on which the entry's claims depend and for whic
 - Block, Ned, 2007, "Consciousness, Accessibility, and the Mesh between Psychology and Neuroscience," *Behavioral and Brain Sciences*, 30(5–6): 481–499. doi:10.1017/S0140525X07002786
 - Block, Ned, 2011, "Perceptual Consciousness Overflows Cognitive Access," *Trends in Cognitive Sciences*, 15(12): 567–575. doi:10.1016/j.tics.2011.11.001
 - Block, Ned, 2026, "Can Only Meat Machines Be Conscious?" *Trends in Cognitive Sciences*, 30(4): 298–308. doi:10.1016/j.tics.2025.08.009
+- Block, Ned, and Robert Stalnaker, 1999, "Conceptual Analysis, Dualism, and the Explanatory Gap," *Philosophical Review*, 108(1): 1–46. doi:10.2307/2998259
 - Bourget, David, and David J. Chalmers, 2023, "Philosophers on Philosophy: The 2020 PhilPapers Survey," *Philosophers' Imprint*, 23. doi:10.3998/phimp.2109
 - Brentano, Franz, 1874, *Psychologie vom empirischen Standpunkt*, Leipzig: Duncker & Humblot. Trans. Antos C. Rancurello, D. B. Terrell, and Linda L. McAlister as *Psychology from an Empirical Standpoint*, London: Routledge & Kegan Paul, 1973.
 - Brown, Richard, Hakwan Lau, and Joseph E. LeDoux, 2019, "Understanding the Higher-Order Approach to Consciousness," *Trends in Cognitive Sciences*, 23(9): 754–768.

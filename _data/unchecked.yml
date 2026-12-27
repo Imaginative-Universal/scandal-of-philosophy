@@ -137,7 +137,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "Of the seven audits reported in the section on the pilot, five were carried out by an Anthropic model and two by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
+    - "Of the nine audits reported in the section on the pilot, six were carried out by an Anthropic model and three by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -334,7 +334,7 @@ deleuze-guattari:
     - "Labov, Benveniste, and Hjelmslev are given as Deleuze and Guattari report them."
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
-    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. The record of the outside reading is not yet in the repository, so both claims are still marked as claimed. No person outside the project has read the file."
+    - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. Both claims are marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
 
 functionalism:
   as_of: 2026-12-27
@@ -427,6 +427,7 @@ consciousness:
     - "Claim c2 was withdrawn on the day of delivery after a test against the texts by the entry on the soul before Descartes; claim c20 replaces it."
     - "Claim c18 was withdrawn on the same day after a test from continental positions; claim c21 replaces it. The quotations from Nietzsche, Bergson, and Merleau-Ponty (p. 413) added then were checked against scans by that test and not again for this entry. The publication details of those three works are from memory."
     - "Claim c21 was withdrawn on 2026-12-27 after an objection from the negative side of the second disputation; claim c22 replaces it. What the entry says about the disputation is taken from its page."
+    - "Claim c23 was added on 2026-12-27, when the method required that an entry rejecting a condition of its own question say so in a claim. Its descriptions of Levine 1983, McGinn 1989, Block and Stalnaker 1999, and Papineau 2002 rest on general knowledge; the description of Chalmers 2002 was compared with the author's online copy."
     - "No claim has been formalized or audited. Claims c8 to c11, c14 to c17, c19, and c21 were put to both sides of the second disputation for objection, which is not the cross-model attack the method requires for a higher status."
 
 disputation:
@@ -456,7 +457,7 @@ disputation:
     - "The comparison with India, Tibet, and Islam rests on one translation of the Nyāya-sūtra and on secondary works that were mostly not opened."
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
-    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The record of the outside reading is not yet in the repository, so the claim is still marked as claimed."
+    - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The claim is marked as checked. The outside model did not read every theorem of the file in full, and no person has compared the theorem with the claim."
 
 quaestio-language-model-consciousness:
   as_of: 2026-12-27

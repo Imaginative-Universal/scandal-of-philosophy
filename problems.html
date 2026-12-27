@@ -5,8 +5,14 @@ permalink: /problems/
 <p>Questions the entries leave open that a proof, an experiment or a close reading could settle. Each one says in advance what would count as an answer.</p>
 {% assign any = false %}
 {% assign list = site.entries | sort: "title" %}
-{% for e in list %}{% if e.problems.size > 0 %}{% assign any = true %}
+{% for e in list %}{% assign solved = e.problems | where: "status", "solved" %}{% if e.problems.size > 0 %}{% assign any = true %}{% endif %}{% if e.problems.size > solved.size %}
 <h2>{{ e.title | smartify }}</h2>
-<ol class="claims">{% for q in e.problems %}{% include problem.html problem=q entry=e %}{% endfor %}</ol>
+<ol class="claims">{% for q in e.problems %}{% if q.status != "solved" %}{% include problem.html problem=q entry=e %}{% endif %}{% endfor %}</ol>
 {% endif %}{% endfor %}
+{% capture done %}{% for e in list %}{% for q in e.problems %}{% if q.status == "solved" %}{% include problem.html problem=q entry=e %}{% endif %}{% endfor %}{% endfor %}{% endcapture %}{% assign done = done | strip %}
+{% if done != "" %}
+<h2 id="solved">Solved</h2>
+<p>Problems whose stated test has been met. These are narrow questions about what a claim or a proof establishes, and none of them is one of the philosophical questions the entries are about.</p>
+<ol class="claims">{{ done }}</ol>
+{% endif %}
 {% unless any %}<p>No entry has recorded its open problems yet.</p>{% endunless %}

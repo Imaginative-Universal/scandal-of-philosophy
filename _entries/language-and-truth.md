@@ -4,7 +4,7 @@ slug: language-and-truth
 summary: "Whether language, a communal and cultural formation, is the ground of reality and consciousness, and truth an illusion: what the post-structuralists claimed, what follows from it, and what language models show."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-27
 authors: []
 related:
   - external-world
@@ -296,7 +296,7 @@ claims:
       - "A statement does not fall short of the very articulation that makes it true."
       - "Clark 1990 on Nietzsche: the early essay convicts human truths of illusion only by keeping the thing in itself as the standard."
     section: self-refutation
-    other_reading: "The illusion is the belief that the correctness of statements is the whole of truth, as in Heidegger's account of truth and untruth (Being and Time, H. 222), or more generally that only the correspondence conception of truth is illusory, which is asserted as true in a thinner sense. On that reading nothing that is held true need fall short of anything. The entry does not count it as the thesis that truth is an illusion, because it is a thesis about one conception of truth and leaves a great many statements true; it is examined under language-and-truth-c21, and the entry has not shown it to be false. (continental-tests-1#lt-survive)"
+    other_reading: "The illusion is the belief that the correctness of statements is the whole of truth, as in Heidegger's account of truth and untruth (Being and Time, H. 222), or more generally that only the correspondence conception of truth is illusory, which is asserted as true in a thinner sense. On that reading nothing that is held true need fall short of anything. The entry does not count it as the thesis that truth is an illusion, because it is a thesis about one conception of truth and leaves a great many statements true; it is examined under language-and-truth-c21, and the entry has not shown it to be false. A reader who takes it gives up the condition language-and-truth-q1.5. (continental-tests-1#lt-survive)"
     objections:
       - "A perspectivist gives up the premise that there is only one way things are. The entry answers that what is left is a difference between vocabularies in which nobody is deceived, and it has not shown that perspectivism is false."
       - "A reader of Derrida gives up the premise that a statement does not fall short of what it articulates. The entry answers that this concerns one conception of truth and leaves ordinary truths true, and it has not examined the position at length."
@@ -321,6 +321,7 @@ claims:
       - "Foucault, The Order of Things, p. 318: a being that is both an object within the world and the condition of the world's being known is an unstable figure."
       - "A natural language is an object within the world: linguists describe it, children acquire it, it changes, and injury to the brain can remove it."
     section: ancestrality
+    other_reading: "On Foucault's own usage a historical a priori is 'not a condition of validity for judgements, but a condition of reality for statements' (The Archaeology of Knowledge, p. 127). On that reading his objection to 'man' concerned a founding subject that is the source of validity, and it does not carry over to a language that conditions which statements occur. The entry could not reject this reading for every view the claim covered, which is one reason the claim was withdrawn; language-and-truth-c22 states what survives it. (continental-tests-1#doublet)"
     objections:
       - "Foucault's own argument that the doublet is unstable is disputed, and the entry takes it over without defending it."
       - "Withdrawn on December 26, 2026, and replaced by language-and-truth-c22. 'Without change' was too strong: the argument carries over only where a language is said to supply conditions that knowledge of things cannot explain or correct, and the transfer is disputed in the literature on Foucault. (continental-tests-1#doublet)"
@@ -531,9 +532,9 @@ claims:
       - truth-c9
     proof: formal/LanguageAndTruth/Dependence.lean
     objections:
-      - "Rorty declines to state the claim about articulation as a claim of dependence. The entry answers that the thesis that language is the ultimate being behind reality needs the dependence, and it has not shown that Rorty's own position is false."
+      - "Rorty declines to state the claim about articulation as a claim of dependence, which is to give up the condition language-and-truth-q1.3. The entry answers that the thesis that language is the ultimate being behind reality needs the dependence, and it has not shown that Rorty's own position is false."
       - "A coherentist accepts mutual dependence between language and world and denies that it is vicious. The entry answers that mutual dependence gives up the word 'ultimate', and it has not argued that mutual dependence is false."
-      - "A defender can mean by 'language' what any language must have, which is not an item in the world. The entry answers that a language in that sense is not communal or cultural (see linguistic-turn-c2), and it has not argued against that position."
+      - "A defender can mean by 'language' what any language must have, which is not an item in the world. That gives up the condition language-and-truth-q1.2. The entry answers that a language in that sense is not communal or cultural (see linguistic-turn-c2), and it has not argued against that position."
       - "Two audits by a second model from the same company and one by another company's model found that the formal statement covers this claim: its first condition is weaker than the claim's, which makes the proof of inconsistency stronger. The file does not model Rorty's refusal to speak of dependence, its model of the circular way out has a single fact that depends on itself where the entry speaks of mutual dependence, and it does not show that the ways out listed in the entry are the only ones (language-and-truth-p11)."
       - "The claim does not reach the hermeneutic version, which does not make facts relative to vocabularies (language-and-truth-c27)."
   - id: language-and-truth-c20
@@ -766,6 +767,17 @@ problems:
     test: "The note as printed in the Gesamtausgabe edition of Sein und Zeit, with the editor's account of when the marginal notes were written, compared with the English wording that Wrathall 2025 gives."
     bears_on: [language-and-truth-c27]
     status: open
+questions:
+  - id: language-and-truth-q1
+    question: "Is language, a communal and cultural formation, the ultimate being behind external reality and consciousness, and is truth an illusion that language produces?"
+    conditions:
+      - "Nothing can serve as a reason for a belief unless it is grasped under concepts, and concepts come with a public language (held by Sellars, Davidson, and McDowell, and in other terms by the authors called post-structuralist; rejected by those who hold that something is given to the mind before any concept, for whom a language can be checked against what is given)."
+      - "A language is communal, historical, and learned, and it is complete in no single speaker (held by Saussure and by nearly every party to the dispute; a reader for whom 'language' names an inborn faculty, or a structure of significance that spoken languages presuppose, is asking a different question)."
+      - "It makes sense to ask what stands behind everything else as its ultimate ground (held in the idealist and realist traditions from which the thesis is drawn; rejected by Rorty and by Derrida, who decline to speak of ultimate grounds)."
+      - "External reality and consciousness are two domains, so that one thing could stand behind both (the frame of Descartes and Kant and of the idealisms that followed; rejected by Heidegger, for whom being in a world comes before the division)."
+      - "For a statement to be true is for it to answer to how things are, so that 'truth is an illusion' says that this answering fails everywhere (held by Nietzsche in the essay of 1873 as Clark reads it, and by the readers who draw the strong thesis; rejected by deflationists and pragmatists, for whom the dispute concerns the concept of truth)."
+    held: disputed
+    outcome: open
 ---
 
 Post-structuralism is the name given, mostly by its English-speaking readers, to a body of French thought of the 1960s and 1970s associated with Jacques Derrida, Michel Foucault, Jacques Lacan, Roland Barthes, and others. Its central claims concern language: that signs have meaning through their relations to other signs, and not through a prior tie to things or to ideas; that there is no access to the world, or to oneself, that does not pass through signs; that the speaking subject is a product of language and not its origin; and that what counts as true is settled within historically specific practices of discourse. Many readers have taken these claims to lead to a stronger thesis, here called *linguistic idealism*: that language, a communal and cultural formation, is the ultimate being behind both external reality and consciousness, and that truth is an illusion which language produces.
@@ -792,6 +804,12 @@ The phrase "the ultimate being behind" in thesis 6 can be taken causally, consti
 The words "communal and cultural" separate linguistic idealism from the subjective idealism of Berkeley, because a language is not in any individual's mind. As Saussure put it, language "is not complete in any speaker; it exists perfectly only within a collectivity" (1959 [1916]: 14). Linguistic idealism is therefore an idealism of the collective, nearer to Hegel's objective spirit than to Berkeley's ideas. It cannot be answered by pointing out that the world does not depend on what any one person thinks. It also makes the individual mind as much a product of language as the object is, which is why clauses (a) and (b) of the thesis are usually held together.
 
 As for the relations among the six, theses 1 to 5 can all be held without thesis 6. The passage from them to thesis 6 needs five further inferences: from mediation to constitution; from the differential character of meaning to the absence of reference; from the contingency of our categories to the making of what they categorize; from the public origin of our concepts of the mind to the making of the mind by language; and from the politics of what passes for true to the unreality of truth. Each is examined in [the section on objections](#objections). Much of the debate over "postmodernism" consisted of critics attacking thesis 6 while defenders retreated to theses 1 to 5, and it is one aim of this entry to keep the two apart.
+
+The question whether thesis 6 is true arises only for a reader who holds five things: that nothing can serve as a reason for a belief unless it is grasped under concepts that come with a public language; that a language is communal, historical, and learned; that it makes sense to ask what stands behind everything else as its ultimate ground; that external reality and consciousness are two domains, so that one thing could stand behind both; and that for a statement to be true is for it to answer to how things are.
+
+No one of the five raises the question alone. The first two together say that whatever can count as a reason reaches us through something that a community made and that has a history. The third and fourth ask for a single ground of reality and of consciousness, and the fifth requires that true statements answer to how things are. If the first two are right, the only candidate for that ground about which we could have reasons seems to be language itself, and nothing seems to be left with which a language could be compared in order to show that its statements answer to anything. Yet by the second condition a language is a late and contingent thing, which makes it an unlikely ground of everything else. The question is what to say when all five are held: that language is the ground and that truth as answering is an illusion, which is thesis 6, or that the first two conditions imply less than they seem to, which is what this entry argues.
+
+Each of the five has been denied. Those who hold that something is given to the mind before any concept deny the first. Those for whom "language" names an inborn faculty, or a structure that spoken languages presuppose, deny the second. Rorty and Derrida decline to speak of ultimate grounds, Heidegger held that being in a world comes before the division of consciousness from reality, and deflationists and pragmatists reject the fifth. The verdicts of this entry are addressed to a reader who accepts all five. To a reader who rejects one of them they report what follows for those who accept it, and the sections below say where a position escapes a verdict by giving one of them up. The five are recorded in the entry's ledger as the conditions of its question.
 
 ## From Kant's scandal to the linguistic turn {#background}
 

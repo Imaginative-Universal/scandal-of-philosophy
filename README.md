@@ -66,6 +66,14 @@ After adding or revising an entry, run `ruby scripts/suggest_links.rb <slug>`. I
 
 `ruby scripts/suggest_links.rb --check` finds terms and pairs that name a section their entry does not have, as happens when a section's id is changed. The publishing workflow runs it and stops if there are any.
 
+## References inside an entry
+
+`_plugins/labels.rb` links a reference to another place in the same entry, such as "section 3.2", "thesis 6", "clause (c)", "premise K", or "A1", when the site is built. The text it stands for appears as a rollover note. Writers type the reference as plain text.
+
+Section numbers and the arguments of a disputed question need nothing else. For anything else that an entry numbers or letters, add a few lines to `_data/labels.yml` that say what it is called and which section states it. The comments at the top of that file explain the fields, and most entries there can serve as an example. An entry can also use the labels of another, as the entry on social construction uses the six theses of the entry on language and truth.
+
+Two mistakes to watch for: a plain "section 6" that means a section of a book, which goes under `sections_of_another_work`, and a section number that is out of date because the entry was reordered. To check an entry, build with `LABELS_REPORT=report.tsv bundle exec jekyll build`. The report lists every link with the words around it, and marks with `NO TARGET` the references that lead nowhere. The publishing workflow puts that second list in the summary of its run, and stops if `_data/labels.yml` names a place that its entry no longer has.
+
 ## The map
 
 The page at `/map/` draws the philosophers, claims, premises, objections, open problems, and positions of every entry, and what connects them. It is rebuilt from the entries each time the site is built, so a new or revised entry appears on it without extra work.
@@ -102,7 +110,20 @@ problems:
     test: "What would count as an answer."
     status: open              # open, claimed or solved
     bears_on: [truth-c1]      # optional
+questions:                    # optional: the questions the entry poses, shown first in its ledger
+  - id: truth-q1
+    question: "One question."
+    conditions: ["A commitment under which the question arises, and who holds it."]
+    held: disputed            # accepted, disputed or rejected: are the conditions held now
+    outcome: open             # open, proved, dissolved, classified or abandoned
+    outcome_claims: [truth-c1]  # with proved, dissolved and classified
+    condition_links:          # optional: where a condition is stated or denied elsewhere
+      - condition: 1          # its place in the list, cited as truth-q1.1; a list such as [1, 2] means these together
+        relation: denies      # same or denies
+        ids: [truth-c1]       # claims or conditions
 ```
+
+An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes.
 
 Rewording that sharpens a claim, or lists a premise it always used, keeps the id. If the new wording could be true where the old one was false, or false where it was true, mark the old claim `withdrawn` and give the new one the next number. Either way, a status above `claimed` does not carry over.
 

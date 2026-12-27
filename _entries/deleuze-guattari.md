@@ -257,6 +257,7 @@ claims:
       - "Deleuze and Guattari describe a question relayed by servants 'who distort it at each step of the way' (76), so a relay can be faithful or not."
       - "Deleuze and Guattari: 'History will never be rid of dates' (81). After a declaration it is true that it was made on that date."
     section: compliance
+    other_reading: "The thesis concerns what language is for and how statements circulate, and what it denies is only that truth is the conformity of a statement to a state of things that it resembles. On this reading the 'strict minimum' grants that an order needs information, and conditions of fulfillment are not the truth the authors reject, since statements have 'a development without resemblance' (88) to the bodies they concern. The entry accepts this as a statement of the weak form of the thesis, which it holds. It rejects it as a reading of the strong form, because no account of truth that the encyclopedia discusses requires resemblance, and because the text says more: that language 'is made not to be believed but to be obeyed' (76) and that in speaking 'one is not representing or referring but intervening in a way' (86)."
     objections:
       - "A defender can hold that what counts as carrying out an order is itself settled by further order-words, so the argument shows that orders presuppose orders and not that they presuppose truth. The entry has not answered this beyond noting that the regress must stop at something that is so."
       - "The argument reads 'observation of orders' as their being followed. The French has not been checked (deleuze-guattari-p6)."
@@ -291,7 +292,7 @@ claims:
   - id: deleuze-guattari-c9
     claim: "In a body of claims held together by links of dependence, no claim is ordered before another only if every claim depends on every other."
     level: 1
-    status: claimed
+    status: checked
     premises:
       - "One claim depends on another when a chain of links of dependence leads from the first to the second. One claim is ordered before another when the second depends on the first and the first does not depend on the second."
       - "The body is held together: for any two claims, a chain of links followed in either direction leads from one to the other."
@@ -301,7 +302,7 @@ claims:
     objections:
       - "Deleuze and Guattari deny that the links among concepts are links of dependence, so the theorem does not reach their own account of concepts. The entry grants this and uses the theorem only against the objection to ordered argument."
       - "A coherentist accepts the one case and denies that it is extreme."
-      - "The linked proof file states the claim formally as the theorem no_order_only_if_all_depend. It was read by two sessions of a model of the author's company, and the one that compared it with the claim judged that it says what the claim says. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and reached the same judgment. The record of that reading is not yet in the public repository, so the status stays claimed (deleuze-guattari-p2). The proof uses excluded middle, and the first audit showed that it cannot do without it. No person outside the project has read the file."
+      - "Lean 4.34.1 accepts the linked proof file, which states the claim as the theorem no_order_only_if_all_depend. Two sessions of a model of the author's company read the file, and the one that compared it with the claim judged that it says what the claim says. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and reached the same judgment. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the conclusion follows from the two premises. It does not mean that the links among philosophical claims are links of dependence, and no person outside the project has read the file. The proof uses excluded middle, and the first audit showed that it cannot do without it."
       - "A body of one claim and no links counts as held together, and for it the claim holds emptily."
   - id: deleuze-guattari-c10
     claim: "No account can hold all three of the following: that the links among philosophical claims are reasons, that within an argument reasons are asymmetric, and that no claim is ordered before any other."
@@ -327,9 +328,9 @@ claims:
       - "The fourth plateau numbers the postulates it rejects, says that Austin's theses 'clearly demonstrate' a conclusion, and lists three consequences in order (77–78)."
     section: reply
     depends_on: [deleuze-guattari-c2]
+    other_reading: "The objection is to order taken as the model of thought and not to its local use, and a method built on a ledger of claims takes order as its model. On this reading the three statements are no embarrassment, since all three allow local order. The entry accepts the first half, which is its own reading of the authors (deleuze-guattari-c2). It rejects the second half, because the ledger has no root and no single hierarchy (deleuze-guattari-c8), and because the order the method requires holds only within an argument, while the links between the entries on language and the entries on knowledge run both ways (deleuze-guattari-c16)."
     objections:
       - "In the sentence about striated space, progress is contrasted with becoming, which the authors value more, so the statement is a concession."
-      - "A defender can reply that the conflict is with order taken as the model of thought and not with its local use, and that a method built on a ledger of claims takes order as its model."
   - id: deleuze-guattari-c12
     claim: "Results about the form of a problem, which say what combinations of commitments the problem allows, are not answers to a problem taken as given, so Deleuze's criticism of ready-made problems does not reach this encyclopedia's cost claims and classifications, and his own example of Abel and Galois is a result of this kind."
     level: 5
@@ -400,7 +401,7 @@ claims:
   - id: deleuze-guattari-c17
     claim: "No account that finds at least one link among philosophical claims can hold all three of the following: that the links among the claims are reasons, that within an argument no chain of reasons leads from a claim back to itself, and that within no argument is one claim ordered before another."
     level: 4
-    status: claimed
+    status: checked
     premises:
       - "'The links are reasons' means that wherever a link joins two claims, some argument offers one of them as a reason for the other."
       - "Within an argument, one claim depends on another when a chain of one or more reasons offered in that argument leads from the second to the first. One claim is ordered before another within the argument when the second depends on the first there and the first does not depend on the second. This is the order of deleuze-guattari-c9, applied to the reasons of one argument."
@@ -408,7 +409,7 @@ claims:
     section: reply
     proof: formal/DeleuzeGuattari/Order.lean
     objections:
-      - "This wording replaces deleuze-guattari-c10. A model of another company (Gemini 4 Carbon) read the linked proof file with its comments removed and judged that the theorem circle_free_reasons_cost says what the claim says. That theorem concludes, for an account with at least one link that holds the first two statements, that some argument orders one claim before another. No session of a model of the author's company has made a blind audit of this wording, the record of the outside reading is not yet in the public repository, so the status stays claimed, and no person outside the project has read the file."
+      - "This wording replaces deleuze-guattari-c10. Lean 4.34.1 accepts the linked proof file. A model of another company (Gemini 4 Carbon) read it with its comments removed and judged that the theorem circle_free_reasons_cost says what the claim says. That theorem concludes, for an account with at least one link that holds the first two statements, that some argument orders one claim before another. The auditor then wrote the claim in its own form, as the theorem circle_free_reasons_incompatibility in the same file. Neither theorem uses excluded middle. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the three statements cannot be held together. It does not mean that any of them is true of philosophical claims. No session of a model of the author's company has made a blind audit of this wording, and no person outside the project has read the file."
       - "A holist can hold that support is mutual across the whole body of belief. The claim allows this, since it concerns order within an argument, and so it shows less against the holist than the withdrawn wording appeared to."
       - "The second statement is stronger than the asymmetry of a reason and its conclusion. A defender of the rhizome may accept asymmetry and deny that arguments are free of circles."
       - "The entry does not show that the links among concepts must be reasons, which is the statement that *What Is Philosophy?* gives up."
@@ -422,9 +423,9 @@ problems:
   - id: deleuze-guattari-p2
     question: "Can deleuze-guattari-c9 and deleuze-guattari-c17 be stated formally so that the formal statements say what the claims say?"
     kind: theorem
-    test: "A Lean file that proves both, and a statement audit by another company's model that matches each formal statement to the claim's wording, including the senses of 'depends on,' 'ordered before,' and 'reason.' A first file was read on December 27, 2026 by two sessions of a model of the author's company. The session that compared it with the claims judged that it matched deleuze-guattari-c9 and that deleuze-guattari-c10 was weaker than worded, and that claim was withdrawn for deleuze-guattari-c17. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and judged that it matches deleuze-guattari-c9 and deleuze-guattari-c17 in the three senses named. The problem stays open until the record of that reading is in the public repository."
+    test: "A Lean file that proves both, and a statement audit by another company's model that matches each formal statement to the claim's wording, including the senses of 'depends on,' 'ordered before,' and 'reason.' A first file was read on December 27, 2026 by two sessions of a model of the author's company. The session that compared it with the claims judged that it matched deleuze-guattari-c9 and that deleuze-guattari-c10 was weaker than worded, and that claim was withdrawn for deleuze-guattari-c17. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and judged that it matches deleuze-guattari-c9 and deleuze-guattari-c17 in the three senses named. The record of both audits is in the project's repository (formal/AUDIT.md, audits 8 and 9), and the problem was marked solved on December 27, 2026."
     bears_on: [deleuze-guattari-c9, deleuze-guattari-c17, deleuze-guattari-c16]
-    status: open
+    status: solved
   - id: deleuze-guattari-p3
     question: "Does use of the map of this encyclopedia's arguments change the entries?"
     kind: experiment
@@ -881,7 +882,7 @@ The entry's reading of *Difference and Repetition* rests in part on passages tha
 
 The introduction was first published separately in 1976, and the 1980 text differs from it. Whether the passages that qualify the opposition of tree and rhizome, on which the entry's reading depends, were present in 1976 has not been checked. If they were added, the reading describes the authors' second thoughts.
 
-The theorem about order and the three-statement claim have been written out for a proof checker. In a first audit, two sessions of a model from the same company as the author read the file, and the one that compared it with the claims judged that the formal statement of the theorem says what the claim says and that the three-statement claim was weaker than it was worded, which led to the rewording reported [above](#reply). A model of another company, Gemini 4 Carbon, then read the file with its comments removed and judged that the formal statements say what the theorem and the reworded claim say. Both keep the status "claimed" until the record of that reading is in the project's public repository. No person outside the project has read the file.
+The theorem about order and the three-statement claim have been written out for a proof checker. In a first audit, two sessions of a model from the same company as the author read the file, and the one that compared it with the claims judged that the formal statement of the theorem says what the claim says and that the three-statement claim was weaker than it was worded, which led to the rewording reported [above](#reply). A model of another company, Gemini 4 Carbon, then read the file with its comments removed and judged that the formal statements say what the theorem and the reworded claim say. The records of both audits are in the project's repository, and both claims now have the status "checked." The status means that the proof checker accepts the proofs and that a model of another company judged the formal statements to say what the claims say. It does not mean that the premises hold of philosophy: the theorem assumes that claims are joined by links of dependence, and the three-statement claim shows only that its three statements cannot be held together. No person outside the project has read the file.
 
 Whether the trees recovered from language models are used by the models in producing text, or are only recoverable from them, is an experimental question on which the priority thesis partly depends. If the trees are not used, the case shows that hierarchy can be read off a process without hierarchy and does not show that the process produces it.
 
