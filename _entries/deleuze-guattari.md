@@ -297,10 +297,11 @@ claims:
       - "The body is held together: for any two claims, a chain of links followed in either direction leads from one to the other."
     logic: classical
     section: reply
+    proof: formal/DeleuzeGuattari/Order.lean
     objections:
       - "Deleuze and Guattari deny that the links among concepts are links of dependence, so the theorem does not reach their own account of concepts. The entry grants this and uses the theorem only against the objection to ordered argument."
       - "A coherentist accepts the one case and denies that it is extreme."
-      - "A formal statement has been written. It was read by two sessions of a model of the author's company, and the one that compared it with the claim judged that it says what the claim says. No model of another company has audited it (deleuze-guattari-p2). The proof uses excluded middle, and the audit showed that it cannot do without it."
+      - "The linked proof file states the claim formally as the theorem no_order_only_if_all_depend. It was read by two sessions of a model of the author's company, and the one that compared it with the claim judged that it says what the claim says. No model of another company has audited it (deleuze-guattari-p2). The proof uses excluded middle, and the audit showed that it cannot do without it."
   - id: deleuze-guattari-c10
     claim: "No account can hold all three of the following: that the links among philosophical claims are reasons, that within an argument reasons are asymmetric, and that no claim is ordered before any other."
     level: 4
