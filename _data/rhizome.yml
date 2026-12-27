@@ -87,7 +87,7 @@ claims:
   grounding-problem-c12: { for: "ff1dd0", label: "'Grounding' names four relations, and the two sides argue about different ones" }
   language-and-thought-c1: { for: "c6db75", label: "Whether thought depends on language is six questions" }
   language-and-thought-c2: { for: "73c070", label: "Adult reasoning does not consist in using language" }
-  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it" }
+  language-and-thought-c3: { for: "93a625", label: "Exact number and false belief are learned through language, then kept without it (withdrawn)" }
   language-and-thought-c4: { for: "f8fc71", label: "Beyond number, a particular language has only small effects on thought" }
   language-and-thought-c5: { for: "d574b8", label: "Comparing speakers cannot show that they live in different worlds" }
   language-and-thought-c6: { for: "c5797e", label: "Experience as such does not depend on language" }
@@ -96,6 +96,7 @@ claims:
   language-and-thought-c9: { for: "54ece4", label: "Surprise in infants refutes Davidson's premise about belief" }
   language-and-thought-c10: { for: "810173", label: "Language models show language without thought's usual tie to it" }
   language-and-thought-c11: { for: "796baf", label: "Learning a first language takes abilities that are not linguistic" }
+  language-and-thought-c12: { for: "49a274", label: "Exact number needs a language to learn, and false belief probably does; both are kept without it" }
   language-and-truth-c1: { for: "2b3bbb", label: "Neither Derrida nor Foucault held the strong thesis" }
   language-and-truth-c2: { for: "f9e9a7", label: "'Truth is an illusion' conflicts with 'language fixes what is so' (withdrawn)" }
   language-and-truth-c3: { for: "d85321", label: "The argument from mediation undoes its own conclusion (withdrawn)" }
