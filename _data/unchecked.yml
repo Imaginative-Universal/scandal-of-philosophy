@@ -51,9 +51,8 @@ grounding-problem:
     - "Dreyfus 1972 and Haugeland 1998 are described from general knowledge, and their publication details were not checked."
     - "The quotations from Gadamer 2004 and Merleau-Ponty 1962 were matched against scans for the test report (continental-tests-3#sources) and not again for this entry. The Gadamer page numbers may be off by one."
 language-and-truth:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
-    - "Kant, *Critique of Pure Reason*, Bxxxix, on the scandal of philosophy."
     - "Page numbers only, with the wording found: Putnam 1981, p. 55; Nietzsche, *Twilight of the Idols*, p. 486."
     - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
     - "Wittgenstein, *Tractatus* 1.1, 5.6, and 5.64, and *Philosophical Investigations* §§7 and 43."
@@ -130,10 +129,9 @@ transcendental-idealism:
     - "Most one-sentence accounts of the views of interpreters of Kant, and of the works discussed in the sections on language and on Meillassoux’s precedents, rest on general knowledge."
 
 method:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Broad, the phrase “the scandal of Philosophy.”"
-    - "Kant, *Critique of Pure Reason*, A805/B833, “What may I hope?”"
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
@@ -141,14 +139,14 @@ method:
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
     - "Davidson 1983 [2001: 146], “belief is in its nature veridical.” Two attempts to find a readable copy failed."
     - "Page numbers from memory: Stroud 1968, pp. 245–247; Strawson 1966, Part Two, ch. 2; Strawson 1985, ch. 1; Stroud 1984, ch. 4; Guyer 1987, Part IV; Kant A366–367; the line numbers in Aristotle."
     - "Page numbers taken from an encyclopedia and not checked against the books: Stroud 1999a, p. 168; Strawson 1985, pp. 21–23; Cassam 1987, pp. 356–357; Glock 2003, pp. 38–39; Sacks 2000, pp. 276–285."
     - "Page numbers in Wright 2004, seen only in a summary of the paper."
   secondhand:
-    - "Kant, A158/B197 and the scandal sentence in the Preface; Strawson 1959, p. 35; Stroud 1968, p. 255, and 1994; Wittgenstein, *On Certainty* §§115, 341, and 343; Putnam 1981, p. 60."
+    - "Strawson 1959, p. 35; Stroud 1968, p. 255, and 1994; Wittgenstein, *On Certainty* §§115, 341, and 343; Putnam 1981, p. 60."
     - "Foucault 1969 [1972: 127], and the passages of Husserl 1960, §41, and Merleau-Ponty 1945 [1962: xvi] that are paraphrased. The test report (continental-tests-3#sources) matched them against scans."
   works: "Aristotle (the 1908 edition); Descartes 1641 (the Cambridge translation); Heidegger 1927; Horgan and Tienson 2002 (pages); Langton 1998; Plato (page references); Williams 1991; the page ranges of Davidson 1983 and Stroud 1999b."
   notes:
@@ -202,7 +200,7 @@ truth:
     - "Derrida 1988, the end of the sentence quoted and its page; Foucault 1984a, “blackmail.”"
     - "Page and section numbers from memory: Habermas 1983 and 1985, Kripke 1982, Husserl 1900, Austin 1962, Ryle 1954, Boghossian 2006, Nagel 1997, Clark 1990 (except chapters 4 and 5), Sextus, and the line numbers in Plato and Aristotle."
   secondhand:
-    - "Kant, A58/B82; Frege 1893 and 1918; Peirce 1878; James 1907, “is only the expedient in the way of our thinking”; Rorty 1979, p. 176."
+    - "Frege 1893 and 1918; Peirce 1878; James 1907, “is only the expedient in the way of our thinking”; Rorty 1979, p. 176."
     - "The ladder and the purgative in Sextus, as reported in Sienkiewicz 2022. Williams’s two virtues of truth are quoted from the publisher’s description of the book, as the entry says."
     - "Matched against scans for the test report (continental-tests-2#sources) and not again for this entry: Deleuze 1962 and 1966, Deleuze and Guattari 1980 and 1991, Gadamer 1960, Heidegger 1938, and Heidegger 1927, p. 228."
   works: "About sixty standard works were listed from general knowledge. The least certain details are in Vlastos 1956 (edition); Russell 1910; Neurath 1932–33 (pages of the translation); Kölbel 2011 and Young 2001 (pages); Fraser 1981 (issue and pages); Foucault 1984a (pages); Frege 1893 (pages of the translation); and Sienkiewicz 2022 (pages not found)."
@@ -221,7 +219,7 @@ truth:
 linguistic-turn:
   as_of: 2026-12-27
   quotations:
-    - "Kant, A51/B75, “Thoughts without content are empty,” and *Anthropology* 7:192, “speaking with oneself.”"
+    - "Kant, *Anthropology* 7:192, “speaking with oneself.”"
     - "Wittgenstein, *Tractatus* 5.632 and 6.13, and the paraphrases of 6.54 and of *Philosophical Investigations* §§198, 202, 242, and 265."
     - "Quine 1951, “no statement is immune to revision”; Stenius 1960, “transcendental lingualism”; the paraphrase of Kuhn 2000, p. 264."
     - "Paraphrases of Frege, *Foundations* §62, of Dummett on when the linguistic turn began, and of the first two “purifications” in Hamann’s essay."
@@ -257,9 +255,8 @@ structuralism:
     - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
     - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
 quaestio-external-world:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
-    - "Kant, B275, “only through a thing outside me and not through the mere representation of a thing outside me,” and B276–7 n., “immediately distinguish,” in Kemp Smith’s translation. No readable copy of these pages was found."
     - "Page and section numbers from memory, most with the content checked in a copy that does not show them: the A and B pages of the *Critique of Pure Reason*; Descartes, AT VII 39, 69–70, 77, 141, 160, and 246–7, and AT X 370; Wittgenstein, *On Certainty* §§105 and 342; Berkeley, *Principles* §§26 and 29."
   secondhand:
     - "Reichenbach 1956, p. 157, the page on which the principle is stated."
@@ -271,9 +268,8 @@ quaestio-external-world:
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
 
 historicism:
-  as_of: 2026-12-26
+  as_of: 2026-12-27
   quotations:
-    - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
     - "Collingwood 1939: no page fixed, and the description of his example of the *Republic* and *Leviathan*."
     - "Pages of the Strauss and Gadamer letters (1978), estimated from position in a scan without page numbers."
     - "German page numbers of *Being and Time*, read from recognized margins; pages of *Truth and Method* near page breaks."
@@ -283,7 +279,6 @@ historicism:
     - "Rorty 1979, p. 3"
     - "Habermas 1985 [1987: 140]"
     - "Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss)"
-    - "Kant, A vii, up to “it is not.”"
   works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
@@ -397,7 +392,6 @@ consciousness:
     - "Merleau-Ponty 1945 [1962: 137]: \"Consciousness is in the first place not a matter of 'I think that' but of 'I can.'\""
     - "Block 1995, p. 227: \"Phenomenal consciousness is experience.\""
     - "Augustine, City of God 11.26: \"if I am mistaken, I am.\""
-    - "Kant, B131, in the wording of Guyer and Wood (matched only in Kemp Smith's wording)."
     - "Leibniz, Monadology §17: the first sentence of the passage as quoted."
     - "Galileo 1623 [1957: 274]: the first sentence of the passage as quoted."
     - "Heidegger 1963 [1972]: the opening clause of the quotation about the second volume of the Investigations."
