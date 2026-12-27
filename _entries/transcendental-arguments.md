@@ -350,7 +350,7 @@ problems:
     question: "Is there a version of the argument against 'truth is acceptance' that reaches a relativist who speaks only of what is true for a community?"
     kind: theorem
     test: "Either a derivation of a contradiction from stated principles for 'true for C' that a relativist accepts, or a consistent model in which acceptance by each community is truth for that community and some community accepts that the two differ."
-    bears_on: [transcendental-arguments-c7, language-and-truth-c2]
+    bears_on: [transcendental-arguments-c7, language-and-truth-c29]
     status: open
   - id: transcendental-arguments-p3
     question: "What exactly does Stroud's sentence at page 255 of 'Transcendental Arguments' (1968) say, and does it assert that belief would be enough or only that the arguer has not excluded this?"
