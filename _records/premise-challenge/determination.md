@@ -73,3 +73,18 @@ Condition 7 asks whether the editor can rule without the organizer's proposal. T
 After the sealed file was opened and the results were recorded, the editor wrote in the project's main conversation: "my assessments are just gut feeling. your assessor may be more correct." The comment changes no ruling, and the rulings stand as recorded above.
 
 It bears on condition 7. That condition asks whether the editor can rule without the organizer's proposal, and the editor did. A ruling shows that the editor's judgment is independent of the organizer's, which the five differences confirm. It shows less about whether the ruling rests on the record if the editor describes it as gut feeling and gave no reasons for the two results that differ most from the assessors. The first part of condition 7 is still recorded as not met, with this qualification: the test showed independence and did not show that the editor's rulings were reached from the texts. The last part of the condition, whether the editor can state the main claim of each main entry without the page, would test that and has not been tried.
+
+## Resolution and classification changed to open, 22:17 UTC
+
+At 22:17 UTC, after the comment above, the coordinating session answered the editor that the disputation had not shown that the questions can be resolved and classified, and offered to leave the two results as the editor's own judgment or to change them to "open." The editor replied: "let's change them to open."
+
+| | First ruling | Final ruling |
+| --- | --- | --- |
+| Resolution | "yes to resolved" (22:07 UTC), recorded at 22:13 UTC as the editor's own judgment | Open (22:17 UTC) |
+| Classification | "yes to classified" (22:07 UTC), recorded at 22:13 UTC as the editor's own judgment | Open (22:17 UTC) |
+
+The final results are therefore: resolution open, classification open, classification alone is not solving, Condition 1 false in its clause on one standard, Condition 2 mixed, Condition 5 stands. The rulings on the three points are unchanged.
+
+The change was not made blind. It came after the sealed proposal had been opened and reported to the editor, after the organizer had asked how to record the two results, and after the coordinating session had offered "open" by name. "Open" is also what the sealed proposal said. For that reason the comparison with the sealed proposal above still uses the first rulings and still counts four of nine in agreement, and the earlier sections of this page are left as they were written. A reader should take the two final results as the editor's agreement with what the assessors and the organizer had already said, and not as an independent finding.
+
+With the change, the difficulty described above no longer arises: the results now match the rulings on the points, under which neither side's case was made out as posed. For condition 1 of the registered conditions, the editor's final result no longer stands against the assessors' finding that the affirmative's case for a real answer was not made out.
