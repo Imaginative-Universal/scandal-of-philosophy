@@ -100,7 +100,7 @@ videos.each do |v|
   %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
 end
 
-# The trial layouts of a question restate an entry, so they must not name a claim that was withdrawn or a section that is gone.
+# The outline and tables of a question restate an entry, so they must not name a claim that was withdrawn or a section that is gone.
 withdrawn = Dir.glob("_entries/*.md").flat_map { |f| YAML.safe_load(File.read(f, encoding: "UTF-8")[/\A---\n(.*?)\n---\s*\n/m, 1], permitted_classes: [Date])["claims"] || [] }.select { |c| c["withdrawn"] }.map { |c| c["id"] }
 Dir.glob("_data/views/*.yml").sort.each do |file|
   view = YAML.safe_load(File.read(file, encoding: "UTF-8"))

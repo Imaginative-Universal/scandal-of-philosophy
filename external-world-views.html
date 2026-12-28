@@ -6,7 +6,7 @@ stylesheet: /assets/views.css
 body_class: views
 ---
 {% assign v = site.data.views.external-world %}{% assign origin = v.entry %}
-<p>These are two trial layouts of what the entry on <a href="{{ '/entries/' | relative_url }}{{ origin }}/">the external world</a> records. They are meant to be compared with <a id="to-map" href="{{ '/map/' | relative_url }}">the map of the arguments</a>, which shows the same material by its connections.</p>
+<p>This page sets out the arguments of the entry on <a href="{{ '/entries/' | relative_url }}{{ origin }}/">the external world</a> in two forms, and each shows something that the other leaves out. <a id="to-map" href="{{ '/map/' | relative_url }}">The map of the arguments</a> shows the same material by its connections.</p>
 <ul class="jump">
 <li><a href="#outline">The outline</a> lists the possible answers, the reasons for each, and what has been said against them.</li>
 <li><a href="#tables">The tables</a> show which statement each philosopher gives up, and what that costs.</li>
@@ -18,6 +18,7 @@ body_class: views
 {% for q in v.outline %}
 <section class="outline" id="{{ q.id }}">
 <h3>{{ q.question }}</h3>
+{% assign table = v.tables | where: "outline", q.id | first %}{% if table %}<p class="meta"><a href="#table-{{ table.id }}">This question as a table</a></p>{% endif %}
 {% for a in q.answers %}{% assign an = forloop.index %}
 <div class="answer">
 <h4>{{ a.answer }}</h4>
@@ -50,6 +51,7 @@ body_class: views
 {% for t in v.tables %}
 <section class="inconsistent" id="table-{{ t.id }}">
 <h3>{{ t.title }}</h3>
+{% if t.outline %}<p class="meta"><a href="#{{ t.outline }}">This question in the outline</a></p>{% endif %}
 <p>{{ t.intro | smartify }}</p>
 <ol class="statements">{% for s in t.statements %}<li>{{ s | smartify }}</li>{% endfor %}</ol>
 <p><b>Why they conflict.</b> {{ t.why | smartify }}</p>

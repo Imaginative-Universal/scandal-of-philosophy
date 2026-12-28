@@ -147,9 +147,9 @@ A `proof` path must name a file on `main`. While the claim is `claimed`, the lin
 
 `python3 scripts/ledger_counts.py` counts the claims, their links of dependence, and the links between entries. The entry on Deleuze and Guattari reports these figures as of December 26, 2026.
 
-## Trial layouts of a question
+## Outline and tables of a question
 
-The page at `/views/external-world/` sets out one question in two ways: an outline of the answers, reasons, and objections, and tables of statements that cannot all be true. It is a trial, and no menu links to it. The text is in `_data/views/external-world.yml`, whose comments explain the fields, and `external-world-views.html` prints it. It restates the entry and is written by hand, so read it again when the entry changes. `scripts/check_entries.rb` stops if it names a claim that has been withdrawn or a section that is gone.
+The page at `/views/external-world/` sets out one question in two ways: an outline of the answers, reasons, and objections, and tables of statements that cannot all be true. The entry, its topic on `/topics/`, and the map link to the page because `_data/views/` has a file named after the entry. The `outline` field of a table joins it to the same question in the outline. The text is in `_data/views/external-world.yml`, whose comments explain the fields, and `external-world-views.html` prints it. It restates the entry and is written by hand, so read it again when the entry changes. `scripts/check_entries.rb` stops if it names a claim that has been withdrawn or a section that is gone.
 
 ## Videos
 

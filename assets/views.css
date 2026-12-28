@@ -1,4 +1,4 @@
-/* Trial layouts of one question: an outline of arguments and tables of incompatible statements. */
+/* Two layouts of one question: an outline of arguments and tables of incompatible statements. */
 .views .plain > section, .views .plain > .unanswered { max-width: 60rem; }
 .views .meta, .views .holders { font: 1rem/1.5 var(--sans); color: var(--soft); }
 .views .jump { padding-left: 1.2rem; }

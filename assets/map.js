@@ -835,6 +835,7 @@
   const whenAsked = (t) => `${capital(t.when || 'no date recorded yet')}${t.lasts ? '; ' + LASTS[t.lasts] : ''}.`;
   const asked = (v) => el('div', { className: 'position' }, el('p', { className: 'when', textContent: whenAsked(T(v.key)) }), go(v.key, v.t, 'said'));
   const levels = ['map of positions', 'validity', 'countermodel', 'internal refutation', 'cost theorem', 'reduction or distinction', 'experiment', 'convergence'];
+  const views = document.getElementById('map').dataset.views.split(' ');
   const url = (e, s) => `${base}/entries/${e}/${s ? '#' + s : ''}`;
   const readLink = (t) => { const e = entryOf.get(t.entry), s = e.sections[t.section]; return el('a', { href: url(t.entry, s ? t.section : ''), className: 'read', textContent: s ? `Read “${s}” in ${e.label}` : `Read ${e.label}` }); };
   function go(key, text, cls = '') { // a button that goes to a thing
@@ -875,6 +876,7 @@
       const what = { topic: 'Topic', version: 'Question', condition: 'Condition under which the question arises', entry: 'Entry', person: 'Philosopher', claim: `Claim in ${t.entry ? entryOf.get(t.entry).label : ''}`, premise: 'Premise', objection: 'Objection not yet answered', problem: 'Open problem', stance: 'Position, as the entry puts it', passage: 'Passage' }[t.kind];
       out.push(el('p', { className: 'what', textContent: t.withdrawn ? `Withdrawn claim in ${entryOf.get(t.entry).label}` : what }));
       out.push(rich('h2', t.kind === 'claim' ? t.short : t.text, { className: ['claim', 'entry', 'person', 'topic', 'version'].includes(t.kind) ? '' : 'long' }));
+      if (t.kind === 'entry' && views.includes(t.id)) out.push(el('p', {}, 'Its arguments are also set out as ', el('a', { href: `${base}/views/${t.id}/#outline`, textContent: 'an outline' }), ' and as ', el('a', { href: `${base}/views/${t.id}/#tables`, textContent: 'tables of statements that cannot all be true' }), '.'));
       if (t.kind === 'topic') {
         const all = versionsOf(t.id), without = all.filter((v) => v.y == null).length;
         out.push(el('p', { textContent: `${all.length === 1 ? 'One question has' : `${capital(['two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][all.length - 2] || String(all.length))} questions have`} been written down under this name so far. ${all.length > 1 ? 'On the map they run clockwise from the earliest.' : ''} Only a question can be solved, for readers who accept its conditions. A topic has no outcome of its own.` }));
