@@ -1,0 +1,599 @@
+# Two ways of laying out one topic, printed by _includes/view.html. The fields are explained in _data/views/external-world.yml.
+# Everything here restates the entry; `ours: true` marks a placement that the entry does not state.
+# When the entry replaces a claim named here, scripts/check_entries.rb stops until this file is brought up to date.
+entry: language-and-truth
+topic: truth  # the topic on /topics/ under which the page is linked, when its slug is not the file's name
+name: language, reality, and truth
+
+tables:
+  - id: ground
+    title: Do all facts depend on a language?
+    question: language-and-truth-q1
+    outline: outline-reality
+    intro: "A vocabulary here is a way of speaking that some community uses. The entry argues that no view can hold all three of these statements."
+    statements:
+      - "Every fact holds only relative to some vocabulary that is in use."
+      - "It is a fact which vocabularies are in use."
+      - "No fact holds relative to itself, directly or through other facts, or relative to a series of further facts that never ends."
+    why: "By 2, that a vocabulary is in use is a fact. By 1, this fact holds only relative to a vocabulary in use, and that this one is in use is a further fact. The series either comes back to where it began or never ends, and 3 rules out both."
+    positions:
+      - who: Boghossian, and this encyclopedia
+        rejects: [1]
+        says: "There are facts that do not depend on anyone's way of describing them. That people speak and agree is among them."
+        cost: "Whoever says this owes an answer to the cases in which a question does seem to have no answer apart from a way of counting. The entry accepts those cases and holds that only the counting depends on us."
+        section: strongest-examined
+        claims: [language-and-truth-c19, language-and-truth-c37]
+        ours_cost: true
+      - who: Kripke's skeptic about meaning
+        rejects: [2]
+        says: "There is no fact about what anyone means, and so none about which vocabulary a community uses."
+        cost: "Then nothing is left relative to which the world is divided in one way and not in another."
+        section: strongest-examined
+      - who: Goodman
+        rejects: [3]
+        says: "Worlds are made from other worlds, and there is no need to look for a first one."
+        cost: "At no stage is it settled that any vocabulary is in use."
+        section: strongest-examined
+        ours: true
+      - who: Anyone who says that language and world depend on each other
+        rejects: [3]
+        says: "The world owes its divisions to the vocabulary, and the vocabulary owes its existence to the world."
+        cost: "Language is then no more the ground of the world than the world is the ground of language, so the word \"ultimate\" has been given up."
+        section: strongest-examined
+    outside_title: Positions that reject the question
+    outside_intro: "These philosophers do not give up one of the three. They decline to say what depends on what, or they mean something else by the claim about language."
+    outside:
+      - who: Rorty
+        says: "We should stop asking which vocabulary fits the world's own divisions, because nothing turns on the answer."
+        cost: "Someone who only recommends dropping a question can no longer say that language is the ground of anything."
+        section: strongest-examined
+      - who: Derrida
+        says: "There is no ultimate ground to speak of, whether language or anything else."
+        cost: "The thesis that language is the ultimate being behind reality is then not his. The entry holds that he rejected that reading in print."
+        section: limits
+      - who: Heidegger
+        says: "Being in a world comes before the division into consciousness and external reality, so there are not two things for language to stand behind. In his later work language is \"the house of Being.\""
+        cost: "It is disputed whether he means the languages people speak. If he does not, the thesis is not about something communal and historical."
+        section: strongest-examined
+      - who: Gadamer
+        says: "Facts are not relative to vocabularies. It is only in language that a thing is there for us as the thing it is."
+        cost: "Creatures and people without a language also recognize things, expect something of them, and find them otherwise."
+        section: strongest-examined
+    missing: "Putnam has no row. The entry examines his view that we cut the world into objects by choosing a scheme of description, and does not say which of the three statements he would give up."
+
+  - id: conditions
+    title: Does a language decide what can be an object for us?
+    question: language-and-truth-q1
+    intro: "This conflict is set out in the entry on the linguistic turn, and the entry on language and truth relies on it."
+    statements:
+      - "A language is public, historical, and learned."
+      - "A language supplies the conditions under which anything can be an object of thought or knowledge for its speakers."
+      - "Those conditions cannot be explained or corrected by knowledge of the objects they make possible."
+    why: "By 1, speakers learn a language from particular people and things, and it changes as they find things out. The conditions that 2 speaks of are then explained and corrected by knowledge of objects, which 3 rules out."
+    positions:
+      - who: The Tractatus, Apel, and structuralism after Saussure
+        rejects: [1]
+        says: "Language in the sense that matters is what any language must have, apart from speakers and history."
+        cost: "This is Kant's position under a new name. Nothing shown about language in this sense says anything about the power of a particular community's language."
+        section: linguistic-turn#trilemma
+        claims: [linguistic-turn-c3]
+      - who: The later Heidegger, on the strong reading
+        rejects: [1]
+        says: "Language speaks before any speaker does."
+        cost: "The same cost: what is meant is no longer a communal and historical language."
+        section: linguistic-turn#trilemma
+        claims: [linguistic-turn-c3]
+      - who: Gadamer, on historical languages
+        rejects: [3]
+        says: "Every language is open to correction by what its speakers come to see."
+        cost: "If things can correct the language, they were not made what they are by it. What remains is that we know things by means of a language."
+        section: linguistic-turn#trilemma
+        claims: [linguistic-turn-c3]
+      - who: Kuhn at his most radical, and Heidegger as Lafont reads him
+        rejects: [3]
+        says: "The conditions change with history, and nothing found under them can correct them."
+        cost: "There are then many worlds, and none can be recognized from within another."
+        section: linguistic-turn#trilemma
+      - who: Davidson, Rorty, Merleau-Ponty, and this encyclopedia
+        rejects: [2]
+        says: "A language is a practice of people among the things they deal with."
+        cost: "Philosophy gains no subject matter of its own by attending to language."
+        section: linguistic-turn#trilemma
+        claims: [linguistic-turn-c2, linguistic-turn-c3]
+
+  - id: mind
+    title: Is there a mind before there is language?
+    question: language-and-truth-q1
+    outline: outline-consciousness
+    intro: "The entry does not set out this conflict as a list. The statements are put together here from its sections on the mind, so every placement is this page's reading."
+    statements:
+      - "Without a language there is no definite thought or experience."
+      - "Infants, animals, and people who grew up without a language recognize things, form expectations, and are surprised when the expectations fail."
+      - "Whatever does these things has some thought and experience."
+    why: "By 2 and 3 there is thought and experience without a language, which 1 denies."
+    positions:
+      - who: Davidson
+        rejects: [3]
+        says: "Only a creature that has the concept of belief has beliefs, and only one that interprets the speech of others has that concept."
+        cost: "People who lose nearly all language still reason about what others believe. The entry sides against him on this evidence and has not answered his argument at length."
+        section: arguments-for
+        ours: true
+        ours_cost: true
+      - who: Fedorenko, Piantadosi, and Gibson
+        rejects: [1]
+        says: "Language is a tool for communication, and thought goes on without it."
+        cost: "The people they studied had a language before they lost it, so this evidence does not show that thought could develop without one."
+        section: without-language
+        ours: true
+        ours_cost: true
+      - who: This encyclopedia
+        rejects: [1]
+        says: "Language transforms a mind that it does not create. A few capacities, such as exact number, are acquired only with a language."
+        cost: "The evidence about people without a language comes from small groups, and that such creatures have experience is itself a judgment."
+        section: without-language
+        claims: [language-and-truth-c39, language-and-truth-c40]
+        ours: true
+        ours_cost: true
+      - who: Sellars
+        rejects: []
+        mark: "1, unless narrowed"
+        says: "What requires a language is awareness of a thing as being of some kind, the awareness that can serve as a reason."
+        cost: "So narrowed, 1 does not make language the ground of consciousness, since feeling and perceiving are left out of it."
+        section: without-language
+        ours: true
+        ours_cost: true
+    missing: "Dennett has no row. The entry reports his view that there is no fact about a person's experience apart from its effects on what the person says and does, and finds that the evidence neither supports nor refutes it."
+
+  - id: illusion
+    title: Is truth an illusion?
+    question: language-and-truth-q1
+    outline: outline-truth
+    intro: "The thesis under discussion joins two claims, that a community's language settles how things are and that what we call true is an illusion. The entry argues that the two do not go together."
+    statements:
+      - "How things are is settled by what a community's language says in the statements that the community holds true."
+      - "Everything the community holds true is an illusion, which is to say that things are not as it says."
+      - "The community holds something true."
+      - "How things are is consistent."
+      - "How things are is the same from every standpoint."
+    why: "Take something that the community holds true, as 3 allows. By 1 things are as it says, and by 2 they are not. That is a contradiction in how things are, which 4 rules out, and 5 rules out saying that it holds from one standpoint and fails from another."
+    positions:
+      - who: Nietzsche in 1873
+        rejects: [1]
+        says: "Our truths fall short of things as they are in themselves, which we never reach."
+        cost: "How things are is then something apart from all we say. This is skepticism about what we hold true, and language is no longer the ground."
+        section: self-refutation
+        claims: [language-and-truth-c29]
+        ours: true
+      - who: Nietzsche in his later work, as Clark reads him
+        rejects: [2]
+        says: "With the true world we have also abolished the apparent one."
+        cost: "The charge that truth is an illusion is withdrawn."
+        section: self-refutation
+        ours: true
+      - who: Rorty
+        rejects: [2]
+        says: "What is an illusion is only that truth is a matching of our words to a world with divisions of its own. Many statements are true."
+        cost: "This is a view about the concept of truth. It no longer says that what we believe is false."
+        section: strongest-version
+        claims: [language-and-truth-c37]
+        ours: true
+      - who: The perspectivist
+        rejects: [5]
+        says: "The truths of each vocabulary fall short when they are measured by another."
+        cost: "Each falls short by another's measure and never by its own. That describes a difference, and \"illusion\" is the wrong word for a difference."
+        section: self-refutation
+      - who: Anyone who accepts contradictions in how things are
+        rejects: [4]
+        says: "Communities hold true statements that conflict, so how things are is contradictory too."
+        cost: "This helps only where the community also holds true the denial of what it holds true, and there every illusion is equally a truth."
+        section: self-refutation
+      - who: This encyclopedia
+        rejects: [1, 2]
+        says: "What is said answers to how things are. To check a statement, or a machine's output, is already to rely on the difference between being accepted and being true."
+        cost: "The entry does not decide between the view that truth is correspondence and its rivals."
+        section: assessment
+        claims: [language-and-truth-c41]
+        ours: true
+    outside_title: A position that uses "illusion" in another sense
+    outside_intro: "This is the way out that the entry calls nearest to Derrida. It gives up none of the five as they are worded, because it does not say that things are not as our statements say."
+    outside:
+      - who: A reader of Derrida
+        says: "No statement ever coincides with what it says, because its meaning depends on other signs and on uses still to come. The truth philosophers wanted, fully present and fully matched, is not to be had."
+        cost: "This concerns one conception of truth. It leaves it true that the Andes are older than writing, and Derrida drew no other conclusion."
+        section: self-refutation
+    missing: "The entry says that Baudrillard came nearest to calling truth an illusion, and does not say which of the other statements he would give up."
+
+  - id: accepted
+    title: Is being true the same as being accepted?
+    question: language-and-truth-q1
+    outline: outline-truth
+    intro: "The three statements are about any practice of accepting and rejecting statements, such as a science or a court. That they conflict has been checked by a computer proof, for the wording in the entry."
+    statements:
+      - "Whatever the practice accepts at a time is true at that time."
+      - "The practice sometimes comes to accept, of something it accepted earlier, that it was not true when it was accepted."
+      - "When such a later verdict is true, the earlier statement was not true at the earlier time."
+    why: "Take a case of the kind that 2 describes. By 1 the later verdict is true, so by 3 the earlier statement was not true when it was accepted. By 1 it was."
+    positions:
+      - who: Peirce, and those who appeal to a later and better audience
+        rejects: [1]
+        says: "To be true is to be what inquiry would settle on in the end."
+        cost: "The later audience is better because it has looked, measured, and tried things out. Truth is then tied to dealing with things and not to language alone."
+        section: truth-and-hallucination
+        claims: [language-and-truth-c36]
+        ours: true
+      - who: This encyclopedia
+        rejects: [1]
+        says: "Lysenko's doctrine was accepted and false. Mendel's was true and could not yet be considered."
+        cost: "A defender can say that one regime of truth replaced another. The entry answers that the success of the second in the field is what has to be explained."
+        section: resistance
+        claims: [language-and-truth-c6, language-and-truth-c17]
+        ours: true
+      - who: A practice that never corrects itself
+        rejects: [2]
+        says: "Nothing that was accepted is ever found to have been wrong."
+        cost: "This is false of every community that inquires."
+        section: truth-and-hallucination
+      - who: The relativist about truth at a time
+        rejects: [3]
+        says: "The earlier statement was true as judged then and is false as judged now. MacFarlane has worked out a theory of meaning of this kind."
+        cost: "No community can then be said to have found out that it was wrong, only to have changed its mind."
+        section: truth-and-hallucination
+        claims: [language-and-truth-c17]
+      - who: Gadamer, after Collingwood
+        rejects: [3]
+        says: "The later verdict may answer a different question from the one the earlier statement answered."
+        cost: "By Gadamer's own account the earlier question can often be recovered, and then the earlier answer can be judged."
+        section: truth-and-hallucination
+    missing: "The entry has not shown which defenders of the view that truth is made by discourse accept the third statement (language-and-truth-p10). Someone who allows a statement to be both true and not true at one time can keep all three."
+
+outline:
+  - id: outline-reality
+    question: Is language the ground of reality?
+    ref: language-and-truth-q1
+    answers:
+      - answer: "Yes, because the world has no divisions of its own"
+        who: Goodman, Putnam in the 1980s, Whorf, and the radical reading of Saussure
+        reasons:
+          - text: "To compare a language with reality we would have to grasp reality without any language, and we cannot. Only what is already put into words can be a reason for a belief."
+            who: the argument from mediation, after Sellars and Davidson
+            section: arguments-for
+            replies:
+              - text: "That we must use words to say how things are does not show that words make them so, just as having to use eyes does not show that eyes make what we see."
+                who: Stove, Franklin
+                section: mediation
+                status: part
+                then: "The better form of the argument says that the very idea of a reality without any description is empty."
+              - text: "If there is no unformed content, there is nothing for a language to give shape to, and both go together."
+                who: the entry, after Davidson
+                section: mediation
+                claims: [language-and-truth-c30]
+                status: part
+                then: "Goodman's form of the view does not speak of an unformed content. The entry meets it with the argument about which facts depend on which."
+          - text: "A sign has its meaning only from its differences from other signs, so nothing outside the language enters into what it means."
+            who: the radical reading of Saussure
+            section: arguments-for
+            replies:
+              - text: "What a name or a word such as \"water\" refers to is fixed by a history of use that leads back to things."
+                who: Kripke, Putnam in 1975
+                section: reference
+                status: part
+                then: "Quine and the later Putnam answer that this account is itself only more words. Lewis replies that what fixes reference is the relation to things and not our sentence about it."
+              - text: "Systems trained on different languages, and on pictures, come to similar structures, so something besides the particular language shapes them."
+                who: the entry, with Ramidi and Scharp
+                section: outside-the-text
+                claims: [language-and-truth-c10]
+                status: part
+                then: "Texts in different languages are partly translations of each other, and a later study finds the likeness between pictures and text to be coarse and no longer growing."
+          - text: "Languages and periods divide things differently, and nothing in the world says which division is right. Asked how many objects there are, one person counts three and another counts seven."
+            who: the argument from categories, after Goodman and Putnam
+            section: arguments-for
+            replies:
+              - text: "The two counts can each be put in the other's terms. They differ over what to call an object and not over how anything is."
+                who: the entry
+                section: strongest-examined
+                claims: [language-and-truth-c37]
+                status: part
+                then: "Putnam also has cases from physics, which the entry has not examined."
+          - text: "There are facts only relative to a vocabulary that some community uses."
+            who: Goodman, and the pragmatist version of the thesis
+            section: strongest-version
+            replies:
+              - text: "That a community uses a vocabulary is one more fact, so the account goes in a circle, never ends, or allows a fact that depends on no vocabulary."
+                who: the entry, after Boghossian
+                section: strongest-examined
+                claims: [language-and-truth-c19]
+                status: part
+                then: "Goodman accepts that it never ends. Rorty avoids the difficulty by no longer saying that anything depends on language."
+      - answer: "Yes, in that things are there for us as things only in language"
+        who: Gadamer, the later Heidegger on one reading
+        reasons:
+          - text: "An animal has an environment that presses on it. Only a being with language can set a thing before itself as it is, apart from what it needs from it."
+            who: Gadamer
+            section: strongest-version
+            replies:
+              - text: "Infants, animals, and people without a language recognize things, expect something of them, and find them otherwise."
+                who: the entry
+                section: strongest-examined
+                claims: [language-and-truth-c38]
+                status: part
+                then: "Gadamer would not count this as finding something to be the case, and the entry has not argued the point from his texts."
+              - text: "Adults who have lost their language still reason about what others falsely believe."
+                who: the entry, from Varley and Siegal, and Apperly and others
+                section: strongest-examined
+                claims: [language-and-truth-c38]
+                status: part
+                then: "They were formed by a language before they lost it. The understanding may be acquired only with a language, which the studies support and do not establish."
+          - text: "\"The being of anything that is resides in the word.\""
+            who: Heidegger, on a poem by Stefan George
+            section: strongest-version
+            replies:
+              - text: "If \"language\" here means the structure of significance that all languages presuppose, the thesis is not about a communal language."
+                who: the entry, using Wrathall's reading
+                section: strongest-examined
+                status: part
+                then: "On Lafont's reading it does concern historical languages. The entry has not decided between the readings from Heidegger's texts."
+      - answer: "No"
+        who: Meillassoux, Boghossian, the entry
+        reasons:
+          - text: "The earth is far older than any language, and a language is one of the things in the world. It can be described, learned, and lost."
+            who: Meillassoux, and the entry after Foucault
+            section: ancestrality
+            claims: [language-and-truth-c22]
+            replies:
+              - text: "The earth's being older is itself something true in our language. That things come first in time does not stop language from being the condition of our knowing them."
+                who: the reply in Kant's manner
+                section: ancestrality
+                status: part
+                then: "The entry holds that this works only for conditions that are not themselves things in the world, and a language is one. The argument it takes from Foucault is disputed."
+          - text: "What is said can fail when it is acted on, whoever says it. Lysenko's doctrine had every authority behind it, and the crops did not do what it said."
+            who: the entry, from Joravsky's history
+            section: resistance
+            claims: [language-and-truth-c6]
+            replies:
+              - text: "The failure caused people to change what they said. It was not a reason that justified the change."
+                who: Rorty
+                section: strongest-version
+                status: part
+                then: "The entry answers that whether a harvest is larger is not settled by the words in which the aim is put. It grants that it has not refuted the view."
+      - answer: "Only for a limited part of what there is"
+        who: Searle, Hacking, the entry
+        reasons:
+          - text: "Money, marriage, and the status of being classed as a certain kind of person exist only through practices that need language. Snow on a mountain does not."
+            who: Searle, Hacking
+            section: social-reality
+            claims: [language-and-truth-c24, language-and-truth-c40]
+            replies:
+              - text: "No line can be drawn between the two kinds of fact."
+                who: Goodman, Latour
+                status: open
+      - answer: "The question should not be asked"
+        who: Rorty, Derrida
+        reasons:
+          - text: "Nothing turns on which vocabulary fits the world's own divisions, and talk of an ultimate ground should be given up."
+            who: Rorty, and Derrida for other reasons
+            section: strongest-examined
+            replies:
+              - text: "Then language is not the ground of reality either, only one human practice among others."
+                who: the entry
+                section: strongest-examined
+                claims: [language-and-truth-c19]
+                status: part
+                then: "This leaves the position itself standing. The entry has not shown that it is false."
+
+  - id: outline-consciousness
+    question: Is language the ground of consciousness?
+    ref: language-and-truth-q1
+    answers:
+      - answer: "Yes"
+        who: Dennett and Davidson in part
+        reasons:
+          - text: "We identify our own thoughts through concepts, and we learn concepts by learning a public language."
+            who: Sellars
+            section: arguments-for
+            replies:
+              - text: "This concerns awareness that can serve as a reason. It says nothing about feeling and perceiving."
+                who: the entry
+                section: without-language
+                status: part
+                then: "The entry accepts Sellars's thesis in this form."
+          - text: "Only a creature that knows what a belief is can have beliefs, and only a creature that interprets speech knows that."
+            who: Davidson
+            section: arguments-for
+            replies:
+              - text: "People with severe loss of language still calculate, reason about causes, and understand what others believe."
+                who: Fedorenko and Varley
+                section: without-language
+                claims: [language-and-truth-c23]
+                status: part
+                then: "They had a language before. The entry has not answered Davidson's argument at length."
+          - text: "The stream of experience we can report, and the self it seems to belong to, are habits that a child takes on with language and culture."
+            who: Dennett
+            section: arguments-for
+            replies:
+              - text: "Infants, animals, and people without a language perceive, expect, and are surprised."
+                who: the entry
+                section: without-language
+                claims: [language-and-truth-c39]
+                status: part
+                then: "Dennett also holds that there is no fact about experience apart from its effects on what one says and does. The evidence does not test that."
+      - answer: "No, but some capacities come only with a language"
+        who: Carruthers in part, the entry
+        reasons:
+          - text: "Deaf adults who grew up without a language do not reliably represent exact numbers above three, although they perceive, estimate, and reason about causes."
+            who: Spaepen and others
+            section: without-language
+            claims: [language-and-truth-c39]
+            replies:
+              - text: "They had also not been to school, so the lack of a language may not be the reason."
+                who: the entry
+                status: part
+                then: "The entry presses this for the understanding of false belief, where it calls the dependence supported and not established. It finds the case of exact number clear. Speakers of a language that has no words for exact numbers also fail to match two sets when one of them has to be remembered."
+          - text: "The self that can give an account of itself is formed in learning to speak with others."
+            who: the entry
+            section: without-language
+            claims: [language-and-truth-c40]
+            replies:
+              - text: "The entry calls this very plausible and does not claim to have shown it."
+                who: gap in the entry
+                status: gap
+
+  - id: outline-truth
+    question: Is truth an illusion?
+    ref: language-and-truth-q1
+    answers:
+      - answer: "Yes, everything held true is an illusion"
+        who: Nietzsche in 1873; Baudrillard came near it
+        reasons:
+          - text: "Our truths do not match things as they are in themselves."
+            who: Nietzsche
+            section: self-refutation
+            replies:
+              - text: "This needs a reality apart from what we say, which the rest of the thesis denies."
+                who: Clark, the entry
+                section: self-refutation
+                claims: [language-and-truth-c29]
+                status: part
+                then: "It can still be held as skepticism, or as the view that each standpoint has its own truths. The entry has not shown that second view to be false."
+              - text: "If it is true, it is an exception to itself."
+                who: Plato against Protagoras, Habermas
+                section: self-refutation
+                status: part
+                then: "A defender can offer it as a useful way of speaking, or as true from one standpoint only."
+      - answer: "Only the idea that truth is a match with a world outside language is an illusion"
+        who: Rorty, and those who hold that "true" adds nothing to a statement
+        reasons:
+          - text: "The world is out there, but descriptions of it are not, and only descriptions are true or false."
+            who: Rorty
+            section: formulations
+            replies:
+              - text: "This is a view about the concept of truth. On it a great many statements are true, so it does not make truth an illusion or language the ground."
+                who: the entry
+                section: strongest-examined
+                claims: [language-and-truth-c37]
+                status: part
+                then: "The entry does not refute the view, and leaves the dispute about the concept open."
+      - answer: "Truth is what a community accepts"
+        who: the genealogical argument
+        reasons:
+          - text: "What counts as true depends on institutions and power, and a society's rules for telling true from false explain why a statement counts."
+            who: drawn from Foucault, who did not draw this conclusion
+            section: arguments-for
+            replies:
+              - text: "Passing for true and being true are different. Foucault says himself that Mendel \"spoke the truth\" although his time could not consider it."
+                who: the entry, using Foucault
+                section: resistance
+                claims: [language-and-truth-c6, language-and-truth-c28]
+                status: part
+                then: "A defender can say that one regime of truth gave way to another."
+              - text: "A practice that corrects itself cannot also hold that whatever it accepts at a time is true at that time."
+                who: the entry
+                section: truth-and-hallucination
+                claims: [language-and-truth-c17]
+                status: part
+                then: "A relativist can avoid this by saying that the earlier statement was true as judged then. The cost is that no one ever finds out that they were wrong."
+              - text: "Language models produce statements that sound right, are accepted, and are false. Lawyers filed a brief that cited court decisions a chatbot had made up."
+                who: the entry
+                section: truth-and-hallucination
+                claims: [language-and-truth-c12]
+                status: part
+                then: "This refutes only the view that sounding right is enough, and no one has held it. It bears on acceptance by a community only through the argument about self-correction."
+          - text: "No fact about a speaker settles what the speaker means, so there is only what the community lets us assert."
+            who: Kripke's reading of Wittgenstein
+            section: arguments-for
+            replies:
+              - text: "What counts as the community's going on in the same way is as open as what counts as one person's doing so."
+                who: Blackburn
+                section: strongest-examined
+                status: open
+      - answer: "Truth is what a better audience, or inquiry in the end, would accept"
+        who: Peirce, Putnam in 1981, Rorty for the warning use of "true"
+        reasons:
+          - text: "To say that a justified statement might not be true is to say that a better audience might not accept it."
+            who: Rorty
+            section: strongest-version
+            replies:
+              - text: "An audience that made an observation is better placed than one that accepts a made-up report of it. What makes it better is what it found, and not how it is organized or what it says."
+                who: the entry
+                section: strongest-examined
+                claims: [language-and-truth-c36]
+                status: part
+                then: "A pragmatist can call the observation a cause of belief and not evidence, and the entry has not shown that this is inadequate."
+      - answer: "No, truth is what makes our statements answerable to things"
+        who: the entry
+        reasons:
+          - text: "We cannot describe how we correct ourselves, or check our machines, without the difference between being accepted and being true."
+            who: the entry
+            section: assessment
+            claims: [language-and-truth-c41]
+            replies:
+              - text: "Whether what is said answers to things as they are in themselves, or only as they appear to beings like us, is left open."
+                who: the entry
+                status: open
+              - text: "\"True\" may be only a device for asserting a statement again, and then there is no such relation to speak of."
+                who: those who hold that "true" adds nothing
+                status: part
+                then: "The entry answers that on this view too \"snow is white\" is true if and only if snow is white, which is not a fact about language."
+
+  - id: outline-models
+    question: What do language models show about this?
+    answers:
+      - answer: "That language can work without a mind or a world behind it"
+        who: Weatherby, Gunkel
+        reasons:
+          - text: "In a language model each unit is fixed only by its relations to the others, and the model still converses, translates, and reasons."
+            who: Weatherby, Gunkel
+            section: differential-meaning
+            claims: [language-and-truth-c8]
+            replies:
+              - text: "It was given text written by people who dealt with the world. That is less than showing that relations among signs are enough."
+                who: the entry
+                claims: [language-and-truth-c8]
+                status: open
+      - answer: "That form alone gives no meaning"
+        who: Bender and Koller
+        reasons:
+          - text: "Meaning is a relation between words and what someone intends by them, and a system trained on words alone has no access to that."
+            who: Bender and Koller
+            section: differential-meaning
+            replies:
+              - text: "Its words may refer as ours do when we speak of things we know only from others, because it takes over a community's use."
+                who: Mandelkern and Linzen
+                section: outside-the-text
+                status: part
+                then: "They argue that training on text is no bar to reference, and do not claim to have shown that a model's words refer."
+              - text: "Marks can work without anyone's intention behind them."
+                who: Derrida, in his dispute with Searle
+                claims: [language-and-truth-c9]
+                status: part
+                then: "Whether working for readers is the same as meaning something is still disputed."
+      - answer: "That language needs something outside it"
+        who: the entry
+        reasons:
+          - text: "A model trained again and again on its own output gets worse, and it is kept from this by a supply of text from people."
+            who: the entry, from Shumailov and others, and Gerstgrasser and others
+            section: outside-the-text
+            claims: [language-and-truth-c11]
+            replies:
+              - text: "The outside in these experiments is more text and not the world."
+                who: the entry
+                status: open
+          - text: "To predict what people write, a model does better if it keeps how things are apart from what a given speaker would say."
+            who: the entry's conjecture, with Andreas, and Ravfogel and others
+            section: truth-and-hallucination
+            claims: [language-and-truth-c14]
+            replies:
+              - text: "What has been found inside the models may be only what is commonly asserted."
+                who: Levinstein and Herrmann
+                status: open
+      - answer: "That there can be an \"I\" in speech without settling whether anyone is there"
+        who: the entry
+        reasons:
+          - text: "Training on language alone produces a speaker with a steady voice and commitments."
+            who: the entry, with Paolucci
+            section: machine-subject
+            claims: [language-and-truth-c15]
+            replies:
+              - text: "If a subject is nothing but a position in speech, then the model is one, and nothing is missing."
+                who: the strong reading of post-structuralism
+                status: part
+                then: "The entry favors the weaker reading for human beings, on the evidence of thought and awareness without language. It leaves the case of the model open."
