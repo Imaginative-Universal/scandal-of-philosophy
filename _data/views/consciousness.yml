@@ -1,0 +1,627 @@
+# Two ways of laying out one topic, printed by _includes/view.html. The fields are explained in _data/views/external-world.yml.
+# Everything here restates the entry; `ours: true` marks a placement that the entry does not state.
+# When the entry replaces a claim named here, scripts/check_entries.rb stops until this file is brought up to date.
+entry: consciousness
+name: consciousness
+
+tables:
+  - id: explanation
+    title: How is experience related to the body?
+    question: consciousness-q1
+    outline: outline-explanation
+    intro: "The entry arranges the main positions by these seven statements, which it calls R, C, E, G, M1, M2, and X. They are put here in plainer words."
+    statements:
+      - "People have experiences, and regularly have the ones they speak of."
+      - "A physical event that has a cause at a given time has a sufficient physical cause at that time."
+      - "An experience is among the causes of what its subject says about it, at the time it occurs."
+      - "From the truths of physics no one could work out, by reasoning alone, that any experience occurs."
+      - "If that cannot be worked out, the truths of physics do not make it necessary that the experience occurs."
+      - "An experience that the truths of physics do not make necessary is wholly distinct from everything physical."
+      - "No event regularly has, at one time, a sufficient cause and a further cause wholly distinct from it."
+    why: "People regularly say things about their experiences, and each saying is a physical event. By 1 and 3 the experience is among its causes, and by 2 it also has a sufficient physical cause at the same time. By 4, 5, and 6 the experience is wholly distinct from that physical cause. So sayings regularly have two causes of the kind that 7 rules out."
+    positions:
+      - who: Illusionism in its strongest form
+        rejects: [1]
+        says: "Nothing appears to anyone. It only seems so, in the sense that we are disposed to judge that it does."
+        cost: "It must deny that anything appears even in the plainest sense, as when a person says that this time the word was seen. The position may have few holders, because an illusionist who grants that things appear, and takes appearing to be a disposition to judge, belongs with type-A materialism."
+        section: cost-map
+      - who: Interactionist dualism
+        rejects: [2]
+        says: "The mind acts on the brain."
+        cost: "Some events in the brain must have no sufficient physical cause, and there is no evidence for this."
+        section: cost-map
+      - who: Epiphenomenalism
+        rejects: [3]
+        says: "The body gives rise to experience, and experience has no effect on what the body does."
+        cost: "Our reports of experience would be just as they are if there were none, so they are not evidence of it. Chalmers accepted this in 1996 as a cost of his own position at the time."
+        section: cost-map
+      - who: Type-A materialism
+        rejects: [4]
+        says: "For a thing to appear to someone is for that person to be disposed to judge and react in certain ways, so an account of the brain's functions explains it."
+        cost: "Such an account must leave nothing further to ask."
+        section: cost-map
+      - who: Loar, Papineau, and this encyclopedia (type-B materialism)
+        rejects: [5]
+        says: "Experience is a physical process. That it is one cannot be worked out by reasoning alone, because of the kind of concepts by which we think of our own experience."
+        cost: "It must accept a necessity that cannot be known by reasoning alone and that is not explained as other such cases are. The entry explains why the derivation fails and does not explain the necessity."
+        section: cost-map
+        claims: [consciousness-c32, consciousness-c35]
+      - who: Strawson and Goff (Russellian monism)
+        rejects: [6]
+        says: "Physics describes only structure and relations. Experience is, or is grounded in, the inner nature of what has that structure."
+        cost: "It must say how the natures of small things combine into the experience of one subject, and what those natures do. Howell argues that in the end it has to give up 2 or 3."
+        section: cost-map
+      - who: Overdetermination dualism
+        rejects: [7]
+        says: "What we say about our experiences has both a physical cause and an experience as its cause."
+        cost: "Every report of experience must have, besides a sufficient physical cause, a further cause wholly distinct from it."
+        section: cost-map
+    outside_title: Positions that reject the question
+    outside_intro: "The entry says of the Aristotelians and of Bergson that they do not accept the question as it is put. Placing the other three here is this page's reading."
+    outside:
+      - who: Aristotle and his followers
+        says: "Color and warmth belong to the things we perceive, and perceiving is something that a living body does. Nothing was left out of nature that would have to be fitted back in."
+        cost: "The view depended on a physics that nobody now accepts."
+        section: not-ancient
+      - who: Bergson
+        says: "The brain is an instrument of action. To ask how it produces an inner picture of the world assumes that producing pictures is what it does."
+        cost: "The entry records none beyond the statement he would give up."
+        nearest: "He is most plausibly read as giving up 2."
+        section: kant
+      - who: Husserl
+        says: "Physics obtained its description of the world by setting aside how things appear. Consciousness is not a part of what is so described, but that for which there is a world at all."
+        cost: "Human beings are then both subjects for the world and objects in it, which Husserl himself called a paradox. The entry accepts his diagnosis and not his conclusion."
+        section: life-world
+      - who: Heidegger
+        says: "To begin from consciousness is to begin from a subject with inner states and then ask how it reaches a world, and we are not like that. We are beings whose own existence is at issue for them."
+        cost: "The entry records none here and does not say what he would make of the seven statements."
+        section: body
+      - who: Varela and Thompson
+        says: "The gap between matter and experience comes from leaving out life. An organism is physical, and things already matter to it."
+        cost: "They must say which feature of life does the work. If it is the way a living thing is organized, a machine could have it."
+        section: enactivism
+    missing: "The table has no row for Nagel, Levine, or McGinn, who hold that the gap is real and that we do not see, or cannot see, how it is closed. The entry gives their views without saying which statement each would give up. It also has not been shown that every six of the seven statements are consistent (consciousness-p1), and positions that give up more than one of them do not appear."
+
+  - id: copy
+    title: Could something think exactly as I do and feel nothing?
+    question: consciousness-q2
+    outline: outline-which
+    intro: "The question is what could be built with the laws of nature as they are. The statements put in a table what the entry calls a dilemma about grain, that is, about how much of what makes a brain what it is a system must share in order to have experience."
+    statements:
+      - "Something could be organized to think and judge just as I do, and have no experience."
+      - "Whatever is organized in that way judges, as I do, that it has experience."
+      - "Nothing that thinks as I do could be permanently and completely wrong in judging that it has experience."
+    why: "By 1 there could be such a thing without experience. By 2 it would judge that it has experience, and it would always be wrong. By 3 that is impossible."
+    positions:
+      - who: Chalmers
+        rejects: [1]
+        says: "As the laws of nature are, whatever has the same fine-grained organization has the same experiences. If my neurons were replaced one by one by devices that do the same, my experience could not fade while I noticed nothing."
+        cost: "The argument covers only replacements that keep the organization of noticing and judging. A neuron may also do more than turn inputs into outputs, as Godfrey-Smith and Cao object."
+        section: grain
+        claims: [consciousness-c10]
+        ours: true
+        ours_cost: true
+      - who: Workspace and higher-order theorists
+        rejects: [1]
+        says: "The right processing is enough, in any material."
+        cost: "Every subject on whom the theories have been tested is a living human being, so the tests cannot show that the processing is enough without the rest."
+        section: theories
+        ours: true
+        ours_cost: true
+      - who: Searle
+        rejects: [2]
+        says: "A system without the causal powers of a brain does not judge or believe anything. It only behaves as if it did."
+        cost: "A system that uses words exactly as we do must mean nothing by them."
+        section: grain
+        claims: [consciousness-c36]
+      - who: A narrower biological view
+        rejects: [2]
+        says: "The system judges about everything else, but not about experience, because such judgments depend for their content on the experience they are about."
+        cost: "It uses our words for experience and means nothing by those words. The entry builds this view from a suggestion of Chalmers's and names no one who holds it."
+        section: grain
+        claims: [consciousness-c36]
+      - who: Anyone who keeps the first two
+        rejects: [3]
+        says: "There could be a being that sincerely judges that it is in pain and feels nothing."
+        cost: "This is a strange possibility. The entry argues that it would not take away my own knowledge that I have experience. It names no one who accepts it."
+        section: grain
+        ours: true
+    note: "This encyclopedia argues that a view must take one of these ways out, and does not say which is right."
+    note_claims: [consciousness-c36]
+    missing: "The entry does not say whether integrated information theory gives up 2 or 3. The theory allows that a perfect simulation of a brain would say that it was conscious without being so, and the entry does not report whether the simulation would also judge it."
+
+  - id: experiment
+    title: Can experiments show which systems have experience?
+    question: consciousness-q2
+    outline: outline-which
+    intro: "The case to consider is a system that is like us in how it thinks and unlike us in something finer that all of us share, such as being made of living cells. The argument is in substance Prinz's."
+    statements:
+      - "Whether such a system has experience is a matter of fact with a definite answer."
+      - "Observation and experiment can establish the answer in a way that others can check."
+      - "What the system says and does is fixed by the organization that it shares with us."
+    why: "By 3 the system says and does the same whether or not it has experience. In every subject used to test a theory of consciousness, the shared organization and the finer features occur together, so no experiment has separated them. Nothing that others can observe then tells the two cases apart. If there is a fact, as 1 says, experiment does not reach it, and 2 is false."
+    positions:
+      - who: Papineau
+        rejects: [1]
+        says: "For a system so unlike us, whether it is conscious may have no definite answer."
+        cost: "Whether a machine feels anything becomes, past some point, a question about how to extend a word."
+        section: underdetermination
+        ours_cost: true
+      - who: Prinz, McClelland, and this encyclopedia
+        rejects: [2]
+        says: "Experiment alone cannot settle it. Prinz concludes that we cannot know, and McClelland that we cannot know on the evidence we have now."
+        cost: "The choice has to rest in part on arguments of other kinds, and verdicts about machines can only be conditional."
+        section: underdetermination
+        claims: [consciousness-c28]
+      - who: Penrose, and dualists who hold that the mind acts on the brain
+        rejects: [3]
+        says: "What produces our speech cannot be reproduced by such a system, so the difference would show in what it says and does."
+        cost: "Penrose's argument that the brain does something no computer could do concerns mathematical insight, and gives no reason to think that reports of experience are beyond a computer."
+        section: penrose
+        claims: [consciousness-c9]
+        ours_cost: true
+      - who: Most researchers
+        rejects: []
+        mark: None
+        says: "All three are held, and the conflict is not remarked on."
+        cost: "The three cannot all be true."
+        section: underdetermination
+        ours_cost: true
+
+  - id: models
+    title: Does a language model have experience?
+    question: consciousness-q4
+    outline: outline-models
+    intro: "The entry does not set out this conflict as a list. The statements are put together here from its sections on language models, so every placement is this page's reading. They concern models that take in and give out text only."
+    statements:
+      - "A present language model has the functions of thought that go with experience in us."
+      - "Whatever has those functions has experience."
+      - "Nothing has experience unless it is alive."
+      - "A language model is not alive."
+    why: "By 1 and 2 a language model has experience. By 3 and 4 it has none."
+    positions:
+      - who: Butlin, Long, and their co-authors
+        rejects: [1, 3]
+        says: "Suppose that the right computations are enough. Then no system that existed in 2023 was a strong candidate, and no obvious technical barrier stood in the way of building one."
+        cost: "Everything rests on the supposition, which the authors adopt as a working hypothesis."
+        section: indicators
+        ours: true
+      - who: Chalmers, in 2023
+        rejects: [1, 3]
+        says: "It is somewhat unlikely that the models of that year were conscious. They lacked recurrent processing, a global workspace, and unified agency."
+        cost: "The obstacles are ones that engineering can remove. Something like a workspace has since been reported in a model."
+        section: indicators
+        ours: true
+        ours_cost: true
+      - who: Seth and Thompson
+        rejects: [2]
+        says: "Consciousness depends on our nature as living organisms."
+        cost: "They must say which feature of life matters, and why no artificial system could have it. Seth grants that artificial systems become more plausible candidates as they become more like living things."
+        section: enactivism
+        ours: true
+      - who: Searle
+        rejects: [2]
+        says: "Running a program is not enough, whatever the program."
+        cost: "The usual reply is that understanding may belong to the whole system. The entry holds that his example shows neither that such a system has experience nor that it lacks it."
+        section: chinese-room
+        ours: true
+      - who: This encyclopedia
+        rejects: []
+        mark: 2 and 3 are unproved
+        says: "Each reason given for attributing experience to a language model fails or takes for granted something like 2. There is a reason against the attribution, since every known case of experience is alive, but it does not prove 3."
+        cost: "The verdict is about evidence. It does not say that language models lack experience."
+        section: verdict
+        claims: [consciousness-c34]
+        ours: true
+    outside_title: A position that doubts the question
+    outside_intro: "Shanahan does not give up one of the four statements. He asks whether they can be applied here."
+    outside:
+      - who: Shanahan
+        says: "It is unclear what the subject would be. A model runs as many separate computations, its conversations can be copied and edited, and the character it plays appears in all of them at once. Our concepts may not apply to such a thing."
+        cost: "The entry records none."
+        section: which-subject
+    missing: "The entry names no one who accepts 1 and 2 and concludes that present models have experience. It reports that estimates for present models run from below 0.01 to about 0.8, according to what experience is taken to depend on."
+
+outline:
+  - id: outline-explanation
+    question: Can a physical account explain why there is experience?
+    ref: consciousness-q1
+    answers:
+      - answer: "No, because experience is something over and above the physical"
+        who: Chalmers, Jackson in 1982, Kripke in part
+        reasons:
+          - text: "I can conceive of a being physically just like me that has no experience. What is conceivable in this way is possible, so the physical facts do not settle whether there is experience."
+            who: Chalmers
+            section: hard-problem
+            replies:
+              - text: "This shows only that we have two concepts. They may be concepts of one thing."
+                who: Loar, the entry
+                section: gap
+                claims: [consciousness-c31]
+                status: part
+                then: "Chalmers replies that whatever can be conceived in this way is possible, for reasons that concern necessity in general. The entry denies this for the one case of experience, and grants that it has not explained the necessity."
+          - text: "Mary knows every physical fact about color and has never seen red. When she first sees it she learns something, so the physical facts were not all the facts."
+            who: Jackson, who later gave the argument up
+            section: nagel
+            replies:
+              - text: "She may come to know an old fact in a new way."
+                who: Loar, Lewis
+                section: gap
+                claims: [consciousness-c31]
+                status: part
+                then: "This fails if having an experience reveals what the experience essentially is. The entry holds that the evidence is against that, and Goff defends it."
+          - text: "Heat can seem to be something other than molecular motion because something else might have caused the same sensation. Pain cannot be explained away like this, since whatever feels like pain is pain."
+            who: Kripke
+            section: nagel
+            replies:
+              - text: "Even so, a gap in our understanding is all that follows."
+                who: Levine
+                section: nagel
+                status: part
+                then: "Levine holds that the gap is real whatever experience turns out to be."
+      - answer: "Experience is physical, although this cannot be worked out from physics by reasoning alone"
+        who: Loar, Papineau, the entry
+        reasons:
+          - text: "If experience and a certain process are one thing, nothing is left to explain about why the one accompanies the other."
+            who: Block and Stalnaker, Papineau, the entry
+            section: cost-map
+            claims: [consciousness-c35]
+            replies:
+              - text: "It would still be unexplained why the process feels as it does."
+                who: Levine
+                status: part
+                then: "The entry answers that an identity leaves nothing of that form to explain, and grants that a reader who still finds the question open will think this only repeats the claim."
+              - text: "Elsewhere in science an identity is accepted because it explains something. One that is accepted without a derivation is a basic law under another name."
+                who: Chalmers
+                status: part
+                then: "The entry explains why no derivation can be had. It does not explain the necessity."
+              - text: "This rejects the question and does not answer it."
+                who: Kim
+                status: part
+                then: "The entry answers that a demand which no complete account could meet, for a reason that is understood, does not show that anything was left out."
+              - text: "No one has said which process it is."
+                who: the entry
+                status: open
+          - text: "The gap comes from two facts about concepts. Physics has terms only for what can be measured, and we apply the concepts of experience by recognition. Neither fact says what experience is."
+            who: the entry, after Nagel, Searle, Husserl, and Loar
+            section: gap
+            claims: [consciousness-c30]
+            replies:
+              - text: "A concept formed from having an experience does more than point to it. It gives a real grasp of what the quality is, and then the gap does favor dualism."
+                who: Chalmers, Goff
+                status: part
+                then: "The entry points to confident errors about experience and to lasting disagreement among careful describers. That evidence is inductive, and it concerns Goff's form of the objection most directly."
+              - text: "An account of our concepts that explains the gap either leaves our own situation unexplained or would be just as true of a being without experience."
+                who: Chalmers
+                status: open
+              - text: "The same premises suit the view that physics leaves out the inner nature of matter."
+                who: Russellian monists
+                status: open
+      - answer: "Nothing is left over once the functions are explained"
+        who: Dennett, Frankish, Paul and Patricia Churchland
+        reasons:
+          - text: "Nothing is ineffable, intrinsic, private, and directly known all at once, so there are no qualia to explain."
+            who: Dennett
+            section: reductionists
+            replies:
+              - text: "That is true of qualia so defined. It remains that things appear to us, and this needs none of the four features."
+                who: the phenomenologists, the entry
+                section: thin-thick
+                claims: [consciousness-c5]
+                status: part
+                then: "Frankish answers that no notion of appearing is stable between the one Dennett attacks and mere dispositions to judge. The entry replies that the notion is fixed by examples. Niikawa holds that the whole dispute is about terms, and the entry has not answered that."
+          - text: "Introspection represents our states as having special qualities that they do not have."
+            who: Frankish, Graziano
+            section: illusionism
+            replies:
+              - text: "An illusion is itself an experience."
+                who: Searle
+                status: part
+                then: "The illusionist says that \"seems\" here means only a disposition to judge."
+              - text: "The ordinary judgment \"I saw the word that time\" ascribes no special quality to anything, and it is usually true."
+                who: the entry
+                section: thin-thick
+                claims: [consciousness-c5]
+                status: part
+                then: "Whether appearing is anything beyond dispositions to judge and react remains in dispute."
+          - text: "Life once seemed beyond any mechanism as well, and it was explained."
+            who: Patricia Churchland, Dennett
+            section: reductionists
+            replies:
+              - text: "What needed explaining about life was a set of functions. That the functions are accompanied by experience is not a further function."
+                who: Chalmers
+                status: part
+                then: "Dennett answered that this assumes the point at issue."
+      - answer: "Experience belongs to the inner nature of matter, which physics does not describe"
+        who: Strawson, Goff, after Russell
+        reasons:
+          - text: "Physics says how things are related and not what they are in themselves."
+            who: Russell
+            section: hard-problem
+            replies:
+              - text: "Many small subjects do not add up to one large one."
+                who: an old objection, made by Lucretius
+                section: cost-map
+                status: open
+              - text: "If the structure that physics describes is enough to cause everything, the inner natures have nothing to do."
+                who: Howell
+                section: cost-map
+                status: open
+      - answer: "We do not see how, and perhaps never will"
+        who: Nagel, Levine, McGinn
+        reasons:
+          - text: "Physical theory advances by leaving particular points of view behind, and an experience is open to only one kind of point of view."
+            who: Nagel
+            section: nagel
+            replies:
+              - text: "This describes how physical concepts are made, and it is to be expected whether or not experience is physical."
+                who: the entry
+                section: gap
+                claims: [consciousness-c30]
+                status: part
+                then: "Nagel did not conclude that physicalism is false, so the reply bears on what others drew from him."
+          - text: "Some property of the brain would make it intelligible, and human concepts cannot reach it."
+            who: McGinn
+            section: hard-problem
+            replies:
+              - text: "The entry lists this as an objection to its own view and gives no reply."
+                who: gap in the entry
+                claims: [consciousness-c35]
+                status: gap
+      - answer: "The question is mistaken"
+        who: Aristotelians, Bergson, Husserl, Varela and Thompson
+        reasons:
+          - text: "Perceiving is an activity of a living body, and the qualities perceived belong to things."
+            who: Aristotle
+            section: not-ancient
+            claims: [consciousness-c20]
+            replies:
+              - text: "This depended on a physics that nobody can now believe."
+                who: Burnyeat, the entry
+                status: open
+          - text: "Physics left the qualities out in order to measure things, and the problem comes from taking its product for the world itself."
+            who: Husserl
+            section: life-world
+            replies:
+              - text: "Experience depends on the state of the brain. An anesthetic removes it, so it belongs to the one natural world."
+                who: the entry
+                section: gap
+                status: part
+                then: "Husserl separates a consciousness that depends on brains from one that does not, and has then to say how one person can be both."
+          - text: "Between physics and experience stands the living thing, to which things matter."
+            who: Jonas, Varela, Thompson
+            section: enactivism
+            replies:
+              - text: "If what counts is how a living thing is organized, something that is not alive could be organized in the same way. If what counts is its chemistry, that needs an argument."
+                who: the usual reply
+                status: part
+                then: "Godfrey-Smith and Cao argue that in a living brain organization and material cannot be separated so cleanly."
+
+  - id: outline-which
+    question: Which things have experience?
+    ref: consciousness-q2
+    answers:
+      - answer: "Whatever is organized in the right way, in any material"
+        who: Chalmers, Dehaene, and higher-order theorists
+        reasons:
+          - text: "If my neurons were replaced one at a time by devices that do the same, it is not believable that my experience would fade while I noticed nothing."
+            who: Chalmers
+            section: grain
+            replies:
+              - text: "It shows this only where the organization of noticing and judging is kept."
+                who: Chalmers himself, the entry
+                claims: [consciousness-c10]
+                status: part
+                then: "Chalmers sketches an extension to systems that are merely similar. No one has said how similar they must be (consciousness-p6)."
+              - text: "A device that did everything a neuron does would have to be very like a neuron."
+                who: Godfrey-Smith, Cao
+                status: open
+          - text: "What marks a conscious content in the brain is that it is made available to many processes at once, and that is a matter of processing."
+            who: Baars, Dehaene
+            section: theories
+            replies:
+              - text: "In every subject tested, the processing occurs in living tissue, so the tests do not show which of the two is responsible."
+                who: Prinz, the entry
+                section: underdetermination
+                claims: [consciousness-c28]
+                status: open
+              - text: "A person may have an experience that never becomes available in this way."
+                who: Block, Lamme
+                status: part
+                then: "Experiments identify experience by what people report, so they can hardly settle this."
+      - answer: "Only living things, or things very like them"
+        who: Searle, Thompson, Seth
+        reasons:
+          - text: "The first form of experience is the feeling of a body that has to keep itself going."
+            who: Solms, Damasio, with Jonas and Heidegger from another direction
+            section: affect
+            replies:
+              - text: "The circuits below the cortex control behavior. Feeling needs the cortex to represent the state."
+                who: LeDoux and Brown
+                status: open
+          - text: "A simulated fire burns nothing, and a simulated brain need not feel."
+            who: Searle
+            section: chinese-room
+            replies:
+              - text: "Then the simulation, which says everything we say, must mean nothing by its words."
+                who: the entry
+                section: grain
+                claims: [consciousness-c36]
+                status: part
+                then: "Searle accepts this. The entry on the grounding problem argues against it."
+      - answer: "Whatever has the right physical structure of cause and effect"
+        who: Tononi, Koch
+        reasons:
+          - text: "Every experience is unified and specific, and only a system whose causal structure is more than that of its parts can have such a thing."
+            who: Tononi
+            section: theories
+            replies:
+              - text: "The measure gives high values to simple lattices of logic gates that no one regards as conscious."
+                who: Aaronson
+                status: part
+                then: "The authors of the theory accept the consequence."
+      - answer: "Experiment alone cannot tell us"
+        who: Prinz, McClelland, the entry
+        reasons:
+          - text: "In us every level of organization occurs together with the others. A machine that had only some of them would say the same things whether or not it had experience."
+            who: Prinz
+            section: underdetermination
+            claims: [consciousness-c28]
+            replies:
+              - text: "I could have my own brain replaced part by part and see."
+                who: Schneider
+                status: answered
+                then: "I would report no change in either case, so my report could not persuade anyone who doubted the result."
+              - text: "Animals already differ from us a great deal."
+                who: raised by the entry
+                status: answered
+                then: "They do not differ from us in the respects in which a computer differs from an animal, and that they have experience is itself inferred."
+              - text: "The best explanation of what we know may favor one level."
+                who: raised by the entry
+                status: open
+      - answer: "There may be no fact of the matter"
+        who: Papineau, the entry in part
+        reasons:
+          - text: "If the word \"conscious\" is fixed by samples, our own states, it applies to whatever is of the same kind. The samples do not say how fine a likeness is needed."
+            who: the entry, close to Papineau
+            section: underdetermination
+            claims: [consciousness-c12]
+            replies:
+              - text: "The word could mean whatever in us causes our judgments about experience."
+                who: raised by the entry
+                status: answered
+                then: "That cause can itself be described at every level, so the difficulty returns."
+              - text: "Having an experience shows me what experience essentially is, and that settles how the word applies."
+                who: defenders of revelation, such as Goff
+                section: gap
+                claims: [consciousness-c31]
+                status: part
+                then: "The entry holds that the evidence is against revelation. If it is true, the question has a definite answer."
+
+  - id: outline-models
+    question: Does a language model have experience?
+    ref: consciousness-q4
+    answers:
+      - answer: "There is reason to think so"
+        who: four reasons found in the literature
+        reasons:
+          - text: "It says that it does, or describes what its states are like."
+            who: the argument from testimony
+            section: testimony
+            replies:
+              - text: "It was trained on what people have written about their experiences, and would say such things whether or not anything appeared to it. The same holds when it denies having experience."
+                who: Birch, Schneider, the entry
+                claims: [consciousness-c14]
+                status: part
+                then: "If experience were among the causes of its fluency, its words would be some evidence after all."
+          - text: "It reasons, converses, and solves problems."
+            who: the argument from ability
+            section: dissociations
+            replies:
+              - text: "In the known cases ability and experience each occur without the other, so ability is weak evidence in an artificial system."
+                who: Hadid and others, VanRullen, the entry
+                claims: [consciousness-c37]
+                status: part
+                then: "Reasoning over several steps has not been found in people without awareness. The entry holds that this does not show which of the two needs the other."
+          - text: "Something like a workspace, and some monitoring of its own states, have been found inside it."
+            who: the argument from indicators
+            section: indicators
+            replies:
+              - text: "This counts only if experience goes with that kind of organization, and that is the point in dispute."
+                who: the entry
+                section: verdict
+                claims: [consciousness-c34]
+                status: open
+          - text: "Experience would survive the replacement of neurons by silicon, so silicon is no obstacle."
+            who: the argument from replacement
+            section: grain
+            replies:
+              - text: "A language model was not made from a brain by such replacements, and its organization of judgment was not copied from ours."
+                who: the entry
+                claims: [consciousness-c10]
+                status: part
+                then: "Evidence of a workspace and of self-monitoring suggests that the difference may be smaller than its origin implies."
+      - answer: "There is reason to doubt it"
+        who: Searle, Seth, the entry in part
+        reasons:
+          - text: "Every known case of experience is alive, has a body to regulate, and has feelings bound up with that. A language model has none of these."
+            who: the entry
+            section: verdict
+            claims: [consciousness-c34]
+            replies:
+              - text: "Until recently everything that could think was an animal, so the known cases could not have included an exception."
+                who: Block, the disputation
+                status: open
+              - text: "The known cases share many other things, such as a nervous system, so they do not single out life."
+                who: the entry
+                status: open
+              - text: "Under an anesthetic the tissue lives on and experience goes, so what matters is organization."
+                who: the disputation's affirmative side
+                section: quaestio-language-model-consciousness#entries
+                status: answered
+                then: "A contrast within a living brain cannot show that being alive is not needed."
+          - text: "Following rules for handling symbols is not understanding."
+            who: Searle
+            section: chinese-room
+            replies:
+              - text: "Understanding may belong to the whole system and be invisible from any place within it, as it would be to a visitor walking through a brain."
+                who: the standard reply
+                status: part
+                then: "The entry concludes that the example gives no reason to think that such a system has experience, and no proof that it lacks it."
+          - text: "It lacks the lived body and concern for its own existence, which phenomenology takes to be basic to experience."
+            who: the entry, from Merleau-Ponty and Heidegger
+            section: phenomenological-test
+            claims: [consciousness-c16]
+            replies:
+              - text: "It has counterparts of other structures, such as holding on to what has just passed and expecting what comes next."
+                who: Shanahan, the entry
+                claims: [consciousness-c16]
+                status: part
+                then: "Whether a counterpart of this kind is the same structure or only like it is not settled."
+              - text: "Descriptions of experience cannot by themselves exclude it in a machine. Any structure they name could be built, and they say nothing about material."
+                who: the entry
+                claims: [consciousness-c17]
+                status: part
+                then: "In a living thing the organization may exist only as a certain chemistry. The entry grants this and says that the need for that chemistry still has to be argued."
+      - answer: "It is unclear what the question is about"
+        who: Shanahan, Birch
+        reasons:
+          - text: "The subject might be one running computation, the hardware, or the character that is played, and different theories assess different ones."
+            who: the entry, after Chalmers, and Beckmann and Butlin
+            section: which-subject
+            claims: [consciousness-c15]
+            replies:
+              - text: "The workspace and higher-order theories need not be read as theories of computation. Read as theories of physical activity, they would assess the hardware."
+                who: the disputation's negative side
+                section: quaestio-language-model-consciousness#entries
+                status: open
+
+  - id: outline-why
+    question: Why do we think that experience is hard to explain?
+    ref: consciousness-q3
+    answers:
+      - answer: "Because our view of our own minds misleads us"
+        who: Frankish, Graziano, Dennett
+        reasons:
+          - text: "The brain keeps a simplified model of its own attention, and the model describes attention as something that is not physical."
+            who: Graziano
+            section: illusionism
+            replies:
+              - text: "Explaining why we make the judgment does not show that the judgment is false. A realist can accept the same mechanism."
+                who: the entry
+                section: three-problems
+                claims: [consciousness-c1]
+                status: part
+                then: "Chalmers holds that an answer to this question would closely limit the answers to the others."
+      - answer: "Because of how two kinds of concepts were formed"
+        who: Loar, Papineau, the entry
+        reasons:
+          - text: "The terms of physics leave out how things appear, and our concepts of experience are learned by having it. We expect the one to follow from the other, and it cannot."
+            who: the entry
+            section: gap
+            claims: [consciousness-c30]
+            replies:
+              - text: "Philosophers argued that a body cannot be aware from the unity of the perceiver, and from the claim that nothing acts on itself, without any view about what matter is."
+                who: Plotinus, Śaṅkara
+                section: not-ancient
+                status: open

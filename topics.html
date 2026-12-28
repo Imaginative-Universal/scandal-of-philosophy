@@ -6,6 +6,7 @@ permalink: /topics/
 <p>The entries are still adding dates, so some versions are listed without one.</p>
 {% for t in site.data.topics %}
 <h2 id="{{ t.slug }}">{{ t.name }}</h2>
+{% for pair in site.data.views %}{% assign v = pair[1] %}{% assign under = v.topic | default: pair[0] %}{% if under == t.slug %}{% capture views %}{{ '/views/' | relative_url }}{{ pair[0] }}/{% endcapture %}<p>The arguments under this topic are also set out as <a href="{{ views }}#outline">an outline</a> and as <a href="{{ views }}#tables">tables of statements that cannot all be true</a>.</p>{% endif %}{% endfor %}
 {% capture versions %}{% for e in site.entries %}{% for q in e.questions %}{% assign here = false %}{% if q.topic %}{% if q.topic contains t.slug %}{% assign here = true %}{% endif %}{% elsif t.placed contains q.id %}{% assign here = true %}{% endif %}{% if here %}<li>
 <p class="stance">{% include md.html text=q.question %}</p>
 <p class="more"><span class="state">{{ q.outcome | capitalize }}</span>{% if q.outcome == "classified" %}, which does not count as solved{% endif %} · <a href="{{ e.url | relative_url }}#{{ q.id }}">Its conditions</a>, in {{ e.title | smartify }} · {{ q.id }}</p>

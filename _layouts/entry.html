@@ -114,6 +114,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   {% assign companion = site.entries | where: "slug", page.companion | first %}
   {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title | smartify }}</a></p>{% endif %}
   {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></p>{% endif %}{% endfor %}
+  {% if site.data.views[page.slug] %}{% assign views = "/views/" | append: page.slug | append: "/" | relative_url %}<p class="companion">The arguments of this entry in two other forms: <a href="{{ views }}#outline">an outline</a> and <a href="{{ views }}#tables">tables of statements that cannot all be true</a></p>{% endif %}
   {% if page.kind == "test" %}{% include tested.html test=page %}{% endif %}
   {% if page.kind == "essay" and site.tests.size > 0 %}<p class="companion">Attacks made on the claims of the entries so far: <a href="{{ "/tests/" | relative_url }}">Tests</a></p>{% endif %}
   {% for t in site.tests %}{% if t.tested contains page.slug %}<p class="companion">Claims of this entry have been tested in <a href="{{ t.url | relative_url }}">{{ t.title | smartify }}</a></p>{% endif %}{% endfor %}

@@ -6,7 +6,7 @@ summary: A map of the arguments, dependencies, and exchanges between philosopher
 ---
 <link rel="stylesheet" href="{{ '/assets/map.css' | relative_url }}">
 <main id="main" class="map-page">
-<div class="map" id="map" data-src="{{ '/assets/rhizome.json' | relative_url }}" data-base="{{ '/' | relative_url }}">
+<div class="map" id="map" data-src="{{ '/assets/rhizome.json' | relative_url }}" data-base="{{ '/' | relative_url }}" data-views="{% for v in site.data.views %}{{ v[0] }} {% endfor %}">
   <div class="map-view">
     <canvas id="map-canvas" tabindex="0" role="img" aria-label="Map of the arguments. Arrow keys move it, plus and minus zoom, and Escape goes out one step. The text beside the map lists everything in the part shown, and its buttons go there."></canvas>
     <div class="map-top">
@@ -29,6 +29,7 @@ summary: A map of the arguments, dependencies, and exchanges between philosopher
   <h1>Map of the arguments</h1>
   <p>Philosophers stand between the entries that discuss them. Zoom in on any name or claim, or select it, to see what it is connected with. The swelling on each thread opens too, onto the exchange or argument that joins its two ends. What you find there opens in turn, so a path can lead back to where it began.</p>
   <p>A topic such as justice opens onto the questions that have been asked under that name, in order of date.</p>
+  {% for v in site.data.views %}{% assign e = site.entries | where: "slug", v[0] | first %}{% capture views %}{{ '/views/' | relative_url }}{{ v[0] }}/{% endcapture %}<p>The arguments of “{{ e.title | smartify }}” can also be read as <a href="{{ views }}#outline">an outline</a> and as <a href="{{ views }}#tables">tables of statements that cannot all be true</a>.</p>{% endfor %}
   <button type="button" class="middle">Start in the middle</button>
   <div class="map-key">
     <i style="--k:var(--wash)"></i><span>An entry</span>

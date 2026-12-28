@@ -1,13 +1,15 @@
-# Two ways of laying out one question, printed by external-world-views.html.
+# Two ways of laying out one question, printed by _includes/view.html.
 # Everything here restates the entry; `ours: true` marks a placement that the entry does not state.
 # `claims` are ledger ids and `section` is a section of the entry (or slug#section of another).
 # When the entry replaces a claim named here, scripts/check_entries.rb stops until this file is brought up to date.
 entry: external-world
+name: the external world
 
 tables:
   - id: existence
     title: Does anything exist besides my mind?
     question: external-world-q1
+    outline: outline-existence
     intro: "Each of these four statements has been found plausible, and they cannot all be true."
     statements:
       - "Whatever I know of things outside my mind, I know only by inference from my own states, which I know first."
@@ -154,6 +156,7 @@ tables:
   - id: nature
     title: Are things what I take them to be?
     question: external-world-q2
+    outline: outline-nature
     intro: "The demon, the brain in a vat, and the simulation belong here, because each supposes that something exists besides my mind."
     statements:
       - "All that I know of the things around me, I know through the experiences they produce in me."
