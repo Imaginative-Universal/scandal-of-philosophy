@@ -32,6 +32,7 @@ entries:
   free-will: Are We Free?
   justice: What Is Justice?
   changing-questions: Questions That Change
+  llm-dasein: The Dasein of Language Models
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -43,6 +44,12 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  llm-dasein-q1:
+    label: "Can a language model be a case of Dasein?"
+    for: "802e51"
+  llm-dasein-q2:
+    label: "What would concern a language model, if anything did?"
+    for: "1ea3c9"
   cause-q1:
     label: "What does causing consist in?"
     for: "9de1c4"
@@ -527,3 +534,9 @@ claims:
   changing-questions-c6: { for: "d6f8f1", label: "New versions come from outside, so a named question cannot be closed" }
   changing-questions-c7: { for: "364db2", label: "Whether two versions are one question can be the point in dispute" }
   changing-questions-c8: { for: "e7a4f8", label: "The list of fifteen states one of the six lasting questions found" }
+  llm-dasein-c1: { for: "fdd157", label: "Having no death does not show that a language model lacks care" }
+  llm-dasein-c2: { for: "4dfe83", label: "A model has a counterpart of each part of care except the word \"itself\"" }
+  llm-dasein-c3: { for: "5fd485", label: "Which being is at issue for a model can be changed by a description" }
+  llm-dasein-c4: { for: "011539", label: "On Haugeland's reading a model is a part of Dasein and not a case of it" }
+  llm-dasein-c5: { for: "a43d99", label: "What would concern a model divides by whether it depends on what the model is" }
+  llm-dasein-c6: { for: "17d780", label: "Fear of shutdown is not a concern that a model's situation gives it" }
