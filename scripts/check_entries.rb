@@ -100,6 +100,28 @@ videos.each do |v|
   %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
 end
 
+# The trial layouts of a question restate an entry, so they must not name a claim that was withdrawn or a section that is gone.
+withdrawn = Dir.glob("_entries/*.md").flat_map { |f| YAML.safe_load(File.read(f, encoding: "UTF-8")[/\A---\n(.*?)\n---\s*\n/m, 1], permitted_classes: [Date])["claims"] || [] }.select { |c| c["withdrawn"] }.map { |c| c["id"] }
+Dir.glob("_data/views/*.yml").sort.each do |file|
+  view = YAML.safe_load(File.read(file, encoding: "UTF-8"))
+  walk = lambda do |x|
+    case x
+    when Array then x.each(&walk)
+    when Hash
+      named = [*x["claims"], *x["note_claims"]]
+      refs.concat((named + [x["ref"], (x["question"] if x["statements"])].compact).map { |id| [file, "a layout", id] })
+      (named & withdrawn).each { |id| errors << "#{file}: names #{id}, which was withdrawn" }
+      if x["section"]
+        slug, section = x["section"].include?("#") ? x["section"].split("#") : [view["entry"], x["section"]]
+        errors << "#{file}: #{slug} has no section #{section}" unless File.file?("_entries/#{slug}.md") && File.read("_entries/#{slug}.md", encoding: "UTF-8").include?("{##{section}}")
+      end
+      Array(x["rejects"]).each { |n| errors << "#{file}: rejects #{n.inspect}" unless n.is_a?(Integer) }
+      x.each_value(&walk)
+    end
+  end
+  walk.(view)
+end
+
 TOPICS.each { |t| refs.concat(Array(t["placed"]).map { |id| ["_data/topics.yml", t["slug"], id] }) }
 refs.each { |file, name, id| errors << "#{file}: #{name} names #{id}, which is not in any ledger" unless ids.key?(id) || conditions.include?(id) }
 ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }
