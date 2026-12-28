@@ -208,6 +208,12 @@ connections:
   why: "The rules for calculating the effects of actions are proved complete, given a causal diagram. This is the example of a version of a question that can be solved while the question under the same name stays open."
 - between: [changing-questions#list, justice#solved]
   why: "Both sections use the survey figures on political philosophy, and ask which version of the question about justice the figures concern."
+- between: [llm-dasein#which, soul-and-mind#machines]
+  why: "Whether a language model has a mind, or a self, divides into several questions, because the roles that go together in us are filled in it by different things."
+- between: [llm-dasein#parfit, soul-and-mind#same-person]
+  why: "Locke's question about what makes someone the same person, and what becomes of it for a system that can be copied, run many times at once, and told what it is."
+- between: [llm-dasein#whose, phenomenology#body]
+  why: "*Being and Time* leaves the body aside. Merleau-Ponty makes it the one who perceives, and a system without a body shows what the omission left unsaid."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

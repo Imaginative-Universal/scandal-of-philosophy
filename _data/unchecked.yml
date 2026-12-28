@@ -559,3 +559,17 @@ changing-questions:
     - "The findings about justice, the soul, cause, and free will are taken from those four entries, which are drafts that nobody outside the project has reviewed."
     - "Bokulich 2001, Lamb 2009, Slezak 2018, and Stoljar 2017 are described from abstracts, reviews, or a related article."
     - "Searches for earlier statements of the entry's claims were short."
+llm-dasein:
+  as_of: 2026-12-28
+  quotations:
+    - "Shakeri 2026, Hao and Ho 2026, Hung 2026, Hu and others 2026, Chua and others 2026, Kong 2026, Koskinen and others 2024, Ackermann and Emanuilov 2025, Shanahan 2025, and Anthropic 2025: read through a tool that reports a page, not matched character by character."
+    - "Heidegger 1962 and Haugeland 1982 were matched against machine-read scans, in which single letters are often wrong. Some page numbers of the German edition were taken from the position of the passage between marginal numbers."
+  secondhand:
+    - "Goldstein and Lederman 2025: the sentence about the end of a conversation was matched only where another work quotes it. The article was not read."
+    - "Haugeland, \"computers don't give a damn\": taken from secondary quotation, not matched in the 1998 reprint."
+  works: "Described from abstracts, from other entries, or from general knowledge: Birch 2025, Cerbone 2000 (publication details confirmed), Chalmers 2026, Lindsey and others 2025, Long and others 2024, Parfit 1984, Sharma and others 2023."
+  notes:
+    - "The central claim rests on one study of five open models, a preprint that used hypothetical choices with fixed options and that has not, as far as we know, been repeated."
+    - "Zhao 2026, on the same subject in a journal, was found in a search and could not be opened. The search for earlier statements of the entry's claims was limited, and that something was not found is weak evidence that it is new."
+    - "Being and Time was read in translation only."
+    - "What the entry says about models in general is taken from other entries, which are drafts that nobody outside the project has reviewed."
