@@ -1,8 +1,9 @@
-# Two ways of laying out one question, printed by external-world-views.html.
+# Two ways of laying out one question, printed by _includes/view.html.
 # Everything here restates the entry; `ours: true` marks a placement that the entry does not state.
 # `claims` are ledger ids and `section` is a section of the entry (or slug#section of another).
 # When the entry replaces a claim named here, scripts/check_entries.rb stops until this file is brought up to date.
 entry: external-world
+name: the external world
 
 tables:
   - id: existence
