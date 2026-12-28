@@ -53,9 +53,9 @@ class Seer:
         self.text = self.m.model.language_model
         self.blocks = self.text.layers
         self.rec = Recorder(self.blocks)
-        self.J = {int(k): v.float().to(dev) for k, v in torch.load(lens, map_location="cpu", weights_only=True)["J"].items()}
+        self.J = {int(k): v.to(dev) for k, v in torch.load(lens, map_location="cpu", weights_only=True)["J"].items()}
         self.layers = sorted(self.J)
-        self.W = self.m.get_output_embeddings().weight.float()
+        self.W = self.m.get_output_embeddings().weight    # J and W stay in stored precision to save memory
         c = self.m.config
         self.image_id = getattr(c, "image_token_id", None) or c.image_token_index
 
@@ -94,19 +94,23 @@ class Seer:
         table = {t: n for n in names for t in self.ids(n)}
         return [table.get(t) for t in top]
 
+    def lens_words(self, h, l):
+        """Score of every token at layer l, in full precision, a slice of the vocabulary at a time."""
+        x = self.text.norm((h @ self.J[l].float().T).to(self.W.dtype)).float()
+        return torch.cat([x @ w.float().T for w in self.W.split(32768)], -1)
+
     def lens_vectors(self, names):
         """[layer, concept, width]: direction each name has at each layer, unit length."""
-        u = torch.stack([self.W[self.ids(n)].mean(0) for n in names])
-        v = torch.stack([u @ self.J[l] for l in self.layers])
+        u = torch.stack([self.W[self.ids(n)].float().mean(0) for n in names])
+        v = torch.stack([u @ self.J[l].float() for l in self.layers])
         return v / v.norm(dim=-1, keepdim=True)
 
     def outside(self, h, V):
         """Remove from each state its 16 strongest lens directions and those of all the names."""
         out = torch.empty_like(h)
         for i, l in enumerate(self.layers):
-            WJ_scores = self.text.norm((h[:, i] @ self.J[l].T).to(self.W.dtype if dev == "cpu" else torch.bfloat16)).float() @ self.W.T
-            top = WJ_scores.topk(16, dim=-1).indices
-            B = torch.cat([self.W[top] @ self.J[l], V[i].expand(len(h), -1, -1)], 1)
+            top = self.lens_words(h[:, i], l).topk(16, dim=-1).indices
+            B = torch.cat([self.W[top].float() @ self.J[l].float(), V[i].expand(len(h), -1, -1)], 1)
             B = B / B.norm(dim=-1, keepdim=True)
             Q, R = torch.linalg.qr(B.transpose(1, 2))
             keep = (R.diagonal(dim1=1, dim2=2).abs() > 1e-4).float()
@@ -233,7 +237,7 @@ def cmd_selftest(a):
         rep["left_over_on_banana_direction"] = float((o[0] * V[:, 0]).sum(-1).abs().max())
         rep["lens_top_words"] = {}
         for i, l in enumerate(sys_.layers):
-            r = sys_.text.norm((h1["last"][:, i] @ sys_.J[l].T).to(next(sys_.m.parameters()).dtype)).float() @ sys_.W.T
+            r = sys_.lens_words(h1["last"][:, i], l)
             rep["lens_top_words"][l] = [sys_.tok.decode([k]) for k in r[0].topk(4).indices.tolist()]
     n, t = 3 * sys_.batch, time.time()
     for b in batches([showing(picture("car"), 0.5, np.random.default_rng(2)) for _ in range(n)], sys_.batch):
