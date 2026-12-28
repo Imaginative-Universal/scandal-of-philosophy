@@ -7,6 +7,7 @@ STATUS = %w[placeholder draft published]
 CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
 QUESTION_OUTCOME = %w[open proved dissolved classified abandoned]
 HELD = %w[accepted disputed rejected]
+TOPICS = YAML.safe_load(File.read("_data/topics.yml", encoding: "UTF-8"))
 DENIALS = YAML.safe_load(File.read("_data/denials.yml", encoding: "UTF-8"))
 errors, warnings, refs, conditions, ids = [], [], [], [], Hash.new { |h, k| h[k] = [] }
 
@@ -37,6 +38,7 @@ Dir.glob("_entries/*.md").sort.each do |file|
     listed = DENIALS.values.flatten.count(c["id"])
     bad.("#{name} is listed #{listed} times in _data/denials.yml") if listed > 1
     bad.("#{name} has \"(not yet matched\" in denied_by, so list it in _data/denials.yml") if listed.zero? && c["denied_by"].to_s.include?("(not yet matched")
+    refs.concat((Array(c["answers"]) - ["none"]).map { |id| [file, name, id] })
     refs.concat(Array(c["replaces"]).map { |id| [file, name, id] })
     ids[c["id"]] << file
   end
@@ -60,6 +62,12 @@ Dir.glob("_entries/*.md").sort.each do |file|
     one_of.(q["outcome"], QUESTION_OUTCOME, "#{name} outcome")
     bad.("#{name} is #{q["outcome"]} and names no outcome_claims") if %w[proved dissolved classified].include?(q["outcome"]) && Array(q["outcome_claims"]).empty?
     bad.("#{name} is abandoned, so held must be rejected") if q["outcome"] == "abandoned" && q["held"] != "rejected"
+    bad.("#{name} topic is not a list") unless q["topic"].nil? || q["topic"].is_a?(Array)
+    Array(q["topic"]).each { |t| one_of.(t, TOPICS.map { |x| x["slug"] } + ["other"], "#{name} topic") }
+    one_of.(q["persisted"], [true, false, "yes", "no", "disputed"], "#{name} persisted") unless q["persisted"].nil?
+    one_of.(q["kind"], %w[theoretical practical], "#{name} kind") if q["kind"]
+    one_of.(q["worked_on"], [true, false], "#{name} worked_on") unless q["worked_on"].nil?
+    %w[dated case same_question_disputed].each { |f| bad.("#{name} #{f} is not a text") unless q[f].nil? || q[f].is_a?(String) }
     refs.concat(Array(q["outcome_claims"]).map { |id| [file, name, id] })
     (q["condition_links"] || []).each do |link|
       bad.("#{name} has no condition #{link["condition"].inspect}") if Array(link["condition"]).empty? || Array(link["condition"]).any? { |n| !(1..Array(q["conditions"]).size).include?(n) }
@@ -92,6 +100,7 @@ videos.each do |v|
   %w[mp4 vtt jpg].each { |x| errors << "video #{v["name"]}: assets/video/#{v["name"]}.#{x} is missing" unless File.file?("assets/video/#{v["name"]}.#{x}") }
 end
 
+TOPICS.each { |t| refs.concat(Array(t["placed"]).map { |id| ["_data/topics.yml", t["slug"], id] }) }
 refs.each { |file, name, id| errors << "#{file}: #{name} names #{id}, which is not in any ledger" unless ids.key?(id) || conditions.include?(id) }
 ids.each { |id, files| errors << "ID #{id} is used #{files.size} times" if files.size > 1 }
 puts warnings.map { |w| "Warning: #{w}" }, errors

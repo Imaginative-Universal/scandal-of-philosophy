@@ -97,6 +97,7 @@ claims:
     status: claimed           # claimed, checked, survived, reviewed or accepted
     premises: ["Everything a reader must grant."]
     section: knowability      # id of the section that argues it
+    answers: truth-q1         # the question it answers, a list of them, or none
     logic: classical          # optional
     depends_on: [truth-c2]    # optional
     proof: formal/Fitch.lean  # optional
@@ -120,11 +121,20 @@ questions:                    # optional: the questions the entry poses, shown f
     held: disputed            # accepted, disputed or rejected: are the conditions held now
     outcome: open             # open, proved, dissolved, classified or abandoned
     outcome_claims: [truth-c1]  # with proved, dissolved and classified
+    topic: [truth]            # slugs from _data/topics.yml, or [other]
+    dated: "Who first put the question in this sense, and when."
+    persisted: disputed       # yes, no or disputed: asked in the same sense ever since
+    kind: theoretical         # or practical
+    worked_on: true           # false if it is only listed for the record
+    case: "A described situation that puts the question."                        # optional
+    same_question_disputed: "Who holds it to be the same as another version."    # optional
     condition_links:          # optional: where a condition is stated or denied elsewhere
       - condition: 1          # its place in the list, cited as truth-q1.1; a list such as [1, 2] means these together
         relation: denies      # same or denies
         ids: [truth-c1]       # claims or conditions
 ```
+
+The page `/topics/` lists the questions by topic. Until an entry has the field `topic`, `_data/topics.yml` says where its questions belong.
 
 An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes. A question is solved when it is `proved` or `dissolved`. A `classified` question is a result and is not counted as solved.
 

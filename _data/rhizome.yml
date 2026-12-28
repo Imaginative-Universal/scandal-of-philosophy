@@ -438,7 +438,7 @@ claims:
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
-  changing-questions-c2: { for: "49d954", label: "A question stated only by a name has no single set of conditions to be solved under" }
+  changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "7f5fec", label: "The questions that last can be put by describing a case" }
   changing-questions-c4: { for: "09ff73", label: "The nearest solution in each case leaves a lasting question open" }
   changing-questions-c5: { for: "7277fd", label: "Changing questions do not excuse failure on the questions that last" }

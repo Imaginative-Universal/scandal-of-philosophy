@@ -4,7 +4,7 @@ slug: cause
 summary: "From Aristotle to causal modeling, the question 'What is a cause?' has been asked with at least nine different aims. This entry dates the versions, says what prompted each, and tests whether an old answer would settle a later version. It argues that the test cannot by itself tell a new question from a disagreement, that one dispute runs through the whole history, and that one late version has been answered while the older ones stay open."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-27
+last_revised: 2026-12-28
 authors: []
 related:
   - free-will
@@ -100,6 +100,7 @@ positions:
     section: shipwreck
 claims:
   - id: cause-c1
+    answers: historicism-q1
     claim: "Whether an old answer, if true, would settle a later question does not show whether the question has changed: an old answer can leave the later question unsettled because it denies something the later question assumes, and it can settle part of a later question that was asked for a different purpose."
     level: 2
     status: claimed
@@ -113,6 +114,7 @@ claims:
       - "A defender of the test may say that a question whose assumption an earlier author denied is for that reason a different question, and that disagreement about the assumption is a third question."
       - "Hume might replace 'distinct events' with 'distinguishable descriptions,' and it is disputed how much of the question would survive."
   - id: cause-c2
+    answers: historicism-q1
     claim: "One dispute runs through the changing question of cause: whether something without which the effect would not have happened is for that reason a cause of it. Plato, Seneca, and Mill deny it, and Aristotle's lost pilot and Lewis's theory are on the other side."
     level: 5
     status: claimed
@@ -130,6 +132,7 @@ claims:
       - "Mill counts negative conditions in the sum total that he calls the cause 'philosophically speaking,' so his denial concerns only what produces."
       - "Plato opposes necessary conditions to purposes, and Mill opposes them to positive conditions, so the two denials have different grounds."
   - id: cause-c3
+    answers: historicism-q1
     claim: "Collingwood's own history of cause contradicts his general account of how presuppositions change: he holds that the change is the work of unconscious thought and that asking whether a presupposition is true is nonsense, and he then describes physics giving up causes by drawing out the logic of Newton's principles and finding no truth in the idea."
     level: 3
     status: claimed
@@ -142,6 +145,7 @@ claims:
     objections:
       - "The commentators on Collingwood were searched only briefly, and the tension may already be described in print."
   - id: cause-c4
+    answers: cause-q2
     claim: "The completeness of the rules for calculating the effects of interventions answers one version of the question of cause and leaves the question what causing consists in where it was, because the theorem takes a causal diagram as given."
     level: 5
     status: claimed
@@ -154,6 +158,7 @@ claims:
     objections:
       - "The point is a standard one. Cartwright's slogan 'no causes in, no causes out' (1989) states it, and Woodward says of his own account that it is not reductive. The entry adds only its use as a case of a question that was answered while its ancestors were not."
   - id: cause-c5
+    answers: cause-q2
     claim: "Two situations can agree in everything that is ever observed, including the order of events and their constant conjunction, and differ in what would happen if someone intervened. So Hume's first definition of cause, if true, would not answer the question about interventions."
     level: 2
     status: claimed
@@ -166,6 +171,7 @@ claims:
       - "The kind of case is old: Mill uses day and night, and the causal hierarchy theorem of Bareinboim and others (2022) generalizes it."
       - "A defender of regularities may answer that the two situations differ in some regularity elsewhere in the world."
   - id: cause-c6
+    answers: historicism-q1
     claim: "In the steps from Malebranche to Hume and from Hume to Kant the later question arose because the later author accepted part of the earlier answer, so a question can change through argument and not only because its assumptions are dropped."
     level: 5
     status: claimed
@@ -185,6 +191,11 @@ questions:
       - "There is one relation to be described and not several (assumed by Hume's request for a definition)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Hume, A Treatise of Human Nature 1.3.14 (1739), who calls it an absurdity to use efficacy, agency, power, or productive quality in defining one another."
+    persisted: "yes"
+    kind: theoretical
+    worked_on: false
   - id: cause-q2
     question: "When can the result of an action be calculated from observations made without acting?"
     conditions:
@@ -193,6 +204,11 @@ questions:
       - "An action on one variable leaves the other mechanisms as they were (Pearl)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Pearl, 'Causal Diagrams for Empirical Research' (1995). Wright, 'Correlation and Causation' (1921), had calculated from diagrams on narrower assumptions."
+    persisted: "yes"
+    kind: theoretical
+    worked_on: false
   - id: cause-q3
     question: "Is something without which the effect would not have happened for that reason a cause of it?"
     conditions:
@@ -200,6 +216,12 @@ questions:
       - "'Cause' has a single sense in the question (denied by Hall)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Plato, Phaedo 99a-b (about 380 BCE), who answers no."
+    persisted: disputed
+    kind: theoretical
+    worked_on: true
+    case: "A ship is wrecked while its pilot is away. The ship would have been safe if the pilot had been there. Is the pilot's absence a cause of the wreck?"
 problems:
   - id: cause-p1
     question: "Does Aristotle count the absence of the pilot as a cause in his own voice, and under which of the four kinds?"
@@ -425,15 +447,17 @@ Collingwood is right that the versions have different assumptions and that a cri
 
 ## What has been solved {#solved}
 
-The project counts a question as solved only under stated conditions, and only if it has been proved or its conditions have been shown false. Three of the versions can be stated precisely enough to be judged by that rule, and they are listed with their conditions at the start of this entry's results.
+The project counts a question as solved only under stated conditions, and only if it has been proved or its conditions have been shown false. "What is a cause?" has been asked with too many different conditions to be judged by that rule, so an outcome is recorded for a version of it and never for the question under its general name. Three questions can be stated precisely enough, and they are listed with their conditions at the start of this entry's results. The first two are the last two versions in the [table](#versions). The third is the dispute that runs across the versions. The other seven versions are described in this entry without being recorded in that form.
 
 The first is the question of analysis (`cause-q1`). It arises for someone who holds that causes and effects are distinct, that their relation can be described without causal words, and that there is one such relation. Each condition is denied by someone who is working on the subject or whose work is still argued over. Defenders of powers deny the first, Anscombe and Woodward the second, and Hall, Cartwright, and Psillos the third. These are named works and not a survey. If any of the denials were established, the question would be dissolved. None has been, and the counterfactual analysis, which is the leading attempt to answer it, still faces cases that Lewis revised the theory to meet.
 
-The second is a version of the question about interventions (`cause-q2`). Suppose that the causal diagram of a situation is known, including the places where unobserved common causes may lie, and that the probabilities of everything observed are known exactly. When can the effect of an action be calculated? Pearl gave three rules in 1995. In 2006 Huang and Valtorta, and also Shpitser and Pearl, proved that the rules are complete: if an effect can be calculated at all, repeated use of the rules will calculate it, and there is a procedure that finds the calculation or shows that there is none. **For anyone who grants the conditions, this is a proved answer to a question that descends from "What is a cause?"** The conditions are disputed. Statisticians who work with potential outcomes often decline to begin from diagrams, and in practice the diagram is the least certain thing in the study. The entry therefore records the outcome as open and proposes to the project's editor that it be considered for "proved" under those conditions. The proof belongs to the authors named. The project has not checked it.
+The table dates the version by Lewis, whose paper began the present discussion, but the demand is Hume's. The words "efficacy, agency, power, force, energy, necessity, connection, and productive quality" are, he says, "all nearly synonymous; and therefore it is an absurdity to employ any of them in defining the rest" (*Treatise* 1.3.14). Lewis asks for the same thing and begins from Hume's own definition, so the question is recorded as having persisted since 1739. The aims of the two authors differ, since Hume wants to know where the idea comes from and asks for the definition on the way.
+
+The second is a version of the question about interventions (`cause-q2`). Suppose that the causal diagram of a situation is known, including the places where unobserved common causes may lie, and that the probabilities of everything observed are known exactly. When can the effect of an action be calculated? Pearl gave three rules in 1995. In 2006 Huang and Valtorta, and also Shpitser and Pearl, proved that the rules are complete: if an effect can be calculated at all, repeated use of the rules will calculate it, and there is a procedure that finds the calculation or shows that there is none. **For anyone who grants the conditions, this is a proved answer to a question that descends from "What is a cause?"** The conditions are disputed. Statisticians who work with potential outcomes often decline to begin from diagrams, and in practice the diagram is the least certain thing in the study. The entry therefore records the outcome as open and proposes to the project's editor that it be considered for "proved" under those conditions. The proof belongs to the authors named. The project has not checked it. This version is dated to Pearl's paper of 1995, since Wright's calculations of 1921 rested on narrower assumptions. The second condition sets aside the problem of induction. A real study has a limited sample, and the theorem does not say how to get from the sample to the probabilities.
 
 The theorem does not touch the first question. The arrows in the diagram already say what causes what, so an answer that begins from the diagram cannot say what an arrow means. Cartwright's slogan is "no causes in, no causes out" (1989). An opponent who hopes that progress on the late version will retire the early ones would have to show that nothing is left to ask once we can calculate the effects of actions, and Russell's question, why the equations of physics contain no such arrows, is still there.
 
-The third is the persistent dispute (`cause-q3`), and it is open. Hall's distinction, if accepted, would dissolve it in part by denying that the word has one sense in the question.
+The third is the persistent dispute (`cause-q3`), and it is open. Hall's distinction, if accepted, would dissolve it in part by denying that the word has one sense in the question. It is dated by its first appearance here, in the *Phaedo*. Whether it has persisted is recorded as disputed. This entry [argues that it has](#shipwreck), but Collingwood denies that any problem does, and the reasons that Plato and Mill give for the same answer are different. Of the three questions this is the one the project is working on, and its open problems bear on it. Its age is not the reason, since its persistence is in dispute. The reason is that the case of the absent pilot puts the question without first defining "cause," and that the question comes up wherever blame is assigned for a harm that someone failed to prevent.
 
 A language model is a present-day case for the second and first questions together. Its training text is a record, and nothing in the training is an experiment on the world the text describes. If the text were only a record of what went with what, the result described in [section 6.3](#intervention) would limit what could be learned from it. But much of the text consists of causal claims and reports of experiments, made by people who had intervened. So the limit does not apply in that simple form, and a model's causal judgments may be as good as the testimony they come from. Whether a system that has the testimony understands what a cause is depends on which version of the question is meant. For Pearl's it would be enough that it answers correctly about new interventions. For Anscombe, who thought that we learn the concept from words such as "scrape," "push," and "carry," it might matter that it has never pushed anything.
 

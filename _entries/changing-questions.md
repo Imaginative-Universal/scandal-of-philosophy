@@ -1,10 +1,10 @@
 ---
 title: "Questions That Change"
 slug: changing-questions
-summary: "What four questions whose meaning has changed (justice, the soul or mind, cause, and free will) do to a project that hopes to solve the great questions. In each case one name covers several questions, and at least one narrower question persists. The entry argues that the project's definition of a solved question survives, that its list of great questions does not, and that the questions which have kept their meaning are the ones on which the long record of disagreement tells most heavily against it."
+summary: "What four questions whose meaning has changed (justice, the soul or mind, cause, and free will) do to a project that hopes to solve the great questions. In each case one name covers several questions, and at least one narrower question persists. The entry argues that the project's definition of a solved question survives, that its first list of great questions named topics and not questions, and that the questions which have kept their meaning are the ones on which the long record of disagreement tells most heavily against it."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-27
+last_revised: 2026-12-28
 authors: []
 related:
   - justice
@@ -44,6 +44,7 @@ claims:
     claim: "In each of the four cases (justice, soul or mind, cause, free will) one name covers several questions, and at least one narrower question under that name has been asked in the same sense for more than two thousand years. So the line between questions that last and questions that belong to a period runs inside each name and does not separate one name from another."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "The entry on justice distinguishes eight versions and finds that one, why be just if injustice pays and is never found out, recurs (justice-c3)."
       - "The entry on the soul or mind distinguishes nine and finds that one, whether a human being goes on existing after death, recurs (soul-and-mind-c5)."
@@ -58,9 +59,10 @@ claims:
       - "That one name covers a series of problems is Collingwood's point, and that some problems last though none is eternal is Lamb's (2009). What is added is the finding that both hold within each of the four."
     section: names
   - id: changing-questions-c2
-    claim: "A question that is stated only by a name, as most of the project's list of great questions is, cannot be solved in the project's own sense, because that sense requires one set of conditions and the versions under a name have different conditions, some of which exclude one another."
+    claim: "A question that is stated only by a name, as most of the project's first list of great questions was, cannot be solved in the project's own sense, because that sense requires one set of conditions and the versions under a name have different conditions, some of which exclude one another."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "The method essay counts a question as solved only under stated conditions."
       - "Rawls's version of the question of justice has the condition that nobody has authority over others by nature (justice-q3.1). The version answered in the Republic was asked by people who treated that as open, and Plato's answer denies it."
@@ -75,6 +77,7 @@ claims:
     claim: "In each of the four cases the persisting question can be put by describing a situation and asking for a verdict on it, without a definition of the word that names the subject: the wrongdoer who will never be found out, the man about to die, the pilot who was not on board, the patient told that sending for a doctor is useless."
     level: 0
     status: claimed
+    answers: historicism-q1
     premises:
       - "Plato, Republic 359c-361d; Phaedo 70a; Aristotle, Physics 195a11-14; Cicero, On Fate 28-29, as reported in the four entries."
     denied_by: nobody
@@ -87,6 +90,7 @@ claims:
     claim: "In each of the four cases the result that comes nearest to a solution leaves standing a persisting question under the same name, so the number of solved versions can grow without any progress on that question."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "The rules for calculating the effects of interventions are complete, given a causal diagram, and say nothing about what makes an arrow in the diagram true (cause-c4)."
       - "The explanation of life by the organization of bodies removes a premise of an argument for immortality and leaves the question of survival open (soul-and-mind-c6)."
@@ -102,6 +106,7 @@ claims:
     claim: "The explanation that philosophers seem not to agree because the questions keep changing does not cover the persisting questions. For them the long record of disagreement counts against the hope of a solution as fully as it seemed to do before the changes were noticed."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "The explanation works by showing that the later dispute is about something other than what the earlier answers were about."
       - "Whether a wrongdoer who will never be found out has reason to be just, whether we survive death, whether an indispensable condition is a cause, and whether an unforced act suffices for desert have each been disputed in one sense since antiquity (changing-questions-c1)."
@@ -116,6 +121,7 @@ claims:
     claim: "Solving every version of a question that is now known would not finish the inquiry that goes by its name, because new versions have repeatedly been produced by events outside philosophy that no examination of the known versions would have revealed."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Creeds, mechanics, methods of recording the brain, industrial poverty, statistics, and computing machines each brought a new version of one of the four questions, as reported in the four entries."
       - "None of these events follows from the versions that were in use before it."
@@ -128,6 +134,7 @@ claims:
     claim: "The project's method cannot always list the versions of a question first and settle them afterward, because whether two versions are one question can be the very point on which the parties disagree."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "A functionalist holds that a full account of what mental states do would settle the question of experience, and Chalmers holds that it would not (soul-and-mind-c4)."
       - "Whether 'cause' has one sense or two is disputed between those who think an indispensable condition is always a cause and Hall."
@@ -141,6 +148,7 @@ claims:
     claim: "Of the five persisting questions found in the four cases, the project's list of fifteen great questions, as it stood on December 27, 2026, states one, whether anyone is responsible for what they do."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "The row on free will asks, 'Is anyone responsible for what they do?'"
       - "The row on justice asks, 'What makes authority legitimate?', which is not Glaucon's question."
@@ -175,7 +183,7 @@ This project hopes to solve some of the great questions of philosophy. A questio
 
 One might expect the news to be all bad, or, with a little ingenuity, all good. On the first view nobody can solve a question that will mean something else in two hundred years. On the second the changes are welcome, since they explain why philosophers seem never to have settled anything: they did settle things, and then asked something new. The four cases support neither view. They show that the names on the project's list are the wrong things to try to solve. They leave the project's definition of a solved question in place. And under each name they find at least one narrower question that has not changed, for which the second and more cheerful view offers no help.
 
-Whether problems can persist at all, and what Heidegger, Gadamer, and Strauss had to say about it, is the subject of the entry on [historicism](historicism). I take from that entry its account of what a question is. A question arises for anyone who holds certain commitments, which the project calls its conditions, and while the commitments may have dates, the connection between holding them and facing the question [does not](historicism#conditions).
+Whether problems can persist at all, and what Heidegger, Gadamer, and Strauss had to say about it, is the subject of the entry on [historicism](historicism). This entry takes over its account of what a question is. A question arises for anyone who holds certain commitments, which the project calls its conditions, and while the commitments may have dates, the connection between holding them and facing the question [does not](historicism#conditions).
 
 ## The four cases {#cases}
 
@@ -204,13 +212,13 @@ There is also the objection that recurrence proves little where the later author
 
 ## Questions put by a case {#described-cases}
 
-The persisting questions have something in common that I did not expect. **Each of them can be put by describing a situation and asking for a verdict on it, and none of them requires that the word which names the subject be defined first.** A man has a ring that makes him invisible: has he any reason not to steal? Socrates will drink the poison this evening: will he be anywhere tomorrow? The pilot was not on board and the ship was wrecked: did his absence cause the wreck? A sick man is told that it is already settled whether he will recover: is there any point in sending for the doctor?
+The persisting questions have something in common that was not looked for when the cases were chosen. **Each of them can be put by describing a situation and asking for a verdict on it, and none of them requires that the word which names the subject be defined first.** A man has a ring that makes him invisible: has he any reason not to steal? Socrates will drink the poison this evening: will he be anywhere tomorrow? The pilot was not on board and the ship was wrecked: did his absence cause the wreck? A sick man is told that it is already settled whether he will recover: is there any point in sending for the doctor?
 
 "What is justice?" and "What is the soul?" do not work in this way. A person who asks them expects an answer of some kind, and the kind is supplied by what the person already thinks justice or the soul is supposed to do. When that changes, the question changes with it, although the sentence is the same. The entry on [the soul](soul-and-mind#form) makes this explicit: the form of the question is "What is that by which a human being does or undergoes X?", and different periods have put different things for X. David Chalmers has argued on other grounds that disputes over questions of the form "What is X?" are especially likely to be verbal (2011, section 4). The history suggests a second reason to distrust that form, which is that it lets the subject change without notice.
 
-A described situation carries its conditions with it. To feel the force of the ring one needs only to want something that belongs to another person and to live where there are secrets. The conditions of the persisting questions are like that. People die, they leave things undone that would have prevented harm, and they blame one another, under every form of government and every theory of nature so far recorded. Martha Nussbaum made a similar observation about the virtues. She argued that Aristotle fixes the subject of a debate by a sphere of experience that "figures in more or less any human life," so that people of different societies can be understood as giving rival answers to one question (1988). My suggestion differs from hers in one respect. She takes the distribution of scarce goods to be such a sphere, and so would count the question of justice itself as one. In the history that the justice entry records, the question about shares changed a good deal, and the one that stayed the same concerned a particular predicament.
+A described situation carries its conditions with it. To feel the force of the ring one needs only to want something that belongs to another person and to live where there are secrets. The conditions of the persisting questions are like that. People die, they leave things undone that would have prevented harm, and they blame one another, under every form of government and every theory of nature so far recorded. Martha Nussbaum made a similar observation about the virtues. She argued that Aristotle fixes the subject of a debate by a sphere of experience that "figures in more or less any human life," so that people of different societies can be understood as giving rival answers to one question (1988). The suggestion made here differs from hers in one respect. She takes the distribution of scarce goods to be such a sphere, and so would count the question of justice itself as one. In the history that the justice entry records, the question about shares changed a good deal, and the one that stayed the same concerned a particular predicament.
 
-This is a pattern in four cases, and there are reasons not to call it a law. Locke's story of the prince whose consciousness enters the body of a cobbler is a described case, and the question it puts, as Locke meant it, took hold only when certain views about substance and [judgment after death](soul-and-mind#same-person) were combined. So a question can be put by a case and still belong to a period. The verdicts also use words that are themselves disputed: we ask whether the pilot's absence was the *cause*. And there is a literature on whether a thought experiment remains the same one when it is taken over into a new theory, which bears on the matter directly (Bokulich 2001). I offer the pattern as a way of looking for persisting questions, and the [second open problem](#results-and-problems) says how it could be refuted.
+This is a pattern in four cases, and there are reasons not to call it a law. Locke's story of the prince whose consciousness enters the body of a cobbler is a described case, and the question it puts, as Locke meant it, took hold only when certain views about substance and [judgment after death](soul-and-mind#same-person) were combined. So a question can be put by a case and still belong to a period. The verdicts also use words that are themselves disputed: we ask whether the pilot's absence was the *cause*. And there is a literature on whether a thought experiment remains the same one when it is taken over into a new theory, which bears on the matter directly (Bokulich 2001). The pattern is offered as a way of looking for persisting questions, and the [second open problem](#results-and-problems) says how it could be refuted.
 
 ## What it does to "solved" {#solved}
 
@@ -218,7 +226,7 @@ The method essay counts a question as solved when one answer has been proved, or
 
 They do show what it can be applied to. **A question that is stated only by a name cannot be solved in this sense, because the definition asks for one set of conditions and the versions under a name have different sets, some of which exclude one another.** Rawls's version of the question of justice takes citizens to be free and equal, with no one having authority over the others by nature. For the characters of the *Republic* that is an open matter, and Plato's answer denies it. The question what causing consists in asks for an account that uses no causal words, while the question when the effects of an action can be calculated begins from a diagram whose arrows are causal claims. There is no list of conditions for "justice" or for "cause" that would let both versions in and still say enough for an answer to be proved. If only what all versions share is kept, what is left for justice is roughly the old formula of giving each his due, which people who disagree about everything else [all accept](justice#due).
 
-The method essay says that the conditions of its fifteen questions have not yet been written down. The cases explain why that could not have been done as a matter of tidying up. Before the conditions of an entry on the list can be stated, somebody has to choose a version, and the choice needs a reason, because it decides which problem gets the effort.
+When this entry was first written, the method essay listed fifteen questions and said that their conditions had not yet been written down. The cases explain why that could not have been done as a matter of tidying up. Before the conditions of an item on such a list can be stated, somebody has to choose a version, and the choice needs a reason, because it decides which problem gets the effort.
 
 It should also be said which version a claim to have solved something is about. If the project's editor accepts the proposal that the entry on cause makes, the ledger will one day record that a question about interventions is proved. A headline saying that the question of causation had been solved would then be false, though every line in the ledger was true.
 
@@ -226,7 +234,7 @@ It should also be said which version a claim to have solved something is about. 
 
 The fourth and fifth columns of the table above can be read together. **In each of the four cases the result that comes nearest to a solution leaves standing a persisting question under the same name, so that the number of solved versions can grow without any progress on that question.** The completeness proof for Pearl's rules starts from a causal diagram and cannot say what makes its arrows true, still less whether an absence deserves one. Biology explained what makes a body alive, and thereby removed a premise from the last argument of the *Phaedo*, without showing either that Socrates survived or that he did not. The theorem on fair prediction says that certain standards conflict and leaves it to us to choose among them.
 
-Chalmers made the general observation in 2015. Fields that split off from philosophy "have not always answered the big philosophical questions that preceded them," and his example is that psychology "has not done much to settle the mind–body problem" (section 6.1). When Stoljar's more hopeful account was discussed online in 2017, a commenter, Bharath Vallabha, called this kind of success "a pyrrhic victory." I think that is too harsh, because the solved versions were real questions and the people who asked them wanted the answers. The danger is in the counting. A project that reports how many questions it has solved will be drawn to the versions that can be made precise, and the cases suggest that making a version precise often consists in taking as given what the persisting question asks about.
+Chalmers made the general observation in 2015. Fields that split off from philosophy "have not always answered the big philosophical questions that preceded them," and his example is that psychology "has not done much to settle the mind–body problem" (section 6.1). When Stoljar's more hopeful account was discussed online in 2017, a commenter, Bharath Vallabha, called this kind of success "a pyrrhic victory." That seems too harsh, because the solved versions were real questions and the people who asked them wanted the answers. The danger is in the counting. A project that reports how many questions it has solved will be drawn to the versions that can be made precise, and the cases suggest that making a version precise often consists in taking as given what the persisting question asks about.
 
 Free will is a partial exception, and an encouraging one. The question whether effort is useless if the future is settled has lasted since the Hellenistic period, and Chrysippus's reply to it is good: the sick man's recovery may be settled *through* his sending for the doctor. The entry on free will argues that [the reply holds](free-will#idle) whether the future is thought to be settled by truth, fate, God, or physics. So a persisting question can receive an answer that serves every later version. The same case shows how little an answer may do to end a dispute, since Bramhall was still pressing the idle argument against Hobbes some nineteen centuries later.
 
@@ -248,7 +256,7 @@ The four cases bear this out for the dated versions. How foreknowledge leaves us
 
 **The explanation does not cover the persisting questions. If Glaucon's question is the one we still ask, then the answers of Plato, Hobbes, and Hume were answers to our question, and we are not convinced by them. For such questions the long record of disagreement counts against the hope of a solution as fully as it seemed to before the changes were noticed.** The same is true of survival, of indispensable conditions, and of desert. Peter Slezak (2018) criticizes Stoljar on the ground that the controversies in the philosophy of mind are essentially unchanged since the seventeenth century. The soul entry's findings do not support so general a statement, but they leave the objection standing for part of the subject.
 
-This is, I think, the most serious thing that the four cases do to the project, and it comes from the questions that have *not* changed. The project cannot take credit for having found persisting questions and also explain past failure by saying that the questions kept moving. For each question it takes up, it has to say which of the two it is dealing with.
+This is probably the most serious thing that the four cases do to the project, and it comes from the questions that have *not* changed. The project cannot take credit for having found persisting questions and also explain past failure by saying that the questions kept moving. For each question it takes up, it has to say which of the two it is dealing with.
 
 What can be said on the other side is limited. The record was made by people without the project's means, and some of the conditions of these questions were first stated exactly in recent times. Whether that makes a difference is what the project is meant to find out, and it cannot be assumed in advance. One can add that the persisting questions are small enough to be worked on. "Why should someone be just who will never be found out?" has [four conditions](justice#results-and-problems), at least two of which have been denied, and a determined effort could be made against any one of them. Nobody could say what a determined effort against "What is justice?" would consist in.
 
@@ -258,7 +266,7 @@ It would be tidy if each version of a question arose from the answer to the one 
 
 **So if every known version of one of these questions were solved, the inquiry that goes by its name would still not be finished, since the next version may come from an event that no examination of the known ones would reveal.** The great questions, taken as names, cannot be closed. Hans Blumenberg described the opposite pressure, in which an age inherits a question from its predecessor without the beliefs that gave rise to it and feels bound to answer it all the same. "In history," he wrote, "the price we pay for our great critical freedom in regard to the answers is the nonnegotiability of the questions" (1966 [1983: 69]). A project that begins from a list of traditional questions should ask about each item whether it is there because we have the question or only because we have the list.
 
-A Thomist will object that all versions of the question about the soul are parts of one inquiry into the form of a human being, and that whoever settled the central question would have settled whatever came later. If there is such a central question for any of the four names, the claim is false for that name. The entry on the soul treats the matter as [open](soul-and-mind#one-thing), and what I have said depends on its not having been shown.
+A Thomist will object that all versions of the question about the soul are parts of one inquiry into the form of a human being, and that whoever settled the central question would have settled whatever came later. If there is such a central question for any of the four names, the claim is false for that name. The entry on the soul treats the matter as [open](soul-and-mind#one-thing), and the argument here depends on its not having been shown.
 
 Language models belong in this section as well as in the list of people and things that might answer the questions. They are an event outside philosophy of the kind that has produced new versions before. "Can it think?" and "Is the score fair?" are already being asked in senses that need sorting, and a project which uses such machines to settle old questions should expect them to be raising new ones in the meantime.
 
@@ -272,11 +280,11 @@ The register can still be made, provided that it is treated as provisional and s
 
 ## The project's own list {#list}
 
-The method essay's [list of fifteen]({{ "/method/" | relative_url }}#great-questions) gives each topic a question. The row on justice asks "What makes authority legitimate?" The figures for expert opinion beside it, 44 percent for egalitarianism, 27 for communitarianism, and 13 for libertarianism, come from a survey item on political philosophy and mainly concern another version, what a society owes its members. The first draft of this entry pointed out the mismatch, and the row was corrected the same day. It now says that the figures concern political philosophy in general and that there is none for legitimacy. The row on "Time, cause and existence" asks for "the basic structure of reality" and reports opinion about time. Neither row mentions the hidden wrongdoer or the indispensable condition.
+The method essay's [list of fifteen]({{ "/method/" | relative_url }}#great-questions) puts a question beside each topic. Until December 28, 2026 it called the fifteen items questions, and this section examines the table as it stood then. The row on justice asks "What makes authority legitimate?" The figures for expert opinion beside it, 44 percent for egalitarianism, 27 for communitarianism, and 13 for libertarianism, come from a survey item on political philosophy and mainly concern another version, what a society owes its members. The first draft of this entry pointed out the mismatch, and the row was corrected the same day. It now says that the figures concern political philosophy in general and that there is none for legitimacy. The row on "Time, cause and existence" asks for "the basic structure of reality" and reports opinion about time. Neither row mentions the hidden wrongdoer or the indispensable condition.
 
-**Of the five persisting questions that the four entries found, the list states one, "Is anyone responsible for what they do?"** It may be said to touch on a second, since the row on God and meaning quotes Kant's "What may I hope?", and Kant hoped for a future life. A reader might also find Glaucon's question somewhere in "What ought we to do?", though he grants what we ought to do and asks for a reason to do it.
+**Of the five persisting questions that the four entries found, the list stated one, "Is anyone responsible for what they do?"** It may be said to touch on a second, since the row on God and meaning quotes Kant's "What may I hope?", and Kant hoped for a future life. A reader might also find Glaucon's question somewhere in "What ought we to do?", though he grants what we ought to do and asks for a reason to do it. On December 28, after the project's editor had decided that the fifteen are topics, the essay added a [list of versions]({{ "/method/" | relative_url }}#versions) written down so far, and all five persisting questions now appear there or fall under a version that does.
 
-The first of the list's four tests for a great question is that it is old. For the names the test is empty, because a name is as old as its oldest version. For the versions it would be informative, and most of the versions the list has in mind would fail it. That need not be a reason to drop them. Whether a machine can understand is a recent question and an urgent one. But the project should then say that it works on it because it is urgent.
+The first of the list's four tests for a great question is that it is old. For the names the test is empty, because a name is as old as its oldest version. For the versions it would be informative, and most of the versions the list has in mind would fail it. That need not be a reason to drop them. Whether a machine can understand is a recent question and an urgent one. But the project should then say that it works on it because it is urgent, and the essay now requires that.
 
 ## Objections {#objections}
 
@@ -284,13 +292,13 @@ The first of the list's four tests for a great question is that it is old. For t
 
 *The persisting questions are products of abstraction.* Collingwood might say that Glaucon's question and the fool's look alike only because their settings have been removed. Some abstraction is unavoidable, since otherwise no two people would ever have asked the same thing. The claim can be checked by looking at the answers. An answer that satisfied Glaucon would satisfy the fool about the same conduct, and Epicurus's answer about death, if true, tells us what we want to know. If the likeness were produced by leaving things out, the old answers should miss.
 
-*The persisting questions are not the great ones.* It may be said that whether a pilot's absence caused a wreck is a puzzle, and that philosophy's great questions are the large ones that change. There is something in this about cause, where the persisting dispute is narrower than the interest that people have taken in the subject. For the other three I think the reverse is true. Whether there is any reason to be good when nobody will know, whether we die altogether, and whether anyone deserves to suffer for what they did are what most people outside philosophy would give as examples of its questions.
+*The persisting questions are not the great ones.* It may be said that whether a pilot's absence caused a wreck is a puzzle, and that philosophy's great questions are the large ones that change. There is something in this about cause, where the persisting dispute is narrower than the interest that people have taken in the subject. For the other three the reverse seems to be true. Whether there is any reason to be good when nobody will know, whether we die altogether, and whether anyone deserves to suffer for what they did are what most people outside philosophy would give as examples of its questions.
 
 *If names cannot be solved, the project has failed.* It has failed if its aim was to close topics. Its published aim is to solve questions under stated conditions, and it says that it expects most of them not to be solved. What the four cases take away is the thought that a solved version would be, in small, the solution of the great question whose name it shares.
 
 ## What the project should change {#changes}
 
-These are proposals to the project's editor and to those who maintain the method essay. On December 27, 2026 the method essay adopted the third and made the correction asked for in the eighth. The others are open. The first two extend proposals in the entry on [historicism](historicism#changes).
+These proposals were made to the project's editor and to those who maintain the method essay, and all eight have been taken up. The editor decided on the first two on December 28, 2026. The others were adopted by those who maintain the essay, the third and the eighth on December 27 and the rest on December 28, and the editor may reverse them. The first two extend proposals in the entry on [historicism](historicism#changes).
 
 1. Treat the fifteen items on the list as topics. Under each, list the versions of the question with their dates and conditions, and mark which the project is working on and why.
 2. Have each claim in the ledger name the version of the question that it answers.

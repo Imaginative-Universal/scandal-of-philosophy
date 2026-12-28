@@ -4,7 +4,7 @@ slug: justice
 summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares depends on modern beliefs, and that Rawls's version excludes some answers without calling them false."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-27
+last_revised: 2026-12-28
 authors: []
 related:
   - cause
@@ -92,6 +92,7 @@ claims:
       - "The definition of justice in the Republic says nothing directly about economic shares (Santas 2018), so the result depends on counting the city as part of the answer."
       - "That entailment between questions need not be symmetrical is a familiar formal point (Groenendijk and Stokhof 1984). What is claimed is its application."
     section: test-applied
+    answers: [historicism-q1]
   - id: justice-c2
     claim: "A question can change although nothing changes in what would make an answer to it true, because a requirement is added that an answer must meet besides being true. Rawls's question of 1993 is an example: Plato's answer would settle it if true, and Rawls excludes that answer without claiming that it is false."
     level: 2
@@ -103,6 +104,7 @@ claims:
       - "The word 'free and equal' in Rawls's question may already assume that Plato is wrong, so that they disagree about a condition of the question."
       - "It may be that the later question should be stated so that acceptability is part of its content, and then the change is in what makes an answer true after all."
     section: admissible
+    answers: [historicism-q1]
   - id: justice-c3
     claim: "Collingwood's pair of books, the Republic and Leviathan, contains a question that is asked in both: why a person who would gain by injustice and would not be harmed for it should be just. So the pair does not support his general conclusion that such texts share no question, whatever is true of their theories of the state."
     level: 5
@@ -117,6 +119,7 @@ claims:
       - "Hobbes knew the Republic, so the recurrence may show influence and not the persistence of a problem."
       - "The kinship of the shepherd, the fool, and the knave is already in print (Vanderschraaf 2010, 2018). Only its use against Collingwood is claimed."
     section: recurs
+    answers: [historicism-q1]
   - id: justice-c4
     claim: "Hobbes's reply to the fool does not answer the question in Glaucon's form, because it depends on the chance that the injustice will be found out."
     level: 1
@@ -129,6 +132,7 @@ claims:
       - "Hobbes may be denying that such a case can ever be known in advance, so that the stipulation is idle for anyone who has to act."
       - "The point is familiar in the literature on Hobbes and is not new here (see Hoekstra 1997)."
     section: recurs
+    answers: [justice-q1]
   - id: justice-c5
     claim: "The meaning of the question changed within the Republic, from conduct toward others to the order of a soul, and readers of very different periods noticed the change and rejected the second meaning. So differences in what is asked do not follow the borders between periods."
     level: 5
@@ -139,6 +143,7 @@ claims:
     objections:
       - "Plato argues that the two coincide (442e-443a), and if he is right the meaning has been explained and not changed. Sachs (1963) holds that the argument has a gap."
     section: changed-subject
+    answers: [historicism-q1]
   - id: justice-c6
     claim: "The social question depends on three beliefs held together: that a society's shares depend on arrangements people could change, that those who keep up the arrangements answer for them, and that people have a claim to a share as members. Each can be found separately before 1700, and what is recent is the combination."
     level: 5
@@ -152,6 +157,7 @@ claims:
       - "A single earlier text that holds all three would refute the claim, and only a few texts were examined."
       - "The date is Fleischacker's result. The entry adds only its statement in terms of conditions."
     section: social-dated
+    answers: [historicism-q1, justice-q2]
   - id: justice-c7
     claim: "Hayek's argument that only conduct can be just or unjust does not dissolve the social question, because making and enforcing the rules of property, inheritance, and tax is conduct, and the pattern of shares that a set of rules can be expected to produce may be held against it."
     level: 3
@@ -165,6 +171,7 @@ claims:
     objections:
       - "The argument is already in print (Lister 2013) and is not new here."
     section: hayek
+    answers: [justice-q2]
   - id: justice-c8
     claim: "That every version uses the formula of giving each his due does not show that the versions share a question, because parties who disagree about every case, such as Aristotle's democrats and oligarchs, all accept the formula."
     level: 2
@@ -177,6 +184,7 @@ claims:
     objections:
       - "That the formula is empty is an old charge (Kelsen 1957). A defender of one lasting question need not rest it on the formula."
     section: due
+    answers: [historicism-q1]
   - id: justice-c9
     claim: "The versions differ in what counts as having answered them as well as in what they ask: a verdict in the case, a reason that a tempted person could act on, a direction to change something, or terms that people who disagree could accept. A true definition of justice would be enough for hardly any of them."
     level: 5
@@ -187,6 +195,7 @@ claims:
     objections:
       - "One can separate the truth of an answer from its use, and hold that only the first belongs to philosophy."
     section: practical
+    answers: none
 problems:
   - id: justice-p1
     question: "Did any author before 1700 hold together the three conditions of the social question?"
@@ -226,16 +235,29 @@ questions:
       - "An injustice can sometimes go undetected and unpunished by anyone, including a god (Glaucon by stipulation; denied by many theists)."
       - "A person has reason to do what is good for that person (Plato, Aristotle, Hobbes)."
       - "That an act is unjust does not by itself show that the person has most reason to avoid it (Glaucon; denied by Prichard 1912 or by a view close to Prichard's)."
+      - "An answer has to be a reason that a person could have in view and act on when the occasion for injustice arises, besides being true (this entry's reading of Glaucon and of Hobbes's fool)."
+    case: "A person who is thought to be just could take what belongs to someone else, would profit by it, and will never be found out by anyone."
     held: disputed
     outcome: open
+    topic: [justice, right-action]
+    dated: "Plato, Republic 358b to 367e, about 375 BCE, in the speeches of Glaucon and Adeimantus."
+    persisted: "yes"
+    kind: practical
+    worked_on: false
   - id: justice-q2
     question: "Are the shares that a society gives its members just?"
     conditions:
       - "The shares depend on arrangements that people could change (Mill, Rawls)."
       - "Those who make and keep up the arrangements are answerable for the shares that result (Mill, Rawls; denied by Nozick, and by Hayek of the shares taken apart from the rules)."
       - "People have a claim to a share as members of the society, and not only a need that others would do well to relieve (Rawls; denied by Smith and Nozick)."
+      - "An answer has to show what, if anything, ought to be changed and by whom, besides being true (this entry's reading)."
     held: disputed
     outcome: open
+    topic: [justice]
+    dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry is Mill, Utilitarianism, ch. 5 (1861)."
+    persisted: "yes"
+    kind: practical
+    worked_on: false
     condition_links:
       - condition: 2
         relation: same
@@ -246,8 +268,14 @@ questions:
       - "Citizens are free and equal, so that no one has authority over the others by nature (Rawls; denied by Plato and Aristotle)."
       - "Reasonable people will go on disagreeing about the good (Rawls)."
       - "The use of political power has to be justified to those subject to it in terms that they could accept (Rawls; denied by Plato)."
+      - "An answer has to be one that citizens of different convictions could each accept, besides being true (Rawls 1993)."
     held: disputed
     outcome: open
+    topic: [justice]
+    dated: "Rawls, A Theory of Justice (1971), and in the form that stresses lasting disagreement, Political Liberalism (1993), p. 4."
+    persisted: "yes"
+    kind: practical
+    worked_on: false
 ---
 
 The question "What is justice?" is the usual example of a question that philosophy has always asked. It is also a good example of one whose meaning has changed. When Socrates puts it in Plato's *Republic*, the people he is talking to want to know whether a person who could get away with injustice would have any reason to avoid it. When John Rawls takes it up in 1971, he wants to know by what principles a society should distribute rights, opportunities, and income. A reader who has been persuaded by Rawls may still have no answer for Plato's characters, and Rawls says so himself.
@@ -464,7 +492,7 @@ Several of the versions are practical questions, and that affects what it would 
 
 Consider what would count as success in each case. Hesiod's question is answered case by case, by a court that does its work. No theory would do instead, and none is needed to recognize a bribed judge. Glaucon asks for a reason, and it has to be one that a person could have in view and act on when a good opportunity for injustice arose. An argument that is sound, but which nobody who was tempted could keep before his mind, would tell us that justice is better and would leave Glaucon's practical difficulty where it was. The social question asks whether to change something. An answer to it that does not say what is to be done, and by whom, is incomplete by its own standard. Rawls's asks for a basis on which people can live together, and so an answer that they do not in fact come to accept has partly failed, even if they ought to accept it.
 
-**So the versions differ in what they ask and also in what it takes to have answered them, and the second difference is easily hidden by the common form "What is justice?"** The form suggests a definition. A definition was wanted in Book I of the *Republic*, where the immediate purpose was to refute Thrasymachus. Among the later versions, a definition would be enough for hardly any.
+**So the versions differ in what they ask and also in what it takes to have answered them, and the second difference is easily hidden by the common form "What is justice?"** In the ledger each of the three versions listed there has a condition of this kind added to the others. For Glaucon's it is a fifth, beside the [four](#glaucon) that explain how the question arises. Someone who rejects a condition of the first kind has no such question. Someone who rejects one of the second kind still has the question and will accept more things as answers to it. The common form suggests a definition. A definition was wanted in Book I of the *Republic*, where the immediate purpose was to refute Thrasymachus. Among the later versions, a definition would be enough for hardly any.
 
 ## What has been settled {#solved}
 
@@ -475,6 +503,14 @@ Cephalus's definition is refuted. The mad friend is a counterexample that its pr
 Glaucon's question is open. The answers on offer either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
 
 The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do, which became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
+
+### The versions on record {#on-record}
+
+Justice is one of the topics on the project's list, and three of the eight versions are recorded in the ledger as questions with conditions of their own. They are Glaucon's, the social question, and Rawls's. The [method essay]({{ "/method/" | relative_url }}) describes the topic by the question "What makes authority legitimate?" Of the three only Rawls's is close to that. Glaucon's has as much to do with the topic of right action, since it asks what reason there is to do what is right.
+
+The ledger says of all three that their conditions are disputed. This is judged for philosophers now writing on ethics and political philosophy, from the denials cited in this entry: Prichard's of the fourth condition of the first question, Nozick's and Hayek's of the second condition of the social question, and those of people who hold, with Plato, that knowledge of the good gives a claim to rule. No count of present opinion on the conditions was found. Someone who holds that the shares in a society answer to no one, or that need gives no claim, has no social question to answer. For someone who denies that citizens are equal in authority, or that power must be acceptable to those under it, Rawls's question is replaced by the question who ought to rule.
+
+Each of the three is still asked in the sense it had at its date, though the dates are far apart. For Glaucon's the evidence is given [above](#recurs). It consists of three authors and not of a continuous record, and Collingwood would not count them as asking one question. The social question has been asked since the nineteenth century, and Rawls's since 1971. So the age of the problem of justice is a reason for working only on the first. The project is not at present working to solve any of the three. If it takes one up, the first is the best candidate, because it can be put by describing a case, without a definition of justice, and because philosophers of distant periods have answered it differently.
 
 ## The question put to machines {#machines}
 

@@ -3,6 +3,7 @@
 <li{% if include.anchor %} id="{{ c.id }}"{% endif %}{% if c.withdrawn %} class="withdrawn"{% endif %}>
 <p class="stance">{% include md.html text=c.claim %}</p>
 <p class="more">{% if c.withdrawn %}<span class="state">Withdrawn</span>{% else %}<span class="state">{{ c.status | capitalize }}</span>{% if c.denied_by == "nobody" %} · <span class="uncontested">Denied by nobody, so not counted as progress</span>{% elsif site.data.denials.not_counted contains c.id %} · <span class="uncontested">Not counted as progress until a quotation shows who denies it</span>{% elsif site.data.denials.in_part contains c.id %} · <span class="uncontested">Denied only in part, so not counted as progress</span>{% endif %}{% endif %} · {{ kinds[c.level] }} · {% if include.entry %}In <a href="{{ include.entry.url | relative_url }}#{{ c.id }}">{{ include.entry.title | smartify }}</a>{% else %}<a href="#{{ c.section }}">Argued here</a>{% endif %} · {{ c.id }}</p>
+{% if c.answers and c.answers != "none" %}<p class="more">Answers {% assign answers = c.answers | join: "," | split: "," %}{% include ledger_refs.html refs=answers %}</p>{% endif %}
 {% unless include.entry %}
 {% if c.premises.size > 0 %}<p class="label">Premises</p><ul>{% for p in c.premises %}<li>{% include md.html text=p %}</li>{% endfor %}</ul>{% endif %}
 {% if c.other_reading %}<p class="label">Reading on which the contradiction disappears</p><ul><li>{% include md.html text=c.other_reading %}</li></ul>{% endif %}

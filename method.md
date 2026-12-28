@@ -7,7 +7,7 @@ permalink: /method/
 summary: Why philosophy has not converged on answers, what would count as solving one of its questions, and the method and checks this project uses to try.
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-28
 authors: []
 related: [external-world, language-and-truth, truth, quaestio-external-world]
 ---
@@ -98,7 +98,7 @@ The list of defensible positions on a question is stable when further rounds of 
 
 A question can also stop being asked because its conditions are no longer held, although nobody has shown any of them to be false. The project records such a question as abandoned and does not count it as solved. It remains open for anyone who holds the conditions, and it becomes dissolved only when someone supplies the argument that one of them is false.
 
-The reference to conditions, and the record of abandoned questions, were added on December 27, 2026. The entry on [historicism](historicism#solved) had objected that a list of positions which survives every attack may show only that nobody is any longer questioning the concepts in which the positions are stated. On the earlier definition, a question that had been answered and a question that had stopped being asked could look the same. The entry first proposed a fourth kind of solution, for questions that have been superseded, and withdrew it after the objection that a question would then count as solved once its assumptions went out of fashion. The project’s editor adopted the present form. The conditions of the questions listed [below](#great-questions) have not yet been written down, and until they are, none of those questions can be called solved in this sense.
+The reference to conditions, and the record of abandoned questions, were added on December 27, 2026. The entry on [historicism](historicism#solved) had objected that a list of positions which survives every attack may show only that nobody is any longer questioning the concepts in which the positions are stated. On the earlier definition, a question that had been answered and a question that had stopped being asked could look the same. The entry first proposed a fourth kind of solution, for questions that have been superseded, and withdrew it after the objection that a question would then count as solved once its assumptions went out of fashion. The project’s editor adopted the present form. Conditions have so far been written down only for the versions listed [below](#versions). Only a question whose conditions are written down can be called solved in this sense, and none has been.
 
 Until December 27, 2026 this section also counted a classified question as solved, on the model of mathematical problems that count as solved once every case has been classified. On that day the editor ruled that classification alone does not count as solving a question. The outcome is still recorded under the same name. A classified question becomes solved only if one of its surviving answers is later proved or one of its conditions is shown to be false.
 
@@ -237,17 +237,19 @@ Every claim in the ledger has one of five statuses, and a claim has to pass thro
 
 ## The great questions {#great-questions}
 
-The list below has fifteen questions. Each meets four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
+The list below has fifteen topics. A topic is a name, such as justice or free will, under which more than one question has been asked. Each topic was chosen by four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
 
 It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list.
 
-The entry on [questions that change](changing-questions#list) examined four names on the list on December 27, 2026: justice, the soul or mind, cause, and free will. In each of the four, one name covers several questions with different conditions, and at least one narrower question has persisted. Whether the same holds for the rest of the list has not been tested. The entry proposes that the fifteen be treated as topics, each with its dated versions, and that every claim name the version it answers. That proposal has not been decided. One of its points has been adopted, since it follows from the definition of “solved”: when a question is reported as proved or dissolved, the report names the version that was answered and says what remains open under the same name, and no count of solved questions is given without this. The entry also found that the row on justice below set figures about political philosophy in general beside a question about legitimacy, and the row now says so.
+Until December 28, 2026 this section called the fifteen items questions. The entry on [questions that change](changing-questions#list) examined four of the names: justice, the soul or mind, cause, and free will. In each of the four, one name covers several questions with different conditions, and at least one narrower question has persisted. Whether the same holds for the rest of the list has not been tested. The entry proposed that the fifteen be treated as topics, and on December 28, 2026 the editor decided that they are. Under each topic the project lists versions. A version is one question as it was put at a certain date under stated conditions. It is what the definition of [“solved”](#solved) applies to, and a topic has no outcome of its own, because the versions under one name have different conditions. Every claim in the ledger is to name the version it answers, and the entries are adding this to their records.
+
+The essay adopted the entry’s other proposals with that decision, and the editor may reverse any of them. For each version the record says whether the question has gone on being asked in the same sense. If it has, the changing of questions cannot be used to explain why it is unsolved. If it has not, its age cannot be given as the reason for working on it, and the record gives the reason. A practical question, one about what to do, lists among its conditions what an answer has to do besides being true. The list of versions under a topic stays open, and the record says who disputes that two versions are different questions, since that can be the very point at issue. In choosing a version to work on, the project looks first for a described case on which philosophers of distant periods have disagreed, such as the wrongdoer who will never be found out, and it prefers the question which that case puts to the name under which the question is filed. When a version is reported as proved or dissolved, the report names it and says what remains open under the same topic, and no count of solved questions is given without this. The entry also found that the row on justice below set figures about political philosophy in general beside a question about legitimacy, and the row now says so.
 
 ![Diagram of the fifteen questions in four layers. Language, truth and method: meaning, truth, method. Knowledge and reality: external world, induction and laws, mathematics and the a priori, time, cause and being. Mind: machine thinking, consciousness, the self, free will. Value: moral facts, right action, justice, God and meaning. Each question is marked high, medium, or low for openness to progress.]({{ "/assets/img/method/great-questions.png" | relative_url }})
 
-In the diagram, the answer to a question depends mostly on the questions in the layer above it, so work should begin near the top. The table adds the dependencies that the diagram leaves out.
+In the diagram, the answer to a question depends mostly on the questions in the layer above it, so work should begin near the top. The table adds the dependencies that the diagram leaves out. The question printed beside each topic is the one this essay first set there. It is not a dated version, and the versions written down so far are listed [after the table](#versions).
 
-| Question | Why it belongs | Expert opinion | Depends on | Prospects for progress |
+| Topic | Why it belongs | Expert opinion | Depends on | Prospects for progress |
 | --- | --- | --- | --- | --- |
 | **Meaning.** How do words and thoughts come to be about anything? | Every other question is stated in language | Content externalism 58%, internalism 26% | None | High: language models are a direct test |
 | **Truth.** Is truth more than what a community accepts? | Decides whether any answer here can be right | Correspondence 51%, deflationary 25%, epistemic 10% | Meaning | High: the question formalizes more readily than any other, and the pilot is done |
@@ -270,6 +272,27 @@ The first two questions are a good place to start. Between them they cover meani
 Consciousness is probably the question on which most depends for AI, but there is no agreed evidence that could decide between theories of it. For now the project should limit itself to setting out what each theory implies about AI systems and which plausible claims each theory has to deny.
 
 Philosophers have disagreed about which questions come first: Descartes began from knowledge, Aristotle from being, and much twentieth-century philosophy from language. The diagram uses a narrower test. One question depends on another when its main arguments use a premise that belongs to the other, which means that the dependencies can later be computed from the ledger.
+
+### Versions written down so far {#versions}
+
+The table lists the versions that had been written down with their conditions by December 28, 2026. The conditions are in the entries named, and the entries can add versions at any time.
+
+| Topic | Versions, by their IDs |
+| --- | --- |
+| Truth | language-and-truth-q1: is language the ultimate being behind external reality and consciousness, and is truth an illusion that language produces? ([language and truth](language-and-truth)) |
+| Method | historicism-q1: do the questions of philosophy stay the same from one period to another, so that an answer can be a result that lasts? ([historicism](historicism)) |
+| External world | external-world-q1: can I know that anything exists besides my own mind, and can this be proved to someone who doubts it? external-world-q2: is what exists besides my representations what I take it to be? ([external world](external-world)) |
+| Time, cause and existence | cause-q1: in what does one thing’s causing another consist, stated without any causal notion? cause-q2: when can the result of an action be calculated from observations made without acting? cause-q3: is something without which the effect would not have happened for that reason a cause of it? ([cause](cause)) |
+| Machine thinking | consciousness-q4: does a language model of the present kind have experience? ([consciousness](consciousness)) |
+| Consciousness | consciousness-q1: how could a physical description of a living body explain that there is experience when certain processes go on in it? consciousness-q2: which systems have experience? consciousness-q3: why do people judge that experience cannot be explained in physical terms? ([consciousness](consciousness)) Also soul-and-mind-q2, printed under the self. |
+| The self | soul-and-mind-q1: does a human being go on existing after death? soul-and-mind-q2: is there one thing by which a human being lives, thinks, has experience, and is the same person over time? soul-and-mind-q3: what makes a later being answerable, as the same person, for what an earlier one did? ([soul and mind](soul-and-mind)) |
+| Free will | free-will-q1: does anyone deserve praise or blame for what they do? free-will-q2: if what will happen is already settled, are effort, advice, and blame useless? ([free will](free-will)) |
+| Justice | justice-q1: why should someone be just when injustice would pay and would never be found out? justice-q2: are the shares that a society gives its members just? justice-q3: on what principles could free and equal citizens agree, given that they will go on disagreeing about how to live? ([justice](justice)) |
+| Right action | justice-q1, printed under justice |
+| God and meaning | soul-and-mind-q1, printed under the self |
+| Meaning; Induction and laws; Mathematics and the a priori; Moral facts | None yet |
+
+The entries on the soul and mind and on justice have placed their versions themselves. The placing of the others is this essay’s and has not been confirmed by their entries. The date at which each version was first put, and whether it has lasted, are argued in the entries, and the entries are adding both to their records in a fixed form. No version has been written down for the four topics in the last row, among them induction, which this essay names as a topic to take up next. Every version in the table is open.
 
 ## The first two questions {#first-two}
 
@@ -354,7 +377,7 @@ Even if most questions end classified, the project will have learned something, 
 
 ## How the project works and what has not been checked {#transparency}
 
-The project’s goal is to solve the questions listed above where they can be solved, and otherwise to establish which positions remain defensible and what each of them has to deny. This section describes how the work is done at present and where it falls short of the method set out above.
+The project’s goal is to solve the questions under the topics listed above where they can be solved, and otherwise to establish which positions remain defensible and what each of them has to deny. This section describes how the work is done at present and where it falls short of the method set out above.
 
 The entries, including this essay, are drafted by Claude, an AI model made by Anthropic. A human editor chooses the questions, reads the drafts, asks for revisions, and makes the determinations at step 6. No entry has yet been reviewed by a philosopher outside the project.
 
