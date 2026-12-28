@@ -193,7 +193,7 @@ questions:
     outcome: open
     topic: [time-cause-existence]
     dated: "Hume, A Treatise of Human Nature 1.3.14 (1739), who calls it an absurdity to use efficacy, agency, power, or productive quality in defining one another."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: false
   - id: cause-q2
@@ -206,7 +206,7 @@ questions:
     outcome: open
     topic: [time-cause-existence]
     dated: "Pearl, 'Causal Diagrams for Empirical Research' (1995). Wright, 'Correlation and Causation' (1921), had calculated from diagrams on narrower assumptions."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: false
   - id: cause-q3

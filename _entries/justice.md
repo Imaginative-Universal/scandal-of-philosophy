@@ -157,7 +157,7 @@ claims:
       - "A single earlier text that holds all three would refute the claim, and only a few texts were examined."
       - "The date is Fleischacker's result. The entry adds only its statement in terms of conditions."
     section: social-dated
-    answers: [historicism-q1, justice-q2]
+    answers: [historicism-q1]
   - id: justice-c7
     claim: "Hayek's argument that only conduct can be just or unjust does not dissolve the social question, because making and enforcing the rules of property, inheritance, and tax is conduct, and the pattern of shares that a set of rules can be expected to produce may be held against it."
     level: 3
@@ -241,7 +241,7 @@ questions:
     outcome: open
     topic: [justice, right-action]
     dated: "Plato, Republic 358b to 367e, about 375 BCE, in the speeches of Glaucon and Adeimantus."
-    persisted: "yes"
+    persisted: lasting
     kind: practical
     worked_on: false
   - id: justice-q2
@@ -255,7 +255,7 @@ questions:
     outcome: open
     topic: [justice]
     dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry is Mill, Utilitarianism, ch. 5 (1861)."
-    persisted: "yes"
+    persisted: lasting
     kind: practical
     worked_on: false
     condition_links:
@@ -273,7 +273,22 @@ questions:
     outcome: open
     topic: [justice]
     dated: "Rawls, A Theory of Justice (1971), and in the form that stresses lasting disagreement, Political Liberalism (1993), p. 4."
-    persisted: "yes"
+    persisted: lasting
+    kind: practical
+    worked_on: false
+  - id: justice-q4
+    question: "If equals should have equal shares, in what respect must people be equal?"
+    conditions:
+      - "Something is to be divided among people by a rule that applies to all of them (Aristotle, Nicomachean Ethics 1130b30-32)."
+      - "A just division gives equal shares to those who are equal in the respect that matters (Aristotle 1131a25-29; Sen; denied by Nozick 1974: 153, for whom it depends on how the holdings came about)."
+      - "People who are equal in one respect are unequal in others, so that different measures give different shares (Aristotle, Politics 1282b21-1283a; Sen 2009: 12-15)."
+      - "An answer has to be a measure that whoever makes the division can apply, besides being true (this entry's reading)."
+    case: "There is one good flute, and it can go to the person who plays best, to the one who has nothing else, or to the one who made it (Sen 2009: 12-13; Aristotle's flutes at Politics 1282b31-1283a3 are the older form)."
+    held: disputed
+    outcome: open
+    topic: [justice]
+    dated: "Aristotle, Nicomachean Ethics V.3 and Politics III.12, about 340 BCE."
+    persisted: lasting
     kind: practical
     worked_on: false
 ---
@@ -282,7 +297,7 @@ The question "What is justice?" is the usual example of a question that philosop
 
 Both sides of the modern argument about whether philosophical questions last have used this case. Leo Strauss, who thought that they do, wrote that "the fundamental problems, such as the problems of justice, persist or retain their identity in all historical change" (1953: 32). R. G. Collingwood, who thought that they do not, took as his example the political theory of the *Republic* and of Hobbes's *Leviathan*. They do not give two accounts of one thing, he said, "because Plato's 'state' is the Greek *polis*, and Hobbes' is the absolutist state of the seventeenth century" (1939, ch. VII, as Strauss read it to a class in 1961). The entry on [historicism](historicism#persistence) considers the dispute in general. This one goes through the case.
 
-It distinguishes eight versions of the question, gives each a date, says what brought it up, and asks what would follow for the later versions if the best answer to an earlier one were true. The result supports neither side as it stands. One version, the one put to Socrates by Glaucon, has been asked again in societies very unlike Plato's, and it occurs in both of the books that Collingwood chose. Another, about the shares that a whole society gives its members, needed a belief about what governments can change and answer for, and became a common question only in the last two or three centuries. A third, Rawls's, narrows what may be offered as an answer, so that a reply can be true and still not count.
+It distinguishes eight versions of the question, gives each a date, says what brought it up, and asks what would follow for the later versions if the best answer to an earlier one were true. The result supports neither side as it stands. One version, the one put to Socrates by Glaucon, has been asked again in societies very unlike Plato's, and it occurs in both of the books that Collingwood chose. Aristotle's, about the respect in which people must be equal to deserve equal shares, has lasted too. Another, about the shares that a whole society gives its members, needed a belief about what governments can change and answer for, and became a common question only in the last two or three centuries. The latest, Rawls's, narrows what may be offered as an answer, so that a reply can be true and still not count.
 
 ## Eight versions {#versions}
 
@@ -344,6 +359,8 @@ The distributive kind raises a question that Glaucon did not ask. Everyone agree
 Two limits on this version matter later. The shares are shares among citizens, "those who have a share in the constitution." Between a master and his slave, or a father and his young child, Aristotle recognizes no justice in the unqualified sense, since "there can be no injustice in the unqualified sense towards things that are one's own" (1134b9–10). And the things to be shared are mostly public ones: offices, honors, common money. That private wealth should be shared out more evenly was not unthinkable. Aristotle reports that some made the regulation of property "the chief point of all, that being the question upon which all revolutions turn," and that Phaleas of Chalcedon "was the first to affirm that the citizens of a state ought to have equal possessions" (1266a37–40). Aristotle criticizes the proposal, chiefly on the ground that desires need to be leveled more than possessions do. As he describes it, Phaleas recommended equality because it would prevent revolution.
 
 Aristotle has an answer to Glaucon as well. Living well is living in accordance with virtue, and justice is a virtue. But he will not follow Glaucon to the extreme case. Those who say that a good man is happy even on the rack "are, whether they mean to or not, talking nonsense" (1153b19–21). A good life, he says, needs some good fortune as well. So he does not accept the comparison on Glaucon's terms.
+
+Aristotle has an example that is still in use. If flutes are to be given out among players who are equally good, better birth is no reason for a better flute, since "the superior instrument should be reserved for him who is the superior artist," even if another person has more of some greater good, such as beauty (1282b31–1283a3). Amartya Sen begins *The Idea of Justice* (2009: 12–15) with a dispute over a flute. One child is the only one who can play it, one is so poor as to have no other toys, and one has made it. Aristotle rejects birth, wealth, and beauty as measures in favor of skill. He does not mention need, or the claim of the maker. Sen, for his part, thinks that each of the three claims rests on a serious reason and that they cannot easily be ranked. But both are asking which difference between people should count, and Sen had given the question almost Aristotle's wording in the title of a lecture of 1979, "Equality of What?" **Aristotle's question about shares has lasted, although the people to whom it is applied and the goods to be divided have changed a great deal.**
 
 ### Beyond the city {#empire}
 
@@ -447,7 +464,7 @@ The point has a limit. A Platonist can say that the requirement of acceptability
 
 ### A question that comes back {#recurs}
 
-If Strauss is right about anything here, it ought to be possible to name the problem that persists. "To each his due" is not enough, as will appear [below](#due). The best candidate is Glaucon's.
+If Strauss is right about anything here, it ought to be possible to name the problem that persists. "To each his due" is not enough, as will appear [below](#due). Aristotle's question about [shares](#shares) is one candidate, and Glaucon's is a better test, because it occurs in both of Collingwood's books.
 
 The resemblance between Glaucon's challenge and later ones has often been noticed. Peter Vanderschraaf (2010, 2018) treats the shepherd of the *Republic*, the fool of *Leviathan*, and Hume's knave as putting one challenge, and discusses which replies succeed against it. The point to be added here is what this does to Collingwood's example. **Glaucon's question is asked in both of the books that Collingwood chose to show that philosophers of different periods do not ask the same question.** His claim was about their theories of the state, and about the state he may well be right. A *polis* is not a sovereign, and a question about one is not answered by a theory of the other. But he presents the pair as the first case that showed him that philosophers of different periods were not trying to answer the same questions, and he goes on to say that what is taken for one permanent problem is really a number of passing ones, which look alike to a shortsighted reader (1939, ch. VII). In this respect the example goes against him. He allows that a chain of problems linked by historical change may loosely be given one name, and he would no doubt describe the case in that way. The reply is that a chain of different problems should show different conditions at each link, and here the conditions are the same.
 
@@ -492,7 +509,7 @@ Several of the versions are practical questions, and that affects what it would 
 
 Consider what would count as success in each case. Hesiod's question is answered case by case, by a court that does its work. No theory would do instead, and none is needed to recognize a bribed judge. Glaucon asks for a reason, and it has to be one that a person could have in view and act on when a good opportunity for injustice arose. An argument that is sound, but which nobody who was tempted could keep before his mind, would tell us that justice is better and would leave Glaucon's practical difficulty where it was. The social question asks whether to change something. An answer to it that does not say what is to be done, and by whom, is incomplete by its own standard. Rawls's asks for a basis on which people can live together, and so an answer that they do not in fact come to accept has partly failed, even if they ought to accept it.
 
-**So the versions differ in what they ask and also in what it takes to have answered them, and the second difference is easily hidden by the common form "What is justice?"** In the ledger each of the three versions listed there has a condition of this kind added to the others. For Glaucon's it is a fifth, beside the [four](#glaucon) that explain how the question arises. Someone who rejects a condition of the first kind has no such question. Someone who rejects one of the second kind still has the question and will accept more things as answers to it. The common form suggests a definition. A definition was wanted in Book I of the *Republic*, where the immediate purpose was to refute Thrasymachus. Among the later versions, a definition would be enough for hardly any.
+**So the versions differ in what they ask and also in what it takes to have answered them, and the second difference is easily hidden by the common form "What is justice?"** In the ledger each of the four versions listed there has a condition of this kind added to the others. For Glaucon's it is a fifth, beside the [four](#glaucon) that explain how the question arises. Someone who rejects a condition of the first kind has no such question. Someone who rejects one of the second kind still has the question and will accept more things as answers to it. The common form suggests a definition. A definition was wanted in Book I of the *Republic*, where the immediate purpose was to refute Thrasymachus. Among the later versions, a definition would be enough for hardly any.
 
 ## What has been settled {#solved}
 
@@ -500,17 +517,17 @@ The project counts a question as solved when an answer is proved, or when one of
 
 Cephalus's definition is refuted. The mad friend is a counterexample that its proposer accepts at once, and nobody has since defended the rule that justice consists simply in returning what one has borrowed. Aristotle's restriction of justice to free men who share a constitution is no longer defended either. That is a change in what almost everyone accepts, and there are good arguments for it, but it came about through long political struggle as much as through argument, and the project does not record general agreement as a solution. The claim that the social question is nonsense was answered above, and what was shown there is that one objection to a condition of the question fails.
 
-Glaucon's question is open. The answers on offer either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
+Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
 
 The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do, which became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
 
 ### The versions on record {#on-record}
 
-Justice is one of the topics on the project's list, and three of the eight versions are recorded in the ledger as questions with conditions of their own. They are Glaucon's, the social question, and Rawls's. The [method essay]({{ "/method/" | relative_url }}) describes the topic by the question "What makes authority legitimate?" Of the three only Rawls's is close to that. Glaucon's has as much to do with the topic of right action, since it asks what reason there is to do what is right.
+Justice is one of the topics on the project's list, and four of the eight versions are recorded in the ledger as questions with conditions of their own. They are Glaucon's, Aristotle's about shares, the social question, and Rawls's. The [method essay]({{ "/method/" | relative_url }}) puts the topic as the question what makes a person, a distribution of goods, or an authority just. Glaucon's version is about the first of these, Aristotle's and the social question are about the second, and Rawls's is about the second and the third. Glaucon's has as much to do with the topic of right action, since it asks what reason there is to do what is right.
 
-The ledger says of all three that their conditions are disputed. This is judged for philosophers now writing on ethics and political philosophy, from the denials cited in this entry: Prichard's of the fourth condition of the first question, Nozick's and Hayek's of the second condition of the social question, and those of people who hold, with Plato, that knowledge of the good gives a claim to rule. No count of present opinion on the conditions was found. Someone who holds that the shares in a society answer to no one, or that need gives no claim, has no social question to answer. For someone who denies that citizens are equal in authority, or that power must be acceptable to those under it, Rawls's question is replaced by the question who ought to rule.
+The ledger says of all four that their conditions are disputed. This is judged for philosophers now writing on ethics and political philosophy, from the denials cited in this entry: Prichard's of the fourth condition of Glaucon's question, Nozick's of the second condition of Aristotle's, since for Nozick "whether a distribution is just depends upon how it came about" (1974: 153), Nozick's and Hayek's of the second condition of the social question, and those of people who hold, with Plato, that knowledge of the good gives a claim to rule. No count of present opinion on the conditions was found. Someone who agrees with Nozick about history will ask who acquired what from whom, and will not look for a respect in which people are equal. Someone who holds that nobody answers for the shares in a society, or that need gives no claim, has no social question to answer. For someone who denies that citizens are equal in authority, or that power must be acceptable to those under it, Rawls's question is replaced by the question who ought to rule.
 
-Each of the three is still asked in the sense it had at its date, though the dates are far apart. For Glaucon's the evidence is given [above](#recurs). It consists of three authors and not of a continuous record, and Collingwood would not count them as asking one question. The social question has been asked since the nineteenth century, and Rawls's since 1971. So the age of the problem of justice is a reason for working only on the first. The project is not at present working to solve any of the three. If it takes one up, the first is the best candidate, because it can be put by describing a case, without a definition of justice, and because philosophers of distant periods have answered it differently.
+Each of the four is still asked in the sense it had at its date, though the dates are far apart. For Glaucon's the evidence is given [above](#recurs). It consists of three authors and not of a continuous record, and Collingwood would not count them as asking one question. For Aristotle's it consists of his own text, the arguments of recent egalitarians such as Sen, and the measures of fairness [described below](#machines), and nothing between has been examined. The social question has been asked since the nineteenth century, and Rawls's since 1971. So the age of the problem of justice is a reason for working on the first two and not on the others. The project is not at present working to solve any of the four. If it takes one up, Glaucon's or Aristotle's is the better candidate, because each can be put by describing a case, without a definition of justice, and because philosophers of distant periods have answered it differently.
 
 ## The question put to machines {#machines}
 
@@ -534,7 +551,7 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 "What is justice?" has been asked in at least eight ways, and an answer to one of them seldom carries over to the others. At least two of them were already present in the *Republic*, so the common picture of one ancient sense and one modern sense is too simple, both because there are more and because the first change was made by Plato in the course of his own argument.
 
-Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. The question whether the shares of a whole society are just depends on a combination of beliefs that became common in modern times. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
+Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. The question whether the shares of a whole society are just depends on a combination of beliefs that became common in modern times. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
 
 For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
 
@@ -566,6 +583,8 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Prichard, H. A., 1912, "Does Moral Philosophy Rest on a Mistake?," *Mind* 21(81): 21–37.
 - Rawls, John, 1971, *A Theory of Justice*, Cambridge, MA: Harvard University Press. Rev. ed., 1999, from which it is quoted.
 - Rawls, John, 1993, *Political Liberalism*, New York: Columbia University Press.
+- Sen, Amartya, 1980, "Equality of What?," in *The Tanner Lectures on Human Values*, vol. 1, ed. S. McMurrin, Salt Lake City: University of Utah Press.
+- Sen, Amartya, 2009, *The Idea of Justice*, London: Allen Lane.
 - Smith, Adam, 1759, *The Theory of Moral Sentiments*.
 - Strauss, Leo, 1953, *Natural Right and History*, Chicago: University of Chicago Press.
 - Taparelli d'Azeglio, Luigi, 1840–43, *Saggio teoretico di dritto naturale*.

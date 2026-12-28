@@ -121,7 +121,7 @@ positions:
     section: source
 claims:
   - id: free-will-c1
-    answers: [free-will-q1, free-will-q2]
+    answers: none
     claim: "The complaint made on behalf of freedom contains two charges, that effort and blame would be useless and that blame would be undeserved, which are independent of each other and are both stated in the texts from antiquity on."
     level: 5
     status: claimed
@@ -150,7 +150,7 @@ claims:
       - "The reply is Chrysippus' own, and Hobbes and Leibniz repeat it, so the claim is not new."
       - "It assumes that it makes sense to say what would have happened if the patient had not been treated, although in a settled world that was not going to happen."
   - id: free-will-c3
-    answers: free-will-q4
+    answers: historicism-q1
     claim: "That an act comes unforced from the agent's own nature and wishes does not settle the question about free will that was disputed between Luther and Erasmus, because Luther asserts that sinners act in this way and denies that they have free will."
     level: 2
     status: claimed
@@ -162,7 +162,7 @@ claims:
     objections:
       - "A follower of Hobbes may say that Luther merely uses the words \"free will\" for something else, so that nothing about freedom is left open."
   - id: free-will-c4
-    answers: [free-will-q1, free-will-q3]
+    answers: free-will-q3
     claim: "If responsibility does not require that the agent could have done otherwise, the threats from truth and from foreknowledge are answered completely, and the threats from causes and from a creating God only in part."
     level: 5
     status: claimed
@@ -175,7 +175,7 @@ claims:
       - "The point about foreknowledge is Hunt's (1996, 1999)."
       - "If God's knowledge is the cause of what it knows, as Aquinas holds, the second premise is false."
   - id: free-will-c5
-    answers: free-will-q1
+    answers: none
     claim: "The strongest present argument against deserved blame does not assume that anything fixes our actions in advance, so no answer to fate, foreknowledge, or determinism, taken only as an answer to that threat, is an answer to it."
     level: 0
     status: claimed
@@ -188,7 +188,7 @@ claims:
       - "That it is the strongest is a judgment, and defenders of the consequence argument would not share it."
       - "Many philosophers hold that responsibility does not require being responsible for how one is."
   - id: free-will-c6
-    answers: [free-will-q1, free-will-q3, free-will-q4, free-will-q6]
+    answers: none
     claim: "The threats to freedom are of three kinds: that something settled in advance fixes the act, that the agent's deciding has no part in producing it, and that the agent lacks the ability to will a certain sort of act. Only threats of the first kind share a common argument, and an answer to a threat of one kind need not touch a threat of another."
     level: 5
     status: claimed
@@ -202,7 +202,7 @@ claims:
       - "Leibniz saw that the first kind converge, and Nahmias separates the second from the first, so the division is new only as applied to the whole history, if at all."
       - "The source argument fits none of the three kinds."
   - id: free-will-c7
-    answers: free-will-q1
+    answers: none
     claim: "A sound argument that nobody deserves blame would settle the question for every later version in which \"deserve\" has the same meaning, whereas an answer to one threat settles only the threats that share the premise it denies, so that an older defense of freedom can be correct and still leave the question open when a new threat is found."
     level: 1
     status: claimed
@@ -306,7 +306,7 @@ questions:
     outcome: open
     topic: [free-will]
     dated: "The idle argument, answered by Chrysippus in the third century BCE and reported in Cicero, On Fate 28-30. The Mozi, chapters 35 to 37, reports a similar argument in China, probably earlier."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: true
     case: "A sick person asks whether to call a doctor, given that it is already settled whether the illness will end in recovery."
@@ -320,7 +320,7 @@ questions:
     outcome: open
     topic: [free-will, god-and-meaning]
     dated: "Augustine, On the Free Choice of the Will, book 3 (about 395). In The City of God 5.9 he reports an earlier form from Cicero."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: false
   - id: free-will-q4
@@ -333,7 +333,7 @@ questions:
     outcome: open
     topic: [free-will, god-and-meaning]
     dated: "The controversy between Augustine and the Pelagians, from about 411. Augustine distinguishes it from his earlier question in Reconsiderations 1.9 (about 427)."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: false
   - id: free-will-q5
@@ -346,7 +346,7 @@ questions:
     outcome: open
     topic: [free-will]
     dated: "The Paris schools of the later thirteenth century, before and after the condemnation of 1277."
-    persisted: "no"
+    persisted: lapsed
     kind: theoretical
     worked_on: false
   - id: free-will-q6
@@ -358,7 +358,7 @@ questions:
     outcome: open
     topic: [free-will, consciousness]
     dated: "Libet and colleagues (1983) in its experimental form. The general doubt is older."
-    persisted: "yes"
+    persisted: lasting
     kind: theoretical
     worked_on: false
 ---
@@ -619,7 +619,9 @@ The ledger lists six questions under the name of free will, each with a date and
 
 Whether the question about desert has persisted is marked as disputed, although this entry argues that it has, since Bobzien and others hold that the ancient debate was about something else. The questions about usefulness and foreknowledge are marked as persisting on the evidence of the authors discussed above, down to Leibniz for the first and to Law for the second. For grace the evidence here runs from Augustine to Luther and Erasmus, and its later history among theologians was not followed. The question about intellect and will is marked as not having persisted, because it is seldom asked in that form outside the study of medieval philosophy.
 
-Whether the beliefs behind a question are still held depends on whom one asks. For the questions about foreknowledge and grace the value given is meant for philosophers of religion and theologians, and for the others for philosophers in general. These are judgments from the works read for this entry and from general knowledge, and no survey stands behind them. All six are theoretical questions, since each asks what is the case and an answer to it need only be true, even where the answer would affect what we ought to do.
+Whether the beliefs behind a question are still held depends on whom one asks. For the questions about foreknowledge and grace the value given is meant for philosophers of religion and theologians, and for the others for philosophers in general. These are judgments from the works read for this entry and from general knowledge, and no survey stands behind them. No claim of this entry answers the question about desert: the claims that concern it say what an answer would need, and what would not be enough.
+
+All six are theoretical questions, since each asks what is the case and an answer to it need only be true, even where the answer would affect what we ought to do.
 
 ## Are we free? {#verdict}
 

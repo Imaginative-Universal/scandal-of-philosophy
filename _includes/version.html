@@ -1,7 +1,7 @@
-{%- comment -%} What a question's record says about it as a dated version of a topic. YAML reads a bare yes or no as true or false. {%- endcomment -%}
+{%- comment -%} What a question's record says about it as a dated version of a topic. {%- endcomment -%}
 {%- assign q = include.question -%}
 {% if q.dated %}<p class="more">Its date: {% include md.html text=q.dated %}</p>{% endif %}
-{% if q.persisted != nil %}<p class="more">{% case q.persisted %}{% when true, "yes" %}Asked in the same sense ever since.{% when false, "no" %}Not asked in the same sense ever since.{% else %}Whether it has been asked in the same sense ever since is disputed.{% endcase %}</p>{% endif %}
+{% if q.persisted != nil %}<p class="more">{% case q.persisted %}{% when "lasting" %}Asked in the same sense ever since.{% when "lapsed" %}Not asked in the same sense ever since.{% else %}Whether it has been asked in the same sense ever since is disputed.{% endcase %}</p>{% endif %}
 {% if q.case %}<p class="more">A case that puts it: {% include md.html text=q.case %}</p>{% endif %}
 {% if q.same_question_disputed %}<p class="more">Is it a separate question? {% include md.html text=q.same_question_disputed %}</p>{% endif %}
 {% if q.worked_on == false %}<p class="more">Listed for the record. The project is not working on it.</p>{% elsif q.worked_on %}<p class="more">The project is working on it.</p>{% endif %}

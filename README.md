@@ -123,7 +123,7 @@ questions:                    # optional: the questions the entry poses, shown f
     outcome_claims: [truth-c1]  # with proved, dissolved and classified
     topic: [truth]            # slugs from _data/topics.yml, or [other]
     dated: "Who first put the question in this sense, and when."
-    persisted: disputed       # yes, no or disputed: asked in the same sense ever since
+    persisted: disputed       # lasting, lapsed or disputed: is it still asked in the same sense
     kind: theoretical         # or practical
     worked_on: true           # false if it is only listed for the record
     case: "A described situation that puts the question."                        # optional

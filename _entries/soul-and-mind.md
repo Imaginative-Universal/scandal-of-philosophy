@@ -111,7 +111,7 @@ claims:
     claim: "In the texts surveyed here, 'What is the soul, or mind?' is a form of question, 'What is that by which a human being does or undergoes X?', and what stands for X has changed at least eight times since Homer. It is a single question only on the assumption that one thing answers to every X."
     level: 5
     status: claimed
-    answers: [historicism-q1, soul-and-mind-q2]
+    answers: historicism-q1
     premises:
       - "Aristotle: 'it is the soul by which primarily we live, perceive, and think' (*De Anima* 414a12–13)."
       - "Homer uses the soul for what departs at death and ascribes no activity to it in the living (*Iliad* 16.855–857; Lorenz 2009)."
@@ -127,7 +127,7 @@ claims:
     claim: "Six of the eight changes from one version of the question to the next consist in making or giving up an identification between two things the soul had been held to do or to be, such as what gives life and what thinks, or what lasts and who I am. At most of these changes part of the reason came from outside the inquiry into the soul, for example from a creed, from a mechanical account of life, or from machines that calculate."
     level: 5
     status: claimed
-    answers: [historicism-q1, soul-and-mind-q2]
+    answers: historicism-q1
     premises:
       - "Plato's Socrates identifies what makes a body alive with what thinks and with himself (*Phaedo* 105c, 115c)."
       - "Descartes gives up the identification of what gives life with what thinks (Fifth Replies) and makes an identification of thought with what we are conscious of (*Principles* 1.9)."
@@ -142,7 +142,7 @@ claims:
     claim: "The test 'would the old answer, if true, settle the later question?' has two readings that give opposite verdicts in the central case. If the old answer is added to what is now believed, Aristotle's account of the soul leaves the hard problem of consciousness standing. If it is taken together with the account of matter it belonged to, it removes the problem by denying one of its presuppositions."
     level: 5
     status: claimed
-    answers: [historicism-q1, consciousness-q1]
+    answers: historicism-q1
     premises:
       - "An answer settles a question, relative to a body of beliefs, when together with those beliefs it entails a complete answer to the question or the falsity of something the question presupposes. This relativizes to background beliefs the relation of entailment between questions defined by Groenendijk and Stokhof (1984: 16)."
       - "The hard problem presupposes that the basic constituents of bodies have only structural and dynamical properties and that a whole has no further kind of property (soul-before-descartes-c3)."
@@ -170,7 +170,7 @@ claims:
     claim: "The question whether a human being goes on existing after death has been one question from Plato to the present. The answers of the *Phaedo* and of Epicurus, if true, would settle it as it is asked now, on either reading of the test."
     level: 5
     status: claimed
-    answers: [historicism-q1, soul-and-mind-q1]
+    answers: historicism-q1
     premises:
       - "Plato: Cebes reports the fear that the soul 'may be destroyed and perish' on the day of death (*Phaedo* 70a), and Socrates answers that he himself, 'the same Socrates who have been talking,' will depart (115c)."
       - "Epicurus: when the frame is broken up the soul is scattered and 'does not possess sentience' (Letter to Herodotus, Diogenes Laertius 10.65), and 'when death is come, we are not' (10.125)."
@@ -185,7 +185,7 @@ claims:
     claim: "An accepted answer to one version can take away an argument about another version without settling it. The final argument of the *Phaedo* infers that the soul is deathless from the premise that a soul is what makes any living body alive. The explanation of life by the organization of bodies removes that premise and leaves the question of survival where it was."
     level: 2
     status: claimed
-    answers: soul-and-mind-q1
+    answers: none
     premises:
       - "Plato: the soul is that whose presence renders a body alive, it never admits the opposite of what it brings, and so it is deathless (*Phaedo* 105c–e)."
       - "Biology explains nutrition, growth, and reproduction without a further thing whose presence makes a body alive."
@@ -198,7 +198,7 @@ claims:
     claim: "The question what makes a later being answerable as the same person as an earlier one, asked apart from any question about the soul, arises where two commitments are held together: that people answer after death for what they did, and that no soul-substance can be relied on to carry the debt. The *Milindapañha* and Locke's *Essay* hold both and raise it, with no known connection."
     level: 5
     status: claimed
-    answers: soul-and-mind-q3
+    answers: historicism-q1
     premises:
       - "The *Milindapañha*: 'would not the new being be released from its evil Karma?', asked after it has been said that no permanent individual is found (2.2.6 and 2.1.1, trans. Rhys Davids)."
       - "Locke: at 'the great day' each will be judged by the consciousness that he did the deed, 'in what bodies soever they appear, or what substances soever that consciousness adheres to' (*Essay* 2.27.26)."
@@ -226,7 +226,7 @@ claims:
     claim: "Every inference about a language model from an answer to one version of the question to an answer to another, such as from its not being alive to its having no mind, or from its reasoning to its having experience, uses one of the identifications between roles that some party to this history has rejected, and so needs a separate argument for that identification."
     level: 5
     status: claimed
-    answers: [consciousness-q4, soul-and-mind-q2]
+    answers: none
     premises:
       - "The versions listed in the entry are distinct questions for anyone who does not hold the identifications (soul-and-mind-c1)."
       - "Descartes rejected the identification of what lives with what thinks, Locke that of the same substance with the same person, and Chalmers that of the mental with the conscious."
@@ -272,7 +272,7 @@ questions:
     outcome: open
     topic: [self, god-and-meaning]
     dated: "Plato, *Phaedo* 70a and 115c (about 380 BCE), the first text in this survey that asks it of the person. Whether an earlier Greek text does so is problem soul-and-mind-p1."
-    persisted: 'yes'
+    persisted: lasting
     kind: theoretical
     worked_on: false
     case: "Socrates is about to drink the poison. Will he be anywhere afterward? (*Phaedo* 115c). Plato's Socrates says that he will, and on Epicurus's account he will not."
