@@ -1,8 +1,8 @@
 # Short labels for the map at /map/. The map shows a label when there is no room for the full
 # text and always shows the full claim when a reader zooms in or selects it.
 #
-# "for" is a fingerprint of the claim that the label was written for. When an entry rewords a
-# claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
+# In claims, "for" is a fingerprint of the claim that the label was written for. When an entry
+# rewords a claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
   active-intellect: The Active Intellect
@@ -39,6 +39,88 @@ same_person:
   Gottlob Frege: Frege
   Victor Caston: Caston
   Pietro Pomponazzi: Pomponazzi
+# Questions, shown under their topics in order of date. "for" is a fingerprint of the question and
+# its `dated` line. The date shown is the first one in that line. Where that date misleads, give
+# "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
+questions:
+  cause-q1:
+    label: "What does causing consist in?"
+    for: "9de1c4"
+  cause-q2:
+    label: "When can effects be calculated without acting?"
+    for: "f78fe0"
+  cause-q3:
+    label: "Is a necessary condition for that reason a cause?"
+    for: "f2e812"
+  consciousness-q1:
+    label: "How could a physical description explain experience?"
+    for: "81e4bf"
+  consciousness-q2:
+    label: "Which systems have experience?"
+    for: "80dd8d"
+  consciousness-q3:
+    label: "Why do people judge that experience can’t be explained?"
+    for: "be631c"
+  consciousness-q4:
+    label: "Does a language model have experience?"
+    for: "44462e"
+  external-world-q1:
+    label: "Can I know that anything exists besides my mind?"
+    for: "e34261"
+  external-world-q2:
+    label: "Is what exists what I take it to be?"
+    for: "4f8d93"
+  free-will-q1:
+    label: "Does anyone deserve praise or blame?"
+    for: "813365"
+  free-will-q2:
+    label: "If the future is settled, is effort useless?"
+    for: "a6ea34"
+    year: -300
+    when: "3rd century BCE"
+  free-will-q3:
+    label: "If God foreknows an act, can it be free?"
+    for: "d102cb"
+  free-will-q4:
+    label: "Can we will what is good without grace?"
+    for: "c1d08d"
+  free-will-q5:
+    label: "Does free choice belong to intellect or will?"
+    for: "9d575a"
+    year: 1270
+    when: "late 13th century"
+  free-will-q6:
+    label: "Do conscious decisions make a difference?"
+    for: "79d145"
+  historicism-q1:
+    label: "Do the questions of philosophy stay the same?"
+    for: "34673f"
+  justice-q1:
+    label: "Why be just if injustice would pay?"
+    for: "ed6b20"
+  justice-q2:
+    label: "Are a society’s shares just?"
+    for: "5ae4f2"
+    year: 1790
+    when: "about 1790 to 1875"
+  justice-q3:
+    label: "What could free and equal citizens agree on?"
+    for: "8ceccc"
+  justice-q4:
+    label: "Equal in what respect?"
+    for: "e02087"
+  language-and-truth-q1:
+    label: "Is language the ultimate being, and truth an illusion?"
+    for: "8447a8"
+  soul-and-mind-q1:
+    label: "Do we go on existing after death?"
+    for: "e9f523"
+  soul-and-mind-q2:
+    label: "Does one thing make us live, think, and stay the same?"
+    for: "db50fd"
+  soul-and-mind-q3:
+    label: "What makes someone answerable for an earlier deed?"
+    for: "5e5749"
 claims:
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
