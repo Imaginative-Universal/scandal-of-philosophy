@@ -12,7 +12,7 @@ summary: A map of the arguments, dependencies, and exchanges between philosopher
     <div class="map-top">
       <ol id="map-trail" aria-label="Where you are"></ol>
       <form class="map-search" role="search">
-        <input id="map-find" type="search" autocomplete="off" placeholder="Find a philosopher or claim" aria-label="Find a philosopher, an entry, or a claim">
+        <input id="map-find" type="search" autocomplete="off" placeholder="Find a philosopher or claim" aria-label="Find a philosopher, a topic, a question, an entry, or a claim">
         <ul id="map-found" hidden></ul>
       </form>
     </div>
@@ -28,11 +28,16 @@ summary: A map of the arguments, dependencies, and exchanges between philosopher
 <template id="map-intro">
   <h1>Map of the arguments</h1>
   <p>Philosophers stand between the entries that discuss them. Zoom in on any name or claim, or select it, to see what it is connected with. The swelling on each thread opens too, onto the exchange or argument that joins its two ends. What you find there opens in turn, so a path can lead back to where it began.</p>
+  <p>A topic such as justice opens onto the questions that have been asked under that name, in order of date.</p>
   <button type="button" class="middle">Start in the middle</button>
   <div class="map-key">
     <i style="--k:var(--wash)"></i><span>An entry</span>
+    <i class="topic"></i><span>A topic</span>
+    <i style="--k:var(--topic)"></i><span>A question still asked in the sense it had at its date</span>
+    <i class="lapsed"></i><span>A question no longer asked in that sense</span>
+    <i class="disputed" style="--k:var(--faded)"></i><span>A question that may have changed its sense, which is disputed</span>
     <i style="--k:var(--white)"></i><span>A claim the encyclopedia makes</span>
-    <i style="--k:var(--pale)"></i><span>A premise of a claim</span>
+    <i style="--k:var(--pale)"></i><span>A premise of a claim, or a condition that gives rise to a question</span>
     <i style="--k:var(--mid)"></i><span>A philosopher’s position, as an entry puts it</span>
     <i style="--k:var(--against)"></i><span>An objection not yet answered</span>
     <i class="dash"></i><span>An open problem</span>

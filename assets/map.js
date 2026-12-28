@@ -25,17 +25,18 @@
   const curly = (s) => s.replace(/(^|[\s([—–*])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s([—–*“])'/g, '$1‘').replace(/'/g, '’');
   const tidy = (v) => { for (const k in v) { if (typeof v[k] === 'string') v[k] = curly(v[k]); else if (v[k] && typeof v[k] === 'object') tidy(v[k]); } };
   tidy(data);
-  // The entries cite one another's claims by ID, which means nothing here, so show the claim's label.
-  const labelOf = new Map(data.claims.map((c) => [c.id, c.g]));
-  const cited = (s) => s.replace(/\b[a-z][a-z-]*-c\d+\b/g, (id) => (labelOf.get(id) ? `“${labelOf.get(id).replace(/“|”/g, (q) => (q === '“' ? '‘' : '’'))}”` : id));
+  // The entries cite one another's claims and questions by ID, which means nothing here, so show the label.
+  const labelOf = new Map([...data.claims.map((c) => [c.id, c.g]), ...data.questions.map((v) => [v.id, v.g])]);
+  const cited = (s) => s.replace(/\b[a-z][a-z-]*-[cq]\d+\b/g, (id) => (labelOf.get(id) ? `“${labelOf.get(id).replace(/“|”/g, (q) => (q === '“' ? '‘' : '’'))}”` : id));
   data.claims.forEach((c) => { c.t = cited(c.t); [...c.pr, ...c.ob].forEach((m) => { m.t = cited(m.t); }); });
   data.problems.forEach((q) => { q.t = cited(q.t); q.test = cited(q.test || ''); });
+  data.questions.forEach((v) => { ['dt', 'cs', 'sd'].forEach((k) => { if (v[k]) v[k] = cited(v[k]); }); v.cn.forEach((m) => { m.t = cited(m.t); }); });
 
   const things = new Map(); // key -> { key, kind, text, short, ... }
   const add = (key, thing) => things.set(key, { key, ...thing });
   const plain = (s) => s.replace(/\*([^*]+)\*/g, '$1');
   const opening = (s) => { const w = plain(s).split(' '); return w.length > 11 ? w.slice(0, 10).join(' ').replace(/[,;:]$/, '') + '\u00a0…' : w.join(' '); };
-  const E = (id) => 'e:' + id, P = (id) => 'p:' + id, C = (id) => 'c:' + id;
+  const E = (id) => 'e:' + id, P = (id) => 'p:' + id, C = (id) => 'c:' + id, G = (id) => 'g:' + id, V = (id) => 'v:' + id;
 
   const entryOf = new Map(data.entries.map((e) => [e.id, e]));
   data.entries.forEach((e) => add(E(e.id), { kind: 'entry', id: e.id, short: e.label, text: e.title, about: e.about, entry: e.id }));
@@ -50,6 +51,20 @@
   });
   data.problems.forEach((q) => { q.key = 'q:' + q.id; add(q.key, { kind: 'problem', id: q.id, short: opening(q.t), text: q.t, test: q.test, state: q.st, entry: q.e, names: q.p, bears: q.b.map(C) }); });
   data.passages.forEach((t, i) => { t.key = 't:' + i; add(t.key, { kind: 'passage', short: opening(t.t), text: t.t, entry: t.e, section: t.s, names: t.p, to: t.to }); });
+
+  // A topic is a name under which several questions have been asked. Each question is a version
+  // of it, with a date and with conditions. Undated ones come last.
+  data.questions.sort((a, b) => (a.y ?? 9999) - (b.y ?? 9999));
+  data.questions.forEach((v) => {
+    v.key = V(v.id);
+    const parts = v.cn.map((m) => `k:${v.id}.${m.n}`);
+    add(v.key, { kind: 'version', id: v.id, short: v.g || opening(v.t), text: v.t, entry: v.e, year: v.y, when: v.wh, lasts: v.ps, topics: v.tp.map(G), names: v.p, parts });
+    v.cn.forEach((m, i) => add(parts[i], { kind: 'condition', short: opening(m.t), text: m.t, entry: v.e, version: v.key, names: m.p, cites: m.c.map(C), denied: m.no.map(C) }));
+  });
+  data.topics = data.topics.filter((t) => data.questions.some((v) => v.tp.includes(t.id)));
+  data.topics.forEach((t) => add(G(t.id), { kind: 'topic', id: t.id, short: t.name, text: t.name }));
+  const versionsOf = (id) => data.questions.filter((v) => v.tp.includes(id));
+  const LASTS = { lasting: 'still asked in the same sense', lapsed: 'no longer asked in the same sense', disputed: 'whether it is still the same question is disputed' };
 
   const T = (key) => things.get(key);
   const claimOf = new Map(data.claims.map((c) => [c.key, c]));
@@ -110,15 +125,37 @@
       data.claims.forEach((c) => T(c.key).deps.forEach((d) => { if (T(d).entry !== c.e) box.link(E(c.e), E(T(d).entry), 2); }));
       data.stances.forEach((s) => box.link(P(s.p), E(s.e), 1));
       joinPeople(box, people, 3);
+      data.topics.forEach((t) => box.node(G(t.id), 7));
+      data.questions.forEach((v) => v.tp.forEach((g, i) => {
+        box.link(G(g), E(v.e), 2);
+        v.tp.slice(i + 1).forEach((h) => box.link(G(g), G(h), 2));
+        new Set([...v.p, ...v.cn.flatMap((m) => m.p)]).forEach((p) => box.link(P(p), G(g), 1));
+      }));
       return box.done();
     }
     const t = T(key);
-    if (t.kind === 'entry') {
+    if (t.kind === 'topic') {
+      timeline(versionsOf(t.id)).forEach(([v, at]) => box.node(v.key, 1, { at }));
+    } else if (t.kind === 'version') {
+      const v = data.questions.find((o) => o.key === key);
+      // The conditions that give rise to a question sit below it, and what answers it sits above.
+      t.parts.forEach((k) => box.node(k, 2.6, { y0: 0.6 }));
+      const answers = data.claims.filter((c) => c.a.includes(t.id) && !c.x);
+      answers.slice(0, 12).forEach((c) => box.node(c.key, 2, { y0: -0.6 }));
+      t.parts.forEach((k) => [...T(k).cites, ...T(k).denied].forEach((c) => box.node(c, 2, { y0: 0 })));
+      t.topics.forEach((g) => box.node(g, 1.6, { x0: 0.8, y0: -0.1 }));
+      box.node(E(t.entry), 1.6, { x0: -0.8, y0: -0.1 });
+      [...new Set([...t.names, ...v.cn.flatMap((m) => m.p)])].forEach((p) => box.node(P(p), 1));
+      answers.forEach((c) => { box.link(c.key, key); c.d.forEach((d) => box.link(c.key, C(d))); });
+      t.parts.forEach((k) => tieCondition(box, k));
+      t.names.forEach((p) => box.link(P(p), key));
+    } else if (t.kind === 'entry') {
       const claims = data.claims.filter((c) => c.e === t.id);
       claims.forEach((c) => box.node(c.key, 3));
       const people = [...new Set(data.stances.filter((s) => s.e === t.id).map((s) => s.p))];
       people.forEach((p) => box.node(P(p), 1.2));
       data.problems.filter((q) => q.e === t.id && !q.b.length).forEach((q) => box.node(q.key, 1));
+      data.questions.filter((v) => v.e === t.id || claims.some((c) => c.a.includes(v.id))).forEach((v) => box.node(v.key, 2.6));
       claims.forEach((c) => {
         T(c.key).deps.forEach((d) => { if (T(d).entry !== t.id) box.node(E(T(d).entry), 1.8); });
         (dependents.get(c.key) || []).forEach((d) => { if (T(d).entry !== t.id) box.node(E(T(d).entry), 1.8); });
@@ -127,7 +164,9 @@
         T(c.key).deps.forEach((d) => (T(d).entry === t.id ? box.link(c.key, d, 2) : box.link(c.key, E(T(d).entry), 1)));
         (dependents.get(c.key) || []).forEach((d) => { if (T(d).entry !== t.id) box.link(E(T(d).entry), c.key, 1); });
         c.names.forEach((p) => box.link(P(p), c.key, 1));
+        c.a.forEach((v) => box.link(c.key, V(v), 1));
       });
+      data.questions.forEach((v) => [...v.p, ...v.cn.flatMap((m) => m.p)].forEach((p) => box.link(P(p), v.key)));
       joinPeople(box, people);
       data.links.forEach(([a, b, n]) => { if (a === t.id) box.link(key, E(b), n); if (b === t.id) box.link(key, E(a), n); });
     } else if (t.kind === 'person') {
@@ -138,6 +177,7 @@
       data.people.forEach((p) => { const k = pairOf(p.id, t.id), n = (replies.get(k) || []).length * 3 + (together.get(k) || 0); if (n > 0 && p.id !== t.id) others.set(p.id, n); });
       [...others.keys()].sort(by((p) => others.get(p))).slice(0, 12).forEach((p) => box.node(P(p), 1 + Math.min(2, others.get(p) / 4)));
       about.slice(0, 8).forEach((s) => box.node(s.key, 1.5));
+      data.questions.filter((v) => v.p.includes(t.id)).forEach((v) => { box.node(v.key, 1.8); box.link(key, v.key); box.link(v.key, E(v.e)); });
       const named = data.claims.filter((c) => c.p.includes(t.id) && !c.x);
       named.slice(0, own.length > 6 ? 3 : 8).forEach((c) => box.node(c.key, 1.6));
       if (box.size() < 6) passagesWith((x) => x.p.includes(t.id), 4).forEach((x) => box.node(x.key, 1.4));
@@ -155,12 +195,27 @@
       data.problems.filter((q) => q.b.includes(c.id)).forEach((q) => box.node(q.key, 1.8, { x0: -0.7, y0: -0.4 }));
       [...new Set([...c.names, ...c.ob.flatMap((m) => m.p)])].forEach((p) => box.node(P(p), 1.1));
       box.node(E(c.e), 1.6, { x0: -0.8, y0: -0.1 });
+      c.a.forEach((v) => { box.node(V(v), 2.2, { x0: 0.6, y0: -0.6 }); box.link(key, V(v), 2); });
+      data.questions.forEach((v) => T(v.key).parts.forEach((k) => {
+        if (![...T(k).cites, ...T(k).denied].includes(key)) return;
+        box.node(k, 2, { x0: 0.7, y0: 0.2 }).node(v.key, 1.8);
+        box.link(key, k, 1, T(k).denied.includes(key) ? 'against' : ''); box.link(k, v.key);
+      }));
       c.parts.forEach((m) => { T(m).names.forEach((p) => box.link(m, P(p), 1, T(m).kind === 'objection' ? 'against' : '')); T(m).cites.forEach((d) => box.link(m, d)); });
       t.deps.forEach((a) => t.deps.forEach((b) => { if (T(a).deps.includes(b)) box.link(a, b); }));
       t.deps.forEach((d) => box.link(key, d, 2));
       (dependents.get(key) || []).forEach((d) => box.link(d, key, 2));
       c.names.forEach((p) => { if (c.p.includes(p)) box.link(P(p), key); });
       data.problems.forEach((q) => { if (box.has(q.key)) q.b.forEach((d) => box.link(q.key, C(d))); });
+    } else if (t.kind === 'condition') {
+      box.node(t.version, 2.6).node(E(t.entry), 2);
+      [...t.cites, ...t.denied].forEach((c) => box.node(c, 2.4));
+      t.names.forEach((p) => box.node(P(p), 1.6));
+      T(t.version).parts.forEach((k) => box.node(k, 1.8));
+      tieCondition(box, key);
+      T(t.version).parts.forEach((k) => tieCondition(box, k));
+      joinPeople(box, t.names, 1);
+      box.link(t.version, E(t.entry));
     } else {
       // A premise, an objection, a problem, a position, or a passage.
       box.node(E(t.entry), 2);
@@ -188,6 +243,22 @@
     return box.done();
   }
 
+  function tieCondition(box, k) {
+    const t = T(k);
+    box.link(t.version, k, 2);
+    t.cites.forEach((c) => box.link(c, k));
+    t.denied.forEach((c) => box.link(c, k, 2, 'against'));
+    t.names.forEach((p) => box.link(P(p), k));
+  }
+
+  // Where a topic's questions go: around its name in order of date, clockwise from the lower left.
+  // The gap at the bottom separates the last from the first.
+  function timeline(list) {
+    const step = list.length > 1 ? Math.min(90, 260 / (list.length - 1)) : 90, far = 0.66;
+    const r = Math.min(0.29, far * Math.sin((step * Math.PI) / 360) * 0.86);
+    return list.map((v, i) => { const turn = ((270 + (i - (list.length - 1) / 2) * step) * Math.PI) / 180; return [v, { x: far * Math.cos(turn), y: far * Math.sin(turn), r, turn }]; });
+  }
+
   // What lies between two things. The two ends come first and sit at opposite sides.
   function between(key) {
     const [a, b] = ends(key), x = T(a), y = T(b), box = collector(key);
@@ -197,7 +268,35 @@
     const show = (list, w = 2) => list.forEach((t) => box.node(t.key, w));
     const passages = (list) => { show(list, 2); list.forEach((t) => { box.link(a, t.key); box.link(t.key, b); }); };
 
-    if (kinds === 'person person') {
+    const topic = x.kind === 'topic' ? x : y.kind === 'topic' ? y : null, version = x.kind === 'version' ? x : y.kind === 'version' ? y : null;
+    const against = (k, c) => (T(k).denied.includes(c) ? 'against' : '');
+    if (topic) {
+      // The questions under a topic that belong to the other end, or to both of two topics.
+      const o = topic === x ? y : x;
+      const about = (v) => (o.kind === 'topic' ? v.tp.includes(o.id) : o.kind === 'entry' ? v.e === o.id : o.kind === 'person' ? v.p.includes(o.id) || v.cn.some((m) => m.p.includes(o.id)) : false);
+      versionsOf(topic.id).filter(about).forEach((v) => {
+        box.node(v.key, 2.8); box.link(topic.key, v.key, 2);
+        const parts = T(v.key).parts.filter((k) => o.kind === 'person' && T(k).names.includes(o.id));
+        parts.forEach((k) => { box.node(k, 2); box.link(v.key, k); box.link(k, o.key); });
+        if (!parts.length || v.p.includes(o.id)) box.link(v.key, o.key, 2);
+        if (o.kind === 'entry') data.claims.filter((c) => c.e === o.id && c.a.includes(v.id)).slice(0, 5).forEach((c) => { box.node(c.key, 2); box.link(c.key, v.key); box.link(c.key, o.key); });
+      });
+    } else if (version) {
+      const o = version === x ? y : x;
+      if (o.kind === 'claim') {
+        claimOf.get(o.key).parts.filter((m) => T(m).kind === 'premise').slice(0, 5).forEach((m) => { box.node(m, 2.2); box.link(o.key, m); box.link(m, version.key); });
+      } else if (o.kind === 'entry') {
+        data.claims.filter((c) => c.e === o.id && c.a.includes(version.id)).slice(0, 7).forEach((c) => { box.node(c.key, 2.2); box.link(c.key, version.key); box.link(c.key, o.key); });
+      } else if (o.kind === 'condition') {
+        [...o.cites, ...o.denied].forEach((c) => { box.node(c, 2.2); box.link(c, o.key, 1, against(o.key, c)); });
+        o.names.forEach((p) => { box.node(P(p), 1.4); box.link(P(p), o.key); });
+      }
+      if (o.kind !== 'condition') version.parts.filter((k) => o.kind !== 'person' || T(k).names.includes(o.id)).forEach((k) => {
+        box.node(k, 2.2); box.link(version.key, k);
+        if (o.kind === 'person') box.link(k, o.key);
+        if (o.kind === 'claim' && [...T(k).cites, ...T(k).denied].includes(o.key)) box.link(o.key, k, 2, against(k, o.key));
+      });
+    } else if (kinds === 'person person') {
       const pair = [...(replies.get(pairOf(x.id, y.id)) || [])];
       // Two entries may record the same reply, so each work's reply counts once.
       const same = (s) => `${s.p}|${s.w}|${s.r}`, list = [];
@@ -223,6 +322,10 @@
       data.claims.forEach((c) => T(c.key).deps.forEach((d) => {
         const e = E(c.e), f = E(T(d).entry);
         if ((e === a && f === b) || (e === b && f === a)) { box.node(c.key, 2.6).node(d, 2.6); box.link(e, c.key); box.link(c.key, d, 2); box.link(d, f); }
+      }));
+      data.claims.forEach((c) => c.a.forEach((id) => {
+        const e = E(c.e), f = E(T(V(id)).entry);
+        if ((e === a && f === b) || (e === b && f === a)) { box.node(c.key, 2.2).node(V(id), 2.6); box.link(e, c.key); box.link(c.key, V(id), 2); box.link(V(id), f); }
       }));
       const shared = data.people.filter((p) => { const s = entriesOf(p.id); return s.has(x.id) && s.has(y.id); }).sort(by((p) => p.n)).slice(0, 9);
       shared.forEach((p) => { box.node(P(p.id), 1.2); box.link(a, P(p.id)); box.link(P(p.id), b); });
@@ -293,7 +396,8 @@
       const turn = i * 2.39996 + rnd() * 0.5, far = hole + (0.92 - hole) * Math.sqrt((i + 0.5) / nodes.length);
       const r = Math.min(link ? 0.23 : 0.26, Math.sqrt((share * wide * n.weight) / total));
       const d = { key: n.key, r, x: Math.cos(turn) * far * wide, y: Math.sin(turn) * far, x0: n.x0, y0: n.y0, vx: 0, vy: 0 };
-      if (n.fixed) Object.assign(d, { r: 0.17, x: n.fixed * 0.8, y: 0, still: true });
+      if (n.at) Object.assign(d, n.at, { still: true });
+      else if (n.fixed) Object.assign(d, { r: 0.17, x: n.fixed * 0.8, y: 0, still: true });
       else if (n.y0 !== undefined) { d.x = (n.x0 ?? (rnd() - 0.5) * 1.2); d.y = n.y0 + (rnd() - 0.5) * 0.2; }
       return d;
     });
@@ -347,7 +451,7 @@
       k.r = Math.max(0.0035, room * 0.85) * (k.l.n > 1 ? 1 : 0.8);
     }
     const out = {
-      nodes: dots.map(({ key: k, x, y, r }) => ({ key: k, x, y, r })),
+      nodes: dots.map(({ key: k, x, y, r, turn }) => ({ key: k, x, y, r, turn })),
       links: knots.map((k) => ({ key: k.l.key, a: k.l.a, b: k.l.b, n: k.l.n, tone: k.l.tone, x: k.x, y: k.y, r: k.r, open: k.open })),
     };
     layouts.set(key, out);
@@ -361,7 +465,7 @@
     if (it.kids) return it.kids;
     const { nodes, links } = layout(it.key), cos = Math.cos(it.turn), sin = Math.sin(it.turn);
     const spin = (n) => [n.x * cos - n.y * sin, n.x * sin + n.y * cos];
-    const list = nodes.map((n) => place(n.key, it, ...spin(n), n.r, 0)), at = new Map(list.map((n) => [n.key, n]));
+    const list = nodes.map((n) => Object.assign(place(n.key, it, ...spin(n), n.r, 0), { bearing: n.turn })), at = new Map(list.map((n) => [n.key, n]));
     if (!isLink(it.key) && it.up) at.set(it.key, { key: it.key, x: 0, y: 0, r: HOLE * 0.72, hub: true });
     const ties = links.map((l) => {
       const A = at.get(l.a), B = at.get(l.b), k = place(l.key, it, ...spin(l), l.r, Math.atan2(B.y - A.y, B.x - A.x));
@@ -465,7 +569,7 @@
   // ---------------------------------------------------------------------------- drawing
 
   const css = getComputedStyle(root), tone = (n) => css.getPropertyValue('--' + n).trim();
-  const ink = { deep: tone('deep-0'), deeper: tone('deep-1'), white: tone('white'), pale: tone('pale'), mid: tone('mid'), against: tone('against'), wash: tone('wash') };
+  const ink = { deep: tone('deep-0'), deeper: tone('deep-1'), white: tone('white'), pale: tone('pale'), mid: tone('mid'), against: tone('against'), wash: tone('wash'), topic: tone('topic'), faded: tone('faded') };
   const SERIF = "'Source Serif 4', Georgia, serif", SANS = "'Source Sans 3', 'Helvetica Neue', Arial, sans-serif";
   const look = {
     entry: { fill: ink.wash, text: ink.white, font: SERIF, weight: 600, max: 34 },
@@ -473,10 +577,17 @@
     claim: { fill: ink.white, text: ink.deeper, font: SERIF, weight: 400, max: 19 },
     premise: { fill: ink.pale, text: ink.deeper, font: SERIF, weight: 400, max: 17 },
     objection: { fill: ink.against, text: '#2b1503', font: SERIF, weight: 400, max: 17 },
-    problem: { fill: null, ring: ink.white, text: ink.white, font: SERIF, weight: 400, max: 17 },
+    condition: { fill: ink.pale, text: ink.deeper, font: SERIF, weight: 400, max: 17 },
+    topic: { fill: null, ring: ink.topic, double: true, text: ink.topic, font: SERIF, italic: true, weight: 600, max: 34 },
+    version: { fill: null, ring: ink.topic, text: ink.white, font: SERIF, weight: 400, max: 19 }, // no word yet on whether it lasted
+    lasting: { fill: ink.topic, text: ink.deeper, font: SERIF, weight: 400, max: 19 },
+    disputed: { fill: ink.faded, ring: ink.topic, text: ink.white, font: SERIF, weight: 400, max: 19 },
+    lapsed: { fill: null, ring: ink.topic, dash: [2, 5], text: ink.topic, font: SERIF, weight: 400, max: 19 },
+    problem: { fill: null, dash: [4, 4], ring: ink.white, text: ink.white, font: SERIF, weight: 400, max: 17 },
     stance: { fill: ink.mid, text: '#fff', font: SERIF, weight: 400, max: 18 },
     passage: { fill: null, ring: ink.mid, text: ink.white, font: SERIF, italic: true, weight: 400, max: 16 },
   };
+  const styleOf = (t) => (t.kind === 'version' && look[t.lasts]) || look[t.kind];
   const ease = (a, b, v) => { const t = Math.max(0, Math.min(1, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
 
   // The largest setting of a text that fits a circle, or null. Text keeps its line breaks
@@ -577,7 +688,18 @@
   function drawInside(it, ox, oy, k, alpha) {
     const { nodes, links } = kids(it), px = (x) => ox + x * k, py = (y) => oy + y * k;
     const lit = glow.it && glow.it.up === it ? glow.it : null;
-    if (it.up && !isLink(it.key)) { // faint spokes from a thing to what it holds
+    if (T(it.key)?.kind === 'topic') { // the line of dates, with an arrow between each question and the next
+      const dated = nodes.filter((n) => T(n.key).year != null);
+      ctx.strokeStyle = ink.topic; ctx.lineWidth = 1.5; ctx.globalAlpha = alpha * 0.8; ctx.beginPath();
+      dated.slice(1).forEach((n, i) => {
+        const m = dated[i], far = Math.hypot(n.x, n.y), gap = 2 * Math.asin(n.r / 2 / far) * 1.1, from = m.bearing + gap, to = n.bearing - gap;
+        if (to <= from) return;
+        const size = Math.min(7, k * 0.02), tx = px(far * Math.cos(to)), ty = py(far * Math.sin(to)), way = to + Math.PI / 2 - 0.06;
+        ctx.moveTo(px(far * Math.cos(from)), py(far * Math.sin(from))); ctx.arc(ox, oy, far * k, from, to);
+        [2.6, -2.6].forEach((side) => { ctx.moveTo(tx, ty); ctx.lineTo(tx + Math.cos(way + side) * size, ty + Math.sin(way + side) * size); });
+      });
+      ctx.stroke();
+    } else if (it.up && !isLink(it.key)) { // faint spokes from a thing to what it holds
       ctx.strokeStyle = ink.pale; ctx.lineWidth = 0.7; ctx.globalAlpha = alpha * 0.16; ctx.beginPath();
       for (const n of nodes) { const d = Math.hypot(n.x, n.y); ctx.moveTo(px((n.x / d) * HOLE), py((n.y / d) * HOLE)); ctx.lineTo(px((n.x / d) * (d - n.r)), py((n.y / d) * (d - n.r))); }
       ctx.stroke();
@@ -594,7 +716,7 @@
 
   function thing(it, x, y, r, alpha, lit) {
     if (!visible(x, y, r) || alpha < 0.02) return;
-    const link = isLink(it.key), ground = it.up.depth % 2 ? ink.deeper : ink.deep, open = ease(S * 0.34, S * 0.62, r), t = link ? null : T(it.key), st = link ? null : look[t.kind];
+    const link = isLink(it.key), ground = it.up.depth % 2 ? ink.deeper : ink.deep, open = ease(S * 0.34, S * 0.62, r), t = link ? null : T(it.key), st = link ? null : styleOf(t);
     const linked = lit && !link && kids(it.up).links.some((l) => (l.A === lit && l.B === it) || (l.B === lit && l.A === it));
     const dim = lit && !near(it) && !linked ? mix(1, 0.4) : 1, a = alpha * dim * (0.2 + 0.8 * grown);
     if (alpha > 0.4) spots.push({ it, x, y, r: link ? Math.max(8, Math.min(r, 8 + r * 0.4)) : Math.max(r, 9), open });
@@ -607,7 +729,7 @@
     } else if (open < 1) {
       ctx.globalAlpha = a * (1 - open) * (t.withdrawn ? 0.45 : 1);
       if (st.fill || st.ring) { ctx.fillStyle = st.fill || ground; cell(it.key, x, y, r); ctx.fill(); }
-      if (st.ring || (it === hover && t.kind !== 'person')) { ctx.strokeStyle = it === hover ? ink.white : st.ring; ctx.lineWidth = it === hover ? 2 : 1.2; if (t.kind === 'problem') ctx.setLineDash([4, 4]); cell(it.key, x, y, r); ctx.stroke(); ctx.setLineDash([]); }
+      if (st.ring || (it === hover && t.kind !== 'person')) { ctx.strokeStyle = it === hover ? ink.white : st.ring; ctx.lineWidth = it === hover ? 2 : 1.2; if (st.dash) ctx.setLineDash(st.dash); cell(it.key, x, y, r); ctx.stroke(); ctx.setLineDash([]); if (st.double && r > 9) { ctx.lineWidth = 1; cell(it.key, x, y, r - 4); ctx.stroke(); } }
     }
     if (open > 0) {
       ctx.globalAlpha = a * open; ctx.fillStyle = it.depth % 2 ? ink.deeper : ink.deep; cell(it.key, x, y, r); ctx.fill();
@@ -620,27 +742,35 @@
   function label(it, t, st, x, y, r, a, open, ground) {
     const cut = (text, rr, style) => { // as many opening words as fit
       const w = text.replace(/\u00a0…$/, '').split(' ');
-      for (let n = w.length - 1; n > 0; n--) { const set = setText(w.slice(0, n).join(' ').replace(/[,;:]$/, '') + '\u00a0…', rr, style, 10, 10); if (set) return set; }
+      for (let n = w.length - 1; n > 0; n--) { const set = setText(w.slice(0, n).join(' ').replace(/[,;:]$/, '') + '\u00a0…', rr, style, 8, 10); if (set) return set; }
       return null;
     };
+    const named = t.kind === 'person' || t.kind === 'entry' || t.kind === 'topic';
     const at = (alpha, rr, style, halo) => {
+      if (t.kind === 'version' && rr > 34) { // its date goes above it
+        const date = t.when || 'no date yet', type = { ...style, font: SANS, weight: 600 };
+        ctx.font = `600 10px ${SANS}`;
+        const f = Math.min(14, Math.max(10, rr * 0.2), (rr * 15.6) / ctx.measureText(date).width);
+        if (f >= 9.5) write({ f, lines: [date], q: 1 }, x, y - rr * 0.6, 1, type, alpha, halo);
+        y += rr * 0.17; rr *= 0.8;
+      }
       // Someone else's position is shown with a name, so that it is clear who holds it.
       const by_ = t.kind === 'stance' && it.up && it.up.key !== P(t.person) ? `${T(P(t.person)).short} ${year(t.year)}: ` : '';
-      const short = by_ + t.short, full = t.kind === 'person' || t.kind === 'entry' ? null : by_ + plain(t.text);
-      const set = (full && full !== short && setText(full, rr, style, 11.5, style.max)) || setText(short, rr, style, t.kind === 'person' || t.kind === 'entry' ? 9.5 : 10, style.max) || (t.kind !== 'person' && t.kind !== 'entry' && cut(short, rr, style));
+      const short = by_ + t.short, full = named ? null : by_ + plain(t.text);
+      const set = (full && full !== short && setText(full, rr, style, 11.5, style.max)) || setText(short, rr, style, named ? 9.5 : 10, style.max) || (!named && cut(short, rr, style));
       if (set) {
-        if (open < 1 && (t.kind === 'person' || t.kind === 'entry') && alpha > 0.3) { const f = set.f * 0.6, wide = Math.max(...set.lines.map((l) => l.length)) * f * 0.42, tall = f * set.lines.length; taken.push([x - wide, y - tall, x + wide, y + tall]); }
+        if (open < 1 && named && alpha > 0.3) { const f = set.f * 0.6, wide = Math.max(...set.lines.map((l) => l.length)) * f * 0.42, tall = f * set.lines.length; taken.push([x - wide, y - tall, x + wide, y + tall]); }
         return write(set, x, y, rr, style, alpha, halo);
       }
-      if (t.kind === 'person' || t.kind === 'entry') { // a name may run past its small circle if it has clear space
+      if (named) { // a name may run past its small circle if it has clear space
         const f = Math.max(10.5, Math.min(13, rr * 0.62)), lines = [''];
         t.short.split(' ').forEach((w) => { const l = lines.length - 1; if (lines[l] && (lines[l] + ' ' + w).length > (W < 600 ? 12 : 15)) lines.push(w); else lines[l] = (lines[l] + ' ' + w).trim(); });
-        if (rr > 7) words.push({ lines, x, y, f, st: style, alpha, ground, big: t.n || 999 });
+        if (rr > 7) words.push({ lines, x, y, f, st: style, alpha, ground, big: t.kind === 'topic' ? 1000 : t.n || 999 });
       }
     };
     if (open < 1) at(a * (1 - open), r * (t.kind === 'person' ? 1.12 : t.kind === 'entry' ? 1.06 : 0.95), st, st.fill ? null : ground);
     if (open > 0) {
-      const inner = { ...st, text: t.kind === 'objection' ? ink.against : ink.white, max: t.kind === 'person' || t.kind === 'entry' ? 30 : 21 };
+      const inner = { ...st, text: t.kind === 'objection' ? ink.against : t.kind === 'topic' ? ink.topic : ink.white, max: named ? 30 : 21 };
       at(a * open, r * HOLE * 0.93, inner, it.depth % 2 ? ink.deeper : ink.deep);
     }
   }
@@ -654,12 +784,12 @@
     const ox = W / 2 - cam.x * cam.k, oy = H / 2 - cam.y * cam.k;
     spots.push({ it: cam.in, x: ox, y: oy, r: Infinity, open: 1 });
     drawInside(cam.in, ox, oy, cam.k, 1);
-    if (cam.in.up && !isLink(cam.in.key)) { const t = T(cam.in.key); label(cam.in, t, look[t.kind], ox, oy, cam.k, 1, 1); }
+    if (cam.in.up && !isLink(cam.in.key)) { const t = T(cam.in.key); label(cam.in, t, styleOf(t), ox, oy, cam.k, 1, 1); }
     words.sort((a, b) => b.big - a.big).forEach((w) => {
       ctx.font = `${w.st.weight} ${w.f}px ${w.st.font}`;
       const half = Math.max(...w.lines.map((l) => ctx.measureText(l).width)) / 2 + 3, tall = w.f * 0.6 * w.lines.length;
       // An entry's name moves up, down or sideways to find room; a philosopher's waits for a closer view.
-      for (const [aside, shift] of w.big === 999 ? NEARBY : [[0, 0]]) {
+      for (const [aside, shift] of w.big >= 999 ? NEARBY : [[0, 0]]) {
         const x = w.x + aside * half, y = w.y + shift * tall, box = [x - half, y - tall, x + half, y + tall];
         if (taken.some((b) => b[0] < box[2] && b[2] > box[0] && b[1] < box[3] && b[3] > box[1])) continue;
         taken.push(box); write({ f: w.f, lines: w.lines, q: 1 }, x, y, 1, w.st, w.alpha, w.ground);
@@ -699,8 +829,11 @@
     text.split(/(\*[^*]+\*)/).forEach((s) => n.append(/^\*[^*]+\*$/.test(s) ? el('em', { textContent: s.slice(1, -1) }) : s));
     return n;
   };
-  const name = (key) => { if (key === 'root') return 'Whole map'; if (isLink(key)) { const [a, b] = ends(key); return `${name(a)} and ${name(b)}`; } const t = T(key); return { person: t.short, entry: t.short, claim: t.short, premise: 'Premise', objection: 'Objection', problem: 'Open problem', stance: `${T(P(t.person || '')) ? T(P(t.person)).short : ''}, ${year(t.year)}`, passage: 'Passage' }[t.kind]; };
+  const name = (key) => { if (key === 'root') return 'Whole map'; if (isLink(key)) { const [a, b] = ends(key); return `${name(a)} and ${name(b)}`; } const t = T(key); return { person: t.short, entry: t.short, claim: t.short, premise: 'Premise', objection: 'Objection', problem: 'Open problem', topic: t.short, version: t.short, condition: 'Condition', stance: `${T(P(t.person || '')) ? T(P(t.person)).short : ''}, ${year(t.year)}`, passage: 'Passage' }[t.kind]; };
   const year = (y) => (y == null ? 'undated' : y < 0 ? `${-y} BCE` : String(y));
+  const capital = (w) => w[0].toUpperCase() + w.slice(1);
+  const whenAsked = (t) => `${capital(t.when || 'no date recorded yet')}${t.lasts ? '; ' + LASTS[t.lasts] : ''}.`;
+  const asked = (v) => el('div', { className: 'position' }, el('p', { className: 'when', textContent: whenAsked(T(v.key)) }), go(v.key, v.t, 'said'));
   const levels = ['map of positions', 'validity', 'countermodel', 'internal refutation', 'cost theorem', 'reduction or distinction', 'experiment', 'convergence'];
   const url = (e, s) => `${base}/entries/${e}/${s ? '#' + s : ''}`;
   const readLink = (t) => { const e = entryOf.get(t.entry), s = e.sections[t.section]; return el('a', { href: url(t.entry, s ? t.section : ''), className: 'read', textContent: s ? `Read “${s}” in ${e.label}` : `Read ${e.label}` }); };
@@ -729,6 +862,8 @@
       const cross = of('claim').filter((t) => t !== a && t !== b);
       if (kinds === 'entry entry') out.push(...list('Claims that depend on each other', cross.flatMap((c) => c.deps.filter((d) => cross.includes(T(d)) && T(d).entry !== c.entry).map((d) => el('div', {}, go(c.key, c.short), el('p', { className: 'reply', textContent: 'rests on' }), go(d, T(d).short))))));
       else out.push(...list(person_(a, b) ? `Claims that name ${person_(a, b)}` : 'Claims', cross.map((c) => go(c.key, c.short))));
+      out.push(...list('Questions', data.questions.filter((v) => of('version').some((t) => t.key === v.key && t !== a && t !== b)).map(asked)));
+      out.push(...list('Conditions of the question', of('condition').filter((t) => t !== a && t !== b).map((m) => go(m.key, m.text))));
       out.push(...list('Premises', of('premise').map((m) => go(m.key, m.text))));
       out.push(...list(kinds === 'claim claim' ? 'Objections to the claim it rests on' : 'Objections not yet answered', of('objection').map((m) => go(m.key, m.text))));
       if (kinds === 'entry entry') out.push(...list('Sections that illuminate each other', data.joins.filter((j) => [j.a[0], j.b[0]].sort().join() === [a.id, b.id].sort().join()).map((j) => el('div', {}, rich('p', j.t), readLink({ entry: j.a[0], section: j.a[1] }), el('br'), readLink({ entry: j.b[0], section: j.b[1] })))));
@@ -737,16 +872,43 @@
       out.push(...list('From the entries', of('passage').map(quoted)));
     } else {
       const t = T(key);
-      const what = { entry: 'Entry', person: 'Philosopher', claim: `Claim in ${t.entry ? entryOf.get(t.entry).label : ''}`, premise: 'Premise', objection: 'Objection not yet answered', problem: 'Open problem', stance: 'Position, as the entry puts it', passage: 'Passage' }[t.kind];
+      const what = { topic: 'Topic', version: 'Question', condition: 'Condition under which the question arises', entry: 'Entry', person: 'Philosopher', claim: `Claim in ${t.entry ? entryOf.get(t.entry).label : ''}`, premise: 'Premise', objection: 'Objection not yet answered', problem: 'Open problem', stance: 'Position, as the entry puts it', passage: 'Passage' }[t.kind];
       out.push(el('p', { className: 'what', textContent: t.withdrawn ? `Withdrawn claim in ${entryOf.get(t.entry).label}` : what }));
-      out.push(rich('h2', t.kind === 'claim' || t.kind === 'entry' || t.kind === 'person' ? (t.kind === 'claim' ? t.short : t.text) : t.text, { className: t.kind === 'claim' || t.kind === 'entry' || t.kind === 'person' ? '' : 'long' }));
-      if (t.kind === 'entry') {
+      out.push(rich('h2', t.kind === 'claim' ? t.short : t.text, { className: ['claim', 'entry', 'person', 'topic', 'version'].includes(t.kind) ? '' : 'long' }));
+      if (t.kind === 'topic') {
+        const all = versionsOf(t.id), without = all.filter((v) => v.y == null).length;
+        out.push(el('p', { textContent: `${all.length === 1 ? 'One question has' : `${capital(['two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][all.length - 2] || String(all.length))} questions have`} been written down under this name so far. ${all.length > 1 ? 'On the map they run clockwise from the earliest.' : ''} Only a question can be solved, for readers who accept its conditions. A topic has no outcome of its own.` }));
+        out.push(el('h3', { textContent: 'Its questions, by date' }), el('div', { className: 'exchange' }, ...all.map(asked)));
+        if (without) out.push(el('p', { className: 'reply', textContent: 'The entries are still adding dates. Questions without one come last.' }));
+        out.push(el('a', { href: `${base}/topics/#${t.id}`, className: 'read', textContent: 'See this topic on the page of topics' }));
+      } else if (t.kind === 'version') {
+        const v = data.questions.find((o) => o.key === key);
+        out.push(el('p', { textContent: `${whenAsked(t)} Outcome: ${v.o || 'open'}${v.o === 'classified' ? ', which does not count as solved' : ''}.` }));
+        if (v.dt) out.push(rich('p', `Its date: ${v.dt}`));
+        if (v.cs) out.push(rich('p', `A case that puts it: ${v.cs}`));
+        if (v.sd) out.push(rich('p', `Is it a separate question? ${v.sd}`));
+        out.push(el('a', { href: `${base}/entries/${t.entry}/#${t.id}`, className: 'read', textContent: `See this question in ${entryOf.get(t.entry).label}` }));
+        out.push(...list('Under the topics', t.topics.map((g) => go(g, T(g).short))));
+        out.push(...list('Conditions that give rise to it', t.parts.map((k) => go(k, T(k).text))));
+        out.push(...list('Claims that answer it', data.claims.filter((c) => c.a.includes(t.id) && !c.x).map((c) => go(c.key, T(c.key).short))));
+        out.push(...list('Claims that deny a condition', [...new Set(t.parts.flatMap((k) => T(k).denied))].map((c) => go(c, T(c).short))));
+        const people = of('person');
+        out.push(...list('Philosophers named', people.length ? [el('div', { className: 'names' }, ...people.map((p) => go(p.key, p.short)))] : []));
+      } else if (t.kind === 'condition') {
+        out.push(el('a', { href: `${base}/entries/${t.entry}/#${t.version.slice(2)}`, className: 'read', textContent: `See the question in ${entryOf.get(t.entry).label}` }));
+        out.push(...list('Condition of this question', [go(t.version, T(t.version).text)]));
+        out.push(...list('Claims that state the same', t.cites.map((c) => go(c, T(c).short))));
+        out.push(...list('Claims that deny it', t.denied.map((c) => go(c, T(c).short))));
+        out.push(...list('Philosophers', t.names.length ? [el('div', { className: 'names' }, ...t.names.map((p) => go(P(p), T(P(p)).short)))] : []));
+      } else if (t.kind === 'entry') {
         out.push(rich('p', t.about), readLink({ entry: t.id }));
+        out.push(...list('Questions it asks', data.questions.filter((v) => v.e === t.id).map(asked)));
         out.push(...list('Its claims', data.claims.filter((c) => c.e === t.id && !c.x).map((c) => go(c.key, c.g || opening(c.t)))));
         out.push(...list('Connected entries', of('entry').map((e) => go(e.key, e.short))));
       } else if (t.kind === 'person') {
         out.push(...list('Positions', data.stances.filter((s) => s.p === t.id).sort(dated).map((s) => el('div', { className: 'position' }, el('p', { className: 'when', textContent: `${year(s.y)}, ${s.w}` }), go(s.key, s.t, 'said'), s.r ? el('p', { className: 'reply', textContent: s.r }) : null, el('p', { className: 'where' }, 'in ', go(E(s.e), entryOf.get(s.e).label))))));
         out.push(...list('Answered by', data.stances.filter((s) => s.a.includes(t.id)).sort(dated).map(position)));
+        out.push(...list('Questions traced to this philosopher', data.questions.filter((v) => v.p.includes(t.id)).map(asked)));
         const pairs = kids(it).nodes.filter((n) => T(n.key).kind === 'person').map((n) => T(n.key));
         out.push(...list('In conversation with', pairs.length ? [el('div', { className: 'names' }, ...pairs.map((p) => go(pairLink(t.id, p.id), p.short)))] : []));
         out.push(...list('Claims about this philosopher', data.claims.filter((c) => c.p.includes(t.id) && !c.x).map((c) => go(c.key, c.g || opening(c.t)))));
@@ -754,6 +916,8 @@
       } else if (t.kind === 'claim') {
         out.push(rich('p', t.text), el('p', { className: 'reply', textContent: `Kind of result: ${levels[t.level]}. Status: ${{ claimed: 'claimed, not yet checked', checked: 'checked', survived: 'survived attack', reviewed: 'reviewed', accepted: 'accepted' }[t.status] || t.status}.` }), readLink(t));
         const c = claimOf.get(key);
+        out.push(...list('Answers', c.a.map((v) => go(V(v), T(V(v)).text))));
+        out.push(...list('Denies a condition of', data.questions.filter((v) => T(v.key).parts.some((k) => T(k).denied.includes(key))).map((v) => go(v.key, v.t))));
         out.push(...list('Rests on these claims', t.deps.map((d) => go(d, T(d).short))));
         out.push(...list('Claims that rest on it', (dependents.get(key) || []).map((d) => go(d, T(d).short))));
         out.push(...list('Premises', c.parts.filter((m) => T(m).kind === 'premise').map((m) => go(m, T(m).text))));
@@ -780,6 +944,7 @@
     const intro = $('map-intro').content.cloneNode(true);
     intro.querySelector('.middle').addEventListener('click', () => { const pick = conversations[Math.floor(Math.random() * Math.min(40, conversations.length))].k.split('|'); visit(pairLink(...pick)); });
     return [intro,
+      ...list('Topics', data.topics.map((t) => el('div', {}, go(G(t.id), t.name), el('span', { className: 'when', textContent: versionsOf(t.id).length === 1 ? ', one question' : `, ${versionsOf(t.id).length} questions` })))),
       ...list('Conversations to open', conversations.slice(0, 9).map(({ k }) => { const [a, b] = k.split('|'); return go(pairLink(a, b), `${T(P(a)).short} and ${T(P(b)).short}`); })),
       ...list('Entries', data.entries.map((e) => go(E(e.id), e.label)))];
   }
@@ -802,6 +967,8 @@
     if (!t) return null;
     if (t.kind === 'person') { const e = [...entriesOf(t.id)][0] || data.passages.find((x) => x.p.includes(t.id))?.e; return e ? down(world, E(e), key) || alone(key, down(world, E(e))) : null; }
     if (t.kind === 'claim' || t.kind === 'problem') return down(world, E(t.entry), key) || (t.bears?.length && down(world, E(t.entry), t.bears.find((b) => T(b).entry === t.entry), key)) || alone(key, down(world, E(t.entry)));
+    if (t.kind === 'version') return down(world, t.topics[0] || E(t.entry), key);
+    if (t.kind === 'condition') return down(find(t.version), key);
     if (t.claim) return down(world, E(t.entry), t.claim, key);
     if (t.person) { const p = find(P(t.person)); return down(p, key) || alone(key, p); }
     return alone(key, down(world, E(t.entry)));
@@ -822,7 +989,7 @@
     return it;
   }
 
-  const slug = (key) => (key === 'root' ? '' : ends(key).map((k) => k.replace(/^[epc]:/, '').replace(/[:.]/g, '-')).join('--'));
+  const slug = (key) => (key === 'root' ? '' : ends(key).map((k) => k.replace(/^[epcvk]:/, '').replace(/^g:/, 'topic-').replace(/[:.]/g, '-')).join('--'));
   const slugs = new Map();
   [...things.keys()].forEach((k) => slugs.has(slug(k)) || slugs.set(slug(k), k));
   function fromHash() {
@@ -865,7 +1032,9 @@
     const spot = spots.find((s) => s.it === it);
     if (isLink(it.key)) { const [a, b] = ends(it.key); tip.textContent = `${name(a)} ${T(a).kind === 'claim' && T(b).kind === 'claim' ? 'rests on' : 'and'} ${name(b)}`; }
     else tip.textContent = plain(T(it.key).kind === 'person' ? T(it.key).text : T(it.key).short);
-    if (spot && spot.r > 70 && !isLink(it.key)) tip.hidden = true;
+    const v = !isLink(it.key) && T(it.key).kind === 'version' ? T(it.key) : null;
+    if (v) tip.textContent += ` (${whenAsked(v).slice(0, -1)})`;
+    if (spot && spot.r > 70 && !v && !isLink(it.key)) tip.hidden = true;
     const w = tip.offsetWidth, h = tip.offsetHeight;
     tip.style.transform = `translate(${Math.max(8, Math.min(W - w - 8, x - w / 2))}px, ${y - h - 16 > 0 ? y - h - 16 : y + 20}px)`;
   }
@@ -914,16 +1083,16 @@
   $('map-less').addEventListener('click', () => coast(-0.55, 0, 0, 160));
   $('map-out').addEventListener('click', out);
 
-  // Search: philosophers, entries, and claims.
+  // Search: philosophers, topics, questions, entries, and claims.
   const find_ = $('map-find'), found = $('map-found');
   const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-  const catalog = [...things.values()].filter((t) => ['entry', 'person', 'claim'].includes(t.kind)).map((t) => ({ t, name: fold(t.short + ' ' + (t.kind === 'claim' ? '' : t.text)), body: fold(t.text) }));
+  const catalog = [...things.values()].filter((t) => ['topic', 'version', 'entry', 'person', 'claim'].includes(t.kind)).map((t) => ({ t, name: fold(t.short + ' ' + (t.kind === 'claim' ? '' : t.text)), body: fold(t.text) }));
   function search() {
     const q = fold(find_.value.trim());
     if (q.length < 2) { found.hidden = true; return; }
     const hits = catalog.map((c) => ({ c, s: c.name.startsWith(q) ? 0 : c.name.includes(' ' + q) ? 1 : c.name.includes(q) ? 2 : c.body.includes(q) ? 3 : 9 })).filter((h) => h.s < 9).sort((a, b) => a.s - b.s || (b.c.t.n || 0) - (a.c.t.n || 0)).slice(0, 8);
     found.replaceChildren(...(hits.length ? hits.map(({ c: { t } }) => {
-      const b = el('button', { type: 'button' }, el('span', { textContent: t.kind === 'person' ? t.text : t.short }), el('small', { textContent: t.kind === 'claim' ? `Claim in ${entryOf.get(t.entry).label}` : t.kind === 'entry' ? 'Entry' : 'Philosopher' }));
+      const b = el('button', { type: 'button' }, el('span', { textContent: t.kind === 'person' ? t.text : t.short }), el('small', { textContent: t.kind === 'claim' ? `Claim in ${entryOf.get(t.entry).label}` : { entry: 'Entry', topic: 'Topic', version: `Question, ${t.when || 'no date yet'}`, person: 'Philosopher' }[t.kind] }));
       b.addEventListener('click', () => { found.hidden = true; find_.value = ''; visit(t.key); });
       return el('li', {}, b);
     }) : [el('li', { className: 'none', textContent: 'Nothing on the map matches that.' })]));
