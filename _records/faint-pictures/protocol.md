@@ -32,7 +32,7 @@ One number per showing and layer: the shown thing's score minus the mean score o
 
 For each layer, `analyze.py` compares two descriptions on held-out showings, after Sergent et al. (2021, Nature Communications 12:1149). "By degrees": one bell curve per strength. "All at once": each showing is in a low or a high state, and only the share of high states changes. A layer is "all at once" if that description predicts better with a 95% interval above zero and for at least two thirds of the pictures. "By degrees" is the reverse. Everything else is undecided.
 
-A system is "all at once" if three neighboring layers between 40% and 85% of its depth are. If none are and three neighboring layers are "by degrees," it is "by degrees." Otherwise it is undecided.
+A system is "all at once" if three neighboring layers between 38% and 92% of its depth are. A layer counts only if its difference between clear and absent showings is at least a quarter of the largest in that range. If none are and three neighboring layers are "by degrees," it is "by degrees." Otherwise it is undecided.
 
 | Result | Meaning |
 | --- | --- |
@@ -45,3 +45,11 @@ A system is "all at once" if three neighboring layers between 40% and 85% of its
 The author expects the third. These networks have no randomness of their own, so two states can only come from a steep response to a noisy picture. On invented numbers the analysis cannot reliably tell a very steep response from a true pair of states.
 
 No result shows that a model is or is not conscious.
+
+## Changes made after the self-tests and before any sweep (December 28, 2026)
+
+The self-tests of the two Qwen models and the classifier (clear showings and the naming of calibration pictures) led to three changes. No picture had been shown for the measurement itself.
+
+1. **Chance is subtracted from the classifier's threshold.** Its probe must always pick one of six calibration pictures, so it scored one in six on invisible ones, where the language models scored zero.
+2. **The range of depth is 38% to 92%, not 40% to 85%.** In Qwen3.5-4B the lens first reads "banana" from a banana at about three quarters of the depth, so the old range nearly missed the place under test. The new range is the one Gurnee et al. give for the workspace in Claude.
+3. **Layers where the picture hardly registers do not count.** Otherwise a faint trace in early layers could settle the verdict as "by degrees."

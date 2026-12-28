@@ -201,6 +201,8 @@ def threshold(sys_, P=None, pool=None):
     if P is None and isinstance(sys_, Classifier):
         P, pool = probes(sys_, cal, ASK, np.random.default_rng(11)), cal
     s = named_share(sys_, cal, grid, 6, np.random.default_rng(12), P, pool or cal)
+    chance = 1 / len(pool or cal) if isinstance(sys_, Classifier) else 0.0
+    s = (s - chance) / (1 - chance)      # the classifier's probe must always pick a picture
     good = s[s[:, -1] >= 0.5]
     assert len(good) >= 3, ("too few calibration pictures are named when clear", s[:, -1].tolist())
     curve = (good / good[:, -1:]).mean(0)
@@ -292,7 +294,12 @@ def summary(name):
             continue
         rows = [verdict(z[k][i]) for i in range(len(frac))]
         res["layers"][k] = [[int(l), round(float(f), 3), r[0]] + [round(float(v), 4) for v in r[1:]] for l, f, r in zip(z["layers"], frac, rows)]
-        v = [r[0] for r, f in zip(rows, frac) if 0.40 <= f <= 0.85]
+        x = z[k].astype(float)
+        effect = np.abs((x[:, :, -1] - x[:, :, 0]).mean((1, 2)))    # clear minus absent
+        band = (frac >= 0.38) & (frac <= 0.92)
+        counts = band & (effect >= effect[band].max() / 4)
+        res["layers"][k] = [q + [bool(c)] for q, c in zip(res["layers"][k], counts)]
+        v = [r[0] if c else "-" for r, c, b in zip(rows, counts, band) if b]
         run = lambda w: any(v[i : i + 3] == [w] * 3 for i in range(len(v) - 2))
         res["overall"][k] = "all at once" if run("all at once") else "by degrees" if run("by degrees") else "undecided"
     return res
