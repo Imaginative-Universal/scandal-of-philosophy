@@ -1,0 +1,434 @@
+# Two ways of laying out one question, printed by external-world-views.html.
+# Everything here restates the entry; `ours: true` marks a placement that the entry does not state.
+# `claims` are ledger ids and `section` is a section of the entry (or slug#section of another).
+# When the entry replaces a claim named here, scripts/check_entries.rb stops until this file is brought up to date.
+entry: external-world
+
+tables:
+  - id: existence
+    title: Does anything exist besides my mind?
+    question: external-world-q1
+    intro: "Each of these four statements has been found plausible, and they cannot all be true."
+    statements:
+      - "Whatever I know of things outside my mind, I know only by inference from my own states, which I know first."
+      - "Those states could be exactly as they are if nothing besides my mind had ever existed."
+      - "If everything I have to go on could be the same whether or not a thing exists, I do not know that it exists."
+      - "I know that something exists besides my mind."
+    why: "By 1, all I have to go on is my own states. By 2, those could be the same if nothing else existed. By 3, I then do not know that anything else exists, which contradicts 4."
+    positions:
+      - who: Kant, in 1781
+        rejects: [1]
+        says: "Bodies are perceived as immediately as my own states are."
+        cost: "Bodies become appearances, which are outside me only in the sense of being in space. Early readers took this for Berkeley's view in other words."
+        section: fourth-paralogism
+      - who: Kant, in 1787
+        rejects: [1]
+        says: "I can know the order of my own states only by perceiving lasting things outside me, so inner knowledge does not come first."
+        cost: "The proof needs a step from what I must believe or represent to what exists, and Stroud denies that step."
+        section: refutation
+      - who: Pryor
+        rejects: [1]
+        says: "An experience as of a hand justifies me directly in believing that there is a hand."
+        cost: "I may trust experience with no independent reason to reject the skeptical alternatives, which the skeptic will say is what needs defending."
+        section: recent
+        ours_cost: true
+      - who: Williams
+        rejects: [1]
+        says: "That knowledge of experience comes before knowledge of the world is a piece of theory, and nothing obliges us to accept it."
+        cost: "The entry records none."
+        section: recent
+      - who: Putnam and Davidson
+        rejects: [2]
+        says: "What my thoughts are about depends on the things and speakers I have dealt with, so a mind alone from the start could not have these thoughts."
+        cost: "I may be unable to tell from within which thoughts I have, so the doubt returns as a doubt about what I am thinking. The argument also gives no help to someone deceived only since last night."
+        section: externalism
+      - who: Vogel
+        rejects: [3]
+        says: "Two hypotheses can fit the same experience and one of them still explain it better. A world of bodies explains it best."
+        cost: "It must be shown that explaining better is a guide to truth here, and the disputation found that simplicity cannot show the source of my experience to be other than me."
+        section: recent
+        ours: true
+        ours_cost: true
+      - who: Wright
+        rejects: [3]
+        says: "We are entitled to trust that there is an external world without having evidence for it."
+        cost: "Calling the trust an entitlement may only describe our inability to give grounds."
+        section: recent
+        ours: true
+      - who: The skeptic
+        rejects: [4]
+        says: "I do not know that anything exists besides my mind."
+        cost: "The belief is held on faith, which is what Kant called the scandal."
+        section: doubt
+      - who: Hume
+        rejects: [4]
+        says: "Reason can neither support the belief in bodies nor remove it, and we cannot help holding it."
+        cost: "We go on relying in all our reasoning on something for which we have no reason."
+        section: early-modern
+        ours: true
+      - who: Moore
+        rejects: []
+        mark: "One of 1 to 3"
+        says: "I know that here is a hand, although I cannot prove it."
+        cost: "The skeptic's argument is that Moore does not know this, and keeping 4 leaves it unsaid which of the first three is false."
+        section: moore
+        ours: true
+      - who: DeRose and Lewis
+        rejects: []
+        mark: None
+        says: "The word \"know\" sets a higher standard in the skeptic's mouth than in ordinary talk, so no single reading makes all four statements look true."
+        cost: "By the standard the skeptic introduces, the skeptic is right."
+        section: recent
+        ours: true
+      - who: This encyclopedia
+        rejects: [1, 2]
+        says: "Some knowledge of my own states depends on knowledge of outer things, and what my states are about depends on what there is."
+        cost: "The case rests on at least one of several disputed arguments being sound, and it leaves the doubt about what I am thinking."
+        section: priority
+        claims: [external-world-c28]
+    outside_title: Positions that reject the question
+    outside_intro: "These philosophers do not answer by striking out one statement. They hold that the question should not be put this way."
+    outside:
+      - who: Heidegger
+        says: "No one is first enclosed in a mind and then in need of a way out to a world. The scandal is that proofs are still expected."
+        cost: "To someone who finds the enclosed mind compelling, this assumes what is in doubt. Heidegger offers a challenge and a diagnosis, and does not claim a proof."
+        nearest: "The premise he denies is close to statement 2, but he denies it by rejecting the picture of the mind behind both 1 and 2."
+        section: heidegger
+      - who: Wittgenstein
+        says: "That here is a hand is not a piece of knowledge resting on evidence. It is one of the things that stay fixed so that doubting and testing can go on."
+        cost: "This may only describe our inability to give grounds, without removing it."
+        nearest: "He would not assert 4, since he denies that Moore's certainty is knowledge, but he does not side with the skeptic."
+        section: wittgenstein
+      - who: Carnap
+        says: "Whether there are things at all can be asked only from outside every framework, where it has no answer that is true or false. It is a practical choice of language."
+        cost: "The same worry applies: a choice of framework may describe the lack of grounds without removing it."
+        section: wittgenstein
+    missing: "The table has no row for Descartes, Berkeley, or Strawson. The entry gives their views but does not say which of the four statements each would give up. It also states the third statement only as a step in the skeptic's argument, although Vogel's position and Wright's turn on it."
+
+  - id: memory
+    title: What does it cost to doubt, if I trust my memory?
+    intro: "The doubt that Kant had in view leaves me the knowledge of my own mind, my past included. A doubter who keeps that knowledge and adds that nothing besides what I am aware of makes any difference holds the first and last of these five statements, and the five cannot all be true."
+    statements:
+      - "I know something of the order of my own past states."
+      - "Knowing a past fact requires a present judgment that would have been different had the fact been different."
+      - "Nothing acts across a gap in time. How things stand now is fixed by how they stood at any earlier moment."
+      - "At some moment in between, everything I was aware of was the same whichever way the past fact stood, as in dreamless sleep."
+      - "At that moment, everything else was also the same whichever way the past fact stood."
+    why: "By 4 and 5, two different pasts left everything alike at one moment. By 3, they then leave my present judgment alike. By 2, that judgment is not knowledge, which contradicts 1."
+    positions:
+      - who: The solipsist of the present moment
+        rejects: [1]
+        says: "I know nothing of my own past."
+        cost: "This includes the earlier steps of any argument, so no one can reach the position by reasoning."
+        section: something
+        claims: [external-world-c6]
+      - who: The internalist about knowledge
+        rejects: [2]
+        says: "Seeming to remember, when the memory is true, is enough for knowing."
+        cost: "Then it is hard to say why seeming to see, when the sight is true, is not enough for knowing things in space."
+        section: something
+      - who: Russell, who entertained the view
+        rejects: [3]
+        says: "A past experience can itself be part of the cause of a present memory, with nothing in between."
+        cost: "Causes may act after they have ceased to exist."
+        section: something
+      - who: Merleau-Ponty
+        rejects: [3]
+        says: "No trace left by the past could make me conscious of it as past."
+        cost: "In the entry's view this shows that a trace is not enough, and leaves open that one is needed for getting a particular past fact right."
+        section: something
+      - who: Leibniz
+        rejects: [4]
+        says: "Each state of mine carries my whole past, in perceptions I do not notice."
+        cost: "In the entry's view, perceptions I do not notice are already something besides what I am aware of, so this grants the conclusion."
+        section: something
+      - who: This encyclopedia
+        rejects: [5]
+        says: "Something besides what I was aware of made a difference to what I now know."
+        cost: "It may have been my own body or a hidden part of my mind. And if my actual past is the one that would have left nothing, even that does not follow."
+        section: something
+        claims: [external-world-c23]
+    note: "The formal core of the step from the first four statements to the denial of the fifth has been checked by computer. The check does not cover whether knowing the past really requires what statement 2 says."
+    note_claims: [external-world-c30]
+
+  - id: nature
+    title: Are things what I take them to be?
+    question: external-world-q2
+    intro: "The demon, the brain in a vat, and the simulation belong here, because each supposes that something exists besides my mind."
+    statements:
+      - "All that I know of the things around me, I know through the experiences they produce in me."
+      - "A deceiving spirit or a computer could have produced the same experiences."
+      - "If one had, there would be no hands or tables, and most of what I believe about things would be false."
+      - "If everything I have to go on could be the same where a belief is false, I do not know that the belief is true."
+      - "I know that there are hands and tables."
+    why: "By 1 and 2, all I have to go on could be the same if a spirit or a computer were the source. By 3, my belief in hands would then be false. By 4, I do not know that there are hands, which contradicts 5."
+    positions:
+      - who: Writers in the phenomenological tradition
+        rejects: [1]
+        says: "Perception presents things as they are."
+        cost: "The entry records none here. The entry on phenomenology discusses it."
+        section: conditions
+      - who: Chalmers
+        rejects: [3]
+        says: "A belief about a table is true if something has the right pattern of causes and effects. In a lifelong simulation something does, so there are tables, made of computation."
+        cost: "Every ordinary concept must be a concept of structure, and the concept of space may not be. Beliefs about other people would still be false in a deception with one inhabitant."
+        section: structure
+      - who: Davidson
+        rejects: [3]
+        says: "What a belief is about is fixed by what usually causes it, so beliefs are mostly true whatever the cause is."
+        cost: "It requires that thought depends on communication, which is disputed, and it does not cover a recent deception."
+        section: externalism
+        ours: true
+      - who: Vogel
+        rejects: [4]
+        says: "Real bodies explain the course of experience better than a deceiver would."
+        cost: "A source that made up each thing only when I looked could be as regular as experience is, and the entry has no reply to that case."
+        section: structure
+        ours: true
+      - who: The skeptic
+        rejects: [5]
+        says: "I do not know that there are hands and tables."
+        cost: "Almost everything we ordinarily call knowledge goes with it."
+        section: doubt
+        ours_cost: true
+      - who: This encyclopedia
+        rejects: [3]
+        says: "If my experiences have always had a source with the pattern my beliefs describe, those beliefs are true in general, whatever the source is made of."
+        cost: "That there is such a source is a hypothesis, supported by the regularity of experience and not proved. This is the least secure of the entry's results."
+        section: structure
+        claims: [external-world-c29, external-world-c25]
+    missing: "The entry names no one who rejects statement 2 by holding that experience like ours could only have come from bodies in space. It mentions the position without an author."
+
+outline:
+  - id: outline-existence
+    question: Can I know that anything exists besides my own mind?
+    ref: external-world-q1
+    answers:
+      - answer: "No, it cannot be known"
+        who: The skeptic
+        reasons:
+          - text: "Outer things are only inferred as the causes of my perceptions, and the same perceptions could have had another cause."
+            who: stated by Kant, A366–367
+            section: doubt
+            replies:
+              - text: "Some knowledge of my own states cannot be had without knowledge of outer things, so outer things are not inferred from something known first."
+                who: Kant, Sellars, the entry
+                claims: [external-world-c28]
+                status: part
+                then: "The skeptic can keep the belief in outer things and deny only that it is knowledge. That is answered only if beliefs about outer things are grounds for judgments about my own states, which is disputed."
+          - text: "My evidence would be the same in the ordinary world and in a skeptical scenario, so it favors neither."
+            who: the underdetermination argument
+            section: doubt
+            replies:
+              - text: "If nothing else had ever existed, I could not have thoughts about tables and people, so my evidence would not be the same."
+                who: Putnam, Davidson, the entry
+                claims: [external-world-c27, external-world-c28]
+                status: part
+                then: "The skeptic can describe the evidence as sensation without content, or say that I cannot tell which thoughts I have. The entry does not settle either point."
+              - text: "The demon, the vat, and the simulation each contain something besides my mind, so they are the wrong scenarios for this question."
+                who: the entry, following Chalmers
+                claims: [external-world-c25]
+                status: part
+                then: "Two scenarios remain: my experiences follow one another by a law with nothing behind them, or they are uncaused and regular by chance."
+          - text: "I do not know that I am not a brain in a vat, and if I do not know that, I do not know that I have hands."
+            who: the closure argument
+            section: doubt
+            replies:
+              - text: "\"Know\" is used by a higher standard here than in ordinary talk."
+                who: DeRose, Lewis
+                section: recent
+                status: part
+                then: "By the skeptic's own standard the skeptic's conclusion is still true."
+      - answer: "Yes, and it can be shown by argument"
+        who: Descartes, Kant, Vogel, the entry in part
+        reasons:
+          - text: "God has given me a strong inclination to believe in bodies and no means of correcting it, and God does not deceive."
+            who: Descartes
+            section: early-modern
+            replies:
+              - text: "This needs a prior proof that God exists and does not deceive."
+                who: most later readers
+                status: open
+          - text: "I know the order of my own states in time, and that requires something lasting which is not one of my representations."
+            who: Kant
+            section: refutation
+            replies:
+              - text: "At most I must believe that there is such a thing."
+                who: Stroud
+                section: stroud
+                status: part
+                then: "The entry answers this if Kant's premise says that I know the order. A skeptic can say it only seems so to me."
+              - text: "The lasting thing might be me."
+                who: Chignell
+                section: self
+                status: part
+                then: "Kant answers that I never perceive myself as something lasting except as a body. The entry grants that a hidden part of me is not excluded."
+              - text: "The world that is proved is only appearance."
+                who: many readers, Jacobi among the first
+                section: appearance
+                status: part
+                then: "Kant answers that the demand for bodies as they are apart from our way of perceiving is what produced skepticism. Readers who reject his idealism have generally not been satisfied."
+              - text: "Memory does not require one thing that lasts. A series of momentary states, each passing the record on, would do."
+                who: the entry, using an example of Kant's
+                claims: [external-world-c18]
+                status: open
+          - text: "I know facts about my past that nothing I was aware of carried in the meantime, so something else must have made the difference."
+            who: the entry, after Martin and Deutscher, and Schwitzgebel and Moore
+            section: something
+            claims: [external-world-c23]
+            replies:
+              - text: "A belief that something carried the fact would do as well as the thing itself."
+                who: in the manner of Stroud
+                claims: [external-world-c24]
+                status: answered
+                then: "The belief would not make my judgment depend on the past fact. This holds against anyone who grants that knowing the past requires such dependence."
+              - text: "Knowledge needs only grounds that I can find by reflection, so the argument's second premise is false."
+                who: the internalist about knowledge
+                status: open
+              - text: "The past may act on the present directly, or the order of my experiences may have nothing behind it."
+                who: Russell for the first, the disputation for the second
+                section: quaestio-external-world#a1
+                status: open
+              - text: "What carried the fact may be my own body."
+                who: the entry on phenomenology
+                claims: [phenomenology-c22]
+                status: open
+              - text: "My actual past may be the one that left nothing behind, and the absence is what marks it."
+                who: another company's model, asked to attack the claim
+                status: open
+          - text: "A world of bodies explains the course of my experience better than its rivals do."
+            who: Vogel
+            section: recent
+            replies:
+              - text: "Simplicity cannot show that the source is something other than a power of my own."
+                who: the disputation
+                claims: [quaestio-external-world-c7]
+                status: open
+      - answer: "Yes, and no proof is needed"
+        who: Moore, Pryor, Wright
+        reasons:
+          - text: "I know that here is a hand, although I cannot prove it."
+            who: Moore
+            section: moore
+            replies:
+              - text: "Whether Moore knows this is exactly what the skeptic disputes."
+                who: almost all later readers
+                status: open
+              - text: "The reason for believing in the hand already depends on accepting that there is an external world."
+                who: Wright
+                status: part
+                then: "Pryor denies the dependence and holds that experience gives direct justification."
+          - text: "We are entitled to trust that there is a world, because all testing takes that for granted."
+            who: Wright
+            section: recent
+            replies:
+              - text: "This may describe the lack of grounds without making up for it."
+                who: the entry
+                section: wittgenstein
+                status: open
+      - answer: "Reason cannot settle it, and we believe it anyway"
+        who: Hume, Jacobi
+        reasons:
+          - text: "The belief comes from the imagination, which reason neither guides nor overrules."
+            who: Hume
+            section: early-modern
+            replies:
+              - text: "This leaves the existence of things to be accepted merely on faith."
+                who: Kant
+                section: footnote
+                status: part
+                then: "The entry answers that knowledge of my own mind is no better placed, so things outside me are not believed on worse grounds than it."
+      - answer: "The question is mistaken"
+        who: Heidegger, Wittgenstein, Carnap
+        reasons:
+          - text: "It assumes a mind that is first enclosed in itself, and there is no such mind."
+            who: Heidegger
+            section: heidegger
+            replies:
+              - text: "This assumes what the skeptic doubts."
+                who: the usual complaint
+                section: phenomenology#shows
+                status: part
+                then: "The entry on phenomenology calls the complaint half right. Heidegger does not claim to prove the point, and offers a challenge and a diagnosis."
+          - text: "Doubt works only where some things are not doubted, and that there are things is one of them."
+            who: Wittgenstein
+            section: wittgenstein
+            replies:
+              - text: "This may describe the lack of grounds without making up for it."
+                who: the entry
+                status: open
+          - text: "Asked from outside every framework, the question has no answer that is true or false."
+            who: Carnap
+            section: wittgenstein
+            replies:
+              - text: "The same worry applies to a choice of framework."
+                who: the entry
+                status: open
+
+  - id: outline-nature
+    question: Are the things that exist what I take them to be?
+    ref: external-world-q2
+    answers:
+      - answer: "In general yes, whatever they are made of"
+        who: Chalmers, the entry
+        reasons:
+          - text: "An ordinary belief about things is true if something has the pattern of relations it describes, and experience has always had a source with that pattern."
+            who: Chalmers, the entry
+            section: structure
+            claims: [external-world-c29]
+            replies:
+              - text: "Some concepts, perhaps the concept of space, are not concepts of structure."
+                who: the entry
+                status: part
+                then: "The entry on phenomenology answers this for the space we live in and not for the space of physics."
+              - text: "It covers things and not people. Alone in a simulation, I would be wrong about everyone I know."
+                who: the entry on phenomenology
+                section: phenomenology#vat
+                status: open
+              - text: "The source might keep no record of a thing while I look away, and make it up when I look again."
+                who: another company's model, asked to attack the claim
+                status: open
+              - text: "The source might be a deceiver who improvises, or chance."
+                who: the entry
+                status: part
+                then: "The entry can say only that this leaves the regularity of experience unexplained."
+      - answer: "They are bodies in space, but only as they appear to beings like us"
+        who: Kant
+        reasons:
+          - text: "Space is the form in which we perceive, so what is in space is real for us and not known as it is in itself."
+            who: Kant
+            section: fourth-paralogism
+            replies:
+              - text: "Without things in themselves one cannot enter the system, and with them one cannot stay in it."
+                who: Jacobi
+                section: appearance
+                status: part
+                then: "Kant answers that knowledge is always of things as they appear to us, and that what lies behind appearances cannot be known."
+      - answer: "They are ideas, kept in being by God"
+        who: Berkeley
+        reasons:
+          - text: "We perceive only ideas, and matter that no one perceives is an empty supposition."
+            who: Berkeley
+            section: early-modern
+            replies:
+              - text: "The entry records no direct objection. It treats Berkeley's God as one more account of what produces experience."
+                who: gap in the entry
+                claims: [external-world-c25]
+                status: gap
+
+  - id: outline-alone
+    question: Is any of it other than me?
+    answers:
+      - answer: "No test of experience can show it"
+        who: the disputation
+        reasons:
+          - text: "A power of my own that I am not aware of could produce every experience that a world would."
+            who: raised by Descartes
+            section: quaestio-external-world#n1
+            claims: [quaestio-external-world-c7]
+            replies:
+              - text: "A power that works without my knowledge, and against my will, does not belong to the self whose states I know."
+                who: Descartes, the entry
+                section: remains
+                status: part
+                then: "It has no force against a skeptic who never held that the mind knows all of itself."

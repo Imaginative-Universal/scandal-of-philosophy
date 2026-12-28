@@ -1,0 +1,100 @@
+---
+title: The external world, two ways
+permalink: /views/external-world/
+summary: The question of the external world as an outline of arguments and as tables of statements that cannot all be true.
+stylesheet: /assets/views.css
+body_class: views
+---
+{% assign v = site.data.views.external-world %}{% assign origin = v.entry %}
+<p>These are two trial layouts of what the entry on <a href="{{ '/entries/' | relative_url }}{{ origin }}/">the external world</a> records. They are meant to be compared with <a id="to-map" href="{{ '/map/' | relative_url }}">the map of the arguments</a>, which shows the same material by its connections.</p>
+<ul class="jump">
+<li><a href="#outline">The outline</a> lists the possible answers, the reasons for each, and what has been said against them.</li>
+<li><a href="#tables">The tables</a> show which statement each philosopher gives up, and what that costs.</li>
+</ul>
+
+<h2 id="outline">Outline of the arguments</h2>
+<p>Open a reason to see the objections to it. The mark on each objection says how matters stand in this encyclopedia’s view: answered, answered in part, or unanswered.</p>
+<p><button type="button" id="open-all" hidden>Open all reasons</button></p>
+{% for q in v.outline %}
+<section class="outline" id="{{ q.id }}">
+<h3>{{ q.question }}</h3>
+{% for a in q.answers %}{% assign an = forloop.index %}
+<div class="answer">
+<h4>{{ a.answer }}</h4>
+<p class="holders">{{ a.who | smartify }}</p>
+{% for r in a.reasons %}{% assign rn = forloop.index %}{% assign standing = r.replies | where: "status", "open" | size %}
+<details id="{{ q.id }}-{{ an }}-{{ rn }}">
+<summary><span class="reason">{{ r.text | smartify }}</span> <span class="meta">{{ r.who | smartify }}{% if standing > 0 %} · <b>{{ standing }} unanswered</b>{% endif %}</span></summary>
+<ul class="against">
+{% for o in r.replies %}<li class="{{ o.status }}"{% if o.status == "open" %} id="{{ q.id }}-{{ an }}-{{ rn }}-{{ forloop.index }}"{% endif %}>
+<p>{{ o.text | smartify }} <span class="meta">{{ o.who | smartify }}</span></p>
+<p class="standing"><b>{% case o.status %}{% when "open" %}Unanswered{% when "part" %}Answered in part{% when "answered" %}Answered{% when "gap" %}Not recorded{% endcase %}</b>{% if o.then %}. {{ o.then | smartify }}{% endif %}</p>
+{% if o.section or o.claims %}<p class="meta">{% if o.section %}<a href="{% include place.html home=origin section=o.section %}">Read the passage</a>{% endif %}{% if o.section and o.claims %} · {% endif %}{% if o.claims %}{% include ledger_refs.html refs=o.claims %}{% endif %}</p>{% endif %}
+</li>
+{% endfor %}</ul>
+<p class="meta source"><a href="{% include place.html home=origin section=r.section %}">Where this reason is set out</a>{% if r.claims %} · {% include ledger_refs.html refs=r.claims %}{% endif %}</p>
+</details>
+{% endfor %}</div>
+{% endfor %}</section>
+{% endfor %}
+
+<h3 id="unanswered">Objections nobody has answered</h3>
+<p>These are gathered from the outline. An objection to a proof does not show that its conclusion is false.</p>
+{% for q in v.outline %}{% for a in q.answers %}{% assign an = forloop.index %}{% for r in a.reasons %}{% assign rn = forloop.index %}{% assign standing = r.replies | where: "status", "open" | size %}{% if standing > 0 %}
+<div class="unanswered"><p class="meta">Against {{ r.who | smartify }}: {{ r.text | smartify }}</p>
+<ul>{% for o in r.replies %}{% if o.status == "open" %}<li><a href="#{{ q.id }}-{{ an }}-{{ rn }}-{{ forloop.index }}">{{ o.text | smartify }}</a></li>{% endif %}{% endfor %}</ul></div>
+{% endif %}{% endfor %}{% endfor %}{% endfor %}
+
+<h2 id="tables">Statements that cannot all be true</h2>
+<p>In each table every statement looks true taken alone, and together they contradict one another. A position on the question gives up at least one of them. The struck number is the statement that a position gives up. A number left standing means only that the entry records no rejection of it. A dagger (†) marks a placement or a cost that is this page’s reading and is not stated in the entry.</p>
+{% for t in v.tables %}
+<section class="inconsistent" id="table-{{ t.id }}">
+<h3>{{ t.title }}</h3>
+<p>{{ t.intro | smartify }}</p>
+<ol class="statements">{% for s in t.statements %}<li>{{ s | smartify }}</li>{% endfor %}</ol>
+<p><b>Why they conflict.</b> {{ t.why | smartify }}</p>
+<table>
+<thead><tr><th scope="col">Position</th><th scope="col">Gives up</th><th scope="col">Says instead</th><th scope="col">What it costs</th></tr></thead>
+<tbody>
+{% for p in t.positions %}<tr>
+<th scope="row"><a href="{% include place.html home=origin section=p.section %}">{{ p.who | smartify }}</a></th>
+<td data-l="Gives up">{% if p.mark %}{{ p.mark }}{% else %}<span class="numbers" aria-hidden="true">{% for s in t.statements %}{% assign n = forloop.index %}{% if p.rejects contains n %}<s>{{ n }}</s>{% else %}<i>{{ n }}</i>{% endif %}{% endfor %}</span><span class="spoken">{{ p.rejects | join: " and " }}</span>{% endif %}{% if p.ours %}†{% endif %}</td>
+<td data-l="Says instead">{{ p.says | smartify }}{% if p.claims %} <span class="meta">{% include ledger_refs.html refs=p.claims %}</span>{% endif %}</td>
+<td data-l="What it costs">{{ p.cost | smartify }}{% if p.ours_cost %}†{% endif %}</td>
+</tr>
+{% endfor %}</tbody>
+</table>
+{% if t.outside %}<h4>{{ t.outside_title }}</h4>
+<p>{{ t.outside_intro | smartify }}</p>
+<table class="outside">
+<thead><tr><th scope="col">Position</th><th scope="col">Why the question is mistaken</th><th scope="col">What it costs</th></tr></thead>
+<tbody>{% for p in t.outside %}<tr>
+<th scope="row"><a href="{% include place.html home=origin section=p.section %}">{{ p.who | smartify }}</a></th>
+<td data-l="Why the question is mistaken">{{ p.says | smartify }}{% if p.nearest %} {{ p.nearest | smartify }}{% endif %}</td>
+<td data-l="What it costs">{{ p.cost | smartify }}</td>
+</tr>{% endfor %}</tbody>
+</table>{% endif %}
+{% if t.note %}<p>{{ t.note | smartify }} <span class="meta">{% include ledger_refs.html refs=t.note_claims %}</span></p>{% endif %}
+{% if t.missing %}<p class="gap"><b>What the entry does not supply.</b> {{ t.missing | smartify }}</p>{% endif %}
+</section>
+{% endfor %}
+<script>
+{
+  const all = [...document.querySelectorAll('.outline details')], button = document.getElementById('open-all');
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const open = all.some((d) => !d.open);
+    all.forEach((d) => { d.open = open; });
+  });
+  const label = () => { button.textContent = all.some((d) => !d.open) ? 'Open all reasons' : 'Close all reasons'; };
+  all.forEach((d) => d.addEventListener('toggle', label));
+  // The map makes its places when it loads, so the check of links cannot see this address.
+  document.getElementById('to-map').hash = '{{ origin }}';
+  const show = () => {
+    const target = location.hash && document.getElementById(location.hash.slice(1)), box = target && target.closest('details');
+    if (box) { box.open = true; target.scrollIntoView(); }
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>

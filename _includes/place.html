@@ -1,0 +1,2 @@
+{%- comment -%} Links to a section, given as "section" of the entry home or as "slug#section" of another. {%- endcomment -%}
+{%- if include.section contains "#" -%}{%- assign parts = include.section | split: "#" -%}{{ '/entries/' | relative_url }}{{ parts[0] }}/#{{ parts[1] }}{%- else -%}{{ '/entries/' | relative_url }}{{ include.home }}/#{{ include.section }}{%- endif -%}

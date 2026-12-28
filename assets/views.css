@@ -1,0 +1,53 @@
+/* Trial layouts of one question: an outline of arguments and tables of incompatible statements. */
+.views .plain > section, .views .plain > .unanswered { max-width: 60rem; }
+.views .meta, .views .holders { font: 1rem/1.5 var(--sans); color: var(--soft); }
+.views .jump { padding-left: 1.2rem; }
+.views button { font: 600 1rem/1.4 var(--sans); color: var(--deep); background: none; border: 1px solid var(--deep); border-radius: 3px; padding: .6rem 1rem; cursor: pointer; }
+.views button:hover { background: #eef2f6; }
+
+.answer { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0 2rem; border-top: 1px solid var(--rule); padding: 1rem 0; }
+.answer h4 { margin: 0; font-size: 1.15rem; grid-row: 1; }
+.answer .holders { margin: .3rem 0 0; grid-row: 2 / span 20; }
+.answer details { grid-column: 2; padding: .15rem 0 .55rem; }
+.answer h4 + .holders + details { grid-row: 1 / span 2; }
+.answer summary { cursor: pointer; padding: .2rem 0; }
+.answer summary:hover .reason { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.answer summary b, .against .open b { color: var(--mark); font-weight: 600; }
+.against { list-style: none; margin: .4rem 0 .6rem; padding: 0; }
+.against li { margin: 0 0 .9rem; padding-left: 1.2rem; border-left: 3px solid var(--rule); }
+.against li.open { border-color: var(--mark); }
+.against p { margin: 0; }
+.standing { font: 1rem/1.5 var(--sans); }
+.standing b { font-weight: 600; }
+.source { margin: 0; }
+.unanswered { margin: 0 0 1rem; }
+.unanswered p { margin: 0; }
+.unanswered ul { margin: .2rem 0 0; padding-left: 1.2rem; }
+
+.inconsistent { margin-top: 2.5rem; }
+.inconsistent > p, .statements { max-width: 42rem; }
+.statements { font-size: 1.1em; line-height: 1.45; padding-left: 1.6rem; }
+.statements li { padding: .25rem 0; }
+.statements li::marker { font: 600 1rem var(--sans); color: var(--deep); }
+.inconsistent table { display: table; width: 100%; table-layout: fixed; background: none !important; line-height: 1.5; }
+.inconsistent th, .inconsistent td { padding: .7rem 1.2rem .7rem 0; }
+.inconsistent thead th { font: 600 1rem/1.4 var(--sans); color: var(--deep); }
+.inconsistent tbody th { font-weight: 600; }
+.inconsistent th:first-child { width: 11rem; }
+.inconsistent table:not(.outside) thead th:nth-child(2) { width: 9.5rem; }
+.numbers { white-space: nowrap; font: 600 1rem/1 var(--sans); }
+.numbers i, .numbers s { display: inline-block; width: 1.4rem; padding: .22rem 0; text-align: center; font-style: normal; color: var(--soft); }
+.numbers s { color: #fff; background: var(--mark); }
+.spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.gap { padding-left: 1rem; border-left: 3px solid var(--rule); }
+
+@media (max-width: 54rem) {
+  .answer { display: block; }
+  .answer .holders { margin-bottom: .5rem; }
+  .inconsistent table, .inconsistent tbody, .inconsistent tr, .inconsistent th, .inconsistent td { display: block; }
+  .inconsistent thead { display: none; }
+  .inconsistent tr { padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+  .inconsistent tbody th, .inconsistent td { width: auto !important; border: 0; padding: .15rem 0; }
+  .inconsistent td::before { content: attr(data-l) ': '; font: 600 1rem/1.5 var(--sans); color: var(--deep); }
+}
+@media print { .views button { display: none; } }
