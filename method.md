@@ -275,24 +275,9 @@ Philosophers have disagreed about which questions come first: Descartes began fr
 
 ### Versions written down so far {#versions}
 
-The table lists the versions that had been written down with their conditions by December 28, 2026. The conditions are in the entries named, and the entries can add versions at any time.
+The versions that entries have written down with their conditions are listed on the [page of versions]({{ "/topics/" | relative_url }}), which the site generates from the entries’ own records. Under each topic the page gives every version with the date at which it was first put, whether it has lasted, the case that puts it where the entry has one, its outcome, and a link to its conditions. A version can stand under more than one topic. The entry on the soul and mind, for example, places the question whether a human being goes on existing after death under the self and under God and meaning.
 
-| Topic | Versions, by their IDs |
-| --- | --- |
-| Truth | language-and-truth-q1: is language the ultimate being behind external reality and consciousness, and is truth an illusion that language produces? ([language and truth](language-and-truth)) |
-| Method | historicism-q1: do the questions of philosophy stay the same from one period to another, so that an answer can be a result that lasts? ([historicism](historicism)) |
-| External world | external-world-q1: can I know that anything exists besides my own mind, and can this be proved to someone who doubts it? external-world-q2: is what exists besides my representations what I take it to be? ([external world](external-world)) |
-| Time, cause and existence | cause-q1: in what does one thing’s causing another consist, stated without any causal notion? cause-q2: when can the result of an action be calculated from observations made without acting? cause-q3: is something without which the effect would not have happened for that reason a cause of it? ([cause](cause)) |
-| Machine thinking | consciousness-q4: does a language model of the present kind have experience? ([consciousness](consciousness)) |
-| Consciousness | consciousness-q1: how could a physical description of a living body explain that there is experience when certain processes go on in it? consciousness-q2: which systems have experience? consciousness-q3: why do people judge that experience cannot be explained in physical terms? ([consciousness](consciousness)) Also soul-and-mind-q2, printed under the self, and free-will-q6, printed under free will. |
-| The self | soul-and-mind-q1: does a human being go on existing after death? soul-and-mind-q2: is there one thing by which a human being lives, thinks, has experience, and is the same person over time? soul-and-mind-q3: what makes a later being answerable, as the same person, for what an earlier one did? ([soul and mind](soul-and-mind)) |
-| Free will | free-will-q1: does anyone deserve praise or blame for what they do? free-will-q2: if what will happen is already settled, are effort, advice, and blame useless? free-will-q3: can we act freely if God knows what we will do? free-will-q4: can we turn to God without grace? free-will-q5: does freedom belong to the intellect or to the will? free-will-q6: do conscious decisions make a difference? ([free will](free-will)) |
-| Justice | justice-q1: why should someone be just when injustice would pay and would never be found out? justice-q2: are the shares that a society gives its members just? justice-q3: on what principles could free and equal citizens agree, given that they will go on disagreeing about how to live? justice-q4: if equals should have equal shares, in what respect must people be equal? ([justice](justice)) |
-| Right action | justice-q1, printed under justice |
-| God and meaning | soul-and-mind-q1, printed under the self, and free-will-q3 and free-will-q4, printed under free will |
-| Meaning; Induction and laws; Mathematics and the a priori; Moral facts | None yet |
-
-The entries on the soul and mind, justice, cause, and free will have placed their versions themselves. The placing of the others is this essay’s and has not been confirmed by their entries. The date at which each version was first put, and whether it has lasted, are argued in the entries, and the entries are adding both to their records in a fixed form. No version has been written down for the four topics in the last row, among them induction, which this essay names as a topic to take up next. Every version in the table is open.
+On December 28, 2026 the entries had written down versions under eleven of the fifteen topics. The entries on the soul and mind, justice, cause, and free will had placed their versions themselves. The placing of the others was this essay’s and had not been confirmed by their entries. No version had been written down for meaning, induction and laws, mathematics and the a priori, or moral facts, and induction is a topic that this essay names as one to take up next. Every version was open.
 
 ## The first two questions {#first-two}
 
