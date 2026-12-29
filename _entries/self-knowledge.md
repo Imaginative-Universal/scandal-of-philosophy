@@ -4,14 +4,15 @@ slug: self-knowledge
 summary: "A long tradition holds that we know our own minds first and best, and the world only by inference from them. The entry tests that claim against Kant, Wittgenstein's private language argument, Sellars, the experiments on confabulation, and the evidence on introspection in language models, and argues that it is false."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
-related: [external-world, language-and-truth, transcendental-arguments, transcendental-idealism, semantic-externalism, grounding-problem, language-and-thought, truth]
+related: [external-world, language-and-truth, transcendental-arguments, transcendental-idealism, semantic-externalism, grounding-problem, language-and-thought, truth, soul-before-descartes]
 positions:
   - { author: Descartes, work: "Meditations on First Philosophy", year: 1641, stance: "The mind is better known than the body.", section: cartesian-order }
   - { author: Locke, work: "An Essay Concerning Human Understanding", year: 1689, stance: "Reflection is an internal sense, turned on the mind's own operations.", section: cartesian-order }
   - { author: Hume, work: "A Treatise of Human Nature", year: 1739, stance: "I never catch myself without a perception.", section: no-inner-object }
   - { author: Kant, work: "Critique of Pure Reason", year: 1781, stance: "I know myself only as I appear to myself.", reply: "Rejects Descartes", section: inner-sense }
+  - { author: Peirce, work: "Questions Concerning Certain Faculties Claimed for Man", year: 1868, stance: "We have no power of introspection, and a self is first supposed in order to explain ignorance and error.", reply: "Rejects Descartes", section: jones }
   - { author: Nietzsche, work: "Beyond Good and Evil", year: 1886, stance: "'I think' has no immediate certainty, and a thought comes when it wishes.", reply: "Rejects Descartes", section: no-inner-object }
   - { author: Husserl, work: "Ideas", year: 1913, stance: "Immanent perception guarantees the existence of its object.", section: skeptic }
   - { author: Sartre, work: "The Transcendence of the Ego", year: 1936, stance: "My I is no more certain for consciousness than the I of other men.", reply: "Rejects Husserl", section: warrant }
@@ -26,6 +27,115 @@ positions:
   - { author: Carruthers, work: "The Opacity of Mind", year: 2011, stance: "We know our own attitudes by interpreting ourselves.", reply: "Develops Nisbett and Wilson", section: choice-blindness }
   - { author: Lindsey, work: "Emergent Introspective Awareness in Large Language Models", year: 2025, stance: "Models sometimes detect concepts injected into them, unreliably.", section: access }
   - { author: Chalmers, work: "What We Talk to When We Talk to Language Models", year: 2026, stance: "We talk to a thread of instances, and not to the model.", section: candidates }
+traditions:
+  - name: "Descartes, Locke, and Hume"
+    family: early-modern
+    standing: included
+    question: external-world-q1
+    meets: [answer]
+    where: "section cartesian-order; section skeptic; section no-inner-object; self-knowledge-c1"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: external-world-q1
+    meets: [answer, condition, argument]
+    where: "section inner-sense; section refutation; section kant-assessment; self-knowledge-c2; condition external-world-q1.3"
+  - name: "Peirce"
+    family: pragmatism
+    standing: included
+    question: external-world-q1
+    meets: [condition, argument]
+    where: "section jones; section warrant; section verdict-priority; condition external-world-q1.1"
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: included
+    question: external-world-q1
+    meets: [condition, argument]
+    where: "section no-inner-object; condition external-world-q1.1"
+  - name: "Husserl, Heidegger, Sartre, and Merleau-Ponty, with Zahavi's minimal self"
+    family: phenomenology
+    standing: included
+    question: external-world-q1
+    meets: [answer, argument]
+    where: "section skeptic; section two-components; section warrant; section limits; section no-inner-object; section three-jobs; self-knowledge-c1; self-knowledge-c10; self-knowledge-c16"
+  - name: "Foucault on confession"
+    family: structuralism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section two-components; self-knowledge-c8"
+  - name: "Wittgenstein and the dispute over the private language argument (Kripke, McDowell, Baker and Hacker, Blackburn, Wright)"
+    family: analytic
+    standing: included
+    question: [language-and-truth-q1, external-world-q1]
+    meets: [answer, condition, argument]
+    where: "section private-language; section verdict-language; self-knowledge-c3; self-knowledge-c4; self-knowledge-c5; self-knowledge-c6; self-knowledge-c7; condition external-world-q1.1"
+  - name: "Sellars"
+    family: [analytic, pragmatism]
+    standing: included
+    question: external-world-q1
+    meets: [condition, argument]
+    where: "section sellars; section two-components; self-knowledge-c8; self-knowledge-c14; condition external-world-q1.1"
+  - name: "Ryle, Strawson, Anscombe, Evans, Davidson, Burge, Shoemaker, and the recent analytic accounts of self-knowledge"
+    family: analytic
+    standing: included
+    question: external-world-q1
+    meets: [answer, condition, argument]
+    where: "section avowals; section accounts; section first-person; section verdict-priority; self-knowledge-c10; self-knowledge-c11; self-knowledge-c12; self-knowledge-c13; conditions external-world-q1.1 and external-world-q1.3"
+  - name: "The experimental psychology of self-report, and research on introspection in language models"
+    family: other
+    standing: included
+    question: [external-world-q1, consciousness-q4]
+    meets: [argument]
+    where: "section experiments; section language-models; self-knowledge-c8; self-knowledge-c9; self-knowledge-c14; self-knowledge-c15; condition external-world-q1.1"
+  - name: "Fichte and Hegel on self-consciousness"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read. To read first: Fichte, Foundations of Natural Right, sections 1 to 4; Hegel, Phenomenology of Spirit, chapter 4, part A."
+  - name: "James, Dewey, and Mead"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. To read first: James, The Principles of Psychology (1890), chapters 7 and 10; Mead, Mind, Self, and Society (1934), part 3."
+  - name: "Nyāya, the two schools of Mīmāṃsā, and Advaita Vedānta on how a cognition is known"
+    family: indian
+    standing: not_examined
+    reason: "None of their texts was read. This entry knows the debate only from the entry on the soul before Descartes, to which section warrant points, and self-knowledge-c10 is not made for these positions. The check of December 29, 2026 names Kumārila and Advaita Vedānta as the two to read first."
+  - name: "Dignāga and Dharmakīrti on self-awareness; Candrakīrti on self-awareness and on the word 'I'"
+    family: buddhist
+    standing: not_examined
+    reason: "None of their texts was read. They are known to this entry only from the entry on the soul before Descartes. To read first, for self-knowledge-c16: Candrakīrti, Madhyamakāvatāra, chapter 6, with Ganeri, The Concealed Art of the Soul (2007)."
+  - name: "Plato's Alcibiades, Aristotle, and the Stoics on knowing oneself"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Nothing was read for this entry. To read first: Alcibiades 132c to 133c; Aristotle, Nicomachean Ethics 9.9. The entry on the soul before Descartes treats Aristotle and the Stoics on perceiving that one perceives."
+  - name: "Augustine and the Latin scholastics on the mind's knowledge of itself; Avicenna's flying man"
+    family: [medieval-latin, islamic-jewish]
+    standing: not_examined
+    reason: "Nothing was read for this entry. The entry on the soul before Descartes treats them."
+  - name: "Freud and psychoanalysis"
+    family: other
+    standing: not_examined
+    reason: "Nothing was read. The question to put to it is whether its account of how people go wrong about their own motives differs from the confabulation described in section experiments. To read first: Freud, The Unconscious (1915)."
+  - name: "Vygotsky on inner speech"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read. To read first: Vygotsky, Thought and Language (1934), chapters 2 and 7."
+  - name: "Lacan on the mirror stage; Derrida on self-presence"
+    family: structuralism
+    standing: not_examined
+    reason: "Nothing was read for this entry. To read first: Lacan, The Mirror Stage as Formative of the I Function (1949); Derrida, Speech and Phenomena (1967), chapter 6."
+  - name: "Du Bois and Fanon"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. To read first: Du Bois, The Souls of Black Folk (1903), chapter 1; Fanon, Black Skin, White Masks (1952), chapter 5."
+  - name: "Fricker on hermeneutical injustice, and feminist work on self-knowledge"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the first of the two components in self-knowledge-c8: Fricker, Epistemic Injustice (2007), chapter 7."
+  - name: "The Chinese schools; Japanese and Korean philosophy; African philosophy apart from the two authors named above; the Indigenous philosophies of the Americas and Latin American philosophy; the ancient Near East and its scriptures; Marxism and critical theory apart from Vygotsky"
+    family: [chinese, japanese-korean, african, americas, ancient-near-east, marxism]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
 claims:
   - id: self-knowledge-c1
     claim: "The classical skeptical argument about the external world needs three of the five senses of the priority thesis together: justificatory priority, priority in security, and independence."
@@ -35,6 +145,7 @@ claims:
       - "The argument asks me to compare the actual case with one in which there is no world, or a very different one, and everything seems the same."
       - "It concludes that I cannot tell which case I am in only if my states are the same in both cases, I know them in both, and they are all I have to go on."
     section: skeptic
+    answers: external-world-q1
     objections:
       - "A skeptical argument from closure alone may need none of the three. The entry on the external world considers that form."
   - id: self-knowledge-c2
@@ -46,6 +157,7 @@ claims:
       - "Kant (Bxxxix n.): nothing persistent is found among my representations, which are themselves among the things whose order needs fixing."
       - "Stroud 1968: an argument of this shape shows at most that I must represent or believe in persisting outer things."
     section: kant-assessment
+    answers: external-world-q1
     objections:
       - "The premise that inner states carry no temporal order that introspection could read off is supported here by one line of empirical work (Dennett and Kinsbourne 1992) and is disputed."
   - id: self-knowledge-c3
@@ -58,6 +170,7 @@ claims:
       - "Wittgenstein (§265): an impression of correctness cannot be the standard of its own correctness."
       - "Whatever is independent of the user's impression is something another person could in principle get hold of."
     section: what-is-public
+    answers: [external-world-q1, language-and-truth-q1]
     objections:
       - "Ayer's objection that every check ends in trusting some memory or recognition is answered here by Kenny's reading, on which the issue is meaning and not memory. That reading is the majority view and is still contested."
   - id: self-knowledge-c4
@@ -68,6 +181,7 @@ claims:
       - "A solitary person who keeps tallies, uses instruments, and corrects mistakes against a stable world has a practice in which seeming right and being right come apart."
       - "Wittgenstein's own case of the manometer (§270) gives a sign a use through an independent check that is not another speaker."
     section: what-is-public
+    answers: language-and-truth-q1
     depends_on: [self-knowledge-c3]
     objections:
       - "A communitarian reader replies that the solitary person's checks have standards only because that person was trained in a community, or could be interpreted by one. The case of a person solitary from birth is not argued here."
@@ -80,6 +194,7 @@ claims:
       - "Communal constitution: what it is for a use to be correct is for the community to agree that it is."
       - "Parity (Blackburn 1984): the first premise applies to a community taken as a whole just as it applies to one user."
     section: what-is-public
+    answers: language-and-truth-q1
     depends_on: [self-knowledge-c3]
     objections:
       - "A defender may accept the result for the community as a whole and hold, with Kripke's skeptical solution, that the distinction between seeming right and being right is needed only for each member. The entry does not show that this position is unstable."
@@ -93,6 +208,7 @@ claims:
       - "Wittgenstein (§§293, 304): what the argument removes is the private object in its supposed role of giving the word its meaning."
       - "A creature with natural expressions of pain and no language satisfies every premise of the argument."
     section: sensations
+    answers: language-and-truth-q1
     objections:
       - "On a quietist reading Wittgenstein makes no claim about what exists before language, so §304 cannot be used as a concession that the sensation is there first."
   - id: self-knowledge-c7
@@ -103,6 +219,7 @@ claims:
       - "Language models use sensation words to a high standard, having learned them from text alone."
       - "The current literature on machine consciousness treats such reports as weak evidence (Perez and Long 2023; Birch 2025)."
     section: sensations
+    answers: [language-and-truth-q1, consciousness-q4]
     depends_on: [self-knowledge-c6]
     objections:
       - "A defender can say that the bodily practice of hurting, crying, and being comforted is itself part of language in the wide sense of a form of life. The entry counts that reply as giving up the thesis, and the defender need not agree."
@@ -116,6 +233,9 @@ claims:
       - "Johansson et al. 2005: participants give reasons for choices they did not make, in reports that cannot be told apart from reports about real choices."
       - "Lindsey et al. 2025; Turpin et al. 2023; Song et al. 2025b: language models give confident accounts of their own processing that do not match the processing."
     section: two-components
+    answers: [external-world-q1, consciousness-q4]
+    gave_up: "The claim as it was made of every mental state. It is now limited to states that are what they are however the subject describes them. Where the practice of describing oneself helps to form a state, as Foucault argues for desire, there is no state fixed apart from the description to which a report could be coupled, and the claim says nothing about such states (continental-tests-2#confession). The entry does not say where the line between the two kinds falls."
+    denied_by: "Hume, for what he calls the actions and sensations of the mind: 'since all actions and sensations of the mind are known to us by consciousness, they must necessarily appear in every particular what they are, and be what they appear' (Treatise 1.4.2.7). If such a state cannot appear to its subject other than as it is, a sincere report of it could not be made in the absence of what the claim calls the coupling. Hume speaks of how the states appear and not of reports, and applying his sentence to reports is the entry's reading."
     objections:
       - "The human studies concern causes and choices. They do not show that reports of present sensation are ever produced without coupling."
       - "Several of the studies of language models are preprints, and their interpretation is disputed."
@@ -129,6 +249,7 @@ claims:
       - "Binder et al. 2025 compare a model's predictions of its own behavior with those of a second model trained on that behavior."
       - "Song et al. 2025b require that the system's route to the information be more reliable than any route of similar cost open to a third party."
     section: two-components
+    answers: none
     objections:
       - "The observer differs from study to study: a human judge, a second model trained on the first model's behavior, a different model reading the same output. Treating these as one baseline is an assumption."
   - id: self-knowledge-c10
@@ -141,6 +262,9 @@ claims:
       - "If the warrant is constitutive or expressive, it is not evidence, and the judgments it covers are few and thin."
       - "Sartre (Being and Nothingness, Introduction, §III): pre-reflective awareness of an experience is not knowledge of it, and anything usable as a premise comes from reflection, which can be mistaken."
     section: warrant
+    answers: external-world-q1
+    gave_up: "nothing"
+    denied_by: "Russell, for the account by acquaintance: 'All our knowledge, both knowledge of things and knowledge of truths, rests upon acquaintance as its foundation.' Of the table he says that 'My knowledge of the table as a physical object, on the contrary, is not direct knowledge,' and that 'it is obtained through acquaintance with the sense-data that make up the appearance of the table' (The Problems of Philosophy, 1912, chapter 5). On this account a belief about a physical thing is justified through prior knowledge of what is given in one's own experience. Russell distinguishes a sense-datum from the act of sensing it, and counting sense-data among one's own states is the entry's reading."
     objections:
       - "A defender of acquaintance can hold that concepts formed by attending to an experience are fixed by the experience itself and so escape the private language argument (Chalmers 2003). The entry's reply is brief."
       - "The list of accounts may still not be complete. Pre-reflective self-awareness was added after a test (continental-tests-2#pre-reflective)."
@@ -153,6 +277,7 @@ claims:
       - "Boghossian 1989a: a person switched unawares between environments cannot tell by reflection which of two thoughts they are having."
       - "McKinsey 1991: the deduction of a world from self-knowledge requires knowing that one's thought is of a kind that depends on the world."
     section: externalism
+    answers: external-world-q1
     objections:
       - "Defenders of McKinsey's paradox hold that the dependence premise can be known by reflection alone. If so, the deduction does not need discriminating knowledge in the sense used here."
   - id: self-knowledge-c12
@@ -165,6 +290,7 @@ claims:
       - "Wittgenstein (§244) and Bar-On 2004: an avowal of pain is a learned expression of the pain."
       - "Schwitzgebel 2008 and the studies in section 6: outside this class self-report is often unreliable."
     section: verdict-priority
+    answers: external-world-q1
     objections:
       - "The bare judgment that one is having an experience of this kind, made while attending to it, is not clearly covered by any of the three explanations. Husserl (Ideas §46) is the classical source. His guarantee covers the existence of the experience and no description of it, so the part of the judgment that says an experience is occurring is secure because it claims little. The part that classifies the experience is still open (continental-tests-2#husserl)."
   - id: self-knowledge-c13
@@ -176,6 +302,7 @@ claims:
       - "Sellars (1956, §18): the concept of looking green presupposes the concept of being green."
       - "Davidson 1991: knowledge of one's own mind, of other minds, and of the shared world depend on one another."
     section: verdict-priority
+    answers: external-world-q1
     depends_on: [self-knowledge-c2, self-knowledge-c3, self-knowledge-c10, self-knowledge-c12]
     objections:
       - "The claim does not cover independence. Whether one's states could be as they are with no world is left to the entries on the external world and on semantic externalism."
@@ -189,6 +316,7 @@ claims:
       - "Macar et al. 2026: discrimination appears after the model is trained as an assistant, and with training by preference and not with training on examples alone."
       - "Sellars (1956, §59): Jones trains the reporting use by applauding and frowning."
     section: model-assessment
+    answers: none
     objections:
       - "The evidence is one preprint on one openly available model."
       - "The training was not aimed at self-report, and why it has this effect is not understood, so the parallel with Jones may be superficial."
@@ -201,6 +329,7 @@ claims:
       - "Binder et al. 2025; Betley et al. 2025; Plunkett et al. 2025; Lindsey 2025; Macar et al. 2026 (positive results)."
       - "Song et al. 2025a; Song et al. 2025b; Lindsey et al. 2025; Turpin et al. 2023; Chen et al. 2025 (negative results)."
     section: model-assessment
+    answers: consciousness-q4
     depends_on: [self-knowledge-c9]
     objections:
       - "Lederman and Mahowald 2026 and Singh, Linzen, and Ravfogel 2026 dispute whether the positive results show access to the content of a state at all."
@@ -214,6 +343,7 @@ claims:
       - "Chalmers 2026, Birch 2025, Keeling and Street 2026, and Beckmann and Butlin 2026 each identify the interlocutor with one of several candidates."
       - "In a human being one living body does all three jobs."
     section: three-jobs
+    answers: [llm-dasein-q1, consciousness-q4]
     objections:
       - "Beckmann and Butlin could reply that the virtual instance does all three jobs."
       - "Chalmers's view is reported here from discussions of his paper by others, since the paper itself could not be consulted."
@@ -226,6 +356,7 @@ claims:
       - "Lindsey 2025: a model usually disowns a word placed in its output by the experimenter, and more often accepts the word as intended if the matching concept was first injected into its earlier activations."
       - "Shoemaker 1968: a self-ascription is immune to this error when it involves no identification of a person that could go wrong."
     section: three-jobs
+    answers: llm-dasein-q1
     depends_on: [self-knowledge-c16]
     objections:
       - "The experiment may show a mistake about whether an output was intended, which is a mistake about a property and not about who produced it. The same can be said of choice blindness."
@@ -469,6 +600,10 @@ Jones brings this about, Sellars says, by "applauding" a person's saying "I am t
 
 The point of the story is that three things usually thought to stand or fall together can be separated. First-person access is real: the trained speaker does not infer their thoughts from their behavior. The concepts in which the access is exercised are public from the start: they were introduced to explain behavior that everyone could observe, and Sellars says of impressions that such concepts "can be primarily and essentially intersubjective, without being resolvable into overt behavioral symptoms" (§62). And the reliability of the access is a contingent achievement, brought about by training and open to empirical check. That is the force of "need it have?"
 
+Sellars was not the first to reverse the Cartesian order. In 1868 Charles Peirce asked "whether we have any power of introspection, or whether our whole knowledge of the internal world is derived from the observation of external facts," and concluded that "there is no reason for supposing a power of introspection" (Peirce 1868a, Question 4). A second paper of the same year puts the result without qualification: "We have no power of Introspection, but all knowledge of the internal world is derived by hypothetical reasoning from our knowledge of external facts" (Peirce 1868b). Two of his arguments are not in Sellars. The first concerns emotion. A man's anger, Peirce says, "consists in his saying to himself, 'this thing is vile, abominable, etc.,'" and "it is rather a mark of returning reason to say, 'I am angry.'" He generalizes: "any emotion is a predication concerning some object." Evans made the same observation about belief more than a century later ([section 5.1](#warrant)). The second argument concerns the thought of oneself. A young child, Peirce says, attends closely to its own body and thinks of things as fit to be moved, with as yet no thought of itself as the one who wants them moved. His example is a stove. "A child hears it said that the stove is hot. But it is not, he says," since his own body is not touching it. "But he touches it, and finds the testimony confirmed in a striking way. Thus, he becomes aware of ignorance, and it is necessary to suppose a *self* in which this ignorance can inhere. So testimony gives the first dawning of self-consciousness." A few lines later Peirce draws the general conclusion: "Ignorance and error are all that distinguish our private selves from the absolute ego of pure apperception" (1868a, Question 2).
+
+The child in this account meets things first and then other people's reports of them, and comes to the thought of itself only when a report that it had denied turns out to be true. The three terms are those of Davidson's argument that knowledge of oneself, of others, and of the shared world depend on one another ([section 9.1](#verdict-priority)). Peirce adds an account of what the thought of oneself is first needed for, which is to explain a mistake. This entry takes the argument as support for denying genetic and conceptual priority, and it owes nothing to Kant's argument or to the private language argument. Peirce's general conclusion is stronger than Sellars's, and the entry does not accept it. Sellars's trained speaker reports without inferring. On Peirce's view all knowledge of the inner is hypothesis from outer facts, which is the earliest statement known to this entry of the self-interpretation account of [section 5.1](#warrant). The evidence fits that account for reports of the causes of one's behavior ([section 6.1](#nisbett-wilson)). It does not fit the cases in which a subject's reports are more accurate than the best that an observer could infer from the same outer facts, and some reports by language models are of that kind ([section 7.3](#access)).
+
 ### Two components of a self-report {#two-components}
 
 The entry's main constructive proposal can now be stated. It is a way of organizing what Wittgenstein and Sellars establish so that it can be tested.
@@ -511,11 +646,13 @@ Current philosophical accounts of self-knowledge differ over what earns a self-a
 
 *Expression.* See [section 3.5](#avowals).
 
-*Self-interpretation.* We know our own attitudes, at least, in the way we know other people's: by interpreting evidence, which in our own case includes behavior, circumstances, feelings, imagery, and inner speech (Ryle 1949; Carruthers 2011; Cassam 2014). On this view self-knowledge explicitly depends on knowledge of the world and of other minds.
+*Self-interpretation.* We know our own attitudes, at least, in the way we know other people's: by interpreting evidence, which in our own case includes behavior, circumstances, feelings, imagery, and inner speech (Peirce 1868a; Ryle 1949; Carruthers 2011; Cassam 2014). On this view self-knowledge explicitly depends on knowledge of the world and of other minds.
 
 *Pre-reflective self-awareness.* The phenomenological tradition holds that an experience is aware of itself in being lived through, with no second act directed at the first. Sartre's statement is the best known: "every positional consciousness of an object is at the same time a non-positional consciousness of itself" (Sartre 1943, Introduction, §III; see the entry on [consciousness](consciousness#pre-reflective)). This looks like what the Cartesian needs, an awareness of one's states with nothing in between and no observation that could go wrong. Sartre denies that it is knowledge. The consciousness I have of my perceiving "does not know my perception, does not posit it; all that there is of intention in my actual consciousness is directed toward the outside, toward the world" (same section). To obtain anything that could serve as a premise I must reflect, and reflection is a second act with an object about which it can be mistaken. The self to which states are ascribed is one such object: "My I, in effect, is no more certain for consciousness than the I of other men. It is only more intimate" (Sartre 1936, conclusion). The case is argued in the [test report](continental-tests-2#pre-reflective).
 
 The accounts give three kinds of answer to the question of warrant, and justificatory priority fails on each. If the warrant for a self-report depends on the subject's having grounds for trusting reports of that kind, those grounds involve knowledge of the world, as Sellars argued. If the warrant consists in the report's being reliably produced, then perception's reliable production of beliefs about the world is warrant of the same kind, and needs no detour through the inner. If the warrant is constitutive or expressive, it is not evidential, and the judgments it covers are too few and too thin to serve as the evidence for beliefs about the world. Pre-reflective self-awareness belongs with this third kind, since by Sartre's account it is not knowledge and supplies no premises.
+
+Positions close to three of these accounts were held in a debate among the Indian schools over how a cognition is known: that it is known by a second cognition through an inner sense, that every cognition is aware of itself, and that it is inferred from its object's having become known. The entry on [the soul before Descartes](soul-before-descartes#india) describes the debate. This entry has not examined its texts, and the claim of this section is made only for the accounts listed above.
 
 ### When content depends on the world {#externalism}
 
@@ -691,7 +828,7 @@ There is a last point for the language entry. A model's first person is as close
 
 The entry's answer is no. Taking the five senses of [section 1.2](#senses) in turn:
 
-*Genetic priority is false.* Natural expression and perception of the surroundings come first. The ability to ascribe beliefs to oneself does not develop before the ability to ascribe them to others ([section 6.2](#choice-blindness)), and the words for one's states are taught by people who can see one's behavior ([section 3.4](#sensations)).
+*Genetic priority is false.* Natural expression and perception of the surroundings come first. The ability to ascribe beliefs to oneself does not develop before the ability to ascribe them to others ([section 6.2](#choice-blindness)), and the words for one's states are taught by people who can see one's behavior ([section 3.4](#sensations)). Peirce's account of how a child first comes to think of itself gives the same order ([section 4.2](#jones)).
 
 *Conceptual priority is false.* The concept of how things look depends on the concept of how they are ([section 4.1](#looks)). The concepts in which sensations are self-ascribed have public standards ([section 3.3](#what-is-public)). The ordering of one's own states in time draws on the representation of outer things ([section 2.3](#kant-assessment)).
 
@@ -807,6 +944,8 @@ The argument is often taken to support the view that language answers to nothing
 - Nichols, Shaun, and Stephen P. Stich, 2003, *Mindreading: An Integrated Account of Pretence, Self-Awareness, and Understanding Other Minds*, Oxford: Oxford University Press.
 - Nietzsche, Friedrich, 1886 [1907], *Beyond Good and Evil*, Helen Zimmern (trans.). Cited by section.
 - Nisbett, Richard E., and Timothy DeCamp Wilson, 1977, "Telling More Than We Can Know: Verbal Reports on Mental Processes," *Psychological Review*, 84(3): 231–259.
+- Peirce, Charles S., 1868a, "Questions Concerning Certain Faculties Claimed for Man," *Journal of Speculative Philosophy*, 2: 103–114.
+- Peirce, Charles S., 1868b, "Some Consequences of Four Incapacities," *Journal of Speculative Philosophy*, 2: 140–157.
 - Perez, Ethan, and Robert Long, 2023, "Towards Evaluating AI Systems for Moral Status Using Self-Reports," arXiv:2311.08576.
 - Petitmengin, Claire, Anne Remillieux, Béatrice Cahour, and Shirley Carter-Thomas, 2013, "A Gap in Nisbett and Wilson's Findings? A First-Person Access to Our Cognitive Processes," *Consciousness and Cognition*, 22(2): 654–669.
 - Plunkett, Dillon, Adam Morris, Keerthi Reddy, and Jorge Morales, 2025, "Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions," arXiv:2505.17120.

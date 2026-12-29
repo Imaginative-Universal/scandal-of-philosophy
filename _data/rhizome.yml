@@ -61,22 +61,27 @@ questions:
     for: "f2e812"
   cause-q4:
     for: "9cb73c"
+    year: 400
+    when: "4th or 5th century"
     label: "Is the effect already in its cause?"
   cause-q5:
     for: "7ce680"
     label: "Does anything besides God act?"
   consciousness-q1:
     label: "How could a physical description explain experience?"
-    for: "81e4bf"
+    for: "122a6e"
   consciousness-q2:
     label: "Which systems have experience?"
-    for: "80dd8d"
+    for: "fc472d"
   consciousness-q3:
     label: "Why do people judge that experience can’t be explained?"
-    for: "be631c"
+    for: "3d5a2f"
   consciousness-q4:
     label: "Does a language model have experience?"
-    for: "44462e"
+    for: "68d699"
+  consciousness-q5:
+    label: "Is awareness of a state the state itself or a second state?"
+    for: "9c001b"
   external-world-q1:
     label: "Can I know that anything exists besides my mind?"
     for: "e34261"
