@@ -31,6 +31,8 @@ In the real data it finds no switch. Of the 29 counted workspace layers, 27 are 
 - It does not show that these models are not conscious. It bears on one mark that one theory proposes.
 - It says nothing about Claude models, where Gurnee et al. found the workspace and where a mixture of two concepts gave a sharp change. These are smaller open models, read with a lens fitted on text.
 - One signal was measured, at one position, in a single pass through the network. A switch that appears only over several generated words would be missed.
+- The rule tests for two states. It does not compare how steeply the average signal rises inside and outside the workspace, which is another form of the experiment that Dehaene and Naccache describe.
+- The size of a lens reading is not a calibrated measure of how much the model uses what is read. "Gathered, Not Admitted" (arXiv 2608.15022) reports nearly equal readings whose effects on the answer differed 7.4 times. So the result concerns what the lens reads, not how far the model relies on it.
 - No system known to jump was tested, so the ability of the method to find a jump rests on invented data.
 - In the two Gemma models the workspace signal is weak: 0.015 to 0.041 between clear and absent, against 0.060 to 0.238 in the Qwen models.
 
@@ -42,3 +44,5 @@ In the real data it finds no switch. Of the 29 counted workspace layers, 27 are 
 4. **`ask_named` is empty for the classifier.** The program does not fill it in, and nothing uses it.
 5. Gemma 3 12B ran in batches of 8, the others in batches of 16.
 6. The reports for the classifier and Qwen3.5-2B were computed again from the raw numbers on a second machine and came out identical.
+
+The two limits on steepness and on the size of a lens reading were added on December 29, 2026, while the result was being added to the minds and machines entry. The figures from arXiv 2608.15022 were read for that entry, not for this record.
