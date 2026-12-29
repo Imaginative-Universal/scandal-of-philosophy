@@ -19,7 +19,7 @@ module Rhizome
   LEANING = /\A(?:The (?:second|first|third|other|same|latter|former)|This|That|These|Those|It|He|She|They|His|Her|Their|Here|Where|Such|So|But|And|Then|Both|Neither|Either|If so)\b/
   CENTURIES = %w[first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth]
   # YAML reads a bare yes or no as true or false, and older entries may have written either.
-  PERSISTED = { "lasting" => "lasting", "yes" => "lasting", "true" => "lasting", "lapsed" => "lapsed", "no" => "lapsed", "false" => "lapsed", "disputed" => "disputed" }
+  PERSISTED = { "lasting" => "lasting", "yes" => "lasting", "true" => "lasting", "lapsed" => "lapsed", "no" => "lapsed", "false" => "lapsed", "disputed" => "disputed", "unknown" => "unknown" }
   PER_PAIR = 4      # sentences kept for each pair of philosophers
   PER_ENTRY = 2     # sentences kept for each philosopher in each entry
   PER_LINK = 2      # sentences kept for each entry that links to another
