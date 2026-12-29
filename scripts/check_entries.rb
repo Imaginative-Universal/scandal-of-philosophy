@@ -23,6 +23,7 @@ Dir.glob("_entries/*.md").sort.each do |file|
   bad.("slug is #{data["slug"].inspect}, not #{slug}") unless data["slug"] == slug
   one_of.(data["status"], STATUS, "status")
   (data["positions"] || []).each { |p| need.(p, "position #{p["work"]}", %w[author work year stance]) }
+  (data["positions"] || []).each { |p| bad.("position #{p["work"]} has the year #{p["year"].inspect}, not a number") unless p["year"].nil? || p["year"].is_a?(Integer) }
 
   (data["claims"] || []).each do |c|
     name = "claim #{c["id"]}"
