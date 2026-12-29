@@ -346,7 +346,7 @@ claims:
     claim: "If the forms are taken to be those of actual knowers, who use them to describe times and courses of nature in which there are no knowers, then Kant's idealism asserts about a universe without knowers only what the Restriction asserts, that what there would be is not in space or time; with the Restriction given up it asserts nothing about such a universe, and 'Without subjects, there is no world' is no part of it."
     level: 5
     status: claimed
-    denied_by: "Muller 2020 holds that correlationism, in which he includes Kant's idealism, implies 'Without subjects, there is no world' (p. 446), and he calls this a premise 'that Correlationism is committed to' (p. 449). Kant's sentences at A42/B59 and A383 say the same when they are taken as counterfactuals."
+    denied_by: "Muller 2020 holds that correlationism, in which he includes Kant's idealism, implies 'Without subjects, there is no world' (p. 446), and he calls this a premise 'that Correlationism is committed to' (p. 449). Kant's sentences at A42/B59 and A383 say the same when they are taken as counterfactuals. Muller does not consider the reading on which the forms are those of actual knowers, so he is shown to deny the claim's conclusion for Kant's idealism and is not shown to grant its condition and reject its conclusion."
     answers: none
     premises:
       - "The scientific counterfactual: by the laws that date the formation of the earth, the earth would have formed if life had never begun. Meillassoux raises the case (*After Finitude*, p. 22)."
