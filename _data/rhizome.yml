@@ -392,12 +392,12 @@ claims:
   phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
   phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
   phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
-  phenomenology-c4: { for: "091e09", label: "Heidegger's diagnosis and Kant's proof need each other" }
+  phenomenology-c4: { for: "091e09", label: "Heidegger's diagnosis and Kant's proof need each other (withdrawn)" }
   phenomenology-c5: { for: "91d3cd", label: "No reply is neutral, reaches the things we deal with, and keeps them independent" }
   phenomenology-c6: { for: "f4b390", label: "Heidegger's account of equipment gives the vat verdict on its own premise" }
   phenomenology-c7: { for: "28b7bf", label: "Lived space survives in the vat; the space of physics is another question" }
   phenomenology-c8: { for: "f698e6", label: "Each phenomenological reply secures a structure and leaves a fact open" }
-  phenomenology-c9: { for: "197b39", label: "The trace argument refutes a picture of the subject, and the body carries the past" }
+  phenomenology-c9: { for: "197b39", label: "The trace argument refutes a picture of the subject, and the body carries the past (withdrawn)" }
   phenomenology-c10: { for: "cf46c1", label: "A bare language model is the worldless subject Heidegger called a construct" }
   phenomenology-c11: { for: "db3318", label: "Dreyfus was wrong about each system and may be right about the source" }
   phenomenology-c12: { for: "5cb9c5", label: "A bare model's output is idle talk by construction" }
@@ -408,10 +408,11 @@ claims:
   phenomenology-c17: { for: "b0f762", label: "Kant's proof refutes the transparent mind and leaves the self-sufficient one (withdrawn)" }
   phenomenology-c18: { for: "22050b", label: "The trace argument and Merleau-Ponty agree on what is refuted, not on what replaces it (withdrawn)" }
   phenomenology-c19: { for: "7d60fc", label: "After the proof the skeptic's starting point is Husserl's Ego as bearer of its past (withdrawn)" }
-  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other" }
+  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other (withdrawn)" }
   phenomenology-c21: { for: "9d95f8", label: "Kant's proof makes self-knowledge depend on what lies beyond awareness, with one case left over" }
   phenomenology-c22: { for: "67f889", label: "The memory argument and Merleau-Ponty agree on what is excluded, not on what replaces it" }
   phenomenology-c23: { for: "1fac1e", label: "After the proof the skeptic's starting point survives as Husserl's Ego or as one solitary past" }
+  phenomenology-c24: { for: "46ef58", label: "Merleau-Ponty's world without us has three readings, and the ancestral objection refutes one" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
