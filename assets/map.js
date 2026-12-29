@@ -64,7 +64,7 @@
   data.topics = data.topics.filter((t) => data.questions.some((v) => v.tp.includes(t.id)));
   data.topics.forEach((t) => add(G(t.id), { kind: 'topic', id: t.id, short: t.name, text: t.name }));
   const versionsOf = (id) => data.questions.filter((v) => v.tp.includes(id));
-  const LASTS = { lasting: 'still asked in the same sense', lapsed: 'no longer asked in the same sense', disputed: 'whether it is still the same question is disputed' };
+  const LASTS = { lasting: 'still asked in the same sense', lapsed: 'no longer asked in the same sense', disputed: 'whether it is still the same question is disputed', unknown: 'it is not known whether it is still asked in the same sense' };
 
   const T = (key) => things.get(key);
   const claimOf = new Map(data.claims.map((c) => [c.key, c]));

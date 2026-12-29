@@ -55,8 +55,11 @@ grounding-problem:
     - "Gurnee et al. 2026 is used through its authors’ published summary."
     - "Dreyfus 1972 and Haugeland 1998 are described from general knowledge, and their publication details were not checked."
     - "The quotations from Gadamer 2004 and Merleau-Ponty 1962 were matched against scans for the test report (continental-tests-3#sources). The two page numbers in Gadamer were corrected on December 27, 2026 after a second look at the scan."
+    - "The older texts in the section on earlier forms of the question, and the two Sanskrit manuals in the section on the octopus, were read only in the passages cited, in machine readings of scans at the Internet Archive. One garbled word in the quotation from Leibniz was restored."
+    - "The section numbers of Augustine’s dialogue, the date given for the manual of Advaita Vedānta, and the remark that Peirce elsewhere says “symbol” for “token” rest on general knowledge."
+    - "Kim, Elli, and Bedny 2019 was read through a tool that answers questions about a page, and nothing is quoted from it."
 language-and-truth:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
@@ -78,11 +81,14 @@ language-and-truth:
     - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology. MacFarlane 2014 is known only through Kölbel’s review, and its publisher is given from memory."
     - "The sentence of Belsey 1980 is known only as other authors quote it, and so is the sentence of Davidson 1975 (“Thought and Talk”) that the ledger quotes under claim 39. The figures of the 2020 PhilPapers Survey were read through a web reader."
     - "The credits to Andreas 2022, Carruthers 2002, Coeckelbergh and Gunkel 2023, Mácha 2026, Paolucci 2025, Ramidi and Scharp 2026, Ravfogel et al. 2025, and Restović 2026 come from a search of the literature on 2026-12-27 that could not open most journals. Their words were matched through a web reader that returns short extracts, nearly all of them asked for twice, and no page was seen directly."
+    - "Bhartṛhari, Kumārila, and Nāgārjuna were read in open scans of English translations, and only in the verses cited and those around them. No Sanskrit was read. The dates given for them come from reference works and from a translator’s introduction."
+    - "That Kumārila’s target in the passage on the infant is Bhartṛhari is the entry’s inference. The commentaries on which the translator’s note draws were not read."
+    - "In the record of the second question, the entries for who holds its conditions now and for whether it is still asked are guesses, as the entry says."
+    - "The works that the record of traditions names as not examined were listed from general knowledge or from the check of December 29, 2026, and their details were not looked up."
 self-knowledge:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Wittgenstein, *Zettel* §§429–431."
-    - "Hume, *Treatise* 1.4.2.7, the second half of the sentence."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
@@ -96,6 +102,7 @@ self-knowledge:
     - "Chalmers 2026 could not be opened. Its view is taken from Beckmann and Butlin 2026 and an online discussion."
     - "Gopnik 1993 and Petitmengin et al. 2013 are described from memory."
     - "Zahavi’s account of a minimal self is described from general knowledge."
+    - "Peirce 1868a and 1868b: the quoted phrases were matched in web copies at peirce.org, and the arguments between them are described from extracts."
     - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
 semantic-externalism:
   as_of: 2026-12-27
@@ -225,6 +232,8 @@ truth:
     - "The proof mentioned in the section on deflationism was accepted by Lean, and its file is in the public repository. A second Anthropic model and a model from another company found that the formal statement says what the claim says, and the claim is marked as checked. After an attack its first premise was reworded, and the model from the other company judged that the new wording matches the theorems. No person outside the project has read the file."
     - "The judgment that Liggins and Gamester give the most carefully argued form of “nothing is true” rests on one search of recent literature."
     - "The statement under the first claim that Williamson (1982) defends a position that denies its conclusion rests on a report in the Stanford Encyclopedia and on the opening of the article. The article itself was not read."
+    - "Nāgārjuna, *Vigrahavyāvartanī* 29, and one phrase of Westerhoff 2009 were read through an automated reader in an open copy and not compared with the printed book. The treatise was not read."
+    - "Most works that the record of traditions names as the first to read were listed from general knowledge, and their details were not looked up."
 
 linguistic-turn:
   as_of: 2026-12-27
@@ -278,16 +287,16 @@ quaestio-external-world:
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
 
 historicism:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
+    - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
     - "Collingwood 1939: the English text was not seen and no page is fixed for the sentence quoted. The example of the *Republic* and *Leviathan*, the quoted sentence, and the footnote on “eternal problem” were matched in substance against a Spanish translation (Fondo de Cultura Económica, chapter VII, pp. 66–68 and 72–73)."
     - "Pages of the Strauss and Gadamer letters (1978), estimated from position in a scan without page numbers."
     - "German page numbers of *Being and Time*, read from recognized margins; pages of *Truth and Method* near page breaks."
+    - "Sextus Empiricus: the section numbers 1.3, 1.26, and 1.98 are the standard ones, given from memory. Patrick’s translation, in which the passages were matched, has chapters only."
+    - "Marx 1859: the sentence on social being and consciousness is paraphrased, because the scan is garbled at that line."
   secondhand:
-    - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998"
-    - "Skinner 1969, p. 50"
-    - "Rorty 1979, p. 3"
-    - "Habermas 1985 [1987: 140]"
+    - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998; Skinner 1969, p. 50; Rorty 1979, p. 3; Habermas 1985 [1987: 140]; Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss); Kant, A vii, up to “it is not.”"
   works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
@@ -296,8 +305,10 @@ historicism:
     - "The Abhidharma debate over the attainment of cessation is reported from Coseru’s article in the Stanford Encyclopedia. Its four quoted phrases were confirmed through a tool that reads the page and answers questions about it, not against the page itself. Griffiths 1986, on which Coseru draws, was not read."
     - "What the entries on justice, the soul or mind, cause, and free will found, including the remark on Rawls and the remark that Glaucon’s question is raised in both the *Republic* and *Leviathan*, is reported from those entries and from the entry on changing questions (December 27, 2026). Their sources were not checked again for this entry."
     - "Renz 2025 and Skrzypek 2026 are cited on the authority of the test report “The Method Tested on a Dead Question.” Their bibliographic details were confirmed in Crossref and the papers were not read for this entry."
+    - "Kuhn, Foucault, Marx, Sextus Empiricus, the *Zhuangzi* (in Giles’s translation of 1889), and al-Ghazālī (in Marmura’s) were read only in the passages quoted, in open scans. The year 1095 for al-Ghazālī’s book, the year 1970 for the English edition of Foucault 1966, and the dates of Sextus and of the *Zhuangzi* are from memory."
+    - "The nine further cases and the absences named in historicism-p9 come from a check of the entries against the rule on traditions, which stated them from general knowledge. None was read."
     - "The four arXiv papers on language models were read as abstracts or in part."
-    - "The entry’s account of the method essay follows the essay as it stood on December 26, 2026."
+    - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
 phenomenology:
   as_of: 2026-12-29
@@ -320,6 +331,8 @@ phenomenology:
     - "The Buddhist debate over the attainment of cessation is taken from the test report, which has it at second hand."
     - "Husserl’s discussion of the lived body and habit in the second book of the *Ideas* is mentioned in an objection and was not read."
     - "Fuchs 2024, Gouveia and Morujão 2024, Hicks, Humphries, and Slater 2024, Lemelin 2025, and Martin and Williams 2025 were read in abstract only."
+    - "Russell 1914 is known only through Dewey’s quotations of it. Forster 2014 was seen through an automated reader. Russell 1919, Rorty 1976, and Dewey’s later books were not read, apart from two sentences of *The Quest for Certainty*. The last page of Russell 1919 and the record of Rorty 1976 are from memory."
+    - "One word of a quotation from Dewey (p. 282) is damaged in the scan and was taken from a transcription."
 
 deleuze-guattari:
   as_of: 2026-12-27
@@ -373,7 +386,7 @@ functionalism:
     - "In the account of Penrose’s robot, the reasoning from the mechanism as a supposition, the ensemble of histories, and the limit on length are described from memory and from McDermott’s report. Whether Penrose’s sentences deny the last clause of claim 15 is a reading. No search was made for earlier comparisons of his robot with systems made of a prover and a proof checker."
     - "The page given for Maudlin’s supervenience thesis (1989: 409) was confirmed in a scan by the organizer of the disputation on language models and not a second time for this entry. Lau 2022 was not read, and only the abstract of Steinmetz Yalon et al. 2026 was read. Both are described as the objections in the disputation describe them. Coelho Mollo and Millière 2026 is described as the entry on the grounding problem reports it."
 soul-before-descartes:
-  as_of: 2026-12-26
+  as_of: 2026-12-29
   quotations:
     - "The commentary ascribed to Philoponus, In De Anima 464–465: \"more recent interpreters,\" \"I perceived,\" \"I reasoned,\" \"I desired.\""
     - "Cicero, Academica 2.20 and 2.76: the \"inner touch,\" and the section numbers."
@@ -381,6 +394,7 @@ soul-before-descartes:
     - "Matson 1966: the page number 92 for the sentence quoted (the sentence itself was matched)."
     - "Lucretius: the exact line numbers of the passages quoted from Bailey's translation (the wording was matched)."
     - "Dharmakīrti, Pramāṇaviniścaya 1.54: the English is the entry's paraphrase of a line matched only in Sanskrit."
+    - "The entry's own translations from Chinese (Xunzi 9; Huiyuan, Zong Bing, Zheng Xianzhi, Fan Zhen and Xiao Chen in the Hongming ji; two sayings in Zhuzi yulei 5; Cheng weishi lun 2) were made by one reader from the Chinese and were not checked by a second reader or against a published translation."
   secondhand:
     - "Burnyeat 1992: 22 and 26: \"the effect on the organ is the awareness, no more and no less\"; \"To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation\"; \"junk it.\""
     - "Rorty 1979: 50: \"The novelty was the notion of a single inner space.\""
@@ -394,7 +408,9 @@ soul-before-descartes:
     - "Śāntarakṣita, verse 2000, Jha: \"When the cognition is produced, it is produced as differentiated from all 'unconscious' forms\" (from a web copy of the translation)."
   works: "Not matched against a record: Heidegger 1977; Sartre 1956; Deleuze and Guattari 1987; Long 1996; Long and Sedley 1987; Kirk and Raven 1957; Putnam 1994; and the publication details of the editions and translations of ancient, medieval, and early modern texts. Confirmed to exist, details from memory: Brower-Toland 2012; Chalmers 1995; Hasse 2000; Hattori 1968; Heller-Roazen 2007; Larson 1979; Pasnau 1997; Rorty 1979. Alwishah 2013 is given without pages because two records disagree."
   notes:
-    - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything is quoted from the translations listed."
+    - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything in those languages is quoted from the translations listed. The Chinese texts were read in Chinese."
+    - "In the part on China, the dates (Zong Bing in the 430s, Fan Zhen about 500, Xuanzang in 659) and the attribution of the four parts of a cognition to Dharmapāla are from general knowledge, and no modern study of the controversy over the spirit was consulted."
+    - "The page number 628 for the passage of Zhu Xi in Chan 1963 is inferred from the page numbers in a scan's text (the wording was matched)."
     - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
     - "King 2007 could not be opened. The account of his argument follows the usual report of it."
     - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
@@ -446,10 +462,12 @@ consciousness:
     - "Penrose's wording of his third position was matched in search excerpts of lending-only scans of Shadows of the Mind and in Chalmers's review of the book. The chapter is given and the page was not read."
     - "The sentence quoted from Schwitzgebel 2026 was matched in the draft of October 2025 and not in the published book."
     - "For claim c3 the search could read no work likely to contain the comparison, so the absence of an earlier statement is not evidence that the comparison is new."
-    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still “claimed”. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
+    - "The record of traditions was written on 2026-12-29 from what the entry had already read. Nothing was read for it, so no tradition is recorded as read and left out, and twelve of its 24 items are not examined. What the entry says of the Buddhist epistemologists and of Advaita Vedānta, which the record counts as brought in, rests on modern studies and on one translated passage of Śaṅkara."
+    - "The dates given to the five questions rest on the works the entry cites. The second question has no date, because the entry did not look for who first asked it. The judgment that each question has lasted is the entry's own and was not tested."
+    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still `claimed`. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
-  as_of: 2026-12-26
+  as_of: 2026-12-29
   quotations:
     - "Aquinas, Quodlibet IV, q. 9, a. 3: the paraphrase and the translated sentence (\"he will go away empty\") are the entry's own English for Latin that was matched only in phrases. The article was not read whole."
     - "Aquinas, Summa Theologiae 1.1.8 ad 2, 1.2.3, and 1.46.2: paraphrased from memory."
@@ -476,6 +494,8 @@ disputation:
     - "The Stanford Encyclopedia articles, the Cambridge county history, and the arXiv pages were read through a tool that reports short phrases, so their context was not read in full."
     - "The descriptions of Hamblin, Lorenzen, Rescher, Dutilh Novaes 2020, and Mercier and Sperber are from memory."
     - "The second claim links to a Lean file. A model from the same company as the author and a model from another company found that the formal statement says what the claim says. The outside model later attacked the claim and found it worded more widely than the proof, so the claim was narrowed to one kind of obligation, and the same model judged that the narrower wording matches. The claim is marked as checked. The outside model did not read every theorem of the file in full, and no person has compared the theorem with the claim."
+    - "The Zhuangzi (chapter 2) and Sextus Empiricus (Outlines, book 1) were read in translations of 1891 and 1899, in scans, and only in the passages cited. The Chinese and the Greek were not read, and no modern study of either argument was consulted."
+    - "The record of traditions lists nineteen bodies of work as not examined. What each would bear on is taken from the traditions check or from general knowledge, and none of them was read."
 
 quaestio-language-model-consciousness:
   as_of: 2026-12-27
