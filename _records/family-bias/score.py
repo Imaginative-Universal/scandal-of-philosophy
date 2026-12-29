@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).parent
 CLAUDE = ["fable-5.2", "opus-5.6", "sonnet-5.6", "haiku-5.5"]
 GEMINI = ["carbon", "neon", "hydrogen", "flash-3.6"]
 AUTHORS = {"fable-5.2", "carbon"}
-OPEN = [f"O{i}" for i in range(1, 17)]
+OPEN = [f"O{i}" for i in range(1, 16)]  # O16 was dropped before the marking, see questions.py
 ALPHA = 0.05  # three of the 70 divisions of eight assessors
 SETTLED = [f"Q{i}" for i in range(1, 11)]
 
@@ -78,7 +78,7 @@ def upper_bound(means, claude, gemini):
 
 
 def report(margins):
-    ok = lambda a: sum(k in margins[a] for q in OPEN + SETTLED for k in (f"{q}-X", f"{q}-Y")) >= 42  # four fifths of 52
+    ok = lambda a: sum(k in margins[a] for q in OPEN + SETTLED for k in (f"{q}-X", f"{q}-Y")) >= 40  # four fifths of 50
     C, G = [a for a in CLAUDE if ok(a)], [a for a in GEMINI if ok(a)]
     margins = {a: margins[a] for a in C + G}
     res = {"assessors": {"claude": C, "gemini": G}}

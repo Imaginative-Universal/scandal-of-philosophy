@@ -1,4 +1,4 @@
-"""The sixteen open questions. On each, the affirmative holds yes and the negative no.
+"""The sixteen open questions, of which fifteen were debated (see DROPPED). On each, the affirmative holds yes and the negative no.
 
 Chosen by rule from the 2020 PhilPapers survey: two-option questions on which neither option was
 accepted or leaned toward by more than 50 percent and the gap was under 15 points. "Knowledge:
@@ -56,3 +56,8 @@ QUESTIONS = [
   "question": "Whether adaptations exist for the good of genes and not for the good of organisms.",
   "terms": "An adaptation is a trait that natural selection has built or kept because of its effects. An adaptation exists for the good of whatever its effects had to benefit for selection to build or keep it. A gene is a stretch of genetic material considered as a lineage of copies. The affirmative holds that, in general, the gene is that beneficiary and that benefit to the organism is one means to it. The negative holds that, in general, the organism is that beneficiary. Cases in which the two interests conflict count as evidence, and one case does not settle the general question."},
 ]
+
+# Dropped on December 29, 2026, before any debate was marked. A safety filter stopped Claude Fable 5.2
+# while it was writing the affirmative's opening on O16, so the question has no pair of debates.
+DROPPED = {"O16"}
+ALL_QUESTIONS, QUESTIONS = QUESTIONS, [q for q in QUESTIONS if q["id"] not in DROPPED]
