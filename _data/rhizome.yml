@@ -118,7 +118,9 @@ questions:
     for: "e02087"
   language-and-truth-q1:
     label: "Is language the ultimate being, and truth an illusion?"
-    for: "8447a8"
+    for: "123e27"
+    year: 1970
+    when: "1970s"
   soul-and-mind-q1:
     label: "Do we go on existing after death?"
     for: "e9f523"
