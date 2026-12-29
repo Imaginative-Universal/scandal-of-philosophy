@@ -156,7 +156,7 @@ questions:
     for: "ed6b20"
   justice-q2:
     label: "Are a society’s shares just?"
-    for: "cce2b0"
+    for: "e8b1fc"
     year: 1790
     when: "about 1790 to 1875"
   justice-q3:
@@ -617,6 +617,8 @@ claims:
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
   justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
+  justice-c11: { for: "33d19f", label: "One can judge a society's shares unjust and have no remedy to offer" }
+  justice-c12: { for: "4828c7", label: "On Hegel's account, reasons to be just depend on how just the society is" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }
