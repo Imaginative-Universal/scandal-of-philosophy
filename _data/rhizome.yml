@@ -306,6 +306,7 @@ claims:
   language-and-truth-c46: { for: "5a1e86", label: "Kumārila argued from the infant that cognition can come before language" }
   language-and-truth-c47: { for: "944b6f", label: "Voloshinov held clause (b) of social signs (withdrawn)" }
   language-and-truth-c48: { for: "4cc673", label: "Voloshinov held clause (b) of social signs" }
+  language-and-truth-c49: { for: "abeae1", label: "Hegel held clause (b), not the rest" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
