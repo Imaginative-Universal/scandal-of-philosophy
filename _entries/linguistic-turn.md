@@ -4,7 +4,7 @@ slug: linguistic-turn
 summary: "From Hamann to Rorty, philosophers in two traditions gave language the work that Kant had assigned to the knowing subject. This entry follows the transfer, sets out what was gained and lost by it, and argues that language can take over only some of the subject's functions."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -19,6 +19,27 @@ related:
   - phenomenology
   - deleuze-guattari
 positions:
+  - author: Śabara
+    work: Commentary on the Mīmāṃsā aphorisms of Jaimini
+    year: 400
+    stance: "The relation of a word to what it denotes has no author and no beginning."
+    section: beginningless
+  - author: Bhartṛhari
+    work: Vākyapadīya
+    year: 450
+    stance: "Words establish things, and words, meanings, and their relations are timeless."
+    section: beginningless
+  - author: al-Sīrāfī
+    work: Debate with Mattā on logic and grammar, as reported by al-Tawḥīdī
+    year: 932
+    stance: "Aristotle's logic is the grammar of Greek, and no language corresponds exactly to another."
+    section: metacritique
+  - author: Condillac
+    work: Essay on the Origin of Human Knowledge
+    year: 1746
+    stance: "The use of signs is the cause of the progress of the mind's operations."
+    reply: Develops Locke
+    section: metacritique
   - author: Herder
     work: Treatise on the Origin of Language
     year: 1772
@@ -52,6 +73,18 @@ positions:
     year: 1921
     stance: "The limits of my language mean the limits of my world."
     section: tractatus
+  - author: Cassirer
+    work: "The Philosophy of Symbolic Forms, Volume One: Language"
+    year: 1923
+    stance: "Language is one of several symbolic forms by which the human spirit gives form to reality, and none of them reduces to another."
+    reply: Develops Kant and Humboldt
+    section: humboldt
+  - author: Voloshinov
+    work: Marxism and the Philosophy of Language
+    year: 1929
+    stance: "Consciousness arises only in signs, and the language of fixed, self-identical forms is what readers of dead and foreign texts made of language."
+    reply: Rejects Saussure
+    section: beginningless
   - author: Merleau-Ponty
     work: Phenomenology of Perception
     year: 1945
@@ -168,6 +201,7 @@ claims:
     claim: "Between 1784 and 1973 the functions that Kant assigned to the transcendental subject were transferred to language in two independent lines, a German line from Hamann to Gadamer and an analytic line from Frege to Carnap, and Apel, Habermas, Rorty, and Lafont each describe the transfer in those terms."
     level: 0
     status: claimed
+    answers: historicism-q1
     premises:
       - "Humboldt: 'Language is the formative organ of thought' (*On Language* §9)."
       - "Wittgenstein: 'Logic is transcendental' (*Tractatus* 6.13), and the subject 'is a limit of the world' (5.632)."
@@ -179,10 +213,13 @@ claims:
       - "Hamann may not belong to the line, if he only denied that reason can be purified and proposed no successor (linguistic-turn-p1)."
       - "Frege's motive was the objectivity of thought against psychologism, and he did not present his work as a revision of Kant."
       - "Merleau-Ponty and Deleuze and Guattari declined the transfer, so the history is of one development among several (continental-tests-4#declined)."
+      - "The thesis that reasoning depends on the signs of a particular language is older than the line drawn here. Al-Sīrāfī urged it against Aristotle's logic in 932 (Margoliouth 1905: 113–114), and Condillac made the use of signs the cause of the mind's operations in 1746. The claim concerns the transfer of the functions that Kant listed, which could not begin before he listed them, but a history that starts in 1784 may make the German line look more original than it was. Hacking's *Why Does Language Matter to Philosophy?* (1975), which was not read, may divide the history differently."
+      - "The description of the transfer in Kant's terms did not begin with the four authors named. Cassirer wrote in 1923 that 'Humboldt applies the Kantian critique to the philosophy of language' (1953: 158)."
   - id: linguistic-turn-c2
     claim: "No account of language can hold all three of the following: that a language is public, historical, and learned; that it supplies the conditions under which anything can be an object of thought or knowledge for its speakers; and that those conditions cannot be explained or corrected by knowledge of the objects they make possible."
     level: 4
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "A learned language is acquired through encounters with particular things, and which language is acquired depends on which things were encountered."
       - "A historical language changes, and some of its changes are responses to what its speakers find out about things."
@@ -199,6 +236,7 @@ claims:
     claim: "The main positions in the history differ in which of the three statements they give up: the *Tractatus*, structuralism after Saussure, the later Heidegger on the strong reading, and Apel give up publicity; Carnap, Kuhn, Foucault, and Gadamer give up priority; Quine, Davidson, Rorty, the later Putnam and Habermas, and, for other reasons, Merleau-Ponty and Deleuze and Guattari give up constitution."
     level: 0
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The language of the *Tractatus* has no history and needs no second speaker (5.6–5.64)."
       - "Apel's presuppositions of argument belong to an ideal and unlimited community of communication."
@@ -218,6 +256,7 @@ claims:
     claim: "The arguments by which the linguistic turn defeated the philosophy of consciousness (Hamann's argument against pure reason, the private language argument, Sellars's argument against the given, and triangulation) have the form of Kant's Refutation of Idealism and not of his Deduction, so they establish that the individual mind depends on public language and give no support to the thesis that objects depend on language."
     level: 5
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Kant: the representation of something persisting is not a persisting representation (Bxli n.)."
       - "Wittgenstein: an interpretation of a rule does not determine its application (*Philosophical Investigations* §§198, 201), and in the private case 'whatever is going to seem correct to me is correct' (§258)."
@@ -233,6 +272,7 @@ claims:
     claim: "If meanings are determinate over time in a way that present speakers can be wrong about, then the standard of correct use is neither the present agreement of the speakers, nor their records, nor the chain of teaching, and it includes things whose identity over time is not conferred by usage."
     level: 1
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "If a use is correct because the speakers now agree that it is, then whatever seems right to the community is right (parity with *Philosophical Investigations* §258; Blackburn 1984; self-knowledge-c5)."
       - "A use of a word is a pattern of applying it to things, so two uses at different times are the same only if the things, or their kinds, are the same."
@@ -246,12 +286,13 @@ claims:
       - "The second premise identifies a use with a pattern of application to things. An inferentialist identifies a use with a word's relations to other words, and for that view the argument has to be run again on the relations."
       - "The circle in the third premise may be harmless, if sameness of things and sameness of use are fixed together and neither comes first. The entry assumes that something must break the circle."
       - "A reply of Stroud's kind: the argument shows that speakers must take things to persist independently of usage, and not that things do."
-      - "A chain of teachers is a relay of the kind Kant describes at A363–364 n., in which each member hands its state to the next and nothing persists, and external-world-c18 shows that such a relay satisfies the reasons usually given for requiring a persisting thing. The claim does not require one: it concerns the sameness of what words are applied to, and a person named at two times need not have lived from the one to the other. Against the view that usage alone carries its own past, the entry's reply is a script that was lost and later deciphered. The reply rests on one historical example given from general knowledge, in which two other chains of usage, Greek and Coptic, also had a part. It has not been checked formally (linguistic-turn-p3)."
+      - "A chain of teachers is a relay of the kind Kant describes at A363–364 n., in which each member hands its state to the next and nothing persists, and external-world-c18 shows that such a relay satisfies the reasons usually given for requiring a persisting thing. The claim does not require one: it concerns the sameness of what words are applied to, and a person named at two times need not have lived from the one to the other. Against the view that usage alone carries its own past, the entry's reply is a script that was lost and later deciphered. The reply rests on two examples. The hieroglyphs are given from general knowledge, and two other chains of usage, Greek and Coptic, had a part in that recovery. The second is Śabara's ruling that words of the Veda for which its reciters had no use take their meaning from the usage of foreigners about things that can be perceived, such as birds (1933: 102–104). It was read in one translation, and there too a second chain of usage did the work. Neither example has been checked formally (linguistic-turn-p3)."
       - "The gap in the reply shows less than an earlier version of this entry said. By the form of external-world-c23, it shows that how things stood apart from usage during the interval differed according to what the signs stood for. It does not show that anything apart from usage existed, because a history in which nothing else remained, and the absence marked the fact, satisfies the argument. In the example the inscriptions are known to have survived, but that is known from the history and is not a result of the argument. The limiting case is unanswered here as it is under external-world-c23."
   - id: linguistic-turn-c6
     claim: "The thesis that the identity of things is conferred by language is inconsistent with the thesis that languages have histories about which their present speakers can be wrong, so the strong reading of the German line contradicts the historicism it began from, and its consistent form is a solipsism of the present consensus."
     level: 3
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Humboldt: man lives with objects 'exclusively, as language presents them to him' (*On Language* §9)."
       - "Humboldt's book is a comparative history of languages and of their influence on thought, and so presupposes facts about earlier usage."
@@ -262,10 +303,12 @@ claims:
     objections:
       - "The strong reading of Humboldt's sentence is disputed. If he meant only that language shapes how objects are presented, the refutation has no target in his text. Foucault's archaeology is not a target either, since it holds neither half of the contradiction (*The Archaeology of Knowledge* 47, 125, 127, 130). The nearest remaining target is the later Heidegger on the strong reading (*On the Way to Language* 63), which most interpreters reject and which his own next lines warn against (continental-tests-4#targets). So the claim states what follows from the strong form and has no undisputed holder."
       - "A defender can accept the solipsism of the present consensus as an anti-realism about the past. The claim then states the cost of the position and refutes nothing."
+      - "Outside the German line there is a second consistent form. Bhartṛhari holds that words establish things (*Vākyapadīya* 1.129) and also that present speakers can be wrong about their language, whose correct forms incompetent speakers have corrupted (1.154–155). He avoids the contradiction by distinguishing the Word, which has no history, from usage, which has one, so that the standard of correct use lies outside the agreement of any speakers. The clause about the consistent form is therefore true only of positions that keep the language historical and communal, as the German line does. The cost of his form is stated in linguistic-turn-c11."
   - id: linguistic-turn-c7
     claim: "The question whether the subject or language is the condition of knowledge runs several questions together: Kant's 'unity' covers the unity of the world and the unity of a thinker's commitments, and content has two sources, perception and testimony. Language takes over form and inherited content, and the remaining functions belong to perception, to the world, and to the individual speaker."
     level: 5
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "There are many languages and one world (Davidson 1974; linguistic-turn-c5)."
       - "A language contains a sentence and its negation with equal ease, and a community tolerates disagreement among its members, so neither is under a requirement of consistency."
@@ -274,7 +317,7 @@ claims:
     section: remainder
     depends_on: [linguistic-turn-c2, linguistic-turn-c5, language-and-truth-c41]
     objections:
-      - "The division has a predecessor. Merleau-Ponty denied constitution to the subject and to language together and gave the work to perception and the body (*Phenomenology of Perception* 403; continental-tests-4#declined), so the claim is new only in its list of functions and in the assignment of each."
+      - "The division has a predecessor. Merleau-Ponty denied constitution to the subject and to language together and gave the work to perception and the body (*Phenomenology of Perception* 403; continental-tests-4#declined), so the claim is new only in its list of functions and in the assignment of each. Cassirer had denied in 1923 that language is the single successor, by placing it among several symbolic forms that do not reduce to one another, though he kept one subject to which all the forms belong (1953: 78–80)."
       - "The division leaves necessity without a bearer, and an account that cannot say where the necessity of logic and mathematics comes from has not replaced Kant's."
       - "Brandom holds that a speaker's commitments are statuses conferred by others who keep track of them. If so, the unity of commitment belongs to the community after all."
       - "The statement that the unity of the world belongs to the world restates realism. The argument for it is linguistic-turn-c5, with that claim's limits."
@@ -282,6 +325,7 @@ claims:
     claim: "A language model trained only on text is a case in which the form and the inherited content of a language are present while receptivity, a persisting record of the system's own states, and unity of commitment are absent, so possession of a language is not sufficient for those three."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Such a model has fixed parameters and no clock (external-world-c13)."
       - "It has no anchoring except to its own context and no answerability (grounding-problem-c8)."
@@ -295,6 +339,7 @@ claims:
     claim: "Retrieval and tools, an external record with timestamps, and a trained stable character supply three separable capacities in deployed systems: removing one produces its own failure (error about the present, loss of the order of the system's own actions, or self-contradiction across exchanges) and leaves the other two capacities in place."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The division of functions in linguistic-turn-c7 and the case in linguistic-turn-c8."
       - "The three additions are built as separate components in current systems."
@@ -303,6 +348,42 @@ claims:
     objections:
       - "The entry cites no experiment. The claim is a prediction stated so that it can fail (linguistic-turn-p4)."
       - "The capacities may interact. A system without a record cannot be held to its earlier statements, so removing the record may produce the third failure as well as the second."
+  - id: linguistic-turn-c10
+    claim: "Two Sanskrit schools of the first millennium give up the first statement of the trilemma in its historical clause alone, for a language that is spoken and learned: Śabara's Mīmāṃsā holds that the relation of words to what they denote has no author and no beginning, and claims for the Vedic word an authority that no other source of knowledge corrects, without holding that words make objects what they are; Bhartṛhari holds constitution and priority of a Word that has no beginning and whose correct forms a tradition of grammar hands down. Neither position is the language in general of the positions that give up publicity."
+    level: 0
+    status: claimed
+    answers: [language-and-truth-q1, language-and-truth-q2]
+    premises:
+      - "Śabara, commentary on Mīmāṃsā aphorism 1.1.5, in Ganganatha Jha's translation (1933): 'The relation of the word with its denotation is inborn', glossed 'what we mean by this is \"constant\"' (p. 8); the young learn words from their elders, 'and so on the process has gone on without any beginning in time' (p. 24); the word 'does not need (for its validity) another person or another cognition' (p. 25)."
+      - "The same, p. 22: the class that a word denotes is defended as a fact of perception."
+      - "Bhartṛhari, *Vākyapadīya*, in K. Raghavan Pillai's translation (1971): 'It is words which establish things' (1.129); 'Words, meanings, and their relations are described in it as timeless by the sages' (1.23); words 'have no (traceable) beginning' (1.28); grammar rests on 'the unbroken (series of) recollections of learned men' (1.142)."
+      - "The first position of the trilemma takes 'language' to mean what any language must have (linguistic-turn-c3)."
+    section: beginningless
+    depends_on: [linguistic-turn-c2, linguistic-turn-c3]
+    objections:
+      - "Each text was read in one English translation, and the entry was drafted without knowledge of Sanskrit. Of the Mīmāṃsā only Śabara's commentary was read, and only on aphorisms 1.1.5 to 1.1.23, 1.3.8 to 1.3.10, and 1.3.24 to 1.3.29. Of the *Vākyapadīya* only the first canto was read."
+      - "The entry on language and truth reads Bhartṛhari's Word as neither communal nor learned, because an infant has it before learning to talk (language-and-truth-c42). On that reading he gives up more of the first statement than its historical clause. The placement here rests on verses 1.142 and 1.154 to 1.155, where correct forms belong to a 'divine Speech' that the learned hand down. The word 'Sanskrit' in the translation of 1.155 is the translator's addition, and how the inner speech of verses 1.121 to 1.123 is related to those forms was not worked out."
+      - "The placement of the Mīmāṃsā under priority is a judgment. What the school claims is that the Vedic word is corrected neither by perception nor by any person, on the one subject of what ought to be done. A reader may say that this is a thesis about scripture and makes no claim about the conditions of knowledge."
+      - "The dates, the fourth century for Śabara and the fifth for Bhartṛhari, are those of one reference work (Deshpande 2020)."
+  - id: linguistic-turn-c11
+    claim: "The Mīmāṃsā arguments that the relation of a word to what it denotes has no beginning exclude only a relation that someone instituted: that no first giver of names is remembered, and that none could have given names without already using words, are both true of the vernacular forms, which on the school's own account began in slips of speech. A relation of word and thing can therefore begin and change with no originator, the arguments do not show of any language that it has gone unchanged, and which usage is the unchanged one then rests on the judgment of the learned."
+    level: 2
+    status: claimed
+    answers: [language-and-truth-q1, language-and-truth-q2]
+    premises:
+      - "Śabara on aphorism 1.1.5, in Jha's translation (1933): no creator of the relation is remembered (p. 23), and a creator 'could do so only by means of words' (p. 24)."
+      - "The opponent at aphorism 1.3.24 says of the vernacular words 'Nor is there any originator of this relationship' (p. 112), and Śabara's reply names none."
+      - "Śabara on 1.3.25: 'The utterance and use of the corrupt words may have originated from such slips,—and they need not necessarily be taken as having an unbroken tradition behind them' (p. 113)."
+      - "Śabara on 1.3.27: the correct form is the one 'which is declared to be \"correct\" by people who have given this close attention to it' (p. 114)."
+      - "An argument whose premises hold in a case where its conclusion fails does not establish the conclusion."
+    logic: classical
+    section: beginningless
+    depends_on: [linguistic-turn-c10]
+    objections:
+      - "Śabara has a further argument at 1.3.26: it is not reasonable to assume several words for one meaning, when the understanding that a vernacular form produces can be explained by its likeness to the correct form (p. 113). The entry's answer is that this argument requires one form to be the original and does not say which, so it also leaves the choice to the judgment of 1.3.27."
+      - "A defender can say that the recited text of the Veda, and nobody's judgment, shows which forms are unchanged. The entry's answer is that a recited text keeps sounds and does not keep their meanings, as the school's own ruling on words known only from foreigners' usage shows (pp. 102–104)."
+      - "Kumārila's much longer treatment of the same aphorisms may contain a criterion that does not rest on the learned, and it was not read (linguistic-turn-p6)."
+      - "The claim shows that the arguments fail to establish an unchanged language. It does not show that no language is unchanged."
 problems:
   - id: linguistic-turn-p1
     question: "Do Hamann's 'Metacritique' and Herder's writings on language give language a constitutive role in the place of Kant's categories, or do they only deny that reason can be separated from language?"
@@ -334,13 +415,184 @@ problems:
     test: "Take Friedman's cases (Newtonian mechanics, special relativity, general relativity) and determine for each proposed constitutive principle whether the empirical laws of the theory can be stated and tested without it. If they can, Quine's objection stands, and the position that gives up priority reduces to the position that gives up constitution."
     status: open
     bears_on: [linguistic-turn-c2, linguistic-turn-c3]
+  - id: linguistic-turn-p6
+    question: "Does Kumārila give a criterion for which usage is the unchanged one that does not rest on the judgment of the learned?"
+    kind: textual
+    test: "Read Kumārila's *Tantravārttika* on Mīmāṃsā aphorisms 1.3.24 to 1.3.29 and the chapter of his *Ślokavārttika* on the eternity of words, in Ganganatha Jha's translations. List each criterion offered for telling a correct form from a corrupt one, and classify it as resting on the word of the learned, on the rules of grammar, on the recited text of the Veda, or on the things that words are applied to."
+    status: open
+    bears_on: [linguistic-turn-c11, linguistic-turn-c10]
+traditions:
+  - name: "Kant, with Hamann, Herder, and Humboldt"
+    family: german-idealism
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section subject; section metacritique; section humboldt; section trilemma; section object-side; linguistic-turn-c1, linguistic-turn-c3, linguistic-turn-c4, linguistic-turn-c6"
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section nietzsche"
+  - name: "Cassirer's philosophy of symbolic forms"
+    family: nineteenth-century
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section humboldt; section remainder; linguistic-turn-c1, linguistic-turn-c7"
+    read: "The Philosophy of Symbolic Forms, volume 1, in Ralph Manheim's translation (1953): the Introduction, pp. 78 to 81 and 85 to 86, and the pages on Humboldt in chapter 1, pp. 156 to 163"
+  - name: "Analytic philosophy: Frege, Wittgenstein, Carnap, Quine, Sellars, Kuhn, Davidson, Putnam, McDowell, Brandom, Williamson"
+    family: analytic
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section analytic; section wittgenstein; section davidson-rorty; section trilemma; section object-side; section things; section remainder; linguistic-turn-c1, linguistic-turn-c3, linguistic-turn-c4, linguistic-turn-c5, linguistic-turn-c7"
+  - name: "Phenomenology and hermeneutics: Husserl, Heidegger, Gadamer, Merleau-Ponty"
+    family: phenomenology
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section heidegger; section gadamer; section french; section trilemma; section remainder; linguistic-turn-c3, linguistic-turn-c7"
+  - name: "Saussure and structuralism, with Foucault, Derrida, and Deleuze and Guattari"
+    family: structuralism
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section humboldt; section doublet; section french; section trilemma; section object-side; linguistic-turn-c3, linguistic-turn-c4, linguistic-turn-c6"
+  - name: "Pragmatism: Peirce as Apel reads him, and Rorty"
+    family: pragmatism
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section apel-habermas; section davidson-rorty; section trilemma; linguistic-turn-c1, linguistic-turn-c3"
+  - name: "Apel and Habermas"
+    family: marxism
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section apel-habermas; section trilemma; linguistic-turn-c1, linguistic-turn-c3"
+  - name: "Voloshinov"
+    family: marxism
+    standing: included
+    meets: [argument]
+    question: language-and-truth-q1
+    where: "section beginningless; section object-side"
+    read: "Marxism and the Philosophy of Language, in the translation of Ladislav Matejka and I. R. Titunik (1973, printing of 1986): pp. 9 to 12 and 23 of part 1, and pp. 65 to 76 of part 2, with parts of pp. 45 to 48 and p. 86"
+  - name: "Mīmāṃsā: the aphorisms of Jaimini with Śabara's commentary"
+    family: indian
+    standing: included
+    meets: [answer, condition, argument]
+    question: language-and-truth-q1
+    where: "section beginningless; section things; linguistic-turn-c10, linguistic-turn-c11; condition language-and-truth-q1.2, which the school rejects in its clause that a language is historical"
+    read: "Śabara's commentary in Ganganatha Jha's translation, volume 1 (1933), on aphorisms 1.1.5 to 1.1.23, 1.3.8 to 1.3.10, and 1.3.24 to 1.3.29"
+  - name: "The grammarian Bhartṛhari"
+    family: indian
+    standing: included
+    meets: [answer, condition]
+    question: [language-and-truth-q1, language-and-truth-q2]
+    where: "section beginningless; linguistic-turn-c10, linguistic-turn-c11; condition language-and-truth-q1.2, which he rejects"
+    read: "Vākyapadīya, canto 1, verses 1 to 156, in K. Raghavan Pillai's translation (1971)"
+  - name: "The Baghdad debate on logic and grammar: al-Sīrāfī against Mattā"
+    family: islamic-jewish
+    standing: left_out
+    question: language-and-truth-q1
+    read: "The debate of 932 as reported by Abū Ḥayyān al-Tawḥīdī, in D. S. Margoliouth's translation (1905), pp. 111 to 129, the whole of the English text"
+    reason: "Al-Sīrāfī argues that Aristotle's logic is the grammar of Greek and that no language corresponds exactly to another, and he holds that what the intellect grasps is the same for everyone and that the sounds of no language enclose it. That is the dependence of reasoning on a particular language without constitution, which the entry has from Hamann and from the positions that give up constitution. The debate gives no further answer, rejects none of the five conditions, and has no argument that the entry lacks. It is cited at the head of the section on the metacritique, because it shows that the thesis is eight centuries older than Hamann."
+  - name: "Locke and Condillac on words and signs"
+    family: early-modern
+    standing: left_out
+    question: language-and-truth-q1
+    read: "Locke, Essay, book 3, chapter 2, sections 1, 2, and 8, and chapter 10, sections 18 and 19, in F. Ryland's edition (1882); Condillac, Essay on the Origin of Human Knowledge, in Thomas Nugent's translation (1756): part 1, section 2, chapter 4 (from p. 51), paragraph 107 (pp. 102 to 103), p. 128, and the opening of part 2 (p. 171)"
+    reason: "Locke holds that words stand for the ideas of the speaker, which is the view that the turn rejected. Condillac holds that the operations of the mind depend on the use of signs, with the materials of knowledge the same in everyone. That is dependence without constitution, and the parts read contain no argument for it that the entry lacks. Both are cited at the head of the section on the metacritique for the history."
+  - name: "Xunzi on names"
+    family: chinese
+    standing: left_out
+    question: language-and-truth-q1
+    read: "Xunzi, book 22, 'On the Rectification of Terms', in Homer Dubs's translation (1928), pp. 281 to 287"
+    reason: "He holds that no name is appropriate of itself and that names are fixed by agreement, that the samenesses and differences which names mark are found by the senses, and that a ruler should keep names fixed. That is a language made by agreement about things that are sorted without it, which is the answer of the positions that give up constitution, together with an appeal to authority that the argument in the section on things already covers. None of the three tests is met."
+  - name: "Kumārila, Prabhākara, and the later Mīmāṃsā"
+    family: indian
+    standing: not_examined
+    reason: "Only Śabara's commentary was read, and Kumārila is known here from the translator's bracketed summaries. His Tantravārttika on aphorisms 1.3.24 to 1.3.29 and the chapter of his Ślokavārttika on the eternity of words bear on linguistic-turn-c11 (see linguistic-turn-p6)."
+  - name: "Nyāya on the relation of word and meaning; Patañjali and the grammarians before Bhartṛhari"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of either was read. The Nyāya account is known here only from a reference article (Deshpande 2020). The Nyāya aphorisms on word and meaning, with Vātsyāyana's commentary, and the opening of Patañjali's Mahābhāṣya bear on linguistic-turn-c10 and linguistic-turn-c11."
+  - name: "Zhuangzi"
+    family: chinese
+    standing: not_examined
+    reason: "Sections 1 to 4 of the second chapter were read in James Legge's translation (1891). That is part of one chapter in one old translation, which is too little to apply the tests. The chapter bears on whether the strong thesis of linguistic-turn-c6 has a holder."
+  - name: "The Later Mohist Canons, and Chad Hansen's account of classical Chinese thought as a theory of names"
+    family: chinese
+    standing: not_examined
+    reason: "Not read. The open copy of Hansen's A Daoist Theory of Chinese Thought (1992) could not be read by machine. Both bear on linguistic-turn-c1 and linguistic-turn-c3."
+  - name: "Al-Fārābī on grammar and logic; medieval Jewish philosophy of language"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing by al-Fārābī was read, and his answer to the Baghdad debate is known here only from a reference article (Street 2013). His Enumeration of the Sciences and Book of Letters bear on linguistic-turn-c4. Nothing of medieval Jewish philosophy was read."
+  - name: "Vico; Leibniz; Condillac on the character of languages"
+    family: early-modern
+    standing: not_examined
+    reason: "No open copy of Vico's New Science was found, and book 3 of Leibniz's New Essays was not read. Of Condillac only the parts named above were read, and his chapter on the genius of languages was not among them. Vico bears on linguistic-turn-c1, and the chapter of Condillac on what the entry says of Humboldt."
+  - name: "Hacking's division of the history into ideas, meanings, and sentences"
+    family: analytic
+    standing: not_examined
+    reason: "Why Does Language Matter to Philosophy? (1975) was not read, and no open copy was found. It bears on linguistic-turn-c1, which dates the transfer."
+  - name: "Ockham on mental language, and the speculative grammarians"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Nothing was read. The first chapters of Ockham's Summa Logicae and Thomas of Erfurt's Grammatica Speculativa bear on linguistic-turn-c1 and on the first position of the trilemma."
+  - name: "Kagame, Hountondji, and Wiredu on language and philosophy in Africa"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read, and no open copy was found. The works that the check of traditions named, Kagame's study of 1956, Hountondji's African Philosophy: Myth and Reality (1976), and Wiredu's essays, bear on what the entry says of Humboldt and on linguistic-turn-c6."
+  - name: "Kristeva, and feminist philosophy of language"
+    family: feminist
+    standing: not_examined
+    reason: "Revolution in Poetic Language (1974) was not read, and no open copy was found. It bears on linguistic-turn-c7. Nothing else of feminist philosophy was read for this entry."
+  - name: "Fichte and Hegel on language"
+    family: german-idealism
+    standing: not_examined
+    reason: "Not read for this entry. Fichte's essay of 1795 on the origin of language and the chapter on sense-certainty in Hegel's Phenomenology bear on linguistic-turn-c1."
+  - name: "Mauthner's critique of language"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Not read for this entry. It bears on linguistic-turn-c1."
+  - name: "Peirce's own writings on signs; Mead and Dewey"
+    family: pragmatism
+    standing: not_examined
+    reason: "Peirce is used only as Apel reads him, and nothing of Mead or Dewey was read. Mead's Mind, Self, and Society bears on linguistic-turn-c4 and linguistic-turn-c7."
+  - name: "Plato's Cratylus, Aristotle's On Interpretation, and the Stoics on what is said"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Nothing was read for this entry. The Cratylus and the first chapter of On Interpretation bear on linguistic-turn-c1 and on linguistic-turn-c11."
+  - name: "Dignāga, Dharmakīrti, and the Buddhist critics of the Mīmāṃsā doctrine of the word"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read for this entry. Their replies to the Mīmāṃsā bear on linguistic-turn-c11."
+  - name: "Japanese and Korean philosophy"
+    family: japanese-korean
+    standing: not_examined
+    reason: "Nothing was read for this entry, and the check of traditions named no work."
+  - name: "Indigenous philosophies of the Americas and Latin American philosophy"
+    family: americas
+    standing: not_examined
+    reason: "Nothing was read for this entry, and the check of traditions named no work."
+  - name: "The Hebrew Bible on the creating word and on Babel, with Egyptian and Mesopotamian texts"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Nothing was read for this entry. Hamann's essays draw on Genesis, so chapters 1, 2, and 11 bear on linguistic-turn-p1."
+  - name: "Linguistic relativity in American linguistics (Sapir, Whorf)"
+    family: other
+    standing: not_examined
+    reason: "Named once as a line of descent from Humboldt, and nothing was read for this entry. The entry on language and thought treats it."
 ---
 
 "The linguistic turn" names two things. In the narrow sense that Gustav Bergmann gave the phrase in 1960, and that Richard Rorty made current with an anthology in 1967, it is a method of analytic philosophy, which treats philosophical problems as problems about language that can be solved by reforming a language or by describing its use more carefully. In the broad sense used in this entry, it is the change by which language took over, in much of European and American philosophy, the work that Kant had assigned to the knowing subject. Kant had argued that the order of experience comes from the subject's own forms of intuition and thought. A line of German writers from Hamann in 1784 to Gadamer in 1960 argued that those forms belong to a language, which each subject inherits. A second line, from Frege through Wittgenstein's *Tractatus* to Carnap, held that the conditions of thought can be found only by analyzing its expression, and it reached a similar result by that route.
 
 The entry connects the two main entries of this encyclopedia. The entry on the [external world](external-world) concerns Kant's attempt to prove that there are things outside our representations. The entry on [language, reality, and truth](language-and-truth) concerns the thesis that language, a communal and historical thing, is the ground of reality and of consciousness. That thesis is what the linguistic turn becomes when every function of Kant's subject is handed to language, so whether it can be true depends on whether language is able to perform those functions.
 
-The first seven sections give the history and are meant to be fair to it. The last three argue for a position, and their claims are marked as the entry's own. The position has five parts. First, no account can hold that language is public, historical, and learned, that it supplies the conditions under which anything can be an object for us, and that those conditions cannot be corrected by what we learn about objects; each of the main positions in the history gave up one of the three. Second, the arguments by which the turn defeated the Cartesian philosophy of consciousness have the form of Kant's Refutation of Idealism, in which knowledge of one's own states depends on a standard outside them. They do not have the form of his Deduction, in which objects conform to the conditions of thought, and so they show that public language is prior to the individual mind without showing that objects depend on language. Third, the same form of argument applies to a community as it applies to an individual, with the result that agreement among speakers at a time cannot be the standard of correct use and that a language with a history requires things whose identity over time is not conferred by usage. Fourth, the functions of Kant's subject have no single successor. Language took over some, and the rest belong to perception, to the world, and to the individual speaker. Fifth, a language model trained on text is a working example of what language carries when it is separated from the other three, and the additions that engineers make to such models correspond to the functions that language did not take over.
+The first seven sections give the history and are meant to be fair to it. The last three argue for a position, and their claims are marked as the entry's own. The position has five parts. First, no account can hold that language is public, historical, and learned, that it supplies the conditions under which anything can be an object for us, and that those conditions cannot be corrected by what we learn about objects; each of the main positions in the history gave up one of the three. Under this first part the entry also discusses two Sanskrit schools of the first millennium, which held that their language had no beginning and no history, because that is an answer the two European lines do not contain. Second, the arguments by which the turn defeated the Cartesian philosophy of consciousness have the form of Kant's Refutation of Idealism, in which knowledge of one's own states depends on a standard outside them. They do not have the form of his Deduction, in which objects conform to the conditions of thought, and so they show that public language is prior to the individual mind without showing that objects depend on language. Third, the same form of argument applies to a community as it applies to an individual, with the result that agreement among speakers at a time cannot be the standard of correct use and that a language with a history requires things whose identity over time is not conferred by usage. Fourth, the functions of Kant's subject have no single successor. Language took over some, and the rest belong to perception, to the world, and to the individual speaker. Fifth, a language model trained on text is a working example of what language carries when it is separated from the other three, and the additions that engineers make to such models correspond to the functions that language did not take over.
 
 ## What language was asked to replace {#subject}
 
@@ -363,6 +615,12 @@ The subject's contribution as a whole has two further features: it is formal and
 Language has almost no part in Kant's account. He compares the search for the categories to the collecting of the elements of a grammar (*Prolegomena* §39, quoted in the entry on [transcendental idealism](transcendental-idealism#metacritique)), and in the *Anthropology* he describes thinking as "speaking with oneself" (7:192). But the table of categories is taken from logic, and logic for Kant concerns the form of thought in general, whatever language a thinker happens to speak. Hamann, a friend of Kant's in Königsberg, and Herder, who had been his student there, made this omission the center of their objections to the *Critique*.
 
 ## The metacritique {#metacritique}
+
+The thesis that reasoning depends on signs, and on the signs of some particular language, was not new when Hamann turned it against Kant. The view it opposes is the one John Locke states, that "Words in their primary or immediate Signification, stand for nothing, but the Ideas in the Mind of him that uses them" (*Essay* III.ii.2), on which a thought is complete before it is put into words. Étienne Bonnot de Condillac reversed that order in 1746. A chapter of his *Essay on the Origin of Human Knowledge* is headed "That the use of signs is the real cause of the progress of the imagination, contemplation and memory," and he lays down as his principle that the connection of ideas "is produced by the use of signs" (Condillac 1756: 51, 102). He kept Locke's account of where the content of knowledge comes from: "The materials are the same in all men; but the art of making use of signs varies" (128).
+
+The argument from the differences between languages is older. In Baghdad in 932 the grammarian Abū Saʿīd al-Sīrāfī debated the logician Abū Bishr Mattā, who translated Aristotle from Syriac, in the presence of the vizier Ibn al-Furāt. Mattā called logic "an instrument whereby sound speech is known from unsound, and wrong sense from right," and he defended its authority over every nation on the ground that "in matters apprehended by the intellect all men are alike" (Margoliouth 1905: 112, 113). Al-Sīrāfī answered that logic was "the invention of a Greek made in the Greek language and according to Greek conventions," so that Mattā was "inviting us, not to study Logic, but to learn the Greek language" (113, 114), and that "no one language exactly corresponds with another language in all respects" (118). The debate is known from a report by Abū Ḥayyān al-Tawḥīdī, which takes the grammarian's side and whose author a later compiler accused of embellishing what he reported (Margoliouth 1905: 79).
+
+Neither author concluded that things are what a language makes them. Condillac's materials are the same for everyone, and al-Sīrāfī says of what the intellect grasps that "It is not in the power of the sound, to whichever language it may belong, to conquer this simple essence, and comprehend it, and enclose it with a wall" (127). Hamann's thesis was therefore old, and what he added was its target. Kant had three years earlier assigned to the subject a list of functions that it performs before all experience. Directed at that subject, the thesis raised a question that it had not raised when it was directed at Aristotle's logic or at Locke's ideas, namely whether language performs those functions in the subject's place.
 
 ### Hamann {#hamann}
 
@@ -389,6 +647,8 @@ Humboldt also claims that "there resides in every language a characteristic *wor
 The first sentence has the structure of Kant's claim that we know objects only as they appear under our forms. The difference is that Kant's forms are the same for every human knower, so that there is nowhere else to stand, while Humboldt's are as many as there are languages. Nor are his circles closed, since the passage itself says that a speaker can step from one into another. The question is then what a speaker of two languages compares. If the two languages present the same objects in different ways, then the objects are common to both, and the word "exclusively" in the first sentence claimed too much. If they present different objects, then nothing is common and there is nothing to compare. Humboldt's text can be read either way. The entry calls the second reading, on which each language presents objects of its own, the strong reading, and takes up the choice between the two [below](#trilemma).
 
 Humboldt's thesis had two lines of descent outside philosophy. In American linguistics it became the hypothesis of linguistic relativity associated with Sapir and Whorf, which is the subject of the entry on [language and thought](language-and-thought). In Saussure's *Course in General Linguistics* (1916) a language became a system in which each element is defined by its differences from the others, and structuralists after Saussure studied such systems apart from their speakers and their history. The entry on [structuralism](structuralism#value) follows that line. Paul Ricoeur (1963) described the structuralism of Claude Lévi-Strauss as a "Kantianism without a transcendental subject," a phrase that Lévi-Strauss quotes and credits to Ricoeur as a description of his work (1964: 11). The description applies beyond structuralism, since most of the authors in this history keep some of Kant's conditions of knowledge and remove the subject that had them.
+
+Within philosophy, the neo-Kantian Ernst Cassirer accepted Humboldt's account of language without giving language the subject's place. The first volume of his *Philosophy of Symbolic Forms* (1923) describes Humboldt's step in Kant's terms, fifty years before Apel did: "Here Humboldt applies the Kantian critique to the philosophy of language," so that "the subjectivity of language no longer appears as a barrier that prevents us from apprehending objective being but rather as a means of forming, of 'objectifying' sensory impressions" (Cassirer 1953: 158). Cassirer's own proposal is that Kant's revolution "extends with equal justification and right to every trend and every principle by which the human spirit gives form to reality" (79). Language is one such principle beside myth, art, and scientific cognition, and "None of these forms can simply be reduced to, or derived from, the others" (78). On this account "the critique of reason becomes the critique of culture" (80). The subject keeps its place, and language is one of several forms that belong to it. The entry returns to this answer [below](#remainder).
 
 ## Nietzsche: grammar and the subject {#nietzsche}
 
@@ -560,6 +820,7 @@ Gadamer's account falls under two of these positions. He allows each historical 
 | Statement given up | Positions | Main cost |
 |---|---|---|
 | Publicity | *Tractatus*; structuralism after Saussure; later Heidegger (strong reading); Apel; Williams's "we"; Derrida's repeatability; Gadamer on verbal experience as such | Kant's position under a new name, with the gains of the turn forfeited |
+| Publicity, in its historical clause alone | Bhartṛhari; Śabara's Mīmāṃsā, which gives up constitution as well ([below](#beginningless)) | every difference in usage counts as a corruption, and the learned must be trusted to say which usage is the unchanged one |
 | Priority, with correction allowed | Gadamer on historical languages; Carnap as read by Friedman; Lafont | constitution weakens to mediation |
 | Priority, with correction denied | Humboldt (strong reading); Kuhn at his most radical; Heidegger as read by Lafont | many worlds, none identifiable from another; empirical idealism |
 | Constitution | Merleau-Ponty; Deleuze and Guattari; Quine; Davidson; Rorty; later Putnam; later Habermas; Williamson | no special subject matter for philosophy; necessity unexplained |
@@ -567,6 +828,32 @@ Gadamer's account falls under two of these positions. He allows each historical 
 The entry takes the last position. Its reason is that the first statement is true, and that the facts it reports are the ones any account of language has to begin from. The first position remains open as an inquiry into what any language must have, which is Kant's own inquiry carried out on sentences, and nothing here counts against it.
 
 The entry on transcendental idealism reaches a related verdict by [testing](transcendental-idealism#test) linguistic theses against the marks of a transcendental claim. What the trilemma adds is that the features for which language was chosen are the same features that disqualify it. The turn's authors wanted a successor to the transcendental subject that would be public, historical, and learned, and a thing with those properties is an object among others.
+
+### A language without a beginning {#beginningless}
+
+The first statement of the trilemma has three clauses, and each position sorted above keeps all of them or gives up all of them. Two Sanskrit schools of the first millennium kept two clauses and denied the third. Each held that the language of its texts is public and is learned from other speakers, and that it has no beginning and has not changed. That is a place on the trilemma which none of the positions above occupies. The difficulties the two schools met in holding it bear on the argument about usage and things [later in this entry](#things).
+
+The Mīmāṃsā school interpreted the commands of the Veda, which it took to be the only source of knowledge of what ought to be done. The aphorisms of Jaimini, its founding text, say that "The relation of the word with its denotation is inborn," and Śabara, the author of the oldest commentary that survives, explains that "what we mean by this is 'constant'" (Śabara 1933: 8). A reference work dates the aphorisms to about the second century BCE and the commentary to about the fourth century CE (Deshpande 2020). The standing of the Veda as a source of knowledge depended on this doctrine. Because no person created the relation, Śabara says, the word "does not need (for its validity) another person or another cognition" (25).
+
+An opponent in the commentary proposes that "a certain person created the relation of words with their denotations" (22). Śabara replies that no such person is remembered, although the inventors of technical terms are, as Pāṇini is remembered for the terms of his grammar (23). What is observed, he says, is that the young come to understand words by hearing their elders use them, as those elders did before them, "and so on the process has gone on without any beginning in time" (24). The commentary adds an argument that it credits to another writer. A first giver of names "could do so only by means of words; and the question arises—who created the relations of the words that the said creator uses when creating the new relation?" (24). Nor could he have given names by pointing. A word such as "cow" stands for a class, and "the body of the cow," which is all that a finger can single out, "is the receptacle of many classes" (38), so that pointing does not show which class is meant. Wittgenstein makes the same observation about ostensive definition, which can always be taken in more than one way (*Philosophical Investigations* §28).
+
+The language of this account is public, and it is learned in the way that Herder describes. It differs from Herder's in having no history. It also differs from the language of the strong theses, because it does not make objects what they are. The classes that words denote are for Śabara something perceived (22), and Kumārila, the school's chief later author, held that perception begins with a cognition of the object alone (see the entry on [language and truth](language-and-truth#eternal-word)). What the school claims for the word is an authority that no other source of knowledge can correct, and it claims this for one subject matter, what ought to be done.
+
+The grammarian Bhartṛhari, whom the same reference work places in the fifth century, claimed more. His *Vākyapadīya* identifies the Word with the ground of all things, says that "It is words which establish things" (1.129), and denies that there is any cognition without speech (1.123; Bhartṛhari 1971). The entry on language and truth [quotes these verses](language-and-truth#eternal-word) and treats his question as a different one from the modern question, because his Word has no beginning and an infant has it before learning to talk. For the trilemma the point is that he holds constitution and priority together, as Kant did, and holds them of language. He can do so because he denies that the language has a history. He reports that in the science of grammar "Words, meanings, and their relations are described ... as timeless by the sages" (1.23), and he says that words "have no (traceable) beginning" (1.28). His Word is nevertheless different from the language in general of the first position above. It has an audible form with correct and incorrect expressions, and the correct ones are known from a tradition of grammar that rests on "the unbroken (series of) recollections of learned men" (1.142).
+
+Both schools therefore give up publicity in its historical clause alone. The argument [above](#trilemma) derived the conflict between publicity and priority from two clauses separately: a learned language is explained by the particular things its learners met, and a historical language is corrected by what its speakers find out. A language without a history escapes the second derivation. It also escapes the first, by the reply that was refused to the Kantian. If the words of one language have always had the relations to things that they have now, then a child's meetings with her teachers explain how she came to know those relations and do not explain the relations. The reply failed for German because which language a child comes to speak depends on which utterances she hears. On the Sanskrit accounts there is one language to be learned correctly, and the forms of speech that depart from it are mistakes.
+
+The cost appears where each school has to explain why people around it spoke otherwise than its texts. An opponent in Śabara's commentary argues that the vernacular words for a cow have the same credentials as the Sanskrit word. They are understood, so the relation between them and the animal existed "even a hundred years back," and so on without end, "Nor is there any originator of this relationship" (112). Śabara answers that speaking takes effort and that effort allows slips: "The utterance and use of the corrupt words may have originated from such slips,—and they need not necessarily be taken as having an unbroken tradition behind them" (113). To the question how the correct form is told from the corrupt ones, his answer is that the correct form is the one "which is declared to be 'correct' by people who have given this close attention to it" (114). Bhartṛhari says the same in two verses. Some forms "have become current among corrupt speakers from generation to generation," and "This divine Speech (Sanskrit) has been intermixed with incorrect forms by incompetent speakers" (1.154–155; the parenthesis is the translator's).
+
+**The entry claims that the arguments for a language without a beginning do not show that any language has gone unchanged, and that the reply about slips concedes a premise of the argument about things below.** The arguments were that no first giver of names is remembered and that nobody could have given names without already having words. Both hold of the vernacular words, as the opponent says, and both hold of every language now spoken. Yet on Śabara's own account the vernacular words do have a beginning, since they arose from slips. His reply thus supplies a case that the earlier arguments left out, a relation between a word and a thing that began although nobody instituted it. The earlier arguments exclude a first giver of names. They do not exclude a relation that comes about, or changes, through small departures that each speaker passes on, and so they show at most that speakers have always learned their words from earlier speakers. Once slips are admitted, a use can pass from each generation to the next, with nobody inventing anything, and end far from where it began. An unbroken handing down therefore does not establish that a use was preserved, which is what the [later argument](#things) says of every chain of teaching. What picks out the unchanged language is then the judgment of the learned. Śabara gives a reason to trust them, that what is often repeated is not forgotten. But repeating is speaking, and speaking is what he said allows slips, so the learned are in the position of any community that judges its own past usage by its present agreement.
+
+Śabara's commentary also contains a case in which the learned did not know. Some words occur in the Veda that "are not used by the Aryas ... in any sense at all, but are in use among Mlechchhas," that is, among foreigners (102). An opponent wants their meanings worked out from etymology, since only the usage of the learned has authority. Śabara rules that the foreigners' usage decides, so that the word *pika* "should be taken in the sense of the cuckoo" (104). The authority of the learned, he says, extends to "such things as are not amenable to sense-perception," and "there are some things in which the Mlechchhas are more careful (and reliable); for instance, in the catching and rearing of birds" (102–103). On the school's own account, then, the reciters of an unchanging text lacked the meaning of some of its words, and the meaning was supplied from another community's usage about things that both communities could perceive.
+
+The belief that Sanskrit had no history did not survive the comparison of languages. In 1786 William Jones told the Asiatic Society in Calcutta that Sanskrit bears to Greek and Latin an affinity so strong "that no philologer could examine them all three, without believing them to have sprung from some common source, which, perhaps, no longer exists" (Jones 1799: 26). The comparative grammar of the next century, in which Humboldt took part, treated Sanskrit as one descendant of an earlier language. The learned had been wrong about the past of their own language, and what showed it was a comparison with other languages.
+
+Valentin Voloshinov proposed in 1929 an explanation of how a language comes to be thought of as fixed. In *Marxism and the Philosophy of Language* he argues that the study of language was founded by people whose task was to read and teach texts in languages that nobody around them spoke: "the philologist has always and everywhere been a decipherer of alien, 'secret' scripts and words" (Voloshinov 1986: 74). He names "the Vedic teaching about the word" among the doctrines that arose from that task, and he says the same of the linguistics of his own day, which after Saussure studied a language as a system of forms that remain identical from one use to the next: "dead, written, alien language is the true description of the language with which linguistic thought has been concerned" (73). For someone speaking her own language, he says, what matters about a form is "not that it is a stable and always self-equivalent signal, but that it is an always changeable and adaptable sign" (68).
+
+Voloshinov's explanation bears on the trilemma at two places. The eternal word of the Sanskrit schools gives up the historical clause, and the system studied apart from speakers and history belongs to the first position, which gives up publicity altogether. If he is right, both are what a language looks like to a reader who has to hold it fixed in order to interpret a text, and the fixity comes from the reader's task. That is a reason to doubt that either describes a language anyone speaks, and it is an argument this entry did not have from the authors already discussed. Voloshinov's own view keeps the language public and historical. He holds that "consciousness itself can arise and become a viable fact only in the material embodiment of signs" (11), and he holds as well that a sign is a material thing which "reflects and refracts another reality outside itself" (9). He thus asserts that the mind depends on public signs, and he takes what the signs signify to be a reality outside them.
 
 ### The arguments that succeed have the form of the Refutation {#object-side}
 
@@ -586,7 +873,7 @@ A fifth argument, from the [French line](#french), has the same form. Derrida's 
 
 The first consequence is that these arguments establish the dependence of the individual mind on public language, which is a conclusion about the mind. They tell against what the entry on the [external world](external-world#priority) calls the priority thesis. That thesis has two parts: that I know my own states first, independently of what I know of other things, and that the contents of those states are the same whatever exists besides my mind. Sellars's argument is directed at the first part. Triangulation is directed at the second, and so is the private language argument when it is read as requiring a practice shared with others.
 
-The second is that they do not establish constitution. To infer from "meaning is public and prior to the individual mind" to "objects are what language makes them" is to read the conclusion of a Refutation as if it were the conclusion of a Deduction. Arguments of the Deduction's form have been offered for language. The best known is the argument from classification: languages sort things differently, so the sorting comes from the language (Humboldt, Saussure, Whorf). It shows that things alone do not dictate how they are classified. It does not show that the things classified owe their existence or their properties to the classification, and it has to identify the same things across languages in order to show that they are sorted differently. The entry on [language and truth](language-and-truth#arguments-for) examines such arguments at length.
+The second is that they do not establish constitution. To infer from "meaning is public and prior to the individual mind" to "objects are what language makes them" is to read the conclusion of a Refutation as if it were the conclusion of a Deduction. Arguments of the Deduction's form have been offered for language. The best known is the argument from classification: languages sort things differently, so the sorting comes from the language (Humboldt, Saussure, Whorf). It shows that things alone do not dictate how they are classified. It does not show that the things classified owe their existence or their properties to the classification, and it has to identify the same things across languages in order to show that they are sorted differently. The entry on [language and truth](language-and-truth#arguments-for) examines such arguments at length. Authors outside the two lines of this history held the first conclusion without the second. Al-Sīrāfī in 932, Condillac in 1746, and Voloshinov in 1929 each held that thinking depends on the signs of a public language, and none of them held that things depend on those signs (see the sections on [the metacritique](#metacritique) and on [a language without a beginning](#beginningless)).
 
 The third consequence is that language belongs, in Kant's scheme, on the side of objects, which is where a Refutation locates its standard. A practice is carried on by bodies in a shared space, with signs that can be heard and seen, over a length of time. The successful arguments of the turn therefore put language where the Refutation puts matter, among the persisting things outside any one consciousness. The entry on transcendental idealism [argues](transcendental-idealism#test) that the strong linguistic theses claim for language the place of the categories, whose role in Kant is to make judgments objective, and then give it the limiting role that belongs to sensibility. The present claim concerns the arguments. Those that succeed are of the kind Kant used to establish realism about outer things, and the strong theses would need the other kind.
 
@@ -598,11 +885,15 @@ The arguments just described place the standard of correct use outside the indiv
 
 The first step is a parity. Suppose that a word is used correctly now if the speakers now agree that it is. Then whatever seems right to the community is right, and by Wittgenstein's reasoning at §258 there is no longer anything to call "right." Simon Blackburn (1984) made the point against Kripke's reading of Wittgenstein: the members of a community stand to one another as the momentary states of one person do, and if one person's present impression is no standard, the present agreement of many is none either. The entry on [self-knowledge](self-knowledge#what-is-public) states this as the claim that no one can hold both the private language argument and the thesis that communal agreement makes a use correct.
 
+The parity holds as well when the standard is the agreement of a part of the community that is credited with special care. Śabara makes the judges of correct usage those "that are cultured and learned; because such persons are conversant with the unbroken tradition bearing upon words and the Vedas" (1933: 101; see [above](#beginningless)). If a use is correct because the learned now declare it so, then whatever seems right to the learned is right. Śabara himself limits their authority to things that cannot be perceived, and for a word that names a bird he defers to the people who catch birds.
+
 The second step uses a commitment of the tradition itself. From Herder on, the German line held that languages have histories, that words change their meanings, and that earlier periods classified things differently. It also held that present speakers can be wrong about what earlier speakers meant, since that is what historical linguistics, Gadamer's hermeneutics, and Foucault's archaeology claim to find out. So there is a fact about whether the present use of a word continues an earlier use or departs from it, and present opinion does not settle that fact.
 
 The third step asks what does settle it. A use of a word is a pattern of applying it to things. A later use is the same as an earlier one if the word is applied to the same things or things of the same kind, and different if it is not. Sameness of use over time is thus defined through the sameness of things over time. The alternatives to this standard fail. The sameness of the things cannot in turn be conferred by the language's own criteria of identity, because the question would then be whether those criteria are applied in the same way now as before, which is a question about sameness of use. Written records cannot settle the matter, because a record consists of signs, and old signs have to be read correctly, which is the same problem again. Nor can the chain of teaching from each generation to the next, because a chain transmits a use without guaranteeing that the use is preserved, and to say that it drifted or stayed the same one must compare early applications with late ones. Experiments in which language models are trained on the output of earlier models show such drift, and the drift is measured against the original data (see the entry on the [grounding problem](grounding-problem#model-collapse)).
 
 A chain of teaching that never breaks might still seem able to carry a meaning by itself, each generation handing its use to the next with nothing else persisting. Kant describes a relay of this kind for states of consciousness (A363–364 n.). The history of writing supplies a case in which the chain broke. Egyptian hieroglyphs ceased to be read in late antiquity, and nobody could read them until Champollion's decipherment of 1822. The inscriptions lasted through the whole interval, which shows that records do not carry their own reading. The reading was recovered with the help of Coptic, a descendant of the Egyptian language, and by connecting the signs with things that could be identified without them, above all the rulers who were named both in the hieroglyphic texts and in Greek texts that had never ceased to be read. The recovery therefore depended on the same persons being named in two languages, and the usage of neither language could have conferred that identity.
+
+The Mīmāṃsā ruling on foreign words, described [above](#beginningless), is a second case, and in it the chain did not break. On the school's account the Veda was recited without interruption, its reciters had no use for the word *pika*, and the meaning was taken from foreigners who applied the word to a bird that both communities could see. An unbroken chain had handed on the sign without its use. What supplied the use was a kind of thing that could be identified apart from the reciters' usage, and Śabara's reason for trusting the foreigners is their care in "the catching and rearing of birds" (1933: 102–103).
 
 The entry on the [external world](external-world#something) uses a gap of the same kind, dreamless sleep, in its argument about a single subject, and what it concludes from the gap is limited in a way that applies here too. While no one could read the signs, the usage of living speakers would have been the same whatever the signs had stood for, so what made the reading recoverable was a difference in how things stood apart from usage. That much is enough for the point at issue: what the signs stood for remained a fact through an interval in which no chain of teaching carried it. In this case the history also says what the difference was. The inscriptions survived, and the scribes would have carved them otherwise had the signs stood for something else. The argument alone does not show that something apart from usage had to exist. It would be satisfied by a history in which nothing else remained and the absence itself marked the fact, as the absence of puddles marks the fact that it did not rain, which is that entry's example.
 
@@ -620,7 +911,7 @@ A defender can accept the conclusion and give up realism about past meaning, in 
 
 If language cannot hold the position of Kant's subject, the functions on the list need to be accounted for one at a time. **The entry claims that they have no single successor, and that the question "the subject or language?" divides into several questions with different answers.**
 
-Merleau-Ponty anticipated the outline of this result in 1945, when he denied constitution to the subject and to language together and gave the ordering of experience to perception and the body (see [above](#french)). What is added here is the list of functions and the assignment of each one.
+Merleau-Ponty anticipated the outline of this result in 1945, when he denied constitution to the subject and to language together and gave the ordering of experience to perception and the body (see [above](#french)). Cassirer had divided the work in another way in 1923, among several symbolic forms of which language is one, and he kept a single subject, the human spirit, to which all the forms belong ([above](#humboldt)). What is added here is the list of functions and the assignment of each one to a different bearer, with no such subject kept.
 
 Form went to public language, and this is what the turn got right. The concepts a thinker uses, and the inferences she treats as good, come to her with the language she learns. They come as an inheritance that can be revised and not, as Kant held, as forms that every thinker must have.
 
@@ -665,15 +956,20 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Apel, K.-O., 1973, *Transformation der Philosophie*, 2 vols., Frankfurt: Suhrkamp. Partly translated as *Towards a Transformation of Philosophy* by G. Adey and D. Frisby, London: Routledge and Kegan Paul, 1980.
 - Bennett, J., 1966, *Kant's Analytic*, Cambridge: Cambridge University Press.
 - Bergmann, G., 1960, "Strawson's Ontology," *Journal of Philosophy*, 57(19): 601–622.
+- Bhartṛhari, 1971, *The Vākyapadīya: Critical Text of Cantos I and II, with English Translation, Summary of Ideas and Notes*, ed. and trans. K. Raghavan Pillai, Studies in the Vākyapadīya, vol. 1, Delhi: Motilal Banarsidass. Cited by canto and verse.
 - Blackburn, S., 1984, "The Individual Strikes Back," *Synthese*, 58(3): 281–301.
 - Brandom, R. B., 2009, *Reason in Philosophy: Animating Ideas*, Cambridge, MA: Harvard University Press.
 - Carnap, R., 1950, "Empiricism, Semantics, and Ontology," *Revue Internationale de Philosophie*, 4(11): 20–40.
+- Cassirer, E., 1953, *The Philosophy of Symbolic Forms, Volume One: Language*, trans. R. Manheim, New Haven: Yale University Press. German original 1923.
+- Condillac, E. B. de, 1756, *An Essay on the Origin of Human Knowledge, Being a Supplement to Mr. Locke's Essay on the Human Understanding*, trans. T. Nugent, London: J. Nourse. French original 1746. Quoted with the long s of the printing replaced by s.
 - Davidson, D., 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20.
 - Davidson, D., 1986, "A Nice Derangement of Epitaphs," in E. Lepore (ed.), *Truth and Interpretation: Perspectives on the Philosophy of Donald Davidson*, Oxford: Blackwell, 433–446.
 - Deleuze, G., and F. Guattari, 1980, *Mille plateaux*, Paris: Minuit. Translated as *A Thousand Plateaus* by B. Massumi, Minneapolis: University of Minnesota Press, 1987. Cited by the page of the translation.
 - Deleuze, G., and F. Guattari, 1991, *Qu'est-ce que la philosophie?*, Paris: Minuit. Translated as *What Is Philosophy?* by H. Tomlinson and G. Burchell, New York: Columbia University Press, 1994. Cited by the page of the translation.
 - Denson, S., 2025, "On the Very Idea of a (Synthetic) Conceptual Scheme," *Philosophy & Digitality*, 2(1): 199–216.
 - Derrida, J., 1967, *La Voix et le phénomène*, Paris: Presses Universitaires de France. Translated as *Speech and Phenomena* by D. B. Allison, Evanston: Northwestern University Press, 1973. Cited by the pages of the translation.
+- Deshpande, M., 2020, "Language and Testimony in Classical Indian Philosophy," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), substantive revision of June 13, 2020, <https://plato.stanford.edu/entries/language-india/>. The dates of the Sanskrit authors are from its chronology.
+- Dubs, H. H. (trans.), 1928, *The Works of Hsüntze*, London: Probsthain. Read for the record of traditions.
 - Dummett, M., 1993, *Origins of Analytical Philosophy*, London: Duckworth.
 - Fazi, M. B., 2024, "The Computational Search for Unity: Synthesis in Generative AI," *Journal of Continental Philosophy*, 5(1): 31–56.
 - Fazi, M. B., 2025, "A Transcendental Philosophy of Large Language Models," *Philosophy & Digitality*.
@@ -696,6 +992,7 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Heidegger, M., 1971, *Poetry, Language, Thought*, trans. A. Hofstadter, New York: Harper and Row.
 - Herder, J. G., 1772, *Abhandlung über den Ursprung der Sprache*, Berlin: Voss. Translated as "Treatise on the Origin of Language" in *Philosophical Writings*, ed. and trans. M. N. Forster, Cambridge: Cambridge University Press, 2002.
 - Humboldt, W. von, 1836, *Über die Verschiedenheit des menschlichen Sprachbaues und ihren Einfluss auf die geistige Entwicklung des Menschengeschlechts*, Berlin: Dümmler. Translated as *On Language: On the Diversity of Human Language Construction and Its Influence on the Mental Development of the Human Species* by P. Heath, ed. M. Losonsky, Cambridge: Cambridge University Press, 1999. Cited by section.
+- Jones, W., 1799, "The Third Anniversary Discourse, on the Hindus," delivered February 2, 1786, in *The Works of Sir William Jones*, vol. 1, London: Robinson.
 - Kinnaman, T., n.d., "Johann Georg Hamann," *Internet Encyclopedia of Philosophy*, <https://iep.utm.edu/hamann/>.
 - Kripke, S. A., 1980, *Naming and Necessity*, Cambridge, MA: Harvard University Press.
 - Kripke, S. A., 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
@@ -705,9 +1002,12 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Lafont, C., 2002, "Précis of *Heidegger, Language, and World-Disclosure*," *Inquiry*, 45(2): 185–189.
 - Lear, J., 1982, "Leaving the World Alone," *Journal of Philosophy*, 79(7): 382–403.
 - Lear, J., 1984, "The Disappearing 'We'," *Proceedings of the Aristotelian Society, Supplementary Volumes*, 58: 219–242.
+- Legge, J. (trans.), 1891, *The Texts of Taoism*, part 1, The Sacred Books of the East, vol. 39, Oxford: Clarendon Press. Read for the record of traditions.
 - Lévi-Strauss, C., 1964, *Le Cru et le cuit*, Paris: Plon. Translated as *The Raw and the Cooked* by J. and D. Weightman, New York: Harper and Row, 1969. Cited by the page of the translation.
 - Lipton, P., 2001, "Kant on Wheels," *London Review of Books*, 23(14), July 19, 2001.
+- Locke, J., 1690, *An Essay Concerning Human Understanding*, London. Book III is quoted from *Locke on Words*, ed. F. Ryland, London: Sonnenschein, 1882, and cited by book, chapter, and section.
 - Malpas, J., and N. Keane, 2026, "Hans-Georg Gadamer," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta and U. Nodelman (eds.), substantive revision of November 17, 2026, <https://plato.stanford.edu/entries/gadamer/>.
+- Margoliouth, D. S., 1905, "The Discussion between Abu Bishr Matta and Abu Sa'id al-Sirafi on the Merits of Logic and Grammar," *Journal of the Royal Asiatic Society*, January 1905: 79–129.
 - McDowell, J., 1984, "Wittgenstein on Following a Rule," *Synthese*, 58(3): 325–363.
 - McDowell, J., 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
 - Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962. Cited by the page of the translation.
@@ -727,13 +1027,16 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Rorty, R., 1986, "The Contingency of Language," *London Review of Books*, 8(7), April 17, 1986. Reprinted as chapter 1 of *Contingency, Irony, and Solidarity*, Cambridge: Cambridge University Press, 1989.
 - Rorty, R., 1991, "Wittgenstein, Heidegger, and the Reification of Language," in *Essays on Heidegger and Others: Philosophical Papers, Volume 2*, Cambridge: Cambridge University Press, 50–65.
 - Rorty, R., 2007, "Wittgenstein and the Linguistic Turn," in *Philosophy as Cultural Politics: Philosophical Papers, Volume 4*, Cambridge: Cambridge University Press, 160–175.
+- Śabara, 1933, *Shabara-Bhāṣya*, trans. Ganganatha Jha, vol. 1, Gaekwad's Oriental Series, Baroda: Oriental Institute. Cited by page, with the number of the aphorism of Jaimini commented on.
 - Saussure, F. de, 1916, *Cours de linguistique générale*, ed. C. Bally and A. Sechehaye, Lausanne and Paris: Payot. Translated as *Course in General Linguistics* by W. Baskin, New York: Philosophical Library, 1959.
 - Searle, J. R., 1995, *The Construction of Social Reality*, New York: Free Press.
 - Sellars, W., 1956, "Empiricism and the Philosophy of Mind," in H. Feigl and M. Scriven (eds.), *Minnesota Studies in the Philosophy of Science*, vol. 1, Minneapolis: University of Minnesota Press, 253–329.
 - Shanahan, M., K. McDonell, and L. Reynolds, 2023, "Role Play with Large Language Models," *Nature*, 623(7987): 493–498.
 - Steinbauer, A., 1999, "Karl-Otto Apel," *Philosophy Now*, 23.
 - Stenius, E., 1960, *Wittgenstein's Tractatus: A Critical Exposition of Its Main Lines of Thought*, Oxford: Blackwell.
+- Street, T., 2013, "Arabic and Islamic Philosophy of Language and Logic," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), substantive revision of November 11, 2013, <https://plato.stanford.edu/entries/arabic-islamic-language/>.
 - Stroud, B., 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
+- Voloshinov, V. N., 1986, *Marxism and the Philosophy of Language*, trans. L. Matejka and I. R. Titunik, Cambridge, MA: Harvard University Press. First published in this translation in New York by Seminar Press, 1973; Russian original 1929. The title page spells the name Vološinov.
 - Williams, B., 1974, "Wittgenstein and Idealism," in G. Vesey (ed.), *Understanding Wittgenstein*, Royal Institute of Philosophy Lectures, vol. 7, London: Macmillan, 76–95.
 - Williamson, T., 2007, *The Philosophy of Philosophy*, Oxford: Blackwell.
 - Wittgenstein, L., 1921, *Tractatus Logico-Philosophicus*, trans. D. F. Pears and B. F. McGuinness, London: Routledge and Kegan Paul, 1961; revised edition 1974. The Preface is quoted from the revised edition, which has "draw a limit" where the printing of 1961 has "set a limit." Proposition 5.6 is quoted in the translation of C. K. Ogden, London: Kegan Paul, 1922.
