@@ -644,10 +644,11 @@ changing-questions:
     - "Bokulich 2001, Lamb 2009, Slezak 2018, and Stoljar 2017 are described from abstracts, reviews, or a related article."
     - "Searches for earlier statements of the entry's claims were short."
 llm-dasein:
-  as_of: 2026-12-28
+  as_of: 2026-12-29
   quotations:
     - "Shakeri 2026, Hao and Ho 2026, Hung 2026, Hu and others 2026, Chua and others 2026, Kong 2026, Koskinen and others 2024, Ackermann and Emanuilov 2025, Shanahan 2025, and Anthropic 2025: read through a tool that reports a page, not matched character by character."
     - "Heidegger 1962 and Haugeland 1982 were matched against machine-read scans, in which single letters are often wrong. Some page numbers of the German edition were taken from the position of the passage between marginal numbers."
+    - "Sartre 1946, Jonas 1966, Watsuji 1935, Vasubandhu, and Śāntideva: matched in English translations or editions, in machine-read copies. Only the parts named in the list of traditions were read."
   secondhand:
     - "Goldstein and Lederman 2025: the sentence about the end of a conversation was matched only where another work quotes it. The article was not read."
     - "Haugeland, \"computers don't give a damn\": taken from secondary quotation, not matched in the 1998 reprint."
@@ -657,3 +658,4 @@ llm-dasein:
     - "Zhao 2026, on the same subject in a journal, was found in a search and could not be opened. The search for earlier statements of the entry's claims was limited, and that something was not found is weak evidence that it is new."
     - "Being and Time was read in translation only."
     - "What the entry says about models in general is taken from other entries, which are drafts that nobody outside the project has reviewed."
+    - "No Sanskrit, Japanese, or French original was consulted, except that the verses of Śāntideva were compared with Finot's French translation. That scholars dispute Śāntideva's argument rests on general knowledge."
