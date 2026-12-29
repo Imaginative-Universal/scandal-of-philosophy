@@ -44,6 +44,29 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  active-intellect-q1:
+    label: "What brings an intellect from being able to understand to understanding?"
+    for: "19d6ff"
+  active-intellect-q2:
+    label: "Is the intellect that receives thoughts one for all people or one for each?"
+    for: "137f9e"
+  active-intellect-q3:
+    label: "When a thought is thought, to which thing does the thinking belong?"
+    for: "992cdb"
+  active-intellect-q4:
+    label: "Is the self that is aware one for all living beings or one for each?"
+    for: "2aaf25"
+  functionalism-q1:
+    label: "Does organization make a mind?"
+    year: 1960
+    for: "a00209"
+  functionalism-q2:
+    label: "Can a mind outdo every machine in mathematics?"
+    year: 1951
+    for: "0cbdf0"
+  social-construction-q1:
+    label: "Which facts hold only because people treat them so?"
+    for: "280278"
   llm-dasein-q1:
     label: "Can a language model be a case of Dasein?"
     for: "802e51"
@@ -179,6 +202,8 @@ claims:
   active-intellect-c6: { for: "c7926f", label: "The single intellect supports the communal premise about thought and contradicts linguistic idealism" }
   active-intellect-c7: { for: "22932f", label: "The man born blind learns about colors from other speakers, a source Aquinas and Avicenna left out" }
   active-intellect-c8: { for: "cf11e9", label: "A deployed language model has the structure Averroes ascribed to mankind, and is not his separate intellect" }
+  active-intellect-c9: { for: "4d4786", label: "Gersonides holds one thought to be numerically the same in many minds, so his survivors differ only in what they know" }
+  active-intellect-c10: { for: "d518b3", label: "Sāṃkhya and Vedānta dispute one self or many in the same four steps as the dispute over the single intellect" }
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first (withdrawn)" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt (withdrawn)" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
@@ -288,6 +313,8 @@ claims:
   linguistic-turn-c7: { for: "8daae3", label: "'Subject or language?' runs several questions together" }
   linguistic-turn-c8: { for: "6b4769", label: "A language model has the language without receptivity, record, or commitment" }
   linguistic-turn-c9: { for: "afd8f8", label: "Tools, records, and character supply three separable capacities" }
+  linguistic-turn-c10: { for: "c83cd1", label: "Two Sanskrit schools deny only that language has a history" }
+  linguistic-turn-c11: { for: "64b9b7", label: "Words without a first name-giver can still begin and change" }
   quaestio-external-world-c1: { for: "da6e7e", label: "'The external world' has meant three different things" }
   quaestio-external-world-c2: { for: "ac23b2", label: "No test tells against a rival that predicts the same experience" }
   quaestio-external-world-c3: { for: "3477c8", label: "Kant asks about independence, not about being alone" }

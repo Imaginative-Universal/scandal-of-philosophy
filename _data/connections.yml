@@ -216,6 +216,12 @@ connections:
   why: "*Being and Time* leaves the body aside. Merleau-Ponty makes it the one who perceives, and a system without a body shows what the omission left unsaid."
 - between: [soul-and-mind#china, soul-before-descartes#spirit-perishes]
   why: "Both sections treat Fan Zhen's essay on the destruction of the spirit: one for whether a person survives death, the other for how a body could be aware."
+- between: [active-intellect#crescas, soul-and-mind#survival]
+  why: "Crescas objects that an intellect made of what it knows is not the person, which bears on what would have to last for a person to survive death."
+- between: [active-intellect#peirce, self-knowledge#jones]
+  why: "Two uses of Peirce's papers of 1868: one on how a child comes to think of itself, the other on his statement that we are in thought and thoughts are not in us."
+- between: [active-intellect#two-disputes, soul-and-mind#india]
+  why: "Two places where the Indian schools are set beside the European dispute about the soul, one on what shows that there is a self and the other on how many selves there are."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []

@@ -99,7 +99,7 @@ traditions:
   - name: "Nyāya, the two schools of Mīmāṃsā, and Advaita Vedānta on how a cognition is known"
     family: indian
     standing: not_examined
-    reason: "None of their texts was read. This entry knows the debate only from the entry on the soul before Descartes, to which section warrant points, and self-knowledge-c10 is not made for these positions. The check of December 29, 2026 names Kumārila and Advaita Vedānta as the two to read first."
+    reason: "None of their texts was read for this entry. It knows the debate from the entry on the soul before Descartes, to which section warrant points, and from the entry on the external world, which read parts of Kumārila's Ślokavārttika and quotes them. self-knowledge-c10 is not made for these positions. The check of December 29, 2026 names Kumārila and Advaita Vedānta as the two to read first."
   - name: "Dignāga and Dharmakīrti on self-awareness; Candrakīrti on self-awareness and on the word 'I'"
     family: buddhist
     standing: not_examined
@@ -307,6 +307,7 @@ claims:
     objections:
       - "The claim does not cover independence. Whether one's states could be as they are with no world is left to the entries on the external world and on semantic externalism."
       - "The developmental study concerns a child's report of a belief held moments earlier, not of a present belief, so it bears on genetic priority only indirectly."
+      - "Much of the claim is older than the authors it cites. Peirce held in 1868 that all knowledge of the internal world is derived from knowledge of external facts (section jones). The entry on the external world reports that Kumārila, in the seventh century, held that a cognition is known only after its object and by way of it, and it quotes his verses (external-world, section priority). Each asserts more than this claim does, since the claim allows some reports of one's own states that are not inferred."
   - id: self-knowledge-c14
     claim: "The two stages of Sellars's Myth of Jones come apart in the training of a language model: pretraining on text gives the vocabulary of inner episodes with no reporting role, and a limited reporting role appears only with later training by reward and penalty."
     level: 6
@@ -652,7 +653,7 @@ Current philosophical accounts of self-knowledge differ over what earns a self-a
 
 The accounts give three kinds of answer to the question of warrant, and justificatory priority fails on each. If the warrant for a self-report depends on the subject's having grounds for trusting reports of that kind, those grounds involve knowledge of the world, as Sellars argued. If the warrant consists in the report's being reliably produced, then perception's reliable production of beliefs about the world is warrant of the same kind, and needs no detour through the inner. If the warrant is constitutive or expressive, it is not evidential, and the judgments it covers are too few and too thin to serve as the evidence for beliefs about the world. Pre-reflective self-awareness belongs with this third kind, since by Sartre's account it is not knowledge and supplies no premises.
 
-Positions close to three of these accounts were held in a debate among the Indian schools over how a cognition is known: that it is known by a second cognition through an inner sense, that every cognition is aware of itself, and that it is inferred from its object's having become known. The entry on [the soul before Descartes](soul-before-descartes#india) describes the debate. This entry has not examined its texts, and the claim of this section is made only for the accounts listed above.
+Positions close to three of these accounts were held in a debate among the Indian schools over how a cognition is known: that it is known by a second cognition through an inner sense, that every cognition is aware of itself, and that it is inferred from its object's having become known. The entry on [the soul before Descartes](soul-before-descartes#india) describes the debate, and the entry on [the external world](external-world#priority) quotes the verses in which Kumārila, in the seventh century, argued for the third. This entry has not examined the texts itself, and the claim of this section is made only for the accounts listed above.
 
 ### When content depends on the world {#externalism}
 

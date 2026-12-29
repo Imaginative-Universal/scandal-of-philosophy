@@ -402,3 +402,8 @@
   match: ["occasionalis(?:m|ts?)"]
   home: cause#occasionalism
   gloss: "The view that only God truly acts, and that natural things are occasions on which God acts and not true causes. Held by many Ash'arite theologians and by Malebranche."
+- term: acquired intellect
+  match: ["acquired intellects?"]
+  home: active-intellect#gersonides
+  also: [active-intellect#maimonides, active-intellect#crescas]
+  gloss: "The intellect a person comes to have by understanding things. Maimonides and Gersonides held that it alone survives death, and Crescas answered that its survival would not be the person's."

@@ -27,7 +27,7 @@ active-intellect:
   at: cost-map
   labels: [U, R, I, P]
   bare: [U, R, P]           # not I, which is also a pronoun
-  in: [cost-map, results-and-problems]
+  in: [cost-map, versions, results-and-problems]
 
 consciousness:
 - at: cost-map
