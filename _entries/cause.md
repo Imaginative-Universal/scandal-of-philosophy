@@ -268,11 +268,11 @@ questions:
       - "What does not exist in any way cannot be brought into existence (Samkhya; denied by Nyaya)."
       - "Not everything comes from everything: curds come from milk and not from water (Samkhya and Nyaya)."
       - "The regularity has an explanation in the nature of the cause (Samkhya; denied by Hume)."
-    held: disputed
+    held: unknown
     outcome: open
     topic: [time-cause-existence]
     dated: "Ishvarakrishna, Samkhya-karika, verse 9 (about the 4th or 5th century). The dispute is probably older than this text."
-    persisted: disputed
+    persisted: unknown
     kind: theoretical
     worked_on: false
   - id: cause-q5
@@ -663,7 +663,7 @@ The theorem does not touch the first question. The arrows in the diagram already
 
 The third is the persistent dispute (`cause-q3`), and it is open. Hall's distinction, if accepted, would dissolve it in part by denying that the word has one sense in the question. It is dated by its first appearance here, in the *Phaedo*. Whether it has persisted is recorded as disputed. This entry [argues that it has](#shipwreck), but Collingwood denies that any problem does, and the reasons that Plato and Mill give for the same answer are different. Of the three questions this is the one the project is working on, and its open problems bear on it. Its age is not the reason, since its persistence is in dispute. The reason is that the case of the absent pilot puts the question without first defining "cause," and that the question comes up wherever blame is assigned for a harm that someone failed to prevent.
 
-The two others are listed for the record, and the project is not working on them. Whether the effect is already in its cause (`cause-q4`) arises for someone who holds that nothing comes from what in no way exists and also that each thing comes only from certain others. Nyaya escapes it by denying the first, and Hume by denying that the regularity has an explanation in the cause. It was argued from the *Samkhya-karika* to the seventeenth century at least. Whether it has lasted since was not examined, so its persistence is recorded as disputed. Whether anything besides God acts (`cause-q5`) arises for someone who holds both that God gives existence at every moment and that creatures seem to do things. It is still argued in the terms al-Ghazali, Aquinas, and Malebranche used (Freddoso 1991, 1994), and a reader who does not believe in such a God is not faced with it.
+The two others are listed for the record, and the project is not working on them. Whether the effect is already in its cause (`cause-q4`) arises for someone who holds that nothing comes from what in no way exists and also that each thing comes only from certain others. Nyaya escapes it by denying the first, and Hume by denying that the regularity has an explanation in the cause. It was argued from the *Samkhya-karika* to the seventeenth century at least. Whether it has lasted since, and whether anyone now holds its conditions together, was not examined, and both are recorded as unknown. Whether anything besides God acts (`cause-q5`) arises for someone who holds both that God gives existence at every moment and that creatures seem to do things. It is still argued in the terms al-Ghazali, Aquinas, and Malebranche used (Freddoso 1991, 1994), and a reader who does not believe in such a God is not faced with it.
 
 A language model is a present-day case for the second and first questions together. Its training text is a record, and nothing in the training is an experiment on the world the text describes. If the text were only a record of what went with what, the result described in [section 6.3](#intervention) would limit what could be learned from it. But much of the text consists of causal claims and reports of experiments, made by people who had intervened. So the limit does not apply in that simple form, and a model's causal judgments may be as good as the testimony they come from. Whether a system that has the testimony understands what a cause is depends on which version of the question is meant. For Pearl's it would be enough that it answers correctly about new interventions. For Anscombe, who thought that we learn the concept from words such as "scrape," "push," and "carry," it might matter that it has never pushed anything.
 

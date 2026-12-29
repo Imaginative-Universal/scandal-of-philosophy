@@ -46,6 +46,7 @@ external-world:
     - "The two quotations from Dewey on time are taken from the entry on phenomenology, which matched them against a scan."
     - "Śaṅkara’s statement that what is seen in a dream is remembered is paraphrased from memory."
     - "Burnyeat 1982, Fine 2003, and Russell 1914 were not read for this entry. The dates of Vasubandhu, Śaṅkara, the *Zhuangzi*, and al-Ghazālī’s book are from general knowledge."
+    - "Reid is quoted from an edition of 1818, which was not compared with the first edition of 1764."
 grounding-problem:
   as_of: 2026-12-29
   quotations:
@@ -89,6 +90,8 @@ language-and-truth:
     - "That Kumārila’s target in the passage on the infant is Bhartṛhari is the entry’s inference. The commentaries on which the translator’s note draws were not read."
     - "In the record of the second question, the entries for who holds its conditions now and for whether it is still asked are guesses, as the entry says."
     - "The works that the record of traditions names as not examined were listed from general knowledge or from the check of December 29, 2026, and their details were not looked up."
+    - "The commentary on Bhartṛhari is reported at second hand, through the entry on language and thought."
+    - "The italics in the quotations from Hobbes are not shown. Page 466 of the *Tattvasaṅgraha* is inferred from the running heads of the neighboring pages."
 self-knowledge:
   as_of: 2026-12-29
   quotations:
@@ -128,7 +131,7 @@ semantic-externalism:
     - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
     - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
-  as_of: 2026-12-28
+  as_of: 2026-12-29
   quotations:
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
     - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
@@ -147,6 +150,9 @@ transcendental-idealism:
     - "The search for earlier statements of the seventeenth, eighteenth, and nineteenth claims was short."
     - "Quotations from the *Critique of Pure Reason* were translated for the entry from the German text. They have not been compared line by line with a published translation."
     - "Most one-sentence accounts of the views of interpreters of Kant, and of the works discussed in the sections on language and on Meillassoux’s precedents, rest on general knowledge."
+    - "Deligiorgi 2002 and Kreines 2007 were seen only as abstracts."
+    - "Dharmakīrti and Nāgārjuna were read in extracts, each in one translation, and Śaṅkara in the passages named in the record of traditions."
+    - "That Kant’s first successors gave up the thing in itself, that Maimon and the Marburg school are reported to keep it as the name of a limit, and that the comparison of Śaṅkara with Kant is an old one are stated from general knowledge."
 
 method:
   as_of: 2026-12-27
@@ -265,7 +271,7 @@ linguistic-turn:
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
 structuralism:
-  as_of: 2026-12-26
+  as_of: 2026-12-29
   quotations:
     - "The report that the editors of the *Course* wrote its last sentence, and that the notes contain nothing like it (Godel 1957, pp. 119 and 181)."
     - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
@@ -281,6 +287,8 @@ structuralism:
     - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
     - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
     - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
+    - "The verses in Jha’s translation of the *Tattvasaṅgraha* are printed in small capitals that the scan reads badly, so their wording was put right by eye. Dignāga is quoted only as later writers quote him."
+    - "The dates of the Indian and Chinese authors are from general knowledge."
 quaestio-external-world:
   as_of: 2026-12-27
   quotations:
@@ -421,7 +429,7 @@ soul-before-descartes:
     - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything in those languages is quoted from the translations listed. The Chinese texts were read in Chinese."
     - "In the part on China, the dates (Zong Bing in the 430s, Fan Zhen about 500, Xuanzang in 659) and the attribution of the four parts of a cognition to Dharmapāla are from general knowledge, and no modern study of the controversy over the spirit was consulted."
     - "The page number 628 for the passage of Zhu Xi in Chan 1963 is inferred from the page numbers in a scan's text (the wording was matched)."
-    - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
+    - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, Dharmakīrti, and Kumārila listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
     - "King 2007 could not be opened. The account of his argument follows the usual report of it."
     - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
     - "The one-sentence descriptions of most of the modern studies rest on general knowledge of the work. The source log lists which were opened."

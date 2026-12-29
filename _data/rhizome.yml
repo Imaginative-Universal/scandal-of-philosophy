@@ -96,6 +96,9 @@ questions:
   external-world-q2:
     label: "Is what exists what I take it to be?"
     for: "4f8d93"
+  structuralism-q1:
+    label: "Do differences among signs alone fix meaning?"
+    for: "38ed54"
   transcendental-arguments-q1:
     label: "Can a transcendental argument prove how the world is?"
     year: 1968
@@ -271,9 +274,11 @@ claims:
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
   language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
-  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made" }
-  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made (withdrawn)" }
+  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language (withdrawn)" }
   language-and-truth-c44: { for: "2b9dfc", label: "Nāgārjuna answers the charge of self-refutation by letting his thesis fall under itself" }
+  language-and-truth-c45: { for: "1e34aa", label: "Bhartṛhari made the Word the being of world and mind, but a Word without beginning that no community made" }
+  language-and-truth-c46: { for: "5a1e86", label: "Kumārila argued from the infant that cognition can come before language" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -363,6 +368,8 @@ claims:
   structuralism-c8: { for: "d25faa", label: "A transformer works along Saussure's two axes" }
   structuralism-c9: { for: "cbc4ac", label: "Nothing about truth follows from value alone" }
   structuralism-c10: { for: "0d0fe6", label: "A model learns ways of speaking, not one shared copy" }
+  structuralism-c11: { for: "045499", label: "Meaning by exclusion was held without autonomy long before Saussure" }
+  structuralism-c12: { for: "e84205", label: "A language’s system is a pattern in what its community has said" }
   transcendental-arguments-c1: { for: "1289b9", label: "An argument from experience proves only what all its possible sources share" }
   transcendental-arguments-c2: { for: "2b1cdd", label: "Stroud and Kant draw the same limit" }
   transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
@@ -401,6 +408,8 @@ claims:
   transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
   transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
   transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
+  transcendental-idealism-c20: { for: "1deed9", label: "Three objections to drawing a limit to knowledge have three targets" }
+  transcendental-idealism-c21: { for: "1e4073", label: "Kant and Śaṅkara both need something that persists and place it differently" }
   truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }

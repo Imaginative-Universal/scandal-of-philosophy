@@ -159,7 +159,7 @@ structuralism:
 - name: claim
   at: autonomy
   ordinals: true
-  in: [autonomy]
+  in: [autonomy, apoha]
 
 transcendental-idealism:
 - name: thesis
