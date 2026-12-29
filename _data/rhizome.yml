@@ -344,18 +344,21 @@ claims:
   transcendental-idealism-c2: { for: "69bc09", label: "The Refutation excludes the phenomenalist reading of Kant" }
   transcendental-idealism-c3: { for: "46cae5", label: "The Refutation does not show that things are spatial in themselves" }
   transcendental-idealism-c4: { for: "bc3be6", label: "Something exists that we did not make, of unknown nature" }
-  transcendental-idealism-c5: { for: "71e324", label: "The demon and the vat do not compete with bodies in space" }
+  transcendental-idealism-c5: { for: "71e324", label: "The demon and the vat do not compete with bodies in space (withdrawn)" }
   transcendental-idealism-c6: { for: "41630e", label: "In the place of the categories, language would ground objectivity" }
   transcendental-idealism-c7: { for: "d1df01", label: "Making objects depend on a community's language is empirical idealism" }
   transcendental-idealism-c8: { for: "6e823e", label: "Access through language does not make language what exists" }
   transcendental-idealism-c9: { for: "02b51b", label: "A language with speakers presupposes lasting things" }
   transcendental-idealism-c10: { for: "c4131e", label: "'Truth is an illusion' does not follow from idealism (withdrawn)" }
   transcendental-idealism-c11: { for: "b75ffc", label: "For Kant, statements about the time before life are literally true" }
-  transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together" }
-  transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date" }
+  transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together (withdrawn)" }
+  transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date (withdrawn)" }
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
   transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   transcendental-idealism-c16: { for: "42e55e", label: "Idealism about knowledge does not make our judgments untrue without a further premise" }
+  transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
+  transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
+  transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
   truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
