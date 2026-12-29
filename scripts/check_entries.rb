@@ -49,6 +49,8 @@ Dir.glob("_entries/*.md").sort.each do |file|
     bad.("#{name} does not follow the pattern #{slug}-p1") unless q["id"].to_s =~ /\A#{slug}-p\d+\z/
     one_of.(q["kind"], %w[theorem experiment textual], "#{name} kind")
     one_of.(q["status"], %w[open claimed solved], "#{name} status")
+    bad.("#{name} has progress; the field is called findings") if q["progress"]
+    bad.("#{name} findings is not a text with a date") unless q["findings"].nil? || (q["findings"].is_a?(String) && q["findings"] =~ /\b20\d\d\b/)
     bad.("#{name} bears_on is not a list") unless q["bears_on"].nil? || q["bears_on"].is_a?(Array)
     ids[q["id"]] << file
   end

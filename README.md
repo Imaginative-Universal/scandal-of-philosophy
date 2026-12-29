@@ -115,6 +115,7 @@ problems:
     test: "What would count as an answer."
     status: open              # open, claimed or solved
     bears_on: [truth-c1]      # optional
+    findings: "As of December 29, 2026, …"  # optional: what has been found so far, dated, shown while the problem is open
 questions:                    # optional: the questions the entry poses, shown first in its ledger
   - id: truth-q1
     question: "One question."
