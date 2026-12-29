@@ -6,7 +6,7 @@ require "date"
 STATUS = %w[placeholder draft published]
 CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
 QUESTION_OUTCOME = %w[open proved dissolved classified abandoned]
-HELD = %w[accepted disputed rejected]
+HELD = %w[accepted disputed rejected unknown]
 TOPICS = YAML.safe_load(File.read("_data/topics.yml", encoding: "UTF-8"))
 FAMILIES = YAML.safe_load(File.read("_data/traditions.yml", encoding: "UTF-8")).map { |x| x["slug"] }
 DENIALS = YAML.safe_load(File.read("_data/denials.yml", encoding: "UTF-8"))
@@ -90,7 +90,7 @@ Dir.glob("_entries/*.md").sort.each do |file|
     bad.("#{name} is abandoned, so held must be rejected") if q["outcome"] == "abandoned" && q["held"] != "rejected"
     bad.("#{name} topic is not a list") unless q["topic"].nil? || q["topic"].is_a?(Array)
     Array(q["topic"]).each { |t| one_of.(t, TOPICS.map { |x| x["slug"] } + ["other"], "#{name} topic") }
-    one_of.(q["persisted"], %w[lasting lapsed disputed], "#{name} persisted") unless q["persisted"].nil?
+    one_of.(q["persisted"], %w[lasting lapsed disputed unknown], "#{name} persisted") unless q["persisted"].nil?
     one_of.(q["kind"], %w[theoretical practical], "#{name} kind") if q["kind"]
     one_of.(q["worked_on"], [true, false], "#{name} worked_on") unless q["worked_on"].nil?
     %w[dated case same_question_disputed].each { |f| bad.("#{name} #{f} is not a text") unless q[f].nil? || q[f].is_a?(String) }

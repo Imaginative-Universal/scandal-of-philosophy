@@ -163,6 +163,7 @@ claims:
       - "Galileo 1623 and Descartes (Principles I.9): the qualities that things appear to have are assigned to the mind, and body is defined by extension."
       - "Matson 1966 and King 2007: the mind-body problem as later philosophy knew it is absent from ancient and medieval thought."
       - "Aristotle (De Anima 3.2), Dignāga, and Ockham and Chatton each argue about whether awareness of an act requires a second act."
+      - "soul-before-descartes-c8: in the Chinese controversy of the fifth and sixth centuries over whether the spirit perishes with the body, the question whether awareness can belong to a body was put to those who made the spirit a state of qi or a function of the body, and in the texts read no party restricts the properties of the basic stuff or argues from arrangement. Taken from the entry on the soul before Descartes."
     section: not-ancient
     depends_on: [soul-before-descartes-c3]
     replaces: consciousness-c2
@@ -174,6 +175,7 @@ claims:
       - "A reader may count the arguments from unity and from reflexivity as statements of the same problem. On that reading the problem is older and wider than the claim allows."
       - "'Put only to' reaches as far as the survey in the entry on the soul before Descartes. That the Aristotelian account was not a target is said of Greek and Latin philosophy, and Arabic and Indian natural philosophy were not surveyed on the point."
       - "Whether the Indian discussion of reflexive awareness is independent of the Greek is unproved (soul-before-descartes-p2)."
+      - "The Chinese case rests on a few texts read in the original by one reader for the entry on the soul before Descartes, with no second check of the renderings and no modern study consulted (soul-before-descartes-p7). Zong Bing's argument from the coarseness of earth and water may be a looser form of the argument from arrangement, made against opponents who were not atomists."
   - id: consciousness-c3
     claim: "The three concepts of consciousness that Husserl separated in the Fifth Logical Investigation (the stream of experiences, inner awareness of them, and intentional acts) are the three that analytic philosophy separated after 1970, and the question he left open between the first two is the one now disputed between first-order and higher-order theories of consciousness."
     level: 5
@@ -919,6 +921,7 @@ problems:
     question: "Does any text before the seventeenth century argue that sensation cannot arise from the arrangement of a body's ingredients, against a physics that does not define matter by size, shape, and motion?"
     kind: textual
     test: "A passage with reference and translation whose argument is from arrangement, and not from the unity of the perceiver or from reflexivity, and whose target is not an atomist; or a survey of the likely places (late medieval disputes on whether the soul is drawn from matter, Renaissance Galenism, the Indian debates with the Cārvākas) that finds none. The entry on the soul before Descartes lists a similar search as soul-before-descartes-p1."
+    findings: "2026-12-29: The entry on the soul before Descartes read the Chinese controversy of the fifth and sixth centuries over the extinction of the spirit and found no argument from arrangement in it (soul-before-descartes-c8; the limits of the reading are in soul-before-descartes-p7). The nearest is Zong Bing's question how the numinous could be born from anything as coarse as water and earth, whose target is not an atomist. Whether that counts as the argument in a looser form is not settled."
     bears_on: [consciousness-c20, consciousness-c30]
     status: open
   - id: consciousness-p10
@@ -964,20 +967,22 @@ traditions:
     family: indian
     standing: not_examined
     reason: "Nothing of it was read for this entry. The entry on the soul before Descartes has a section on the school. The Sāṃkhyakārikā with one of its commentaries is the first thing to read, for consciousness-c37 and consciousness-q4."
-  - name: "The Buddhist epistemologists (Dignāga, Dharmakīrti) and Candrakīrti's reply"
+  - name: "The Buddhist epistemologists (Dignāga, Dharmakīrti), Candrakīrti's reply, and the Cheng weishi lun"
     family: buddhist
     standing: included
     question: consciousness-q5
-    meets: [argument]
-    where: "section self-illumination, for the argument from memory and the objection that nothing acts on itself; section pre-reflective"
+    meets: [answer, argument]
+    where: "section self-illumination, for the argument from memory, the objection that nothing acts on itself, and the answer of the Cheng weishi lun that the series ends in a pair, reported from the entry on the soul before Descartes; section pre-reflective"
   - name: "The Buddhist denial of a self (Abhidharma and Yogācāra)"
     family: buddhist
     standing: not_examined
     reason: "Nothing in which these schools argue the point was read for this entry, which cites Dignāga for another question and a study of meditators (Metzinger 2020) as evidence about awareness without a sense of self. The ninth chapter of Vasubandhu's Abhidharmakośabhāṣya is the first thing to read, for the question consciousness-q2, for condition consciousness-q4.2, and for consciousness-c15."
-  - name: "The Chinese debate on the extinction of the spirit (Fan Zhen and his opponents)"
-    family: chinese
-    standing: not_examined
-    reason: "Nothing was read for this entry. Fan Zhen's essay of about 507 and the replies to it are the first thing to read, as a possible further case for consciousness-c20. The entry on the soul and the mind has a section on the debate."
+  - name: "The Chinese controversy over whether the spirit perishes with the body (Huiyuan, Zong Bing, Fan Zhen, Xiao Chen)"
+    family: [chinese, buddhist]
+    standing: included
+    question: consciousness-q1
+    meets: [argument]
+    where: "section not-ancient, which reports the reading made for the entry on the soul before Descartes (soul-before-descartes-c8); consciousness-c20"
   - name: "Galileo, Descartes, Locke, and Leibniz"
     family: early-modern
     standing: included
@@ -1144,6 +1149,8 @@ The question that Aristotle raised about perceiving that we see was pursued with
 
 Dignāga's argument is from memory: I can remember having seen something, and not only the thing seen. A person cannot remember what that person did not experience. So the seeing was itself experienced at the time. If it had been experienced through a second cognition, that cognition would need a third in order to be remembered in its turn, and so on without end. So the seeing was aware of itself. Opponents replied with images of the impossibility of reflexive action: a sword does not cut itself, and a fingertip does not touch itself. The Mādhyamika philosopher Candrakīrti used them, and held that the memory argument assumes what it sets out to prove (Garfield 2006).
 
+A later Buddhist text gives an answer that none of the others gives. The *Cheng weishi lun*, which Xuanzang compiled in Chinese in 659 from Indian commentaries, adds to the self-awareness for which Dignāga had argued an awareness of that self-awareness, and it has the two know each other. The series of awarenesses then ends in a pair, and the text says that no regress follows ([the soul before Descartes](soul-before-descartes#dignaga)).
+
 The Indian debate has the same structure as the modern one between higher-order and same-order theories of consciousness, and it uses the same regress argument. The problem thus arose in the Greek and Latin tradition and again in the Indian, with no known line of transmission between them, which suggests that it does not depend on any local picture of the mind.
 
 ### Why the problem is not ancient {#not-ancient}
@@ -1154,9 +1161,11 @@ Wallace Matson (1966) asked why the mind-body problem is not ancient, given that
 
 The observation needs one qualification. The question how things without sensation could combine to produce a thing that senses was asked before Descartes, and it was asked of those who held that the soul is a body or is produced by the ingredients of a body. Democritus held that color, sweetness, and bitterness exist by convention and that in reality there are atoms and void, and a surviving fragment has the senses reply that the mind takes its evidence from them and then overthrows them (fragment 125). Lucretius argued at length that "all things which we see have sense are yet made of insensible first-beginnings" (*De Rerum Natura* 2.865–867, trans. Bailey), and that what matters is the size, shape, motion, and arrangement of the atoms. Galen replied that a needle causes pain, that pain requires something that can be altered and can perceive, and that atoms which neither feel nor change supply neither. A house built of stones and bricks acquires no quality that the stones and bricks lacked, and arrangement adds nothing in kind (*On the Elements according to Hippocrates* 1.2–3). Galen allowed that sensation could arise where the elements really alter one another in a mixture, as the hot, the cold, the wet, and the dry were held to do, so his objection was to unalterable particles. Plotinus turned the objection against the Stoics as well, holding it "impossible for a drawing together of bodies to produce life and for mindless things to generate mind" (*Enneads* 4.7.2, trans. Armstrong). In India the Cārvākas held that consciousness appears in the four elements when they are combined into a body, as the power to intoxicate appears in a mixture of ingredients. Śaṅkara answered that consciousness cannot be a quality of the body, because the body is among the things consciousness is aware of, and "it is contradictory that anything should act on itself" (*Brahmasūtrabhāṣya* 3.3.54, trans. Thibaut).
 
+The question was asked in China as well. In the controversy of the fifth and sixth centuries over whether the spirit perishes with the body, it was put to those who made the spirit a state of *qi* or a function of the body, of whom Fan Zhen is the best known. Their opponents argued that every body would then be aware, that the coarse cannot produce the fine, and that dreams and injuries show the spirit acting apart from the body. In the texts read for the entry on [the soul before Descartes](soul-before-descartes#china-test), no party restricts the properties of the basic stuff, and none argues that awareness cannot follow from an arrangement of parts. The same texts limit Matson's observation. The spirit in that dispute is one thing that feels pain and deliberates, and Fan Zhen's objector defines it as what has awareness, so the lack of a single category of the mental holds of the Greek, Latin, and Arabic authors and should not be extended to China. The reading was of a few texts by one reader, and that entry states its limits.
+
 Galen's argument is from arrangement. If the constituents of a body have only properties such as shape, position, and motion, and a whole has no kind of property that does not follow from its constituents and their arrangement, then no body senses. The argument needs its first premise, which the atomists held and which the Aristotelians denied. Plotinus adds an argument from unity, that a perceiver whose parts lie outside one another would take in one part of a thing with one part of itself and could not perceive the whole (*Enneads* 4.7.6–7). Śaṅkara's argument is from reflexivity. Neither of these needs a premise about what bodies are made of, and both were used against opponents who were not atomists. The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) sets out the three and argues that the modern argument from the explanatory gap is the first of them with its premise about matter stated more generally. The older disputes also differ from the modern one in what they take to need explaining, which is life and sentience together ([the soul before Descartes](soul-before-descartes#sentient-from-insentient)).
 
-So the problems have different histories. The problem of reflexive awareness is ancient, widespread, and still open, and the question whether a body could be aware was asked wherever a school claimed that the soul is a body. That question remained a dispute between schools, because the Aristotelian account, on which sensing is a capacity that belongs to the form of a living body, was not among its targets. The argument from arrangement is conditional on a conception of matter. Where matter was held to have forms and qualities of its own, the argument had no starting point. Where it was held to have only size, shape, and motion, the argument was made, by Galen and Plotinus against the ancient atomists and by Leibniz against the mechanical philosophy of his own time ([section 3.3](#mill)). The problem of explanation became general in the seventeenth century because that conception of matter became the general one, for reasons that had to do with the success of mathematical physics and not with the mind. The entry on [historicism](historicism#conditions) uses the case to test the thesis that a philosophical problem binds those who hold certain commitments and that the commitments have dates.
+So the problems have different histories. The problem of reflexive awareness is ancient, widespread, and still open, and the question whether a body could be aware was asked wherever a school claimed that the soul is a body or a function of one, in Greek, in Sanskrit, and in Chinese. That question remained a dispute between schools, because the Aristotelian account, on which sensing is a capacity that belongs to the form of a living body, was not among its targets. The argument from arrangement is conditional on a conception of matter. Where matter was held to have forms and qualities of its own, the argument had no starting point. Where it was held to have only size, shape, and motion, the argument was made, by Galen and Plotinus against the ancient atomists and by Leibniz against the mechanical philosophy of his own time ([section 3.3](#mill)). The problem of explanation became general in the seventeenth century because that conception of matter became the general one, for reasons that had to do with the success of mathematical physics and not with the mind. The entry on [historicism](historicism#conditions) uses the case to test the thesis that a philosophical problem binds those who hold certain commitments and that the commitments have dates.
 
 Two conclusions can be drawn, and the entry draws only the first. The first is that the gap is not a datum about experience that any thoughtful person in any age must confront. It is a consequence of joining ordinary experience to a particular description of nature. Richard Rorty (1979, ch. 1) described the same change as the invention of the mind, and Husserl gave the diagnosis its most careful form ([section 4.3](#life-world)). The older record limits the point. Galen and Plotinus pressed the objection in a vocabulary that owed nothing to Descartes, so the conviction that arrangement cannot yield sensation is as old as the conception of matter it answers to, and the suggestion, which Rorty's account invites, that it was produced by the Cartesian vocabulary is mistaken. Śaṅkara's argument shows in addition that a philosopher could deny that the body is aware on grounds unrelated to that conception.
 
@@ -1794,6 +1803,7 @@ The questions below are the ones on which the entry's claims depend and for whic
 - Diogenes Laertius, *Lives of Eminent Philosophers*, trans. R. D. Hicks, 2 vols., Loeb Classical Library, Cambridge, MA: Harvard University Press, 1925.
 - Galen, *On the Elements according to Hippocrates*, ed. and trans. Phillip De Lacy, Corpus Medicorum Graecorum V 1,2, Berlin: Akademie Verlag, 1996.
 - Galileo Galilei, 1623, *Il Saggiatore*, Rome. Excerpts trans. Stillman Drake as "The Assayer," in *Discoveries and Opinions of Galileo*, Garden City, NY: Doubleday Anchor, 1957, 229–280.
+- *Hongming ji* (Collection for Spreading and Clarifying the Teaching), compiled by Sengyou, *Taishō shinshū daizōkyō*, vol. 52, no. 2102. Not read for this entry: section 2.5 reports the reading made for the entry on the soul before Descartes.
 - Kant, Immanuel, 1781/1787, *Critique of Pure Reason*, trans. Paul Guyer and Allen W. Wood, Cambridge: Cambridge University Press, 1998. Cited by the pagination of the first (A) and second (B) editions.
 - Leibniz, G. W., *The Monadology and Other Philosophical Writings*, trans. Robert Latta, Oxford: Clarendon Press, 1898. Contains the *Monadology* and the *Principles of Nature and Grace* (both 1714).
 - Leibniz, G. W., *New Essays on Human Understanding*, trans. Peter Remnant and Jonathan Bennett, Cambridge: Cambridge University Press, 1981.
@@ -1803,6 +1813,7 @@ The questions below are the ones on which the entry's claims depend and for whic
 - Plotinus, *Enneads*, trans. A. H. Armstrong, 7 vols., Loeb Classical Library, Cambridge, MA: Harvard University Press, 1966–1988.
 - Ramelli, Ilaria, 2009, *Hierocles the Stoic: Elements of Ethics, Fragments, and Excerpts*, trans. David Konstan, Atlanta: Society of Biblical Literature.
 - Śaṅkara, *Brahmasūtrabhāṣya*, trans. George Thibaut as *The Vedānta-Sūtras with the Commentary by Śaṅkarācārya*, part 2, Sacred Books of the East 38, Oxford: Clarendon Press, 1896.
+- Xuanzang, *Cheng weishi lun* (Treatise on the Establishment of Consciousness-Only), *Taishō shinshū daizōkyō*, vol. 31, no. 1585. Not read for this entry: section 2.4 reports the reading made for the entry on the soul before Descartes.
 
 ### Modern works
 

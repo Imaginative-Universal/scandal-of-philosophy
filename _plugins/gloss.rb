@@ -6,8 +6,9 @@ module Gloss
   TO = /(?:[–-]| to )/
   KANT_PAGES = /(?:\d{1,3}(?:#{TO}\d{1,3})?|#{ROMAN}(?:#{TO}#{ROMAN})?)/
   # A page number alone needs two digits, because A1 and B2 are also labels of arguments. B1 is
-  # Kant's page only in parentheses. "68 B125" is a fragment of Democritus.
-  KANT = %r{(?<![\w.§/–-])(?<!68 )(?:
+  # Kant's page only in parentheses. "68 B125" is a fragment of Democritus,
+  # and "Canon B71" is by the Later Mohists.
+  KANT = %r{(?<![\w.§/–-])(?<!68[ ])(?<!Canon[ ])(?<!Canons[ ])(?<!Canons[ ][AB]\d\d[ ]and[ ])(?:
       A(?<a>#{KANT_PAGES})/B(?<b>#{KANT_PAGES}) |
       (?<edition>[AB])(?<pages>\d{2,3}(?:#{TO}\d{1,3})?|[ ]?#{ROMAN}(?:#{TO}#{ROMAN})?) |
       (?<=\()B(?<first>1)(?=[);])

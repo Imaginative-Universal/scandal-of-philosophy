@@ -82,12 +82,24 @@ questions:
   consciousness-q5:
     label: "Is awareness of a state the state itself or a second state?"
     for: "9c001b"
+  deleuze-guattari-q1:
+    label: "Does knowledge have the shape of a tree?"
+    year: 1976
+    for: "75d1b2"
+  deleuze-guattari-q2:
+    label: "Is passing on orders the first function of language?"
+    year: 1980
+    for: "eccbd1"
   external-world-q1:
     label: "Can I know that anything exists besides my mind?"
     for: "e34261"
   external-world-q2:
     label: "Is what exists what I take it to be?"
     for: "4f8d93"
+  transcendental-arguments-q1:
+    label: "Can a transcendental argument prove how the world is?"
+    year: 1968
+    for: "df4038"
   free-will-q1:
     label: "Does anyone deserve praise or blame?"
     for: "813365"
@@ -112,7 +124,7 @@ questions:
     for: "79d145"
   historicism-q1:
     label: "Do the questions of philosophy stay the same?"
-    for: "34673f"
+    for: "95c02f"
   justice-q1:
     label: "Why be just if injustice would pay?"
     for: "ed6b20"
@@ -132,6 +144,20 @@ questions:
     for: "123e27"
     year: 1970
     when: "1970s"
+  language-and-truth-q2:
+    label: "Is a Word without beginning the being of all things?"
+    for: "000f37"
+  grounding-problem-q1:
+    label: "Are a text-trained system’s words about the world?"
+    for: "6cc4b1"
+  grounding-problem-q2:
+    label: "Can words be learned from words alone?"
+    for: "a2a29b"
+    year: 389
+    when: "389"
+  disputation-q1:
+    label: "Does the outcome of a disputation show which answer is true?"
+    for: "8dbc87"
   soul-and-mind-q1:
     label: "Do we go on existing after death?"
     for: "e9f523"
@@ -245,6 +271,9 @@ claims:
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
   language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
+  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made" }
+  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c44: { for: "2b9dfc", label: "Nāgārjuna answers the charge of self-refutation by letting his thesis fall under itself" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -424,6 +453,7 @@ claims:
   phenomenology-c22: { for: "67f889", label: "The memory argument and Merleau-Ponty agree on what is excluded, not on what replaces it" }
   phenomenology-c23: { for: "1fac1e", label: "After the proof the skeptic's starting point survives as Husserl's Ego or as one solitary past" }
   phenomenology-c24: { for: "46ef58", label: "Merleau-Ponty's world without us has three readings, and the ancestral objection refutes one" }
+  phenomenology-c25: { for: "6a6fee", label: "Dewey gave the diagnosis and an argument in 1915, and the argument stops at the subject" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
@@ -441,6 +471,8 @@ claims:
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
   deleuze-guattari-c17: { for: "10ec7e", label: "Reasons as links, no circles, and no order within arguments cannot all hold" }
+  deleuze-guattari-c18: { for: "bdfa47", label: "The descriptive thesis needs only connection through intermediaries" }
+  deleuze-guattari-c19: { for: "a4436f", label: "The strong order-word thesis is not in the Voloshinov pages the plateau cites" }
   functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
   functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
   functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
@@ -500,15 +532,17 @@ claims:
   soul-before-descartes-c5: { for: "c6a3eb", label: "Aquinas's immaterial intellect, performance as evidence, and a physical language model cannot all stand" }
   soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
   soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
+  soul-before-descartes-c8: { for: "7215f5", label: "The Chinese dispute over the spirit asked how a body could be aware without the argument from arrangement" }
   disputation-c1: { for: "9f8137", label: "Three practices were called disputation, and they differ in who can win and who decides" }
   disputation-c2: { for: "405130", label: "Under Burley's rules for positio a consistent thesis can be defended forever, true or false" }
   disputation-c3: { for: "901f20", label: "Surviving every objection shows consistency when the objector can use only what the defender grants" }
   disputation-c4: { for: "a0ebac", label: "Without a judge a disputation yields conditionals, and a determination binds only those who accept the judge" }
-  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand" }
+  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand (withdrawn)" }
   disputation-c6: { for: "525cdf", label: "The form favors distinctions, so a divided question is weak evidence of ambiguity" }
   disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
   disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
   disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }
+  disputation-c10: { for: "e912d9", label: "A judged disputation tends to truth only where a step can be checked by an agreed and reliable standard" }
   cause-c1: { for: "751983", label: "An old answer that leaves a later question unsettled may deny what that question assumes" }
   cause-c2: { for: "5c8f0c", label: "Whether an indispensable condition is thereby a cause has been disputed from Plato to Lewis" }
   cause-c3: { for: "520d3f", label: "Collingwood's history of cause contradicts his own account of how presuppositions change" }

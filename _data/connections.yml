@@ -214,6 +214,8 @@ connections:
   why: "Locke's question about what makes someone the same person, and what becomes of it for a system that can be copied, run many times at once, and told what it is."
 - between: [llm-dasein#whose, phenomenology#body]
   why: "*Being and Time* leaves the body aside. Merleau-Ponty makes it the one who perceives, and a system without a body shows what the omission left unsaid."
+- between: [soul-and-mind#china, soul-before-descartes#spirit-perishes]
+  why: "Both sections treat Fan Zhen's essay on the destruction of the spirit: one for whether a person survives death, the other for how a body could be aware."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
