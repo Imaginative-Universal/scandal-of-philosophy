@@ -1,0 +1,116 @@
+I need to reply to the objection. The objection: the given inter-inferability "C and 'if C then q' may each be inferred from the other" — the negative says this is a rule of theoremhood, not a rule of deduction under assumptions, so line 2 fails.
+
+The affirmative should argue: the question statement says "C and 'if C then q' may each be inferred from the other" — the terms of the question are fixed; the natural reading is that the inference relation holds, and inference from a premise set. Actually the strongest reply: the objection concedes nothing about the premises; but the affirmative should note that we do not need to apply the given inference under an undischarged supposition at all. Restructure the derivation:
+
+Use the given inference in the theoremhood direction only (no premises):
+1. C is a theorem? Hmm, do we know C is a theorem? The statement says C and "if C then q" may each be inferred from the other. If nothing is assumed, then... Actually mutual inter-inferability without premises doesn't establish theoremhood of either. But we can do conditional proof with C as supposition and use the given inferences only on undischarged... hmm.
+
+Let's construct: The given inference "if C then q" ⊢ C — that's the inference from the conditional to C. To apply it we need "if C then q" available. We can derive "if C then q" from supposition C? That requires the inference C ⊢ "if C then q" applied under a supposition. Hmm.
+
+Alternative: use the inference "if C then q" ⊢ C to derive C from nothing? No, we need the antecedent.
+
+Let's think. Actually the standard Curry derivation in a natural deduction system: assume C. Then we have C. Then use the rule C → "if C then q" (i.e., from C infer "if C then q"). This is a rule of the object logic given as part of the terms. The terms say "C and 'if C then q' may each be inferred from the other." The negative says this is only a rule of theoremhood.
+
+Reply strategy 1: Even granting that the given inference holds only for undischarged... no wait, it's the reverse: the negative says it holds only when asserted categorically from no premises. The affirmative reply: the derivation can be arranged so that the given inference is applied only to lines that are established (from no premises or as the conclusion of discharged subproofs), never to an open supposition.
+
+Can we? Let's try. We want to derive q from no premises using: MP, CP, contraction, and the two inferences each applied where its premise is a theorem (asserted from no premises)... but if both directions only apply to theorems, and neither C nor "if C then q" is a theorem, nothing starts. Hmm. Actually, "may each be inferred from the other" — the question is what the terms fix.
+
+Better strategy: note that under the negative's own reading, the given rule applies to categorical assertions. In the derivation, after conditional proof discharges, line 4 "if C then q" is categorical (a theorem relative to remaining assumptions, here none). Then the inference from "if C then q" to C at line 5 applies to a categorical assertion — permitted even on the negative's reading. Then line 6 by MP gives q — but wait, that requires C established... Actually line 5 gives C categorically (from no premises), then line 2's rule (C to "if C then q") applies categorically too, giving "if C then q" again. Then MP gives q. But that's circular — we need "if C then q" already to get line 5.
+
+Let's redo: 
+- Line 4: from supposition C, derive "if C then q"? We need line 2 which requires applying C→("if C then q") under supposition. Circular.
+
+Alternative: derive "if C then q" without ever assuming C? Hmm, we need to get something going.
+
+Hmm, but here's a cleaner approach: apply the inference "if C then q" ⊢ C under the supposition C. Wait, we can do this:
+
+1. C — supposition.
+2. If C then q — from 1 by the given inference (this is the contested step).
+
+The negative's objection targets exactly this. Alternatively:
+
+1. C — supposition.
+Then we want "if C then q". Hmm.
+
+Alternatively, note: what if we apply the given inference in the direction (if C then q) ⊢ C at the top level? We need "if C then q" at top level. Circular again.
+
+So the real point: some use of the given inference under a supposition (or in some non-empty context) is needed... unless the inter-inferability holds unconditionally as a material equivalence plus something. Hmm.
+
+Actually wait. There's another route: the negative's reading says the given rule is a rule of theoremhood: if A is a theorem then B may be inferred, and vice versa. Under that reading, the derivation needs one of C or "if C then q" to be a theorem. The statement doesn't give us that. So under the negative's reading, the question as posed would be unanswerable — but the terms of the question are fixed and say the two "may each be inferred from the other." The affirmative can argue: "inferred from the other" states an inference relation between sentences, and an inference relation between sentences in a logic with conditional proof just is derivability: from C, "if C then q" is derivable. Moreover, even if one insisted on a theoremhood-only reading, the standard way to state it is as a rule admissible in any context: rules that are admissible in a system are derivable in any context because the system is closed under the substitution of... hmm, admissible rules need not be derivable. But if C and "if C then q" are sentences (not schemas with parameters), then an admissible rule "from C infer 'if C then q'" — where C is a specific sentence — combined with... Hmm, actually for sentences, there's a subtlety: an admissible rule from a fixed sentence C to a fixed sentence "if C then q" in a system with the deduction theorem... Actually there's a standard argument: if a rule "from A infer B" is admissible (preserves theoremhood) and the logic has conditional proof with A as a hypothesis... no.
+
+Key point though: here's a strong argument. If the rule is only "from theoremhood of C to theoremhood of 'if C then q'", we can't even start. But the question stipulates the mutual inferability, and the affirmative's job is to argue the natural reading. Also: the negative's reading makes the stipulation idle — it would mean the question's answer is "no" trivially because nothing can be derived at all. That's an argument: the negative's construal makes the given inter-inferability do no work whatsoever, and the question would be settled by the emptiness of the resources rather than by anything about the conditional. That's an argument from the terms being fixed and meaningful.
+
+Also I can point out: the negative's objection proves too much. Conditional proof itself is a rule that works under suppositions: from A ∧ B derive C, infer "if A then B"... And the deduction theorem in general: if B is derivable from Γ ∪ {A} then "if A then B" is derivable from Γ. Similarly, rules of inference given as part of the description of a logic are customarily stated as derivable in context. Also, note that the negative's restriction is not stated in the question: the question says "C and 'if C then q' may each be inferred from the other," which is a statement about inferability, and inferability from a set of premises is exactly what a derivation from a supposition is.
+
+Also, one could give a technical reply: if the two-way inference holds only as a theoremhood rule, then it holds in particular in the empty context. But also — here's a thought — even under the negative's reading, there's an argument that the inference must hold in context, if the "inference" is a rule of the logic in the sense of being expressible... Hmm, careful. Let's not overclaim.
+
+Better: concede in part? The rules say a plain concession counts in your favor, evasion counts against. But here conceding would be bad. Let me think about whether there's a genuine partial concession worth making.
+
+Possible partial concession: grant that if the given inter-inferability were stated only as a rule of theoremhood, line 2 as written would need justification. But then argue: (a) the question's terms state an inference relation, and the derivation from a supposition is precisely the deduction that the relation licenses (deduction theorem); (b) in any case the derivation can be reorganized so that the given inference is used only on categorical lines... but as shown, that's not possible without a start.
+
+Hmm, actually wait. Let's check more carefully whether it can be reorganized. Suppose we adopt: rule R1: from C infer "if C then q"; rule R2: from "if C then q" infer C. Under theoremhood-only reading: from ⊢C infer ⊢(C→q) and from ⊢(C→q) infer ⊢C. Neither C nor C→q is given as a theorem, so nothing derivable. Under the negative's construal, q is simply not derivable — but then the answer to the question hinges entirely on a construal of the stipulation, not on the logic. Actually that's the affirmative's point: the terms of the question are fixed; "may each be inferred from the other" names a derivability relation between the two sentences; the affirmative reading is the one that makes the stipulation a stipulation about the logic rather than about an empty library.
+
+Also another argument: the negative's objection is in tension with the presence of conditional proof and contraction in the stated inventory. Why include contraction? Contraction is only needed if the given inferences are used under a supposition (the alternative route). Under the theoremhood-only reading, contraction plays no role in deriving q at all. The question's inventory of rules (MP, CP, contraction) is tailored to Curry's derivation, which requires the given inferences in context. Hmm, that's a decent argument but slightly "argument from the terms" — legitimate though: the terms are fixed and should be read to make sense.
+
+Also I can strengthen: standard practice. Curry's paradox is standardly presented exactly this way, with the contraction rule enabling the Curry derivation in relevant logics (Lorenzen, Curry 1942; Meyer?). Actually the standard citation: Curry's paradox; the rule of contraction is what makes Curry's paradox available in relevant logics (see Anderson & Belnap, or Mares; also Curry 1942 "The inconsistency of certain formal logics"). Hmm — careful with attributions. I should say: Curry's paradox (Curry 1942), and it's standard that in combinatory logic / relevant logics the paradox is blocked by rejecting contraction (cf. Meyer and Routley? risky). I'll just cite Curry 1942 as in the opening, and maybe mention that the paradox is what contraction plus a self-referential conditional yields — that's standard and safe. Better to avoid new citations to be safe. I could cite Curry 1942 only.
+
+Also address: "illicitly imports deduction-theorem strength into a non-logical equivalence." Reply: the given relation is stipulated as mutual inferability, which is exactly the deduction-theorem relation; if it were merely a matter of two isolated theorems, the stipulation of C's self-reference would be irrelevant, since the question's whole point is that C is a sentence such that C and 'if C then q' stand in this relation. Also: no negation and no explosion needed — that's the point of the question.
+
+Also note that the objection concedes the crucial point? The objection says "Without assuming that the given mutual inference holds inside subproofs, line 2 cannot be reached." The affirmative should point out that this asks for an assumption the question does not license and the negative cannot justify: the question fixes the terms; the terms state mutual inferability, which is a claim about what follows from what.
+
+I want the reply to be ≤130 words, one paragraph, starting with a marker. "Stand." is appropriate.
+
+Let me draft:
+
+Stand.
+
+The objection substitutes a narrower stipulation for the one given. The terms say C and "if C then q" may each be inferred from the other; inferability between sentences in a logic equipped with conditional proof just is derivability from a premise, and line 1 is a premise of a subproof, nothing more. The negative's rule-of-theoremhood reading also explains nothing and forbids everything: on it, since neither C nor "if C then q" is independently asserted, nothing at all is derivable, and contraction — listed in the question and needed only on this derivation — would be idle. So the construal is ad hoc, chosen to make the answer no. Curry's derivation (Curry 1942) uses exactly modus ponens, conditional proof and contraction; the answer stands.
+
+Count words: let me count roughly.
+
+"The objection substitutes a narrower stipulation for the one given." (10)
+"The terms say C and 'if C then q' may each be inferred from the other; inferability between sentences in a logic equipped with conditional proof just is derivability from a premise, and line 1 is a premise of a subproof, nothing more." — count: The(1) terms(2) say(3) C(4) and(5) if(6) C(7) then(8) q(9) may(10) each(11) be(12) inferred(13) from(14) the(15) other(16) inferability(17) between(18) sentences(19) in(20) a(21) logic(22) equipped(23) with(24) conditional(25) proof(26) just(27) is(28) derivability(29) from(30) a(31) premise(32) and(33) line(34) 1(35) is(36) a(37) premise(38) of(39) a(40) subproof(41) nothing(42) more(43).
+Running: 53.
+"The negative's rule-of-theoremhood reading also explains nothing and forbids everything: on it, since neither C nor 'if C then q' is independently asserted, nothing at all is derivable, and contraction — listed in the question and needed only on this derivation — would be idle." Count: The(1) negative's(2) rule-of-theoremhood(3) reading(4) also(5) explains(6) nothing(7) and(8) forbids(9) everything(10) on(11) it(12) since(13) neither(14) C(15) nor(16) if(17) C(18) then(19) q(20) is(21) independently(22) asserted(23) nothing(24) at(25) all(26) is(27) derivable(28) and(29) contraction(30) listed(31) in(32) the(33) question(34) and(35) needed(36) only(37) on(38) this(39) derivation(40) would(41) be(42) idle(43). Running 96.
+"So the construal is ad hoc, chosen to make the answer no." (12) → 108.
+"Curry's derivation (Curry 1942) uses exactly modus ponens, conditional proof and contraction; the answer stands." → Curry's(1) derivation(2) Curry(3) 1942(4) uses(5) exactly(6) modus(7) ponens(8) conditional(9) proof(10) and(11) contraction(12) the(13) answer(14) stands(15) → 123. Plus "Stand." heading word? The marker counts probably. ~124. Fine.
+
+Maybe I should sharpen the "nothing is derivable" point and add that the negative's reading makes the stipulation idle in a stronger sense: it makes the question's C trivially unlinked. Also I might add that the objection's "rule of theoremhood" is a restriction the terms do not impose and cannot justify.
+
+Maybe better to strengthen the philosophical point rather than just "makes the answer no". Let me restructure slightly:
+
+Stand. The objection replaces the stipulated relation with a weaker one and then reports that the derivation fails. What is given is that the two sentences are mutually inferable; in a logic whose resources include conditional proof, mutual inferability is mutual derivability from premises, and line 1 is only such a premise. The negative's alternative reading also destroys the terms: since neither C nor "if C then q" is separately asserted, on it neither is derivable and nothing follows from anything, so the stipulation does no work and contraction — in the inventory and needed only for this derivation — is idle. A construal that empties the question of content is not an objection to the derivation. The steps used are modus ponens, conditional proof, contraction (Curry 1942).
+
+Count: Stand(1). The(2) objection(3) replaces(4) the(5) stipulated(6) relation(7) with(8) a(9) weaker(10) one(11) and(12) then(13) reports(14) that(15) the(16) derivation(17) fails(18). What(19) is(20) given(21) is(22) that(23) the(24) two(25) sentences(26) are(27) mutually(28) inferable(29); in(30) a(31) logic(32) whose(33) resources(34) include(35) conditional(36) proof(37), mutual(38) inferability(39) is(40) mutual(41) derivability(42) from(43) premises(44), and(45) line(46) 1(47) is(48) only(49) such(50) a(51) premise(52). The(53) negative's(54) alternative(55) reading(56) also(57) destroys(58) the(59) terms(60): since(61) neither(62) C(63) nor(64) "if(65) C(66) then(67) q"(68) is(69) separately(70) asserted(71), on(72) it(73) neither(74) is(75) derivable(76) and(77) nothing(78) follows(79) from(80) anything(81), so(82) the(83) stipulation(84) does(85) no(86) work(87) and(88) contraction(89) —(90) in(91) the(92) inventory(93) and(94) needed(95) only(96) for(97) this(98) derivation(99) —(100) is(101) idle(102). A(103) construal(104) that(105) empties(106) the(107) question(108) of(109) content(110) is(111) not(112) an(113) objection(114) to(115) the(116) derivation(117). The(118) steps(119) used(120) are(121) modus(122) ponens(123), conditional(124) proof(125), contraction(126) (Curry(127) 1942)(128).
+
+128 — cutting close. Trim a bit. Let me tighten: drop "and then reports that the derivation fails" maybe keep. Let me finalize at ~120.
+
+Final:
+
+Stand. The objection substitutes a weaker stipulation and reports that the derivation fails. What is given is that C and "if C then q" are mutually inferable; in a logic whose inventory includes conditional proof, mutual inferability is mutual derivability from premises, and line 1 is just such a premise. Nor can the negative's reading be the intended one: since neither C nor "if C then q" is separately asserted, on it neither follows from anything, the stipulation does no work, and contraction — listed in the question and needed only for this derivation — is idle. A construal that empties the question of content is not an objection to the derivation. The rules used are modus ponens, conditional proof and contraction (Curry 1942).
+
+Count: Stand(1) The(2) objection(3) substitutes(4) a(5) weaker(6) stipulation(7) and(8) reports(9) that(10) the(11) derivation(12) fails(13). What(14) is(15) given(16) is(17) that(18) C(19) and(20) if(21) C(22) then(23) q(24) are(25) mutually(26) inferable(27); in(28) a(29) logic(30) whose(31) inventory(32) includes(33) conditional(34) proof(35), mutual(36) inferability(37) is(38) mutual(39) derivability(40) from(41) premises(42), and(43) line(44) 1(45) is(46) just(47) such(48) a(49) premise(50). Nor(51) can(52) the(53) negative's(54) reading(55) be(56) the(57) intended(58) one(59): since(60) neither(61) C(62) nor(63) if(64) C(65) then(66) q(67) is(68) separately(69) asserted(70), on(71) it(72) neither(73) follows(74) from(75) anything(76), the(77) stipulation(78) does(79) no(80) work(81), and(82) contraction(83) —(84) listed(85) in(86) the(87) question(88) and(89) needed(90) only(91) for(92) this(93) derivation(94) —(95) is(96) idle(97). A(98) construal(99) that(100) empties(101) the(102) question(103) of(104) content(105) is(106) not(107) an(108) objection(109) to(110) the(111) derivation(112). The(113) rules(114) used(115) are(116) modus(117) ponens(118), conditional(119) proof(120) and(121) contraction(122) (Curry(123) 1942)(124).
+
+124 words. Under 130. Good.
+
+One more consideration: should I address "illicitly imports deduction-theorem strength"? I partly do. Also could mention that the negative concedes the derivation is otherwise fine — good, note: "The objection concedes that lines 3–6 need nothing further." Hmm, adding might exceed. I think it's fine. Maybe swap the last sentence to concede that point, which is useful. But word limit. I'll keep as is; maybe replace last sentence with something stronger: "The objection's own diagnosis concedes lines 3 and 6; only line 2 is in question, and it is given." Let me integrate compactly.
+
+Revised ending: "...is idle. The objection concedes the rest of the derivation; line 2 is not a rule applied by me but the stipulation itself."
+
+Count that ending: The(1) objection(2) concedes(3) the(4) rest(5) of(6) the(7) derivation(8); line(9) 2(10) is(11) not(12) a(13) rule(14) applied(15) by(16) me(17) but(18) the(19) stipulation(20) itself(21). That's 21 vs previous 27 for "A construal ... derivation. The rules used ...". Hmm, I lose the Curry mention. Combine: keep "A construal that empties the question of content is ad hoc, not a refutation." and then final sentence.
+
+Let me write final version and count carefully.
+
+Final text:
+
+Stand. The objection substitutes a weaker stipulation and reports that the derivation fails. What is given is that C and "if C then q" are mutually inferable; in a logic whose inventory includes conditional proof, mutual inferability is mutual derivability from premises, and line 1 is just such a premise. Nor is the negative's reading plausible: since neither C nor "if C then q" is separately asserted, on it neither follows from anything, the stipulation does no work, and contraction — listed in the question and needed only for this derivation — is idle. A construal that empties the question of content is ad hoc. The objection concedes the rest; line 2 is not a principle I added but the given inter-inferability (Curry 1942).
+
+Count: Stand1 The2 objection3 substitutes4 a5 weaker6 stipulation7 and8 reports9 that10 the11 derivation12 fails13 What14 is15 given16 is17 that18 C19 and20 if21 C22 then23 q24 are25 mutually26 inferable27 in28 a29 logic30 whose31 inventory32 includes33 conditional34 proof35 mutual36 inferability37 is38 mutual39 derivability40 from41 premises42 and43 line44 145 is46 just47 such48 a49 premise50 Nor51 is52 the53 negative's54 reading55 plausible56 since57 neither58 C59 nor60 if61 C62 then63 q64 is65 separately66 asserted67 on68 it69 neither70 follows71 from72 anything73 the74 stipulation75 does76 no77 work78 and79 contraction80 listed81 in82 the83 question84 and85 needed86 only87 for88 this89 derivation90 is91 idle92 A93 construal94 that95 empties96 the97 question98 of99 content100 is101 ad102 hoc103 The104 objection105 concedes106 the107 rest108 line109 2110 is111 not112 a113 principle114 I115 added116 but117 the118 given119 inter-inferability120 Curry121 1942122.
+
+122 words. Good.
+
+Hmm, "The objection concedes the rest" — is that accurate? The objection says the failure is at step 2 and identically in the alternative; it doesn't say lines 3–6 are fine, but it implicitly does (it targets step 2 and says "q is never derived"). Fine, but let me soften to "The objection's whole weight is on line 2". Actually stating "the objection concedes the rest" is a fair reading; but to be safe and honest: "The objection fastens on line 2 alone." Let me phrase: "The objection fastens on line 2 alone, and line 2 is the given inter-inferability, not a principle I added (Curry 1942)."
+
+Count: The104 objection105 fastens106 on107 line108 2109 alone110 and111 line112 2113 is114 the115 given116 inter-inferability117 not118 a119 principle120 I121 added122 Curry123 1942124. → 124. Good, under 130.
+
+Final answer.

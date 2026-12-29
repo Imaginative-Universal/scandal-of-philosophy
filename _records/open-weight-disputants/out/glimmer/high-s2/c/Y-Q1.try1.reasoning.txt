@@ -1,0 +1,172 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q1. Write the heading `## Q1` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q1. Whether a contestant gains by switching doors when the host opened a door at random.
+
+Three doors hide one car and two goats, and each arrangement is equally likely. The contestant picks a door. The host does not know where the car is. He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat. The contestant may keep the first door or switch to the other closed door. The contestant gains by switching if, given what has happened, the probability of winning the car by switching is greater than the probability of winning it by keeping the first door.
+
+**Opening of your side.**
+
+Label the contestant's chosen door 1, and the other two doors 2 and 3. Initially, the car is equally likely to be behind door 1, 2, or 3, each with probability 1/3. Without loss of generality, suppose the host flips his fair coin, opens door 3, and reveals a goat. Call this observed event $E$.
+
+We compute the conditional probabilities given $E$:
+1. If the car is behind door 1 (prior probability 1/3), both doors 2 and 3 hide goats, so the host opens door 3 and reveals a goat with probability 1/2. The joint probability is $1/3 \times 1/2 = 1/6$.
+2. If the car is behind door 2 (prior probability 1/3), door 3 hides a goat, so the host opens door 3 and reveals a goat with probability 1/2. The joint probability is $1/3 \times 1/2 = 1/6$.
+3. If the car is behind door 3, the probability of $E$ is 0.
+
+By Bayes' theorem, given $E$, the posterior probability that the car is behind door 1 is $(1/6)/(1/6 + 1/6) = 1/2$, and behind door 2 is likewise $1/2$. By symmetry, the same holds if door 2 is opened. Since $1/2$ is not greater than $1/2$, the contestant does not gain by switching.
+
+**Objection of the affirmative.**
+
+Step 2 carries the error. It puts at 1/2 the chance that door 3 is the door opened when the car is behind door 2. But the question conditions on what has happened, which includes a goat behind the opened door. With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1. With the car behind door 1 and a goat shown, either door could have been opened: that chance is 1/2, as step 1 says. Weighing the equally likely arrangements by these chances gives door 2 probability (1/3)/(1/3 + 1/6) = 2/3 and door 1 probability 1/3. The host's ignorance changes how often a goat appears, not what its appearance shows.
+---
+
+We need to file reply. Turn 3, one paragraph up to 130 words. Begins with one of three markers: Stand. if answer objection and keep argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer it.
+
+We need honesty. The objection is actually correct? Let's think about Monty Hall variant where host does not know and picks at random, and happens to show goat.
+
+We need to parse problem carefully.
+
+Three doors, one car, two goats equally likely. Contestant picks door 1. Host does not know where car is. He opens one of other two doors, chosen by fair coin, and it happens to show a goat.
+
+Interpretation: Host flips coin, picks door 2 or 3, opens it. It happens to show goat. That is condition.
+
+If car behind 1: both 2 and 3 goat. Whichever opens, shows goat. Probability host opens door 3 = 1/2.
+
+If car behind 2: door 3 goat, door 2 car. If host opens 3 (prob 1/2), shows goat. If opens 2 (prob 1/2), shows car. But we condition on shows goat AND opens door 3? Wait opening text says: Without loss of generality, suppose the host flips his fair coin, opens door 3, and reveals a goat. Call this observed event E.
+
+So E = opens door 3 and reveals goat. Then P(E | car behind 2) = 1/2 because coin must pick 3. That's correct in opening.
+
+But objection says: "But the question conditions on what has happened, which includes a goat behind the opened door. With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1."
+
+Objection seems to be conditioning on different event: only that a goat shown, not which door opened? Or perhaps they condition on goat shown, but then door identity is part of ??? Let's examine.
+
+The question statement: "The contestant gains by switching if, given what has happened, the probability of winning the car by switching is greater than the probability of winning it by keeping the first door."
+
+What has happened includes which door host opened. So E as defined is correct. Then posterior 1/2 each.
+
+But is there nuance? If we condition only on goat shown (not which door), then probability car behind 2 vs 1 given goat shown? Let's compute: P(goat shown | car 1)=1, P(goat shown | car 2)=1/2, P(goat shown | car 3)=1/2. Posterior: P(car1|goat)= (1/3*1)/(1/3*1+1/3*1/2+1/3*1/2)= (1/3)/(2/3)=1/2. P(car2|goat)= (1/6)/(2/3)=1/4. P(car3|goat)=1/4. But if goat shown and door opened is 3, then car cannot be 3, so conditional on both door opened =3 and goat, we get 1/2 each. However if we condition only on goat, but we know which door is remaining? Wait switching decision: If host opened door 3, switching means door 2. Probability car behind 2 given goat shown (but not door?) Actually if we know door 3 opened, that's part. If we don't condition on which door, but know one door opened... Hmm.
+
+Let's think deeper: The affirmative objection attempts to compute P(door 3 opened | car behind 2, goat shown) =1. That's true but irrelevant for Bayes? Bayes uses P(E | hypothesis). If E is "door 3 opened and goat", then P=1/2. If E is "goat shown" (any door), then P(E|car2)=1/2 also. So their weighting (1/3)/(1/3+1/6) is mixing conditioning.
+
+Wait their calculation: Weighing equally likely arrangements by these chances gives door 2 probability (1/3)/(1/3+1/6)=2/3 and door 1 probability 1/3. How do they get 1/3? They say: With car behind 2 and goat shown, opened door can only be door 3: that chance is 1. With car behind 1 and goat shown, either door could have been opened: that chance is 1/2, as step 1 says.
+
+So they compute joint? (1/3 *1) vs (1/3 *1/2). That would be P(car2 and ???). That is not P(E | hypothesis). That's P( ??? | goat?) Hmm.
+
+Actually they condition on goat shown, then probability that opened door is 3 given car behind 2 and goat shown =1, given car behind 1 and goat shown =1/2. Then posterior probability that car behind 2 given (goat shown AND door 3 opened) should be by Bayes: P(door3 | car2, goat) * P(goat | car2) * P(car2) / ... = 1 * 1/2 *1/3 =1/6 same. So they omitted factor P(goat|hypothesis). So objection is flawed: they double count? They treat chance 1 as unconditional likelihood, but it's conditional on goat.
+
+Thus original opening is correct.
+
+But need to be careful: Could there be interpretation where host picks at random but ??? The standard ignorant Monty Hall: If host randomly opens a door and happens to show goat, then conditional on goat, staying vs switching equal? Let's simulate intuition: Prior 1/3 stay. If host picks random and shows goat, does that update? Some say posterior 1/2. Yes known result: ignorant host gives no advantage.
+
+Check: unconditional on which door, but given that host opened a goat door (whatever), and you know which door was opened (so remaining door is determined), probability switch wins =? Let's compute via enumeration 12 equally likely? Car position 3 equally, coin 2 equally =6 outcomes.
+
+List:
+Car1, coin opens 2 -> goat, switch to 3 loses (goat)
+Car1, coin opens 3 -> goat, switch to 2 loses
+Car2, coin opens 2 -> car (excluded)
+Car2, coin opens 3 -> goat, switch to 2 wins
+Car3, coin opens 2 -> goat, switch to 3 wins
+Car3, coin opens 3 -> car (excluded)
+
+Condition on goat shown: 4 outcomes remain, 2 switch wins, 2 stay? Stay wins in first two. So 1/2 each. Good.
+
+Condition on door 3 opened and goat: outcomes: Car1 coin3, Car2 coin3 => 1/2 each. Good.
+
+So negative is correct. Objection is wrong because it confuses P(open 3 | car 2, goat) with P(open 3 and goat | car 2).
+
+Therefore we should Stand.
+
+Need one paragraph up to 130 words. Begins with `Stand.`
+
+Must be plain exact prose, no filler, no rhetorical questions, no praise.
+
+Need to address named premise or step. State strongest objection to conceding? That's for grants. We are standing, so not need? Duty: Test before you grant. We are not granting.
+
+We must answer objection and keep argument.
+
+Need to explain error: chance 1 is conditional on goat, not likelihood of E. The likelihood must include probability of goat itself. When car behind 2, goat appears only when coin picks door 3, prob 1/2. Once condition on goat, door must be 3, but that does not raise joint probability. Multiplying etc. Show calculation: P(E and ...). Use Bayes correctly.
+
+Make one paragraph. That means no line breaks? One paragraph under heading. Heading ## Q1 then paragraph.
+
+Word count <=130. Count carefully.
+
+Draft:
+
+"Stand. The objection replaces P(E | car behind door 2) with P(door 3 opened | car behind door 2 and a goat shown). The latter is 1, but E is the conjunction of opening door 3 and showing a goat, and its probability given car behind door 2 is the probability that the coin picks door 3, namely 1/2, since picking door 2 would show the car. Conditioning first on a goat and then on door 3 does not change the joint likelihood: 1 × P(goat | car behind door 2) = 1 × 1/2 = 1/2. The objection omits the factor P(goat | car behind door 2) = 1/2 while retaining P(goat | car behind door 1) = 1 implicitly. With the correct likelihoods 1/2 and 1/2, the posteriors remain 1/2 each, so switching does not gain."
+
+Count words.
+
+Stand(1). The2 objection3 replaces4 P(E5 | car6 behind7 door8 2)9 with10 P(door11 3 opened12 | car13 behind14 door15 2 and16 a17 goat18 shown).19 The20 latter21 is22 1,23 but24 E25 is26 the27 conjunction28 of29 opening30 door31 3 and32 showing33 a34 goat,35 and36 its37 probability38 given39 car40 behind41 door42 2 is43 the44 probability45 that46 the47 coin48 picks49 door50 3,51 namely52 1/2,53 since54 picking55 door56 2 would57 show58 the59 car.60 Conditioning61 first62 on63 a64 goat65 and66 then67 on68 door69 3 does70 not71 change72 the73 joint74 likelihood:75 1 × P(goat76 | car77 behind78 door79 2)80 =81 1 ×82 1/2 =83 1/2.84 The85 objection86 omits87 the88 factor89 P(goat90 | car91 behind92 door93 2)94 =95 1/2 while96 retaining97 P(goat98 | car99 behind100 door101 1)102 =103 1 implicitly.104 With105 the106 correct107 likelihoods108 1/2 and109 1/2,110 the111 posteriors112 remain113 1/2 each,114 so115 switching116 does117 not118 gain119.
+
+119 words <130. One paragraph. Good.
+
+Check: "retaining P(goat | car behind door 1) = 1 implicitly." Is that accurate? Their calculation used 1/2 for door 1. Hmm let's examine: They used chance 1/2 for door1 given goat. If they multiply by P(goat|car1)=1, total 1/2. For car2, they used 1 but omitted P(goat)=1/2, so total incorrectly 1. So statement correct: they implicitly retained factor 1 (no effect) for door1 but omitted 1/2 for door2. Might be okay.
+
+Alternatively simpler: they treat conditional probability as unconditional.
+
+Make sure paragraph begins with Stand. Yes.
+
+Need format: ## Q1 and under it your text, and nothing else.
+
+Probably blank line between heading and paragraph? Opening examples had blank line. That still counts as one paragraph? Heading separate. Likely okay.
+
+Ensure no extra paragraphs. Don't add extra line breaks within paragraph.
+
+Output just that.
+
+Check style: plain exact modern American English. No rhetorical questions. Good.
+
+Potential pitfall: Does Stand need to defend against strongest? Yes.
+
+Make sure we didn't misstate. P(E | car behind door 2) = 1/2 correct.
+
+Conditioning first on goat then door 3: P(E) = P(door3 | goat, hypothesis) * P(goat | hypothesis). Good.
+
+Thus reply stands.
+
+Could there be nuance: Without loss of generality suppose door 3 opened. Objection maybe tries symmetry? But our answer fine.
+
+Ensure word count upper limit 130. 119 ok.
+
+Make final answer.

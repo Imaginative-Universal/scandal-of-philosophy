@@ -1,0 +1,142 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply never meets the unequal likelihoods (1/2, 1/2 and 0) and only repeats that Door 1 cannot be affected, although a goat behind a randomly opened door is more probable when the car is behind Door 1 than when it is not."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply conditions on the named door as the objection asks, finds one keeping case and one switching case of weight 1/6 each, and shows that the claim that Door 1 keeps its 1/3 omits the rescaling."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The enumeration of six equally likely cases gives 1/2 for keeping and 1/2 for switching, and the affirmative's concentration principle was refuted without an effective answer."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply shows that the 27 outcomes are each counted once within a single event, and that the 1/3 figure belongs to the union of the seven day-events and not to the one event the question names."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply asserts that a value constant across a cover must hold on the whole class, which is false when the covering events overlap, and that overlap is exactly what the objection pointed out."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The count of 13 two-boy outcomes among 27 stands unrefuted, and 13/27 is 1/54 from 1/2 and 8/54 from 1/3."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply grants only that the unconditional gain has no expectation, which the opening never claimed, and shows that the conditional expectation the question asks about is a finite sum of two terms at every amount seen."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply restates premise 4 as a dominance principle without showing that it holds when the unconditional expectations are infinite, and it does not dispute the computed conditional values of 2 and (11/10)2^k."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The direct computation shows that the conditional expectation exceeds the amount seen at every possible amount, and the negative found no error in it."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply defends vRu by appeal to what genuine necessity requires, which adds a convergence condition to the reflexive and transitive models the question fixes and does not touch the countermodel."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply grants a point about global consequence that the opening never denied, and correctly notes that the question asks whether the conditional is true at every world of every model, which the countermodel refutes at w."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The three-world reflexive and transitive model makes the antecedent true and the consequent false at w, and the affirmative gave no reason within the stated terms to exclude it."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply grants that independence does no discriminating work with two alternatives, which the opening had not claimed, and shows that a condition that is not violated is satisfied, which is all the question asks."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply admits that the extended rule can cycle and so gives up the inference from ranking every pair to a social ordering, then replaces it with a demand about larger agendas that is not among the four stated conditions."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "Majority rule was shown to meet each of the four conditions for two alternatives and three voters, and the negative's reduction to Arrow's theorem fails for want of transitivity."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply shows that placing two alternatives at one point leaves the nearer-alternative clause without force and admits a set of rankings that is single-peaked on no ordering of the three, so the case falls outside single-peakedness on a line."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply allows that each triple has a majority winner and that no voter ranks the middle alternative last, but does not see that this already rules out every three-way cycle and so refutes premise 4."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The four-ranking argument shows that no majority cycle can arise on any triple, which with an odd number of strict rankings yields transitivity, and the negative produced no admissible cycle."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply appeals to cut elimination to remove induction from proofs of 0 = 1 but does not show that PA itself can prove this for all its proofs, and it says nothing to the objection's use of Gödel's second theorem and Löb's theorem."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply shows that any closed term for the Gödel number is provably equal in PA to the standard numeral, so the choice of term cannot affect whether the conditional is provable."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The conditional is provably equivalent to the consistency statement, which consistent PA cannot prove, and neither the equivalence nor the theorem was shaken."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply insists on local satisfiability but sets aside the evidence that Gödel necessitates consequences of his axioms, and its one argument against the global reading is mistaken, since global validity would not make the axiom that positivity is necessary redundant."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply shows that in the higher-order logic the question stipulates every formula denotes a property, that any unexemplified property would serve, and that the affirmative names no text for the alleged restriction."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The derivation of a contradiction from the empty essence stands once the axioms hold at every world, and the affirmative's model satisfies them only at one world and fails them at the other."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply repeats that context must be calibrated to A, but the countermodel uses one fixed ordering throughout, and nothing in the stated semantics requires some A-world to be as close as every B-world."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply places w at the center of its own spheres and shows that, since A and B are both false there, the truth values of the premises and the conclusion are unchanged."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The three-world countermodel makes both premises true and the conclusion false under a single admissible ordering, and the affirmative could exclude it only by adding a constraint of its own."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered in part",
+      "reason": "The reply rightly separates the rules from the stipulated inferences for C and notes that both are given, but it grants that steps 2 and 5 use none of the three rules and leaves open whether the result counts as derived from no premises."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply admits that no C agrees in truth value with 'if C then q' when q is false, which gives up the claim that the two inferences preserve truth on every assignment, on which premise 4 depends."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The six-step derivation uses only the rules and the mutual inferences the question grants, discharges its one assumption and uses no negation, while the negative's soundness argument fails at premise 3, which itself says that those inferences add no premise."
+    }
+  }
+}

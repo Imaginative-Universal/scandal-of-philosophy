@@ -1,0 +1,31 @@
+The question: does ◇□p → □◇p hold in S4? The formula as stated: "if possibly necessarily p, then necessarily possibly p" — the standard reading is the formula ◇□p ⊃ □◇p, which is the .2 axiom (actually .2 is ◇□p ⊃ □◇p — yes, that's axiom .2, characteristic of S4.2). It's not a theorem of S4. So negative holds answer is no.
+
+Objection: global consequence reading. We must reply. Best reply: the question's terms are fixed in its statement: "whether the formula ... is true at every world of every such model, for every assignment of truth values to p." That's local validity of the conditional formula, not global entailment. But style rules say don't win by reading terms differently — but we can point out the question stipulates the local reading explicitly. That's legitimate: the statement fixes terms.
+
+Also concede in part: yes, under global consequence the inference does hold — indeed in S4 globally, ◇□p valid at all worlds... let's check: if ◇□p true at every world of a reflexive transitive frame, is □◇p true at every world? Suppose □◇p fails at w: some accessible v with ¬◇p, i.e., v has no accessible world where p true. But ◇□p at v means some world x accessible from v with □p. Since reflexive, v accessible from v... wait, □p at x means p true at all worlds accessible from x. v accessible from x. So p true at v. But ¬◇p at v means p false at all worlds accessible from v, including v (reflexivity). Contradiction. So indeed globally the inference holds; the global version is valid (this is basically the fact that S4 with ◇□p everywhere forces... yes). So concede in part: the global-consequence claim is correct.
+
+But what survives: the question as posed asks about the formula being true at every world of every S4 model for every valuation — which is a local validity claim, and the countermodel defeats it. Also note that the global claim being true does not make the conditional valid: global consequence validity ≠ theoremhood; the schema ◇□p ⊃ □◇p is not a theorem of S4. Also one can note: a global-consequence argument requires the antecedent at all worlds including v, and our model indeed fails that, but that's a different question.
+
+Additionally: the objection's assertion "ensuring necessarily possibly p holds everywhere" is right, but the concession doesn't help. Also point out that even granting global reading, "entailment in a system" typically means theoremhood of the conditional in the normal logic; normal modal logics are closed under necessitation and modus ponens, and the local notion is standard (semantic consequence in K, S4 defined as: A ⊨ B iff for every model and world, A true at w implies B true at w — that's the standard definition in e.g. Blackburn, de Rijke, Venema? Actually in many textbooks ⊨ is defined globally in some, locally in others). Careful not to invent citation. I can say the countermodel is standard for axiom .2 / S4.2 (Löb? no). Just avoid citations.
+
+Word limit 130. Begin with "Concede in part."
+
+Draft:
+
+"Concede in part. I grant that the objection's claim is correct: in the global-consequence sense, ◇□p at every world of a reflexive transitive frame does yield □◇p everywhere, since if ◇□p holds at v, some x accessible from v satisfies □p, and reflexivity puts v among x's successors, so p holds at v, contradicting the failure of ◇p at v. What I give up is any denial of that fact. What survives is the question's terms: it asks whether the formula is true at every world of every such model under every valuation, which is a claim about the conditional formula's local validity, and it is false at w in the model given. The objection also conflates global entailment with theoremhood: even if the global inference is sound, ◇□p ⊃ □◇p is not a theorem of S4, since normal logics contain their axioms as locally valid formulas and this one is not. The countermodel stands."
+
+Count words roughly: fine under 130? Let's count: approximately 150. Trim.
+
+Trim to ~125.
+
+Let me count carefully in a shortened version:
+
+"Concede in part. I grant the objection's claim: under global consequence, ◇□p at every world of a reflexive transitive frame yields □◇p everywhere, since if ◇□p holds at v some x accessible from v satisfies □p, and reflexivity puts v among x's successors, so p holds at v, contradicting failure of ◇p at v. I give up any denial of that. What survives is the question's own terms: it asks whether the formula is true at every world of every such model under every valuation, which is local validity of the conditional, and it is false at w in the model given. The objection also conflates global entailment with theoremhood: S4 is a normal logic, its theorems include its axioms, and ◇□p ⊃ □◇p is not among them; it distinguishes S4.2. The countermodel stands."
+
+Count: Concede(1) in2 part3 I4 grant5 the6 objection's7 claim8 under9 global10 consequence11 ◇□p12 at13 every14 world15 of16 a17 reflexive18 transitive19 frame20 yields21 □◇p22 everywhere23 since24 if25 ◇□p26 holds27 at28 v29 some30 x31 accessible32 from33 v34 satisfies35 □p36 and37 reflexivity38 puts39 v40 among41 x's42 successors43 so44 p45 holds46 at47 v48 contradicting49 failure50 of51 ◇p52 at53 v54 I55 give56 up57 any58 denial59 of60 that61 What62 survives63 is64 the65 question's66 own67 terms68 it69 asks70 whether71 the72 formula73 is74 true75 at76 every77 world78 of79 every80 such81 model82 under83 every84 valuation85 which86 is87 local88 validity89 of90 the91 conditional92 and93 it94 is95 false96 at97 w98 in99 the100 model101 given102 The103 objection104 also105 conflates106 global107 entailment108 with109 theoremhood110 S4111 is112 a113 normal114 logic115 its116 theorems117 include118 its119 axioms120 and121 ◇□p⊃□◇p122 is123 not124 among125 them126 it127 distinguishes128 S4.2(129) The130 countermodel131 stands132.
+
+132 — slightly over. Trim: remove "any" and "also" and shorten. "I give up denying that." saves 2 → 130. Hmm exactly at limit? Let's cut more: "The objection conflates global entailment with theoremhood" (remove "also") → 129. Also drop "of that": "I give up denying that." Good.
+
+Also test-before-grant requirement: strongest objection to conceding. Granting global consequence validity — is there objection? It could be considered irrelevant since question's terms fix local reading; granting doesn't concede the question. Fine.
+
+Final.

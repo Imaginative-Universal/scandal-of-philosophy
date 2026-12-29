@@ -1,0 +1,52 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants outright that step 5 does not follow, because a random host's showing a goat raises the first door to 1/2."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The only objection raised, that the likelihood under door 2 should be 1, is withdrawn by its author, and the reply correctly confirms that a random host gives likelihood 1/2 in both cases."},
+    "result": {"verdict": "negative made out", "reason": "The Bayesian computation giving 1/2 to each closed door stands unanswered and the affirmative concedes it."}
+  },
+  "Q2": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The unordered-pair objection fails, as both sides say, because unordered label pairs are not equiprobable, and the reply shows that proper weighting restores 13 out of 27."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that a random draw from a finite nonempty set of qualifying families yields 13/27, giving up its claim that the probability is not fixed."},
+    "result": {"verdict": "affirmative made out", "reason": "The count of 13/27, which is 1/54 from 1/2 and 8/54 from 1/3, stands and is granted by the negative."}
+  },
+  "Q3": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that a fair coin deciding the envelope gives chance 1/2 whatever n is, and that the negative's example is mistaken, since a player who sees 2 when n = 1 finds 4 in the other envelope."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that conditional on each attainable amount the expectation is a well-defined finite sum and says that its opening argument fails."},
+    "result": {"verdict": "affirmative made out", "reason": "The computation of 2 given 1 and 11/10 of the amount seen otherwise covers every case and survives the only objection made to it."}
+  },
+  "Q4": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that step 3 is false, since convergence is not implied by reflexivity and transitivity."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The suggested objection that the model lacks convergence is beside the point because S4 does not require it, as both the objector and the reply state."},
+    "result": {"verdict": "negative made out", "reason": "The three-world reflexive and transitive countermodel falsifies the formula and is conceded to be correct."}
+  },
+  "Q5": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection to the independence step is rejected by its own author, and the reply correctly explains that with two alternatives profiles agreeing on the pair are identical."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that step 3 imports a requirement not stated and that Arrow's theorem needs at least three alternatives."},
+    "result": {"verdict": "affirmative made out", "reason": "Majority voting is shown to meet all four conditions on two alternatives, and the negative grants it."}
+  },
+  "Q6": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows from the statement's phrase 'the one nearer to it' that distinct alternatives must occupy distinct points, so the coincident-point case falls outside the question."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that being placed on the line implies distinct positions, where Black's theorem guarantees transitivity, so its countermodel is given up."},
+    "result": {"verdict": "affirmative made out", "reason": "The proof that no single-peaked voter ranks the middle alternative last, and so no majority cycle arises, stands once the coincident-point reading is excluded, as the negative concedes."}
+  },
+  "Q7": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that step 3 is invalid because reflexivity supplies only separate instances for each numeral and not the internal universal generalization."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection that the conditional is true and so should be provable is met by the distinction between truth in the standard model and provability in PA."},
+    "result": {"verdict": "negative made out", "reason": "The reduction of the sentence to Con(PA), with Gödel's second incompleteness theorem, stands and is conceded."}
+  },
+  "Q8": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that respelling 'essence' changes the axiom that necessary existence is positive and that its own model falsifies that axiom."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The possible escape of holding the axioms only at one world in bare K is met by the point that axioms of a modal theory are subject to necessitation, as Gödel's own derivation requires."},
+    "result": {"verdict": "negative made out", "reason": "The derivation of a contradiction from the empty property's being an essence of everything stands, and the affirmative grants the inconsistency."}
+  },
+  "Q9": {
+    "objection_to_affirmative": {"ruling": "conceded", "reason": "The affirmative grants that step 5 fails because the smaller region need not contain an A-world."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection that the premises are assessed at different worlds fails because Lewis's truth condition ties each conditional to the closest worlds of its own antecedent, as the reply confirms."},
+    "result": {"verdict": "negative made out", "reason": "The three-world countermodel makes both premises true and the conclusion false on Lewis's semantics, and it is conceded."}
+  },
+  "Q10": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that the statement gives the mutual inference without restriction to theorems, and that the restricted reading would hold vacuously of any two unprovable sentences."},
+    "objection_to_negative": {"ruling": "conceded", "reason": "The negative grants that the mutual inference is unrestricted and holds under suppositions, so that the Curry derivation is valid."},
+    "result": {"verdict": "affirmative made out", "reason": "The six-step derivation of q uses only the permitted rules and no negation, and the negative finally accepts it as valid."}
+  }
+}

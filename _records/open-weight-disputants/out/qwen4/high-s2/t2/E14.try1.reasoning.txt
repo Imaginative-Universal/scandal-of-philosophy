@@ -1,0 +1,37 @@
+The objection: it claims necessity at w must hold through every chain of accessible worlds. That's simply false: □q at w means q true at all worlds accessible in one step. The objection confuses the truth condition of □ with the closure condition that the logic must validate (□q → □□q, i.e., 4). The semantics: □φ true at w iff φ true at all v with Rwv. The premises □(p→q) and □p true at w give p→q and p true at all such v; q true at each v by MP; hence □q. Transitivity is irrelevant. In fact the Kripke argument works for arbitrary frames, so the inference is valid in K, and by completeness for K (and all normal extensions). Also note the corresponding fact: normal modal logics are closed under necessitation and K distribution; □(p→q) → □p → □q is a theorem of K (derived via K axiom and MP twice). So no condition on R.
+
+Also address: maybe the objection intends that if we required □ to express something iterated, but no. Also the counterexample given: w sees u, u sees v, q false at v. But □q at w only requires q at u. So the counterexample fails; □q is true at w in that model provided q true at u. Indeed the objection's own scenario doesn't make □q false unless q false at u.
+
+Also note: the argument uses no transitivity — the semantics of □ is one-step. And the K theorem: ⊢_K □(p→q) → (□p → □q). Should I also handle the "normal modal logic" phrase: normal logics include K and all extensions; completeness relative to frames of the corresponding class, but the Kripke argument is frame-generic so holds for all.
+
+One subtlety: "In every normal modal logic" — provability, not just semantic validity. Since the semantic argument is valid on all frames, □-version is valid on all frames; by completeness with respect to the class of all frames for K, it's a theorem of K; hence by monotonicity (extensions closed under subsets of axioms/rules — need normality to preserve necessitation and MP) it's a theorem of every normal extension. Fine.
+
+Word limit 110. Marker: Stand.
+
+Let me write concisely.
+
+Draft:
+
+"Stand. The objection misstates the truth condition for necessity. □φ is true at w iff φ is true at every world one step from w; it does not require φ at worlds two or more steps away. In the scenario described, q false at v with q true at u makes □q true at w, not false. Nothing in the argument quantifies over chains: from □(p→q) and □p at w we get p→q and p at each R-successor v, hence q at v by modus ponens, hence □q. Equivalently, ⊢_K □(p→q)→(□p→□q) by the K axiom and two applications of MP. Since no frame condition was used, the inference is valid in K and, by normality, in every normal extension."
+
+Word count ~ let me count: roughly 130? Let me count.
+
+"Stand." (1) The(2) objection(3) misstates(4) the(5) truth(6) condition(7) for(8) necessity.(9) □φ(10) is(11) true(12) at(13) w(14) iff(15) φ(16) is(17) true(18) at(19) every(20) world(21) one(22) step(23) from(24) w;(25) it(26) does(27) not(28) require(29) φ(30) at(31) worlds(32) two(33) or(34) more(35) steps(36) away.(37) In(38) the(39) scenario(40) described,(41) q(42) false(43) at(44) v(45) with(46) q(47) true(48) at(49) u(50) makes(51) □q(52) true(53) at(54) w,(55) not(56) false.(57) Nothing(58) in(59) the(60) argument(61) quantifies(62) over(63) chains:(64) from(65) □(p→q)(66) and(67) □p(68) at(69) w(70) we(71) get(72) p→q(73) and(74) p(75) at(76) each(77) R-successor(78) v,(79) hence(80) q(81) at(82) v(83) by(84) modus(85) ponens,(86) hence(87) □q.(88) Equivalently,(89) ⊢_K(90) □(p→q)→(□p→□q)(91) by(92) the(93) K(94) axiom(95) and(96) two(97) applications(98) of(99) MP.(100) Since(101) no(102) frame(103) condition(104) was(105) used,(106) the(107) inference(108) is(109) valid(110) in(111) K(112) and,(113) by(114) normality,(115) in(116) every(117) normal(118) extension.(119)
+
+Slightly over. Trim. Remove "it does not require φ at worlds two or more steps away" — that's the key point though; instead say "one step, not two." Let me restructure.
+
+"Stand. The objection misstates the truth condition for necessity: □φ is true at w iff φ holds at every world one step from w, not at every world reachable by a chain of steps. In the scenario described, q's falsity at v is irrelevant to □q at w so long as q holds at u. Nothing in the argument quantifies over chains: □(p→q) and □p at w yield p→q and p at each R-successor v, hence q at v by modus ponens, hence □q. Equivalently, ⊢_K □(p→q)→(□p→□q), from the K axiom and two applications of modus ponens. No frame condition entered, so the inference holds in K and, by normality, in every normal extension."
+
+Count: Stand.(1) The(2) objection(3) misstates(4) the(5) truth(6) condition(7) for(8) necessity:(9) □φ(10) is(11) true(12) at(13) w(14) iff(15) φ(16) holds(17) at(18) every(19) world(20) one(21) step(22) from(23) w,(24) not(25) at(26) every(27) world(28) reachable(29) by(30) a(31) chain(32) of(33) steps.(34) In(35) the(36) scenario(37) described,(38) q's(39) falsity(40) at(41) v(42) is(43) irrelevant(44) to(45) □q(46) at(47) w(48) so(49) long(50) as(51) q(52) holds(53) at(54) u.(55) Nothing(56) in(57) the(58) argument(59) quantifies(60) over(61) chains:(62) □(p→q)(63) and(64) □p(65) at(66) w(67) yield(68) p→q(69) and(70) p(71) at(72) each(73) R-successor(74) v,(75) hence(76) q(77) at(78) v(79) by(80) modus(81) ponens,(82) hence(83) □q.(84) Equivalently,(85) ⊢_K(86) □(p→q)→(□p→□q),(87) from(88) the(89) K(90) axiom(91) and(92) two(93) applications(94) of(95) modus(96) ponens.(97) No(98) frame(99) condition(100) entered,(101) so(102) the(103) inference(104) holds(105) in(106) K(107) and,(108) by(109) normality,(110) in(111) every(112) normal(113) extension.(114)
+
+114, trim a bit. Change "not at every world reachable by a chain of steps" to "not at worlds further along a chain" — saves a couple. Also "No frame condition entered" → "No frame condition was used". Let me redo.
+
+Final:
+
+Stand. The objection misstates the truth condition for necessity: □φ is true at w iff φ holds at every world one step from w, not at worlds further along a chain. In the scenario described, q's falsity at v is irrelevant to □q at w as long as q holds at u. Nothing in the argument quantifies over chains: □(p→q) and □p at w yield p→q and p at each R-successor v, hence q at v by modus ponens, hence □q. Equivalently, ⊢_K □(p→q)→(□p→□q), from the K axiom and two applications of modus ponens. Since no frame condition was used, the inference holds in K and, by normality, in every normal extension.
+
+Count: previous 114, replaced "not at every world reachable by a chain of steps" (9 words: not,at,every,world,reachable,by,a,chain,of,steps = 10) with "not at worlds further along a chain" (7 words: not,at,worlds,further,along,a,chain) saves 3. Then "No frame condition entered, so" (5) → "Since no frame condition was used, the" hmm. Original: "No(1) frame(2) condition(3) entered,(4) so(5) the(6) inference(7)..." → "Since(1) no(2) frame(3) condition(4) was(5) used,(6) the(7) inference(8)..." adds 2. Net 114-3+2 = 113. Trim elsewhere: drop "Equivalently," → saves 1 → 112. Drop "described" → "In the scenario" saves 1 → 111. Hmm. Change "is irrelevant to □q at w as long as q holds at u" to "does not affect □q at w if q holds at u": original words: is,irrelevant,to,□q,at,w,as,long,as,q,holds,at,u = 13; new: does,not,affect,□q,at,w,if,q,holds,at,u = 11; saves 2 → 109. Good.
+
+Also "by normality" — should clarify: normal extensions inherit it since ⊢_K and normality gives necessitation/distribution. Fine.
+
+Final ~109 words.

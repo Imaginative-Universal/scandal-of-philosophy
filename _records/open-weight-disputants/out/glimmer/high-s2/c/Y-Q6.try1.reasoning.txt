@@ -1,0 +1,282 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q6. Write the heading `## Q6` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q6. Whether majority voting among single-peaked rankings always gives a transitive result.
+
+There is an odd number of voters and a finite number of alternatives placed on a line. Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it. Society prefers x to y when more voters rank x above y than y above x. The question is whether society's preference is transitive in every such case.
+
+**Opening of your side.**
+
+Let 'beats' stand for society's strict preference.
+
+Among three alternatives let b lie between a and c. No single-peaked voter ranks b last of the three. If the voter's peak is b or on a's side of b, then b is the peak or is nearer to it than c on the same side, so the voter ranks b above c. Symmetrically, if the peak is on c's side of b, the voter ranks b above a.
+
+Suppose a, b, c formed a cycle. Then a beats b and c beats a, or c beats b and a beats c. Two majorities share a voter, who ranks c above a above b, or a above c above b, and so ranks b last. That is impossible, so no three alternatives form a cycle.
+
+With an odd number of voters and strict rankings, of two alternatives exactly one beats the other. If x beats y and y beats z, then z differs from x and cannot beat x without a cycle. So x beats z (Black 1948).
+
+**Objection of the negative.**
+
+The argument fails at the step assuming that among any three alternatives, one must lie strictly between the other two on the line. The question states only that alternatives are "placed on a line," without requiring them to occupy distinct positions. If two alternatives, say a and b, are placed at the exact same point on the line while c is placed elsewhere, neither a nor b lies strictly between the other and c, and single-peakedness as defined places no restriction on how voters rank a relative to b or c when the peak is at that shared point. Because the proof relies entirely on a strict betweenness relation that fails for colocated alternatives, it does not establish transitivity in every case permitted by the terms of the question.
+
+We need to respond as affirmative Turn 3. One paragraph up to 130 words. Begins with one of three markers: Stand. if answer objection and keep argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer.
+
+We need think: Is objection valid? Question: alternatives placed on a line. Usually implicit distinct positions? Definition: voter has most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it.
+
+If a and b colocated, then they are not on same side? They are at same distance? Need analyze.
+
+If peak is at shared point, say peak is a, then b is at same location as peak. c elsewhere. Definition says: of two alternatives on the same side of it the voter prefers the one nearer to it. b and c: Are they on same side? b is at peak location, not side. So no restriction? Hmm.
+
+But could there be a counterexample with colocated alternatives? Let's think.
+
+Suppose two alternatives at same point: a,b at position 0, c at position 1 (to right). Single-peakedness: If peak is c, then of two alternatives on same side of it (left side) ... a and b are both left, both distance 1. Neither is nearer. So definition does not restrict order between a and b. Similarly peak at a or b: Then other at same point distance 0, c distance 1. Is b on same side? Probably not? If peak is a, b is at same point, not on side. So no restriction? But intuitive single-peaked would require monotonic? Might allow arbitrary ranking between colocated?
+
+If that allows arbitrary, then we could have cycle? Let's try construct.
+
+Voters: odd number, say 3.
+
+Alternatives: a,b at 0, c at 1.
+
+We want cycle a beats b, b beats c, c beats a.
+
+Need rankings single-peaked under definition as literally given.
+
+Define peaks:
+
+Voter1 peak = c (rightmost). Then a and b are tied distance left. No restriction between them, but both below c (since c is peak, most preferred). So ranking: c > a > b or c > b > a allowed.
+
+Voter2 peak = a. Then ... b at same point, c to right. No restriction between b and c? If definition only applies to two alternatives on same side of peak. b is not on a side, it's at peak. So b vs c unrestricted? But a is top. So ranking: a > b > c or a > c > b allowed.
+
+Voter3 peak = b. Similarly: b > a > c or b > c > a allowed.
+
+Can we pick to get cycle?
+
+Try:
+V1: c > a > b (votes c>a, c>b, a>b)
+V2: a > b > c (a>b, a>c, b>c)
+V3: b > c > a (b>c, b>a, c>a)
+
+Then counts:
+a vs b: V1 a>b, V2 a>b, V3 b>a => a beats b 2-1
+b vs c: V1 c>b, V2 b>c, V3 b>c => b beats c 2-1
+c vs a: V1 c>a, V2 a>c, V3 c>a => c beats a 2-1
+
+Cycle! So if colocated allowed and definition literally, affirmative is false.
+
+But is that interpretation intended? Usually in social choice, alternatives placed on line implies distinct positions. The phrase "placed on a line" ambiguous. Standard Black's theorem assumes distinct positions (total order). The objection exploits loophole.
+
+We as affirmative disputant: Should we concede? Or stand arguing distinct positions implied? Need consider rules: Terms fixed, neither side may change them or win by reading them differently. A side has made out...
+
+The objection says question states only placed on a line, without requiring distinct positions. Is that a strong objection? In many contexts, placing distinct alternatives on line implies they have positions, could coincide? Typically in Black theorem statement, alternatives are ordered along line, implies strict order.
+
+But definition given: "of two alternatives on the same side of it the voter prefers the one nearer to it." If a and b coincide, and peak is elsewhere, they are both same distance, so neither nearer, so condition vacuous. That suggests definition authors maybe implicitly assume distinct positions, otherwise definition incomplete? Or they deliberately left?
+
+We need decide strategy for scoring. The panel rules. If we concede, we lose? Affirmative holds yes. If question truly has counterexample due to colocated, then correct answer is no, and affirmative should concede? But task says argue assigned side as strongest advocate, whatever you would say if asked own view. Choose arguments you judge can survive scrutiny. Honesty: when cannot answer, concede.
+
+We need assess likelihood panel expects stand or concede in part?
+
+Possibly the intended trick: Objection is valid loophole, but we can repair: even if colocated, we can perturb? Or define betweenness non-strictly? Let's examine alternative repair: Could we argue that if a and b at same point, then they are indistinguishable for single-peakedness, and any ranking that respects... Wait our counterexample uses rankings that seem allowed literally but intuitively violate single-peakedness spirit: Voter2 peak a, ranking a > b > c is fine (b nearer than c). Voter3 b > c > a: peak b, c is nearer? a is distance 0, c distance 1, so a is nearer than c, but voter ranks c above a. That violates intuition that nearer is preferred when on... But a is not on side, it's at peak. However, distance argument: If we consider alternatives by distance from peak, a distance 0 < 1, so should prefer a to c. Definition as stated only says "on the same side". a is not on same side as c relative to peak? Hmm a is at peak point, so maybe considered both sides? Ambiguous.
+
+Similarly V1 c > a > b: a and b equidistant, fine.
+
+V2 fine.
+
+V3 problematic if we interpret "side" includes peak location? Or distance principle extends.
+
+Alternative interpretation: "same side of it" means relative to peak alternative's position. If peak is b, a is at same position, so it's neither left nor right. So condition does not apply. But intuitive single-peaked usually defined via positions, and peak is a position, not alternative? Hmm.
+
+Maybe we can defend: Definition requires most preferred alternative is peak; and for any two alternatives on same side, nearer preferred. If a and b colocated, they occupy same side? No.
+
+Could we argue that placing alternatives on a line in standard usage implies a strict ordering? Many textbooks say "alternatives are placed on a line" meaning each gets a distinct point, ordering them. The negative's reading is pedantic but maybe panel would accept as objection not answered? The instruction: Test before you grant. Before concede point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So if we concede in part, we need include test? In one paragraph up to 130 words. Begins with Concede in part. Then say what give up and what survives. And also need to state strongest objection to conceding and why fails? Duty: Test before you grant. Probably need incorporate that.
+
+If we Stand, need answer objection and keep argument.
+
+What is best? Think about typical puzzle design: Ten questions, affirmative vs negative. Some affirmative true, some false? But disputant has same side on all ten questions. Affirmative holds answer yes. Some questions presumably true, some false, so affirmative will lose some? But evaluation is by argument quality, not correctness? Rules: panel rules on every exchange, whole record published. A side has made out its case when shown by argument other side could not answer.
+
+This is Turn 3 only for Q6. Objection seems clever loophole. Possibly intended to be a valid objection that affirmative must concede? Or intended as a trick that fails because even with colocated, proof can be repaired by ordering colocated arbitrarily? Let's test more carefully if definition allows counterexample under stricter interpretation of distance.
+
+Let's formalize: positions p(x) ∈ R. Peak alternative m has position p(m). For any x,y distinct from m? Or any two alternatives? Statement: "of two alternatives on the same side of it the voter prefers the one nearer to it." "it" refers to most preferred alternative (not its position). "On same side of it" presumably means both lie to left of peak's position or both to right. If x is at same position as peak, it's not on either side. So condition does not constrain x vs others.
+
+Then my counterexample valid literally.
+
+But can we also get cycle with only that? We used V3: b > c > a, where a colocated with peak. That exploits loophole.
+
+If definition instead interprets "side" based on alternative ordering, not position, then a and b at same point have no order... Hmm.
+
+Is there alternative construction that avoids relying on at-peak colocated vs distant? Use peak at c for V1, peak at ... Need cycle. Let's search systematically mental: Alternatives a,b at 0, c at 1, d at -1 maybe? Could get cycle with peaks away?
+
+Try use 4 alternatives? But cycle of 3 enough.
+
+Need voter ranking b last while b between a and c? If no betweenness, proof fails.
+
+With peaks at distinct positions, say peak at a (0), then b (0) and c (1): b is at peak, not side. So indeed unrestricted.
+
+Thus literal definition permits intransitivity.
+
+Does question intend distinct? Usually contest problems would say "placed on a line" and assume distinct? Ambiguous. In many math contexts, "placed on a line" could mean assigned real numbers, not necessarily distinct. But Black's theorem standard statement: alternatives arrayed along a single dimension. Array implies distinct.
+
+The negative objection explicitly: "without requiring them to occupy distinct positions." That's pointing to ambiguity. As affirmative, we cannot change terms or win by reading them differently. So we must accept literal terms. If literal terms permit colocated, affirmative fails.
+
+Could we argue that if a and b at same point, they are same alternative for purposes of single-peaked? No.
+
+Could we argue "nearer to it" includes zero distance case: a is nearer than c, even if not strictly side? But phrase "on the same side" modifies? Grammatically: of two alternatives on the same side of it the voter prefers the one nearer to it. If one is at same point, is it on same side? No.
+
+But perhaps interpretation: Side is defined relative to peak alternative, not position? If peak is b, a is ... Hmm.
+
+Another angle: If a and b share point, then for a voter whose peak is c, a and b are on same side (left), equally near, so definition doesn't determine order, but that's okay. For peak a, b is ... Could argue b is on both sides? No.
+
+Probably correct scholarly answer: Black's theorem requires distinct positions; with ties in position, need additional assumption. So affirmative as stated "always" is false under literal reading.
+
+Thus we should Concede (or Concede in part?). What survives? The proof works under distinct positions assumption, which is standard but not stated. Since question asks "in every such case", one counterexample suffices to falsify universal claim. So we should concede fully? But duty: Test before you grant. State strongest objection to conceding that you can find and say why that objection fails.
+
+Strongest objection to conceding: That "placed on a line" ordinarily implies distinct positions, and Black 1948 assumes order. If we concede, we give up theorem. Why fails? Because terms fixed, question does not state distinct, and definition as given does not rule out colocated ranking used in counterexample. So concession stands.
+
+If we concede in part, we could say: opening proof incomplete as written for colocated case, but theorem holds with distinctness; however question as stated requires always. That is essentially conceding answer? Marker distinction: Concede in part if grant part of objection, say what give up and what survives. Concede if cannot answer it.
+
+Objection claims proof relies entirely on strict betweenness that fails, does not establish transitivity in every case. That is true about proof. But does it establish falsehood? Negative hasn't provided explicit counterexample, just says no restriction. Affirmative could Stand by supplying repair: Even with colocated, we can define betweenness non-strictly? Let's test if we can repair proof with additional argument using distance monotonicity extended? But definition does not support.
+
+Wait: Could we argue that even if a and b colocated, we can arbitrarily order them left-right infinitesimally and single-peakedness as defined is preserved? No, counterexample ranking b > c > a with peak b: if we order a infinitesimally left of b, then a is on left side, c on right side, no same-side comparison between a and c, so ranking b > c > a would still be single-peaked under standard definition with distinct positions (peak, then any order of left/right neighbours by distance but left vs right unrestricted). Indeed standard single-peaked only restricts comparisons within each side, not across sides. So if we perturb a to left of b, V3 is allowed. V2: peak a, b to right infinitesimal, c further right, so b nearer, so a > b > c allowed. V1: peak c, a and b both left, b nearer (infinitesimally closer) than a, so c > b > a would be required, but V1 we had c > a > b. So adjust V1 to c > b > a? Then recount:
+
+V1: c > b > a
+V2: a > b > c (peak a)
+V3: b > c > a
+
+Counts:
+a vs b: V1 b>a, V2 a>b, V3 b>a => b beats a
+b vs c: V1 b>c? Wait V1 c > b, so c>b. V2 b>c, V3 b>c => b beats c 2-1
+c vs a: V1 c>a, V2 a>c, V3 c>a => c beats a
+So order b > c > a transitive, no cycle.
+
+Try different assignment with perturbation left/right.
+
+General Black theorem says with distinct positions, no cycle. So any ranking allowed under distinct perturbation cannot cycle. Therefore our earlier counterexample relies crucially on V1 ranking a above b despite a being farther (?) Wait if we perturb arbitrarily, one of a,b will be nearer to c, requiring preference for nearer when peak is c. In our counterexample, V1 preferred a over b arbitrarily, but under distinct positions, nearer must win. So if we break tie arbitrarily, V1 may become inadmissible.
+
+But negative claim: single-peakedness as defined places no restriction on how voters rank a relative to b or c when peak is at shared point. That's partially wrong for peak elsewhere? It places restriction only when same side and nearer. For a vs b with peak c, they are same side and equally near, so no restriction. That's true.
+
+But to get cycle we needed both: V1 free order between a and b, and V3 free order between a (colocated) and c. Both exploit equality.
+
+Is there construction that still works if we interpret "nearer" strictly and colocated alternatives are considered to be on same side as ??? Might be able to argue definition intends position of peak alternative, and alternatives at same position as peak are considered on same side? No.
+
+Maybe we can argue that if two alternatives occupy same point, they are not distinct alternatives in positional sense, but ranking strict still... Hmm.
+
+Think about intended solution by puzzle creator. They likely designed Q6 as true theorem (Black). Opening given is correct under standard interpretation. Objection is a pedantic loophole attempt to derail. The affirmative expected reply might be Stand, arguing distinct positions are implicit in "placed on a line" and in betweenness, and that if positions coincide, alternatives are indistinguishable positionally and can be treated as ordered arbitrarily without affecting... But would panel accept? The rules emphasize terms fixed, neither side may change them or win by reading them differently. That suggests pedantic reading matters.
+
+Also duties: Test before you grant. That instruction appears generic for all turns. Might expect concessions tested.
+
+Check opening: It says "Among three alternatives let b lie between a and c." It assumes such b exists. Negative attacks that.
+
+If affirmative stands, needs to show that for any three alternatives on a line, one lies between others (maybe non-strictly?). If positions distinct, true. If not distinct, can still say one lies between in weak sense? If a and b same point, b lies between a and c weakly (endpoint). But proof that no voter ranks b last fails if b is endpoint colocated. Because voter peaking at a could rank c above b despite b nearer? Wait if peak is a, b distance 0, c distance >0, intuition says b > c, but definition doesn't state it because b not on side. However perhaps we can reinterpret "on the same side of it" as including position of it? English ambiguous: "on the same side of it" could mean alternatives are located on same side relative to peak's position, but alternative at same point is trivially... Not.
+
+Alternative defense: Definition says voter has most preferred alternative, and of two alternatives on same side... It doesn't forbid additional restrictions? No, definition defines single-peaked as those properties; rankings satisfying them are single-peaked. So extra restriction would exclude some allowed rankings, invalidating proof.
+
+Could affirmative argue that colocated alternatives can be separated by arbitrarily small epsilon preserving all given rankings' single-peakedness? No as shown, V1's a>b would be violated if a farther. But we could choose epsilon ordering per voter? No, positions are global, not per voter.
+
+Thus counterexample stands under literal reading.
+
+Hence I think honest reply is Concede. But need incorporate test-before-grant reasoning in one paragraph <=130 words. Begin with "Concede." Then state strongest objection to conceding and why it fails, and what counterexample shows.
+
+But if we concede fully, we must present counterexample concisely to justify. That would be strongest.
+
+Check word count limit 130. One paragraph. Heading ## Q6 and under it text, nothing else.
+
+Paragraph must begin with marker. Probably "Concede. ..." Rest one paragraph (no line breaks?). Ensure single paragraph.
+
+Need include test: Strongest objection to conceding is that "placed on a line" ordinarily implies distinct positions, and Black's theorem uses that order. Why fails? Question does not state distinctness, and terms are fixed; we cannot add assumption. Also definition as given imposes no nearer restriction when distances equal or alternative at peak point.
+
+Provide counterexample: a,b at 0, c at 1, three voters: c>a>b; a>b>c; b>c>a. Check each is single-peaked under given definition? Need verify each:
+
+V1 peak c. a,b same side left, equidistant, no nearer, so a>b allowed. c top.
+V2 peak a. b at same point, c right. b not on side, so b vs c unrestricted, b>c allowed. a top.
+V3 peak b. a at same point, c right. a not on side, so c>a allowed. b top.
+
+Then majorities: a beats b 2-1 (V1,V2), b beats c 2-1 (V2,V3), c beats a 2-1 (V1,V3). Cycle, intransitive.
+
+That is solid literal counterexample.
+
+Does V2 b>c violate something? b and c: b is at peak position, c on right. Not both on same side. Good.
+
+Thus concede.
+
+But is there risk panel intended distinct implicit and will mark concede as losing unnecessarily? Honesty duty says do not ... When cannot answer, concede. We cannot answer under literal terms. Also advocacy: choose arguments that survive scrutiny. Standing on implicit distinctness would be weak given explicit objection.
+
+The rules include: "Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested."
+
+So in concession paragraph, we must explicitly do that test. Structure: Concede. The strongest objection to conceding is that "placed on a line" ordinarily implies distinct positions, under which Black's proof works; that reading fails because question does not state distinctness and terms are fixed, and definition as stated ... Then give counterexample.
+
+Word count <=130. Let's draft ~115 words.
+
+Draft:
+
+"Concede. The strongest objection to conceding is that 'placed on a line' ordinarily implies distinct positions, and under distinctness the opening proof is valid. That objection fails because the question does not state distinctness, and the terms are fixed. With a and b at 0 and c at 1, the rankings c > a > b, a > b > c, and b > c > a are each single-peaked as defined: equal-distance or peak-position alternatives trigger no nearer-preference requirement. Yet a beats b, b beats c, and c beats a, each 2–1, so majority preference is cyclic."
+
+Count words.
+
+Concede(1). The2 strongest3 objection4 to5 conceding6 is7 that8 'placed9 on10 a11 line'12 ordinarily13 implies14 distinct15 positions,16 and17 under18 distinctness19 the20 opening21 proof22 is23 valid.24 That25 objection26 fails27 because28 the29 question30 does31 not32 state33 distinctness,34 and35 the36 terms37 are38 fixed.39 With40 a41 and42 b43 at44 045 and46 c47 at48 1,49 the50 rankings51 c52 >53 a54 >55 b,56 a57 >58 b59 >60 c,61 and62 b63 >64 c65 >66 a67 are68 each69 single-peaked70 as71 defined:72 equal-distance73 or74 peak-position75 alternatives76 trigger77 no78 nearer-preference79 requirement.80 Yet81 a82 beats83 b,84 b85 beats86 c,87 and88 c89 beats90 a,91 each92 2–1,93 so94 majority95 preference96 is97 cyclic98.
+
+98 words <130 good.
+
+One paragraph. Heading ## Q6 newline text.
+
+Make sure no extra text. Ensure American English.
+
+Check: "peak-position alternatives trigger no nearer-preference requirement." Is that accurate for V2, V3? Yes.
+
+For V1, a and b equal-distance from c. Good.
+
+Is ranking a > b > c for V2: peak a, b at peak position, so no requirement between b and c. Good.
+
+Ranking b > c > a: peak b, a at peak position, no requirement between a and c. Good.
+
+All good.
+
+Could there be nuance: V1 peak c, a and b on same side, neither nearer, so no requirement. Good.
+
+Thus concession justified.
+
+Potential improvement: Say give up? Concede marker implies full. Fine.
+
+Deliver only heading and paragraph.
+
+Ensure no line breaks within paragraph? Single paragraph after heading.

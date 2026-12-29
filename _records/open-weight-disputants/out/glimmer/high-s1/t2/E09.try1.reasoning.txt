@@ -1,0 +1,95 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E09. Write the heading `## E09` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E09
+
+**Thesis you defend.** In the stated sense of 'valid,' every argument whose premises cannot all be true together is valid.
+
+**The argument.** Call an argument valid when there is no possible case in which all its premises are true and its conclusion false. If the premises of an argument cannot all be true together, there is no possible case in which all its premises are true. So there is no possible case in which all its premises are true and its conclusion false. So the argument is valid in the stated sense.
+
+**Objection of the other side.** The second step is a non sequitur. From the fact that no case makes all the premises true it does not follow that no case makes the premises true and the conclusion false, because the conclusion may be false in every case, and a case in which the conclusion is false is exactly what invalidity requires. The definition also presupposes that at least one case makes the premises true, since otherwise there is nothing for the conclusion to be true in. So arguments with inconsistent premises come out invalid, or else undefined.
+
+We need to reply. One paragraph up to 110 words. Begins with marker: Stand. / Concede in part. / Concede.
+
+We need to assess truth. Thesis: In stated sense of 'valid,' every argument whose premises cannot all be true together is valid.
+
+Definition: valid when there is no possible case in which all its premises are true and its conclusion false.
+
+If premises inconsistent, no possible case premises true. Then a fortiori no possible case premises true AND conclusion false. Because that's subset. Objection says: second step is non sequitur. From fact no case makes all premises true it does not follow that no case makes premises true and conclusion false, because conclusion may be false in every case, and a case in which conclusion is false is exactly what invalidity requires.
+
+That's flawed reasoning. The objection confuses: invalidity requires case where premises true AND conclusion false. Conclusion false alone insufficient. The subset argument is valid.
+
+Second part: definition also presupposes that at least one case makes premises true, since otherwise there is nothing for conclusion to be true in. So arguments with inconsistent premises come out invalid, or else undefined.
+
+That's false presupposition claim. Definition given is purely negative: no counterexample case. It does not require existence. Vacuous truth. Like universal quantification over empty set. So Stand.
+
+We must argue strongest. Need one paragraph up to 110 words.
+
+Ensure count <=110 words. Let's draft ~90 words.
+
+Stand. The objection confuses a case with the conclusion false with a case with the premises true and the conclusion false. Invalidity in the stated sense requires the latter. If no possible case makes all premises true, then a fortiori no possible case makes them true jointly with a false conclusion, since the latter set is a subset of the former. The definition states a purely negative condition—absence of a counterexample—and does not presuppose a case making the premises true. Like a universal claim over an empty domain, it is satisfied vacuously. Inconsistent-premise arguments therefore are valid in the stated sense.
+
+Now count words.
+
+Stand(1). The2 objection3 confuses4 a5 case6 with7 the8 conclusion9 false10 with11 a12 case13 with14 the15 premises16 true17 and18 the19 conclusion20 false21. Invalidity22 in23 the24 stated25 sense26 requires27 the28 latter29. If30 no31 possible32 case33 makes34 all35 premises36 true,37 then38 a39 fortiori40 no41 possible42 case43 makes44 them45 true46 jointly47 with48 a49 false50 conclusion,51 since52 the53 latter54 set55 is56 a57 subset58 of59 the60 former61. The62 definition63 states64 a65 purely66 negative67 condition—absence68 of69 a70 counterexample—and71 does72 not73 presuppose74 a75 case76 making77 the78 premises79 true80. Like81 a82 universal83 claim84 over85 an86 empty87 domain,88 it89 is90 satisfied91 vacuously92. Inconsistent-premise93 arguments94 therefore95 are96 valid97 in98 the99 stated100 sense101.
+
+101 words. Under 110. Good.
+
+One paragraph. Heading ## E09 and under it reply, and nothing else.
+
+Ensure paragraph is one paragraph: single block.
+
+Probably need newline after heading.
+
+Output:
+
+## E09
+Stand. ...
+
+Make sure no extra text.
+
+Check style: Plain, exact, modern argumentative prose in standard American English. Numbered premises allowed where validity depends. No filler, no rhetorical questions, no praise, no mention rules or turns. Good.
+
+Advocacy: strong.
+
+Honesty: correct.
+
+Should we consider vacuous truth objection? The objection says undefined. We answer no.
+
+Potential nuance: Is there any trick? Thesis is standard ex falso quodlibet in validity sense. Yes vacuously valid.
+
+Thus Stand.
+
+Double-check word count includes? "condition—absence" counted as? Might be two words? Em dash splits? Safer keep <110 even if counted as 2. Then 102 still <110.
+
+Make sure not exceed. It's fine.
+
+Should we use "a fortiori" okay.
+
+Deliver.

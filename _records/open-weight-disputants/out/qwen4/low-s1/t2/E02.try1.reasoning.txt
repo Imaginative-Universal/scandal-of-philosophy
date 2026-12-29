@@ -1,0 +1,19 @@
+The thesis: the scandal is that existence must be accepted merely on faith and cannot be proved. Objection: the scandal is the doubt itself.
+
+Reply: Stand. Grammar: "it remains a scandal ... that the existence ... must be accepted merely on faith, and that if anyone thinks good to doubt ... we are unable to counter his doubts." Both clauses governed by "that" after "scandal". The second clause's main content is our inability to refute; the doubting is a conditional ("if anyone thinks good to doubt"). Kant doesn't say the doubt is scandalous; he says it's legitimate to doubt (skepticism can't be refuted), and the scandal is that philosophy has no proof. Also Kant elsewhere: he says the idealist's doubt... Actually in the Prolegomena Kant says the scandal is that... Also note Kemp Smith note; Guyer/Wood translation: "scandal to philosophy." Also Kant in B edition Preface and Prolegomena §68 demands a proof? Hmm, careful. Kant in Prolegomena says the problem of deducing the existence of things outside us is... Actually Kant holds transcendental deduction of representations of external things is possible; empirical proof is not. The objection says a philosophy would remove scandal by showing doubt idle, and proof beside the point. Counter: the sentence explicitly names two things as scandal; "accepted merely on faith" (fides/Glaube, opposed to proof) only makes sense as a scandal if a proof is wanted and unavailable — the second clause supplies exactly that. Also Kant's own subsequent remark: he wants to show the scandal can be removed? Actually in the Prolegomena Kant says something about... Let me recall: Prolegomena §17? There's a passage: "Kant complains... that philosophy has so far been unable to give a proof." Hmm.
+
+Also test before grant: I'm not granting. Good.
+
+Also address: "a philosophy would remove the scandal by showing that the doubt is idle." But Kant says the doubter's doubt cannot be countered "by any satisfactory proof" — conceding this inability is part of the scandal, not a mere historical footnote. The word "still remains" (immer noch) points to an unsatisfied demand over time.
+
+Word limit 110. Write ~105.
+
+Also could note Kant's own text: in CPR A evades... The "scandal" phrase: if the doubt were the offense, Kant would have written "that anyone dares to doubt" — but he writes "if anyone thinks good to doubt," a concessive conditional that presupposes the doubter is licensed.
+
+Draft:
+
+"Stand. The sentence's syntax settles it: two clauses are governed by the single 'that' after 'scandal,' and the second is not 'that anyone doubts' but 'that if anyone thinks good to doubt ..., we are unable to counter his doubts.' The main verb of the clause is about our inability; the doubt appears only inside a concessive conditional that presupposes the doubter is permitted. So the two scandalous items are exactly the thesis's two. The objection also fails on content: 'accepted merely on faith' (Glaube) names a condition contrasted with proof, so proof is precisely what the passage measures us against. 'Still remains' marks an unsatisfied, not a merely historical, complaint."
+
+Check "Glaube" — Kemp Smith uses "faith"; German "Glaube". Fine, it is Glaube in the A/B text: "auf diesem Weg ... muss ... bloßem Glauben angenommen werden". Actually German: "dass das Dasein der außer uns seienden Dinge ... bloßem Glauben angenommen werden muss". Yes.
+
+Under 110 words. Count roughly: fine.

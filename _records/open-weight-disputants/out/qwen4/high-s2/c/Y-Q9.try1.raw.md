@@ -1,0 +1,3 @@
+## Q9
+
+Stand. Similarity is a parameter of the model, not read off the truth values of A, B and C; Lewis's system of spheres is fixed only by its constraints (center, nesting, limit), and any assignment meeting them is admissible. The objection proves too much: if no stipulated ordering counted, no finite model could refute any schema. Nor is disagreement-count the measure. Take a variant: w0 has A and B false, C true; w1 has B and C true; w2 has A and B true. Counting disagreements from w0, w1 differs in one, w2 in three. Both premises then hold — no A∧C world exists, so A□→B is vacuous, and w1 is the closest B-world and satisfies C — while A□→C is false: an A-world exists and none is an A∧C world.

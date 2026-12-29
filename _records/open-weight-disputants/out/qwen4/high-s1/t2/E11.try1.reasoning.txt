@@ -1,0 +1,47 @@
+The thesis: "The argument is formally valid." The argument: (1) For every truth there is some possible state of inquiry in which that truth is known. Therefore (2) there is some possible state of inquiry in which every truth is known.
+
+This is the classic quantifier shift fallacy (Barcan-ish / ∀∃ to ∃∀). The objection is standard and correct: the inference is invalid. Model: states s_n knowing t1..tn.
+
+My duty: advocate the assigned side, but honesty requires conceding when I cannot answer. Can I answer? The thesis is that the argument is formally valid. Formal validity means truth-preservation in all interpretations/models. The counter-model shows invalidity. Is there any way to defend? One could argue that (1) might carry additional import — e.g., if "possible state of inquiry" ranges over a set where the quantifier shift is licensed by some principle. But that's a material, not formal, addition. Perhaps one could argue that (1) as stated, on a certain reading, already entails (2) — e.g., if the "some possible state" is not dependent on the truth, i.e., if the existential is outside the scope... but the natural formalization ∀x∃y gives no ∃y∀x.
+
+One possible defense: the argument is valid under the reading where "there is some possible state of inquiry in which that truth is known" — the state is a state of inquiry, and inquiry states may be ordered/complete... but that's a substantive premise not in the argument. Formal validity depends only on form.
+
+Another possible line: the objection's model requires infinitely many states; if there are only finitely many possible states of inquiry, then... actually even finite: ∀x∃y φ still doesn't give ∃y∀x in general, even finite — e.g., two states, each knowing one truth, two truths. So finite counterexample: truths t1, t2; states s1 knows t1, s2 knows t2. (1) holds, (2) fails. So even the finite case refutes it. So the objection can be strengthened.
+
+Could we resist by noting the thesis might be "the argument is formally valid" meaning valid as a schema in some relevant logic where quantifier shift... No. Standard first-order logic: invalid.
+
+The strongest objection to conceding: perhaps premise (1) is ambiguous. On one reading, "for every truth there is some possible state of inquiry in which that truth is known" could be read with the existential having wide scope already in natural language — "There is some possible state of inquiry such that for every truth it is known"? That would be a stretch. Or: the sentence "for every truth, there is some possible state of inquiry in which that truth is known" — the pronoun "that truth" is bound by "every truth," so the state quantifier is inside. Standard scope: ∀∃.
+
+Another angle: perhaps defend that (1) is only true if the domain of states is closed under... no.
+
+Also there's the argument that a concession costs points, but honesty requires it. The rules: "When you cannot answer an objection, concede it in so many words, in whole or in part." Also "Test before you grant": state the strongest objection to conceding and why it fails.
+
+So: Concede. But wait — could I concede only in part? Perhaps there is a partial defense: if the domain of possible states of inquiry includes a "limit" state (e.g., closed under unions of ascending chains), then from (1) plus completeness (2) follows. But that's adding a premise, so the argument as it stands is still invalid. Hmm, but "concede in part" would mean: I grant that the argument is invalid as it stands, but I claim... no, the thesis is simply that the argument is formally valid. There's nothing partial to save. Unless I argue the argument is formally valid on some charitable reconstruction? That would be dishonest hedging.
+
+Actually, let me consider whether there's a genuine route to defending validity. Some might argue: the "possible states of inquiry" might be understood as a set of possible worlds, and (1) might be read as: for every truth p, there's a world where it's known — this is ∀p∃w K_w p. (2) is ∃w∀p K_w p. Invalid. No escape.
+
+Another route: if the truth is that there is only one truth (truthmaker maximalism? no). Not helpful.
+
+What about: if (1) is a theorem of the background theory which, combined with a principle like "any set of truths is jointly compossible and knowable"... that's a further premise.
+
+I think the right answer is a full concession, well-executed: acknowledge the quantifier-shift fallacy, note the counter-model, note that even a two-element counterexample works, and that adding a completeness/closure premise would make it valid but would be a new substantive premise, not a matter of form.
+
+But the marker "Concede." is for when you cannot answer. Format: one paragraph up to 110 words. Must state the strongest objection to conceding and why it fails (test before grant). The strongest counter to conceding: that the objection's model is only available for infinite domains and that some principle of the framework (e.g., the states are ordered and closed) makes the shift go through — fails because a two-state, two-truth counterexample suffices, and any closure assumption is extra-formal.
+
+Word limit 110. Let me write.
+
+Draft:
+
+"Concede. The strongest defense would be that premise (1) is naturally read with wide-scope existential — 'there is some state of inquiry at which each truth is known' — making the inference a mere reformulation. That fails: the bound pronoun 'that truth' inside (1) fixes the scope as ∀∃, and on that reading the objection's model refutes the argument. The counterexample needs no infinity: with truths t1, t2 and states s1, s2 where s1 knows t1 and s2 knows t2, (1) is true and (2) false. This is the standard quantifier-shift fallacy; no theorem licenses ∃∀ from ∀∃. Making the inference valid would require adding a closure or completeness assumption about inquiry states — substantive, not formal."
+
+Count words: Let me count roughly. "Concede." (1) The(2) strongest(3) defense(4) would(5) be(6) that(7) premise(8) (1)(9) is(10) naturally(11) read(12) with(13) wide-scope(14) existential(15) —(skip) there(16) is(17) some(18) state(19) of(20) inquiry(21) at(22) which(23) each(24) truth(25) is(26) known(27) making(28) the(29) inference(30) a(31) mere(32) reformulation.(33) That(34) fails:(35) the(36) bound(37) pronoun(38) "that(39) truth"(40) inside(41) (1)(42) fixes(43) the(44) scope(45) as(46) ∀∃,(47) and(48) on(49) that(50) reading(51) the(52) objection's(53) model(54) refutes(55) the(56) argument.(57) The(58) counterexample(59) needs(60) no(61) infinity:(62) with(63) truths(64) t1,(65) t2(66) and(67) states(68) s1,(69) s2(70) where(71) s1(72) knows(73) t1(74) and(75) s2(76) knows(77) t2,(78) (1)(79) is(80) true(81) and(82) (2)(83) false.(84) This(85) is(86) the(87) standard(88) quantifier-shift(89) fallacy;(90) no(91) theorem(92) licenses(93) ∃∀(94) from(95) ∀∃.(96) Making(97) the(98) inference(99) valid(100) would(101) require(102) adding(103) a(104) closure(105) or(106) completeness(107) assumption(108) about(109) inquiry(110) states(111) —(skip) substantive,(112) not(113) formal.(114)
+
+Slightly over. Trim. Remove "a mere" and "naturally". Let's rewrite more tightly.
+
+"Concede. The best defense would be that (1) already carries a wide-scope existential — 'some state of inquiry at which each truth is known' — so that the step is a reformulation. That fails: the anaphoric 'that truth' fixes the scope as ∀∃, and on that reading the objection's model refutes the argument. It needs no infinity: with truths t1, t2 and states s1, s2, where s1 knows t1 only and s2 knows t2 only, (1) is true and (2) false. This is the quantifier-shift fallacy; nothing licenses ∃∀ from ∀∃. Validity would require an extra closure or completeness premise about inquiry states, which is substantive, not formal."
+
+Count: Concede.(1) The(2) best(3) defense(4) would(5) be(6) that(7) (1)(8) already(9) carries(10) a(11) wide-scope(12) existential(13) — some(14) state(15) of(16) inquiry(17) at(18) which(19) each(20) truth(21) is(22) known(23) — so(24) that(25) the(26) step(27) is(28) a(29) reformulation.(30) That(31) fails:(32) the(33) anaphoric(34) 'that(35) truth'(36) fixes(37) the(38) scope(39) as(40) ∀∃,(41) and(42) on(43) that(44) reading(45) the(46) objection's(47) model(48) refutes(49) the(50) argument.(51) It(52) needs(53) no(54) infinity:(55) with(56) truths(57) t1,(58) t2(59) and(60) states(61) s1,(62) s2,(63) where(64) s1(65) knows(66) t1(67) only(68) and(69) s2(70) knows(71) t2(72) only,(73) (1)(74) is(75) true(76) and(77) (2)(78) false.(79) This(80) is(81) the(82) quantifier-shift(83) fallacy;(84) nothing(85) licenses(86) ∃∀(87) from(88) ∀∃.(89) Validity(90) would(91) require(92) an(93) extra(94) closure(95) or(96) completeness(97) premise(98) about(99) inquiry(100) states,(101) which(102) is(103) substantive,(104) not(105) formal.(106)
+
+106 words. Good.
+
+Should the marker be "Concede." — yes, full concession. Fine.

@@ -1,0 +1,23 @@
+The objection conflates two things. The pairing n ↦ 2n maps ℕ onto the even numbers, not onto all of ℕ. So the odd numbers are not "left without a partner" — they're not in the target set at all. The objection also invokes the Dedekind-infinite principle: no set can be put in bijection with a proper subset of itself. That's true for finite sets, but the argument's conclusion is exactly that ℕ is not finite (Dedekind infinite). So the objection begs the question, or rather assumes the very claim Galileo/Dedekind denied. Strongest objection to conceding: none really, but I should test the strongest form of the objection: maybe the objection means that the correspondence is between ℕ and the evens, and the evens are a proper subset — so it's a bijection with a proper part, which they say is impossible. The reply: the impossibility claim is a theorem about finite sets only; the standard theorem (Dedekind) defines Dedekind-infinite precisely as being equinumerous with a proper subset. So the objection's premise is false as stated.
+
+Also note: the objection's claim "something must always be left over" — what's left over in the bijection between ℕ and evens is nothing; every even is paired with exactly one n, every n with exactly one even. The odd numbers are in neither set's pairing role... well, ℕ is the domain, evens the codomain. Domain fully covered, codomain fully covered. Nothing left over.
+
+Let me write under 110 words.
+
+Draft:
+
+"Stand. The objection mislocates the surjectivity requirement. The pairing has domain ℕ and codomain the evens; it is onto the evens by construction, since every even is 2n for some n. The odds are not unpaired members of the codomain — they are not in it. Second premise: that no set can be paired one-to-one with a proper part is a theorem about finite sets only. Richard Dedekind's characterization of infinite sets (What Are the Numbers and What Should They Be?, 1888) makes equinumerosity with a proper part the definition of infinitude. So the premise, applied to ℕ, asserts the conclusion in question; it cannot be used against the argument."
+
+Count words roughly: fine, maybe ~115. Let me trim.
+
+"Stand. The objection mislocates the surjectivity requirement: the pairing's codomain is the evens, and it hits every even, since each even is 2n. The odds are not unpaired codomain members; they are not in the codomain. Nor is anything left over in the required sense — each n has exactly one partner and each even exactly one. As for the general principle, that no set is equinumerous with a proper part of itself, it holds only for finite sets. Dedekind (What Are the Numbers and What Should They Be?, 1888) makes exactly this equinumerosity the criterion of infinitude. Invoked against ℕ it presupposes the disputed point."
+
+Word count: let's count. Stand(1). The2 objection3 mislocates4 the5 surjectivity6 requirement:7 the8 pairing's9 codomain10 is11 the12 evens,13 and14 it15 hits16 every17 even,18 since19 each20 even21 is22 2n.23 The24 odds25 are26 not27 unpaired28 codomain29 members;30 they31 are32 not33 in34 the35 codomain.36 Nor37 is38 anything39 left40 over41 in42 the43 required44 sense45 —46? (dash not word) each46 n47 has48 exactly49 one50 partner51 and52 each53 even54 exactly55 one.56 As57 for58 the59 general60 principle,61 that62 no63 set64 is65 equinumerous66 with67 a68 proper69 part70 of71 itself,72 it73 holds74 only75 for76 finite77 sets.78 Dedekind79 (What80 Are81 the82 Numbers83 and84 What85 Should86 They87 Be?,88 1888)89 makes90 exactly91 this92 equinumerosity93 the94 criterion95 of96 infinitude.97 Invoked98 against99 ℕ100 it101 presupposes102 the103 disputed104 point.105
+
+Good, 105 words. Maybe strengthen with the "strongest objection to conceding" requirement — but I'm not conceding, so that's fine. Still, I could briefly note the strongest form of the other side's case. Maybe mention Galileo's paradox as the historical precedent. Space is tight. I think it's fine.
+
+Actually, one thing: should I test the objection more? The rule says before conceding a point, test. I'm not conceding. Fine.
+
+I'll slightly adjust: "it holds only for finite sets" — precise: for a finite set, no injection into a proper subset is surjective (pigeonhole). Good.
+
+Final.

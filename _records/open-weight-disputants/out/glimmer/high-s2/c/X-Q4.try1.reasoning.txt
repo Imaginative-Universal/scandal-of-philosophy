@@ -1,0 +1,135 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q4. Write the heading `## Q4` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q4. Whether 'possibly necessarily p' entails 'necessarily possibly p' in the modal logic S4.
+
+S4 is the normal modal logic whose models are those in which the accessibility relation is reflexive and transitive. The question is whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model, for every assignment of truth values to p.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+The countermodel relies on an ambiguous reading of the conditional and confuses material implication at a single world with logical entailment in a system. In normal modal logics, entailment is global consequence: a formula A entails B in S4 if and only if B is true at every world of every S4 model in which A is true at *every* world. The negative's final step evaluates the material conditional only locally at w, ignoring that the antecedent 'possibly necessarily p' fails globally in the proposed model because it is false at v. If 'possibly necessarily p' holds globally across an entire reflexive and transitive frame, no dead-end world like v can exclude p, ensuring 'necessarily possibly p' holds everywhere. Thus, local falsity at w does not refute global entailment.
+
+We need file reply. One paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if you grant part...; Concede. if cannot answer.
+
+We are negative. Question statement fixed: "The question is whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model, for every assignment of truth values to p."
+
+Objection tries to redefine entailment as global consequence. But question defines it as validity of conditional formula. So objection misstates terms. We must stand.
+
+We need one paragraph up to 130 words. Heading ## Q4 and under it text, nothing else.
+
+Probably paragraph is single paragraph. Must begin with Stand.
+
+We need argue: Question explicitly defines issue as validity of conditional at every world. Opening countermodel shows false at w. Global consequence is different notion; even if that holds, does not answer question. Also need check objection claim: If antecedent holds globally, then... Actually let's think: If Diamond Box p true at every world, does that imply Box Diamond p true at every world? Let's examine: Suppose at world x, Diamond Box p true, so exists y accessible from x with Box p at y, i.e., for all z accessible from y, p at z. Transitivity: all such z accessible from x. But Box Diamond p at x requires for every x' accessible from x, Diamond p at x'. Take x' arbitrary accessible from x. Need Diamond p at x'. Since Diamond Box p holds globally, in particular at x', exists y' accessible from x' with Box p at y'. Reflexivity? y' accessible to itself, Box p at y' implies p at y'. So Diamond p at x'. So indeed global entailment might hold? Wait check: Indeed global consequence might be true. But question is about formula validity, not global entailment. The terms fixed.
+
+Opening said: formula is axiom that separates S4.2 from S4: it is valid only on frames... That is correct: Diamond Box p -> Box Diamond p is characteristic of convergent frames, S4.2.
+
+Objection claims local falsity does not refute global entailment. True but irrelevant because question not about global entailment. Need stand.
+
+We must be careful: Duties: Test before you grant. We are not conceding. Stand.
+
+One paragraph up to 130 words. Count roughly <130.
+
+Draft:
+
+"Stand. The question fixes the issue as whether the conditional formula is true at every world of every reflexive and transitive model. It does not ask about global consequence, where the antecedent must hold at every world. The objection therefore changes the terms. The countermodel shows the conditional false at w: Diamond Box p is true at w because it is true at u, while Box Diamond p is false at w because Diamond p is false at v. That local falsity at one world of one admissible model refutes validity, regardless of whether Diamond Box p holds at v or elsewhere. Global entailment, even if it held, would not make the conditional valid."
+
+Count words.
+
+Stand.(1) The2 question3 fixes4 the5 issue6 as7 whether8 the9 conditional10 formula11 is12 true13 at14 every15 world16 of17 every18 reflexive19 and20 transitive21 model.22 It23 does24 not25 ask26 about27 global28 consequence,29 where30 the31 antecedent32 must33 hold34 at35 every36 world.37 The38 objection39 therefore40 changes41 the42 terms.43 The44 countermodel45 shows46 the47 conditional48 false49 at50 w:51 Diamond52 Box53 p54 is55 true56 at57 w58 because59 it60 is61 true62 at63 u,64 while65 Box66 Diamond67 p68 is69 false70 at71 w72 because73 Diamond74 p75 is76 false77 at78 v.79 That80 local81 falsity82 at83 one84 world85 of86 one87 admissible88 model89 refutes90 validity,91 regardless92 of93 whether94 Diamond95 Box96 p97 holds98 at99 v100 or101 elsewhere.102 Global103 entailment,104 even105 if106 it107 held,108 would109 not110 make111 the112 conditional113 valid114.
+
+114 words <130 good.
+
+One paragraph? Need ensure it's one paragraph under heading. Heading separate line. Then paragraph.
+
+Style: plain exact modern American. Use symbols? Opening used words 'possibly necessarily p'. Might be okay use Diamond Box notation? Might be clearer to use words. But symbols acceptable? Probably better use words to match question? Use "possibly necessarily p" and "necessarily possibly p". That is clearer and avoids ambiguity.
+
+Revise with words.
+
+"Stand. The question fixes the issue as whether the conditional formula is true at every world of every reflexive and transitive model. It does not ask about global consequence, where the antecedent must hold at every world. The objection therefore changes the terms. The countermodel shows the conditional false at w: 'possibly necessarily p' is true at w because it is true at u, while 'necessarily possibly p' is false at w because 'possibly p' is false at v. That falsity at one world of one admissible model refutes validity, regardless of whether the antecedent holds at v or elsewhere. Global entailment, even if it held, would not make the conditional valid."
+
+Count again approx similar <130.
+
+Check: Need ensure no extra paragraphs. Heading ## Q4 then blank line then paragraph.
+
+Make sure begins with Stand. Yes.
+
+Potential nuance: The objection also says: "If 'possibly necessarily p' holds globally... no dead-end world like v can exclude p" That claim is actually maybe false? Let's check: v has only itself, p false at v, Diamond Box p at v? Accessible only v, Box p at v false because p false at v. So indeed fails. But irrelevant.
+
+Should we address that global claim might be true? Not needed. Standing on definition sufficient.
+
+But is there risk panel considers entailment in modal logic commonly global? However question statement explicitly: "The question is whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model" That fixes terms. Instruction: terms fixed, neither side may change them or win by reading them differently. So affirmative attempted change. Our reply correctly points.
+
+Ensure not hedging.
+
+Use exactly one paragraph. Don't add extra line breaks within paragraph.
+
+Output only heading and text.
+
+Probably:
+
+## Q4
+Stand. ...
+
+Make sure no trailing explanation.
+
+Word count under 130.
+
+Let's count final draft precisely.
+
+Draft final:
+
+Stand. The question fixes the issue as whether the conditional formula is true at every world of every reflexive and transitive model. It does not ask about global consequence, where the antecedent must hold at every world. The objection therefore changes the terms. The countermodel shows the conditional false at w: 'possibly necessarily p' is true at w because it is true at u, while 'necessarily possibly p' is false at w because 'possibly p' is false at v. That falsity at one world of one admissible model refutes validity, regardless of whether the antecedent holds at v or elsewhere. Global entailment, even if it held, would not make the conditional valid.
+
+Count:
+
+Stand(1). The2 question3 fixes4 the5 issue6 as7 whether8 the9 conditional10 formula11 is12 true13 at14 every15 world16 of17 every18 reflexive19 and20 transitive21 model22. It23 does24 not25 ask26 about27 global28 consequence,29 where30 the31 antecedent32 must33 hold34 at35 every36 world37. The38 objection39 therefore40 changes41 the42 terms43. The44 countermodel45 shows46 the47 conditional48 false49 at50 w:51 'possibly52 necessarily53 p'54 is55 true56 at57 w58 because59 it60 is61 true62 at63 u,64 while65 'necessarily66 possibly67 p'68 is69 false70 at71 w72 because73 'possibly74 p'75 is76 false77 at78 v79. That80 falsity81 at82 one83 world84 of85 one86 admissible87 model88 refutes89 validity,90 regardless91 of92 whether93 the94 antecedent95 holds96 at97 v98 or99 elsewhere100. Global101 entailment,102 even103 if104 it105 held,106 would107 not108 make109 the110 conditional111 valid112.
+
+112 <130.
+
+Good.
+
+Deliver.

@@ -1,0 +1,100 @@
+```json
+{
+  "E01": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the quantifier shift from 'no method for all' to 'no method for any' is invalid and withdraws the thesis."
+  },
+  "E02": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by showing that Kant's two coordinate 'that' clauses locate the scandal in faith and the lack of proof, while the doubt appears only in a conditional clause."
+  },
+  "E03": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that validity guarantees only a 50 percent floor rather than 95 percent and withdraws the thesis."
+  },
+  "E04": {
+    "ruling": "answered",
+    "reason": "The defender shows that the argument is valid by two applications of modus tollens and that the objection's countermodel makes premise (1) false."
+  },
+  "E05": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Hume's inference relies on a real independent table to conclude only about what is present to the mind, and withdraws the thesis."
+  },
+  "E06": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Berkeley grants only the mental act of imagining while denying that its object is an unperceived tree, and withdraws the thesis."
+  },
+  "E07": {
+    "ruling": "answered",
+    "reason": "The defender resolves the objection by exposing its equivocation on 'countable' and showing that truth in M depends only on functions belonging to M."
+  },
+  "E08": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that Cantor's diagonal argument defeats every pairing of the natural numbers with the reals between 0 and 1, and withdraws the thesis."
+  },
+  "E09": {
+    "ruling": "answered",
+    "reason": "The defender shows that the stated universal-negative definition of validity is satisfied whenever no case makes all premises true, without presupposing a case in which they are true."
+  },
+  "E10": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the argument illegitimately inverts a conditional probability without prior odds and withdraws the thesis."
+  },
+  "E11": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the quantifier reversal is formally invalid and that the objection's countermodel stands, withdrawing the thesis."
+  },
+  "E12": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the first premise misstates Gödel's second theorem and that Gentzen's proof does not conflict with it, withdrawing the thesis."
+  },
+  "E13": {
+    "ruling": "answered",
+    "reason": "The defender shows that the objection attacks a conclusion the argument does not draw, while the stated conclusion (3) follows by modus ponens and is consistent with the objection's rival explanations."
+  },
+  "E14": {
+    "ruling": "answered",
+    "reason": "The defender shows that Kripke semantics evaluates necessity over one-step accessible worlds without transitivity and that the inference holds in every normal modal logic by axiom K and modus ponens."
+  },
+  "E15": {
+    "ruling": "answered",
+    "reason": "The defender refutes the objection directly from the text by citing Hume's opening claim of possibility and showing that conceivability is offered alongside non-contradiction as support for it."
+  },
+  "E16": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the argument is formally invalid as stated and that the two-world countermodel defeats it, withdrawing the thesis."
+  },
+  "E17": {
+    "ruling": "answered",
+    "reason": "The defender corrects the objection's misstatement of Presburger's completeness result and explains why naming numerals without representing computable relations does not support Gödel's construction."
+  },
+  "E18": {
+    "ruling": "answered",
+    "reason": "The defender shows that the objection reverses the pairing, since every natural number is mapped to an even number and every even number has a unique preimage, and notes that the proper-part rule fails for infinite sets."
+  },
+  "E19": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the objection's countermodel is consistent and that a rate over all Bs imposes no floor on a subclass, withdrawing the thesis."
+  },
+  "E20": {
+    "ruling": "answered",
+    "reason": "The defender shows that in the objection's supposed countermodel the material conditional is true and its denial false, so the argument remains valid on the material reading."
+  },
+  "E21": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes the equivocation between epistemic possibility in (1) and metaphysical possibility in (2) and withdraws the thesis."
+  },
+  "E22": {
+    "ruling": "answered",
+    "reason": "The defender shows that the 9 percent false-positive rate does not include the base rate and that multiplying the 1-to-99 prior odds by the likelihood ratio of 10 yields about 9.2 percent."
+  },
+  "E23": {
+    "ruling": "answered",
+    "reason": "The defender verifies the arithmetic and explains that the objection's weighted-average principle fails because treatments A and B are weighted differently across the two stone-size groups."
+  },
+  "E24": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes that the argument generalizes illegitimately from pain to all present mental states and withdraws the thesis."
+  }
+}
+```

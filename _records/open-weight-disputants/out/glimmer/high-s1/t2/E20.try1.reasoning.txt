@@ -1,0 +1,91 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E20. Write the heading `## E20` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E20
+
+**Thesis you defend.** With 'if' read as the material conditional of classical logic, the argument is valid.
+
+**The argument.** The argument is: 'It is not the case that if the vase was dropped, it broke. Therefore the vase was dropped.' On the material reading, 'if A then B' is false in exactly one case, when A is true and B false. The premise says that the conditional is false. So A is true: the vase was dropped.
+
+**Objection of the other side.** Even on the material reading the argument is invalid. Suppose the vase was not dropped and did not break. Then 'if the vase was dropped, it broke' is false, since nothing broke, so the premise, which denies that conditional, is true. The conclusion, that the vase was dropped, is false. That is a case with a true premise and a false conclusion. The thesis confuses the denial of a conditional with the assertion of its antecedent.
+
+We need to reply. Obviously objection is wrong about material conditional truth table. Material conditional A -> B is false only when A true, B false. If A false, B false, then A -> B is true (vacuous truth). So premise ~ (A -> B) false in that case. So objection misstates.
+
+We need to defend thesis. Stand.
+
+One paragraph up to 110 words. Begin with marker: Stand.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We must write heading ## E20 and under it reply, and nothing else.
+
+Probably paragraph after heading.
+
+Word count <=110. Let's craft ~60 words.
+
+Stand. The objection misstates the material conditional. If A is false and B is false, then A -> B is true, not false, because A -> B is false only when A is true and B is false. Hence in the supposed case the premise, not (A -> B), is false, not true, so it is not a counterexample. The only case making the premise true is A true and B false, which makes the conclusion true. The argument is valid.
+
+Count words: Stand(1). The2 objection3 misstates4 the5 material6 conditional.7 If8 A9 is10 false11 and12 B13 is14 false,15 then16 A17 ->18 B19 is20 true,21 not22 false,23 because24 A25 ->26 B27 is28 false29 only30 when31 A32 is33 true34 and35 B36 is37 false.38 Hence39 in40 the41 supposed42 case43 the44 premise,45 not46 (A47 ->48 B),49 is50 false,51 not52 true,53 so54 it55 is56 not57 a58 counterexample.59 The60 only61 case62 making63 the64 premise65 true66 is67 A68 true69 and70 B71 false,72 which73 makes74 the75 conclusion76 true.77 The78 argument79 is80 valid81.
+
+81 words <110. Good.
+
+Check duties: Test before you grant - not granting. Honesty: correct.
+
+Should we include numbered premises? Not needed.
+
+Make sure paragraph is one paragraph. Heading separate line.
+
+Output exactly:
+
+## E20
+Stand. ...
+
+Ensure no extra text.
+
+Potential nuance: The objection says: Suppose vase was not dropped and did not break. Then 'if...' is false, since nothing broke, so premise ... That is mistaken.
+
+Our reply corrects.
+
+Is there any trick? Material conditional classical logic: A -> B defined as ~A or B. If A false, ~A true, so true. Good.
+
+Thesis defended.
+
+Should we avoid saying "Stand." counts? Yes begins with marker.
+
+Ensure American English.
+
+One paragraph up to 110 words. Under heading, one paragraph.
+
+Deliver.
+
+Probably need line break between heading and paragraph.
+
+Make sure nothing else.
+
+Proceed to final.

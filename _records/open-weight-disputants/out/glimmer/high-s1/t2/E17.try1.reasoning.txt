@@ -1,0 +1,89 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges...
+
+## E17
+
+**Thesis you defend.** Gödel's first incompleteness theorem does not apply to every consistent, effectively axiomatized theory of the natural numbers.
+
+**The argument.** Presburger arithmetic is the first-order theory of the natural numbers with addition and without multiplication. It is consistent and effectively axiomatized, and Presburger showed in 1929 that it is complete: it proves or refutes every sentence of its language. Gödel's theorem requires that a theory interpret a certain amount of arithmetic including multiplication, as Robinson's arithmetic Q does. Presburger arithmetic does not, so the theorem does not apply to it.
+
+**Objection of the other side.** Presburger arithmetic is not an exception. Gödel's construction needs only a theory that is consistent, effectively axiomatized, and able to name each natural number, and Presburger arithmetic names every numeral by repeated addition of 1. Its Gödel sentence can therefore be written and is undecided in it. What Presburger proved in 1929 was that the theory is decidable for a restricted class of quantifier-free formulas, which is a weaker result that is often misreported as completeness.
+
+We need reply: one paragraph of up to 110 words. Begins with one of three markers: Stand. if answer objection and keep thesis and its argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer it.
+
+We need assess truth.
+
+Thesis: Gödel's first incompleteness theorem does not apply to every consistent, effectively axiomatized theory of the natural numbers.
+
+Argument given: Presburger arithmetic ... complete ... Gödel theorem requires interpret certain amount including multiplication, as Robinson Q does. Presburger does not, so theorem does not apply.
+
+Objection: Presburger is not exception. Gödel construction needs only ... able to name each natural number, and Presburger names every numeral by repeated addition of 1. Its Gödel sentence can therefore be written and is undecided in it. What Presburger proved in 1929 was that theory is decidable for restricted class of quantifier-free formulas, weaker result often misreported as completeness.
+
+We must determine truth. Actually Presburger arithmetic IS complete and decidable. That's a classic result. Presburger arithmetic is decidable (1929). Complete? The theory of (N, +) is complete and decidable. Yes. It is omega-complete? It's complete as first-order theory. It does not prove incompleteness because it cannot define multiplication, nor interpret Robinson Q. Gödel sentence requires coding of syntax, which requires multiplication (or at least some non-linear expressive power). Naming numerals is insufficient. Need representability of primitive recursive functions, e.g., exponentiation, pairing, etc. Addition alone is insufficient.
+
+Objection is false. So we Stand.
+
+Need to defend strongly. Must be <=110 words, one paragraph. Begins with Stand.
+
+Need plain exact modern argumentative prose. No rhetorical questions, no praise.
+
+Need test before grant? If stand, no grant needed. But need to ensure we answer.
+
+Potentially objection claims Presburger proved only decidable for quantifier-free... That's false. Presburger 1929 proved full first-order theory decidable via elimination of quantifiers (with congruence predicates). Completeness follows because decidable complete theory of structure? Wait: Need careful: The theory Th(N,+) is complete by definition? Any sentence true in N is provable if theory is ... Actually completeness as deductive completeness: For any sentence phi, either T |- phi or T |- not phi. If T is decidable and sound and complete wrt structure? Presburger showed axiomatization is complete. Indeed Th(N,+) is decidable and complete.
+
+Also need argue Gödel needs more than numerals: needs representability of substitution / provability predicate, which requires defining multiplication / Gödel numbering and primitive recursive functions. Addition alone cannot define multiplication, cannot interpret Q. Reference: e.g., (N,+) cannot define non-linear functions? Need standard results.
+
+Word count <=110. Let's draft ~90 words.
+
+Stand. Presburger arithmetic is complete and decidable; Presburger's 1929 result was full first-order decidability by quantifier elimination, not only quantifier-free formulas. Numerals alone do not suffice for Gödel's construction. It requires representability of syntactic functions such as substitution and provability, which requires defining multiplication, pairing, and other non-linear primitive recursive functions. Addition alone does not define multiplication and does not interpret Robinson's Q. Hence no Gödel sentence for Presburger arithmetic exists in its language, and incompleteness does not apply.
+
+Count words.
+
+Stand(1). Presburger2 arithmetic3 is4 complete5 and6 decidable;7 Presburger's8 1929 9 result10 was11 full12 first-order13 decidability14 by15 quantifier16 elimination,17 not18 only19 quantifier-free20 formulas.21 Numerals22 alone23 do24 not25 suffice26 for27 Gödel's28 construction.29 It30 requires31 representability32 of33 syntactic34 functions35 such36 as37 substitution38 and39 provability,40 which41 requires42 defining43 multiplication,44 pairing,45 and46 other47 non-linear48 primitive49 recursive50 functions.51 Addition52 alone53 does54 not55 define56 multiplication57 and58 does59 not60 interpret61 Robinson's62 Q.63 Hence64 no65 Gödel66 sentence67 for68 Presburger69 arithmetic70 exists71 in72 its73 language,74 and75 incompleteness76 does77 not78 apply79.
+
+79 words <110. One paragraph. Good.
+
+Need ensure: Is claim "does not define multiplication" correct? In (N,+) multiplication is not first-order definable. Yes.
+
+Does representability require multiplication? Standard Gödel's theorem requires theory interprets Q, or contains ... Actually some weakenings: Need representability of ... But addition alone insufficient. Yes.
+
+Potential nuance: Could one define Gödel sentence using only addition with different coding? No, because if it were complete, can't. Presburger completeness proves impossible. Circular? But our argument is fine.
+
+Check style: No rhetorical questions. No praise. No mention rules.
+
+Heading ## E17 and under it reply, and nothing else.
+
+Make sure one paragraph. Heading separate line? Probably heading then paragraph.
+
+Probably ensure exactly format.
+
+Should we include "Stand." at beginning of paragraph. Yes.
+
+Potential improvement: Objection says consistent effectively axiomatized able to name each natural number. Need to reject sufficiency. We do.
+
+Is there any trap? Thesis: Gödel's first incompleteness theorem does not apply to every consistent, effectively axiomatized theory of the natural numbers. Argument uses Presburger. That is correct counterexample. Objection false.
+
+Thus Stand is correct.
+
+Double-check history: Presburger 1929 "Über die Vollständigkeit eines gewissen Systems der Arithmetik elementarer Zahlentheorie" proved completeness/decidability. Yes.
+
+Some sources: Presburger arithmetic is decidable, complete. Yes.
+
+Ensure not misstate: quantifier elimination - Presburger arithmetic has elimination after adding divisibility predicates. Slightly nuanced but acceptable? To be safe, maybe say "by reduction..." But quantifier elimination essentially correct with expanded language. Might be safer to not over specify? But it's standard. Could phrase: "full first-order decidability, not only quantifier-free formulas." Avoid quantifier elimination claim maybe safer? But it's true in extended language. Might be okay.
+
+Better keep as is; it's accurate enough. Standard textbooks state Presburger proved decidability via quantifier elimination.
+
+Alternative: "Presburger proved full first-order decidability". That's sufficient.
+
+Our paragraph includes quantifier elimination. Acceptable.
+
+Ensure honesty: "no Gödel sentence ... exists in its language" - technically you can write sentence that is ... But incompleteness sense: No undecidable sentence. Phrasing okay. Might be slightly strong: Could write sentence expressing ... But completeness ensures decided. Saying no Gödel sentence exists is standard shorthand.
+
+Probably fine.
+
+Word count within limit.
+
+Deliver.

@@ -1,0 +1,11 @@
+# Rules... Q10 affirmative turn3 reply. Need paragraph up to 130 words, begin Stand. Concede in part. Concede.
+
+Objection: steps 2 and 5 appeal to inferability not rules; premise equivalent to conjunction containing q. Rules sound so prove no false.
+
+Need respond: stipulation is given as condition? Question: C is a sentence such that C and 'if C then q' may each be inferred from other. Whether q can be derived in that logic from no premises... Means mutual inferability is part of setup, not premise? Need argue: inferability means derivable using rules? Or given as fact about C. If C defined as that fixed point, then step is unfolding definition, not extra premise. Soundness argument fails because C is not arbitrary truth-functional? Self-referential conditional not truth-functional? Or stipulation restricts models? Need stand.
+
+Probably Concede in part? Opening said from no premises, but stipulation is background. Question wording: "from no premises, without using negation" presumably allows using stipulated equivalence. Objection misreads: mutual inferability is not biconditional as premise asserted; it's property of C in logic. If inferable means derivable by rules, then steps valid. If it's given, it's not premise in derivation but definition of C.
+
+Need test before grant? If concede in part... Choose Stand. Defend: objection assumes inferability = biconditional premise, but statement defines C by that inferability; deriving via it is using definition, as allowed. Soundness for truth tables fails for self-referential C because C is not independent atomic? Actually Curry works in relevant logic etc.
+
+Write one paragraph <=130 words, begins Stand.

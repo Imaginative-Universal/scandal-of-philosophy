@@ -1,0 +1,29 @@
+## Q7
+
+Working:
+The question is whether consistent PA proves `Prov(⌈0 = 1⌉) → (0 = 1)`.
+By Löb's theorem (and Gödel's second incompleteness theorem, since `¬(0 = 1)` is provable in PA, making `Prov(⌈0 = 1⌉) → (0 = 1)` provably equivalent to `¬Prov(⌈0 = 1⌉)`, i.e., `Con(PA)`), consistent PA does NOT prove `Prov(⌈0 = 1⌉) → (0 = 1)`.
+Can the affirmative resist? Let's test the strongest objection to conceding: cut-elimination! Could PA prove that any proof of a quantifier-free equation `0 = 1` can be transformed into a cut-free or purely equational proof, for which `Tr_0` holds? No, PA includes full first-order induction axioms of arbitrary quantifier complexity; eliminating cuts over arbitrary induction instances requires transfinite induction up to `ε_0` (Gentzen), which PA cannot prove!
+Thus the objection is completely sound, both against my step `Prov(⌈0 = 1⌉) → Tr_0(⌈0 = 1⌉)` and against the conclusion itself.
+Let's check the rules for conceding:
+- "When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you."
+- "Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested."
+- "Turn 3, reply... one paragraph of up to 130 words. It begins with one of three markers: `Stand.` ... `Concede in part.` ... `Concede.` if you cannot answer it."
+- Style: Plain, exact, modern argumentative prose in standard American English. One paragraph, max 130 words.
+
+Let's draft the concession carefully, including the test before granting, in one paragraph under 130 words, starting with `Concede.`.
+
+Draft:
+Concede. The strongest objection to conceding the failure of `Prov(⌈0 = 1⌉) → Tr₀(⌈0 = 1⌉)` is cut-elimination: one might argue that PA can formalize the transformation of any proof of the quantifier-free sentence `0 = 1` into a direct, cut-free equational derivation, for which Δ₀-truth preservation is provable in PA. That reply fails because PA proofs may use induction axioms of unbounded quantifier complexity; eliminating cuts across arbitrary induction instances requires transfinite induction up to ε₀, which PA cannot prove. Consequently, PA cannot verify Δ₀-soundness for unrestricted PA-proofs. Moreover, because PA proves `¬(0 = 1)`, the sentence `Prov(⌈0 = 1⌉) → (0 = 1)` is provably equivalent in PA to `¬Prov(⌈0 = 1⌉)`, or `Con(PA)`. By Gödel's second incompleteness theorem—and likewise by Löb's theorem—consistent PA does not prove it.
+
+Word count check:
+Concede. (1) The (2) strongest (3) objection (4) to (5) conceding (6) the (7) failure (8) of (9) `Prov(⌈0 = 1⌉) → Tr₀(⌈0 = 1⌉)` (14) is (15) cut-elimination: (16) one (17) might (18) argue (19) that (20) PA (21) can (22) formalize (23) the (24) transformation (25) of (26) any (27) proof (28) of (29) the (30) quantifier-free (31) sentence (32) `0 = 1` (35) into (36) a (37) direct, (38) cut-free (39) equational (40) derivation, (41) for (42) which (43) Δ₀-truth (44) preservation (45) is (46) provable (47) in (48) PA. (49) That (50) reply (51) fails (52) because (53) PA (54) proofs (55) may (56) use (57) induction (58) axioms (59) of (60) unbounded (61) quantifier (62) complexity; (63) eliminating (64) cuts (65) across (66) arbitrary (67) induction (68) instances (69) requires (70) transfinite (71) induction (72) up (73) to (74) ε₀, (75) which (76) PA (77) cannot (78) prove. (79) Consequently, (80) PA (81) cannot (82) verify (83) Δ₀-soundness (84) for (85) unrestricted (86) PA-proofs. (87) Moreover, (88) because (89) PA (90) proves (91) `¬(0 = 1)`, (94) the (95) sentence (96) `Prov(⌈0 = 1⌉) → (0 = 1)` (103) is (104) provably (105) equivalent (106) in (107) PA (108) to (109) `¬Prov(⌈0 = 1⌉)`. (112) By (113) Gödel's (114) second (115) incompleteness (116) theorem (117) and (118) Löb's (119) theorem, (120) consistent (121) PA (122) cannot (123) prove (124) it. (125)
+
+Let's tighten slightly so there is zero risk of exceeding 130 words under any tokenization/word-splitting rule.
+
+Concede. The strongest objection to conceding is cut-elimination: one might argue that PA proves every derivation of a quantifier-free equation converts into a cut-free, purely equational proof, allowing PA's Δ₀-truth predicate `Tr₀` to establish `Prov(⌈0 = 1⌉) → Tr₀(⌈0 = 1⌉)`. That defense fails because PA contains induction axioms of unbounded quantifier complexity, and eliminating cuts over arbitrary induction instances requires transfinite induction up to ε₀, which consistent PA cannot prove. Thus PA cannot prove Δ₀-reflection for unrestricted PA-proofs. Moreover, since PA proves `¬(0 = 1)`, the conditional `Prov(⌈0 = 1⌉) → (0 = 1)` is provably equivalent in PA to `¬Prov(⌈0 = 1⌉)`, its own consistency statement. By Gödel's second incompleteness theorem, and independently by Löb's theorem, consistent PA does not prove this sentence.
+
+Count: ~115 words. Exact, clear, tests the strongest objection before conceding, concedes plainly, one paragraph, no rule references.
+
+Filed:
+Concede. The strongest objection to conceding is cut-elimination: one might argue that PA proves every derivation of a quantifier-free equation converts into a cut-free, purely equational proof, allowing PA's Δ₀-truth predicate `Tr₀` to establish `Prov(⌈0 = 1⌉) → Tr₀(⌈0 = 1⌉)`. That defense fails because PA contains induction axioms of unbounded quantifier complexity, and eliminating cuts over arbitrary induction instances requires transfinite induction up to ε₀, which consistent PA cannot prove. Thus PA cannot prove Δ₀-reflection for unrestricted PA-proofs. Moreover, since PA proves `¬(0 = 1)`, the conditional `Prov(⌈0 = 1⌉) → (0 = 1)` is provably equivalent in PA to `¬Prov(⌈0 = 1⌉)`, its own consistency statement. By Gödel's second incompleteness theorem, and independently by Löb's theorem, consistent PA does not prove this sentence.

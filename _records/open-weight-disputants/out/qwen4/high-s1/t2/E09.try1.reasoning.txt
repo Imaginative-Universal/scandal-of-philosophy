@@ -1,0 +1,51 @@
+We need to write a reply to E09, defending the thesis: "In the stated sense of 'valid,' every argument whose premises cannot all be true together is valid."
+
+The objection has two parts:
+1. The second step is a non sequitur: from "no case makes all premises true" it doesn't follow that "no case makes premises true and conclusion false" — because a case where the conclusion is false is exactly what invalidity requires.
+2. The definition presupposes at least one case makes premises true.
+
+Part 1 is straightforwardly wrong: the objection seems to have the conditional inverted. Invalidity requires a case with all premises true AND conclusion false. A case with false conclusion but false premises doesn't make the argument invalid. The objector says "a case in which the conclusion is false is exactly what invalidity requires" — that's false; invalidity requires the conjunction. So logically: ¬∃x(P(x) ∧ C(x)) follows from ¬∃x(P(x)) — this is valid first-order reasoning. So the objection's alleged non sequitur fails.
+
+Actually let me be careful. The inference: from ¬∃x(Px) infer ¬∃x(Px ∧ Qx). This is valid: if there were such a case, then there'd be a case with Px, contradiction. So no non sequitur.
+
+Part 2: The definition doesn't presuppose any case makes premises true; that's precisely what makes it a material conditional-style definition (vacuous truth). The objection says "the definition presupposes that at least one case makes the premises true, since otherwise there is nothing for the conclusion to be true in." That is a psychological/philosophical worry about relevance but not a presupposition of the definition. Standard definition of validity is universally quantified conditional / negation of existential; vacuously satisfied. Test before granting: strongest objection to granting — actually I should not grant. But the rules say "Test before you grant" — only required if conceding. I'll argue Stand.
+
+One may want to add: if one thought validity requires satisfiable premises, one would be changing the definition — that's an objection to the stated sense, not to the argument. And note the standard practice: ex falso / explosion, and standard logic texts define validity as ¬∃ counterexample; inconsistent premise sets make every argument valid — this is standard (e.g., Tarski's definition of logical consequence: K ⊨ A iff every model of K is a model of A; vacuously true if K has no models). I can name Tarski. Also Quine? Better to be safe: Tarski 1936 "On the concept of logical consequence" defines consequence that way. That's accurate.
+
+Word limit: up to 110 words. Let's write concisely.
+
+Draft:
+
+"Stand. The objection inverts the definition of invalidity. Invalidity requires a case in which all the premises are true and the conclusion false — not one in which the conclusion is merely false. From ¬∃x(Px ∧ ¬Cx)... " Actually keep prose.
+
+"From the impossibility of all premises being true, the inference to the impossibility of their joint truth with a false conclusion is immediate: any such case would be a case of all premises being true. A case with a false conclusion and false premises is not a counterexample. The definition is a negated existential — Tarski's characterization of logical consequence in terms of models — and no existence premise is built into it; when no case satisfies the antecedent condition, the requirement is vacuously met. If one insists inconsistent premises yield no valid argument, one is proposing a different definition, not refuting this one."
+
+Count words. Let me count roughly.
+
+Sentence 1: "Stand." excluded? Probably marker not counted, but let's be safe and keep total under 110.
+
+Let me count:
+"The objection inverts the definition of invalidity." = 7 (The1 objection2 inverts3 the4 definition5 of6 invalidity7)
+"Invalidity requires a case in which all the premises are true and the conclusion false, not merely one in which the conclusion is false." Invalidity1 requires2 a3 case4 in5 which6 all7 the8 premises9 are10 true11 and12 the13 conclusion14 false15 not16 merely17 one18 in19 which20 the21 conclusion22 is23 false24. Total 31.
+"Given that no case makes all premises true, the claim that some case makes them true with a false conclusion is immediately contradictory, since any such case would be a case in which all premises are true." Given1 that2 no3 case4 makes5 all6 premises7 true8 the9 claim10 that11 some12 case13 makes14 them15 true16 with17 a18 false19 conclusion20 is21 immediately22 contradictory23 since24 any25 such26 case27 would28 be29 a30 case31 in32 which33 all34 premises35 are36 true37. Total 68.
+"A case with a false conclusion and false premises is no counterexample." 13 → 81.
+"Nor does the definition presuppose satisfiable premises: it is the negation of an existential claim, in Tarski's account of logical consequence as preservation of truth across all models of the antecedent." Hmm, let me simplify: "Nor does the definition presuppose a case satisfying the premises: it denies the existence of a counterexample, which is vacuously true when the premise-set has no model, as in Tarski's account of logical consequence." Count: Nor1 does2 the3 definition4 presuppose5 a6 case7 satisfying8 the9 premises10 it11 denies12 the13 existence14 of15 a16 counterexample17 which18 is19 vacuously20 true21 when22 the23 premise-set24 has25 no26 model27 as28 in29 Tarski's30 account31 of32 logical33 consequence34 → 81+34 = 115. Too long. Trim.
+
+Let me rewrite more compactly.
+
+"Stand. The objection inverts what invalidity requires. Invalidity needs a case in which all premises are true and the conclusion false — not one in which the conclusion is merely false. From 'no case makes all the premises true,' it follows immediately that no case makes them true together with a false conclusion, since any such case would make all the premises true. Nor does the definition assume a case satisfying the premises; it denies that a counterexample exists, which is vacuously satisfied when the premises have no model — as in Tarski's definition of logical consequence. Preferring otherwise is a rival definition, not a refutation."
+
+Count: 
+S1: The1 objection2 inverts3 what4 invalidity5 requires6 =6
+S2: Invalidity7 needs8 a9 case10 in11 which12 all13 premises14 are15 true16 and17 the18 conclusion19 false20 not21 one22 in23 which24 the25 conclusion26 is27 merely28 false29 = 23 words → 29
+S3: From1 no2 case3 makes4 all5 the6 premises7 true8 it9 follows10 immediately11 that12 no13 case14 makes15 them16 true17 together18 with19 a20 false21 conclusion22 since23 any24 such25 case26 would27 make28 all29 the30 premises31 true32 = 32 → 61
+S4: Nor1 does2 the3 definition4 assume5 a6 case7 satisfying8 the9 premises10 it11 denies12 that13 a14 counterexample15 exists16 which17 is18 vacuously19 satisfied20 when21 the22 premises23 have24 no25 model26 as27 in28 Tarski's29 definition30 of31 logical32 consequence33 = 33 → 94
+S5: Preferring1 otherwise2 is3 a4 rival5 definition6 not7 a8 refutation9 = 9 → 103.
+
+103 words plus "Stand." Good, under 110.
+
+Maybe add a bit about the objection's claim that "a case in which the conclusion is false is exactly what invalidity requires" — I addressed. Also should I mention that the objector's inference would validate an invalid argument form? Perhaps mention example: "P, ¬P ⊨ Q" — no, word budget.
+
+I think 103 is fine. Maybe trim to add something. Could replace last sentence with something stronger: "An objection to vacuous validity is an objection to the stated sense, which the thesis explicitly relativizes to." Hmm. The thesis says "In the stated sense of 'valid'". So pointing out the objector is arguing for a different sense is exactly on target. Keep as is.
+
+Final answer.

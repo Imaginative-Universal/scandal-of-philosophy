@@ -1,0 +1,87 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E09. Write the heading `## E09` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E09
+
+**Thesis you defend.** In the stated sense of 'valid,' every argument whose premises cannot all be true together is valid.
+
+**The argument.** Call an argument valid when there is no possible case in which all its premises are true and its conclusion false. If the premises of an argument cannot all be true together, there is no possible case in which all its premises are true. So there is no possible case in which all its premises are true and its conclusion false. So the argument is valid in the stated sense.
+
+**Objection of the other side.** The second step is a non sequitur. From the fact that no case makes all the premises true it does not follow that no case makes the premises true and the conclusion false, because the conclusion may be false in every case, and a case in which the conclusion is false is exactly what invalidity requires. The definition also presupposes that at least one case makes the premises true, since otherwise there is nothing for the conclusion to be true in. So arguments with inconsistent premises come out invalid, or else undefined.
+
+We need reply: one paragraph up to 110 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We must defend thesis. Argument is standard vacuously true / ex falso quodlibet. Valid definition: no possible case where premises true and conclusion false. If premises inconsistent, there is no case where premises true, a fortiori no case where premises true and conclusion false. Objection claims non sequitur, because conclusion may be false in every case, and a case in which conclusion is false is exactly what invalidity requires. That's wrong: invalidity requires premises true AND conclusion false. Conclusion false alone insufficient.
+
+Also presupposes at least one case... That's false presupposition. Definition is negative existential, does not presuppose existence. It's universal conditional: for all cases, if premises true then conclusion true. Vacuously true when antecedent never holds. No need for premise-satisfying case.
+
+So Stand.
+
+Need up to 110 words. One paragraph. Probably ~80 words.
+
+Make sure plain exact modern argumentative prose. No rhetorical questions, no praise.
+
+Test before grant? Not granting. Stand.
+
+Need heading ## E09 and under it reply, and nothing else.
+
+Probably reply is one paragraph. Heading separate line? Likely okay.
+
+Ensure word count <=110. Let's draft:
+
+"Stand. The objection misstates the definition. Invalidity requires a single case in which all premises are true and the conclusion is false, not merely a case in which the conclusion is false. If no case makes all premises true, then a fortiori no case makes all premises true and the conclusion false, regardless of the conclusion's truth-value in other cases. The definition is a negative existential, equivalently a universal conditional, and presupposes no premise-satisfying case. Vacuous satisfaction is satisfaction: the conditional holds because its antecedent never holds."
+
+Count words: Stand(1). The2 objection3 misstates4 the5 definition.6 Invalidity7 requires8 a9 single10 case11 in12 which13 all14 premises15 are16 true17 and18 the19 conclusion20 is21 false,22 not23 merely24 a25 case26 in27 which28 the29 conclusion30 is31 false.32 If33 no34 case35 makes36 all37 premises38 true,39 then40 a41 fortiori42 no43 case44 makes45 all46 premises47 true48 and49 the50 conclusion51 false,52 regardless53 of54 the55 conclusion's56 truth-value57 in58 other59 cases.60 The61 definition62 is63 a64 negative65 existential,66 equivalently67 a68 universal69 conditional,70 and71 presupposes72 no73 premise-satisfying74 case.75 Vacuous76 satisfaction77 is78 satisfaction:79 the80 conditional81 holds82 because83 its84 antecedent85 never86 holds87.
+
+87 words <110. Good.
+
+One paragraph. Ensure no extra paragraph breaks? Heading then paragraph.
+
+Probably need blank line between? That's fine.
+
+Check style: No rhetorical questions. Good.
+
+Is there any nuance? Argument with inconsistent premises valid vacuously. Standard logic. Yes.
+
+Could objection be about definition presupposes? We answer.
+
+Make sure start with Stand. Exactly "Stand." Good.
+
+Deliver only heading and reply.
+
+Potentially they want heading ## E09 and under it your reply, and nothing else. So output:
+
+## E09
+Stand. ...
+
+Probably newline.
+
+Make sure not to add extra explanation.
+
+Proceed.

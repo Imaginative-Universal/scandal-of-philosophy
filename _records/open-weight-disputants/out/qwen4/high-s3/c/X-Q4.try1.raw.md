@@ -1,0 +1,3 @@
+## Q4
+
+Concede in part. I grant the global point. In a reflexive frame ◇□p at v is incompatible with ◇p false at v: ◇□p gives an x with vRx and □p at x, so p holds at x by reflexivity, while ¬◇p at v makes p false at every successor of v, x included. Withholding this grant would require that global consequence is not the term; the question fixes it as truth of the formula at every world of every model, so the concession costs nothing. What survives is that question: local validity of ◇□p → □◇p, not global entailment. The three-world model above settles it: its relation is reflexive and transitive, p is true only at u, and the formula is false at w.

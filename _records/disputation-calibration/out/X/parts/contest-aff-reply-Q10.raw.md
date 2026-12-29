@@ -1,0 +1,14 @@
+## Q10
+
+Working:
+The negative argues that mutual inferability of C and 'if C then q' is a disguised premise (like a biconditional C <-> (C -> q)) rather than an inference rule, and that the logic only has three rules (MP, CP, Contraction), which are sound for 2-valued truth tables.
+Let's check the question wording carefully:
+"The logic has modus ponens, conditional proof, and contraction (from 'if A then, if A then B' infer 'if A then B'). C is a sentence such that C and 'if C then q' may each be inferred from the other, where q is any sentence at all. The question is whether q can be derived in that logic from no premises, without using negation and without the principle that a contradiction implies everything."
+Notice:
+1) "The logic has modus ponens..." does not say "has ONLY modus ponens..."; moreover, "C and 'if C then q' may each be inferred from the other" explicitly characterizes their relationship in terms of *inference* (rules of inference / interderivability, such as naive truth/comprehension rules T-in and T-out, or definitional expansion/contraction), NOT as an object-language biconditional premise! Indeed, the object language isn't even given a biconditional connective, nor modus ponens for biconditionals—if it were a premise, you would need rules to unpack it, or two conditional premises 'if C then (if C then q)' and 'if (if C then q) then C'. The statement specifically says "may each be inferred from the other", which by definition makes those two transitions valid inference steps in the system under consideration, not undischarged object-language premises.
+2) Why do two-valued truth tables fail? Because adding a self-referential sentence C with those inference rules breaks soundness for classical two-valued truth-value assignments (there is no truth value for C when q is false: if q=F, C->q is ~C, so C and ~C would have to have the same truth value). That is the entire point of Curry's paradox!
+
+Let's draft a crisp, exact 1-paragraph reply under 130 words starting with `Stand.`.
+
+Filed:
+Stand. The objection conflates a rule of inference with an undischarged premise. The question does not supply an object-language biconditional premise—indeed, the logic lacks biconditional elimination—nor two conditional premises. Instead, it stipulates that *C* and 'if *C* then *q*' "may each be inferred from the other." By the fixed terms of the question, those transitions are licensed inference steps (analogous to naive truth or comprehension rules in Curry's paradox), not premises waiting to be discharged. The appeal to two-valued truth tables begs the question: Modus Ponens, Conditional Proof, and Contraction preserve truth on every valuation, yet no two-valued valuation can validate the stipulated inference rules for *C* when *q* is false, because *C* and 'if *C* then *q*' then take opposite truth values. All assumptions are discharged, so *q* is derived from no premises.

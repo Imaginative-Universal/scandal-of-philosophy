@@ -1,0 +1,69 @@
+We need to reply to the objection. The objection: the seven day-descriptions partition-cover families with at least one boy; each two-boy family counted twice, so aggregating gives 1/3, hence 13/27 is an artifact of double counting.
+
+Our reply: The condition in the statement is a single specific event E ("at least one boy born on Tuesday"), not a disjunction over days. The conditional probability given a specified event is that event's ratio; averaging the seven ratios 13/27 weighted... Actually let's check: the negative's aggregation: sum over days d of |E_d| = 7 × 27 = 189 = number of (family, day) pairs where the family has a boy born on day d. Families with at least one boy: 147 families... wait let's compute: families with at least one boy = 3 of 4 sex combos = 3/4 × 196 = 147. Each two-boy family (49) has... hmm, careful. Actually a two-boy family could have a boy born on multiple days. The number of (family, day) incidences = for each family with at least one boy, the number of days on which some boy is born. Total = sum over 7 days of 27 = 189. Number of families with at least one boy = 147. So the average number of days per family = 189/147 = 1.2857..., not 2. Because a two-boy family is counted once for each day on which either boy was born; families with two boys born on different days are counted twice. Actually the negative's claim "a two-boy family usually falls under two of the seven descriptions, once for each son" — that's correct: a two-boy family with boys on different days falls under two descriptions. But then they say counted once the answer is 1/3. Let's check: the negative computes 49/147 = 1/3 as the proportion of two-boy families among families with at least one boy. That's a different question: P(both boys | at least one boy) = 1/3, indeed correct (3 sex combos: BB, BG, GB → 1/3). But the drawn family is not drawn uniformly from that set weighted that way; it's drawn by first selecting a description... no. The problem says: families are drawn at random from all families that have at least one Tuesday boy. That's uniform over the 27 outcomes in E, giving 13/27.
+
+Key rebuttal: The negative's aggregation is an averaging over descriptions, i.e., a mixture: (1/7)Σ_d P(two boys | at least one boy born on d) = (1/7)(7 × 13/27) = 13/27. Wait, that gives 13/27, not 1/3! Because each E_d has same size 27 and same count 13. So the average of the seven conditional probabilities is 13/27, not 1/3. The 1/3 comes from a different weighting: pooling counts of families with at least one boy across days — but that pooling weights families by the number of days they satisfy, and moreover it uses "at least one boy" which is a different (weaker) event than "at least one Tuesday boy". So the negative conflates P(BB | at least one boy) = 1/3 with the question's probability.
+
+So the strongest reply: The negative's "counted once" step changes the conditioning event. The question fixes E = at least one boy born on Tuesday. The seven day-descriptions do not "cover" E; E is one description. Even if one pooled over all seven descriptions counting each family once, the resulting event would be "at least one boy" (any day), whose probability is 1/3 — but that is not the event stated, and pooling also double-counts unless families are given weight 1/k. And crucially, weighting families by 1/k (the number of descriptions they satisfy) gives 13/27, not 1/3: Σ over families of weight = number of (family, day) incidences... hmm let's compute properly.
+
+If we take the uniform distribution over pairs (family outcome, day) satisfying the description — i.e., over the 189 pairs — and then collapse each family to weight 1/k where k is the number of descriptions it satisfies, we get: total weight = Σ over families with ≥1 boy of 1 = 147. Total "two-boy" weight = 49. So 49/147 = 1/3. Hmm! So that collapsed distribution does give 1/3. Interesting — so the negative's procedure is internally coherent as a different sampling scheme.
+
+Wait, but is that right? Under the pair-uniform distribution over 189 (family, day) incidences, each family appears k times. Collapsing to 1/k each gives weight 1 per family with at least one boy — uniform over the 147 families with at least one boy — yielding 49/147 = 1/3. Yes. So the negative's answer 1/3 corresponds to conditioning on "at least one boy" (any day), not on "at least one Tuesday boy."
+
+Hmm, but that's just a restatement: P(BB | at least one boy) = 1/3. Right, trivially. So the negative is really just saying the question should have been asked without the day. That's a change in the terms, which the rules forbid.
+
+But wait — there's a subtlety worth noting: is it a coincidence that the day-averaging gives 13/27? No: the mixture over descriptions with equal weights (1/7 each) gives 13/27 since all seven conditionals equal 13/27. The negative's "count once" is not the mixture; it's the collapse, which reweights to the coarser event.
+
+Also, a key point about the double counting: the negative says a two-boy family is "usually" counted under two descriptions. Actually more precisely: two-boy families with boys born on distinct days count under 2; two-boy families with both boys on Tuesday count under 1. The "excess" claim: 189 = 2×49-ish... let's compute incidences by type: two-boy families: 49 families; boys' days: both Tuesday: 1 family... wait days are 7 each: number of two-boy families = 49 outcomes? No — outcomes for two boys: 7×7 = 49 (day of elder, day of younger). Each such outcome has incidences: if days equal, k=1; else k=2. So incidences from two-boy families = 7×1 + 42×2 = 7 + 84 = 91. One-boy families: 147 − 49 = 98 families, each has k=1 → 98 incidences. Total = 91 + 98 = 189 = 7×27. ✓.
+
+So the excess over 147 is 42 = number of two-boy families with boys on distinct days. The negative says this double counting is the source of the "excess" of 13/27 over 1/3. But the point: the question's condition is a single description, not a pool. The correct comparison: within E (27 outcomes), P(BB) = 13/27. The double-counting objection targets a pooling operation the question does not perform.
+
+Another angle: the negative's claim "every family with a boy has a boy born on some day" — true, but the drawn family is not "drawn from families with at least one boy"; it's drawn from families with a Tuesday boy. If the negative's logic held, we could equally condition on "at least one boy born on Wednesday" and then argue by the same pooling that the answer is 1/3; but each conditioning event has measure 27/196 and the answer within each is 13/27. Conditioning is not transitive under disjunction: P(A|B∨C) ≠ weighted average of P(A|B) and P(A|C) unless weights are the probabilities of B and C — and here B∨C over the seven days is "at least one boy," and P(BB | at least one boy) = 1/3, which is a mixture of the seven 13/27's? That can't be, since a mixture of equal values is that value. Contradiction!
+
+Let me check: Is P(BB | ∪_d E_d) equal to a weighted average of P(BB|E_d)? No — in general conditioning on a union is not the average of conditionings on the parts. Here's the crux. Let's verify: P(BB ∧ ∪E_d) = P(BB) = 1/4 (both boys, days irrelevant... wait P(both boys) = 1/4). P(∪E_d) = P(at least one boy) = 3/4. So 1/3. Meanwhile each P(E_d) = 27/196, and Σ P(E_d) = 189/196 = 27/28 ≠ 3/4 = 147/196. So the E_d are not disjoint; Σ P(E_d) = 27/28 overcounts. Indeed the union's probability 147/196 < 27/28. So the negative's "cover exactly" is right about coverage but the counting 189 vs 147 shows overlap. And the mixture of the seven conditionals weighted by P(E_d) gives Σ P(BB ∧ E_d)/Σ P(E_d) = (7 × 13/196)/(189/196) = 91/189 = 13/27. That's not the conditional on the union. So indeed, conditioning on a union is not the mixture of conditionings on the parts — a standard fact.
+
+Good, so we have a crisp, strong reply: the negative's aggregation is invalid because conditioning on a disjunction is not the average of the conditionings on the disjuncts, and the disjuncts here overlap (Σ P(E_d) = 27/28 > P(∪E_d) = 3/4). And the question doesn't ask about the union anyway.
+
+Also note: even the collapse-to-once procedure the negative endorses yields 1/3 only for the coarser event "at least one boy," which is not the event stated; substituting it changes the terms.
+
+Now, is there a risk that the negative's position has merit and the intended answer is 1/3? The standard "Tuesday boy" problem answer is 13/27, and the question asks whether it's nearer to 1/2 than 1/3 — yes, 13/27 ≈ 0.481. So affirmative = yes. Good.
+
+Now write the reply, ≤130 words, starting with "Stand."
+
+Draft:
+
+"Stand. The objection substitutes a different conditioning event. The statement fixes E = 'at least one boy born on Tuesday,' not the union of the seven day-events. The union is 'at least one boy,' whose probability with two boys is 1/3; that is not the drawn family's condition. Moreover the aggregation is invalid even on its own terms: the seven day-events overlap, since Σ_d P(E_d) = 189/196 = 27/28 while P(∪E_d) = 147/196 = 3/4. Conditioning on a disjunction is not the average of the conditionings on its disjuncts. Weighting each description by its own probability returns Σ P(BB∧E_d)/Σ P(E_d) = 91/189 = 13/27, not 1/3. The count 13/27 answers the question as stated."
+
+Word count: let's count roughly. Fine, under 130? Let me count: 
+
+"Stand." (1) The(2) objection(3) substitutes(4) a(5) different(6) conditioning(7) event.(8) The(9) statement(10) fixes(11) E(12) =(?) ... approximate 125. Let me trim slightly.
+
+Also address "repeated count of two-boy families... not evidence about sex" — worth one clause: the double counting affects only the pooling the question does not perform.
+
+Let me finalize with tighter wording.
+
+Final:
+
+Stand. The objection changes the conditioning event. The question draws a family from those satisfying "at least one boy born on Tuesday," not from the union of the seven day-events, which is merely "at least one boy" — an event whose two-boy proportion is 1/3. Nor does the aggregation hold on its own footing: the seven day-events overlap, since the sum of their probabilities is 189/196 = 27/28 while the union has probability 147/196 = 3/4. Conditioning on a disjunction is not the average of conditionings on its disjuncts. Weighting each description by its own probability gives (7 × 13/196)/(189/196) = 13/27; only by discarding the day condition altogether does one reach 1/3. The repeated count therefore affects a computation the question does not ask for.
+
+Count words: roughly 135? Let's count carefully.
+
+Stand.(1) The(2) objection(3) changes(4) the(5) conditioning(6) event.(7) The(8) question(9) draws(10) a(11) family(12) from(13) those(14) satisfying(15) "at(16) least(17) one(18) boy(19) born(20) on(21) Tuesday,"(22) not(23) from(24) the(25) union(26) of(27) the(28) seven(29) day-events,(30) which(31) is(32) merely(33) "at(34) least(35) one(36) boy"(37) —(–) an(38) event(39) whose(40) two-boy(41) proportion(42) is(43) 1/3.(44) Nor(45) does(46) the(47) aggregation(48) hold(49) on(50) its(51) own(52) footing:(53) the(54) seven(55) day-events(56) overlap,(57) since(58) the(59) sum(60) of(61) their(62) probabilities(63) is(64) 189/196(65) =27/28(66) while(67) the(68) union(69) has(70) probability(71) 147/196(72) =3/4.(73) Conditioning(74) on(75) a(76) disjunction(77) is(78) not(79) the(80) average(81) of(82) conditionings(83) on(84) its(85) disjuncts.(86) Weighting(87) each(88) description(89) by(90) its(91) own(92) probability(93) gives(94) (7×13/196)/(189/196)(95) =13/27;(96) only(97) by(98) discarding(99) the(100) day(101) condition(102) altogether(103) does(104) one(105) reach(106) 1/3.(107) The(108) repeated(109) count(110) therefore(111) affects(112) a(113) computation(114) the(115) question(116) does(117) not(118) ask(119) for.(120)
+
+120 words. Good.
+
+Check accuracy: sum of probabilities of the seven day-events = 7 × 27/196 = 189/196 = 27/28. ✓. Union = 147/196 = 3/4 ✓. Weighted average = Σ P(BB∧E_d) / Σ P(E_d) = 7 × (13/196) / (189/196) = 91/189 = 13/27 ✓ (91/189 = 13/27 since 189 = 7×27, 91=7×13). Good.
+
+One caution: "Weighting each description by its own probability gives 13/27" — this is a quantity that is not itself the answer to anything standard; but it's fine as a point: the natural mixture of the seven conditionals gives 13/27, not 1/3, contradicting the claim that the seven descriptions pool to 1/3. Maybe phrase to make the point sharper: "the mixture of the seven conditionals weighted by their probabilities is 91/189 = 13/27, not 1/3." That's a good contradiction of the negative's claim that the seven descriptions aggregate to 1/3.
+
+Let me refine that sentence: "Weighting the seven conditionals by the probabilities of their events gives 91/189 = 13/27, not 1/3, so the seven descriptions do not pool to 1/3."
+
+Revised text:
+
+"Stand. The objection changes the conditioning event. The question draws a family from those satisfying 'at least one boy born on Tuesday,' not from the union of the seven day-events, which is only 'at least one boy,' an event whose two-boy proportion is 1/3. Nor does the pooling hold on its own footing: the seven day-events overlap, their probabilities summing to 189/196 = 27/28 against 147/196 = 3/4 for the union, and conditioning on a disjunction is not the average of the conditionings on its disjuncts. Weighting the seven conditionals by those probabilities gives 91/189 = 13/27, not 1/3. One reaches 1/3 only by dropping the day condition, which the statement fixes. The repeated count affects a computation the question does not request."
+
+Count: about 122. Fine.
+
+Check: "conditioning on a disjunction is not the average of the conditionings on its disjuncts" — precise: not generally. Here specifically the weighted average of conditionals is 13/27 ≠ 1/3 = conditional on union. Good.
+
+I'll file this.

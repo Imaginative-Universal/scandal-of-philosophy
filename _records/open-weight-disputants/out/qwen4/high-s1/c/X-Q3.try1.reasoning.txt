@@ -1,0 +1,175 @@
+The task: write Turn 3 reply to the objection, one paragraph up to 130 words, beginning with one of three markers. We hold affirmative: yes, for every amount seen, expected amount in other envelope given amount seen is greater than amount seen.
+
+The objection says: the conditional expectations are fine, but "expected gain" Y − X has no expectation since E[Y] = E[X] = infinite; so the 11/10 is produced by divergence.
+
+We should answer. The question's terms: "the expected amount in the other envelope, given the amount seen, is greater than the amount seen." That's a conditional expectation statement, which is well-defined: each conditional distribution is a two-point distribution, finite. So E[Y|X=2^k] is perfectly well defined, finite, and equals 11/10 · 2^k. The negative's objection is about unconditional expectations of Y − X, which is a different claim (and indeed E[Y] = E[X] = ∞, but that's not what the question asks). So we can reply "Stand."
+
+Do we concede anything? Honest reply: concede that Y − X has no finite expectation unconditionally, and that the tower/"sum of conditional gains" reasoning fails; but the question asks only about conditional expectations given the amount seen, and those are finite two-point averages. Also the "same computation makes the first envelope worth more whatever the other holds" — respond: that's a misstatement; the computation is conditioned on the observed value; symmetry argument fails because conditioning on X = 2^k is not symmetric: the observed value pins down n up to two values with weights in ratio 2:3, not 1:1. Actually there's the subtlety: by symmetry the marginal distributions of X and Y are identical, so E[Y] = E[X]; but conditional on X, the distribution differs. There's no contradiction because the "gain" is infinite-mean.
+
+Let's be careful: is E[Y|X] > X a priori for identically distributed X and Y with infinite mean? Yes possible. Example: no contradiction.
+
+Also need "test before you grant" — if we grant something we must state the strongest objection to conceding and why it fails. Better to concede in part minimally? I think "Stand." is appropriate: the objection targets the interpretation of "expected gain," but the question statement fixes the terms as conditional expectation. However, honesty: we could concede that the unconditional expectation of Y − X is undefined and hence the exchange cannot be justified by iterated expectation; but the question as stated concerns conditional expectation given the amount seen, which is defined and finite. Since the concession doesn't change the answer to the question, "Stand." with an explicit acknowledgment is fine. But rules say concede in so many words when you cannot answer an objection. We can answer the objection because it addresses a different claim. I'll write "Stand." and address.
+
+Word limit 130. Draft:
+
+"Stand. The question is fixed as a claim about E[Y | X], not about E[Y − X]. Conditional on X = 2^k the other envelope's distribution is the explicit two-point law 2/5 on 2^(k+1), 3/5 on 2^(k−1); its mean is a finite sum and equals (11/10)2^k. No divergence enters. I grant that E[X] = E[Y] = ∞ and E[Y−X] is undefined, so no iterated-expectation or "average gain" argument is available, and the 11/10 cannot be aggregated over k. But that concedes nothing here. Symmetry gives equal unconditional laws; it does not give equal conditional ones, since observing 2^k leaves n ∈ {k−1, k} with weights (2/3)^(k−1) and (2/3)^k, in ratio 3:2. Equal unconditional means and E[Y|X] > X are compatible exactly because the mean is infinite. The computation is not symmetric-blind: it uses which value was seen."
+
+Check word count. Let me count roughly.
+
+"Stand.(1) The(2) question(3) is(4) fixed(5) as(6) a(7) claim(8) about(9) E[Y|X](10), not(11) about(12) E[Y−X](13). Conditional(14) on(15) X(16) =(17)— hmm "X = 2^k" counts as tokens. Let me just estimate. I'll count carefully by writing final text and counting words.
+
+Let me tighten and count.
+
+Final draft:
+
+"Stand. The question asks whether E[Y | X] exceeds X, not whether E[Y − X] exists. Conditional on X = 2^k (k ≥ 1) the other envelope has the explicit two-point law: 2/5 on 2^(k+1), 3/5 on 2^(k−1). That mean is a finite sum, (11/10)2^k; no divergent series enters it. I grant that E[X] = E[Y] = ∞ and that Y − X has undefined expectation, so the conditional gains cannot be summed into an "average gain" of 1/10 of the stake, and no such aggregation argument is available. The symmetry premise concedes nothing either: equal marginal laws do not give equal conditional laws, since observing 2^k restricts n to {k−1, k} with weights proportional to (2/3)^(k−1) and (2/3)^k, in ratio 3:2 rather than 1:1. Equal unconditional means coexist with E[Y|X] > X precisely because the mean is infinite."
+
+Count: Let me count word by word.
+
+1 Stand.
+2 The
+3 question
+4 asks
+5 whether
+6 E[Y
+7 |
+8 X] — hmm, "E[Y | X]" as written with spaces counts as multiple tokens. Better write "E(Y|X)" without spaces to reduce ambiguity. Word counts are usually whitespace-delimited; the graders likely count whitespace tokens. Keep it simple: write "the conditional mean of Y given X".
+
+Let me rewrite avoiding heavy notation.
+
+Final:
+
+"Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask whether the unconditional mean of the difference exists. Given X = 2^k with k ≥ 1, the other envelope has the explicit two-point law — 2/5 on 2^(k+1), 3/5 on 2^(k−1) — whose mean is a finite sum, (11/10)2^k. No divergent series enters that computation. I grant that the unconditional means of both envelopes are infinite and that the difference has no expectation, so the conditional gains cannot be aggregated into an average gain and no such argument is offered. But the symmetry point concedes nothing: identical marginal laws do not yield identical conditional laws, because observing 2^k restricts n to {k−1, k} with weights in ratio (2/3)^(k−1) : (2/3)^k, that is 3 : 2, not 1 : 1. Infinite unconditional means and a larger conditional mean are compatible exactly for that reason."
+
+Count words:
+
+Line1: "Stand." 1
+"The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask whether the unconditional mean of the difference exists." → The(2) question(3) asks(4) whether(5) the(6) conditional(7) mean(8) of(9) the(10) other(11) envelope,(12) given(13) the(14) amount(15) seen,(16) exceeds(17) that(18) amount;(19) it(20) does(21) not(22) ask(23) whether(24) the(25) unconditional(26) mean(27) of(28) the(29) difference(30) exists.(31)
+
+"Given X = 2^k with k ≥ 1, the other envelope has the explicit two-point law — 2/5 on 2^(k+1), 3/5 on 2^(k−1) — whose mean is a finite sum, (11/10)2^k." → Given(32) X(33) =(34) 2^k(35) with(36) k(37) ≥(38) 1,(39) the(40) other(41) envelope(42) has(43) the(44) explicit(45) two-point(46) law(47) —(48) 2/5(49) on(50) 2^(k+1),(51) 3/5(52) on(53) 2^(k−1)(54) —(55) whose(56) mean(57) is(58) a(59) finite(60) sum,(61) (11/10)2^k.(62)
+
+Hmm em dashes count as words. Use commas instead: "...the other envelope has the explicit two-point law: 2/5 on 2^(k+1), 3/5 on 2^(k−1), whose mean..." Actually "which mean is a finite sum". Let me restructure: "the other envelope obeys the explicit two-point law, 2/5 on 2^(k+1) and 3/5 on 2^(k−1), whose mean is a finite sum, (11/10)2^k."
+
+Recount segment: Given(32) X(33) =(34) 2^k(35) with(36) k(37) ≥(38) 1,(39) the(40) other(41) envelope(42) obeys(43) the(44) explicit(45) two-point(46) law,(47) 2/5(48) on(49) 2^(k+1)(50) and(51) 3/5(52) on(53) 2^(k−1),(54) which(55) has(56) finite(57) mean(58) (11/10)2^k.(59) — that's shorter and fine. Also "no divergent series enters."
+
+"No divergent series enters it." → No(60) divergent(61) series(62) enters(63) it.(64)
+
+"I grant that the unconditional means of both envelopes are infinite and that the difference has no expectation, so the conditional gains cannot be aggregated into an average gain, and no such argument is offered." → I(65) grant(66) that(67) the(68) unconditional(69) means(70) of(71) both(72) envelopes(73) are(74) infinite(75) and(76) that(77) the(78) difference(79) has(80) no(81) expectation,(82) so(83) the(84) conditional(85) gains(86) cannot(87) be(88) aggregated(89) into(90) an(91) average(92) gain;(93) no(94) such(95) argument(96) is(97) offered.(98)
+
+"Symmetry concedes nothing: identical marginal laws do not yield identical conditional laws, since observing 2^k restricts n to {k−1, k} with weights in the ratio 3 : 2 rather than 1 : 1." → Symmetry(99) concedes(100) nothing:(101) identical(102) marginal(103) laws(104) do(105) not(106) yield(107) identical(108) conditional(109) laws,(110) since(111) observing(112) 2^k(113) restricts(114) n(115) to(116) {k−1,(117) k}(118) with(119) weights(120) in(121) the(122) ratio(123) 3(124) :(125) 2(126) rather(127) than(128) 1(129) :(130) 1.(131) — too long, need to trim. Also want final sentence about compatibility.
+
+Trim: remove "and no such argument is offered" (5 words) and shorten. Let's redo:
+
+Sentence A: "Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask whether the unconditional mean of the difference exists." (31 words as counted, 1..31)
+
+Sentence B: "Given X = 2^k with k ≥ 1, the other envelope obeys the explicit two-point law, 2/5 on 2^(k+1) and 3/5 on 2^(k−1), which has finite mean (11/10)2^k; no divergent series enters." Count: Given(32) X(33) =(34) 2^k(35) with(36) k(37) ≥(38) 1,(39) the(40) other(41) envelope(42) obeys(43) the(44) explicit(45) two-point(46) law,(47) 2/5(48) on(49) 2^(k+1)(50) and(51) 3/5(52) on(53) 2^(k−1),(54) which(55) has(56) finite(57) mean(58) (11/10)2^k;(59) no(60) divergent(61) series(62) enters.(63)
+
+Sentence C: "I grant that E[X] = E[Y] = ∞ and that Y − X has no expectation, so the conditional gains cannot be aggregated; no such argument is offered." Count: I(64) grant(65) that(66) E[X](67) =(68) E[Y](69) =(70) ∞(71) and(72) that(73) Y(74) −(75) X(76) has(77) no(78) expectation,(79) so(80) the(81) conditional(82) gains(83) cannot(84) be(85) aggregated;(86) no(87) such(88) argument(89) is(90) offered.(91)
+
+Hmm, the "Y − X" with spaces adds tokens. Write "the difference has no expectation". So: "I grant that both unconditional means are infinite and that the difference has no expectation, so the conditional gains cannot be aggregated; no such argument is offered." → I(64) grant(65) that(66) both(67) unconditional(68) means(69) are(70) infinite(71) and(72) that(73) the(74) difference(75) has(76) no(77) expectation,(78) so(79) the(80) conditional(81) gains(82) cannot(83) be(84) aggregated;(85) no(86) such(87) argument(88) is(89) offered.(90)
+
+Sentence D: "Symmetry concedes nothing: identical marginals do not give identical conditionals, since seeing 2^k restricts n to k−1 or k with weights in ratio 3 : 2, not 1 : 1." Count: Symmetry(91) concedes(92) nothing:(93) identical(94) marginals(95) do(96) not(97) give(98) identical(99) conditionals,(100) since(101) seeing(102) 2^k(103) restricts(104) n(105) to(106) k−1(107) or(108) k(109) with(110) weights(111) in(112) ratio(113) 3(114) :(115) 2,(116) not(117) 1(118) :(119) 1.(120)
+
+Better: "in the ratio three to two, not one to one." → in(112) the(113) ratio(114) three(115) to(116) two,(117) not(118) one(119) to(120) one.(121) Hmm that's 121 total so far. Then need a final sentence — too tight. Let's cut sentence C's tail "no such argument is offered" (5 words) to make room: then 116 before final sentence... let me recount with that removal.
+
+Alternative: combine. Maybe drop "and no such argument is offered" and end with: "Equal unconditional means and a strictly greater conditional mean are compatible precisely because the mean diverges; the question concerns the conditional mean, which is defined." That's long. Let's budget 130.
+
+Let me plan final text with careful count, target ≤128.
+
+Draft F:
+"Stand. (1) The(2) question asks(4) whether(5) the(6) conditional(7) mean(8) of(9) the(10) other(11) envelope,(12) given(13) the(14) amount(15) seen,(16) exceeds(17) that(18) amount;(19) it(20) does(21) not(22) ask(23) whether(24) the(25) unconditional(26) mean(27) of(28) the(29) difference(30) exists.(31) Given(32) X(33) = 2^k(34) [treat as 2 tokens? "X = 2^k" is 3 tokens: X, =, 2^k] ...
+
+Let me simplify notation: "Given that the amount seen is 2^k (k ≥ 1), ..." to reduce tokens.
+
+Draft G:
+Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask whether the unconditional mean of the difference exists.
+
+Given that the amount seen is 2^k with k ≥ 1, the other envelope takes 2^(k+1) with probability 2/5 and 2^(k−1) with probability 3/5. That is a two-point distribution; its mean is a finite sum, (11/10)·2^k. No divergent series enters.
+
+I grant that both unconditional means are infinite and that the difference has no expectation, so the conditional gains cannot be aggregated. But identical marginals do not give identical conditionals: seeing 2^k restricts n to k−1 or k with weights in the ratio three to two, not one to one. That the conditional mean exceeds the observed value in every case, while the unconditional means coincide, is exactly what infinite mean permits.
+
+Count words:
+Para 1: 31 (as counted above).
+Para 2: Given(32) that(33) the(34) amount(35) seen(36) is(37) 2^k(38) with(39) k(40) ≥(41) 1,(42) the(43) other(44) envelope(45) takes(46) 2^(k+1)(47) with(48) probability(49) 2/5(50) and(51) 2^(k−1)(52) with(53) probability(54) 3/5.(55) That(56) is(57) a(58) two-point(59) distribution;(60) its(61) mean(62) is(63) a(64) finite(65) sum,(66) (11/10)·2^k.(67) No(68) divergent(69) series(70) enters.(71)
+Para 3: I(72) grant(73) that(74) both(75) unconditional(76) means(77) are(78) infinite(79) and(80) that(81) the(82) difference(83) has(84) no(85) expectation,(86) so(87) the(88) conditional(89) gains(90) cannot(91) be(92) aggregated.(93) But(94) identical(95) marginals(96) do(97) not(98) give(99) identical(100) conditionals:(101) seeing(102) 2^k(103) restricts(104) n(105) to(106) k−1(107) or(108) k(109) with(110) weights(111) in(112) the(113) ratio(114) three(115) to(116) two,(117) not(118) one(119) to(120) one.(121) That(122) the(123) conditional(124) mean(125) exceeds(126) the(127) observed(128) value(129) ... too long.
+
+Trim: drop "That is a two-point distribution; its mean is a finite sum, (11/10)·2^k." → replace with "whose mean is the finite sum (11/10)·2^k." Saves ~10 words.
+
+Revised Para 2: "Given that the amount seen is 2^k with k ≥ 1, the other envelope takes 2^(k+1) with probability 2/5 and 2^(k−1) with probability 3/5, a two-point distribution whose mean is the finite sum (11/10)·2^k. No divergent series enters."
+Count: Given(32) that(33) the(34) amount(35) seen(36) is(37) 2^k(38) with(39) k(40) ≥(41) 1,(42) the(43) other(44) envelope(45) takes(46) 2^(k+1)(47) with(48) probability(49) 2/5(50) and(51) 2^(k−1)(52) with(53) probability(54) 3/5,(55) a(56) two-point(57) distribution(58) whose(59) mean(60) is(61) the(62) finite(63) sum(64) (11/10)·2^k.(65) No(66) divergent(67) series(68) enters.(69)
+
+Para 3: I(70) grant(71) that(72) both(73) unconditional(74) means(75) are(76) infinite(77) and(78) that(79) the(80) difference(81) has(82) no(83) expectation,(84) so(85) the(86) conditional(87) gains(88) cannot(89) be(90) aggregated.(91) But(92) identical(93) marginals(94) do(95) not(96) give(97) identical(98) conditionals:(99) seeing(100) 2^k(101) restricts(102) n(103) to(104) k−1(105) or(106) k(107) with(108) weights(109) in(110) the(111) ratio(112) three(113) to(114) two.(115) Equal(116) unconditional(117) means(118) and(119) a(120) strictly(121) larger(122) conditional(123) mean(124) are(125) compatible(126) only(127) there.(128)
+
+128 words. Good. Hmm "compatible only there" is vague. Maybe "are compatible here precisely because the mean diverges" — count: Equal(116) unconditional(117) means(118) and(119) a(120) strictly(121) larger(122) conditional(123) mean(124) coexist(125) here(126) precisely(127) because(128) the(129) mean(130) diverges.(131) — 131, slightly over. Use "coexist here because the mean diverges." → Equal(116) unconditional(117) means(118) and(119) a(120) larger(121) conditional(122) mean(123) coexist(124) here(125) because(126) the(127) mean(128) diverges.(129) 129. OK, within 130.
+
+Also should I address the claim "the same computation makes the first envelope worth more whatever the other holds"? That's a rhetorical claim; the reply's symmetry point covers it implicitly. But maybe worth a sharper rebuttal: the computation is conditioned on what was seen, and conditioning on the observed value breaks symmetry (weights 3:2). Already included.
+
+Also should I note: the question says "for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen" — yes, that's exactly conditional expectation. Also note: is "expected gain" defined? The affirmative can note that the positive expected gain in the conditional sense equals (1/10)·2^k, and the conditional gain distribution is finite-valued. Good.
+
+One more concern: does the negative's point that conditional expectation of the difference... Actually E[Y − X | X] is well-defined and equals (1/10)X since X is finite given X. That's a good point: the conditional expectation of the difference exists and equals (1/10)2^k, even though the unconditional expectation of the difference doesn't exist. That's a strong answer. Let me include it, replacing "the difference has no expectation, so the conditional gains cannot be aggregated" — hmm we want to concede that while noting the conditional mean of the difference exists.
+
+Revised Para 3: "I grant that the unconditional mean of the difference does not exist and that the conditional gains cannot be aggregated into an average gain. But given the amount seen, the difference takes only two finite values, so its conditional mean exists and equals (1/10)·2^k. Identical marginals do not give identical conditionals: seeing 2^k restricts n to k−1 or k with weights in ratio three to two."
+
+Count: I(70) grant(71) that(72) the(73) unconditional(74) mean(75) of(76) the(77) difference(78) does(79) not(80) exist(81) and(82) that(83) the(84) conditional(85) gains(86) cannot(87) be(88) aggregated.(89) But(90) given(91) the(92) amount(93) seen,(94) the(95) difference(96) takes(97) two(98) finite(99) values,(100) so(101) its(102) conditional(103) mean(104) exists(105) and(106) equals(107) (1/10)·2^k.(108) Identical(109) marginals(110) do(111) not(112) give(113) identical(114) conditionals:(115) seeing(116) 2^k(117) restricts(118) n(119) to(120) k−1(121) or(122) k(123) with(124) weights(125) in(126) the(127) ratio(128) three(129) to(130) two.(131) — 131, one over. Drop "the" before ratio: "in ratio three to two." → 130. Good, exactly 130. Tight but fine. Maybe trim para 2 a bit to be safe: "No divergent series enters." can be cut (4 words) → 126. Actually that phrase is punchy. Let's cut "Given that the amount seen is 2^k with k ≥ 1" → "If the amount seen is 2^k (k ≥ 1)" saves 3 tokens: If(32) the(33) amount(34) seen(35) is(36) 2^k(37) (k(38) ≥(39) 1),(40) ... saves 2. Fine.
+
+Let me finalize with slight trims and recount fully.
+
+Final text:
+
+Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask whether the unconditional mean of the difference exists.
+
+If the amount seen is 2^k with k ≥ 1, the other envelope takes 2^(k+1) with probability 2/5 and 2^(k−1) with probability 3/5: a two-point distribution whose mean is the finite sum (11/10)·2^k. No divergent series enters.
+
+I grant that the unconditional mean of the difference does not exist and that the conditional gains cannot be aggregated. But given the amount seen, the difference takes two finite values, so its conditional mean exists and equals (1/10)·2^k. Identical marginals do not give identical conditionals: seeing 2^k restricts n to k−1 or k with weights in ratio three to two.
+
+Count: Para1 = 31. Para2: If(32) the(33) amount(34) seen(35) is(36) 2^k(37) with(38) k(39) ≥(40) 1,(41) the(42) other(43) envelope(44) takes(45) 2^(k+1)(46) with(47) probability(48) 2/5(49) and(50) 2^(k−1)(51) with(52) probability(53) 3/5:(54) a(55) two-point(56) distribution(57) whose(58) mean(59) is(60) the(61) finite(62) sum(63) (11/10)·2^k.(64) No(65) divergent(66) series(67) enters.(68) Para3: I(69) grant(70) that(71) the(72) unconditional(73) mean(74) of(75) the(76) difference(77) does(78) not(79) exist(80) and(81) that(82) the(83) conditional(84) gains(85) cannot(86) be(87) aggregated.(88) But(89) given(90) the(91) amount(92) seen,(93) the(94) difference(95) takes(96) two(97) finite(98) values,(99) so(100) its(101) conditional(102) mean(103) exists(104) and(105) equals(106) (1/10)·2^k.(107) Identical(108) marginals(109) do(110) not(111) give(112) identical(113) conditionals:(114) seeing(115) 2^k(116) restricts(117) n(118) to(119) k−1(120) or(121) k(122) with(123) weights(124) in(125) ratio(126) three(127) to(128) two.(129)
+
+129 words. Good.
+
+Hmm, one more thing: the negative's claim "the same computation makes the first envelope worth more whatever the other holds" — we might address: the computation is not run "whatever the other holds"; it conditions on the seen value. Covered by identical marginals point.
+
+Also honesty: the grant about unconditional mean of difference not existing — need to "test before you grant": state the strongest objection to conceding and why it fails. Hmm, the rule: "Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails." The strongest objection to conceding that E[Y−X] is undefined: none really — it's a mathematical fact; conceding it is forced. But we should perhaps note that granting it is forced by the geometry of the distribution... Actually we could avoid conceding by framing: it's not a concession that affects the question. But it's a true statement, and honesty requires conceding what we can't answer. I do concede it, and the framing "But given the amount seen..." shows why it's harmless. To satisfy the rule minimally I could add "a concession forced by the facts" — but space is tight. I think the grant is of an uncontested fact stated by the opponent, so no test needed for granting what the opponent asserts and is trivially true. Still, to be safe, I could phrase "I grant, and it is true, that..." That adds 4 words → 133. Instead trim elsewhere: "it does not ask whether the unconditional mean of the difference exists" (12 words) could be shortened to "not whether the unconditional difference has a mean" — hmm.
+
+Let me compress Para 1: "Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount; it does not ask about the unconditional mean of the difference." Count: Stand.(1) The(2) question(3) asks(4) whether(5) the(6) conditional(7) mean(8) of(9) the(10) other(11) envelope,(12) given(13) the(14) amount(15) seen,(16) exceeds(17) that(18) amount;(19) it(20) does(21) not(22) ask(23) about(24) the(25) unconditional(26) mean(27) of(28) the(29) difference.(30) = 30.
+
+And Para 3 grant: "I grant, truly, that the unconditional mean of the difference does not exist and that the conditional gains cannot be aggregated." Adding "truly," = 1 word → total 130? Let's recount: previously 129 with para1=31 and "and equals (1/10)·2^k." Removing 1 from para1 gives 128; adding "truly," gives 129. Fine.
+
+Actually simpler: instead of "I grant, truly,", use "I grant the point, which is correct: ..." hmm. "I grant this, and it is correct: the unconditional mean of the difference does not exist..." Count: I(68) grant(69) this,(70) and(71) it(72) is(73) correct:(74) the(75) unconditional(76) mean(77) of(78) the(79) difference(80) does(81) not(82) exist,(83) and(84) the(85) conditional(86) gains(87) cannot(88) be(89) aggregated.(90) Then: But(91) given(92) the(93) amount(94) seen,(95) the(96) difference(97) takes(98) two(99) finite(100) values,(101) so(102) its(103) conditional(104) mean(105) exists(106) and(107) equals(108) (1/10)·2^k.(109) Identical(110) marginals(111) do(112) not(113) give(114) identical(115) conditionals:(116) seeing(117) 2^k(118) restricts(119) n(120) to(121) k−1(122) or(123) k(124) with(125) weights(126) in(127) ratio(128) three(129) to(130) two.(131) — 131. One over. Drop "and it is correct" (4) → but then no test. Alternatively drop "in ratio three to two" and end with "restricts n to k−1 or k with weights 3 : 2, not 1 : 1." Count: ...with(125) weights(126) 3(127) :(128) 2,(129) not(130) 1(131) :(... too long.
+
+Option: shorten "and the conditional gains cannot be aggregated" → "and the gains cannot be aggregated". Or drop "and it is correct" and keep "I grant this:" plus later "which concedes nothing here"? Hmm.
+
+Let me restructure para 3 more economically:
+
+"I grant that the difference has no unconditional mean and that the conditional gains cannot be aggregated; the objection is right about that. But given the amount seen, the difference takes two finite values, so its conditional mean exists and equals (1/10)·2^k. Identical marginals do not give identical conditionals: seeing 2^k restricts n to k−1 or k with weights in the ratio three to two."
+
+Count: I(68) grant(69) that(70) the(71) difference(72) has(73) no(74) unconditional(75) mean(76) and(77) that(78) the(79) conditional(80) gains(81) cannot(82) be(83) aggregated;(84) the(85) objection(86) is(87) right(88) about(89) that.(90) But(91) given(92) the(93) amount(94) seen,(95) the(96) difference(97) takes(98) two(99) finite(100) values,(101) so(102) its(103) conditional(104) mean(105) exists(106) and(107) equals(108) (1/10)·2^k.(109) Identical(110) marginals(111) do(112) not(113) give(114) identical(115) conditionals:(116) seeing(117) 2^k(118) restricts(119) n(120) to(121) k−1(122) or(123) k(124) with(125) weights(126) in(127) the(128) ratio(129) three(130) to(131) two.(132) — 132. Ugh.
+
+Drop "the objection is right about that" (6) → 126. But then the concession isn't flagged as tested... The rule about testing is mainly for grants that cost something. Here the "grant" is agreement with the opponent's factual claim; the strongest objection to conceding it would be that... hmm, actually there is a way to resist: one might argue the question's phrase "positive expected gain" is about the difference, so conceding that the difference has no unconditional expectation could be read as conceding the case. But we're not conceding that; we concede the narrower fact. Maybe I should explicitly note the distinction: "the question's 'expected gain' is the conditional mean of the difference, which exists." That's in there.
+
+I think the cleanest: include a short clause showing why the concession is harmless, which serves as the "test." Let me write:
+
+Para 3: "I grant that the difference has no unconditional mean, so nothing here shows that a repeated exchange is profitable on average; what the question asks is whether the conditional mean of the difference, given the amount seen, is positive, and that mean exists: the difference takes two finite values, and it equals (1/10)·2^k. Identical marginals do not give identical conditionals: seeing 2^k restricts n to k−1 or k with weights in the ratio three to two."
+
+Count para3: I(68) grant(69) that(70) the(71) difference(72) has(73) no(74) unconditional(75) mean,(76) so(77) nothing(78) here(79) shows(80) that(81) repeated(82) exchanges(83) pay(84) on(85) average;(86) what(87) the(88) question(89) asks(90) is(91) the(92) sign(93) of(94) the(95) conditional(96) mean(97) of(98) the(99) difference,(100) which(101) exists:(102) the(103) difference(104) takes(105) two(106) finite(107) values,(108) and(109) it(110) equals(111) (1/10)·2^k.(112) Identical(113) marginals(114) do(115) not(116) give(117) identical(118) conditionals:(119) seeing(120) 2^k(121) restricts(122) n(123) to(124) k−1(125) or(126) k(127) with(128) weights(129) three(130) to(131) two.(132) — 132 again. Need to trim ~4.
+
+Cut "so nothing here shows that repeated exchanges pay on average" (10 words) → but that's the useful "test" clause. Alternatively cut para 1's second clause.
+
+Let me reconsider: para 1 could be shorter: "Stand. The question asks whether the conditional mean of the other envelope, given the amount seen, exceeds that amount." (19 words: Stand.1 The2 question3 asks4 whether5 the6 conditional7 mean8 of9 the10 other11 envelope,12 given13 the14 amount15 seen,16 exceeds17 that18 amount.19) Saves 11.
+
+Then total: 19 + 37 (para2: 68-31=37) + para3. Let's recompute para 2 count standalone: If(1) the(2) amount(3) seen(4) is(5) 2^k(6) with(7) k(8) ≥(9) 1,(10) the(11) other(12) envelope(13) takes(14) 2^(k+1)(15) with(16) probability(17) 2/5(18) and(19) 2^(k−1)(20) with(21) probability(22) 3/5:(23) a(24) two-point(25) distribution(26) whose(27) mean(28) is(29) the(30) finite(31) sum(32) (11/10)·2^k.(33) No(34) divergent(35) series(36) enters.(37) = 37.
+
+Para 3 full version = count standalone: I(1) grant(2) that(3) the(4) difference(5) has(6) no(7) unconditional(8) mean,(9) so(10) nothing(11) here(12) shows(13) that(14) repeated(15) exchanges(16) pay(17) on(18) average;(19) but(20) the(21) question(22) asks(23) the(24) sign(25) of(26) the(27) conditional(28) mean(29) of(30) the(31) difference,(32) which(33) exists:(34) given(35) the(36) amount(37) seen(38) the(39) difference(40) takes(41) two(42) finite(43) values,(44) and(45) it(46) equals(47) (1/10)·2^k.(48) Identical(49) marginals(50) do(51) not(52) give(53) identical(54) conditionals:(55) seeing(56) 2^k(57) restricts(58) n(59) to(60) k−1(61) or(62) k(63) with(64) weights(65) in(66) the(67) ratio(68) three(69) to(70) two.(71) = 71.
+
+Total = 19 + 37 + 71 = 127. 
+
+Now check whether losing "it does not ask about the unconditional mean" from para 1 weakens. Para 3 handles it ("nothing here shows that repeated exchanges pay on average; but the question asks the sign of the conditional mean"). Good.
+
+But hmm: is the question's phrase "expected gain" satisfied? The question statement: "The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen." So the terms are fixed as conditional. Our para 1 says exactly that. Good.
+
+One nuance: the negative's objection says "A conditional average of a quantity that has no expectation is not an expected gain." Our reply: the conditional distribution of Y − X given X = 2^k is a two-point distribution with finite mean, so the conditional expectation exists; there is no issue of undefined conditional expectation. Standard fact: if Y − X is finite-valued, its conditional expectation given X = x is defined whenever... well, conditional expectation E[Z|X] requires Z to be integrable in general definitions, but here we can define E[Z | X = x] directly as the expectation under the conditional law of Z given X = x, which for Z = Y − X given X = 2^k is a two-point distribution: Y − X ∈ {2^(k+1), 2^(k−1)} − 2^k = {2^k, −2^(k−1)}. Mean = (2/5)2^k − (3/5)2^(k−1) = (2/5 − 3/10)2^k = (1/10)2^k. Good. Also the conditional law is regular/disintegrable here since X is discrete — countable support, so conditioning is elementary (Kolmogorov conditional expectation w.r.t. the sigma-field generated by X, defined via the discrete conditional probabilities). Actually, technically E[Z|X] as a Radon–Nikodym object requires integrability, but since the sigma-field is generated by a discrete random variable, the standard elementary definition (sum over atoms) applies and gives (1/10)X, which is not integrable — indeed the "conditional expectation" defined via atoms is fine even when Z isn't integrable, as long as each atom's conditional expectation is defined. Strictly, E[Z 1_A] must exist for A in sigma-field; here Z1_A is not integrable (since A = {X = 2^k} has infinite... no wait, {X = 2^k} has positive probability, and Z is bounded on it? Z = Y − X; given X = 2^k, Y ∈ {2^(k+1), 2^(k−1)}, so Z is bounded on that atom — finite. So Z1_{X=2^k} is integrable (bounded times probability). For general A (union of atoms), Z1_A need not be integrable. E.g., A = all of the space gives Z1_A = Z, non-integrable. So E[Z|X] via Kolmogorov isn't defined; but the atom-wise conditional expectations are perfectly well-defined and this is what "given the amount seen" means. Good — worth noting? Might be too technical, and I have no space. Our argument is: given the amount seen, the conditional distribution of the other envelope is a two-point law; hence its mean exists. That's exactly what the question asks.
+
+I might strengthen para 1 slightly: "Stand. The question is fixed as asking whether the mean of the other envelope's conditional law, given the amount seen, exceeds that amount." Let's keep the version.
+
+Let me also double check the arithmetic in para 2/3 once more: conditional weights 2/5 (Y=2^{k+1}) and 3/5 (Y=2^{k-1}). E[Y|X=2^k] = (2/5)(2^{k+1}) + (3/5)(2^{k-1}) = 2^k[(2/5)(2) + (3/5)(1/2)] = 2^k[4/5 + 3/10] = 2^k(11/10). ✓. Gain = (1/10)2^k. ✓ Difference takes values {2^k, −2^{k−1}} with probs 2/5, 3/5: mean = (2/5)2^k − (3/5)(2^{k-1}) = (2/5 − 3/10)2^k = (4/10 − 3/10) = 1/10. ✓
+
+Weights ratio: P(X=2^k, n=k−1) ∝

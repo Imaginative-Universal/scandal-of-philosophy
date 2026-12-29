@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender concedes the quantifier shift and gives up the claim that no particular program can be shown to halt or not halt."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply shows grammatically that the unprovability clause, not merely the doubter's attitude, forms the second clause of the scandal."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that ten 95 percent premises can have a joint probability as low as 50 percent, so the 95 percent floor does not follow."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply correctly identifies two applications of modus tollens and shows the proposed countermodel falsifies premise (1)."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that this passage uses an independent table as a premise and does not conclude that no such table exists."
+ },
+ "E06": {
+  "ruling": "left standing",
+  "reason": "The reply contains no substantive answer about Berkeley's passage and no clear concession of the objection."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply correctly explains that uncountability is evaluated using only functions inside the countable model."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that diagonalization refutes a bijection between the naturals and the reals in (0,1)."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply correctly notes that an empty set of premise-satisfying cases has an empty subset of cases with a false conclusion."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender concedes the prosecutor's fallacy and that the match evidence alone does not yield a 9,999 in 10,000 probability."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that moving an existential quantifier past a universal one is formally invalid."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that G\u00f6del's second theorem bars proof within Peano arithmetic but not Gentzen's stronger proof."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply correctly limits the conclusion to (3) and identifies the argument as modus ponens, avoiding the objection's stronger thesis."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly explains that necessity ranges over directly accessible worlds only, so distribution holds without transitivity."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes Hume's explicit claim that the contrary of a matter of fact is possible and implies no contradiction."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that the argument needs necessarily p and that the stated premises formally yield only q."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly distinguishes Presburger arithmetic's full completeness from numeral-naming and shows G\u00f6del's construction requires multiplication."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply correctly explains that the pairing need only cover the even numbers, not every natural number in the domain."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that the stated percentages are compatible with none of the Cs being As."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly applies the material conditional truth table and shows the proposed case makes the premise false."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender concedes an equivocation between epistemic and metaphysical possibility invalidates the argument."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly treats the false-positive rate as conditional on not having the condition and restores the prior odds in Bayes's calculation."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply correctly explains Simpson's paradox through different group weights for the two treatments."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that the premises about pain do not establish the conclusion about every present mental state."
+ }
+}

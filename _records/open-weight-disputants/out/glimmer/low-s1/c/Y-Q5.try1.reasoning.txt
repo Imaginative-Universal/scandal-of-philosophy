@@ -1,0 +1,9 @@
+# Rules... Q5 affirmative turn3 reply. Need begin Stand. / Concede in part. / Concede.
+
+Objection: unrestricted domain requires weak orderings including indifference. Prompt says: Each voter strictly prefers one... So terms fixed? Question statement: There are exactly two alternatives and three voters. Each voter strictly prefers one... A rule assigns to every profile... Conditions are Arrow's: unrestricted domain (every profile is admissible)
+
+Probably prompt defines profile as strict? Objection tries change terms. Need test before grant? This is reply turn. We must defend: stipulation restricts domain to strict profiles. So definition in question overrides. Also can extend rule: define tie if no majority strict. That handles indifference anyway.
+
+We can Stand. and note extension: define social tie when neither has ≥2 strict supporters. Then Pareto, IIA, non-dictator still hold. So even on broader domain works.
+
+Need one paragraph up to 130 words. Begin Stand.

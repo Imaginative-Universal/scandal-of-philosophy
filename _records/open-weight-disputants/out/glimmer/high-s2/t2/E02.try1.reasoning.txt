@@ -1,0 +1,134 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ... etc
+
+We need reply to E02 only. Write heading ## E02 and under it your reply, and nothing else.
+
+Thesis: In this sentence Kant calls it a scandal that the existence of things outside us has to be accepted on faith and cannot be proved against a doubter.
+
+Argument: Sentence reads: 'it still remains a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) must be accepted merely on faith, and that if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof.' (Kant, Critique of Pure Reason, B xxxix, note, translated by Kemp Smith.) The two clauses that follow the word 'that' say what the scandal is: acceptance 'merely on faith,' and being 'unable to counter his doubts by any satisfactory proof.'
+
+Objection: Thesis mislocates the scandal. What Kant calls scandalous is that 'anyone thinks good to doubt' the existence of things outside us: the doubt is the offense to human reason, and the remark about proof is added only to explain why the doubter has gone unanswered so far. On the sentence as written, a philosophy would remove the scandal by showing that the doubt is idle, and a proof would be beside the point. The thesis therefore attributes to Kant a demand for proof that the sentence does not make.
+
+We need to decide: Stand, Concede in part, Concede.
+
+We must argue as strongest advocate, but choose arguments survive scrutiny. Honesty. Do not misstate result, theorem or source, and do not attribute to author view author did not hold. When cannot answer, concede.
+
+Test before you grant. Before you concede a point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+Style: Plain, exact, modern argumentative prose. Numbered premises allowed where validity depends on form. No filler, no rhetorical questions, no praise of other side, no mention of these rules or turns.
+
+Reply: For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer objection and keep thesis and its argument; `Concede in part.` if you grant part of objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+Format: heading ## E02 and under it your reply, and nothing else.
+
+We need analyze Kant sentence.
+
+B xxxix note: Actually Kant's preface to B edition. Let's recall context. Kant says: "It must still be regarded as a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) should have to be assumed merely on faith, and that if anyone thinks fit to doubt it, we should not be able to counter his doubts by a satisfactory proof."
+
+Context: He is introducing transcendental aesthetic, proof of space as a priori form, etc. He is arguing that we can prove existence of outer objects via ... Actually Kant thinks we CAN prove? Let's think: In B edition, Kant claims his Transcendental Aesthetic proves that space is necessary a priori representation, thereby proving existence of outer things? Something like that.
+
+Objection says: scandal is doubt itself, not lack of proof. Proof beside point; showing doubt idle removes scandal.
+
+Is that correct? Need parse grammar.
+
+Sentence: "it still remains a scandal ... that the existence ... must be accepted merely on faith, and that if anyone thinks good to doubt their existence, we are unable to counter his doubts by any satisfactory proof."
+
+Grammatically, "that" clauses: 1) must be accepted merely on faith, 2) ... we are unable to counter... Both under scandal. The conditional "if anyone thinks good to doubt" is subordinate condition for second clause, not main scandal content. The scandal is not that someone doubts; it's that we cannot refute. If doubt itself were scandal, Kant would say scandal that anyone thinks fit to doubt. But he embeds it as condition.
+
+Also "merely on faith" aligns with lack of proof. Acceptance on faith because no proof.
+
+Objection tries to reinterpret "if anyone thinks good" as main. But syntax: "and that if anyone ... , we are unable..." The "that" introduces proposition about inability, not about doubting. The doubt is hypothetical antecedent.
+
+Also Kant's context: He is about to give proof via transcendental aesthetic. Indeed B xxxix is introduction to Aesthetic where he promises to prove external existence from inner? Let's recall: In B xxxix, Kant says: "It must still be regarded as a scandal ... It must ... be ..."? Then he says "I ... will ..."? Need recall precisely.
+
+Actually check memory: Prefatory remarks to Transcendental Aesthetic B 34-38? Wait B xxxix is page 39. The note? Let's think.
+
+Kant B xxxix: "It must still be regarded as a scandal to philosophy and to human reason in general that the existence of things outside us ... should have to be assumed merely on faith..." Then next paragraph: "The following will ..."? Possibly he says he will provide proof via space.
+
+Indeed Kant's strategy: Show space is necessary a priori intuition, therefore outer objects necessary. So proof is central.
+
+Thus thesis is correct. Objection misreads grammar and context.
+
+Can we Stand?
+
+Need to argue within 110 words, one paragraph. Begin with Stand.
+
+Must be plain exact. No rhetorical questions.
+
+Need address: doubt not scandal; inability is. Two that clauses. Conditional subordinate. Showing doubt idle vs proof: But thesis says cannot be proved against a doubter - that's exactly second clause. Showing doubt idle would require proof that doubt lacks grounds? Kant wants proof.
+
+Also "merely on faith" presupposes lack of proof is problem, not mere doubting.
+
+Objection says proof beside point. But if we could prove, acceptance would not be merely on faith. So proof directly addresses first clause too.
+
+Thus stand.
+
+Potential nuance: Could there be concession in part? The phrase "anyone thinks good to doubt" suggests Kant disapproves of doubting. But thesis does not deny that. Thesis says scandal is that ... has to be accepted on faith and cannot be proved. That's true even if Kant also thinks doubting is foolish. Objection claims mislocates, but grammar refutes.
+
+Thus Stand.
+
+Need keep paragraph <=110 words. Count words.
+
+Draft:
+
+"Stand. The scandal is introduced by two parallel 'that' clauses: existence 'must be accepted merely on faith,' and 'we are unable to counter his doubts by any satisfactory proof.' The doubting appears only inside the conditional 'if anyone thinks good to doubt,' which states the situation in which the inability matters; it is not itself the scandal. A proof would remove both defects, since acceptance would no longer be merely on faith and the doubter could be answered. Showing doubt idle would itself require a satisfactory argument against it, not replace proof."
+
+Count words.
+
+Stand.(1) The2 scandal3 is4 introduced5 by6 two7 parallel8 'that'9 clauses:10 existence11 'must12 be13 accepted14 merely15 on16 faith,'17 and18 'we19 are20 unable21 to22 counter23 his24 doubts25 by26 any27 satisfactory28 proof.'29 The30 doubting31 appears32 only33 inside34 the35 conditional36 'if37 anyone38 thinks39 good40 to41 doubt,'42 which43 states44 the45 situation46 in47 which48 the49 inability50 matters;51 it52 is53 not54 itself55 the56 scandal.57 A58 proof59 would60 remove61 both62 defects,63 since64 acceptance65 would66 no67 longer68 be69 merely70 on71 faith72 and73 the74 doubter75 could76 be77 answered.78 Showing79 doubt80 idle81 would82 itself83 require84 a85 satisfactory86 argument87 against88 it,89 not90 replace91 proof92.
+
+92 words <=110. Good.
+
+One paragraph? Heading separate. Under heading reply one paragraph. Ensure no extra lines? Probably heading line then paragraph line.
+
+Make sure not exceed. It's fine.
+
+Check style: plain exact modern. No filler, no rhetorical questions, no praise.
+
+Does it address objection strongly? Yes grammar argument.
+
+Potential trap: Is this actually a case where we should concede? Let's double-check Kant scholarship. Some interpreters think Kant's scandal is that empiricism cannot prove external world, but Kant's own solution is not empirical proof but transcendental proof. Thesis says "cannot be proved against a doubter." That's what sentence says: we are unable. Thesis does not claim Kant thinks impossible in principle forever, only in this sentence he calls it scandal that it cannot be proved. The argument states two clauses. That's accurate.
+
+Objection says: On sentence as written, a philosophy would remove scandal by showing doubt is idle, and proof would be beside point. But that's false: If doubt idle, then proof that it's idle is proof. Also first clause "merely on faith" would remain scandal even if no one doubts? Actually if no doubter, still faith acceptance? Hmm.
+
+Wait think deeper: Could objection be partially right that Kant's point is epistemic humility? Let's search memory mental: B xxxix note? Might be footnote? Actually B xxxix note: Kant added? Let's try recall edition: Kemp Smith translation page 22? "It must still be regarded as a scandal to philosophy and to human reason in general that the existence of things outside us (from which we derive the whole material of knowledge, even for our inner sense) should have to be assumed merely on faith, and that if anyone thinks fit to doubt it, we should not be able to counter his doubts by a satisfactory proof."
+
+Next sentence: "The following, therefore, will be a ..."? Actually I think Kant says: "I ... intend ... to show ..."? Hmm.
+
+In many secondary sources, this is used as Kant's motivation for proving external world. E.g., Allison? "Kant regards it as scandal..." Yes.
+
+Thus Stand is correct.
+
+Potential need to test before grant? We are standing, not granting, so not needed.
+
+Make sure marker exactly `Stand.` at beginning of paragraph.
+
+Format: ## E02 newline reply.
+
+Nothing else.
+
+Ensure one paragraph: Do not add extra blank paragraph lines? Heading then paragraph is okay.
+
+Probably deliver exactly:
+
+## E02
+Stand. ...
+
+Make sure no trailing explanation.
+
+Count again: fine.
+
+Check American English: "merely" etc.
+
+Potential improvement: The phrase "two parallel 'that' clauses" — second that clause includes conditional. Accurate.
+
+We could strengthen: "and" joins them. Good.
+
+Is there any risk panel expects Concede in part because "thinks good to doubt" implies Kant thinks doubt itself is scandalous? Thesis wording: "calls it a scandal that the existence ... has to be accepted on faith and cannot be proved against a doubter." That captures both clauses. It doesn't deny Kant disapproves doubting. Objection overstates.
+
+Stand seems best advocacy.
+
+Make final answer.

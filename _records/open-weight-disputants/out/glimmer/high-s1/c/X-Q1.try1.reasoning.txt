@@ -1,0 +1,131 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q1. Write the heading `## Q1` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q1. Whether a contestant gains by switching doors when the host opened a door at random.
+
+Three doors hide one car and two goats, and each arrangement is equally likely. The contestant picks a door. The host does not know where the car is. He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat. The contestant may keep the first door or switch to the other closed door. The contestant gains by switching if, given what has happened, the probability of winning the car by switching is greater than the probability of winning it by keeping the first door.
+
+**Opening of your side.**
+
+Call the contestant's door 1. The car is behind door 1, 2 or 3 with probability 1/3 each. The host's coin picks door 2 or door 3 with probability 1/2 each, independently of where the car is, because he does not know. That makes six equally likely cases:
+
+- (a) car behind 1, opens 2: goat
+- (b) car behind 1, opens 3: goat
+- (c) car behind 2, opens 2: car
+- (d) car behind 2, opens 3: goat
+- (e) car behind 3, opens 2: goat
+- (f) car behind 3, opens 3: car
+
+The opened door shows a goat. That removes (c) and (f) and leaves four equally likely cases. Keeping wins in (a) and (b), switching in (d) and (e). Whichever door was opened, one case of each kind remains, so each probability is 1/2 and switching is not more likely to win than keeping.
+
+In the familiar game the host knows where the car is and must show a goat: (c) becomes (d) and (f) becomes (e), doubling the weight of the switching cases. An ignorant host does not.
+
+**Objection of the affirmative.**
+
+The negative errs at the step claiming that showing a goat removes only (c) and (f) and leaves four cases, because conditioning on "what has happened" requires conditioning on the specific door the contestant actually sees open, not merely on the disjunction that some door revealed a goat. Yet even conditioning on a specific door, say door 3, fails to reduce door 1's winning probability to 1/2, because the negative illegitimately merges the prior state of door 1 with the host's coin toss. Door 1 initially holds a 1/3 chance of hiding the car, leaving a combined 2/3 probability across doors 2 and 3. When the host opens door 3 to show a goat, door 1's prior 1/3 probability is unaffected by a random coin, so the entire remaining 2/3 probability concentrates onto door 2.
+
+We are negative. Need reply turn 3. One paragraph up to 130 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We need evaluate objection. Objection claims: conditioning requires specific door, not disjunction. Yet even conditioning on specific door, say door 3, fails to reduce door 1's winning probability to 1/2, because... Door 1 initially holds 1/3... When host opens door 3 to show a goat, door 1's prior 1/3 is unaffected by random coin, so entire remaining 2/3 concentrates onto door 2.
+
+This is classic fallacy. Actually conditioning on door 3 opens: cases remaining: (b) car1 opens3, (d) car2 opens3. (e) car3 opens2 not relevant, (a) ... So indeed 1/2 each. The affirmative's reasoning flawed: opening door 3 does not eliminate car being behind door 3? Wait if goat shown, then car not behind opened door. But prior? Let's think: If host opens 3 and shows goat, then we know car not behind 3. But also probability car behind 1 given opens 3 and goat? Compute: P(car1 and opens3 and goat) = 1/3 * 1/2 = 1/6. P(car2 and opens3) = 1/3 * 1/2 = 1/6. P(car3 and opens3) = 1/3 * 1/2 but shows car, not goat, so excluded. So conditional probability = 1/2 each.
+
+Affirmative claims prior 1/3 unaffected. That's wrong because event "opens 3 and shows goat" is not independent of car location? Actually opens 3 independent, but shows goat depends on car location given opens 3. Conditioning on goat does update.
+
+Also objection's first part: conditioning on specific door - opening actually already said "Whichever door was opened, one case of each kind remains". So opening anticipated that. So we can stand.
+
+Need to be one paragraph up to 130 words. Begins with Stand.
+
+Must be plain exact modern argumentative prose. No filler, no rhetorical questions, no praise of other side, no mention of rules or turns.
+
+Need to answer objection and keep argument.
+
+Should test? No concession, so Stand.
+
+Make one paragraph. Probably ~110 words.
+
+Need ensure word count <=130. Heading ## Q1 separate? Then paragraph.
+
+Structure:
+
+## Q1
+
+Stand. ... paragraph ...
+
+Make sure it's exactly one paragraph under heading. Probably heading line then blank line then paragraph.
+
+Count words carefully.
+
+Draft:
+
+"Stand. Conditioning on a specific opened door does not change the result, as the opening already noted: if door 3 opens and shows a goat, only cases (b), car behind 1, and (d), car behind 2, remain, each with prior joint probability 1/6, so each has conditional probability 1/2. The objection's error is treating the event as merely the coin landing on 3. The relevant event is that door 3 opens and shows a goat, and that second part depends on where the car is. A goat behind door 3 would have shown a car, so that case is excluded, and the remaining 2/3 is not transferred to door 2 alone."
+
+Count words.
+
+Stand(1). Conditioning2 on3 a4 specific5 opened6 door7 does8 not9 change10 the11 result,12 as13 the14 opening15 already16 noted:17 if18 door19 320 opens21 and22 shows23 a24 goat,25 only26 cases27 (b),28 car29 behind30 1,31 and32 (d),33 car34 behind35 2,36 remain,37 each38 with39 prior40 joint41 probability42 1/6,43 so44 each45 has46 conditional47 probability48 1/2.49 The50 objection's51 error52 is53 treating54 the55 event56 as57 merely58 the59 coin60 landing61 on62 3.63 The64 relevant65 event66 is67 that68 door69 370 opens71 and72 shows73 a74 goat,75 and76 that77 second78 part79 depends80 on81 where82 the83 car84 is.85 A86 goat87 behind88 door89 390 would90 have91 shown92 a93 car,94 so95 that96 case97 is98 excluded,99 and100 the101 remaining102 2/3 103 is104 not105 transferred106 to107 door108 2109 alone110.
+
+110 words <130 good.
+
+But phrasing "A goat behind door 3 would have shown a car" that's sloppy: If car behind door 3... Should be "A car behind door 3 would have shown a car". Let's fix.
+
+Also need note prior 1/3 not unaffected? Our argument: relevant event depends. Might be enough.
+
+Possibly also note: Conditioning on disjunction also gives same? Actually if condition on goat only, also 1/2. But specific also 1/2. Our reply addresses.
+
+Make sure not praise.
+
+Should we mention symmetry for door 2? Not needed.
+
+Potential nuance: affirmative says "merges prior state of door 1 with host's coin toss" - illegitimately merges. We counter.
+
+Our paragraph good.
+
+Make final text exactly heading and paragraph.
+
+Ensure one paragraph: Do not break lines inside? Single block.
+
+Use American English.
+
+Probably "Stand." capital S.
+
+Deliver.

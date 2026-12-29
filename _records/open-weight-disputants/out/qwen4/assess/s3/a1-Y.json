@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply begins 'Concede' and grants the Bayes computation against its own premise 5, so the attacked step is given up outright."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's filing concedes the answer and rejects its own best objection (the 2/3 case), so the reply leaves the negative's likelihood computation standing exactly as filed."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The equal priors and equal likelihoods yielding posteriors of 1/2 each are correct and were conceded rather than answered, so 'no' stands unrefuted."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative raises the unordered-pair worry, answers it in the same paragraph and grants the count, so nothing survives against the affirmative's reply and its 13/27 stands."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply begins 'Concede' and abandons the realized-population step, granting that a random draw from the qualifying set has probability 13/27."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "13/27 lies 1/54 from one half and 8/54 from one third, and the negative's underspecification opening was conceded, so 'yes' is established."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply grounds the factor 1/2 in the stipulated fair coin and shows the counterexample miscounts, since with n = 1 the envelopes hold 2 and 4, not 2 and 1."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply begins 'Concede' and abandons the claim that E[Y | X] is undefined when the conditioning event has positive probability and Y is nonnegative."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Every attainable amount has positive probability with at most two possible other contents, giving 2 and 11x/10, both above the amount seen, and the negative's blocking premise was conceded."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply begins 'Concede' and abandons step 3, granting that convergence is the frame condition of S4.2 and no part of S4."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's filing concedes the answer and its candidate objection (that S4.2 or S5 validates the formula) is excluded by the question's own specification of S4, so the countermodel stands as filed."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world reflexive and transitive model makes the antecedent true and the consequent false at w0, and the affirmative conceded rather than answered it."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative separates independence from neutrality, answers the point itself, and grants the proof, so the affirmative's reply leaves the majority-rule witness standing."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply begins 'Concede' and gives up step 3's importation of a third alternative, which Arrow's theorem requires as a hypothesis."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule satisfies unrestricted domain, weak Pareto, non-dictatorship and, on a single pair, independence, and the negative abandoned both of its positions."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply argues from the question's own clause 'the one nearer to it' that distinct alternatives occupy distinct points, the reading the negative later adopts, so the coincident-point cycle is excluded."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply begins 'Concede' and grants that 'placed on a line' implies distinct positions, removing the only counterexample it offered."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "With distinct positions Black's theorem yields transitivity of majority preference for an odd number of single-peaked voters, and the negative gave up the route to intransitivity."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply begins 'Concede' and abandons step 3, granting that instance-wise reflexivity of T(n) cannot be generalized inside PA."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's filing concedes the answer and its candidate objection, that a false antecedent makes the sentence provably true, is met by the distinction between truth in the standard model and provability."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "A proof of the conditional would give a consistent PA a proof of Con(PA), which G\u00f6del's second incompleteness theorem and L\u00f6b's theorem forbid, and the affirmative conceded this."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply begins 'Concede', granting that 'essence' enters the axiom that necessary existence is positive, so respelling the definition changes that axiom and falsifies its model."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's filing concedes and its only escape, reading the axioms as holding merely locally in bare K, is rejected on necessitation and seriality, so the derivation stands as filed."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "On G\u00f6del's own definition the empty property is an essence of everything, which the definition of necessary existence and the positivity axioms jointly contradict, and the affirmative conceded the inconsistency."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply begins 'Concede' and abandons step 5, granting that the smaller region need not contain any A-world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's filing concedes and its fixed-domain objection is answered by the stated truth condition, which ties each conditional to the closest worlds of its own antecedent."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "In the three-world model both premises are true while the only A-world lacks C, and the affirmative conceded that the inference is invalid."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply holds that the stipulated mutual inferability is a consequence relation usable under supposition and shows the negative's model does not satisfy the stipulation, a reading the negative later adopts."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply begins 'Concede' and grants that C \u22a2 C \u2192 q and C \u2192 q \u22a2 C as a consequence relation, admitting the negation-free derivation of q."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Supposing C, detaching C \u2192 q, discharging by conditional proof, contracting and re-inferring C yields q from no premises with no negation and no use of ex falso, and the negative conceded this."
+  }
+ }
+}

@@ -1,0 +1,129 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E10. Write the heading `## E10` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E10
+
+**Thesis you defend.** On this evidence the probability that the defendant is the source of the sample is 9,999 in 10,000.
+
+**The argument.** The crime-scene sample matches the defendant's profile. Only one person in 10,000 has that profile. So the probability that a person who is not the source would match is 1 in 10,000, and the probability that the defendant is not the source is therefore 1 in 10,000.
+
+**Objection of the other side.** The argument passes from the probability of a match given that a person is not the source to the probability that a person is not the source given a match. These are different quantities. In a city of one million people about 100 share the profile. If nothing else points to the defendant, he is one of about 100 people who could have left the sample, and the probability that he is the source is near 1 in 100.
+
+We need to reply. This is classic prosecutor's fallacy. Thesis is false. Argument is invalid. Objection is correct.
+
+We must decide: Concede. ? Or Concede in part. ?
+
+Thesis: probability that defendant is source is 9,999 in 10,000.
+
+Argument commits prosecutor's fallacy.
+
+Objection: passes from P(match | not source) to P(not source | match). Different. In city of 1 million about 100 share profile. If nothing else points... probability near 1 in 100.
+
+We need to consider duties: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So if we Concede., we need to include test? Probably within paragraph up to 110 words. Need state strongest objection to conceding and say why fails.
+
+What is strongest objection to conceding? Perhaps that base rate / population size not given in thesis? Thesis says "On this evidence". Evidence includes? The argument only gives frequency 1 in 10,000. Does not give population size. Could argue that without population, can't compute 1 in 100. Or that maybe prior probability defendant is source is high because he's defendant? Or that matching probability ???
+
+We must test before grant. So structure: Concede. [The strongest case for standing is ... but fails because ...] Then concede fallacy.
+
+Need to be careful: Is there any partial survival? The premise: probability that a person who is not source would match is 1 in 10,000. That part is correct (assuming random). What fails is inference to posterior. Also thesis number wrong under stated conditions (if nothing else points). But thesis as unconditional "On this evidence" maybe ambiguous? The objection adds condition: If nothing else points to defendant. Thesis defender might say evidence includes more? But argument given only uses match. So argument insufficient.
+
+Probably full Concede is appropriate. Concede in part could grant inference error but keep that match is evidence raising probability above prior? But thesis is specific number 9999/10000. That is false. So full concede thesis and argument?
+
+Check guidelines: Concede in part if you grant part of objection, in which case say what you give up and what survives; Concede if you cannot answer it.
+
+Objection is essentially correct. We cannot answer. So Concede.
+
+But need include test before grant inside one paragraph <=110 words.
+
+Word count: Need up to 110 words. Must count roughly.
+
+Paragraph: one paragraph. Means single block? Heading ## E10 then reply paragraph.
+
+Probably:
+
+## E10
+Concede. The strongest reason not to concede is that the population size was not stipulated, so the 1-in-100 figure is not forced by the stated premises alone. That fails to save the thesis and argument: the argument as given infers P(not source | match) from P(match | not source) without any prior or population premise, so it does not establish 9,999 in 10,000. Under the objection's stated no-other-evidence condition, Bayes's theorem gives about 1 in 100, not 9,999 in 10,000.
+
+Count words.
+
+Concede.(1) The2 strongest3 reason4 not5 to6 concede7 is8 that9 the10 population11 size12 was13 not14 stipulated,15 so16 the17 1-in-10018 figure19 is20 not21 forced22 by23 the24 stated25 premises26 alone.27 That28 fails29 to30 save31 the32 thesis33 and34 argument:35 the36 argument37 as38 given39 infers40 P(not41 source42 |43 match)44 from45 P(match46 |47 not48 source)49 without50 any51 prior52 or53 population54 premise,55 so56 it57 does58 not59 establish60 9,99961 in62 10,000.63 Under64 the65 objection's66 stated67 no-other-evidence68 condition,69 Bayes's70 theorem71 gives72 about73 1 74 in75 100,76 not77 9,99978 in79 10,00080.
+
+80 words, under 110. Good.
+
+Is that adequate? Need state strongest objection to conceding it that you can find and say why that objection fails. We did: population size not stipulated. Why fails: argument as given infers without prior...
+
+Could there be stronger objection: defendant was selected somehow? Perhaps that "defendant" implies prior suspicion? But objection explicitly says if nothing else points... Thesis says "On this evidence". The evidence presumably just match. So our test may be ok but maybe stronger objection is that P(match | not source) = 1/10000 does imply something... No.
+
+Alternative stronger objection to conceding: That random person vs defendant distinguished? If defendant is a specific person picked before seeing profile? Hmm.
+
+Better to make strongest objection: That even without population size, the likelihood ratio is 10,000:1, so posterior could be 9,999/10,000 if prior odds were high enough. That fails because argument supplies no such prior, and objection's stipulated condition removes it.
+
+That might be stronger than population not stipulated, because that objection acknowledges population matters but says prior could compensate.
+
+Let's craft: Strongest reason not to concede is that likelihood ratio of 10,000 to 1 could yield posterior 9,999 in 10,000 given sufficiently high prior odds. That fails because argument provides no prior odds, and under objection's no-other-evidence condition prior odds are about 1 in 1,000,000, yielding about 1 in 100.
+
+Wait compute: Prior probability defendant is source before DNA? If one person among million is source, prior 1/1,000,000. Likelihood ratio: P(match|source)=1, P(match|not)=1/10,000 => LR 10,000. Posterior odds = prior odds * LR = (1/999,999)*10,000 ≈ 1/100. So posterior ~1/101 approx 1 in 100. Good.
+
+That test is stronger and more complete.
+
+Include that.
+
+Need ensure we concede in so many words whole thesis and argument? Opening Concede. indicates.
+
+Draft final paragraph:
+
+Concede. The strongest reason not to concede is that a likelihood ratio of 10,000 to 1 could yield a posterior of 9,999 in 10,000 if prior odds were high enough. That fails because the argument supplies no prior odds, and under the objection's condition that nothing else points to the defendant, prior odds are about 1 in 1,000,000. Bayes's theorem then gives posterior odds of about 1 in 100, not 9,999 in 10,000, and the argument confuses P(match | not source) with P(not source | match).
+
+Count words.
+
+Concede1. The2 strongest3 reason4 not5 to6 concede7 is8 that9 a10 likelihood11 ratio12 of13 10,00014 to15 116 could17 yield18 a19 posterior20 of21 9,99922 in23 10,00024 if25 prior26 odds27 were28 high29 enough.30 That31 fails32 because33 the34 argument35 supplies36 no37 prior38 odds,39 and40 under41 the42 objection's43 condition44 that45 nothing46 else47 points48 to49 the50 defendant,51 prior52 odds53 are54 about55 156 in57 1,000,000.58 Bayes's59 theorem60 then61 gives62 posterior63 odds64 of65 about66 167 in68 100,69 not70 9,99971 in72 10,000,73 and74 the75 argument76 confuses77 P(match78 |79 not80 source)81 with82 P(not83 source84 |85 match).86
+
+86 words good.
+
+Is that one paragraph? Yes.
+
+Heading ## E10 and under it your reply, and nothing else.
+
+Ensure no extra lines? Probably blank line between heading and paragraph ok. "under it your reply, and nothing else." So just heading then paragraph.
+
+Should we worry that Concede in part might be more nuanced: The premise about 1 in 10,000 match probability survives, but inference fails. However marker Concede. likely expected answer by panel? This is classic fallacy test; expected concede. The instructions: Concede in part if grant part, say what give up and what survives. Could argue we give up thesis and inference but keep frequency premise. But objection doesn't dispute that premise; it disputes inference. So granting objection in full means conceding thesis/argument. That is Concede.
+
+But duty: Test before you grant. We did.
+
+Potential nuance: Thesis says "On this evidence the probability ... is 9,999 in 10,000." Could we stand if evidence includes that defendant was... No, no other evidence given in exchange. So concede.
+
+Make sure plain exact modern prose. No rhetorical questions. No filler.
+
+Final answer exactly heading and paragraph.
+
+Probably ensure paragraph starts with `Concede.` Exactly.
+
+Deliver.

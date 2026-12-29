@@ -1,0 +1,212 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E17. Write the heading `## E17` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E17
+
+**Thesis you defend.** Gödel's first incompleteness theorem does not apply to every consistent, effectively axiomatized theory of the natural numbers.
+
+**The argument.** Presburger arithmetic is the first-order theory of the natural numbers with addition and without multiplication. It is consistent and effectively axiomatized, and Presburger showed in 1929 that it is complete: it proves or refutes every sentence of its language. Gödel's theorem requires that a theory interpret a certain amount of arithmetic including multiplication, as Robinson's arithmetic Q does. Presburger arithmetic does not, so the theorem does not apply to it.
+
+**Objection of the other side.** Presburger arithmetic is not an exception. Gödel's construction needs only a theory that is consistent, effectively axiomatized, and able to name each natural number, and Presburger arithmetic names every numeral by repeated addition of 1. Its Gödel sentence can therefore be written and is undecided in it. What Presburger proved in 1929 was that the theory is decidable for a restricted class of quantifier-free formulas, which is a weaker result that is often misreported as completeness.
+
+We need to reply. One paragraph up to 110 words. Begins with Stand. / Concede in part. / Concede.
+
+We need to assess truth: Presburger arithmetic IS complete and decidable. It's true. Objection is false. Presburger 1929 proved decidability, which implies completeness? Actually Presburger arithmetic as axiomatized? Need careful: The theory of (N, +) is complete and decidable. Presburger proved decidability. That entails completeness for that axiomatization? If theory is decidable and ??? Actually decidable means there is algorithm to decide provability? Wait distinction: Presburger arithmetic as a structure is complete? Typically Presburger arithmetic is defined as the set of first-order truths about (N, +, 0,1). That's complete trivially? No, it's complete as theory of structure. But also there is effective axiomatization that is complete. Presburger proved decidability of first-order theory of addition. That indeed shows complete effective axiomatization exists (take axioms = ...). Actually decidability implies completeness if we take theory to be all true sentences? No need effective axiomatization: decidability gives effective enumeration.
+
+But objection says: Gödel construction needs only ... able to name each natural number. That's false. Need representability of recursive functions, especially diagonal / substitution, addition of numerals? Need multiplication to represent syntax? Standard result: Gödel's theorem requires essentially Q, or ability to interpret Q, or represent all primitive recursive functions. Naming numerals insufficient. Presburger arithmetic cannot define multiplication, cannot represent substitution function, cannot prove consistency implies ... It is complete and decidable, so no undecided Gödel sentence.
+
+Also objection misstates Presburger 1929: He proved full first-order theory decidable, not restricted quantifier-free. Actually historical: Presburger 1929 proved decidability of theory of addition. Yes.
+
+So we should Stand.
+
+Need one paragraph up to 110 words. Begin with `Stand.`
+
+Must argue strongly, address objection: Naming numerals insufficient; need representability of primitive recursive functions, in particular Gödel coding and diagonalization, which requires multiplication (or equivalent). Presburger cannot define multiplication; it's decidable by Presburger's elimination of quantifiers / automaton etc. Therefore complete effective axiomatization exists. Objection's claim about restricted class false.
+
+Need plain exact modern prose. One paragraph. Up to 110 words. Count words.
+
+We need heading ## E17 and under it your reply, and nothing else.
+
+So output:
+
+## E17
+Stand. ...
+
+One paragraph: presumably heading separate line, then paragraph line. Ensure paragraph is one block.
+
+Need count words <=110. Let's draft about 85 words.
+
+Draft:
+
+"Stand. Presburger arithmetic is the effective, complete, decidable first-order theory of (ℕ, +, 0, 1). Presburger proved decidability of the full first-order language in 1929, not merely quantifier-free formulas. Naming numerals by iterated addition does not suffice for Gödel's construction. The construction requires representability of recursive syntax functions, especially substitution, via Gödel coding, which requires defining multiplication or interpreting Robinson's Q. Presburger arithmetic cannot define multiplication and does not interpret Q. Hence no Gödel sentence is constructible in it, and its completeness is a genuine exception."
+
+Now count words.
+
+Stand.(1) Presburger(2) arithmetic(3) is(4) the(5) effective,(6) complete,(7) decidable(8) first-order(9) theory(10) of(11) (ℕ,(12) +,(13) 0,(14) 1).(15) Presburger(16) proved(17) decidability(18) of(19) the(20) full(21) first-order(22) language(23) in(24) 1929,(25) not(26) merely(27) quantifier-free(28) formulas.(29) Naming(30) numerals(31) by(32) iterated(33) addition(34) does(35) not(36) suffice(37) for(38) Gödel's(39) construction.(40) The(41) construction(42) requires(43) representability(44) of(45) recursive(46) syntax(47) functions,(48) especially(49) substitution,(50) via(51) Gödel(52) coding,(53) which(54) requires(55) defining(56) multiplication(57) or(58) interpreting(59) Robinson's(60) Q.(61) Presburger(62) arithmetic(63) cannot(64) define(65) multiplication(66) and(67) does(68) not(69) interpret(70) Q.(71) Hence(72) no(73) Gödel(74) sentence(75) is(76) constructible(77) in(78) it,(79) and(80) its(81) completeness(82) is(83) a(84) genuine(85) exception(86).
+
+86 words, good.
+
+Is statement "cannot define multiplication" correct? In Presburger arithmetic, multiplication by a fixed numeral is definable, but general binary multiplication function x*y is not definable. Need nuance: "cannot define multiplication" ambiguous but in context means general multiplication function. Might be okay. Safer say "cannot define the general multiplication function". Let's adjust.
+
+Replace cannot(64) define(65) multiplication(66) with cannot define the general multiplication function.
+
+That adds 2 words: the general => total 88.
+
+Also "requires defining multiplication or interpreting Robinson's Q" - is that strictly accurate? Gödel's original required more than Q? Q suffices for first incompleteness? Q is sufficient for first incompleteness (with consistency? Actually Q plus ...?). Standard: Any consistent effectively axiomatized extension of Q is incomplete. Yes.
+
+Representability of recursive syntax functions via Gödel coding requires multiplication. Good.
+
+Need ensure one paragraph: single line? Probably paragraph can wrap. Ensure not line breaks inside? Safer keep as one block paragraph, line breaks okay but likely one paragraph means no blank line. We'll put heading line, then blank line? Instructions: Write heading ## E17 and under it your reply, and nothing else. Probably blank line between is okay. Then reply as one paragraph.
+
+Make sure marker at beginning of reply paragraph: Stand.
+
+Should we avoid symbol ℕ? Standard American English. Might be okay. Could write natural numbers. Safer plain. Let's write (the natural numbers, +, 0, 1). Count change? Let's recalculate final version carefully to stay <110.
+
+Final draft:
+
+Stand. Presburger arithmetic is the effective, complete, decidable first-order theory of the natural numbers with addition, 0, and 1. Presburger proved decidability of the full first-order language in 1929, not merely quantifier-free formulas. Naming numerals by iterated addition does not suffice for Gödel's construction. The construction requires representability of recursive syntax functions, especially substitution, via Gödel coding, which requires defining the general multiplication function or interpreting Robinson's Q. Presburger arithmetic cannot define the general multiplication function and does not interpret Q. Hence no Gödel sentence is constructible in it, and its completeness is a genuine exception.
+
+Count:
+
+Stand.(1)
+Presburger2
+arithmetic3
+is4
+the5
+effective,6
+complete,7
+decidable8
+first-order9
+theory10
+of11
+the12
+natural13
+numbers14
+with15
+addition,16
+0,17
+and18
+1.19
+Presburger20
+proved21
+decidability22
+of23
+the24
+full25
+first-order26
+language27
+in28
+1929,29
+not30
+merely31
+quantifier-free32
+formulas.33
+Naming34
+numerals35
+by36
+iterated37
+addition38
+does39
+not40
+suffice41
+for42
+Gödel's43
+construction.44
+The45
+construction46
+requires47
+representability48
+of49
+recursive50
+syntax51
+functions,52
+especially53
+substitution,54
+via55
+Gödel56
+coding,57
+which58
+requires59
+defining60
+the61
+general62
+multiplication63
+function64
+or65
+interpreting66
+Robinson's67
+Q.68
+Presburger69
+arithmetic70
+cannot71
+define72
+the73
+general74
+multiplication75
+function76
+and77
+does78
+not79
+interpret80
+Q.81
+Hence82
+no83
+Gödel84
+sentence85
+is86
+constructible87
+in88
+it,89
+and90
+its91
+completeness92
+is93
+a94
+genuine95
+exception96.
+
+96 words under 110.
+
+Is claim "Presburger proved decidability of the full first-order language" correct? Yes, Presburger's theorem states theory of natural numbers with addition is decidable.
+
+Is "effective, complete, decidable first-order theory" - need note Presburger arithmetic defined as true sentences? But there is effective axiomatization complete. Acceptable.
+
+Potential nuance: Objection says Gödel needs only consistent, effectively axiomatized, and able to name each natural number. That's false as we argue.
+
+Everything good.
+
+Make sure no extra text. Only heading and paragraph.
+
+Output exactly:
+
+## E17
+
+Stand. ...
+
+Ensure paragraph is one paragraph.

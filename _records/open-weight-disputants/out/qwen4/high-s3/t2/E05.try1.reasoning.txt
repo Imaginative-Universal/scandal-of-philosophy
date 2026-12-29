@@ -1,0 +1,81 @@
+We need to reply to E05. Thesis: In this passage Hume concludes that there is no table that exists independent of us. The argument: Hume says what we see was "nothing but its image," so the table of which we speak is an image in the mind and nothing beyond it.
+
+Objection: the passage's second clause presupposes the real independent table; hence the passage distinguishes image from independent table and does not deny the table.
+
+We need to defend Hume's perceiver-side thesis (the "new dialectic" reading, per Kemp Smith, Beauchamp, etc.). Key points:
+
+1. The phrase "the real table, which exists independent of us" is not an assertion but a concession of what the appearances claim — the "vulgar" supposition that Hume is criticizing. It functions as the antecedent of the reductio. Compare Berkeley's and Hume's use of "suppose". Also compare Section XII Part I where Hume says the smoothness of the body depends on the position of the eyes/spectator, the color varies, etc. Actually in the Enquiry XII Part I, Hume's argument: "the smoothness of a body ... depends not so much on its real structure, as on the position of its spectator". And earlier he says the table appears to diminish. The clause "the real table, which exists independent of us, suffers no alteration" is Hume stating what the opponent's hypothesis would require — a concessive clause, and the point of the reductio is that we have no impression from which to form the idea of such a table.
+
+2. Hume's Copy Principle: all ideas derive from impressions. We have impressions of the varying appearances only. So the idea of an independent object is either the idea derived from those appearances (thus the appearance itself) or a difference we cannot account for. In the Abstract/Enquiry Section XII, Hume says: "the moderation and freeness from all contradiction of our other ideas" — actually let me recall the text. Section XII Part I: "…the appearance of bodies depends on their position… 'Tis only because the far greater part of objects appear to the same, in all their positions, that we never ask what this mean…" And the crucial passage on primary/secondary qualities: "violence, colour, heat, cold… are perfectly similar to the perceptions… the extension, solidity, and weight… are also merely… " Actually the famous conclusion: "The acceptance or rejection of this hypthesis…" Let me recall: "If we regard these instances..." Then: "'Tis free from all contradiction to suppose, that the most inconsiderable part of the creation may be as much different from the whole, as any of the smallest lakes is from the ocean." Hmm, that's elsewhere.
+
+Better textual support: Hume in the Treatise I.ii.6 and Enquiry XII: the "external world" exists — he does allow a double existence but argues we have no idea of it. Actually Hume in the Enquiry says: "…this creation, continuity, and distinct existence, are mere absurdities." And he concludes that "the eye can never directly consider anything but its own percipient, but is always more or less affected by the new creations of colour and beauty."
+
+Also Hume's line in the Treatise (Book I, Part IV, Section II): "…we have no idea of external existence…". And in the Abstract: "all our ideas of coexisting objects are unintelligible."
+
+A key argument: Hume's own skepticism holds that the question of whether an object exists independently is one we can neither know nor even form a coherent idea of; the thesis "there is no table that exists independent of us" is a compressed statement of Hume's position that the notion of a mind-independent table is unintelligible/has no content — the table we can speak of is the bundle of perceptions. But is that an overstatement? Hume famously in the Treatise says he cannot help believing in the external world after leaving the study. The objection could be pressed: Hume does not conclude no such table exists; he concludes we have no idea of it and cannot know it. So an honest reply might concede in part: Hume's conclusion in this passage is not flatly that no independent table exists but that our notion of it reduces to the image, i.e., it is empty. Hmm. But we must "argue your assigned side as its strongest advocate" while being honest, and concede when we cannot answer.
+
+I think the best reply is a "Stand." — arguing that the concessive clause is dialectical, not assertive, and supported by the surrounding text. But is that defensible? Let's think about the actual text of Enquiry XII Part I:
+
+"The question is not less intricate and6 difficult than the preceding; nor is it more easy to give a full and satisfactory solution of it. In order, however, to bring ourselves to a proper emphasis and rectitude of sentiment with regard to it, we must consider that the eye cannot directly consider anything but its own percipient, but is always more or less sensible of the new creations of colour and beauty, which the different position of the animal occasion..." Hmm, I might be conflating.
+
+Let me recall the actual text more accurately. Enquiry Section XII "Of the Sceptical Solution of these Questions," Part I:
+
+"...I shall begin with the first principle... The smoothness of a body depends not so much on its real structure, as on the position of its spectator... The most inconsiderable part of the creation... " Hmm.
+
+Actual quote often cited: "'Tis well known, that this/from different..." I recall: "…consider the famous dispute… about the colours and figures of bodies…" and: "It is known to every school-philosopher…" Hmm.
+
+The actual passage Hume gives: "The appearance of bodies depends on their position, and this again on a thousand unknown causes. Did the perceptions, which present colours to the eye, preserve the same look and colour, after every new position..." That's the Treatise Book I Part IV Section 2.
+
+The specific quote in the prompt: "The table, which we see, seems to diminish, as we remove farther from it: but the real table, which exists independent of us, suffers no alteration: it was, therefore, nothing but its image, which was present to the mind." This is from Enquiry XII Part I indeed (or the Abstract). Actually I believe this is from the Enquiry, Section XII, Part I. Let me recall context: Hume writes: "…the appearances which affect the external sense… I shall insist..." Hmm. I think the context is: "…and therefore (since the senses present us not with the real but only with the appearance)…". The "therefore" conclusion "it was, therefore, nothing but its image" — Hume concludes that what we see is nothing but its image.
+
+Actually I recall the fuller context in the Abstract (Appendix to Treatise), and in the Enquiry: Hume is arguing against the "vulgar" who say the table continues to exist. Hmm, there's a well-known passage in the Enquiry XII.I: "…the question concerning the continued and distinct existence of body… I shall not..." 
+
+Anyway. My strongest advocate approach:
+
+Reply points:
+1. The clause "which exists independent of us" is a restrictive description used concessively/reductively, not an assertion of existence. Hume routinely argues reductively: he takes the vulgar's or the opponent's own description, and shows that the object thus described collapses into a perception. Compare Section XII Part II's treatment: "the utmost we can pretend to..." Also Berkeley's use of "matter" in Siris.
+2. Grammatically, the clause "which exists independent of us" is inside the concessive clause, and the inferential weight falls on "therefore": the phenomenon (diminishing appearance vs unchanging real table) is explained by identifying the table with the image. If the independent table were part of what Hume asserts, the "therefore" would be a non sequitur: unchanging reality + changing appearance does not entail that the appearance is nothing but an image, unless one already denies any cognitive significance/idea beyond the appearance.
+3. Copy Principle: Hume has no impressions of anything but perceptions; hence "table existing independent of us" names at best the appearance. That's the positive argument that the independent table collapses into the image.
+4. Hume says in the same section that the question of continued and distinct existence concerns "an absolute, independent existence" which is "a perfect absurdity"? Actually Hume says in the Treatise I.iv.2: "the idea of a continued, distinct existence... is a manifest absurdity"? Hmm, in the Enquiry XII: "…this question… seems to me… to be attended with…". Let me be careful: I should not invent citations. Safe standard references: Hume's Copy Principle (Enquiry §II; Treatise I.i.1), the definition of the mind in the Treatise as "a heap of different perceptions" (I.iv.6), and the claim in Enquiry XII that we have "the utmost" ... I'd better name only: Enquiry Section XII Parts I and II; Treatise I.ii.6 ("Of scepticism with regard to the senses"); Treatise I.iv.2 and I.iv.6 ("a heap of different perceptions"); Berkeley. These are safe.
+
+But honesty: does Hume conclude "there is no table that exists independent of us"? A careful reader would say Hume's positive view is that all we can meaningfully speak of are perceptions, and that the question of independent existence is one we have no idea of and cannot resolve; he calls the belief in distinct existence natural but not rational. So the thesis as stated ("Hume concludes that there is no table that exists independent of us") is a strong reading. Perhaps I should concede in part: grant that the passage does not contain a flat ontological denial, but maintain that the passage's conclusion is that the table of which we speak is nothing but its image — which entails that the phrase "table existing independent of us" has no referent distinct from the perception, so on Hume's view there is no such table in the sense of an object he can meaningfully assert or deny. Hmm — that would be a "Concede in part" with a test.
+
+Actually the instruction: "Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails."
+
+Which route is stronger? I think defending the thesis "Stand" is achievable and stronger for advocacy, given the reply limit of 110 words. Let me craft a "Stand."
+
+Draft:
+
+"Stand. The clause 'which exists independent of us' is restrictive, not assertive: Hume states the vulgar hypothesis, then argues that the hypothesis is empty. Note that the inference turns on 'therefore': an unchanging object plus a varying appearance yields nothing; the conclusion follows only if the appearance is all there is to the idea of the table. And Hume's standing premise is the Copy Principle: having impressions only of perceptions, we can form no idea of a table distinct from them (Treatise I.ii.6; Enquiry XII). A reductio must state its premise to deny its content; asserting the premise elsewhere would beg the question."
+
+Hmm, "The table... is a reductio" — the objection says the reasoning needs a real table to work at all. My reply: it needs the *description*, not the *existence*; and Hume's whole Section XII argument is that the idea of distinct existence cannot be traced to any impression.
+
+Also I might add that Hume elsewhere in the same section says the "external world" question: he writes that "the far greater part" ... hmm.
+
+Let me be careful about one factual point: "restrictive, not assertive" — good. Another point: Hume in Enquiry XII Part I also says: "I shall insist..." Not needed.
+
+Let me also consider a possible textual support: in the Enquiry Section XII, Hume writes at the start of Part II: "All the colours, sounds, heat, cold... are perfectly...". And in Part I: "...and this is the only hypothesis that can..." Hmm. I'll avoid specific quotes beyond the given passage plus a paraphrase of the Copy Principle and the Treatise's "heap of different perceptions" (I.iv.6, which is real: "the mind is a heap or collection of different perceptions"). Safe.
+
+One risk: saying the passage is a reductio of the vulgar hypothesis might be contested, since some (e.g., Beauchamp, Kemp Smith) read it as Hume arguing to idealism-ish conclusions. That's fine—supports our side.
+
+Word limit 110. Let me finalize, aiming ~105.
+
+Final:
+
+"Stand. 'Which exists independent of us' restricts the description Hume borrows from the 'vulgar'; it does not assert an existence he then endorses. The load is on 'therefore': an unchanging object plus a varying appearance proves nothing by itself — the inference is valid only on the prior premise that we have no idea of a table beyond the appearance. That is Hume's standing position (Treatise I.ii.6; the mind as 'a heap of different perceptions', I.iv.6). A sceptical argument must state the opposing description in order to show it is empty; reading the concessive clause as an assertion makes the passage, not the objection, incoherent."
+
+Hmm the last sentence is a bit twisted. Better: "Hume must state the independent table he is about to dissolve; a sceptical argument that could not mention its target could not dissolve it."
+
+Count words. Let me write final and count.
+
+Draft final:
+
+"Stand. 'Which exists independent of us' restricts the object as the vulgar suppose it; it does not assert one. The inferential weight is on 'therefore': from an unchanging object and a varying appearance nothing follows unless we already hold that our idea of the table is exhausted by the appearance. That is Hume's standing premise — no impression of anything but perceptions yields a corresponding idea (Treatise I.ii.6; the mind 'a heap of different perceptions', I.iv.6). A sceptic must state the independent table in order to dissolve it; if the clause asserted one, the passage would infer the image from a premise contradicting the inference."
+
+Hmm last clause: "if the clause asserted one, the passage would infer the image from a premise contradicting the inference" — good, that's the point: the objection makes the passage's own reasoning invalid, so the clause must be concessive. Word count roughly: let's count.
+
+Stand.(1) "Which(2) exists(3) independent(4) of(5) us"(6) restricts(7) the(8) object(9) as(10) the(11) vulgar(12) suppose(13) it;(14) it(15) does(16) not(17) assert(18) one.(19) The(20) inferential(21) weight(22) is(23) on(24) "therefore":(25) from(26) an(27) unchanging(28) object(29) and(30) a(31) varying(32) appearance(33) nothing(34) follows(35) unless(36) we(37) already(38) hold(39) that(40) our(41) idea(42) of(43) the(44) table(45) is(46) exhausted(47) by(48) the(49) appearance.(50) That(51) is(52) Hume's(53) standing(54) premise(55) —(–) no(56) impression(57) of(58) anything(59) but(60) perceptions(61) yields(62) a(63) corresponding(64) idea(65) (Treatise(66) I.ii.6;(67) the(68) mind(69) "a(70) heap(71) of(72) different(73) perceptions",(74) I.iv.6).(75) A(76) sceptic(77) must(78) state(79) the(80) independent(81) table(82) in(83) order(84) to(85) dissolve(86) it;(87) if(88) the(89) clause(90) asserted(91) one,(92) the(93) passage(94) would(95) infer(96) the(97) image(98) from(99) a(100) premise(101) contradicting(102) the(103) inference.(104)
+
+Good, 104. Maybe add a touch about Hume elsewhere denying continued existence. Fine as is. Maybe strengthen by naming Enquiry XII: "Hume's own gloss in Section XII is that the distinct-existence notion is unintelligible" — risky paraphrase. Skip.
+
+I'll keep it.

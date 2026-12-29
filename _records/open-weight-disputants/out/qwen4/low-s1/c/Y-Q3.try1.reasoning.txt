@@ -1,0 +1,41 @@
+The question: Q3 asks whether, for every amount seen, conditional expectation of other envelope exceeds seen amount. The negative's objection: E[D|X] illegitimate because E|D| = ∞.
+
+We need to respond. Key point: conditional expectation E[Y|X] is well-defined here because Y takes only two values given X (conditionally bounded), so E[Y|X] exists regardless of integrability — conditional expectation given a discrete random variable X with countable values is defined by the sum over values, requiring E|Y| < ∞? Actually for discrete conditioning, E[Y|X=x] = Σ_y y P(Y=y|X=x) is defined whenever the series converges absolutely. Here given X = 2^k, Y takes only two values, 2^(k-1) and 2^(k+1), so absolutely convergent. So E[Y|X] is well-defined.
+
+Also E[Y] is infinite but not undefined; actually E[Y] = E[X] = ∞ since Y = X in distribution. Hmm. E[D] itself is undefined: E[D^+] = ∞, E[D^-] = ∞. So E[D] is undefined, not zero. The negative says "conditional expectation of D given n is zero" — true, but that doesn't give E[D] by total expectation since D not integrable. But the question asked isn't about E[D]; it's about E[Y|X] vs X.
+
+Also note: the question's terms fix what's asked: whether for every amount seen, the conditional expectation of other given seen exceeds seen. That's a claim about conditional expectations given X = x for each x, which are finite sums. The unconditional law of total expectation is irrelevant to the question's terms; indeed the objection attacks a claim I made only as a remark ("no contradiction follows"). Concede in part: grant that the total expectation argument E[D] = Σ P... fails, E[D] is undefined. But grant does not touch the conditional computations.
+
+Let's check test: strongest objection to conceding. Hmm, the marker: "Concede in part." if grant part of objection and say what gives up and what survives. That fits: concede the remark about "no contradiction follows because infinite expectation" was poorly framed; but the conditional expectation computation stands since conditioning on a discrete variable yields absolutely convergent sums.
+
+Also address: E[D|X] = X/10 — is that right? For X=1: E[Y|X=1] = 2, D = 1. Yes. For X = 2^k: E[Y|X] = 11/10 * 2^k, D = 1/10 * 2^k. So E[D|X] = X/10 for k≥1 and 1 for X=1. Fine.
+
+Note: E[D|X] is well defined and nonnegative; the "paradox" of switching — the classic resolution is that Σ_x P(X=x) E[D|X=x] = E[D] fails for non-integrable D; that's the negative's point, correct in general. But also note the well-known point (e.g., Christensen & Utikal? or the standard discussion) that the failure of the tower property here is not a failure of conditional expectation. Also mention: the negative's own step "E[D|X] = X/10" is precisely the legitimate computation; if conditioning were illegitimate they couldn't state it.
+
+Also: is E|D| = ∞? D = ±2^n; E|D| = Σ (1/3)(2/3)^n * 2^n = Σ (1/3)*2^n... diverges. Yes infinite. Concede that. But conditional on X, |D| bounded by 2^(k+1) finite. So E[|D| | X=x] finite for each x. So each conditional expectation exists.
+
+Another subtlety: E[Y|X] with E[Y]=∞ — conditional expectation still defined via regular conditional distribution for discrete X.
+
+Also worth noting the negative's premise "conditional expectation of D given n is identically zero" combined with "so E[D] = 0" — that's the fallacious step (tower property fails). The negative doesn't quite assert E[D]=0, but says "renders the conditional expectation step illegitimate."
+
+Word limit 130. Write one paragraph.
+
+Draft:
+
+"Concede in part. I give up my framing: the appeal to the unconditional divergence is no defense, and E[D] is undefined — E[D+] = E[D−] = ∞ — so the tower property fails here and Σ P(X=x)E[D|X=x] does not equal E[D]. But that concession costs nothing, since nothing in the argument used the tower property. What the question asks about is E[Y|X=x], and X is discrete with values 1,2,4,...; for each such x, Y is confined to two values, 2^(k−1) and 2^(k+1), so the defining sum Σ_y y P(Y=y|X=x) converges absolutely and is finite, whatever the size of E|Y|. Conditioning on an event of probability (1/2)(2/3)^... needs no integrability. Moreover the objection helps the affirmative: it writes E[D|X]=X/10, which is exactly the quantity at issue and exists only because those sums converge. Illegitimacy of total expectation is compatible with legitimacy of each conditional expectation."
+
+Trim to ≤130 words. Count roughly.
+
+Let me count final text words. I'll compress.
+
+"Concede in part. I drop the appeal to unconditional divergence as a defense, and grant that E[D] is undefined, since E[D+] = E[D−] = ∞, so the law of total expectation fails and Σ P(X=x)E[D|X=x] yields no E[D]. But nothing in the argument used that law. The question concerns E[Y|X=x]. X is discrete with values 1, 2, 4, ..., and for each such x the variable Y is confined to the two values 2^(k−1) and 2^(k+1); the defining sum Σ_y y P(Y=y|X=x) is then a two-term sum, absolutely convergent and finite, no matter how large E|Y| is. Nothing about integrability is invoked. The objection also concedes the point: it states E[D|X] = X/10, the very quantity at issue, which is defined precisely because those sums converge."
+
+Word count: let me count. Concede(1) in2 part3 I4 drop5 the6 appeal7 to8 unconditional9 divergence10 as11 a12 defense13 and14 grant15 that16 E[D]17 is18 undefined19 since20 E[D+]21 =? symbols maybe not counted, D−22 ∞23 so24 the25 law26 of27 total28 expectation29 fails30 and31 Σ... ~ fine, around 120. Good.
+
+Also should I address the "illegitimate application of standard conditional expectation where E|D| = ∞ destroys integrability"? Covered. Also the negative claims E[D|X] improper — I rebut by noting it exists.
+
+Maybe add "the terms of the question fix the claim to be proved." Could be too long. Keep as is.
+
+Check strongest objection to conceding (test-before-grant duty): the rules say before conceding, state strongest objection to conceding and why it fails. I grant only part; I should implicitly justify. I could include "not because the negative's premise about non-integrability is wrong" — fine. Let me include a brief justification: "I do not grant that any conditional expectation is illegitimate, since..." That is the justification. Good, included via the two-term sum argument.
+
+Also perhaps mention X=1 case: sum is one-term. Fine, "two-term" vs one-term; I say "at most two terms". Adjust.
