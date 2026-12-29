@@ -6,7 +6,7 @@ module Places
   def self.headings(site)
     site.config['entry_headings'] ||= site.collections['entries'].docs.to_h do |entry|
       text = File.read(entry.path, encoding: 'UTF-8')
-      [entry.data['slug'], text.scan(/^\#{2,3} (.+?) \{#([\w-]+)\}/).to_h { |title, id| [id, title.delete('*')] }]
+      [entry.data['slug'], text.scan(/^\#{2,4} (.+?) \{#([\w-]+)\}/).to_h { |title, id| [id, title.delete('*')] }]
     end
   end
 

@@ -6,7 +6,7 @@
 {%- assign rows = include.list | where: "standing", standing -%}
 {%- if rows.size > 0 -%}
 <h3>{% case standing %}{% when "included" %}Brought in{% when "left_out" %}Read and left out{% else %}Not examined{% endcase %}</h3>
-{% if standing == "not_examined" %}<p>Nothing of these was read for this entry, so it says nothing about what they hold.</p>{% endif %}
+{% if standing == "not_examined" %}<p>These were not read for this entry, or not enough to judge them by the rule, so it says nothing about what they hold.</p>{% endif %}
 <ul class="claims traditions">
 {%- for t in rows -%}
 <li><p class="stance">{{ t.name | smartify }}</p>

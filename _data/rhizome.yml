@@ -107,7 +107,7 @@ questions:
     for: "ed6b20"
   justice-q2:
     label: "Are a society’s shares just?"
-    for: "5ae4f2"
+    for: "cce2b0"
     year: 1790
     when: "about 1790 to 1875"
   justice-q3:
@@ -528,10 +528,11 @@ claims:
   justice-c3: { for: "b24c93", label: "Glaucon's question is asked in both the Republic and Leviathan" }
   justice-c4: { for: "8a6c52", label: "Hobbes's reply to the fool depends on the chance of being caught" }
   justice-c5: { for: "14cb5d", label: "The meaning of justice shifted within the Republic, and later readers noticed" }
-  justice-c6: { for: "d8b121", label: "The social question needs three beliefs, and their combination is recent" }
+  justice-c6: { for: "d8b121", label: "The social question needs three beliefs, and their combination is recent (withdrawn)" }
   justice-c7: { for: "4d04ec", label: "Hayek's argument does not dissolve the social question" }
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
+  justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }

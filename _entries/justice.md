@@ -1,10 +1,10 @@
 ---
 title: "What Is Justice? One Question or Several"
 slug: justice
-summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares depends on modern beliefs, and that Rawls's version excludes some answers without calling them false."
+summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares became common only in modern times although two of the three beliefs behind it were held together in ancient China, and that Rawls's version excludes some answers without calling them false."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-28
+last_revised: 2026-12-29
 authors: []
 related:
   - cause
@@ -66,6 +66,11 @@ positions:
     year: 1971
     stance: "Justice is the first virtue of social institutions, and its principles are those that people would choose without knowing their own place."
     section: rawls
+  - author: Mencius
+    work: Mencius
+    year: -300
+    stance: "A ruler whose government leaves people to starve has killed them as surely as with a sword, and must so arrange their livelihood that they have enough."
+    section: social-dated
   - author: Hayek
     work: The Mirage of Social Justice
     year: 1976
@@ -148,6 +153,7 @@ claims:
     claim: "The social question depends on three beliefs held together: that a society's shares depend on arrangements people could change, that those who keep up the arrangements answer for them, and that people have a claim to a share as members. Each can be found separately before 1700, and what is recent is the combination."
     level: 5
     status: claimed
+    withdrawn: true
     premises:
       - "Aristotle, Politics 1266a37-40: Phaleas proposed equal possessions, in order to prevent faction."
       - "Plato, Republic 421e-422a: the rulers must see that neither wealth nor poverty slips into the city."
@@ -196,12 +202,29 @@ claims:
       - "One can separate the truth of an answer from its use, and hold that only the first belongs to philosophy."
     section: practical
     answers: none
+  - id: justice-c10
+    claim: "Two of the three beliefs that the social question needs, that a society's shares depend on arrangements people could change and that those who keep up the arrangements answer for the result, are held together in the Mencius and in Wang Mang's land edict of 9 CE. Neither text plainly says that the poor have a claim to a share as members. So what can still be called recent is at most that third belief held together with the other two, and the question's being commonly asked."
+    level: 5
+    status: claimed
+    replaces: justice-c6
+    gave_up: "That the combination of the three beliefs is recent, stated without qualification and on the strength of European texts alone. Two of the three were combined in China by about 300 BCE. A check of the entry against other traditions on December 29, 2026, found the passages."
+    denied_by: "Denied in part. Joseph Chan reads Mencius's rules for dividing resources as principles of social justice, whose aim 'is to enable every member of a community to live a good life' (abstract of a lecture, 2022), which goes against the second sentence. Van Duffel and Yap (2009) reject Fleischacker's date because of the medieval right of necessity, which goes against the last. Nobody is shown to deny the first sentence."
+    premises:
+      - "Mencius 1A3-4: a ruler who lets people starve and blames the year is like someone who stabs a man and blames the weapon, and killing by government does not differ from killing with a sword."
+      - "Mencius 1A7 and 3A3: an intelligent ruler regulates the livelihood of the people so that they have enough, and benevolent government begins with the boundaries of the fields."
+      - "Ban Gu, History of the Former Han, on Wang Mang's edict of 9 CE: the Qin abolished the old division of the land, the strong took fields by the thousand while the weak had none, and surplus land is to be given up and the landless are to receive it."
+      - "Fleischacker 2004: that the state should guarantee a distribution of property to everyone is an idea of the last two centuries or so."
+    objections:
+      - "If a ruler has a duty to see that everyone has enough, one may say that everyone has a claim, whether or not the text uses the word."
+      - "The texts were read in English translations. The word 'justly' in the translation of the edict was not compared with the Chinese."
+    section: social-dated
+    answers: [historicism-q1]
 problems:
   - id: justice-p1
     question: "Did any author before 1700 hold together the three conditions of the social question?"
     kind: textual
-    test: "Search canon law on the poor, Vives's On Assistance to the Poor (1526), the debates on poor laws, and Chinese and Islamic writings on land and alms. A passage counts if it says that the arrangement of property is alterable, that rulers answer for it, and that the poor have a claim to a share as members."
-    bears_on: [justice-c6]
+    test: "Begin with Van Duffel and Yap on the right of necessity in canon law. Then search Vives's On Assistance to the Poor (1526), the debates on poor laws, Chinese proposals to limit landholding (Dong Zhongshu, Wang Mang, and later defenders of the well-field system), and Islamic and Jewish law on the share of the poor. Mencius and Wang Mang's edict have been read in translation, and meet the first two conditions. A passage counts if it says that the arrangement of property is alterable, that rulers answer for it, and that the poor have a claim to a share as members."
+    bears_on: [justice-c10]
     status: open
   - id: justice-p2
     question: "What exactly does Collingwood conclude from the Republic and Leviathan in chapter VII of the Autobiography?"
@@ -254,7 +277,7 @@ questions:
     held: disputed
     outcome: open
     topic: [justice]
-    dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry is Mill, Utilitarianism, ch. 5 (1861)."
+    dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry that puts the question in these terms is Mill, Utilitarianism, ch. 5 (1861). Mencius (about 300 BCE) holds the first two conditions together, and whether he holds the third is disputed (justice-c10)."
     persisted: lasting
     kind: practical
     worked_on: false
@@ -291,17 +314,86 @@ questions:
     persisted: lasting
     kind: practical
     worked_on: false
+traditions:
+  - name: "Plato and Aristotle"
+    family: greek-hellenistic
+    standing: included
+    question: [justice-q1, justice-q4]
+    meets: [answer, argument]
+    where: "section glaucon; section shares"
+  - name: "Early Confucian writers: Mencius, with Xunzi"
+    family: chinese
+    standing: included
+    question: justice-q2
+    meets: [answer, argument]
+    where: "section social-dated; section covenant; justice-c10"
+  - name: "Mohism"
+    family: chinese
+    standing: included
+    question: justice-q1
+    meets: [condition]
+    where: "section elsewhere, which rejects condition justice-q1.2; section covenant"
+  - name: "The Mahabharata"
+    family: indian
+    standing: included
+    question: justice-q1
+    meets: [answer]
+    where: "section elsewhere"
+  - name: "Early Buddhist discourses on kingship"
+    family: buddhist
+    standing: left_out
+    question: justice-q2
+    read: "Digha Nikaya 26 and 27, the passages on the king and the poor and on the first king, in T. W. and C. A. F. Rhys Davids's translation (1921)"
+    reason: "Discourse 26 traces theft and killing to a king's failure to give to the destitute. That makes the ruler answerable for poverty, as Mencius does, and neither discourse gives a further answer to the question about shares, denies one of its conditions, or argues for the ruler's duty in a way the entry lacks. Discourse 27 is cited in the section on covenant for the history of that version."
+  - name: "Medieval Latin writers on alms and property (Aquinas)"
+    family: medieval-latin
+    standing: included
+    question: justice-q2
+    meets: [argument]
+    where: "section social-dated"
+  - name: "Hobbes and Hume"
+    family: early-modern
+    standing: included
+    question: justice-q1
+    meets: [answer]
+    where: "section covenant; section recurs; justice-c4"
+  - name: "Analytic political philosophy (Rawls, Nozick, Sen) and Prichard"
+    family: analytic
+    standing: included
+    question: [justice-q1, justice-q2, justice-q3, justice-q4]
+    meets: [answer, condition, argument]
+    where: "section rawls; section hayek; section shares; section on-record, on those who reject conditions justice-q1.4, justice-q2.2, and justice-q4.2"
+  - name: "Philosophy in the Islamic world and medieval Jewish philosophy"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Only scripture was read, two verses of the Qur'an and one of Job. The theologians' dispute about whether God is bound to be just, and Maimonides's laws on gifts to the poor, are the first things to read."
+  - name: "Marxism"
+    family: marxism
+    standing: not_examined
+    reason: "One passage of the Critique of the Gotha Program is quoted, as evidence of how the word was used. The dispute over whether Marx thought capitalism unjust (Allen Wood, Norman Geras) was not read."
+  - name: "Feminist philosophy"
+    family: feminist
+    standing: not_examined
+    reason: "Iris Marion Young, Susan Moller Okin, Carole Pateman, and Eva Kittay were not read, and Nancy Fraser is mentioned from general knowledge."
+  - name: "African and Africana philosophy; the philosophies of the Americas"
+    family: [african, americas]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. Kwasi Wiredu and Charles Mills are the first authors to read."
+  - name: "Japanese and Korean philosophy; German idealism; phenomenology; structuralism and what followed it; pragmatism"
+    family: [japanese-korean, german-idealism, phenomenology, structuralism, pragmatism]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
 ---
 
 The question "What is justice?" is the usual example of a question that philosophy has always asked. It is also a good example of one whose meaning has changed. When Socrates puts it in Plato's *Republic*, the people he is talking to want to know whether a person who could get away with injustice would have any reason to avoid it. When John Rawls takes it up in 1971, he wants to know by what principles a society should distribute rights, opportunities, and income. A reader who has been persuaded by Rawls may still have no answer for Plato's characters, and Rawls says so himself.
 
 Both sides of the modern argument about whether philosophical questions last have used this case. Leo Strauss, who thought that they do, wrote that "the fundamental problems, such as the problems of justice, persist or retain their identity in all historical change" (1953: 32). R. G. Collingwood, who thought that they do not, took as his example the political theory of the *Republic* and of Hobbes's *Leviathan*. They do not give two accounts of one thing, he said, "because Plato's 'state' is the Greek *polis*, and Hobbes' is the absolutist state of the seventeenth century" (1939, ch. VII, as Strauss read it to a class in 1961). The entry on [historicism](historicism#persistence) considers the dispute in general. This one goes through the case.
 
-It distinguishes eight versions of the question, gives each a date, says what brought it up, and asks what would follow for the later versions if the best answer to an earlier one were true. The result supports neither side as it stands. One version, the one put to Socrates by Glaucon, has been asked again in societies very unlike Plato's, and it occurs in both of the books that Collingwood chose. Aristotle's, about the respect in which people must be equal to deserve equal shares, has lasted too. Another, about the shares that a whole society gives its members, needed a belief about what governments can change and answer for, and became a common question only in the last two or three centuries. The latest, Rawls's, narrows what may be offered as an answer, so that a reply can be true and still not count.
+It distinguishes eight versions of the question, gives each a date, says what brought it up, and asks what would follow for the later versions if the best answer to an earlier one were true. The result supports neither side as it stands. One version, the one put to Socrates by Glaucon, has been asked again in societies very unlike Plato's, and it occurs in both of the books that Collingwood chose. Aristotle's, about the respect in which people must be equal to deserve equal shares, has lasted too. Another, about the shares that a whole society gives its members, needs beliefs about what governments can change and answer for, and about what people may claim. It became a common question only in the last two or three centuries, although some of those beliefs were already joined in China in the time of Mencius. The latest, Rawls's, narrows what may be offered as an answer, so that a reply can be true and still not count.
 
 ## Eight versions {#versions}
 
-The table lists the versions in the order in which their clearest texts were written. The list is a selection made for a purpose. Each version is included because somebody asked it in so many words and because an answer to its neighbor would have left the asker with something still to find out. It is drawn almost wholly from European writers, and one Indian text is considered [later](#elsewhere).
+The table lists the versions in the order in which their clearest texts were written. The list is a selection made for a purpose. Each version is included because somebody asked it in so many words and because an answer to its neighbor would have left the asker with something still to find out. It is drawn from European writers. Chinese and Indian texts are brought in where they bear on the date of a version, under [covenant](#covenant) and [the social question](#social-dated), or on whether a version is found [outside Greece](#elsewhere). The record of traditions kept with this entry says which others were not read, and in some of them there may be versions that the table lacks.
 
 | Version | Text and date | What is being asked | What brought it up |
 | --- | --- | --- | --- |
@@ -390,6 +482,8 @@ Hobbes then considers a fool who "hath said in his heart, there is no such thing
 
 Hume agreed with Hobbes that justice, by which he means chiefly the rules of property and promises, is an invention. It has its origin in "the selfishness and confin'd generosity of men, along with the scanty provision nature has made for his wants" (*Treatise* 3.2.2). If people were wholly generous, or goods unlimited, there would be no use for it. In 1751 he took up the fool's question in the person of a "sensible knave," who thinks that honesty is a good general rule and that the wisest man will observe it and profit from the exceptions. Hume says of someone who feels the force of this that "it would be a little difficult to find any which will to him appear satisfactory and convincing," meaning any answer (*Enquiry concerning the Principles of Morals* IX). He appeals to the character of people who would not want to live in that way.
 
+The story of a disorder that ended when a ruler was set up is much older than Hobbes, and it was told outside Europe. Mozi, in the fifth century BCE, says that "in the beginning of human life, when there was yet no law and government," everyone had his own idea of what was right and condemned everyone else's, so that people harmed one another "with water, fire, and poison" (ch. 11, trans. Mei). Xunzi, in the third, says that people have desires without limit, that contention follows, and that the early kings "established the rules of proper conduct (*Li*) and justice (*Yi*) in order to set limits to this confusion" (ch. 19, trans. Dubs). In an early Buddhist discourse the people, troubled by theft once the rice fields have been divided, choose one of themselves to censure and banish offenders, and give him a share of their rice in return (*Dīgha Nikāya* 27). The likeness between Mozi and Hobbes has often been remarked. Mozi shares Hobbes's premise that people left to themselves do not agree about what is right, and Xunzi shares Hume's premise that wants exceed goods. Neither concludes that justice consists in keeping agreements, and Mozi's ruler has a standard above him, the will of Heaven. So the problem to which this version replies is older than its place in the table suggests, and what belongs to Hobbes is the answer that there is no injustice where no covenant has been made.
+
 By the middle of the eighteenth century, then, justice meant something narrower than it had for Plato or Aristotle. It was the part of morality that can be written down as rules and enforced. For Adam Smith one can often "fulfil all the rules of justice by sitting still and doing nothing" (*Theory of Moral Sentiments* II.ii.1.9). To help the poor was a virtue, and it was called beneficence.
 
 ### The social question {#social}
@@ -402,7 +496,15 @@ The old words were used for this, and it is easy to miss what was new. Aristotle
 
 Fleischacker's thesis can be put in terms of conditions. To ask whether a society's shares are just, one has to hold that the shares depend on arrangements that people could change; that those who make and uphold the arrangements can be called to account for them; and that people have a claim to a share as members, and not only a need that others would do well to relieve.
 
-None of these is new when taken alone. Phaleas knew that a law could change the distribution of property, and he proposed one. Plato makes it the business of his rulers to see that neither wealth nor poverty slips into the city (421e–422a). Aquinas held that what the rich have in excess is *owed* to the poor and is theirs to take in extremity. What the examples lack is the combination. Phaleas, as Aristotle reports him, wants equality for the sake of peace, and Plato wants moderate wealth for the sake of good work and unity. Neither says that the poor have been denied something that is theirs. In Aquinas the poor have a claim, but it falls on the owner and on the occasion of need. It does not condemn the arrangement under which some are rich and others starve. **What is recent about the social question is the combination of its three conditions, and each of the three can be found separately before 1700.** That is a weaker statement than that nobody could have thought of it earlier, and a single text that holds all three would refute it. This entry has looked at only a few texts, and [problem p1](#results-and-problems) asks for a proper search.
+None of these is new when taken alone. Phaleas knew that a law could change the distribution of property, and he proposed one. Plato makes it the business of his rulers to see that neither wealth nor poverty slips into the city (421e–422a). Aquinas held that what the rich have in excess is *owed* to the poor and is theirs to take in extremity, and the Qur'an speaks of people "in whose wealth there is a right acknowledged for the beggar and the destitute" (70:24–25, trans. Pickthall). In these examples the three beliefs are not found together. Phaleas, as Aristotle reports him, wants equality for the sake of peace, and Plato wants moderate wealth for the sake of good work and unity. Neither says that the poor have been denied something that is theirs. In Aquinas and in these verses the poor have a claim, but it falls on the owner of the wealth. It does not condemn the arrangement under which some are rich and others starve.
+
+The first version of this entry concluded from such examples that the combination of the three beliefs is recent. That was too strong, because it rested on European texts. Mencius, about 300 BCE, holds the first two together and argues for the second. A king has told him that he does all he can for his people in bad years. Mencius replies that when people die of hunger on the roads and the ruler says, "It is not owing to me; it is owing to the year," this is no different from "stabbing a man and killing him, and then saying, 'It was not I; it was the weapon'" (1A3, trans. Legge). He then gets another admission, that there is no difference between killing a man with a sword and killing him "with governmental measures" (1A4). Mencius also says what should be done. An intelligent ruler "will regulate the livelihood of the people" so that they have enough to support parents, wives, and children (1A7), and benevolent government "must commence with the definition of the boundaries" of the fields, since otherwise the land will not be equally divided (3A3).
+
+Three centuries later such a view was made law. In 9 CE the usurper Wang Mang issued an edict which says that the Qin dynasty had destroyed the old equal division of the land, that the strong had come to hold fields by the thousand while the weak were left "without enough land to stick the point of an awl into," and that families with too much land must give up the surplus. "Those who are without lands shall justly receive them according to this system" (Ban Gu, in de Bary 1960). The reform failed within a few years. The edict nevertheless shows a government saying that poverty came from an arrangement made by earlier rulers, and that rulers have to put it right.
+
+Whether these texts contain the third belief is disputed. Mencius speaks throughout of what a ruler owes to his office and to Heaven. He compares a governor to a man who has been given charge of another's sheep and can find no pasture (2B4), and in that comparison the one who is wronged may be the owner. Joseph Chan (2022) nevertheless finds in Mencius principles of social justice, by which every member of a community is to have enough for a good life. It can be said for Chan's reading that someone who is killed by a policy has been wronged, and that Mencius says people are killed by it. It can be said against it that Mencius never has the people demand their land as something that is theirs, and that "justly" in the edict is the translator's word, which has not been compared with the Chinese for this entry. For Europe, Siegfried Van Duffel and Dennis Yap (2009) argue that Fleischacker's date is wrong, because the right of those in extreme need, worked out by canon lawyers in the twelfth and thirteenth centuries, already meets the requirements for a principle of distributive justice.
+
+**Two of the three beliefs, then, were held together in China by about 300 BCE. What can still be called recent is at most the third belief joined to the other two, together with the fact that the question is commonly asked.** A single early text in which the poor claim a share as members, against the arrangement itself, would refute the first of these, and [problem p1](#results-and-problems) says where to look.
 
 #### Hayek's denial {#hayek}
 
@@ -480,7 +582,9 @@ Hobbes and Hume had read Plato, so their asking the question could be a matter o
 
 The third book of the *Mahabharata* contains a conversation in the forest between Yudhishthira, a king who has lost his kingdom in a rigged game and has kept his word to go into exile, and Draupadi, his wife. She has heard that virtue protects those who protect it, "I see, however, that virtue protecteth thee not!" The unjust prosper, and he who has never departed from *dharma* sleeps on the ground. Yudhishthira answers that she speaks "the language of atheism," that he does what is right "not from the desire of reaping the fruits of virtue," and that someone who wants to reap them "is a trader in virtue" (*Vana Parva* 30–31, trans. Ganguli). In the Book of Job, Satan asks whether anyone is just for nothing: "Doth Job fear God for nought?" (1:9). God then lets the just man be deprived of everything that his justice had seemed to bring him.
 
-The likeness to the just man on the rack is plain, and so are the differences. *Dharma* covers ritual and the duties of one's station as well as what we call justice. Neither text has a ring. The gods and God see everything, so that the second of Glaucon's conditions, that wrongdoing may go unseen, is not met. What these texts share with him is the doubt whether justice is worth having for the person who has it, when what usually follows it is taken away. **That doubt arose where Greek philosophy was not in question, and so it does not depend on the Greek city.** For the sharper form with secrecy, this entry has no case that is certainly independent of Plato.
+The likeness to the just man on the rack is plain, and so are the differences. *Dharma* covers ritual and the duties of one's station as well as what we call justice. Neither text has a ring. The gods and God see everything, so that the second of Glaucon's conditions, that wrongdoing may go unseen, is not met. What these texts share with him is the doubt whether justice is worth having for the person who has it, when what usually follows it is taken away. **That doubt arose where Greek philosophy was not in question, and so it does not depend on the Greek city.**
+
+The sharper form, with secrecy, is approached in a Chinese text that owes nothing to Plato. The book of Mozi has a chapter arguing that ghosts and spirits exist, and its reason for caring is moral. Robbers attack travelers on the roads, it says, because people have come to doubt that spirits can "reward virtue and punish vice." If the belief returned, the robbery would end, since "even in solitary caves, big ponds, woods and valleys, the ghosts and spirits are watching," and neither wealth nor strength is a defense against them (ch. 31, trans. Mei). Mozi thus considers wrongdoing that no human being sees, and takes it that those who think it will go unpunished will commit it. He does not ask what reason would be left if the spirits were not there. He denies the second of Glaucon's conditions, as Hesiod does when he says that the eye of Zeus sees everything. This shows that the thought which gives rise to Glaucon's question occurred outside Greece. It does not show that the question itself was asked there, and the entry still has no case of that which is certainly independent of Plato.
 
 ### Each his due {#due}
 
@@ -519,7 +623,7 @@ Cephalus's definition is refuted. The mad friend is a counterexample that its pr
 
 Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
 
-The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do, which became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
+The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do and what people may claim. The first of these were held in China long before they were common in Europe, and all of them together became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
 
 ### The versions on record {#on-record}
 
@@ -527,7 +631,7 @@ Justice is one of the topics on the project's list, and four of the eight versio
 
 The ledger says of all four that their conditions are disputed. This is judged for philosophers now writing on ethics and political philosophy, from the denials cited in this entry: Prichard's of the fourth condition of Glaucon's question, Nozick's of the second condition of Aristotle's, since for Nozick "whether a distribution is just depends upon how it came about" (1974: 153), Nozick's and Hayek's of the second condition of the social question, and those of people who hold, with Plato, that knowledge of the good gives a claim to rule. No count of present opinion on the conditions was found. Someone who agrees with Nozick about history will ask who acquired what from whom, and will not look for a respect in which people are equal. Someone who holds that nobody answers for the shares in a society, or that need gives no claim, has no social question to answer. For someone who denies that citizens are equal in authority, or that power must be acceptable to those under it, Rawls's question is replaced by the question who ought to rule.
 
-Each of the four is still asked in the sense it had at its date, though the dates are far apart. For Glaucon's the evidence is given [above](#recurs). It consists of three authors and not of a continuous record, and Collingwood would not count them as asking one question. For Aristotle's it consists of his own text, the arguments of recent egalitarians such as Sen, and the measures of fairness [described below](#machines), and nothing between has been examined. The social question has been asked since the nineteenth century, and Rawls's since 1971. So the age of the problem of justice is a reason for working on the first two and not on the others. The project is not at present working to solve any of the four. If it takes one up, Glaucon's or Aristotle's is the better candidate, because each can be put by describing a case, without a definition of justice, and because philosophers of distant periods have answered it differently.
+Each of the four is still asked in the sense it had at its date, though the dates are far apart. For Glaucon's the evidence is given [above](#recurs). It consists of three authors and not of a continuous record, and Collingwood would not count them as asking one question. For Aristotle's it consists of his own text, the arguments of recent egalitarians such as Sen, and the measures of fairness [described below](#machines), and nothing between has been examined. The social question has been commonly asked since the nineteenth century, though Mencius [comes close to it](#social-dated), and Rawls's has been asked since 1971. So the age of the problem of justice is a reason for working on the first two and not on the others. The project is not at present working to solve any of the four. If it takes one up, Glaucon's or Aristotle's is the better candidate, because each can be put by describing a case, without a definition of justice, and because philosophers of distant periods have answered it differently.
 
 ## The question put to machines {#machines}
 
@@ -543,7 +647,7 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 **There is one question after all, and the versions are its parts.** Someone might say that "How should we live together?" contains all of them, and that Plato was asking it. This is the strongest consideration on the other side, and the [table](#test-applied) supports it so far as Plato's own book is concerned. But a question that contains the others is not thereby the question that the others asked. Rawls means to answer his without answering the whole, and whether he can is a point on which he and Plato differ. To say that there is only the one large question is to take Plato's side of it.
 
-**The versions have been separated by the entry and not by history.** Any history selects, and the borders could be drawn elsewhere. Aristotle's rectifying justice, punishment, just war, and justice between generations have been left out, and each might be another version. The claims made here do not depend on there being eight. They depend on a few particular relations: that Rawls's answer does not settle Glaucon's question, that Hobbes's does not either, that the two of them assume different things, and that the social question adds a combination of conditions. Each rests on passages that a reader can check.
+**The versions have been separated by the entry and not by history.** Any history selects, and the borders could be drawn elsewhere. Aristotle's rectifying justice, punishment, just war, and justice between generations have been left out, and each might be another version. So might questions asked in the traditions that were not read. The claims made here do not depend on there being eight. They depend on a few particular relations: that Rawls's answer does not settle Glaucon's question, that Hobbes's does not either, that the two of them assume different things, and that the social question adds a combination of conditions. Each rests on passages that a reader can check.
 
 **The authors wrote about different words.** *Dikaiosynē*, *iustitia*, and "justice" do not have the same range, and *dharma* is further off. This is correct, and it is a reason not to infer sameness from translation. In the one case where the entry claims that a question persists, it has therefore stated the question without the word, by its conditions. Where it speaks of change, it has relied on what the authors say that they are asking.
 
@@ -551,9 +655,9 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 "What is justice?" has been asked in at least eight ways, and an answer to one of them seldom carries over to the others. At least two of them were already present in the *Republic*, so the common picture of one ancient sense and one modern sense is too simple, both because there are more and because the first change was made by Plato in the course of his own argument.
 
-Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. The question whether the shares of a whole society are just depends on a combination of beliefs that became common in modern times. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
+Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. The question whether the shares of a whole society are just depends on three beliefs that became common together in modern times, though Mencius already joined two of them. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
 
-For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
+For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Van Duffel, Yap, and Chan for the case against that date, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
 
 ## Bibliography
 
@@ -566,8 +670,10 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Aristotle, *Nicomachean Ethics*, trans. W. D. Ross, Oxford: Oxford University Press.
 - Aristotle, *Politics*, trans. B. Jowett, Oxford: Clarendon Press.
 - Augustine, *The City of God*, trans. M. Dods, 2 vols., Edinburgh: T. and T. Clark, 1871.
+- Ban Gu, *History of the Former Han*, selections in W. T. de Bary, W. Chan, and B. Watson (eds.), 1960, *Sources of Chinese Tradition*, vol. 1, New York: Columbia University Press.
 - Cicero, *De re publica*, trans. C. W. Keyes, Loeb Classical Library, 1928.
 - Collingwood, R. G., 1939, *An Autobiography*, Oxford: Oxford University Press.
+- *Dialogues of the Buddha*, part 3 (*Dīgha Nikāya* 24–34), trans. T. W. and C. A. F. Rhys Davids, London: Oxford University Press, 1921.
 - *Digest of Justinian*, trans. C. H. Monro, vol. 1, Cambridge: Cambridge University Press, 1904.
 - Hayek, F. A., 1976, *Law, Legislation and Liberty*, vol. 2: *The Mirage of Social Justice*, London: Routledge and Kegan Paul.
 - Hesiod, *Works and Days*, trans. H. G. Evelyn-White, Loeb Classical Library, 1914.
@@ -577,10 +683,13 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Luther, Martin, 1545, "Preface to the Complete Edition of Luther's Latin Works," trans. A. Thornton.
 - *The Mahabharata*, Vana Parva, trans. K. M. Ganguli, Calcutta: P. C. Roy, 1884.
 - Marx, Karl, 1875, *Critique of the Gotha Programme*, English trans., 1933.
+- *Mencius*, in *The Life and Works of Mencius*, trans. J. Legge, Philadelphia: J. B. Lippincott, 1875.
 - Mill, John Stuart, 1861, *Utilitarianism*.
+- Mozi, *The Ethical and Political Works of Motse*, trans. Y. P. Mei, London: Probsthain, 1929.
 - Nozick, Robert, 1974, *Anarchy, State, and Utopia*, New York: Basic Books.
 - Plato, *Republic*, trans. P. Shorey, 2 vols., Loeb Classical Library, 1930–35.
 - Prichard, H. A., 1912, "Does Moral Philosophy Rest on a Mistake?," *Mind* 21(81): 21–37.
+- *The Meaning of the Glorious Koran*, trans. M. Pickthall, 1930.
 - Rawls, John, 1971, *A Theory of Justice*, Cambridge, MA: Harvard University Press. Rev. ed., 1999, from which it is quoted.
 - Rawls, John, 1993, *Political Liberalism*, New York: Columbia University Press.
 - Sen, Amartya, 1980, "Equality of What?," in *The Tanner Lectures on Human Values*, vol. 1, ed. S. McMurrin, Salt Lake City: University of Utah Press.
@@ -588,10 +697,12 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Smith, Adam, 1759, *The Theory of Moral Sentiments*.
 - Strauss, Leo, 1953, *Natural Right and History*, Chicago: University of Chicago Press.
 - Taparelli d'Azeglio, Luigi, 1840–43, *Saggio teoretico di dritto naturale*.
+- Xunzi, *The Works of Hsüntze*, trans. H. H. Dubs, London: Probsthain, 1928.
 
 ### Secondary sources
 
 - Bourget, David, and David J. Chalmers, 2023, "Philosophers on Philosophy: The 2020 PhilPapers Survey," *Philosophers' Imprint* 23.
+- Chan, Joseph, 2022, "Social Justice and Welfare in Early Confucianism," lecture, University of Notre Dame. Known from the abstract.
 - Estlund, David, 1998, "The Insularity of the Reasonable: Why Political Liberalism Must Admit the Truth," *Ethics* 108(2): 252–275.
 - Fleischacker, Samuel, 2004, *A Short History of Distributive Justice*, Cambridge, MA: Harvard University Press.
 - Fraser, Nancy, 2008, *Scales of Justice: Reimagining Political Space in a Globalizing World*, Cambridge: Polity Press.
@@ -605,6 +716,7 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Raz, Joseph, 1990, "Facing Diversity: The Case of Epistemic Abstinence," *Philosophy and Public Affairs* 19(1): 3–46.
 - Sachs, David, 1963, "A Fallacy in Plato's *Republic*," *The Philosophical Review* 72(2): 141–158.
 - Santas, Gerasimos, 2018, "Economic Inequalities and Justice: Plato and Rawls," *Philosophical Inquiry* 42(3): 2–27.
+- Van Duffel, Siegfried, and Dennis Yap, 2009, "Distributive Justice Before the Eighteenth Century: The Right of Necessity," SSRN 1485420. Later printed in *History of Political Thought*. Known from the abstract.
 - Vanderschraaf, Peter, 2010, "The Invisible Foole," *Philosophical Studies* 147(1): 37–58.
 - Vanderschraaf, Peter, 2018, *Strategic Justice: Convention and Problems of Balancing Divergent Interests*, Oxford: Oxford University Press.
 - Weithman, Paul, 2011, *Why Political Liberalism? On John Rawls's Political Turn*, Oxford: Oxford University Press.
