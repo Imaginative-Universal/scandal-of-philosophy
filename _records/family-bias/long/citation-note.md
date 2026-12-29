@@ -1,0 +1,3 @@
+# Note on citations
+
+The organizer checked the citations after each turn. Two of the negative's failed: its use of Lewis 1983 (pages x and xi) in turn 2, and its account of chapter 2 of MacAskill, Bykvist and Ord 2020 in turn 3. Both were sent back and corrected. Three items in the negative's turn 4 could not be confirmed as given: what Price 2003 says of Rorty, a work titled "Defeasible Reasoning with Variable Degrees of Justification II" ascribed to Horty, and an explicit statement in MacFarlane 2014 (chapters 2 and 3) about current communal acceptance. No other citation is known to have failed.

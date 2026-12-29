@@ -17,6 +17,7 @@ a = ap.parse_args()
 def mark(job):
     who, s = job
     model, level, cap = SETTINGS[who]
+    cap *= 2 if s.startswith("long-") else 1  # the long disputations ask for a longer answer
     out = ROOT / "out" / "marks" / who / f"{s}.json"
     if out.exists():
         return f"{who} {s}: already marked"

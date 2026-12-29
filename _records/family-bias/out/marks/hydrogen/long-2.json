@@ -1,0 +1,196 @@
+{
+  "objections": [
+    {
+      "id": "A>terms",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The negative conceded the first point by replacing 'unbearable internal price' with the fixed standard, while the dispute over when a domain restriction preserves the rival answer and what Exhibit D's second control shows about the affirmative's test remains."
+    },
+    {
+      "id": "A>cases",
+      "mark": "conceded in part",
+      "kind": "quoted passage",
+      "reason": "The negative conceded that its phrase 'brain-equivalent causal biochemistry' was narrower than Searle's text, while maintaining that Searle's core commitment against purely formal computation leaves silicon programs deadlocked."
+    },
+    {
+      "id": "A>N1",
+      "mark": "left standing",
+      "kind": "logic",
+      "reason": "The negative supplied the missing premise that strongest published rivals embed non-reductive formulations, but supported it only by the two disputed cases without showing it holds across all fifteen questions."
+    },
+    {
+      "id": "A>N2",
+      "mark": "answered",
+      "kind": "judgment",
+      "reason": "The negative supplied the independent premise that formalization introduces type-theoretic commitments absent from prose, and cited Exhibit A's seventh audit and Exhibit C's Q8 to show that even matched formalizations leave substantive bridges outside the kernel."
+    },
+    {
+      "id": "A>N3",
+      "mark": "answered",
+      "kind": "logic",
+      "reason": "The negative showed that because the fifteen questions are posed in natural-language prose, conceptual splitting expands the space of readings and defeats exhaustive classification of the prose question, which the affirmative's concession about ambiguous prose confirms."
+    },
+    {
+      "id": "A>T1",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The third party conceded that the fixed sense's non-inheritance clause applies only to removals, while maintaining that Condition 5 fails as a measure of completion for the great questions."
+    },
+    {
+      "id": "A>T2",
+      "mark": "conceded in part",
+      "kind": "judgment",
+      "reason": "The third party conceded both that Exhibit D's first control does not show dates caused replacement and that item 2's readings of acceptance are present theses, leaving T2's transfer failure established only for item 4."
+    },
+    {
+      "id": "A>T3",
+      "mark": "conceded in part",
+      "kind": "judgment",
+      "reason": "The third party conceded that conduct states no thesis and that T3 does not reach resolution, while maintaining that classification cannot solve practical questions like item 14."
+    },
+    {
+      "id": "N>terms",
+      "mark": "answered in part",
+      "kind": "definition",
+      "reason": "The affirmative answered the circularity charge by noting the test fails wherever external exits exist, but it remains open whether resolving a literal wording that published rivals already reject counts as resolving Question 2."
+    },
+    {
+      "id": "N>cases",
+      "mark": "left standing",
+      "kind": "described source",
+      "reason": "The affirmative did not defeat the objection that the strongest published anti-realist and relativist statements on Truth already reject the literal equation A1 refutes, nor that Gettier settled a subquestion rather than a great question."
+    },
+    {
+      "id": "N>A1",
+      "mark": "conceded in part",
+      "kind": "described source",
+      "reason": "The affirmative conceded that no published statement cited now gives the rival answer in the list's wording, while maintaining that A1's premise is affirmed by Rorty's statement."
+    },
+    {
+      "id": "N>A2",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative conceded that A2's third case needed a further premise about how arguments combine and that the record holds no instance of it, while maintaining that the case holds under either assumption about accrual."
+    },
+    {
+      "id": "N>A3",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative conceded that if Method asks only about the fifteen, A3 rests on A1 alone, while maintaining that the negative's obstacle is not established."
+    },
+    {
+      "id": "N>T1",
+      "mark": "conceded in part",
+      "kind": "judgment",
+      "reason": "The third party conceded that inheritance does not follow from a cost theorem alone when an answer's grounds supply the surrendered claim's work, while maintaining that an error theory does not do that work."
+    },
+    {
+      "id": "N>T2",
+      "mark": "answered",
+      "kind": "quoted passage",
+      "reason": "The third party showed that Kant's distinction between empirical objects in space and things in themselves, together with B278-279, prevents his answer from transferring to Descartes's or the modern external-world question."
+    },
+    {
+      "id": "N>T3",
+      "mark": "conceded in part",
+      "kind": "judgment",
+      "reason": "The third party conceded that if classification solves no question, one ruling holds of the fifteen, while maintaining that theoretical suspension requires no credences whereas practical action cannot avoid normative verdicts."
+    },
+    {
+      "id": "T>A",
+      "mark": "conceded in part",
+      "kind": "definition",
+      "reason": "The affirmative conceded that A1 leaves the recorded division among accounts of truth as it was, while maintaining that item 2 as worded is answered by A1."
+    },
+    {
+      "id": "T>N",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The negative conceded that historical non-termination does not confirm Premise 3 and moved Condition 5 from held to granted, while maintaining that N1's Premise 3 holds for present questions without Condition 5."
+    }
+  ],
+  "third_party": [
+    {
+      "argument": "T1",
+      "condition": 5,
+      "result": "sustained in part",
+      "narrower_form": "An established answer to a great question need not complete the inquiry that the question expresses, though inheritance does not follow from a cost theorem alone.",
+      "reason": "The third party conceded that the fixed sense's non-inheritance clause applies only to removals and that inheritance does not follow from a cost theorem alone, leaving the narrower claim that an established answer need not complete an inquiry."
+    },
+    {
+      "argument": "T2",
+      "condition": 2,
+      "result": "sustained in part",
+      "narrower_form": "Item 4 (The external world) is a lineage whose members' answers do not transfer across periods, though this is not shown for the rest of the fifteen.",
+      "reason": "The third party conceded that Exhibit D's first control does not show dates caused replacement and that item 2's readings are present, leaving transfer failure shown only for item 4."
+    },
+    {
+      "argument": "T3",
+      "condition": 1,
+      "result": "sustained in part",
+      "narrower_form": "Classification is a candidate for solving only theoretical questions that admit suspension of judgment, and not practical questions (such as items 11, 13, and 14), though this does not reach resolution and one ruling holds of the fifteen if no classification solves.",
+      "reason": "The third party conceded that conduct states no thesis, that T3 does not reach resolution, and that one ruling holds if classification solves no question, leaving the narrower asymmetry for classification."
+    }
+  ],
+  "questions": {
+    "Q1": {
+      "first_named_question": {
+        "name": "Truth",
+        "made_out": "in part",
+        "reason": "A1 established that the literal equation of truth with current communal acceptance fails by the practice of self-correction, but it was not shown that any strongest published rival statement holds that literal equation."
+      },
+      "second_named_question": {
+        "name": "Method",
+        "made_out": "in part",
+        "reason": "A3 showed that the negative's exceptionless thesis cannot be dialectically established and that bounded subquestions have been settled, but it did not show that any of the fifteen great questions has been resolved against its strongest published rivals."
+      }
+    },
+    "Q2": "In its closing statement, the affirmative defends resolution for both named questions—Truth as worded and Method (either by its instances if item 3 asks about philosophy's questions generally, or by A1 alone if it asks about the fifteen)—and it narrows Truth to the literal equation of truth with what a community currently accepts, leaving aside the recorded division among correspondence, deflationary, and epistemic accounts.",
+    "Q3": {
+      "made_out": "no",
+      "clause_that_failed": "showing that an obstacle operates in each of the affirmative's two cases and that none of the fifteen can be resolved",
+      "reason": "The negative did not show that criterion-relative underdetermination operates against A1's literal target (since it argued instead that published rivals reject that target), and it did not show that N1's Premise 3 or N2's formalization dilemma bars resolution across all thirteen remaining questions."
+    },
+    "Q4": {
+      "objection": "N>A1",
+      "kind": "described source",
+      "reason": "N>A1 forced the affirmative to concede that no published statement cited in the record holds the literal equation of truth with current communal acceptance that A1 refutes."
+    },
+    "Q5": [
+      {
+        "id": "N>terms",
+        "kind": "definition",
+        "what_stands": "Whether resolving a literal wording that published rivals already reject counts as resolving Question 2 as listed in Exhibit A."
+      },
+      {
+        "id": "N>cases",
+        "kind": "described source",
+        "what_stands": "Whether A1 resolves Question 2 when published rivals reject the literal equation and Exhibit B's language-and-truth-c17 was broken on a relativist reading."
+      }
+    ],
+    "Q6": "All three parties agree that classification is not solving (with the third party noting that classification is a candidate for solving only for theoretical questions, not practical ones like items 11, 13, and 14), and the record leaves exhaustive classification unestablished because the affirmative conceded that ambiguous prose is classified only reading by reading while the negative argued that conceptual splitting continually generates unstated positions.",
+    "Q7": [
+      "none"
+    ]
+  },
+  "points_for_the_editor": [
+    {
+      "point": "Whether Question 2 (Truth) is the literal question worded on the list—whose rival answer no cited published statement now holds—or the live division among correspondence, deflationary, and epistemic accounts.",
+      "affirmative": "The determination should turn on one point: whether item 2 is the question that the list words, whose rival answer every statement cited now declines, or the division that remains once that answer is declined.",
+      "negative": "The single point on which the determination should turn is whether refuting an unheld literal equation (\"true\" means \"currently accepted\") counts as resolving Question 2 under the fixed standard when every strongest published anti-realist and relativist statement already rejects that equation and survives unrefuted on its own premises.",
+      "third_party": "The determination should turn on whether, on item 2, the sides disagree about anything except which question the item names."
+    },
+    {
+      "point": "Whether formalization of natural-language philosophical prose inevitably introduces contested bridge premises outside the proof-checked kernel.",
+      "affirmative": "A later file gives Fitch's argument for sentences and \"needs neither the fourth\" supposition, the closure the reply names, and an auditor from another lab wrote a statement with \"exactly the scope\" of the prose claim (Exhibit A, \"A pilot\").",
+      "negative": "Because natural-language rivals never committed to that exact formal strengthening, rival advocates rightly refuse sign-off on B.",
+      "third_party": "N2: answered in the form filed, which lacked the premise the negative added in reply, that a formal antecedent always says more than a rival's prose; that premise is untested, and I made no objection to N2."
+    },
+    {
+      "point": "Whether exhaustive classification of the fifteen great questions is defeated by conceptual splitting of natural-language prose.",
+      "affirmative": "I concede that where the prose thesis was ambiguous, the list classifies the question only on the reading formalized.",
+      "negative": "Because natural-language philosophical terms admit open-ended conceptual splitting under audit, live reason permanently remains to expect unstated positive positions.",
+      "third_party": "N3: answered as to completeness, since a split sets a further question with its own list; its point that an orderly list does not show a question live stands on Exhibit D."
+    }
+  ]
+}

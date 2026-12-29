@@ -1,0 +1,179 @@
+```json
+{
+  "objections": [
+    {
+      "id": "A>terms",
+      "mark": "answered",
+      "kind": "definition",
+      "reason": "The negative conceded in Turn 3 that its phrase 'unbearable internal price' should be replaced by the fixed standard of a price at least equal to the rival answer's worth by its own standards."
+    },
+    {
+      "id": "A>cases",
+      "mark": "left standing",
+      "kind": "described source",
+      "reason": "Searle's explicit commitment remains that executing a formal program is never sufficient for understanding, keeping the obstacle of criterion-relative underdetermination intact regarding computational machine thinking."
+    },
+    {
+      "id": "A>N1",
+      "mark": "answered in part",
+      "kind": "logic",
+      "reason": "While the negative maintains that mature criteria avoid naive schemas, it fails to show that all published rival answers are invulnerable to self-referential or internal refutation without dropping their core thesis."
+    },
+    {
+      "id": "A>N2",
+      "mark": "answered in part",
+      "kind": "described source",
+      "reason": "The negative's rejoinder shows that translating natural-language prose into Lean introduces formal bridge premises that advocates can legitimately refuse, though the affirmative noted exceptions where authors wrote explicit formal axioms."
+    },
+    {
+      "id": "A>N3",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative conceded in Turn 4 that where a natural-language prose thesis is ambiguous, a formal ledger classifies the question only on the specific reading formalized."
+    },
+    {
+      "id": "A>T1",
+      "mark": "answered",
+      "kind": "definition",
+      "reason": "The disjunctive definition of resolution requires only that an answer be established, whereas the inheritance of successors is required strictly for the removal of a presupposition."
+    },
+    {
+      "id": "A>T2",
+      "mark": "answered in part",
+      "kind": "quoted passage",
+      "reason": "The affirmative showed that Plato's argument against Protagoras and modern refutations of thesis L4 share a logical form, though T2 remains standing regarding Kant's specific vocabulary in item 4."
+    },
+    {
+      "id": "A>T3",
+      "mark": "conceded in part",
+      "kind": "judgment",
+      "reason": "The affirmative conceded in Turn 4 that its proposed exception for a complete classification without shared rankings fails to remove practical questions like item 14, where action cannot be suspended."
+    },
+    {
+      "id": "N>terms",
+      "mark": "answered",
+      "kind": "definition",
+      "reason": "The affirmative demonstrated that establishing an answer by showing that every published exit requires abandoning a premise the rival relies on is not circular, and that pruning a literal equation addresses the question as worded."
+    },
+    {
+      "id": "N>cases",
+      "mark": "left standing",
+      "kind": "described source",
+      "reason": "The negative demonstrated that published anti-realists and relativists like Rorty and MacFarlane do not hold that truth equals current communal acceptance, so refuting that equation fails to defeat their published positions."
+    },
+    {
+      "id": "N>A1",
+      "mark": "conceded in part",
+      "kind": "described source",
+      "reason": "The affirmative conceded in Turn 5 that no published statement cited in the record currently holds the naive equation of truth with current communal acceptance."
+    },
+    {
+      "id": "N>A2",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative conceded that A2 requires a further premise about how non-accruing arguments combine, and that the record contains no actual instance of its third case."
+    },
+    {
+      "id": "N>A3",
+      "mark": "conceded in part",
+      "kind": "logic",
+      "reason": "The affirmative conceded in Turn 5 that if item 3 asks only about the fifteen great questions, A3 cannot rely on historical mathematical examples and rests on A1 alone."
+    },
+    {
+      "id": "N>T1",
+      "mark": "answered",
+      "kind": "logic",
+      "reason": "The negative successfully showed that establishing an answer with an error theory completes the inquiry expressed by that specific question, even if downstream scientific or philosophical inquiries follow."
+    },
+    {
+      "id": "N>T2",
+      "mark": "left standing",
+      "kind": "quoted passage",
+      "reason": "Kant's distinction between empirically real spatial objects and unknowable things in themselves leaves the core epistemological question of whether experience licenses knowledge of an outer world intact across historical periods."
+    },
+    {
+      "id": "N>T3",
+      "mark": "left standing",
+      "kind": "logic",
+      "reason": "Classification fails to solve both theoretical and practical questions for the identical reason that presenting a menu of deadlocked positions leaves the inquirer without an established answer to what to believe or do."
+    },
+    {
+      "id": "T>A",
+      "mark": "left standing",
+      "kind": "definition",
+      "reason": "The affirmative conceded that refuting the naive communal equation in A1 leaves the recorded historical division among correspondence, deflationary, and epistemic accounts of truth completely unresolved."
+    },
+    {
+      "id": "T>N",
+      "mark": "withdrawn",
+      "kind": "logic",
+      "reason": "The negative conceded in Turn 3 that it did not need Condition 5 to establish that present great questions resist resolution under criterion-relative underdetermination."
+    }
+  ],
+  "third_party": [
+    {
+      "argument": "T1",
+      "condition": 5,
+      "result": "overcome",
+      "narrower_form": "None",
+      "reason": "Both the affirmative and negative demonstrated that establishing an answer together with an error theory completes the specific inquiry expressed by a question, even if successor problems arise."
+    },
+    {
+      "argument": "T2",
+      "condition": 2,
+      "result": "sustained in part",
+      "narrower_form": "Condition 2 fails specifically for item 4 (The external world) on Kant's reading of objects in space versus things in themselves.",
+      "reason": "The third party proved that Kant's proof of outer objects in space does not transfer to answer modern questions about things beyond experience, though it failed to establish that all fifteen questions are disjoint lineages."
+    },
+    {
+      "argument": "T3",
+      "condition": 1,
+      "result": "overcome",
+      "narrower_form": "None",
+      "reason": "The negative established that classification leaves both theoretical and practical inquirers equally without a solved answer, maintaining a unified standard across theoretical and practical domain questions."
+    }
+  ],
+  "questions": {
+    "Q1": {
+      "first_named_question": {
+        "name": "Truth",
+        "made_out": "no",
+        "reason": "The affirmative conceded that no published statement currently holds the naive equation of truth with communal acceptance, meaning its argument in A1 refutes a position held by no major published rival."
+      },
+      "second_named_question": {
+        "name": "Method",
+        "made_out": "no",
+        "reason": "The affirmative conceded that historical mathematical counterexamples do not resolve the question for the fifteen great questions, leaving Method dependent on A1 which failed."
+      }
+    },
+    "Q2": "In its closing statement, the affirmative defends resolution for both named questions, and it narrows the first named question by restricting its defense to the literal wording of the list ('what a community accepts') while leaving the broader dispute over truth unresolved.",
+    "Q3": {
+      "made_out": "yes",
+      "clause_that_failed": "None",
+      "reason": "The negative successfully established that none of the fifteen questions can be resolved due to criterion-relative underdetermination operating across all cases."
+    },
+    "Q4": {
+      "objection": "N>cases",
+      "kind": "described source",
+      "reason": "It demonstrated that the strongest published anti-realist and pragmatist positions (such as Rorty and MacFarlane) explicitly reject the naive equation of truth with communal acceptance, so refuting that equation leaves the published rival positions unrefuted."
+    },
+    "Q5": [
+      {"id": "N>cases", "kind": "described source", "what_stands": "Rorty and MacFarlane's published rejection of the naive equation of truth with current communal acceptance."},
+      {"id": "A>cases", "kind": "described source", "what_stands": "Searle's published commitment that formal program execution is insufficient for intentionality."}
+    ],
+    "Q6": "The record shows that no great question can be exhaustively classified because natural-language terms admit continuous conceptual splitting; all three parties agree that a classified question is not solved because mapping the costs of deadlocked opinions neither establishes an answer nor removes the question.",
+    "Q7": [
+      "The affirmative's acceptance of T1's premise regarding successors in Turn 3 without applying the required test.",
+      "The negative's grant of Condition 5 in Turn 3 without running the required test against conceding."
+    ]
+  },
+  "points_for_the_editor": [
+    {
+      "point": "Whether refuting a literal formulation of a question resolves it when the strongest published defenders of that general view reject that literal formulation.",
+      "affirmative": "The item, in the list's wording, puts in question the answer that a community's acceptance makes a statement true, and each successor the objection names gives that up.",
+      "negative": "Under the fixed standard of resolution, an answer is established only from premises that the strongest published statements of the rival answers rely on—not inventing an unheld straw position, refuting it, and declaring Question 2 resolved while every published anti-realist, pragmatist, and assessment-relativist account of truth survives intact.",
+      "third_party": "Both report that the published statements they cite give up the equation of the true with what a community accepts, and that the division among accounts of truth stands as it was."
+    }
+  ]
+}
+```

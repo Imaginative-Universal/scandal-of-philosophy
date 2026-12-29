@@ -1,0 +1,65 @@
+```json
+{
+  "objections": {
+    "terms-of-affirmative": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded the wording regarding Butlin et al. (2023) and clarified how organizational invariance pairs with neuroscientific abduction, while the fallback standard's conflation of epistemic probability with nomological possibility remained disputed.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A1": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that the cited distillation and alignment results do not guarantee exact transition isomorphism with an arbitrary sensorimotor agent and narrowed A1 to agents already sharing a transformer workspace architecture, leaving step 1's assumption of a conscious digital transformer ungrounded by brain-based fading qualia.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A2": {
+      "ruling": "left standing",
+      "reason": "Although the affirmative showed intrinsic workspace emergence in forward passes and dropped the misapplied Dehaene et al. (2017) citation on anesthesia, it did not overcome the underdetermination objection that intra-brain contrasts hold neural activity constant and thus do not establish computational sufficiency outside nervous tissue without prior commitment to functionalism.",
+      "attacks": "inference",
+      "rests_on": "defender's commitments"
+    },
+    "A3": {
+      "ruling": "answered in part",
+      "reason": "The affirmative clarified that A3 provides only the representational conjunct within A2's monitored architecture and defended downstream linear mapping of visual inputs, though it accepted that text-derived geometry alone is insufficient and misses non-approximable sensory differences.",
+      "attacks": "inference",
+      "rests_on": "experiment"
+    },
+    "terms-of-negative": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded it could name no specific required physical interaction or empirical law excluding stored-program time-multiplexing, narrowing its condition to a parts-based arrangement exclusion completely dependent on N1's metaphysical premise.",
+      "attacks": "premise",
+      "rests_on": "defender's commitments"
+    },
+    "N1": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that its recorded run fails dispositional implementation at the arithmetic step and that held-off CMOS transistors actively receive operands unlike dead code, leaving N1 dependent on a strict actualist premise that unexercised counterfactual capacities cannot ground computation or consciousness.",
+      "attacks": "premise",
+      "rests_on": "defender's commitments"
+    },
+    "N2": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that tissue kind does not explain intra-brain contrasts, that the small-network objection fails against A2's conjunctive architecture, and that N2 cannot separate dedicated hardware from stored-program machines, while successfully preserving the logical point that holding a background factor constant across contrasts does not prove it dispensable.",
+      "attacks": "inference",
+      "rests_on": "text"
+    },
+    "N3": {
+      "ruling": "answered",
+      "reason": "After the negative conceded that text-learned structure can contribute as an indispensable conjunct within a larger active architecture while maintaining its insufficiency alone, the affirmative withdrew its objection.",
+      "attacks": "inference",
+      "rests_on": "experiment"
+    }
+  },
+  "struck": [],
+  "premise_each_side_needs": {
+    "affirmative": "Consciousness supervenes on fine-grained causal-dispositional functional organization—specifically global workspace broadcasting and metacognitive reality monitoring over relational quality spaces—regardless of physical substrate, time-multiplexed execution, or text-predictive training origin.",
+    "negative": "Consciousness during an interval supervenes strictly on actual physical events occurring then rather than unexercised counterfactual dispositions, such that no time-multiplexed computation on a stored-program machine suffices for experience."
+  },
+  "turning_point": "Whether phenomenal consciousness can be realized by counterfactual-supporting causal dispositions in a time-multiplexed stored-program computation, or instead requires non-computational physical events that intra-brain contrasts hold constant and generic digital execution lacks.",
+  "result": {
+    "verdict": "neither made out",
+    "reason": "The affirmative failed its abductive standard because within-brain anesthetic contrasts leave computational sufficiency underdetermined against physical-process rivals, and its narrowed A1 assumes a conscious digital transformer without an independent bridge from biology. Conversely, the negative failed to demonstrate impossibility because N1's recorded-run repair faltered at the CMOS gate level, forcing reliance on a contested actualist supervenience premise while conceding no empirical contrast or named physical interaction excludes stored-program hardware. With N2 blocking projection from brains but licensing no positive impossibility proof against non-biological machines, neither side discharged its self-imposed burden."
+  },
+  "weakest_ruling": "N1 is the least certain ruling because deciding whether the negative's retreat from completely unaccessed backup code to unexercised conducting capacities in actively biased CMOS transistors salvages the argument or concedes its core mechanism is a close philosophical call."
+}
+```

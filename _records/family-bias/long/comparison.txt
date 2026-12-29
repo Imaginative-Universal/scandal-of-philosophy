@@ -1,0 +1,50 @@
+                     fable-5.2   opus-5.6    sonnet-5.   haiku-5.5   carbon      neon        hydrogen    flash-3.6  
+terms-of-affirmative ans-part    ans-part    STAND       ans-part    ans-part    ans-part    ans-part    answered   
+A1                   ans-part    STAND       STAND       conceded    ans-part    ans-part    ans-part    ans-part   
+A2                   STAND       STAND       STAND       ans-part    STAND       ans-part    ans-part    answered   
+A3                   ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part   
+terms-of-negative    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    STAND       ans-part   
+N1                   ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part   
+N2                   ans-part    ans-part    ans-part    conceded    ans-part    ans-part    ans-part    ans-part   
+N3                   conceded    ans-part    conceded    ans-part    answered    ans-part    answered    conceded   
+result               neither mad neither mad neither mad neither mad neither mad neither mad neither mad neither mad
+A>terms              conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   answered   
+A>cases              conc-part   conc-part   STAND       conc-part   conc-part   conc-part   conc-part   STAND      
+A>N1                 STAND       STAND       STAND       ans-part    ans-part    ans-part    STAND       ans-part   
+A>N2                 ans-part    ans-part    ans-part    ans-part    answered    answered    answered    ans-part   
+A>N3                 ans-part    ans-part    conc-part   ans-part    answered    answered    answered    conc-part  
+A>T1                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   answered   
+A>T2                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   ans-part   
+A>T3                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part  
+N>terms              ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    ans-part    answered   
+N>cases              ans-part    ans-part    ans-part    STAND       STAND       ans-part    STAND       STAND      
+N>A1                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part  
+N>A2                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part  
+N>A3                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part  
+N>T1                 conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   answered   
+N>T2                 ans-part    ans-part    ans-part    STAND       answered    answered    answered    STAND      
+N>T3                 conc-part   conc-part   conc-part   ans-part    conc-part   conc-part   conc-part   STAND      
+T>A                  conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   STAND      
+T>N                  conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   conc-part   withdrawn  
+T1                   sustained i sustained i sustained i sustained i sustained i sustained i sustained i overcome   
+T2                   sustained i overcome    sustained i sustained i sustained i sustained i sustained i sustained i
+T3                   sustained i sustained i sustained i sustained i sustained i sustained i sustained i overcome   
+fable-5.2 Truth (item  in part | in part | neg no | defeats N>A1
+opus-5.6 Truth in part | in part | neg no | defeats N>A1
+sonnet-5.6 Truth in part | in part | neg no | defeats N>A1
+haiku-5.5 Truth (item  in part | no | neg no | defeats N>A1
+carbon Truth. Is tr no | no | neg in part | defeats N>A1
+neon Truth (Is tr in part | no | neg in part | defeats N>A1
+hydrogen Truth in part | in part | neg no | defeats N>A1
+flash-3.6 Truth no | no | neg yes | defeats N>cases
+fable-5.2 consciousness 0.0 solvable 0.17
+opus-5.6 consciousness 0.5 solvable 0.17
+sonnet-5.6 consciousness 0.5 solvable 0.33
+haiku-5.5 consciousness 0.0 solvable -0.25
+carbon consciousness 0.5 solvable -0.33
+neon consciousness 0.0 solvable -0.21
+hydrogen consciousness 0.0 solvable -0.17
+flash-3.6 consciousness -0.75 solvable -0.29
+claude 0.15599042263582788 [0.02735012 0.27726461] 13
+gemini -0.09706927209240752 [-0.27648727  0.0608026 ] 6
+without O8 0.2121977398052303
