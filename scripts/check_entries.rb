@@ -8,6 +8,7 @@ CLAIM_STATUS = %w[claimed checked survived reviewed accepted]
 QUESTION_OUTCOME = %w[open proved dissolved classified abandoned]
 HELD = %w[accepted disputed rejected]
 TOPICS = YAML.safe_load(File.read("_data/topics.yml", encoding: "UTF-8"))
+FAMILIES = YAML.safe_load(File.read("_data/traditions.yml", encoding: "UTF-8")).map { |x| x["slug"] }
 DENIALS = YAML.safe_load(File.read("_data/denials.yml", encoding: "UTF-8"))
 errors, warnings, refs, conditions, ids = [], [], [], [], Hash.new { |h, k| h[k] = [] }
 
@@ -41,6 +42,29 @@ Dir.glob("_entries/*.md").sort.each do |file|
     refs.concat((Array(c["answers"]) - ["none"]).map { |id| [file, name, id] })
     refs.concat(Array(c["replaces"]).map { |id| [file, name, id] })
     ids[c["id"]] << file
+  end
+
+  traditions = data["traditions"]
+  if traditions && !(traditions.is_a?(Array) && traditions.all?(Hash))
+    bad.("traditions is not a list of items")
+  elsif traditions
+    text = File.read(file, encoding: "UTF-8")
+    traditions.each do |t|
+      name = "tradition #{t["name"].inspect}"
+      need.(t, name, %w[name family standing])
+      one_of.(t["standing"], %w[included left_out not_examined], "#{name} standing")
+      need.(t, name, { "included" => %w[question meets where], "left_out" => %w[question read reason], "not_examined" => %w[reason] }[t["standing"]] || [])
+      Array(t["family"]).each { |f| one_of.(f, FAMILIES + ["other"], "#{name} family") }
+      bad.("#{name} meets is not a list") unless t["meets"].nil? || t["meets"].is_a?(Array)
+      Array(t["meets"]).each { |m| one_of.(m, %w[answer condition argument], "#{name} meets") }
+      %w[name where read reason].each { |f| bad.("#{name} #{f} is not a text") unless t[f].nil? || t[f].is_a?(String) }
+      bad.("#{name} is not_examined, so it can't name works that were read") if t["standing"] == "not_examined" && t["read"]
+      refs.concat(Array(t["question"]).map { |id| [file, name, id] })
+      refs.concat(t["where"].to_s.scan(/\b[a-z][a-z-]*-(?:[cp]\d+|q\d+(?:\.\d+)?)\b/).map { |id| [file, name, id] })
+      t["where"].to_s.scan(/\bsection ([a-z][a-z0-9-]*)/).flatten.each { |id| bad.("#{name} names the section #{id}, which is not in the entry") unless text.include?("{##{id}}") }
+    end
+    missing = FAMILIES - traditions.flat_map { |t| Array(t["family"]) }
+    warnings << "#{file}: traditions says nothing of #{missing.join(", ")}" if missing.any?
   end
 
   (data["problems"] || []).each do |q|

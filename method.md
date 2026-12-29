@@ -7,7 +7,7 @@ permalink: /method/
 summary: Why philosophy has not converged on answers, what would count as solving one of its questions, and the method and checks this project uses to try.
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-28
+last_revised: 2026-12-29
 authors: []
 related: [external-world, language-and-truth, truth, quaestio-external-world]
 ---
@@ -159,6 +159,44 @@ A claim enters the ledger only through step 6, and an objection filed against an
 
 The site’s two formats serve different steps. The disputed question is where step 4 is carried out, since its form is objection and reply. The encyclopedia essay reports what step 6 determined and explains it to the reader.
 
+### Which traditions an entry draws on {#traditions}
+
+Step 2 records positions, and until December 29, 2026 no rule said whose positions an entry had to record. In practice three things decided it. Each entry began from the authors who first put its question and disputed it. The editor asked for what was missing, and this led to the entries on phenomenology, on Deleuze and Guattari, and on the active intellect in Avicenna and Averroes, and to tests of other entries from continental positions. The entries also favored works that the models know well and that could be opened and checked, which are mostly well-known works in English. The result is mostly Western. A search of the twenty-eight entries on that day found Buddhist thought mentioned in eight of them and Nyāya in four, and found no mention of Confucius, Mencius, Zhuangzi, or Laozi.
+
+On December 29, 2026 the editor adopted a rule. An entry brings in a tradition when, on the question the entry works on, the tradition does at least one of three things: it gives an answer that the positions already in the entry do not give, it rejects one of the conditions under which the question arises, or it has an argument that the others lack. A tradition is not brought in so that an entry appears to cover more. Each entry also records which traditions it left out, and why.
+
+The essay adds four provisions for applying the rule, and the editor may reverse any of them.
+
+A tradition is named at the grain at which answers differ. Nyāya defends a self that lasts and most Buddhist schools deny one, so on a question about the self “Indian philosophy” is at least two traditions.
+
+The three tests are applied to a [version](#versions) of a question, with its conditions. Where a tradition asked a different question under the same name, the entry lists that question as a further version under the topic and does not present the tradition as one more answer to its own question.
+
+To say that a tradition gives no different answer, rejects no condition, and has no further argument is to make a claim about its texts, and that claim is held to the same rules as any other report of a source. The record therefore separates two cases. A tradition is “left out” when works of it were read for the entry and none of the three tests was met, and the record names the works. It is “not examined” when nothing of it was read for the entry. The record then gives the reason, for instance that no text could be opened and checked, and says nothing about what the tradition holds.
+
+So that an omission is a decision and not an oversight, every entry goes through one list of families of traditions and gives each a standing. The list has seventeen families:
+
+- ancient Greek and Hellenistic philosophy
+- medieval Latin philosophy
+- philosophy in the Islamic world, and medieval Jewish philosophy
+- the Indian schools other than the Buddhist ones, among them Nyāya and Vaiśeṣika, Mīmāṃsā, Vedānta, Sāṃkhya and Yoga, and the Jain and materialist schools
+- the Buddhist schools of India, Tibet, and East Asia
+- the Chinese schools: Confucian, Daoist, Mohist, and Legalist
+- Japanese and Korean philosophy
+- African philosophy
+- the Indigenous philosophies of the Americas, and Latin American philosophy
+- early modern European philosophy
+- Kant and German idealism
+- phenomenology, hermeneutics, and existentialism
+- Marxism and critical theory
+- structuralism and post-structuralism
+- pragmatism
+- analytic philosophy
+- feminist philosophy
+
+The list has the fault it is meant to correct. More than half of its families are European or North American, and Africa has one. It is a first draft, drawn up for this essay on December 29, 2026, and the check of the entries is expected to change it.
+
+That check began the same day with the entry on [justice](justice). An entry that has not been checked has no record of this kind, and for such an entry the reader should take every tradition it does not cite as not examined. The rule does not remove the third influence named above. A tradition whose texts the project cannot open and check stays not examined, and the records will show how often that happens.
+
 ### A pilot {#pilot}
 
 Steps 3 and 5 have been tried once, on Fitch’s knowability paradox. The first attempt passed the proof checker and was still faulty, and the fault was found by the statement audit described under [verification](#verification).
@@ -239,7 +277,7 @@ Every claim in the ledger has one of five statuses, and a claim has to pass thro
 
 The list below has fifteen topics. A topic is a name, such as justice or free will, under which more than one question has been asked. Each topic was chosen by four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
 
-It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list.
+It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list. The [rule on traditions](#traditions) adopted on December 29, 2026 governs what an entry draws on for a question it already has. It has not been applied to the choice of the fifteen topics. A question from another tradition that falls under none of them is listed as a version under the topic “other.”
 
 Until December 28, 2026 this section called the fifteen items questions. The entry on [questions that change](changing-questions#list) examined four of the names: justice, the soul or mind, cause, and free will. In each of the four, one name covers several questions with different conditions, and at least one narrower question has persisted. Whether the same holds for the rest of the list has not been tested. The entry proposed that the fifteen be treated as topics, and on December 28, 2026 the editor decided that they are. Under each topic the project lists versions. A version is one question as it was put at a certain date under stated conditions. It is what the definition of [“solved”](#solved) applies to, and a topic has no outcome of its own, because the versions under one name have different conditions. Every claim in the ledger is to name the version it answers, and the entries are adding this to their records.
 
@@ -343,6 +381,7 @@ The main risk is that the project produces a large amount of persuasive text tha
 | Fabricated scholarship | Quotations that do not exist | Claims are held back until their quotations match the sources |
 | Shared blind spots | One model family reviews its own work | A model from a second lab, and human review |
 | Overclaiming | A result is called “solved” before anyone outside the project agrees | The five statuses, taken in order |
+| A narrow set of traditions | Entries draw on the same few traditions, and the others appear as names or not at all | A tradition is brought in when it changes a question’s answers, conditions, or arguments, and each entry records what it left out and what it did not examine |
 | Retreat under criticism | Claims are reworded after each objection until nobody would deny them | Each rewording records what the claim gave up and who still denies it, and a claim that nobody denies is not counted as progress |
 | Poor reception | Philosophers discount work written by AI | Disclosure of AI authorship, a public ledger, and results that can be checked |
 | Results nobody understands | A result is certified and no person can explain it | A claim reaches Reviewed only when a person can restate it |

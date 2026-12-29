@@ -1,0 +1,23 @@
+{%- comment -%} The entry's record of the traditions it brings in, leaves out, or has not examined. An entry without the list shows nothing. {%- endcomment -%}
+<section class="back"><h2 id="traditions-considered">Traditions</h2>
+<p>A tradition is brought in when, on the question of this entry, it gives a different answer, rejects a condition of the question, or has an argument that the others lack. The <a href="{{ '/method/' | relative_url }}#traditions">method essay</a> explains the rule.</p>
+{% assign standings = "included,left_out,not_examined" | split: "," -%}
+{%- for standing in standings -%}
+{%- assign rows = include.list | where: "standing", standing -%}
+{%- if rows.size > 0 -%}
+<h3>{% case standing %}{% when "included" %}Brought in{% when "left_out" %}Read and left out{% else %}Not examined{% endcase %}</h3>
+{% if standing == "not_examined" %}<p>Nothing of these was read for this entry, so it says nothing about what they hold.</p>{% endif %}
+<ul class="claims traditions">
+{%- for t in rows -%}
+<li><p class="stance">{{ t.name | smartify }}</p>
+{%- if t.meets %}<p class="more">{% for m in t.meets %}{% capture what %}{% case m %}{% when "answer" %}gives a different answer{% when "condition" %}rejects a condition of the question{% when "argument" %}has an argument the others lack{% endcase %}{% endcapture %}{% if forloop.first %}{{ what | capitalize }}{% elsif forloop.last %} and {{ what }}{% else %}, {{ what }}{% endif %}{% endfor %}.</p>{% endif -%}
+{%- if t.question %}<p class="more">On {% if t.question.first %}{% include ledger_refs.html refs=t.question %}{% else %}{% assign one = t.question | split: "|" %}{% include ledger_refs.html refs=one %}{% endif %}</p>{% endif -%}
+{%- if t.where %}<p class="more">Where: {{ t.where | smartify | link_places: page.slug }}</p>{% endif -%}
+{%- if t.read %}<p class="more">Read for this entry: {% include md.html text=t.read %}</p>{% endif -%}
+{%- if t.reason %}<p class="test"><strong>Why:</strong> {% include md.html text=t.reason %}</p>{% endif -%}
+</li>
+{%- endfor -%}
+</ul>
+{%- endif -%}
+{%- endfor -%}
+</section>

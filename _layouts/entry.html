@@ -4,7 +4,7 @@ layout: default
 {%- comment -%}
 Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
-The results and open problems and the table of positions, if the entry has them, go before the Bibliography.
+The results and open problems and the table of positions and the traditions, if the entry has them, go before the Bibliography.
 An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
 and so on from their ids. Its arguments and exchanges carry the class of the side that speaks,
 side-a or side-n, and its main parts have the Latin formula of a scholastic question above the title.
@@ -43,6 +43,10 @@ Footnotes are lifted out of the text and shown under "Notes".
     {%- if page.positions.size > 0 -%}
       {%- capture toc -%}{{ toc }}<li class="after"><a href="#positions">Positions</a></li>{%- endcapture -%}
       {%- capture body -%}{{ body }}{%- include positions.html list=page.positions -%}{%- endcapture -%}
+    {%- endif -%}
+    {%- if page.traditions.size > 0 -%}
+      {%- capture toc -%}{{ toc }}<li class="after"><a href="#traditions-considered">Traditions</a></li>{%- endcapture -%}
+      {%- capture body -%}{{ body }}{%- include traditions.html list=page.traditions -%}{%- endcapture -%}
     {%- endif -%}
   {%- endif -%}
   {%- if unnumbered contains id -%}
@@ -88,6 +92,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {% if has_sections %}<li><a href="#contents">{{ noun_cap }} contents</a></li>{% endif %}
     {% if has_bib and has_ledger %}<li><a href="#results-and-problems">Results and open problems</a></li>{% endif %}
     {% if has_bib and page.positions.size > 0 %}<li><a href="#positions">Positions</a></li>{% endif %}
+    {% if has_bib and page.traditions.size > 0 %}<li><a href="#traditions-considered">Traditions</a></li>{% endif %}
     {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
     {% if page.kind == "test" %}<li><a href="#sources">Sources</a></li>{% endif %}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}

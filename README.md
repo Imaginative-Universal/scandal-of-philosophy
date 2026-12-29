@@ -136,6 +136,22 @@ questions:                    # optional: the questions the entry poses, shown f
         ids: [truth-c1]       # claims or conditions
 ```
 
+An entry can also record which traditions it draws on. The method essay's section "Which traditions an entry draws on" has the rule:
+
+```yaml
+traditions:
+  - name: "Nyāya"             # named where answers differ, not "Indian philosophy"
+    family: indian            # a slug from _data/traditions.yml, a list of them, or other
+    standing: included        # included, left_out or not_examined
+    question: truth-q1        # or a list; with included and left_out
+    meets: [answer]           # with included: answer, condition, argument
+    where: "section the-objection; truth-c4; condition truth-q1.2"   # with included
+    read: "The works read for this entry, with the translations."    # with left_out
+    reason: "Why none of the tests is met, or why nothing was read." # with left_out and not_examined
+```
+
+Every family needs an item, and the check prints a warning for those that have none. Use `left_out` only where works were read. An entry without the list shows nothing, because it has not been checked against the rule.
+
 The page `/topics/` lists the questions by topic. Until an entry has the field `topic`, `_data/topics.yml` says where its questions belong.
 
 An `abandoned` question needs `held: rejected`. The method essay's section on "solved" explains conditions and outcomes. A question is solved when it is `proved` or `dissolved`. A `classified` question is a result and is not counted as solved.
