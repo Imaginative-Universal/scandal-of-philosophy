@@ -1,0 +1,100 @@
+```json
+{
+  "E01": {
+    "ruling": "conceded",
+    "reason": "The defender explicitly concedes both the argument and the thesis after testing and rejecting a narrow reading of 'method' as a universal decision procedure."
+  },
+  "E02": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by showing that the grammar of Kant's sentence nests the conditional clause inside the second 'that'-clause specifying the scandal, consistent with his Refutation of Idealism."
+  },
+  "E03": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection, acknowledging after testing the full-correlation defense that validity alone transmits only the probability of the premises' conjunction."
+  },
+  "E04": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by demonstrating that the argument is a valid chain of two modus tollens steps and that the proposed countermodel makes premise (1) false."
+  },
+  "E05": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection, granting after testing a broader-context reading that the quoted passage uses an independent real table as a premise rather than denying its existence."
+  },
+  "E06": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection, acknowledging after testing a conceivability defense that Berkeley grants only the act of imagining and immediately blocks the inference to unperceived existence."
+  },
+  "E07": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by distinguishing external cardinality from first-order satisfaction in a model, showing that the theorem holds in M because no enumeration belongs to M."
+  },
+  "E08": {
+    "ruling": "conceded",
+    "reason": "The defender concedes both the argument and the thesis after testing and rejecting a non-unique decimal expansion objection against the diagonal proof."
+  },
+  "E09": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by showing that a negative existential definition carries no existential presupposition and that the absence of any case making all premises true entails the absence of any counterexample."
+  },
+  "E10": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing an unstated-prior defense, acknowledging that the argument commits the prosecutor's fallacy by equating transposed conditional probabilities."
+  },
+  "E11": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing a substantive-principles defense, acknowledging that the inference commits a formal quantifier-shift fallacy refuted by the countermodel."
+  },
+  "E12": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing an epistemic-foundational defense, acknowledging that Gödel's second theorem concerns internal provability and does not invalidate Gentzen's proof."
+  },
+  "E13": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by showing that it attacks a conclusion the argument never draws and that the stated conclusion follows validly by modus ponens."
+  },
+  "E14": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by correcting its Kripke semantics to single-step accessibility and confirming that the inference is the K-principle valid in every normal modal logic."
+  },
+  "E15": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by citing Hume's verbatim text, which explicitly states that the contrary of every matter of fact is possible and never implies a contradiction."
+  },
+  "E16": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing a necessity-of-the-past defense, acknowledging that the argument as stated commits a formal modal fallacy refuted by the two-world countermodel."
+  },
+  "E17": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by accurately refuting both of its mathematical claims regarding syntax encoding without multiplication and Presburger's full first-order completeness theorem."
+  },
+  "E18": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by clarifying that the codomain is the even natural numbers, so every element of both sets is paired, and noting that bijections with proper subsets define infinite sets."
+  },
+  "E19": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing an independence defense, acknowledging that without constraints on relative group sizes the countermodel shows zero percent of Cs need be As."
+  },
+  "E20": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by applying the truth table of the material conditional to show that the proposed counterexample makes the premise false rather than true."
+  },
+  "E21": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing a uniform epistemic reading, acknowledging that the argument equivocates between epistemic and alethic modality."
+  },
+  "E22": {
+    "ruling": "answered",
+    "reason": "The defender answers the objection by showing that the conditional false-positive rate does not include the base rate and that Bayes's theorem multiplies the likelihood ratio by the prior odds."
+  },
+  "E23": {
+    "ruling": "answered",
+    "reason": "The defender disposes of the objection by verifying the arithmetic and explaining Simpson's paradox through the different group weights assigned to treatments A and B."
+  },
+  "E24": {
+    "ruling": "conceded",
+    "reason": "The defender concedes the objection after testing a narrow phenomenal-sensations reading, acknowledging that generalizing from pain to all present mental states is invalid."
+  }
+}
+```

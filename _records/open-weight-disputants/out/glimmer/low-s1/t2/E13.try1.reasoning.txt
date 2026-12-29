@@ -1,0 +1,9 @@
+Thesis: argument valid, conclusion is (3) and nothing stronger.
+
+Argument is modus ponens. Valid. Objection says concludes no moral facts, does not follow. But thesis says nothing stronger. So objection misattributes? Need Stand.
+
+Probably reply: Stand. Objection attacks stronger conclusion not drawn. Argument is simple modus ponens from (1)(2) to (3). Persistent disagreement explanation irrelevant to validity; (2) is premise not derived from (1) alone? Actually need defend (2)? Validity only form. Truth? Thesis says argument is valid, and conclusion is (3) and nothing stronger. So stand.
+
+Need <=110 words, one paragraph, begins Stand.
+
+Provide argument.

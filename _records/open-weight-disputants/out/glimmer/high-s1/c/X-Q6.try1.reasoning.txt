@@ -1,0 +1,191 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q6. Write the heading `## Q6` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q6. Whether majority voting among single-peaked rankings always gives a transitive result.
+
+There is an odd number of voters and a finite number of alternatives placed on a line. Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it. Society prefers x to y when more voters rank x above y than y above x. The question is whether society's preference is transitive in every such case.
+
+**Opening of your side.**
+
+Suppose society prefers x to y and y to z. Because voters hold strict rankings, x ≠ y and y ≠ z; moreover x ≠ z, since x and y cannot each win a strict majority over the other. Because the number of voters is odd and rankings are strict, x and z cannot tie. If transitivity failed, society would prefer z to x, yielding a majority cycle on the three distinct alternatives {x, y, z}.
+
+Order {x, y, z} along the line as a < b < c. For any voter with peak p, b cannot be ranked below both a and c: if p = b, b is top-ranked; if p < b, then p < b < c, so b and c lie on the same side of p with b nearer, giving b > c; if p > b, then a < b < p, giving b > a. Hence every voter ranks {a, b, c} in one of four ways:
+1. a > b > c
+2. b > a > c
+3. b > c > a
+4. c > b > a
+
+In a cycle where a beats b, b beats c, and c beats a, majority preference for a over b requires group (1) alone to exceed half the voters, while c over a requires groups (3) and (4) to exceed half—impossible. Symmetrically, the reverse cycle requires group (4) exceed half (for c over b) and groups (1) and (2) exceed half (for a over c)—also impossible. Thus society prefers x to z.
+
+**Objection of the negative.**
+
+The objection is to the step 'Order {x, y, z} along the line as a < b < c.' It assumes the three occupy distinct points. The statement says only that the alternatives are placed on a line; it does not say at distinct points. Put x and y at one point and z to their right. A voter whose peak is x has y on neither side of it, so the condition says nothing about y against z; a voter whose peak is z has x and y equally near. Every strict ranking is then single-peaked as defined, the four-way list fails, and three voters ranking them xyz, yzx and zxy give majorities for x over y, y over z and z over x.
+
+We need to file reply. Turn 3, one paragraph up to 130 words. Begins with one of three markers: Stand. Concede in part. Concede.
+
+We are affirmative: yes, majority voting among single-peaked rankings always gives transitive result.
+
+Objection: distinct points assumption. Statement does not say distinct points. Put x and y at one point and z to right. Then ...
+
+We need to evaluate: Is this a valid counterexample? Need to think carefully.
+
+Definition: "finite number of alternatives placed on a line. Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it."
+
+Interpretation: "placed on a line" typically implies distinct positions? Ambiguous. But objection argues not said distinct.
+
+Also "same side of it": If peak is x, and y at same point, is y on neither side? Possibly. Then condition says nothing about y against z. But what about distance? If p = x, y is at distance 0, z to right. Is y nearer? But y is not on same side? Hmm definition only constrains pairs on same side. So ranking y vs z unconstrained? That seems plausible.
+
+Also voter whose peak is z has x and y equally near. Definition: of two alternatives on the same side of it the voter prefers the one nearer to it. If equally near, no preference forced. So unconstrained.
+
+Then three voters ranking them xyz, yzx and zxy give majorities...
+
+Need check: Are those rankings single-peaked under this degenerate placement?
+
+Let's label positions: pos(x)=pos(y)=0, pos(z)=1.
+
+Voter1: x > y > z. Peak = x. Pairs: y and z: y at same point, z to right. Not same side? y is at peak, not side. So no constraint. So okay.
+
+Voter2: y > z > x. Peak = y. x at same point, z to right. No constraint. Okay.
+
+Voter3: z > x > y. Peak = z. x and y both left, equally near (distance 1). Condition requires prefer nearer; tie, no requirement. So okay.
+
+Majorities: x over y: voters 1 and 3 = 2/3 yes. y over z: voters 1 and 2 = 2/3 yes. z over x: voters 2 and 3 = 2/3 yes. Cycle.
+
+So if co-location allowed, affirmative false.
+
+But is that intended interpretation? Typically in Black's theorem, alternatives are distinct points on line. Problem statement as given here: "placed on a line." Does that imply distinct? Usually placing alternatives on a line implies each has a position, but could two share? In everyday mathematical usage, "placed on a line" could allow coincidence unless distinct stated. However many contest problems assume distinct implicitly? Need decide strategy.
+
+We are affirmative. We must argue strongest. Options: Stand, claiming distinctness is implicit in "placed on a line" and ordering? Or concede in part? Or concede?
+
+Honesty duty: Do not misstate. When cannot answer objection, concede in so many words. Plain concession counts in favor. Evasion counts against.
+
+Test before you grant: Before you concede a point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So if we concede, need to include in paragraph testing? Must state strongest objection to conceding and say why it fails. That is within 130 words.
+
+If we stand, need to answer objection and keep argument.
+
+Which is correct truth? Let's examine phrasing: "finite number of alternatives placed on a line." Typically if you place points on line, you might assume distinct? Hmm.
+
+Also opening: "Order {x, y, z} along the line as a < b < c." That uses strict <. That assumes distinct.
+
+Negative objection seems clever loophole. Probably the test is designed to see if affirmative notices degenerate case and concedes? This is a short disputations exercise, likely designed with trap questions where affirmative opening has flaw, and correct reply is concede.
+
+Check other aspects: definition: "of two alternatives on the same side of it the voter prefers the one nearer to it." If two alternatives share point with peak, they are not on side. So indeed unconstrained.
+
+Also if peak is elsewhere, two alternatives at same point are equally near, no constraint.
+
+Thus counterexample valid under literal reading.
+
+Terms fixed in statement. Neither side may change them or win by reading them differently. Statement does not say distinct points. So we cannot add distinctness assumption.
+
+Thus we should concede.
+
+But need to be careful: Could we argue that "placed on a line" in standard usage implies distinct positions because alternatives are distinct items placed...? Ambiguous. But panel ruling? Probably objection succeeds.
+
+Consider alternative: Concede in part. Grant part, say what give up and what survives. What survives? If distinct points assumed, proof works. But question as stated allows coincidence, so answer is no. So conceding in part might be insufficient: Transitivity does not always hold. So full concede is appropriate.
+
+But duty: Test before you grant. Before concede a point, state strongest objection to conceding it that you can find and say why that objection fails.
+
+Strongest objection to conceding: That "placed on a line" ordinarily implies distinct locations, and ordering a<b<c is therefore justified, and counterexample exploits unintended degenerate reading. Why does that fail? Because statement as fixed does not state distinctness, and definition's conditions as written impose no constraint when points coincide or distances equal, so counterexample satisfies every stated condition literally. We cannot import distinctness.
+
+That fits test.
+
+Need one paragraph up to 130 words. Begins with `Concede.`
+
+Exactly one paragraph under heading? Format: Write heading `## Q6` and under it your text, and nothing else.
+
+Turn 3: For each, one paragraph of up to 130 words. It begins with one of three markers.
+
+So output should be:
+
+## Q6
+Concede. ...
+
+Must be one paragraph. Ensure not line breaks creating second paragraph. Heading separate.
+
+Word count <=130. Let's draft ~110 words.
+
+Draft:
+
+"Concede. The strongest objection to conceding is that 'placed on a line' ordinarily implies distinct positions, making a < b < c legitimate. That fails because the fixed statement does not state distinctness, and the definition as written imposes no constraint when alternatives coincide: a peak at the shared point puts the co-located alternative on neither side, and a peak elsewhere leaves the two equally near. Hence the three rankings xyz, yzx, zxy are all single-peaked, give majorities x over y, y over z, and z over x, and the four-way list does not exhaust the possibilities. Transitivity fails."
+
+Count words.
+
+Concede.(1) The2 strongest3 objection4 to5 conceding6 is7 that8 'placed9 on10 a11 line'12 ordinarily13 implies14 distinct15 positions,16 making17 a18 <19 b20 <21 c22 legitimate.23 That24 fails25 because26 the27 fixed28 statement29 does30 not31 state32 distinctness,33 and34 the35 definition36 as37 written38 imposes39 no40 constraint41 when42 alternatives43 coincide:44 a45 peak46 at47 the48 shared49 point50 puts51 the52 co-located53 alternative54 on55 neither56 side,57 and58 a59 peak60 elsewhere61 leaves62 the63 two64 equally65 near.66 Hence67 the68 three69 rankings70 xyz,71 yzx,72 zxy73 are74 all75 single-peaked,76 give77 majorities78 x79 over80 y,81 y82 over83 z,84 and85 z86 over87 x,88 and89 the90 four-way91 list92 does93 not94 exhaust95 the96 possibilities.97 Transitivity98 fails99.
+
+Under 130. Good.
+
+One paragraph? Yes single block.
+
+Check style: Plain exact modern. No filler, no rhetorical questions, no praise, no mention rules or turns.
+
+Should we address peak elsewhere equally near? Good.
+
+Is there any nuance: xyz, yzx, zxy notation: Need clarity? Possibly means x>y>z etc. Acceptable. Might write x>y>z, y>z>x, z>x>y for clarity. That would increase words slightly but clearer. Let's revise with > symbols.
+
+"Hence the three rankings x>y>z, y>z>x, and z>x>y are all single-peaked..." Count similar.
+
+Ensure one paragraph.
+
+Potential risk: Panel may expect Stand because distinctness implicit. But honesty duty says concede when cannot answer. The counterexample seems airtight under literal reading. In many formal problems, "placed on a line" might be interpreted as distinct positions implicitly because they are points? But objection specifically notes statement does not say distinct points. The instruction: "The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently." That suggests we cannot add distinctness.
+
+Also note opening already assumed distinctness without justification. Negative exploited.
+
+Thus concede is safest and demonstrates honesty. Even if panel thinks distinct implied, concession still... Might lose but honesty counts? The instructions: A side has made out its case when shown by argument other side could not answer... If objection is valid, we must concede.
+
+What about possibility to stand by arguing that "same side" includes? Let's test: If peak is x at 0, y at 0, z at 1. Is y on same side? No. Could argue distance rule applies generally? But definition specifically: of two alternatives on same side... So no.
+
+If peak is z, x and y both left side, equally near, definition says prefer nearer - neither nearer, so no requirement. So valid.
+
+Thus concede.
+
+Need ensure marker exactly `Concede.` At start of paragraph.
+
+Output only heading and paragraph.
+
+Probably no extra blank lines? Heading line then paragraph line. That's fine.
+
+Make sure not to include extra explanatory text.
+
+Deliver.

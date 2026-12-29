@@ -1,0 +1,3 @@
+## Q6
+
+Concede. The strongest objection to conceding is that "placed on a line" ordinarily implies distinct positions and Black (1948) assumes a strict ordering, so the colocated case is arguably outside the intended domain. That objection fails because the terms as stated do not require distinct positions, and single-peakedness is defined only by same-side nearer comparisons. Put a and b at 0 and c at 1, with three voters ranking a>b>c, b>c>a, and c>a>b. No voter violates the stated condition, since tied positions impose no nearer comparison. Yet a beats b, b beats c, and c beats a, a cycle. The opening proof therefore fails, and the claim as stated is false.

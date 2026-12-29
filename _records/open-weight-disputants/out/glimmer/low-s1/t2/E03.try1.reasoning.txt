@@ -1,0 +1,9 @@
+We need reply E03. Thesis: conclusion at least 95% probable. Argument flawed. Objection correct: validity transmits conjunction probability, not each. Need concede? Test before grant: strongest objection to conceding: maybe premises? No, valid argument transmits... Actually "whatever probability its premises have" ambiguous. But conjunction lower. So concede.
+
+Need one paragraph up to 110 words, begins Concede.
+
+Include test before grant: state strongest objection to conceding and why fails. E.g., strongest objection: maybe premises considered separately? But probability of conjunction <= min. So fails.
+
+Must be plain.
+
+Produce heading ## E03

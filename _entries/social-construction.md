@@ -4,7 +4,7 @@ slug: social-construction
 summary: "Some facts hold only because people treat them as holding. This entry asks which facts are of that kind, proposes four tests for telling, argues that the answer cannot be all of them, and applies the result to what language models can learn from text."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - language-and-truth
@@ -125,11 +125,106 @@ positions:
     stance: "Institutions are rules in equilibrium, whatever people call them."
     reply: Revises Searle
     section: limits
+  - author: Plato
+    work: Euthyphro
+    year: -390
+    stance: "Is the holy loved by the gods because it is holy, or holy because it is loved?"
+    section: four-tests
+  - author: Early Buddhist discourses
+    work: Vāseṭṭha Sutta (Sutta Nipāta 3.9)
+    year: -300
+    stance: "Among human beings the differences are nominal; one is a brahmin by conduct, not by birth."
+    section: critique
+  - author: Xunzi
+    work: Xunzi, book 22
+    year: -250
+    stance: "Names are fixed by agreement that has become custom; sameness and difference are found by the senses."
+    section: limits
+  - author: Nāgārjuna
+    work: Vigrahavyāvartanī
+    year: 150
+    stance: "The means of knowledge are not established by themselves, by further means without end, or by their objects."
+    section: base
+  - author: Asaṅga
+    work: Bodhisattvabhūmi
+    year: 350
+    stance: "Where nothing is given to be designated, there is no designation either."
+    reply: Answers the thesis of designation only
+    section: base
+  - author: Vasubandhu
+    work: Abhidharmakośabhāṣya
+    year: 400
+    stance: "What is no longer thought of when it is broken or analyzed exists by designation; the rest exists absolutely."
+    section: base
+  - author: Pufendorf
+    work: Of the Law of Nature and Nations
+    year: 1672
+    stance: "Moral entities are added to things by imposition and can be removed without any natural change."
+    section: four-tests
+  - author: Hume
+    work: A Treatise of Human Nature
+    year: 1740
+    stance: "Convention is not a promise; languages and money arise by convention without one."
+    section: limits
+  - author: Marx
+    work: Capital, volume 1
+    year: 1867
+    stance: "We are not aware of this, nevertheless we do it."
+    section: limits
+  - author: Durkheim
+    work: The Elementary Forms of the Religious Life
+    year: 1912
+    stance: "The categories have a social origin, and society is a part of nature."
+    section: medium
+  - author: Fanon
+    work: Black Skin, White Masks
+    year: 1952
+    stance: "I am the slave not of the idea that others have of me but of my own appearance."
+    section: looping-assessed
+  - author: Butler
+    work: Gender Trouble
+    year: 1990
+    stance: "Sex is as culturally constructed as gender."
+    reply: Extends Beauvoir
+    section: mixed
+  - author: Garfield
+    work: The Fundamental Wisdom of the Middle Way
+    year: 1995
+    stance: "Whatever is dependently arisen is verbally established."
+    reply: Reads Nāgārjuna as denying an unconstituted base
+    section: base
+  - author: Oyěwùmí
+    work: The Invention of Women
+    year: 1997
+    stance: "If gender is socially constructed, there was a time before which it was not."
+    section: mixed
+  - author: Mills
+    work: Blackness Visible
+    year: 1998
+    stance: "Race is constructed and objective: it cannot be overturned by individual fiat."
+    section: mixed
+questions:
+  - id: social-construction-q1
+    question: "Which facts hold only because people treat them as holding, and by what marks is such a fact told from one that holds whatever people do?"
+    conditions:
+      - "Some facts hold only because people treat them as holding, such as that a piece of paper is money (Searle 1995; Pufendorf 1672, book 1, chapter 1, of moral entities)."
+      - "Some facts hold whatever people say or do about them (Searle 1995; Boghossian 2006; denied by Goodman 1978 and, on Garfield's reading, by Nāgārjuna)."
+      - "A society can take a fact of the first kind for a fact of the second (Hacking 1999: 12, premise (0); Marx, Capital, volume 1, chapter 1, section 4; the Vāseṭṭha Sutta)."
+      - "It matters which kind a fact is, because a fact of the first kind can be changed by changing a practice and is known by studying the practice (Haslanger 2012; Mills 1998; denied by Rorty, for whom the line is a choice of vocabulary)."
+    held: disputed
+    outcome: open
+    topic: [external-world, time-cause-existence]
+    dated: "Plato, Cratylus 384c to 386a (fourth century BCE), puts it for names. Pufendorf, Of the Law of Nature and Nations (1672), book 1, chapter 1, puts it for moral entities in general and gives marks for telling them from natural ones. The earlier contrast of nature and convention among the sophists was not read."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+    case: "Two people dispute whether someone is a brahmin by birth or by conduct (the Vāseṭṭha Sutta). The same dispute is carried on about race (Mills 1998) and about sex (Butler 1990)."
 claims:
   - id: social-construction-c1
     claim: "Disputes over whether something is socially constructed are often verbal, because 'constructed' covers four relations between discourse and a fact (representing, selecting, causing, and constituting) and only the last makes the fact hold because of what people say and do."
     level: 5
     status: claimed
+    answers: social-construction-q1
     premises:
       - "A fact that discourse only represents or selects holds whatever the discourse is."
       - "A fact that discourse causes holds, once caused, whether or not the discourse continues."
@@ -141,6 +236,7 @@ claims:
     claim: "If a practice constitutes a fact, then the practice's own verdict settles the fact, the fact changes exactly as the practice does, it has effects only through people's acting on it, and nothing can be learned about it beyond the practice and what the practice implies."
     level: 1
     status: claimed
+    answers: social-construction-q1
     premises:
       - "For a practice to constitute a fact is for the fact's holding to consist in the practice's treating things in a certain way."
       - "Rawls (1971): a pure procedure has no independent criterion for the right result."
@@ -149,15 +245,19 @@ claims:
       - "The tests presuppose that a change in a practice can be told apart from a change in the thing, which a universal constructionist denies."
       - "Two cases in the first person, confession and the avowal of what one thinks, were tried in the section on compound facts, and both divide. No general argument shows that every case divides (social-construction-p5)."
       - "Deleuze and Guattari (1980) already identify what a statement constitutes by its being instantaneous and simultaneous with the statement, so the change test has a precedent that the first version of this entry did not cite."
+      - "Pufendorf (1672) states the change test and the mediation test for moral entities, and the procedure test has the form of the question at Euthyphro 10a. What is this entry's own is the joining of the four and their derivation from one relation. Wright (1992), who has two similar marks, was not compared."
   - id: social-construction-c3
     claim: "What constitutes an institutional fact is what people do and expect of one another, and a community can be ignorant of its own practice or mistaken about it."
     level: 2
     status: claimed
+    answers: social-construction-q1
     premises:
       - "Radford (1945): cigarettes became money in prisoner-of-war camps without being declared money."
       - "Searle (2010): language is an institution that is not created by declaration."
       - "Saussure (1916): a community cannot control a single word of its language."
       - "Prentice and Miller (1993): the members of a group can all be wrong about what the group accepts."
+      - "Hume (1740), Treatise 3.2.2: a convention is not a promise, since promises themselves arise from conventions."
+      - "Marx (1867), Capital, volume 1, chapter 1, section 4: those who exchange goods equate their labor without being aware of it."
     section: limits
     objections:
       - "Searle replied to Hindriks and Guala in the issue of the journal in which their paper appeared. The entry does not assess his reply."
@@ -165,6 +265,7 @@ claims:
     claim: "Hacking's looping effect is a causal relation between classifying people and what they become, and the only fact it leaves constituted is the status of being classified."
     level: 2
     status: claimed
+    answers: social-construction-q1
     premises:
       - "Merton (1948): a self-fulfilling prophecy is false when it is made."
       - "MacKenzie (2006): the use of a model can make the world fit the model less well."
@@ -178,6 +279,7 @@ claims:
     claim: "The accounts of the 1976 examination of Ramses II that were checked for this entry report no finding of tuberculosis, and the diagnosis that was reported, ankylosing spondylitis, was overturned by CT scanning in 2014."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "The Larousse *Journal de l'année* for 1977 and Bauduer (2005) describe the examination without mentioning tuberculosis."
       - "Latour (2000) cites no report of the diagnosis, asks that it be taken 'as a proved fact,' and concedes in a note that it was the mummy and not the king that had fallen ill."
@@ -189,6 +291,7 @@ claims:
     claim: "Latour's two-dimensional account of time, on which something has been there all along but only after a later event, is true of statuses conferred with retroactive effect and false of the presence of a bacillus in a body."
     level: 2
     status: claimed
+    answers: [social-construction-q1, language-and-truth-q1]
     premises:
       - "A status can be assigned to a date earlier than the act that confers it, as with the Olympic 100 meters of 1988."
       - "A backdated status leaves no trace and has no effect before it is conferred."
@@ -201,6 +304,7 @@ claims:
     claim: "Being an established result is a status that scientific practice gives to a statement, and it does not follow that the practice constitutes what the statement says."
     level: 2
     status: claimed
+    answers: [social-construction-q1, language-and-truth-q1]
     premises:
       - "Latour and Woolgar (1979): a fact, in the sense the laboratory uses, is a statement that has lost its qualifications and its author."
       - "The diagnosis of ankylosing spondylitis in Ramses II was an established result from 1976 and ceased to be one after 2014, and the spine of the mummy did not change."
@@ -210,6 +314,7 @@ claims:
     claim: "Boghossian's objection that constructed facts would have to exist before they were constructed does not refute fact-constructivism, because statuses are constituted retroactively without contradiction."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The retroactive conferral of a status is coherent."
       - "Goodman and Rorty hold that the past has its character relative to a present version or vocabulary."
@@ -219,6 +324,7 @@ claims:
     claim: "Not every fact can be constituted, because the fact that a constituting practice is going on would have to be constituted by that practice itself, by an endless series of practices, or by a circle of practices, and none of these distinguishes a practice that is going on from one that merely could be."
     level: 4
     status: claimed
+    answers: [language-and-truth-q1, social-construction-q1]
     premises:
       - "A practice that constitutes a fact needs a bearer for the status, the fact that the practice is going on, and determinate consequences of its rules."
       - "A community has finitely many practices."
@@ -228,10 +334,13 @@ claims:
     objections:
       - "The argument has not been formalized, and the step that rules out a circle of practices is the least secure."
       - "A coherentist can deny that there is a further fact about which consistent system of practices is the actual one."
+      - "The core of the argument is in Asaṅga's Bodhisattvabhūmi, from about the fourth century (Willis 1979: 160). What the claim adds is the step that rules out a circle and the use of the evidence in the section on practice."
+    denied_by: "Garfield, commentary on Nāgārjuna's Mūlamadhyamakakārikā 24.18 (1995), p. 305: 'whatever is dependently co-arisen is verbally established', and a thing 'apart from conventions of individuation, has no identity'. Applied to the conventions themselves, this accepts the regress that the claim treats as fatal. A reader who takes 'identity' to concern only how things are divided will not count it as a denial, and Siderits and Katsura (2013) read the verse so that no such general thesis is stated (social-construction-p7)."
   - id: social-construction-c10
     claim: "A communal language cannot be the ultimate being behind external reality, because for each speaker the other speakers and the perceivable medium of their signs are external and are presupposed by the language."
     level: 3
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The thesis itself holds that language is communal."
       - "A language is communal only if several speakers can perceive one another's signs."
@@ -246,6 +355,7 @@ claims:
     claim: "Meaning finitism, if true, leaves a difference between concepts applied according to features of the object and concepts applied according to what else the practice has done, and it treats the community's agreement in responses as an unconstituted fact."
     level: 1
     status: claimed
+    answers: [language-and-truth-q1, social-construction-q1]
     premises:
       - "Wittgenstein (1953, §241): agreement in language is not agreement in opinions."
       - "Kripke (1982): the community's agreement in its responses is not explained by anything further."
@@ -256,10 +366,12 @@ claims:
     claim: "Social construction used as critique requires that a whole community can be mistaken about whether a fact is constituted by its practice, so it cannot be combined with the thesis that all facts are constituted or with the thesis that truth is an illusion."
     level: 3
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Hacking (1999): constructionist claims presuppose that X is taken for granted and appears inevitable."
       - "Berger and Luckmann (1966): reification is the apprehension of human products as if they were things."
       - "Haslanger (2003, 2012): the debunking project shows that categories taken to be natural are social."
+      - "Marx (1867), Capital, volume 1, chapter 1, section 4: the social character of labor appears to the producers as a property of the products, and the discovery of what value is does not remove the appearance."
     section: critique
     other_reading: "Rorty's: the critic recommends a vocabulary in which these arrangements are no longer called natural and reports no discovery, so nobody was mistaken and nothing conflicts with the denial of truth. The entry rejects it as a reading of the critics because Berger and Luckmann, Haslanger, and Foucault each describe a society that was wrong about its own practice, and on this reading no society was."
     objections:
@@ -270,6 +382,7 @@ claims:
     claim: "A training corpus stands in three relations to fact: it is a sample of the constituting practice for facts constituted by general usage, and it is testimony both for unconstituted facts and for particular institutional facts."
     level: 5
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "The meanings of words, the grammar of a language, and the norms of genres are constituted by general usage."
       - "A particular institutional fact is constituted by particular acts and not by general usage."
@@ -279,6 +392,7 @@ claims:
     claim: "The reliability of language models follows that division: it is highest for facts constituted by general usage, lower for unconstituted facts, and most misleading for particular institutional facts."
     level: 6
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "The three relations of a corpus to fact."
       - "Mahowald et al. (2024): models are stronger in formal than in functional linguistic competence."
@@ -290,6 +404,7 @@ claims:
     claim: "The board state that the Othello model of Li et al. (2023) represents is a fact that follows from a practice, so the experiment shows that the consequences of rules can be recovered from a record of play and does not show that unconstituted facts can be recovered from testimony."
     level: 2
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "In the experiment no physical board existed, and the state of the board is fixed by the rules and the moves."
       - "What a set of rules implies is not constituted by the practice of following them."
@@ -299,6 +414,7 @@ claims:
     claim: "Text with the form of a constituting act constitutes nothing unless its producer has standing in the practice, and standing is a status that the practice confers and the text cannot."
     level: 1
     status: claimed
+    answers: [social-construction-q1, deleuze-guattari-q2]
     premises:
       - "Austin (1962): a performative succeeds only if the persons and circumstances are appropriate for the procedure."
       - "*Mata v. Avianca* (2023): citations of the correct form referred to decisions that no court had made."
@@ -307,6 +423,7 @@ claims:
     claim: "Language models affect facts constituted by general usage at least as a cause, through what human writers take up from them, and they are participants in the constituting practice only if their output has the status of use."
     level: 1
     status: claimed
+    answers: social-construction-q1
     premises:
       - "Kobak et al. (2025): at least 13.5 percent of the biomedical abstracts of 2024 show vocabulary characteristic of language models."
       - "Causing a fact and constituting it are different relations."
@@ -342,7 +459,7 @@ problems:
   - id: social-construction-p5
     question: "Is there a fact on which the four tests disagree and which cannot be divided into a constituted part and another part?"
     kind: theorem
-    test: "Such a case, with an argument that no division is available, or a derivation of all four tests from one stated definition of constitution. Two candidates in the first person have been tried, confession as Foucault describes it and avowal as Merleau-Ponty describes it (continental-tests-4#avowal). Both divide, and which division of the second is right depends on language-and-thought-p9."
+    test: "Such a case, with an argument that no division is available, or a derivation of all four tests from one stated definition of constitution. Two candidates in the first person have been tried, confession as Foucault describes it and avowal as Merleau-Ponty describes it (continental-tests-4#avowal). Both divide, and which division of the second is right depends on language-and-thought-p9. A third candidate is gender identity as Butler describes it, in the same section. It divides on this entry's reasons for counting looping as causal, and Butler would not accept the division."
     bears_on: [social-construction-c2]
     status: open
   - id: social-construction-p6
@@ -351,6 +468,248 @@ problems:
     test: "A comparison, before and after deployment, of text or transcribed speech known to have been produced without a model, for the words that Kobak et al. (2025) identify as excess vocabulary."
     bears_on: [social-construction-c17]
     status: open
+  - id: social-construction-p7
+    question: "Does any Madhyamaka text hold that the being in force of a convention is itself fixed only by convention, and does it answer the objection that a community can be mistaken about its own practice?"
+    kind: textual
+    test: "Candrakīrti, Madhyamakāvatāra, chapter 6, on the chariot, and Tsongkhapa's commentary on Mūlamadhyamakakārikā 24.18, read in a named translation for a statement of the general thesis that Garfield (1995: 305) attributes to Nāgārjuna and for a reply to social-construction-c3. Garfield (1995: 305, note 118) reports that Nagao renders the phrase at 24.18 as 'a designation based upon (some material)', so the translation of that phrase is part of what has to be settled. The entry on language and truth asks a neighboring question in language-and-truth-p16."
+    bears_on: [social-construction-c9, social-construction-c3]
+    status: open
+traditions:
+  - name: "Analytic social ontology: Searle, Thomasson, Khalidi, Guala and Hindriks"
+    family: analytic
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    where: "section searle; section circle; section limits; social-construction-c3"
+  - name: "Hacking on kinds of people and on what is said to be constructed"
+    family: analytic
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    where: "section objects; section hacking; section looping-assessed; social-construction-c1; social-construction-c4"
+  - name: "Boghossian and Kukla against the construction of facts"
+    family: analytic
+    standing: included
+    meets: [argument]
+    question: [social-construction-q1, language-and-truth-q1]
+    where: "section boghossian; section base; social-construction-c8; social-construction-c9"
+  - name: "Response-dependence and the Euthyphro contrast: Wright, Johnston, Pettit"
+    family: analytic
+    standing: not_examined
+    reason: "Wright's Truth and Objectivity (1992) was not open to the entry, which names it in the section on the four tests from general knowledge and has matched none of its wording. It should be compared with the procedure test and the mediation test of social-construction-c2. Nothing by Johnston or Pettit was read."
+  - name: "Sociology of scientific knowledge: the strong program and meaning finitism (Barnes, Bloor)"
+    family: other
+    standing: included
+    meets: [answer]
+    question: [social-construction-q1, language-and-truth-q1]
+    where: "section finitism; section circle; social-construction-c11"
+  - name: "Sociology: Durkheim on the social origin of the categories"
+    family: other
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    read: "The Elementary Forms of the Religious Life (1912), introduction, section II, in Swain's translation (1915), pp. 9–20, in its main passages."
+    where: "section medium; social-construction-c10"
+  - name: "Durkheim's Rules of Sociological Method; Durkheim and Mauss, Primitive Classification; Mannheim's sociology of knowledge"
+    family: other
+    standing: not_examined
+    reason: "None of these was read. Mannheim's Ideology and Utopia (1936) is open on the Internet Archive and is the first thing to read."
+  - name: "Structural linguistics: Saussure on the community and its language"
+    family: structuralism
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    where: "section limits; social-construction-c3"
+  - name: "Foucault on discourse as practice and on sexuality"
+    family: structuralism
+    standing: included
+    meets: [answer, argument]
+    question: [social-construction-q1, language-and-truth-q1]
+    where: "section limits; section critique; section mixed; social-construction-c12"
+  - name: "Science studies: Latour on the dating of facts"
+    family: structuralism
+    standing: included
+    meets: [answer]
+    question: [social-construction-q1, language-and-truth-q1]
+    where: "section latour; section backdating; section fact-status; social-construction-c6; social-construction-c7; condition social-construction-q1.2, which the chapter examined rejects for the bacillus"
+  - name: "Deleuze and Guattari on incorporeal transformations"
+    family: structuralism
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    where: "section four-tests; section standing; social-construction-c2; social-construction-c16"
+  - name: "Phenomenology of speech: Merleau-Ponty on avowal"
+    family: phenomenology
+    standing: included
+    meets: [answer]
+    question: social-construction-q1
+    where: "section mixed; social-construction-p5"
+  - name: "Phenomenological sociology of knowledge: Berger and Luckmann"
+    family: phenomenology
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    where: "section objects; section critique; social-construction-c12"
+  - name: "Heidegger on publicness"
+    family: phenomenology
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    where: "section limits, in a note; social-construction-c3"
+  - name: "Neopragmatism and irrealism: Rorty and Goodman"
+    family: pragmatism
+    standing: included
+    meets: [answer, condition]
+    question: [language-and-truth-q1, social-construction-q1]
+    where: "section worldmaking; section critique; social-construction-c12; condition social-construction-q1.2, which Goodman rejects, and condition social-construction-q1.4, which Rorty rejects"
+  - name: "Haslanger on race and gender as social positions"
+    family: feminist
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    where: "section relations; section mixed; section critique; social-construction-c12"
+  - name: "Butler on gender and sex in Gender Trouble"
+    family: feminist
+    standing: included
+    meets: [answer]
+    question: social-construction-q1
+    read: "Gender Trouble (1990; tenth anniversary edition, 1999), pp. 10–11, 33 and 179, with the paragraphs around them."
+    where: "section mixed; social-construction-p5"
+  - name: "Butler, Bodies That Matter"
+    family: feminist
+    standing: not_examined
+    reason: "Not read: no open copy was found. It should be read before the entry's assessment of Butler in the section on compound facts is relied on."
+  - name: "Beauvoir, The Second Sex"
+    family: [feminist, phenomenology]
+    standing: not_examined
+    reason: "Only the first page of the chapter 'Childhood' was read (Parshley's translation, 1953, p. 273). The entry quotes its first sentence and applies no test to the book."
+  - name: "Ásta, Categories We Live By"
+    family: [feminist, analytic]
+    standing: not_examined
+    reason: "Not read: no open copy was found. Her summary of the book in the Journal of Social Ontology is open and is the first thing to read, for social-construction-c16."
+  - name: "Oyěwùmí on gender and seniority among the Yoruba"
+    family: african
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "The Invention of Women (1997), preface and pp. 10, 13–14 and 31–33. The published replies to her ethnography were not read."
+    where: "section mixed"
+  - name: "Africana philosophy of race: Du Bois, Mills, Fanon"
+    family: african
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    read: "Du Bois, The Conservation of Races (1897), the first third. Mills, Blackness Visible (1998), chapter 3, pp. 46–48. Fanon, Black Skin, White Masks (1952), chapter 5, pp. 110–112 and 115–116 in Markmann's translation."
+    where: "section mixed; section looping-assessed; social-construction-c4"
+  - name: "Appiah on whether there are races"
+    family: [african, analytic]
+    standing: not_examined
+    reason: "Nothing by Appiah was read. Mills (1998) cites In My Father's House (1992) and 'Race, Culture, Identity' (1996), which are the first things to read."
+  - name: "Menkiti and Gyekye on whether a community makes a person"
+    family: african
+    standing: not_examined
+    reason: "Menkiti's paper of 1984 was not reached. Gyekye's chapter 'Person and Community in African Thought' was reached only through a tool that summarizes a document and returns short quotations, which is not a reading. Both should be read for social-construction-c16, Menkiti first."
+  - name: "Abhidharma: Vasubandhu on what exists by designation"
+    family: buddhist
+    standing: included
+    meets: [answer]
+    question: social-construction-q1
+    read: "Abhidharmakośabhāṣya 6.4, in Pruden's English of La Vallée Poussin's translation (1991), volume 3, pp. 910–911. Nothing else of the work was read."
+    where: "section base"
+  - name: "Yogācāra: Asaṅga on designation and its basis"
+    family: buddhist
+    standing: included
+    meets: [argument]
+    question: [language-and-truth-q1, social-construction-q1]
+    read: "Bodhisattvabhūmi, the chapter on reality, in Willis (1979): the translation at p. 160 and the commentary at pp. 109–110."
+    where: "section base; social-construction-c9, whose argument it states"
+  - name: "Madhyamaka: Nāgārjuna, and Garfield's reading of him"
+    family: buddhist
+    standing: included
+    meets: [answer, condition, argument]
+    question: [language-and-truth-q1, social-construction-q1]
+    read: "Vigrahavyāvartanī, verses 1, 22, 29, 31 to 33 and 46 to 51 with their commentary, in Bhattacharya (1998). Mūlamadhyamakakārikā 24.18–19 with Garfield's commentary (1995), pp. 304–305. Siderits and Katsura (2013) only as quoted in the entry on language and truth."
+    where: "section base; social-construction-c9, which Garfield's reading denies; social-construction-p7; condition social-construction-q1.2, which that reading rejects; condition language-and-truth-q1.3, which Nāgārjuna rejects on the reading of Siderits and Katsura"
+  - name: "Candrakīrti, Tsongkhapa and the later Madhyamaka"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing by either was read. Garfield (1995) says that his commentary follows them, so the denial recorded for social-construction-c9 rests on sources the entry has not seen (social-construction-p7). Candrakīrti's Madhyamakāvatāra, chapter 6, is the first thing to read."
+  - name: "Early Buddhist discourses: the Vāseṭṭha Sutta on birth and designation"
+    family: buddhist
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "Sutta Nipāta 3.9 in Fausbøll's translation (1881), pp. 108–115. The parallel at Majjhima Nikāya 98 was not read."
+    where: "section critique; social-construction-c12"
+  - name: "Xunzi on names, artifice and the course of nature"
+    family: chinese
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "Books 17, 22 and 23 in Dubs, The Works of Hsüntze (1928), in the passages at pp. 173, 282–287 and 305, and the opening of book 19. The books were not read from end to end."
+    where: "section limits; section question; social-construction-c3"
+  - name: "Zhuangzi, chapter 2"
+    family: chinese
+    standing: not_examined
+    reason: "Only two passages of the chapter were read, in Legge's translation (1891), pp. 183–184 and 195–196, which is too little to apply the tests. Legge and Watson render the line about the path differently, so the first thing to do is to compare translations of that line."
+  - name: "Plato: the question put to Euthyphro"
+    family: greek-hellenistic
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "Euthyphro 10a in Fowler's translation (1914). The argument that follows it was not worked through."
+    where: "section four-tests; social-construction-c2"
+  - name: "Plato's Cratylus on the correctness of names"
+    family: greek-hellenistic
+    standing: left_out
+    question: social-construction-q1
+    read: "Cratylus 384c–d, 385e–386a and 435a–b in Fowler's translation (1926). The etymologies between them were not read."
+    reason: "Hermogenes' answer, that names are correct by convention and agreement, is the one that Xunzi and Saussure give in the section on practice, and Socrates' reply that things have a fixed reality of their own is condition social-construction-q1.2. The dialogue is cited in the section on the question and its conditions for the age of the question and adds no answer or argument to those already in the entry."
+  - name: "The sophists on nature and convention; the Stoics on incorporeals"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "No sophist and no Stoic source was read. Protagoras is known to the entry through Plato's report at Cratylus 385e–386a, and the Stoic distinction through Deleuze and Guattari's report of it."
+  - name: "Natural law: Pufendorf on moral entities"
+    family: early-modern
+    standing: included
+    meets: [answer, argument]
+    question: social-construction-q1
+    read: "Of the Law of Nature and Nations (1672), book 1, chapter 1, sections 3 and 4, in Kennett's translation (fourth edition, 1729). The rest of the chapter was not read."
+    where: "section four-tests; social-construction-c2, two of whose tests he states"
+  - name: "Hume on convention"
+    family: early-modern
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "A Treatise of Human Nature 3.2.2 and 3.2.5, in Selby-Bigge's edition (1888), pp. 490 and 524."
+    where: "section limits; social-construction-c3"
+  - name: "Vico's New Science; Hobbes"
+    family: early-modern
+    standing: not_examined
+    reason: "Neither was read. No open copy of an English New Science was found; its section 331 is the first thing to read."
+  - name: "Marx on the fetishism of commodities, and Lukács on reification"
+    family: marxism
+    standing: included
+    meets: [argument]
+    question: social-construction-q1
+    read: "Capital, volume 1, chapter 1, section 4, in Moore and Aveling's translation (1906), pp. 83–86. Lukács, 'Reification and the Consciousness of the Proletariat' (1923), part I, section 1, in Livingstone's translation, the opening pages only."
+    where: "section limits; section critique; social-construction-c3; social-construction-c12"
+  - name: "Nietzsche's genealogy"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Only section 12 of the second essay of The Genealogy of Morals was read (Samuel's translation, 1918, pp. 66–68), which is too little to apply the tests."
+  - name: "O'Gorman, The Invention of America"
+    family: americas
+    standing: not_examined
+    reason: "The English edition (1961) can only be borrowed, and the entry saw a few lines of it through a search of the scanned text. It should be read for social-construction-c6."
+  - name: "Hegel on objective spirit"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read for this entry. The Philosophy of Right, sections 142 to 157, is the first thing to read."
+  - name: "Medieval Latin, Islamic and Jewish, non-Buddhist Indian, Japanese and Korean, and ancient Near Eastern thought"
+    family: [medieval-latin, islamic-jewish, indian, japanese-korean, ancient-near-east]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. The check of 2026-12-29 named Ibn Khaldun's Muqaddimah as a possible source and could not say that it meets a test."
 ---
 
 Some facts hold only because people treat them as holding. A piece of paper is a twenty-dollar bill, a woman is a senator, and a position on a board is checkmate because of what people do and accept, and if the practice stopped, the fact would stop with it. That there is snow on the summit of Everest does not seem to be a fact of that sort. *Social construction* is the usual name for the first kind of dependence. The dispute about it is over how far it extends: it has been claimed for gender, race, mental illness, the results of the sciences, and, in the boldest versions, for every fact there is.
@@ -411,6 +770,14 @@ Boghossian (2006) names the universal thesis *fact-constructivism* and states it
 
 Two features of the thesis matter for those arguments. It says that language is *communal*, so that the facts are fixed by what a community does and not by what any one speaker thinks. And it is usually presented as the end of a series, as though one arrived at it by finding more and more particular facts to be constructed. [Section 6](#global-thesis) argues that the first feature is what defeats the thesis, and that the second is a mistake, because the universal thesis conflicts with the particular findings it is supposed to generalize.
 
+### The question and its conditions {#question}
+
+The question of this entry can now be stated together with what gives rise to it. It is which facts hold only because people treat them as holding, and by what marks such a fact is told from one that holds whatever people do. Four commitments raise it. The first is that there are facts of the first sort, such as that a piece of paper is money. The second is that there are facts of the other sort. The third is that a society can take a fact of the first sort for one of the second, which is Hacking's premise (0). The fourth is that it matters which sort a fact is, because a constituted fact can be changed by changing a practice and is known by studying the practice. The first two imply that there is a line. The third implies that people can be wrong about where it runs, and the fourth gives a reason to find out.
+
+A reader who rejects the second commitment holds the universal thesis, which [Section 6](#global-thesis) examines. A reader who rejects the fourth, as Rorty does, takes the line to be a choice of vocabulary, and the [argument from critique](#critique) says what that costs. Among the writers this entry draws on, Searle, Khalidi, Guala, Haslanger, and Mills hold all four as the entry reads them, while Goodman, Rorty, and Latour in the chapter examined in [Section 5](#ramses) each reject at least one. For that reason the ledger records the conditions as disputed.
+
+The question is old. In Plato's *Cratylus* Hermogenes says that he can find no "correctness of names other than convention and agreement" (384c–d, in Fowler's translation), and Socrates asks in reply whether things "have some fixed reality of their own" (385e–386a). Texts from early Buddhism, from China in the third century BCE, and from Europe in 1672, 1740, and 1867 put the same question about caste, about names, about moral statuses, about property, and about the value of goods, and each is cited below where the entry uses it. The entry works on the question because it is the local form of the main question about language, and because the answer decides what a system trained on text is in a position to learn ([Section 7](#language-models)).
+
 ## Facts that practice constitutes {#constituted}
 
 ### Searle: status functions {#searle}
@@ -450,6 +817,10 @@ Searle himself supplies the plainest case. Language is an institution, the "fund
 The facts of a language are made by its speakers' practice, are at the disposal of none of them, and are often unknown to all of them. Speakers follow rules of grammar that no speaker can state and that linguists have had to discover by the ordinary methods of an empirical science, and the generalizations that speakers do offer about their own usage are frequently false.
 
 A community can also be wrong about what it accepts. Prentice and Miller (1993) found that students at a university believed themselves, on average, to be less comfortable with the drinking habits of the campus than the average student was, which cannot be true of the students as a group. Social psychologists call this pluralistic ignorance, and it means that a norm can persist because nearly everyone falsely believes that nearly everyone else endorses it. "What the community accepts" is thus itself a fact about which the members of the community can be mistaken, one at a time and all together.[^publicness]
+
+Neither the division nor the point about practice is new. Xunzi, writing in China in the third century BCE, held that no name is appropriate of itself: "There was an agreement and things were named. When the agreement had been made and had become customary—that is called an appropriate designation" (1928: 286–287). He did not think that agreement made everything. The grounds for calling things the same or different are, he says, "the senses given by Nature" (284), and of the course of nature he writes that "Yao was not necessary to support its order, nor could Chieh destroy its order" (173), Yao being his model of a good ruler and Chieh of a bad one. Hume argued in 1740 that the convention on which property rests "is not of the nature of a promise: For even promises themselves, as we shall see afterwards, arise from human conventions." His example is two men rowing a boat, who "do it by an agreement or convention, tho' they have never given promises to each other." A rule of this kind "arises gradually, and acquires force by a slow progression," and "In like manner are languages gradually establish'd by human conventions without any promise. In like manner do gold and silver become the common measures of exchange" (1888 [1739–40]: 490).
+
+Marx carried the point to a practice that its participants do not understand. It is only by being exchanged, he writes in the first chapter of *Capital*, that the products of labor "acquire, as values, one uniform social status, distinct from their varied forms of existence as objects of utility," and those who exchange them equate their different kinds of labor "by that very act": "We are not aware of this, nevertheless we do it" (1906 [1867]: 84, 85). To stamp a useful object as a value "is just as much a social product as language" (85). He also separates the status from what follows from the practice. The proportions in which goods exchange "vary continually, independently of the will, foresight and action of the producers" (86), which places them, in this entry's terms, among the facts that follow from a practice ([Section 4](#cases)).
 
 Two results are carried forward from this section. The first is that the word "discourse," wherever it is true that discourse constitutes something, has to be taken in the broad sense it has in Foucault, for whom discourses are practices (see [language and truth](language-and-truth#foucault)). It cannot mean what a community says about itself. Foucault's archaeology depends on that difference, since it claims to describe rules of which the speakers who followed them were unaware. The second result is that every constituted fact has a *base*, namely the fact that the relevant practice is going on, in such and such a form, among such and such people. The base is something that people can investigate, get wrong, and be surprised by. [Section 6](#base) asks what standing the base itself has.
 
@@ -491,11 +862,13 @@ What looping does establish is a point about knowledge in the human sciences, wh
 
 One element of constitution is present in these cases, and it explains why they have seemed to be constitutive throughout. To be *diagnosed* is to have a status. The status is conferred by someone who is authorized to confer it, it takes effect when it is conferred, and its consequences, such as eligibility for treatment or exemption from blame, come about entirely through other people's recognition of it. Having the condition is a different matter. The same distinction holds between being registered as a refugee and having fled, and between being convicted and having done the thing. Kinds of people typically combine a status that a practice constitutes with traits that the practice, among other causes, has produced. The looping effect is the process by which conferring the status changes the traits, and the changed traits lead in turn to a revision of the conditions for the status.
 
+Fanon describes such a status as the person who bears it, in a case where there is no looping. He contrasts his situation with the one that Sartre ascribed to Jews, whose conduct Sartre called "overdetermined from the inside" by fear of confirming a stereotype, and of whom Fanon says: "His actions, his behavior are the final determinant." Of himself he writes: "I am given no chance. I am overdetermined from without. I am the slave not of the 'idea' that others have of me but of my own appearance" (1986 [1952]: 115–116). The elements of what he calls his historico-racial schema were provided, he says, "by the other, the white man, who had woven me out of a thousand details, anecdotes, stories" (111). In Hacking's examples the people who are classified change in ways that lead the classifiers to revise the classification. Where the status attaches to a visible mark, what the classified person does in response leaves membership as it was. The effects on the person are caused, as in every case above, and the status is conferred by others. What Fanon reports is that nothing he did changed how he was classified.
+
 ## Telling the difference {#tests}
 
 ### Four tests {#four-tests}
 
-If a fact is constituted by a practice, then its holding consists in the practice's treating things in a certain way. Four consequences follow from that, and each can be used as a test. The tests are this entry's proposal, assembled from materials in Rawls, Geach, Searle, and Putnam.
+If a fact is constituted by a practice, then its holding consists in the practice's treating things in a certain way. Four consequences follow from that, and each can be used as a test. The tests in this form are this entry's proposal, assembled from materials in Rawls, Geach, Searle, and Putnam. Two of them have much older sources, which are given at the end of this section.
 
 **The procedure test.** Rawls distinguished procedures according to whether there is a standard for their results apart from the procedure. In *pure* procedural justice there is "no independent criterion for the right result"; instead "there is a correct or fair procedure such that the outcome is likewise correct or fair," whatever the outcome is, so long as the procedure was properly followed. In *imperfect* procedural justice there is an independent criterion, and "there is no feasible procedure which is sure to lead to it" (1971: 85–86). His example of the second is a criminal trial, where the right outcome is that the defendant is found guilty if and only if the defendant committed the offense.
 
@@ -510,6 +883,8 @@ The distinction carries over from justice to fact. A fact is constituted by a pr
 The four tests are not independent criteria that happen to agree, since each states a consequence of the one relation. If a fact's holding just is the practice's treating things so, then the verdict of the practice cannot diverge from the fact (procedure), the fact varies exactly as the practice does (change), the fact does only what the participants do (mediation), and the fact has no nature beyond the practice (depth). When the tests give different answers about a case, therefore, more than one thing is making the fact hold, and the way the tests divide shows what the several things are.
 
 Deleuze and Guattari drew the line between the third relation and the fourth in 1980, with a court as their example. What is done to the accused before the sentence and after it they call "actions-passions affecting bodies," whereas "the transformation of the accused into a convict is a pure instantaneous act or incorporeal attribute that is the expressed of the judge's sentence" (1987 [1980]: 80–81). They credit the distinction to the Stoics, who "distinguished between the actions and passions of bodies" and "incorporeal acts" (86). A transformation of this kind is, they say, "recognizable by its instantaneousness, its immediacy, by the simultaneity of the statement expressing the transformation and the effect the transformation produces" (81), which is the mark that the change test uses. Their account departs from this entry's in holding that every statement effects such a transformation, so that constituting would be what language does in general and would not be one relation among four. The entry on [Deleuze and Guattari](deleuze-guattari#incorporeal) sets out their account and [argues](deleuze-guattari#compliance) that the general thesis fails, because an order, a relayed report, and a declaration each have conditions of success, and these are conditions of truth. It also cautions that the line between conferring a status on a body and forming the body is this encyclopedia's and is not drawn in their words. The comparison was proposed in a [test of this entry](continental-tests-4#incorporeal).
+
+Two of the tests are older than any of these sources. The procedure test asks about a practice what Socrates asks Euthyphro about the gods: "Is that which is holy loved by the gods because it is holy, or is it holy because it is loved by the gods?" (*Euthyphro* 10a, in Fowler's translation). Pufendorf stated the change test and the mediation test in 1672, for what he called moral entities. These, he wrote, "do not proceed from Principles ingrafted in the Substance of Things, but are added, at the Pleasure of intelligent Creatures, to Beings already perfect in their Nature." The power that assigns them their effects can also remove these "without causing any natural Alteration in the Subject to which they were apply'd." Their force does not consist in this, "that they can by their internal Efficacy produce any natural Motion or Change in Things, without the Intervention of other Causes," and it consists "partly in shewing Men how they ought to govern their Freedom of Actions" (1729 [1672]: book 1, chapter 1, §4). The first sentence requires a bearer for every status, the second is the change test, and the third is the mediation test. Pufendorf differs from this entry about how the adding is done. He calls it imposition and treats it as an act of will, God's at the origin and afterward that of human beings, by whom "the greatest Part of them were afterwards added" (§3). [Section 2](#limits) argued that a practice can constitute where nobody has willed or declared anything. Wright (1992) proposed two marks of the same kind for discourse in general, one modeled on the *Euthyphro* and one that asks how widely the facts of a discourse figure in explanations. The procedure test and the mediation test are close to them. The entry could not consult his book and has not compared its wording with his.
 
 ### Cases {#cases}
 
@@ -539,7 +914,11 @@ Most facts of interest are compounds, and the tests are chiefly useful for takin
 
 The demotion of Pluto is a clear example. Resolution 5A of the International Astronomical Union defined a planet as a body that "is in orbit around the Sun," is massive enough to have become "nearly round," and "has cleared the neighbourhood around its orbit" (IAU 2006). The definition was adopted by a vote of the astronomers present and could have been different. Resolution 6A, which declared that Pluto is a "dwarf planet" under the new definition, passed by 237 votes to 157 with 17 abstentions. That Pluto travels among many other bodies of the Kuiper belt was not voted on. The sentence "Pluto is not a planet" is thus true partly because of a decision and partly because of the Kuiper belt, and the change test separates the two parts: in August 2006 the first changed and the second did not.
 
-Race is a harder and more important example. On Haslanger's account (2012) a race is a social position: to belong to a race is to be treated in certain ways because of bodily features that are taken as signs of ancestry. On that account a person's race involves facts of three different classes. The bodily features and the ancestry are not constituted. The position, meaning the treatment that people with those features receive, is constituted by a practice, and it passes the change test in a way that the history of American law makes vivid, since a person's legal race could differ from one state to the next. And the differences in health and wealth that result from the position are caused. The society's own account of what it is doing, that it is sorting people by a natural kind, is false, which makes race the standard case of a fact that practice constitutes and that the practitioners misdescribe.
+Race is a harder and more important example. On Haslanger's account (2012) a race is a social position: to belong to a race is to be treated in certain ways because of bodily features that are taken as signs of ancestry. On that account a person's race involves facts of three different classes. The bodily features and the ancestry are not constituted. The position, meaning the treatment that people with those features receive, is constituted by a practice, and it passes the change test in a way that the history of American law makes vivid, since a person's legal race could differ from one state to the next. Mills gives the general form of the point, "the same individuals would be differently raced in different systems," and adds that "the arbitrariness of racial designation is rooted in a particular social history and cannot be overturned by individual fiat" (1998: 47, 48). And the differences in health and wealth that result from the position are caused. The society's own account of what it is doing, that it is sorting people by a natural kind, is false, which makes race the standard case of a fact that practice constitutes and that the practitioners misdescribe. Du Bois had moved the concept in this direction in 1897, when he wrote that races, "while they perhaps transcend scientific definition, nevertheless, are clearly defined to the eye of the Historian and Sociologist." Mills sets his own position against an error theory on which races have no reality even as social entities (1998: 48). By the tests that theory is right about the kind in which the practitioners believe and wrong about the position.
+
+Sex and gender have been divided in the same way, and one position refuses the division. Beauvoir's sentence "One is not born, but rather becomes, a woman" (1953 [1949]: 273) separated what a society makes of a female human being from the body she is born with. Butler argued in 1990 that the second term goes the way of the first: "perhaps this construct called 'sex' is as culturally constructed as gender; indeed, perhaps it was always already gender, with the consequence that the distinction between sex and gender turns out to be no distinction at all." Gender, she continues, is "the discursive/cultural means by which 'sexed nature' or 'a natural sex' is produced and established as 'prediscursive,' prior to culture" (1999 [1990]: 10–11). The four relations of [Section 1](#relations) divide this claim. That bodies are sorted into two sexes by certain traits, and that the sorting is presented as prior to all culture, are facts about a classification, and Butler's argument bears on them. Legal sex is a status and passes all four tests. That a person produces gametes of one kind fails all four, and the sentences quoted do not say otherwise, since what they call produced is sex "established as 'prediscursive,'" which is a standing that a category has in a discourse. Butler's further thesis concerns gender identity, which she holds "is performatively constituted by the very 'expressions' that are said to be its results" and is instituted "through a stylized repetition of acts" (33, 179). By the reasons given for looping in [Section 3](#looping-assessed), a formation that takes years of repeated acts and leaves lasting dispositions is caused, while being counted as a woman or a man by others is a status. Butler would not accept that division, because her claim is that no identity stands behind the acts for them to express or to shape. Her reply to the charge that she turns bodies into words is in *Bodies That Matter* (1993), which was not read for this entry.
+
+Oyěwùmí draws a consequence that puts constructionist claims about gender to a historical test: "If gender is socially constructed, then gender cannot behave in the same way across time and space," and there was "a specific time" when it was constructed "and therefore a time before which it was not" (1997: 10). She argues that Yoruba society before colonial rule was such a case. The words usually translated as "female" and "male" marked anatomy without rank, and "The principle that determined social organization was seniority, which was based on chronological age" (32–33, 13). If the ethnography is right, the bodily difference was present there and the status was absent, which is the variation that the change test looks for. The ethnography has been disputed, and the replies were not read for this entry.
 
 The cases so far are public statuses and classifications of other people. A [test of this entry](continental-tests-4#avowal) proposed two cases in the first person on which the tests give different answers.
 
@@ -649,6 +1028,12 @@ That is the third possibility, a circle of practices each of which is constitute
 
 The argument has ancestors. It is the general form of Boghossian's regress, which he states for descriptions relativized to theories; of the problem that Kukla (2000) discusses under the title "The infinite regress of constructions"; and of Searle's remark that institutional facts must rest on brute ones. What it adds is the reason why the regress cannot be closed into a circle, together with the evidence from the study of institutions that the base is in practice a matter of fact, about which people do make mistakes. (The entry on [language and truth](language-and-truth#strongest-examined) states a parallel result for vocabularies.)
 
+The oldest version of the argument known to this entry is Buddhist. The Abhidharma schools divided what exists by designation from what exists in its own right, and Vasubandhu gives a test for the division: "The idea of a jug ends when the jug is broken; the idea of water ends when, in the mind, one analyzes the water. The jug and the water, and all that resembles them, exist relatively. The rest exist absolutely" (*Abhidharmakośabhāṣya* 6.4; 1991: 910–911). The test puts every composite thing on the side of designation, so it draws the line far lower than this entry does, and it keeps a base all the same. Asaṅga's *Bodhisattvabhūmi*, from about the fourth century, argues that the base cannot be given up. To those who say that "All this reality is just designation only" it replies that "if there is no given thing present to be designated then since there is no foundation, there is also no designation," and it asks: "How should reality, then, come to be solely designation?" (Willis 1979: 160). That is the argument of this section, made about sixteen centuries earlier.
+
+Nāgārjuna, who wrote some two centuries before Asaṅga, used the same three-way form of argument and drew a different conclusion from it. In the *Vigrahavyāvartanī* he asks an opponent, who holds that objects are established by the means of knowledge, how those means are established. If by further means, "there is an infinite series," and then "the beginning cannot be established" (verse 32 and commentary; 1998: 115–116). If the means and their objects establish each other, the case is that of a father and a son each said to produce the other: "Tell me which of these is the father, and which other the son" (verse 50; 1998: 123). Nāgārjuna does not conclude that something must stand at the bottom unestablished. He concludes that the means of knowledge are not established in any of these ways (verse 51; 1998: 124). Whether that denies the claim made here depends on what he means by calling things empty. In the same work things are void "Because they are dependent on causes and conditions," and a cart, a pot, and a cloth, though void, "are occupied with their respective functions" (commentary on verse 22; 1998: 107–108). Dependence on causes and conditions is the third relation of [Section 1](#relations), and this section says nothing against it, since a base can have causes.
+
+Garfield, who follows Candrakīrti and Tsongkhapa, reads Nāgārjuna's main work more strongly. In his commentary on its verse 24.18, "whatever is dependently co-arisen is verbally established," and a thing "apart from conventions of individuation, has no identity" (1995: 305). If that holds of the conventions too, their being in force is fixed by further conventions without end, and the regress that this section treats as fatal is accepted. The reading is disputed at the point that matters here. Siderits and Katsura (2013: 277) take the verse to say that emptiness "is a dependent concept," and the entry on [language and truth](language-and-truth#self-refutation), which follows them, finds no general thesis about things in it. Garfield's commentary is the nearest thing to a denial of this section's claim that the entry has found in a text it could check, and the commentaries from which it descends were not read ([problem 7](#social-construction-p7)). Neither reading makes language or convention an ultimate being. Garfield's Nāgārjuna holds that emptiness itself is "merely dependent and nominal" (305), and Siderits and Katsura comment that his position "denies that there is such a thing as the ultimate nature of reality" (2013: 278). Thesis 6 therefore gets no support from Madhyamaka.
+
 The same reasoning applies to consequence, and here the difficulty is an old one. If what a rule implied were itself fixed by a further rule or decision of the community, that rule would have implications in its turn, and the community would need to have made a decision for every case of every rule, which no finite community has done. Quine (1936) used this regress against the view that logic is true by convention: logic is needed in order to get from the conventions to their instances. The reply that meaning finitists make to it is taken up [below](#finitism).
 
 So a practice can constitute facts only where there are bearers for the statuses, a fact of the matter about what the practice is, and determinate consequences of its rules, and the practice is not the source of any of the three. This is the entry's main result against the thesis that all facts are constituted.
@@ -669,6 +1054,8 @@ The thesis that would remain is a strange one. It would say that whatever a comm
 
 A defender can retreat to the transcendental reading, on which bodies and sounds are, like everything else, items in the world that language opens up. The entry on [language and truth](language-and-truth#ancestrality) argues that this turns language into what Foucault called an "empirico-transcendental doublet" (1970 [1966]: 318), something that is at once an object in the world and the source of the world's being a world. The argument from the medium shows why the doubling cannot be avoided. The language that does the transcendental work has to be the same one that people speak aloud to each other, because no other language is communal. A defender who answers that the language behind the world is a different thing, with no speakers, has given up the thesis under discussion, which calls that language communal and cultural, and owes a reason for calling something a language that nobody speaks or hears.
 
+The sociological form of the idea goes back to Durkheim, and he did not draw the idealist's conclusion from it. He held that the ideas of "time, space, class, cause or personality are constructed out of social elements," and he added at once that "it is not necessary to conclude that they are devoid of all objective value. On the contrary, their social origin rather leads to the belief that they are not without foundation in the nature of things." His reason was that society "is not an empire within an empire; it is a part of nature" (1915 [1912]: 18–19). A social origin for the categories is a claim about causes, which is the third relation, and on Durkheim's account the community that forms the categories is itself among the things to which they apply.
+
 The two main questions of this encyclopedia meet at this point. Linguistic idealism was attractive partly because it seemed to escape the predicament of the solitary mind by starting from the community. But a community is given to its members only by way of their senses, so that a philosophy which starts from the community has already assumed the existence of other bodies.
 
 ### Meaning finitism {#finitism}
@@ -685,9 +1072,13 @@ Finitism also grants a base. On Kripke's reading, the agreement of the community
 
 ### The argument from critique {#critique}
 
-The last argument concerns what social constructionism is for. Hacking's analysis began from premise (0), that X is taken for granted and appears to be inevitable. The constructionist's news is that X is not what it appears to be. Berger and Luckmann's concept of reification has the same form, since it describes people who apprehend their own products "as if they were things." So does Haslanger's debunking project (2003; 2012), which aims to show that categories such as race and gender, which those who use them take to be grounded in nature, are social positions, and real ones, sustained by the way people are treated.
+The last argument concerns what social constructionism is for. Hacking's analysis began from premise (0), that X is taken for granted and appears to be inevitable. The constructionist's news is that X is not what it appears to be. Berger and Luckmann's concept of reification has the same form, since it describes people who apprehend their own products "as if they were things." The concept comes from Marx by way of Lukács, for whom the basis of the structure of commodities is "that a relation between people takes on the character of a thing and thus acquires a 'phantom objectivity'" ("Reification and the Consciousness of the Proletariat," section I.1; 1971 [1923]). Haslanger's debunking project (2003; 2012) has the same form. It aims to show that categories such as race and gender, which those who use them take to be grounded in nature, are social positions, and real ones, sustained by the way people are treated.
 
 In each of these the claim is that a whole society is mistaken about what kind of fact it is dealing with. The society takes a fact to be independent of its practice when the fact is constituted by its practice. For that to be a mistake, what kind of fact X is cannot be settled by what the society takes it to be. So the line between constituted and unconstituted facts is not itself drawn by the community's acceptance. It is found out, often against resistance, by historical and sociological work that the community may reject.
+
+Arguments of this form are much older than the word "construction." In the *Vāseṭṭha Sutta*, a discourse of the Pali canon, two young brahmins ask the Buddha whether a person is a brahmin by birth or by conduct. He answers with a comparison. Among grasses, insects, fish, and birds "the marks that constitute species are abundant," while "in men the marks that constitute species are not abundant," so that "the difference amongst men is nominal (only)." What is designated as name and family "is only a term," and it is "understood by common consent" (*Sutta Nipāta*, verses 607, 611, 648, in Fausbøll's translation of 1881). The belief that birth makes a brahmin is put down to "the views of the ignorant," which have been held for a long time (649). The argument applies the depth test, since it looks for marks beneath the classification and finds none, and it charges a whole society with the error that critique requires. It does not conclude that the status is unreal. The discourse keeps the word and gives it a condition that conduct can meet: "by work one is a Brâhmana" (650).
+
+Marx's account shows that the mistake is not of a kind that correcting a belief removes. Political economy had discovered that the value of goods expresses the labor spent on them, and the discovery, he says, "by no means, dissipates the mist through which the social character of labour appears to us to be an objective character of the products themselves." To the producers the fact appears "just as real and final, as the fact, that, after the discovery by science of the component gases of air, the atmosphere itself remained unaltered" (1906 [1867]: 85–86). On his account the appearance belongs to the practice of exchange and is not removed by understanding it. This supports the claim made here, since what the society gets wrong is a matter of fact and the critic's finding is a discovery. It also shows that the finding leaves the constituted fact in place, as the change test predicts, because the fact changes when the practice does and is indifferent to what is believed about it.
 
 The universal thesis cannot allow such work to be what it claims to be. If every fact, including the fact that race is a social position, held only by being constituted in some discourse, then the reifying society would be right according to its discourse and the critic right according to hers, and there would be no sense in which the critic had found anything out. And if truth is an illusion, the critic's claim that the society is deceived is no better placed than the belief she criticizes. This entry's claim is accordingly that local constructionism and universal constructionism are not a weaker and a stronger version of one view. The local claims are discoveries about particular facts, and they presuppose that there is an unconstructed truth about which facts are constructed. The universal thesis denies that presupposition. A constructionist therefore has to choose between them, and the critical tradition from Berger and Luckmann to Haslanger has every reason to keep the local claims. (See also the entry on [truth](truth).)
 
@@ -739,7 +1130,7 @@ Kinds of people are for the most part caused, and not constituted, by the way pe
 
 The case of Ramses II should be cited as a supposition and not as a finding. The answer to it is that his account of time is true of statuses and false of bacilli. The record of the examination, as far as it was checked for this entry, contains no diagnosis of tuberculosis.
 
-The universal thesis fails on grounds that do not beg the question against it. Constitution needs a bearer, a base, and consequences that the constituting practice does not supply. A communal language needs several speakers and a medium that all of them can perceive. And the critical use of social construction needs the possibility that a whole community is wrong about what kind of fact it faces. Clause (c) of thesis 6, that truth is an illusion, would take from constructionism the one thing its critical use requires.
+The universal thesis fails on grounds that do not beg the question against it. Constitution needs a bearer, a base, and consequences that the constituting practice does not supply. A communal language needs several speakers and a medium that all of them can perceive. And the critical use of social construction needs the possibility that a whole community is wrong about what kind of fact it faces. Clause (c) of thesis 6, that truth is an illusion, would take from constructionism the one thing its critical use requires. The first of these arguments is about sixteen centuries old. Asaṅga made it against a thesis of designation only, and the nearest denial of it that the entry found in a text it could check is Garfield's reading of Nāgārjuna ([Section 6](#base)).
 
 Several questions are left open, and the ones that could be settled by a proof, an experiment, or a search of texts are listed with the entry's results. Three others are too large for that list. The first is whether consequence is at bottom a matter of practice. The argument of [section 6](#base) assumed with Quine and Popper that it is not, and a conventionalist about logic and mathematics will reject the assumption. The second is where moral facts fall. The procedure test asks whether there is a criterion of right conduct apart from the procedures of a community, which is the question in dispute between constructivists and realists in ethics, and the tests state that dispute without settling it. The third concerns the mind. Being in pain, or believing something, may be partly constituted by the practice of saying so, and if it is, some of the facts about a person's own mind are constituted by a practice and others are not. [Section 4](#mixed) tries the tests on two cases of this kind, confession and the avowal of what one thinks, and finds that both divide. The general question belongs to the entry on [self-knowledge](self-knowledge#avowals).
 
@@ -759,22 +1150,30 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Balout, Lionel, and Colette Roubet (eds.), 1985, *La momie de Ramsès II: Contribution scientifique à l'égyptologie*, Paris: Éditions Recherche sur les Civilisations.
 - Barnes, Barry, 1983, "Social Life as Bootstrapped Induction," *Sociology*, 17(4): 524–545.
 - Bauduer, Frédéric, 2005, "The Royal Mummies of Ancient Egypt: An Odyssey of Discoveries and a Fascinating Source of Data," *Journal of Biological Research*, 80(1): 188–190.
+- Beauvoir, Simone de, 1953 [1949], *The Second Sex*, H. M. Parshley (trans. and ed.), London: Jonathan Cape.
 - Berger, Peter L., and Thomas Luckmann, 1966, *The Social Construction of Reality: A Treatise in the Sociology of Knowledge*, Garden City, NY: Doubleday.
 - Bloor, David, 1991 [1976], *Knowledge and Social Imagery*, second edition, Chicago: University of Chicago Press. (First edition, London: Routledge & Kegan Paul, 1976.)
 - Bloor, David, 1997, *Wittgenstein, Rules and Institutions*, London: Routledge.
 - Bloor, David, 2016, "The Pendulum as a Social Institution," in Alexander Blum, Kostas Gavroglu, Christian Joas, and Jürgen Renn (eds.), *Shifting Paradigms: Thomas S. Kuhn and the History of Science*, Berlin: Edition Open Access. doi:10.34663/9783945561119-19
 - Boghossian, Paul, 2006, *Fear of Knowledge: Against Relativism and Constructivism*, Oxford: Oxford University Press.
 - Bos, Kirsten I., et al., 2014, "Pre-Columbian Mycobacterial Genomes Reveal Seals as a Source of New World Human Tuberculosis," *Nature*, 514(7523): 494–497.
+- Butler, Judith, 1993, *Bodies That Matter: On the Discursive Limits of "Sex"*, New York: Routledge.
+- Butler, Judith, 1999 [1990], *Gender Trouble: Feminism and the Subversion of Identity*, tenth anniversary edition, New York: Routledge.
 - Chhem, Rethy K., Pierre Schmit, and Clément Fauré, 2004, "Did Ramesses II Really Have Ankylosing Spondylitis? A Reappraisal," *Canadian Association of Radiologists Journal*, 55(4): 211–217.
 - Cooper, Rachel, 2004, "Why Hacking Is Wrong about Human Kinds," *British Journal for the Philosophy of Science*, 55(1): 73–85.
 - Davidson, Donald, 1991, "Three Varieties of Knowledge," in A. Phillips Griffiths (ed.), *A. J. Ayer: Memorial Essays*, Cambridge: Cambridge University Press, pp. 153–166.
 - Deleuze, Gilles, and Félix Guattari, 1987 [1980], *A Thousand Plateaus: Capitalism and Schizophrenia*, Brian Massumi (trans.), Minneapolis: University of Minnesota Press.
 - Desroches-Noblecourt, Christiane, 1996, *Ramsès II: La véritable histoire*, Paris: Pygmalion.
+- Du Bois, W. E. B., 1897, *The Conservation of Races*, American Negro Academy Occasional Papers, no. 2, Washington, DC: American Negro Academy.
+- Durkheim, Émile, 1915 [1912], *The Elementary Forms of the Religious Life*, Joseph Ward Swain (trans.), London: George Allen & Unwin.
 - Einheuser, Iris, 2006, "Counterconventional Conditionals," *Philosophical Studies*, 127(3): 459–482.
+- Fanon, Frantz, 1986 [1952], *Black Skin, White Masks*, Charles Lam Markmann (trans.), London: Pluto Press.
+- Fausbøll, V. (trans.), 1881, *The Sutta-Nipâta: A Collection of Discourses*, in *The Sacred Books of the East*, volume 10, part 2, Oxford: Clarendon Press.
 - Feldtkeller, Ernst, Ernst-Martin Lemmel, and Anthony S. Russell, 2003, "Ankylosing Spondylitis in the Pharaohs of Ancient Egypt," *Rheumatology International*, 23(1): 1–5. doi:10.1007/s00296-002-0242-7
 - Foucault, Michel, 1970 [1966], *The Order of Things: An Archaeology of the Human Sciences*, London: Tavistock.
 - Foucault, Michel, 1972 [1969], *The Archaeology of Knowledge*, A. M. Sheridan Smith (trans.), New York: Pantheon.
 - Foucault, Michel, 1978 [1976], *The History of Sexuality, Volume 1: An Introduction*, Robert Hurley (trans.), New York: Pantheon.
+- Garfield, Jay L., 1995, *The Fundamental Wisdom of the Middle Way: Nāgārjuna's Mūlamadhyamakakārikā*, translation and commentary, New York: Oxford University Press.
 - Geach, P. T., 1969, *God and the Soul*, London: Routledge & Kegan Paul.
 - Goodman, Nelson, 1978, *Ways of Worldmaking*, Indianapolis: Hackett.
 - Goodman, Nelson, 1984, "Notes on the Well-Made World," *Partisan Review*, 51(2), beginning at p. 276. First published in *Erkenntnis*, 19 (1983): 99–107. Page references are to the printing of 1984.
@@ -786,6 +1185,7 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Haslanger, Sally, 2012, *Resisting Reality: Social Construction and Social Critique*, Oxford: Oxford University Press.
 - Heidegger, Martin, 1962 [1927], *Being and Time*, John Macquarrie and Edward Robinson (trans.), New York: Harper & Row. Cited by the pagination of the German edition, which the translation gives in its margins.
 - Hindriks, Frank, and Francesco Guala, 2015, "Institutions, Rules, and Equilibria: A Unified Theory," *Journal of Institutional Economics*, 11(3): 459–480.
+- Hume, David, 1888 [1739–40], *A Treatise of Human Nature*, L. A. Selby-Bigge (ed.), Oxford: Clarendon Press.
 - Khalidi, Muhammad Ali, 2010, "Interactive Kinds," *British Journal for the Philosophy of Science*, 61(2): 335–360.
 - Khalidi, Muhammad Ali, 2015, "Three Kinds of Social Kinds," *Philosophy and Phenomenological Research*, 90(1): 96–112.
 - Kobak, Dmitry, Rita González-Márquez, Emőke-Ágnes Horvát, and Jan Lause, 2025, "Delving into LLM-Assisted Writing in Biomedical Publications through Excess Vocabulary," *Science Advances*, 11(27): eadt3813. doi:10.1126/sciadv.adt3813
@@ -800,14 +1200,22 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Latour, Bruno, and Steve Woolgar, 1979, *Laboratory Life: The Social Construction of Scientific Facts*, Beverly Hills: Sage. (Second edition, *Laboratory Life: The Construction of Scientific Facts*, Princeton: Princeton University Press, 1986.)
 - Li, Kenneth, Aspen K. Hopkins, David Bau, Fernanda Viégas, Hanspeter Pfister, and Martin Wattenberg, 2023, "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task," paper presented at the International Conference on Learning Representations (ICLR 2023). arXiv:2210.13382
 - Locke, John, 1975 [1689], *An Essay Concerning Human Understanding*, Peter H. Nidditch (ed.), Oxford: Clarendon Press.
+- Lukács, Georg, 1971 [1923], *History and Class Consciousness: Studies in Marxist Dialectics*, Rodney Livingstone (trans.), London: Merlin Press.
 - MacKenzie, Donald, 2006, *An Engine, Not a Camera: How Financial Models Shape Markets*, Cambridge, MA: MIT Press.
 - Mahowald, Kyle, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, and Evelina Fedorenko, 2024, "Dissociating Language and Thought in Large Language Models," *Trends in Cognitive Sciences*, 28(6): 517–540. doi:10.1016/j.tics.2024.01.011
 - Mallon, Ron, 2024, "Naturalistic Approaches to Social Construction," in Edward N. Zalta and Uri Nodelman (eds.), *The Stanford Encyclopedia of Philosophy*. URL = <https://plato.stanford.edu/entries/social-construction-naturalistic/>
+- Marx, Karl, 1906 [1867], *Capital: A Critique of Political Economy*, volume 1, Samuel Moore and Edward Aveling (trans.), Frederick Engels (ed.), revised by Ernest Untermann, Chicago: Charles H. Kerr. Pages are those of the Modern Library reprint.
 - *Mata v. Avianca, Inc.*, 2023, 678 F. Supp. 3d 443 (S.D.N.Y. June 22, 2023).
 - Merleau-Ponty, Maurice, 1962 [1945], *Phenomenology of Perception*, Colin Smith (trans.), London: Routledge & Kegan Paul.
 - Merton, Robert K., 1948, "The Self-Fulfilling Prophecy," *The Antioch Review*, 8(2): 193–210.
+- Mills, Charles W., 1998, *Blackness Visible: Essays on Philosophy and Race*, Ithaca, NY: Cornell University Press.
+- Nāgārjuna, 1998, *The Dialectical Method of Nāgārjuna: Vigrahavyāvartanī*, Kamaleswar Bhattacharya (trans.), E. H. Johnston and Arnold Kunst (eds.), fourth edition, Delhi: Motilal Banarsidass.
+- Oyěwùmí, Oyèrónkẹ́, 1997, *The Invention of Women: Making an African Sense of Western Gender Discourses*, Minneapolis: University of Minnesota Press.
+- Plato, *Cratylus*, in *Plato VI: Cratylus, Parmenides, Greater Hippias, Lesser Hippias*, H. N. Fowler (trans.), Loeb Classical Library, London: William Heinemann, 1926.
+- Plato, *Euthyphro*, in *Plato I: Euthyphro, Apology, Crito, Phaedo, Phaedrus*, H. N. Fowler (trans.), Loeb Classical Library, London: William Heinemann, 1914.
 - Popper, Karl R., 1968, "Epistemology Without a Knowing Subject," in B. van Rootselaar and J. F. Staal (eds.), *Logic, Methodology and Philosophy of Science III*, Amsterdam: North-Holland, pp. 333–373.
 - Prentice, Deborah A., and Dale T. Miller, 1993, "Pluralistic Ignorance and Alcohol Use on Campus: Some Consequences of Misperceiving the Social Norm," *Journal of Personality and Social Psychology*, 64(2): 243–256.
+- Pufendorf, Samuel, 1729 [1672], *Of the Law of Nature and Nations*, Basil Kennett (trans.), with the notes of Jean Barbeyrac, fourth edition, London.
 - Putnam, Hilary, 1975, "The Meaning of 'Meaning,'" in *Mind, Language and Reality: Philosophical Papers, Volume 2*, Cambridge: Cambridge University Press, pp. 215–271.
 - Quine, W. V., 1936, "Truth by Convention," in Otis H. Lee (ed.), *Philosophical Essays for Alfred North Whitehead*, New York: Longmans, Green, pp. 90–124.
 - Radford, R. A., 1945, "The Economic Organisation of a P.O.W. Camp," *Economica*, 12(48): 189–201.
@@ -820,12 +1228,17 @@ Several questions are left open, and the ones that could be settled by a proof, 
 - Searle, John R., 1995, *The Construction of Social Reality*, New York: Free Press.
 - Searle, John R., 2009, "Why Should You Believe It?" *The New York Review of Books*, September 24, 2009.
 - Searle, John R., 2010, *Making the Social World: The Structure of Human Civilization*, Oxford: Oxford University Press.
+- Siderits, Mark, and Shōryū Katsura (trans.), 2013, *Nāgārjuna's Middle Way: Mūlamadhyamakakārikā*, Somerville, MA: Wisdom Publications.
 - Smith, Barry, and John Searle, 2003, "The Construction of Social Reality: An Exchange," *American Journal of Economics and Sociology*, 62(1): 285–309.
 - Thomas, William I., and Dorothy Swaine Thomas, 1928, *The Child in America: Behavior Problems and Programs*, New York: Alfred A. Knopf.
 - Thomasson, Amie L., 2003, "Realism and Human Kinds," *Philosophy and Phenomenological Research*, 67(3): 580–609.
 - Thompson, Ken, 1986, "Retrograde Analysis of Certain Endgames," *ICCA Journal*, 9(3): 131–139.
 - Tsou, Jonathan Y., 2007, "Hacking on the Looping Effects of Psychiatric Classifications: What Is an Interactive and Indifferent Kind?" *International Studies in the Philosophy of Science*, 21(3): 329–344.
+- Vasubandhu, 1991, *Abhidharmakośabhāṣyam*, Louis de La Vallée Poussin (French trans.), Leo M. Pruden (English trans.), volume 3, Berkeley: Asian Humanities Press.
+- Willis, Janice Dean, 1979, *On Knowing Reality: The Tattvārtha Chapter of Asaṅga's Bodhisattvabhūmi*, New York: Columbia University Press.
 - Wittgenstein, Ludwig, 1953, *Philosophical Investigations*, G. E. M. Anscombe (trans.), Oxford: Blackwell.
+- Wright, Crispin, 1992, *Truth and Objectivity*, Cambridge, MA: Harvard University Press.
+- Xunzi, 1928, *The Works of Hsüntze*, Homer H. Dubs (trans.), London: Arthur Probsthain.
 - Zink, Albert R., Christophe Sola, Udo Reischl, Waltraud Grabner, Nalin Rastogi, Hans Wolf, and Andreas G. Nerlich, 2003, "Characterization of *Mycobacterium tuberculosis* Complex DNAs from Egyptian Mummies by Spoligotyping," *Journal of Clinical Microbiology*, 41(1): 359–367.
 
 ## Other Internet Resources

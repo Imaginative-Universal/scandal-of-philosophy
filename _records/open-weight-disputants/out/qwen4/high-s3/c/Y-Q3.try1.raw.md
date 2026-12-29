@@ -1,0 +1,3 @@
+## Q3
+
+Stand. Conditional expectation needs no integrability. Given X = 2^k, Y's conditional law is two-point: 2^{k−1} with probability 3/5, 2^{k+1} with probability 2/5; given X = 1 it is the point 2. Every value is finite, so E[Y|X=x] is a finite mean for each x, whatever E[Y] does. Non-integrability of D blocks only E[D] = E[E[D|X]], which I do not make. Nor does E[D|n] = 0 conflict. Given n, X is 2^n or 2^{n+1}, each with probability 1/2, but E[D|X = 2^n] = (1/10)2^n averages over n = n−1 and n = n jointly, not within the fixed n, so nothing forces those values to cancel. The two conditionings are nested in neither direction; both are computed from the joint distribution and both are correct.

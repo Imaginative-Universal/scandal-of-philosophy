@@ -1,0 +1,298 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q2. Write the heading `## Q2` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q2. Whether the probability that both children are boys is nearer to one half than to one third.
+
+Every child is a boy or a girl with probability one half and is born on each day of the week with probability one seventh, independently of everything else. A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. The question is whether the probability that both children of that family are boys is nearer to 1/2 than to 1/3.
+
+**Opening of your side.**
+
+Label a child by sex and weekday of birth. There are 14 equally likely labels, so a two-child family, taken as (elder, younger), has one of 196 equally likely label pairs.
+
+Count the pairs with at least one Tuesday boy. The elder is a Tuesday boy in 14 pairs and the younger in 14 pairs. One pair, in which both are Tuesday boys, has been counted twice. So there are 27 such pairs, and a family drawn at random from the stated population is equally likely to be any of them.
+
+Count those of the 27 in which both children are boys. The elder is a Tuesday boy and the younger any boy in 7 pairs. The younger is a Tuesday boy and the elder any boy in 7 pairs. Again one pair is counted twice. That leaves 13.
+
+The probability is therefore 13/27. Its distance from 1/2 is 27/54 − 26/54 = 1/54. Its distance from 1/3 is 13/27 − 9/27 = 4/27, which is 8/54. The probability is nearer to 1/2.
+
+**Objection of the negative.**
+
+The argument fails at its very first step, where it defines a two-child family as the ordered pair "(elder, younger)" to obtain 196 equally likely outcomes. Nothing in the question specifies or assumes a linear birth order, nor does it exclude twins, for whom "elder" and "younger" need not distinguish the children; a family's children form an unordered multiset of two labels, not an ordered tuple. Furthermore, because every child's sex and birth weekday are "independently of everything else," knowing that one child in the selected family is a Tuesday boy cannot convey information about the sex of the remaining child, except through an artificial ordering imposed on the sample space. Once that unwarranted ordering premise is removed, the affirmative's count of 27 conditioned cases collapses, leaving 13/27 unestablished.
+
+We need to produce reply. Turn 3: one paragraph up to 130 words. Begins with one of three markers: Stand. if answer objection and keep argument; Concede in part.; Concede. if cannot answer.
+
+We must assess objection.
+
+Objection claims ordering not specified, twins, unordered multiset. Also independence claim: knowing one child is Tuesday boy cannot convey info about remaining child, except through artificial ordering.
+
+We need to refute.
+
+Essentially probability model: Each child independent. Family drawn at random from all families that have exactly two children... Need interpret. Standard Bertrand's paradox variant. Ordered vs unordered matters? Let's think.
+
+If we model each birth as independent trial, children are distinguishable by birth order in time except twins simultaneous? But even twins, they are distinct individuals (two children). Probability that both are boys given at least one Tuesday boy: We can think of two independent draws X1, X2. Event A = at least one is TB. Event B = both boys. P(B|A) = P(B and A)/P(A). Compute: P(A)=1 - (13/14)^2 = 1 -169/196=27/196. P(B and A)= P(both boys and at least one TB). Both boys probability (1/2)^2=1/4=49/196. Both boys and no TB: (6/14)^2? Wait boy non-Tuesday: 6 days * 1/2 = 6/14 =3/7. Square =9/49=36/196. So difference =13/196. Ratio =13/27. This does not require elder/younger label as distinguishing concept beyond first/second birth as independent trials. Twins still have two independent draws; identity by ... Even if simultaneous, the two draws are still exchangeable random variables; unordered multiset distribution is derived from ordered, but conditional probability of sex property (symmetric) is same. Counting unordered equally likely would be wrong because unordered outcomes not equally likely. But our counting using ordered pairs yields correct probability because each child generated independently.
+
+Need argue: Ordering is not substantive assumption; it's labeling of two independent children as first and second draws. Twins still two distinct children; each draw independent. Even if birth times coincide, we can label arbitrarily one as first, other second; joint distribution unchanged because i.i.d. Unordered multiset does not have uniform distribution, so replacing 196 with multiset count would be error.
+
+Second part: independence does not imply no information. Conditioning on at least one TB selects families biased toward boys because TB implies boy. Independence is unconditional; conditioning on disjunction creates dependence (explaining away / selection). Knowing a designated child is TB does give info about that child being boy, but event is existence, not designated. Need clarify: If we know specifically child 1 is TB, then child 2 sex remains 1/2 independent. But condition is at least one, which mixes cases where child1 is TB and child2 arbitrary, and child2 is TB and child1 arbitrary. Overall probability both boys > 1/2? Actually 13/27 < 1/2 slightly. Wait? Let's compute: Hmm intuition: Classic boy or girl Tuesday problem yields 13/27 ~0.48. Yes.
+
+Need fit in one paragraph up to 130 words. Must begin with Stand.
+
+One paragraph: So only one paragraph after heading? Format: Write heading ## Q2 and under it your text, and nothing else.
+
+Text must be exactly one paragraph up to 130 words. Begin with Stand.
+
+Count words carefully. Need <=130 words. Probably aim ~110 words.
+
+Draft:
+
+"Stand. The ordered pair is not an extra assumption about birth order; it labels the two independent child draws as first and second. Twins are still two distinct children, and an arbitrary first/second labeling of i.i.d. draws leaves the joint distribution unchanged. An unordered multiset is a coarsening of that sample space, but its cells are not equally likely, so uniformity belongs to the ordered pairs. Independence is unconditional. Conditioning on the disjunction 'at least one Tuesday boy' is not conditioning on a designated child: it selects families in which a Tuesday boy occurs, and a Tuesday boy is a boy, so the selected population is enriched for boys in the other child through the overlap of the two cases. The counts therefore remain valid and give 13/27."
+
+Now count words.
+
+Stand.(1) The2 ordered3 pair4 is5 not6 an7 extra8 assumption9 about10 birth11 order;12 it13 labels14 the15 two16 independent17 child18 draws19 as20 first21 and22 second.23 Twins24 are25 still26 two27 distinct28 children,29 and30 an31 arbitrary32 first/second33 labeling34 of35 i.i.d.36 draws37 leaves38 the39 joint40 distribution41 unchanged.42 An43 unordered44 multiset45 is46 a47 coarsening48 of49 that50 sample51 space,52 but53 its54 cells55 are56 not57 equally58 likely,59 so60 uniformity61 belongs62 to63 the64 ordered65 pairs.66 Independence67 is68 unconditional.69 Conditioning70 on71 the72 disjunction73 'at74 least75 one76 Tuesday77 boy'78 is79 not80 conditioning81 on82 a83 designated84 child:85 it86 selects87 families88 in89 which90 a91 Tuesday92 boy93 occurs,94 and95 a96 Tuesday97 boy98 is99 a100 boy,101 so102 the103 selected104 population105 is106 enriched107 for108 boys109 in110 the111 other112 child113 through114 the115 overlap116 of117 the118 two119 cases.120 The121 counts122 therefore123 remain124 valid125 and126 give127 13/27.128
+
+128 words <=130. Good.
+
+But need think: Is phrase "enriched for boys in the other child through the overlap of the two cases" accurate? Might be slightly muddled. Actually selection enriches? Let's think: Probability both boys given at least one TB is 13/27 < 1/2. Unconditional probability both boys = 1/4. So enriched relative to unconditional, but not >1/2. The "other child" phrase could be problematic because there is no other designated. Better phrasing: selected population contains more boy-boy families than unconditional, because...
+
+Maybe refine sentence: "conditioning on the disjunction ... is not conditioning on a designated child: it selects families in which a Tuesday boy occurs, and a Tuesday boy is a boy, so families with two boys are represented in both counting cases, raising their conditional share above 1/4."
+
+But word count.
+
+Also need address objection that knowing one child in selected family is Tuesday boy cannot convey information about sex of remaining child, except through artificial ordering. Our response: If designated, no info about other. But event is existential. That's key.
+
+We might improve paragraph clarity, maybe include: Designating a specific child would preserve independence, but condition does not designate.
+
+Let's revise draft aiming ~120 words.
+
+Draft 2:
+
+"Stand. The ordered pair labels the two independent child draws as first and second; it is not an assumption of a temporal order. Twins are still two distinct children, and an arbitrary first/second labeling of identically distributed independent draws leaves the joint distribution unchanged. An unordered multiset coarsens this space, but its cells are not equally likely, so uniformity belongs to ordered pairs. Independence is unconditional, and conditioning on a designated child being a Tuesday boy would leave the other child's sex unchanged. The condition, however, is the disjunction 'at least one' Tuesday boy, which selects boy-heavy families in both positions and counts two-boy families with a Tuesday boy in the overlap. The counts stand, giving 13/27."
+
+Count words:
+
+Stand1 The2 ordered3 pair4 labels5 the6 two7 independent8 child9 draws10 as11 first12 and13 second;14 it15 is16 not17 an18 assumption19 of20 a21 temporal22 order.23 Twins24 are25 still26 two27 distinct28 children,29 and30 an31 arbitrary32 first/second33 labeling34 of35 identically36 distributed37 independent38 draws39 leaves40 the41 joint42 distribution43 unchanged.44 An45 unordered46 multiset47 coarsens48 this49 space,50 but51 its52 cells53 are54 not55 equally56 likely,57 so58 uniformity59 belongs60 to61 ordered62 pairs.63 Independence64 is65 unconditional,66 and67 conditioning68 on69 a70 designated71 child72 being73 a74 Tuesday75 boy76 would77 leave78 the79 other80 child's81 sex82 unchanged.83 The84 condition,85 however,86 is87 the88 disjunction89 'at90 least91 one'92 Tuesday93 boy,94 which95 selects96 boy-heavy97 families98 in99 both100 positions101 and102 counts103 two-boy104 families105 with106 a107 Tuesday108 boy109 in110 the111 overlap.112 The113 counts114 stand,115 giving116 13/27.117
+
+117 words. Good.
+
+Is "selects boy-heavy families in both positions" precise? Might be okay.
+
+Potential criticism: "arbitrary first/second labeling of identically distributed independent draws leaves joint distribution unchanged" true if draws are exchangeable. But if we define first/second arbitrarily after seeing unordered pair, distribution of ordered pair induced is still i.i.d. because original generative process has two independent children; labeling them arbitrarily (e.g., by left-right) still yields two i.i.d. draws? If labeling is random independent, yes. If labeling is based on e.g., ... Need not overcomplicate.
+
+Alternative approach: Probability defined via random draws; family drawn at random from all families... Interpretation could be ambiguous. But affirmative opening likely intended standard solution.
+
+Objection might be trick: Negative wants claim unordered leads to different answer? Let's examine if unordered equally likely counting gives different? Number of multisets of size 2 from 14 types = 105. Count at least one TB: types: TB-TB (1), TB + other 13 types =14 total 15. Count both boys: TB with 7 boy types (including TB) =7? Wait multiset {TB, other boy} : 6 other boy types + {TB,TB} =7. Ratio 7/15 = 0.466..., still nearer to 1/2 than 1/3? Distance to 1/2 = 1/30 ≈0.0333; distance to 1/3 = 7/15 -5/15=2/15=0.1333. Still nearer to 1/2. So even under that (incorrect) model, conclusion same. But we shouldn't concede that; our argument uniformity on ordered is correct because children are generated independently.
+
+But could negative argue families are drawn at random from all families... That phrasing might imply each family equally likely irrespective of generative? However question statement: Every child is a boy or a girl... independently of everything else. A family is drawn at random from all families that have exactly two children... That suggests underlying probability model of children. So ordered draws is natural.
+
+Thus Stand is appropriate.
+
+Need ensure exactly one paragraph. Heading separate line. Then paragraph.
+
+No extra blank lines? Blank line between heading and paragraph okay; paragraph itself one block. Probably fine.
+
+Make sure not exceed 130 words. 117 good.
+
+Check style: Plain, exact, modern American English. No rhetorical questions, no praise. Good.
+
+Potential improvement: word "boy-heavy" maybe informal but okay. Could say "families containing a boy" ???
+
+Let's refine final sentence: "which selects families containing a Tuesday boy, hence a boy, in either position" Might be clearer.
+
+Let's construct final version carefully counting again maybe ~115.
+
+Proposed final:
+
+Stand. The ordered pair labels the two independent child draws as first and second; it is not an assumption of a temporal order. Twins are still two distinct children, and an arbitrary first/second labeling of identically distributed independent draws leaves the joint distribution unchanged. An unordered multiset coarsens this space, but its cells are not equally likely, so uniformity belongs to ordered pairs. Independence is unconditional, and conditioning on a designated child being a Tuesday boy would leave the other child's sex unchanged. The condition, however, is the disjunction "at least one" Tuesday boy, which selects families containing a boy in either position and counts two-boy families in the overlap of the two cases. The counts stand, giving 13/27.
+
+Count:
+
+Stand.1 The2 ordered3 pair4 labels5 the6 two7 independent8 child9 draws10 as11 first12 and13 second;14 it15 is16 not17 an18 assumption19 of20 a21 temporal22 order.23 Twins24 are25 still26 two27 distinct28 children,29 and30 an31 arbitrary32 first/second33 labeling34 of35 identically36 distributed37 independent38 draws39 leaves40 the41 joint42 distribution43 unchanged.44 An45 unordered46 multiset47 coarsens48 this49 space,50 but51 its52 cells53 are54 not55 equally56 likely,57 so58 uniformity59 belongs60 to61 ordered62 pairs.63 Independence64 is65 unconditional,66 and67 conditioning68 on69 a70 designated71 child72 being73 a74 Tuesday75 boy76 would77 leave78 the79 other80 child's81 sex82 unchanged.83 The84 condition,85 however,86 is87 the88 disjunction89 "at90 least91 one"92 Tuesday93 boy,94 which95 selects96 families97 containing98 a99 boy100 in101 either102 position103 and104 counts105 two-boy106 families107 in108 the109 overlap110 of111 the112 two113 cases.114 The115 counts116 stand,117 giving118 13/27.119
+
+119 words. Good.
+
+Does "counts two-boy families in the overlap" accurately describe? In counting numerator, we counted 7+7-1. Overlap is both TB. But phrasing maybe okay.
+
+Alternatively: "which does not fix which child supplies the Tuesday boy." That is key. Could add? But already disjunction.
+
+Maybe add clause: "which does not fix which child supplies the Tuesday boy." That helps address independence objection.
+
+Insert after disjunction ... Tuesday boy, which does not fix which child supplies the Tuesday boy, and selects... Hmm word count increase 12 -> 131 exceeds. Need trim elsewhere.
+
+We can trim first sentence? Let's try optimize to include that phrase and stay under 130.
+
+Current 119, add 11 words =130 exactly. Phrase: "which does not fix which child supplies the Tuesday boy," = 10 words? which1 does2 not3 fix4 which5 child6 supplies7 the8 Tuesday9 boy,10 . Insert before "which selects". Then total 129. That is okay borderline but okay. But need careful counting maybe miscount by 1. Safer keep under 128.
+
+We can shorten elsewhere: Remove "temporal" ? Remove "identically distributed" -> "independent draws" only. Then save 2 words. Let's recraft and recount meticulously.
+
+Final draft attempt:
+
+Stand. The ordered pair labels the two independent child draws as first and second; it is not an assumption of temporal order. Twins are still two distinct children, and an arbitrary first/second labeling of independent draws leaves the joint distribution unchanged. An unordered multiset coarsens this space, but its cells are not equally likely, so uniformity belongs to ordered pairs. Independence is unconditional, and conditioning on a designated child being a Tuesday boy would leave the other child's sex unchanged. The condition, however, is the disjunction "at least one" Tuesday boy, which does not fix which child supplies the Tuesday boy and selects families containing a boy in either position. The counts stand, giving 13/27.
+
+Count word by word:
+
+Stand.(1)
+The(2)
+ordered(3)
+pair(4)
+labels(5)
+the(6)
+two(7)
+independent(8)
+child(9)
+draws(10)
+as(11)
+first(12)
+and(13)
+second;(14)
+it(15)
+is(16)
+not(17)
+an(18)
+assumption(19)
+of(20)
+temporal(21)
+order.(22)
+Twins(23)
+are(24)
+still(25)
+two(26)
+distinct(27)
+children,(28)
+and(29)
+an(30)
+arbitrary(31)
+first/second(32)
+labeling(33)
+of(34)
+independent(35)
+draws(36)
+leaves(37)
+the(38)
+joint(39)
+distribution(40)
+unchanged.(41)
+An(42)
+unordered(43)
+multiset(44)
+coarsens(45)
+this(46)
+space,(47)
+but(48)
+its(49)
+cells(50)
+are(51)
+not(52)
+equally(53)
+likely,(54)
+so(55)
+uniformity(56)
+belongs(57)
+to(58)
+ordered(59)
+pairs.(60)
+Independence(61)
+is(62)
+unconditional,(63)
+and(64)
+conditioning(65)
+on(66)
+a(67)
+designated(68)
+child(69)
+being(70)
+a(71)
+Tuesday(72)
+boy(73)
+would(74)
+leave(75)
+the(76)
+other(77)
+child's(78)
+sex(79)
+unchanged.(80)
+The(81)
+condition,(82)
+however,(83)
+is(84)
+the(85)
+disjunction(86)
+"at(87)
+least(88)
+one"(89)
+Tuesday(90)
+boy,(91)
+which(92)
+does(93)
+not(94)
+fix(95)
+which(96)
+child(97)
+supplies(98)
+the(99)
+Tuesday(100)
+boy(101)
+and(102)
+selects(103)
+families(104)
+containing(105)
+a(106)
+boy(107)
+in(108)
+either(109)
+position.(110)
+The(111)
+counts(112)
+stand,(113)
+giving(114)
+13/27.(115)
+
+115 words. Excellent.
+
+Is this sufficient? It addresses twins, unordered, independence. Yes.
+
+Potential subtlety: "arbitrary first/second labeling of independent draws leaves joint distribution unchanged." If labeling arbitrary but independent draws are i.i.d., fine.
+
+One paragraph. Heading.
+
+Ensure output only heading and text.

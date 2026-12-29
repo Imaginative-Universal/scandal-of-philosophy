@@ -1,0 +1,3 @@
+## Q7
+
+Stand. The objection confuses denoting with provably denoting. The argument requires only that PA prove the term equal to the numeral, since PA proves ∀x∀y(x = y → (Prov(x) ↔ Prov(y))). And for every closed term t of PA's language, built from 0, successor, addition and multiplication, whose value in the standard model is n, PA does prove t = n̄. Hence PA proves Prov(t) ↔ Prov(n̄), and the conditional is provable for t exactly when it is provable for the canonical numeral: the choice of term is immaterial, and Löb's theorem and Gödel's second theorem apply. The statement of the question fixes the sentence; another reading answers another question.

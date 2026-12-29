@@ -1,0 +1,3 @@
+## Q9
+
+Stand. The objection assumes closeness must be computed from the truth values of A, B, and C alone by counting disagreements. Lewis's semantics, as stated, takes comparative closeness as primitive and imposes only constraints such as centering and nested spheres, which the finite strict order satisfies. Worlds are complete and differ in infinitely many respects beyond A, B, and C; w₁ and w₂ can be enriched with further details making w₁ strictly closer to w₀, while preserving the A, B, C assignments. Validity requires truth in every admissible model, so one admissible stipulated ordering suffices. The strict order is therefore a legitimate model, not a derivation from the three propositions.

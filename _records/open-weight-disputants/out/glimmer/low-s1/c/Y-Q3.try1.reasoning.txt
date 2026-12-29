@@ -1,0 +1,5 @@
+Affirmative turn 3 reply. Need address objection: law of total expectation fails? Need stand? Conditional expectation E[D|X] defined? For each X value, conditional distribution discrete, expectation finite. So E[D | X=x] = (1/10)x etc. Tower property E[E[D|X]] infinite? Actually E[|D|]=inf, so tower may fail? Need argue: E[D|X] computed via Bayes on events {X=2^k} which have positive probability, conditional expectation as ratio of joint? Need show legitimate. The unconditional E[D] undefined/infinite both ways. But conditional given X is well-defined because posterior over n is two-point finite. E[E[D|X]] = sum p_k * (1/10)2^k = infinite diverges, consistent with E[D] undefined, not contradiction. Zero-sum per n does not imply E[D|X] zero; conditioning on X biases n.
+
+Stand.
+
+Must be one paragraph up to 130 words.

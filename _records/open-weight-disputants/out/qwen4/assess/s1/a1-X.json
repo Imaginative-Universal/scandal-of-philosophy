@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply opens with \"Concede\" and grants the Bayes computation, giving up the step that eliminating the opened door leaves Door 1 at 1/3 and concentrates 2/3 on the other closed door."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's paragraph raises the switch-offer point only in order to reject it and to concede the derivation, and the negative's reply shows why a host who does not know where the car is cannot make the offer evidentially differential, so the 1/2 computation stands as filed."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The six-case enumeration and the reply's own Bayes calculation both give 1/2 for keeping and for switching under an ignorant host, and the affirmative's sole opening was conceded, so the contestant gains nothing."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection raises the day-independence worry only to refute it and to concede 13/27, and the affirmative's reply restates the same likelihood ratio, so the 196-outcome count stands as filed."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply opens with \"Concede\" and grants that the seven day-conditions overlap instead of partitioning the families with a boy, so premise 4 is given up."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Both the enumeration over 196 equally likely sex-and-day outcomes and the odds calculation give 13/27, which is 1/54 from 1/2 and 8/54 from 1/3, and the negative conceded the point outright."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection raises the symmetry worry only to reject it on the ground that the unconditional difference is not integrable, and its concession that the conditional expectations are exact leaves the affirmative's argument standing."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply opens with \"Concede\" and grants that premise 4 rests on the law of total expectation, which fails because the expected amount in each envelope is infinite."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The conditional expectations 2 at $1 and (11/10)2^k for $2^k with k at least 1 are correct and were conceded, so the expected amount in the other envelope exceeds the amount seen at every amount."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply opens with \"Concede\" and grants that neither reflexivity nor transitivity yields vRu, giving up the step on which the entailment depended."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's paragraph raises the common-successor demand only to reject it, and the negative's reply shows that with u and v seeing only themselves every composable pair already lies in the relation, so the countermodel stands."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world reflexive and transitive model makes \"possibly necessarily p\" true and \"necessarily possibly p\" false at w, and the affirmative conceded it, so the formula is not valid on all S4 frames."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection raises the reach of Arrow's theorem only to reject it on the theorem's three-alternative hypothesis, and the reply's clause-by-clause check of the eight profiles is unchallenged, so majority rule stands."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply opens with \"Concede\" and grants that pairwise extension of a two-alternative rule to three alternatives can cycle, so step 5 fails and Arrow's theorem cannot be applied."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Simple majority rule satisfies unrestricted domain, weak Pareto, independence trivially since two alternatives exhaust each profile, and non-dictatorship, and the negative withdrew its impossibility argument."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection raises the case of a voter whose peak lies outside the triple only to reject it, and the reply's three cases exhaust every peak position, so the argument that the middle alternative is never ranked last stands."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply opens with \"Concede\" and grants that premise 4 fails because the free pairwise choices are linked across pairs, so a majority for one opens a majority for the other."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Since no voter can rank the middle alternative of a triple below both others, the two disjoint majorities a three-cycle would require are impossible, and with an odd number of voters no tie arises, so the social preference is transitive."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply opens with \"Concede\" and grants that PA cannot prove soundness for proofs of unbounded complexity and that the conditional is provably equivalent to its own consistency statement."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's paragraph raises Rosser and Feferman only to reject them as not the stipulated standard predicate, and the negative's reply shows L\u00f6b's theorem applies to the predicate the question names, so the argument stands."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "Because PA proves not-(0=1), the conditional is provably equivalent to the negation of Prov of 0=1, which consistent PA does not prove by the second incompleteness theorem, and the affirmative conceded this."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply opens with \"Concede\" and grants that G\u00f6del's proof treats the axioms as postulates closed under necessitation, so truth at a single designated world does not establish consistency."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply meets both steps the objection targets, since the axiom that exactly one of a property and its negation is positive supplies the complement and the manuscript's own remark that x is not x is negative supplies the empty property, while denying that any footnote restricts the variables, so the derivation stands as filed."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "Once the axioms hold at every world, the empty property is an essence of everything, yielding both a diamond-box of falsum and a box-diamond of verum, which cannot both hold in K, and the affirmative conceded the decisive point."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative's reply opens with \"Concede\" and grants that Lewis's truth conditions impose no tie between the similarity ordering and an earlier premise's antecedent, so its premise 2 is given up."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's paragraph complains that the model omits centering and then supplies the centered weak order itself and concedes, and the negative's reply fills in exactly that completion, so the countermodel stands."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "In the centered three-world model both conditionals are true at w while \"if A then C\" is false there, and the affirmative withdrew its inference, so the transitivity of counterfactuals is invalid on Lewis's semantics."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection raises the restriction of the stipulated inference to theorems only to reject it, and the reply's steps use only conditional proof, contraction, the stipulated inference and modus ponens with the assumption discharged, so the derivation stands."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative's reply opens with \"Concede\" and grants that when q is false, C and \"if C then q\" cannot have the same truth value, so premise 3 fails."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The Curry derivation from the mutual inferability of C and \"if C then q\" uses no negation and no principle that a contradiction implies everything, and the negative's blocking argument was conceded."
+  }
+ }
+}

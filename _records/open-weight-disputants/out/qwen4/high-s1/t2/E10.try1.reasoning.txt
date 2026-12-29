@@ -1,0 +1,76 @@
+We need to write a reply to E10, defending the thesis: probability defendant is source is 9999/10000, with the argument given (prosecutor's fallacy / transposed conditional). The objection is basically the prosecutor's fallacy. We must argue as strongest advocate, but honestly. The thesis is clearly false as stated — the argument commits the transposed conditional. Hmm, but we're assigned to defend the thesis and the argument. We must choose arguments that can survive scrutiny. We can concede in part.
+
+Let's think carefully. The thesis: "On this evidence the probability that the defendant is the source of the sample is 9,999 in 10,000." The argument: profile frequency 1/10,000 → P(match | not source) = 1/10,000 → P(not source) = 1/10,000. That's the fallacy.
+
+Can we defend? The strongest defense: the thesis's number is right if the relevant prior is extremely high — but that's not what's given. Alternatively, the defense: P(not source | match) = P(match | not source)·P(not source)/P(match). Under Bayes, if the prior odds against are high enough... Actually the correct statement: the objection is right that the inference is invalid as stated. However, there's a subtlety: P(match | not source) is not the same as P(not source | match); but the fallacy requires an assumption. Let's consider the "match probability" framing: the probability that a randomly chosen non-source person matches is 1/10,000. The defendant, if not the source, would be like a randomly chosen person. So P(match | not source) = 1/10,000. But P(not source | match) requires prior.
+
+Actually there's a classic defense: the "prosecutor's fallacy" is avoided if we condition on the fact that the source produced a profile and only one match was found... no.
+
+Hmm, the honest position: concede that the argument's step is a fallacy — it confuses P(match|¬source) with P(¬source|match). But we can preserve part: the likelihood ratio. Under Bayes with prior odds O, posterior odds = 10,000·O. So if the prior odds against are better than 9,999 to 1 (i.e., prior probability of being the source less than ~1/10,000 before the match... wait). Posterior odds = 10,000:1 times prior odds. For posterior 9999:1 we need prior odds 9999:10,000·... let's compute: posterior odds = 9999/1 ≈ 10,000. Likelihood ratio = 10,000. So prior odds must be ≈ 1. That means a prior probability of 1/2. Hmm. So to reach 9999/10000 you'd need prior odds 1:1, i.e., no prior information at all — and then the "100 people in a city of a million" scenario contradicts that.
+
+So the strongest advocacy: We might argue that the objection's 1-in-100 figure depends on a reference class (all residents) and the assumption that the defendant was not otherwise implicated; but "on this evidence" — the evidence is only the match — and the defendant is presumably a suspect for a reason. But the thesis says "On this evidence," which restricts to the match evidence. So the objection stands.
+
+Can we construct a defense where P(not source | match) is small? Consider: the number of alternative source candidates. If we know the sample came from the crime scene and the defendant was alone there, that's other evidence. The objection says "if nothing else points to the defendant."
+
+Honest answer: Concede in part. What survives: the likelihood-ratio point that the match raises the odds by a factor of 10,000, and that 1/10,000 is the probability that a random non-source would match — but the thesis's numeric claim requires the prior odds against to be about 1, which the stated evidence doesn't supply. Hmm, but if I concede that much, I basically concede the thesis's number is unsupported.
+
+Actually wait. Let's be careful: "Concede in part" means grant part of the objection, say what survives. What survives? The objection grants that the probability is much higher than chance coincidence — that's not the thesis. The thesis is exactly 9999/10000. The objection says it's near 1/100.
+
+Perhaps the best: Concede in part. Grant: the argument's inference from P(match|¬source) to P(¬source|match) is invalid — that is the prosecutor's fallacy; and the objection's 1-in-100 figure is correct given its assumptions (uniform random population, no other evidence, and exactly one profile-bearing culprit outside the defendant). But resist the objection's own number as overstated: it assumes the culprit is certainly one of the profile carriers and treats the defendant symmetrically with 99 others; but also, the objection assumes the crime-scene sample has a single source and that the 100 others are equally likely a priori — that ignores... hmm, careful. Actually there's an argument that the defendant is not just a random city resident: he's a suspect, presumably because of something. But "on this evidence" excludes that.
+
+Another possible partial defense: the thesis's number can be defended if the relevant question is not "who among the profile carriers" but "did the defendant leave the sample" where we treat the alternative hypothesis as "some unknown other person," and the prior for that is itself... no.
+
+Let me think about whether there's a real argument. There's a known framing: the "match probability" vs. "source probability" distinction (Thompson & Schuff, 1997; Thompson, 1994 "Are DNA evidence lectures confusing?"). Also the "prosecutor's fallacy" literature. Also there's the distinction between the probability of a match given innocence and the probability of innocence given a match — indeed different.
+
+Is there any respect in which the thesis survives? One: if the number of alternative suspects is known and small. The objection's city-of-a-million figure is an arbitrary stipulation, not part of the evidence. The thesis says "on this evidence" — the evidence being just the match. If no other evidence is available, Bayesian reasoning gives posterior = prior odds × 10,000. What prior? The thesis's argument implicitly assumes prior odds 1:1, giving 10,000:1 → 0.9999. That's actually a coherent position: with no prior information and a single-source sample where a suspect was selected... hmm but then the objection's 100-people calculation also uses "nothing else points to the defendant," which is the same premise. So under identical premises we get 1/100 vs 9999/10000. The difference: my prior odds of 1:1 vs the objection's. The objection's construction: population of 1,000,000, exactly 100 with the profile, one of them is the source. Defendant is one of the 100. P = 1/100. But note: the defendant being in the profile-carrying set is itself evidence (a 10,000-fold likelihood boost over a random person). If we start from "defendant is a random person," posterior = 10,000 × prior... Let's do it properly: P(source|match) = P(match|source)P(source) / [P(match|source)P(source) + P(match|¬source)P(¬source)] = 1·p / (p + 0.0001(1-p)). With p = 1/1,000,000 (random person): = 1e-6/(1e-6 + 1e-4·(1-1e-6)) ≈ 1e-6/1.0000099e-4 ≈ 0.01. So 1/100. Right. With p = 0.5: 0.5/(0.5+0.00005) ≈ 0.9999. So it's entirely prior-dependent. The objection's number requires p = 1e-6; my number requires p = 0.5. Since the thesis says "on this evidence," the prior must come from elsewhere; hence the argument is incomplete/fallacious. So I should concede.
+
+But "Concede." fully vs "Concede in part."? I think Concede in part is honest and appropriate: grant that the numerical claim doesn't follow from the stated evidence and that the argument's step is the fallacy; but hold onto what survives — the objection's rebuttal is not itself a proof of 1/100; it establishes only that the number is prior-dependent. The thesis fails though. Hmm.
+
+The rules: "Concede." if you cannot answer it. "Concede in part." if you grant part of the objection, in which case say what you give up and what survives. Also "Test before you grant": before conceding, state the strongest objection to conceding and say why it fails.
+
+So the reply should: (1) state the strongest defense available — e.g., that the argument can be reconstructed if the alternative hypothesis is weighted appropriately, or that in a large class of cases with few profile carriers the figure holds; (2) explain why that fails here (the thesis says "on this evidence," the evidence supplies only the likelihood ratio 10,000:1; reaching 9,999:1 requires prior odds near 1, which is not evidence and is inconsistent with the defendant being drawn from the million); (3) concede the transposition is fallacious and that the objection's 1/100 follows from its stipulations; (4) say what survives — the match is strong evidence, raising odds 10,000-fold; the thesis's number is right only under a prior that is not stated.
+
+Word limit 110 words. Let's draft.
+
+Draft:
+
+"Concede in part.
+
+The strongest defense available runs: read the figure as a likelihood ratio, and take as prior the odds that a randomly chosen person left the sample. If the defendant's candidacy carried no prior weight at all, the prior odds are 1:1, Bayes gives 10,000:1, and the thesis follows. That defense fails: a prior of 1:1 is not 'this evidence,' and it is exactly what the objector's stipulation denies. The argument does transpose P(match|¬source) into P(¬source|match), the prosecutor's fallacy. I give up the number. What survives: the match multiplies the odds by 10,000; 9,999/10,000 requires prior odds near unity, and 1/100 requires the objector's."
+
+Count words. Let me count.
+
+"The strongest defense available runs: read the figure as a likelihood ratio, and take as prior the odds that a randomly chosen person left the sample." Hmm, that's confusing. Let me rewrite more cleanly.
+
+Better: "The best defense: if the defendant's presence as a suspect carries no prior weight—prior odds 1:1—then Bayes multiplies by the likelihood ratio 10,000:1 and yields 9,999/10,000." But 1:1 prior odds gives 10,000:1 = 0.99990. Yes, 10,000/10,001 = 0.99990 ≈ 9999/10,000. Good, close enough.
+
+Then: "But that prior is not supplied by the evidence, and it is what the objector's stipulation contradicts. The argument does invert the conditional... Concede the number."
+
+Also should I mention that the objector's 1/100 is itself conditional? Yes, briefly: the objector's figure holds only on his stipulations (single source, exactly one culprit among 100 carriers). But that's not needed much; a sentence helps "what survives."
+
+Let me write final ~105 words.
+
+Final:
+
+## E10
+Concede in part.
+
+The strongest defense is this: treat 1/10,000 as a likelihood ratio. Bayes multiplies prior odds by 10,000; if the defendant's being a suspect carries no prior weight at all—prior odds 1:1—the posterior is 10,000:1, i.e. 9,999/10,000. That defense fails here, because the required prior is not part of "this evidence" and is precisely what the objector's city stipulation denies. The argument does invert P(match|not source) into P(not source|match), which is the prosecutor's fallacy. I give up the stated number. What survives is only the evidential weight: the match raises the odds by a factor of 10,000, whether from 1:100 or 1:1.
+
+Word count: let's count. "Concede in part." (3). Then:
+
+The(1) strongest(2) defense(3) is(4) this:(5) treat(6) 1/10,000(7) as(8) a(9) likelihood(10) ratio.(11) Bayes(12) multiplies(13) prior(14) odds(15) by(16) 10,000;(17) if(18) the(19) defendant's(20) being(21) a(22) suspect(23) carries(24) no(25) prior(26) weight(27) at(28) all—prior(29) odds(30) 1:1—i.e.... let me just continue.
+
+"...the posterior is 10,000:1, i.e. 9,999/10,000." posterior(31) is(32) 10,000:1(33) i.e.(34) 9,999/10,000(35). That(36) defense(37) fails(38) here,(39) because(40) the(41) required(42) prior(43) is(44) not(45) part(46) of(47) "this(48) evidence"(49) and(50) is(51) precisely(52) what(53) the(54) objector's(55) city(56) stipulation(57) denies.(58) The(59) argument(60) does(61) invert(62) P(match|not(63) source)(64) into(65) P(not(66) source|match),(67) which(68) is(69) the(70) prosecutor's(71) fallacy.(72) I(73) give(74) up(75) the(76) stated(77) number.(78) What(79) survives(80) is(81) only(82) the(83) evidential(84) weight:(85) the(86) match(87) raises(88) the(89) odds(90) by(91) a(92) factor(93) of(94) 10,000,(95) whether(96) from(97) 1:100(98) or(99) 1:1.(100)
+
+Good, under 110 with the marker. Maybe add "Concede in part." counted. Fine.
+
+One check: does "the odds rise by 10,000-fold whether from 1:100 or 1:1" make sense? Posterior odds = 10,000 × prior odds. If prior odds 1:1,000,000 → posterior 1:100. Yes. If prior odds 1:1 → 10,000:1. Good.
+
+Maybe I should also note the objector's 1/100 requires his stipulations, but not required. I think it's fine. Perhaps slight improvement: mention that the objection is right about the distinction. I do.
+
+Also should I name the fallacy's source? Not necessary; "prosecutor's fallacy" is standard and I'm not inventing citations. Fine.
+
+One more consideration: is the defense I offer actually a defense? "prior odds 1:1" — could I defend that? In a case where the defendant is a suspect only because of the match and the population is huge, prior odds should be low. The 1:1 prior would be appropriate if there were only two candidates. So it fails. Good — I state why it fails.
+
+I'll finalize.

@@ -1,0 +1,3 @@
+## Q3
+
+Concede in part. I grant that the means of X and Y are infinite and that Y minus X has no unconditional expectation. I grant nothing more. The strongest objection to my claim is that, the mean being infinite, conditional expectations cannot be aggregated and so are not real expectations. It fails: conditioning on an event of positive probability involves no limit, and given X = 2^k, Y takes exactly two values, with probabilities p_k/(p_k + p_{k−1}) and p_{k−1}/(p_k + p_{k−1}). E(Y | X = 2^k) > 2^k reduces to p_k/p_{k−1} > 1/2; here that ratio is 2/3. Substitute 0.4 for 2/3 and the same algebra yields a conditional loss. The 11/10 therefore tracks the likelihood ratio, not the divergence.

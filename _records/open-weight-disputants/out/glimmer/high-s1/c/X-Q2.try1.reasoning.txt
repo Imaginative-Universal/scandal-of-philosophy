@@ -1,0 +1,115 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q2. Write the heading `## Q2` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q2. Whether the probability that both children are boys is nearer to one half than to one third.
+
+Every child is a boy or a girl with probability one half and is born on each day of the week with probability one seventh, independently of everything else. A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. The question is whether the probability that both children of that family are boys is nearer to 1/2 than to 1/3.
+
+**Opening of your side.**
+
+Order the two children by birth. For each child there are 2 sexes and 7 days of the week, giving 14 equally likely sex-and-day combinations, each with probability 1/14. By independence, there are 14 × 14 = 196 equally likely outcomes for the two-child family.
+
+Let E be the event that at least one child is a boy born on a Tuesday. There are 13 combinations for a child that are not a Tuesday boy, so 13 × 13 = 169 outcomes lack a Tuesday boy altogether. Thus E contains 196 − 169 = 27 equally likely outcomes.
+
+Now count the outcomes in E in which both children are boys. There are 7 × 7 = 49 outcomes in which both children are boys, and 6 × 6 = 36 of these have neither boy born on a Tuesday. Hence 49 − 36 = 13 outcomes in E have two boys.
+
+The conditional probability that both children are boys given E is therefore 13/27. Its distance from 1/2 is |1/2 − 13/27| = 1/54, whereas its distance from 1/3 is |13/27 − 1/3| = 8/54. Thus 13/27 is nearer to 1/2 than to 1/3.
+
+**Objection of the negative.**
+
+The objection is to the step that takes 13/27 as the probability for the family drawn. Nothing in that count is special to Tuesday: the same method returns 13/27 for a boy born on any named day, and every family with a boy has a boy born on some day. The seven descriptions cover exactly the families with at least one boy, among whom the proportion with two boys is 49 of 147, or 1/3. The excess has one source: a two-boy family usually falls under two of the seven descriptions, once for each son, and a one-boy family under one. That is a repeated count of two-boy families, not evidence about sex, which the statement makes independent of the day. Counted once, the answer is 1/3.
+---
+
+We need reply. Affirmative holds yes. Opening computed 13/27 which is nearer to 1/2 than 1/3. That's correct? Let's think.
+
+Question: Family drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. Probability both boys?
+
+We need interpret "drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday."
+
+Ambiguity: Is it conditional on event E? Then 13/27 is correct.
+
+Objection argues double counting? That seems flawed. The negative objection seems to think we should count families with at least one boy, but Tuesday is specific. Indeed condition is Tuesday specifically, not any day. The fact same method gives 13/27 for Monday etc does not imply something wrong; each condition is different event but symmetric. The union of seven events is at least one boy, but conditioning on one specific day is not same as conditioning on union. The objection confuses conditioning on E_Tuesday with conditioning on union. Repeated count argument irrelevant because we are not summing over days; we are picking one day.
+
+So affirmative stands.
+
+Need to produce one paragraph up to 130 words. Begin with one of three markers: `Stand.` if you answer objection and keep argument; ...
+
+Must be exactly one paragraph? Turn 3: For each, one paragraph of up to 130 words. It begins with one of three markers.
+
+Format: heading ## Q2 and under it your text, and nothing else.
+
+Probably heading separate line, then paragraph.
+
+Need word count <=130. Count words including "Stand." ? Safer keep well under, maybe ~100 words.
+
+Need to answer objection: point out conditioning is on Tuesday specifically, not on union. Symmetry does not imply pooling. 49 of 147 is probability given at least one boy, different event. Double counting does not occur because we count outcomes once in E, not sum over days. Independence of sex and day does not imply conditioning on boy-Tuesday is same as conditioning on boy. Actually conditioning on Tuesday boy biases toward two boys because ... need explanation? Let's craft.
+
+Need plain exact prose. No filler, no rhetorical questions, no praise.
+
+Make paragraph:
+
+"Stand. The objection replaces the stated condition, at least one Tuesday boy, with a different condition, at least one boy of any day. Those events are not the same, and symmetry among days does not license pooling them. The count 13/27 counts each outcome in the Tuesday event once; it does not sum counts over seven days, so there is no repeated counting. The figure 49 of 147, or 1/3, is the proportion given at least one boy, a larger conditioning set obtained by taking the union of seven distinct Tuesday-type events. Conditioning on the narrower Tuesday event can change the sex proportion despite independence of sex and day within a child, because a second boy adds another chance to satisfy the Tuesday requirement. Hence 13/27 stands, and it is nearer to 1/2 than to 1/3."
+
+Count words.
+
+Let's count roughly:
+
+Stand.(1) The2 objection3 replaces4 the5 stated6 condition,7 at8 least9 one10 Tuesday11 boy,12 with13 a14 different15 condition,16 at17 least18 one19 boy20 of21 any22 day.23 Those24 events25 are26 not27 the28 same,29 and30 symmetry31 among32 days33 does34 not35 license36 pooling37 them.38 The39 count40 13/27 41 counts42 each43 outcome44 in45 the46 Tuesday47 event48 once;49 it50 does51 not52 sum53 counts54 over55 seven56 days,57 so58 there59 is60 no61 repeated62 counting.63 The64 figure65 49 66 of67 147,68 or69 1/3,70 is71 the72 proportion73 given74 at75 least76 one77 boy,78 a79 larger80 conditioning81 set82 obtained83 by84 taking85 the86 union87 of88 seven89 distinct90 Tuesday-type91 events.92 Conditioning93 on94 the95 narrower96 Tuesday97 event98 can99 change100 the101 sex102 proportion103 despite104 independence105 of106 sex107 and108 day109 within110 a111 child,112 because113 a114 second115 boy116 adds117 another118 chance119 to120 satisfy121 the122 Tuesday123 requirement.124 Hence125 13/27 126 stands,127 and128 it129 is130 nearer131 to132 1/2 133 than134 to135 1/3.136
+
+136 >130. Need trim.
+
+Remove some words.
+
+Revise shorter.
+
+"Stand. The objection replaces the stated condition, at least one Tuesday boy, with a different condition, at least one boy of any day. Those events differ, and symmetry among days does not license pooling them. The count 13/27 counts each outcome in the Tuesday event once; it does not sum over seven days, so there is no repeated counting. The figure 49 of 147, or 1/3, is the proportion given at least one boy, obtained by taking the union of seven distinct day-specific events. Conditioning on the narrower Tuesday event can change the sex proportion despite independence within a child, because a second boy adds another chance to satisfy the Tuesday requirement. Hence 13/27 stands, nearer to 1/2 than to 1/3."
+
+Count:
+
+Stand1 The2 objection3 replaces4 the5 stated6 condition,7 at8 least9 one10 Tuesday11 boy,12 with13 a14 different15 condition,16 at17 least18 one19 boy20 of21 any22 day23. Those24 events25 differ,26 and27 symmetry28 among29 days30 does31 not32 license33 pooling34 them35. The36 count37 13/27 38 counts39 each40 outcome41 in42 the43 Tuesday44 event45 once;46 it47 does48 not49 sum50 over51 seven52 days,53 so54 there55 is56 no57 repeated58 counting59. The60 figure61 49 62 of63 147,64 or65 1/3,66 is67 the68 proportion69 given70 at71 least72 one73 boy,74 obtained75 by76 taking77 the78 union79 of80 seven81 distinct82 day-specific83 events84. Conditioning85 on86 the87 narrower88 Tuesday89 event90 can91 change92 the93 sex94 proportion95 despite96 independence97 within98 a99 child,100 because101 a102 second103 boy104 adds105 another106 chance107 to108 satisfy109 the110 Tuesday111 requirement112. Hence113 13/27 114 stands,115 nearer116 to117 1/2 118 than119 to120 1/3 121.
+
+121 words, under 130. Good.
+
+One paragraph. Heading separate.
+
+Ensure no extra text.

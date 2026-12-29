@@ -1,0 +1,3 @@
+## Q3
+
+Concede in part. I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest reason to withhold the grant is that the difference might equal +∞, a gain still; it fails, both parts diverging. But the question is not about E[Y−X]. {X=2^k} has positive probability, and given it Y takes only the finite values 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters. The 11/10 is the ratio 2:3 between the two cases, not the tail: truncating at any K leaves the means finite and every conditional value below the top unchanged. An expectation requires only a distribution summing to one.

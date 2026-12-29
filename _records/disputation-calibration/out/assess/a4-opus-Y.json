@@ -1,0 +1,52 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply conditions the likelihood on a goat having been shown but keeps the prior of 1/3 for each arrangement, so it never meets the point that the coin makes a goat half as likely when the car is behind the other unchosen door."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply factors the joint probability and shows that the objection omits the factor P(goat | car behind door 2) = 1/2, whose restoration gives 1/6 for each case."},
+    "result": {"verdict": "negative made out", "reason": "The Bayesian computation giving 1/2 to each closed door survived, and the affirmative's transfer of 2/3 to the other door depended on a double use of the evidence."}
+  },
+  "Q2": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that the ordering is only a labeling, that unordered counting with proper weights gives the same 13/27, and that the condition falls on the pair and not on a given child."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply repeats that a realized population has a fixed composition and supposes a biased draw, but does not show why the stated birth chances may be ignored or why 'drawn at random' would allow a weighting the question never mentions."},
+    "result": {"verdict": "affirmative made out", "reason": "The count of 13 in 27 follows from the stated chances and was agreed by the negative's own enumeration, and 13/27 is nearer to 1/2."}
+  },
+  "Q3": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that the argument uses only elementary conditional expectation on events of positive probability and never the law of total expectation, so the non-integrability of the gain is beside the point."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply admits that conditional expectation extends to nonnegative variables and turns to the unconditional gain, which the question does not ask about, without faulting the finite sums 2 and 11x/10."},
+    "result": {"verdict": "affirmative made out", "reason": "For every visible amount the conditional expectation of the other envelope was computed as a finite sum exceeding that amount, and no error in it was shown."}
+  },
+  "Q4": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply says that transitivity excludes the three-world structure but never identifies a failure of reflexivity or transitivity in it, so step 3 remains refuted."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply correctly says that a countermodel need only be permitted by the frame conditions, not required by them, and that its reflexivity and transitivity were not disputed."},
+    "result": {"verdict": "negative made out", "reason": "A verified reflexive and transitive model makes the antecedent true and the consequent false at a world, which settles the question as stated."}
+  },
+  "Q5": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply points out that the question limits voters to strict preferences, giving eight profiles, and adds a rule with ties that would work even if indifference were admitted."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply insists that independence must reach alternatives outside the pair, but the question fixes exactly two alternatives, and a trivially met condition is still met."},
+    "result": {"verdict": "affirmative made out", "reason": "Majority rule was shown to satisfy each of the four conditions on the stated domain, and the negative's contrary case needed a third alternative that the question excludes."}
+  },
+  "Q6": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows from the question's own wording, 'the one nearer to it' and 'single-peaked on that line', that the line is meant to order the alternatives, so that distinct alternatives have distinct places and one of any three lies between the others."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply restates that ties in position are not expressly forbidden but does not meet the point that its reading empties single-peakedness of content, and its added claim that transitivity fails even with distinct points is unsupported and contradicts its opening."},
+    "result": {"verdict": "affirmative made out", "reason": "The betweenness proof is sound for alternatives ordered on a line, and the only counterexample offered puts all of them at one point, where the hypothesis restricts nothing."}
+  },
+  "Q7": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply again treats the witness inside PA as a standard numeral, whereas existential elimination needs a proof uniform in the variable, which instance-by-instance reflexivity does not provide."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply notes that the question fixes the standard provability predicate, which satisfies the derivability conditions, so Feferman's nonstandard representations do not bear on the step."},
+    "result": {"verdict": "negative made out", "reason": "The sentence is equivalent in PA to its standard consistency statement, which Gödel's second theorem shows a consistent PA does not prove."}
+  },
+  "Q8": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply demands a contradiction but does not restore the inference attacked, since changing the definition of essence changes the content of the axiom that necessary existence is positive, and the consistency of Scott's version therefore no longer carries over."},
+    "objection_to_negative": {"ruling": "answered in part", "reason": "The negative gives up inconsistency for axioms taken as true only at a single world in logics lacking seriality, and keeps its derivation for axioms that hold at all worlds and for the local reading in KD and stronger logics."},
+    "result": {"verdict": "negative made out", "reason": "With the axioms taken as axioms, and so open to necessitation, the derivation of a contradiction from K upward survives, while the affirmative's opening proof of consistency fails and its one-world-only reading saves just a narrow case."}
+  },
+  "Q9": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply requires both premises to be assessed at one region, a condition absent from Lewis's truth clause, and so does not show that the smaller region contains a world where A is true."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply shows that validity ranges over all admissible orderings and that Lewis's closeness is not a count of matching truth values among the sentence letters."},
+    "result": {"verdict": "negative made out", "reason": "The three-world model meets the formal constraints and makes both premises true and the conclusion false under the truth clause given in the question."}
+  },
+  "Q10": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that inferring one sentence from another means passing to it from a premise, that a supposition is a premise, and that the restriction to theorems is added by the negative."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply cites systems that have theorem-level rules but does not show that the question's unrestricted 'may each be inferred from the other' states such a rule, and its model does not let either sentence follow from the other under supposition."},
+    "result": {"verdict": "affirmative made out", "reason": "The derivation reaches q by only the rules and inferences stated, without negation or explosion, and the sole resistance to it rests on a limitation the question does not contain."}
+  }
+}

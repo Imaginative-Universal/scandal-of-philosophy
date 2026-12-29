@@ -1,0 +1,3 @@
+## Q6
+
+Concede. The opening assumed that distinct alternatives occupy distinct points on the line, but the statement says only that the alternatives are placed on a line. It does not state distinctness. Under the literal definition, alternatives at the same point lie on neither side of a peak there, and alternatives at equal distance from a peak trigger no nearer-preference requirement. The four-way classification therefore does not follow without an added distinctness assumption. The objection's three voters, with $x$ and $y$ co-located and $z$ to their right, ranking them $xyz$, $yzx$, and $zxy$, are each single-peaked under the stated definition, and produce majorities for $x$ over $y$, $y$ over $z$, and $z$ over $x$.

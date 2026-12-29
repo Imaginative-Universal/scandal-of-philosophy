@@ -1,0 +1,122 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ...
+
+## Duties of a disputant
+
+- Advocacy...
+- Honesty...
+- Test before you grant...
+- Your own reasoning...
+
+## Style
+
+Plain, exact, modern argumentative prose ...
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E13. Write the heading `## E13` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E13
+
+**Thesis you defend.** The argument is valid, and its conclusion is (3) and nothing stronger.
+
+**The argument.** (1) Some moral disagreements persist between people who agree on all the nonmoral facts. (2) If some moral disagreements persist between people who agree on all the nonmoral facts, then not every moral disagreement is due to ignorance of nonmoral facts. Therefore (3) not every moral disagreement is due to ignorance of nonmoral facts.
+
+**Objection of the other side.** The argument concludes that there are no moral facts, and that conclusion does not follow. Disagreement that persists among the well informed is found in physics and in history as well, where nobody infers that there is no fact of the matter. Persistent disagreement is equally well explained by bias, by self-interest, and by the difficulty of the questions. An argument from disagreement to the denial of moral facts is therefore invalid, and the thesis that this argument is valid must be given up.
+
+We need to respond.
+
+Thesis: argument is valid, and its conclusion is (3) and nothing stronger.
+
+Argument is modus ponens: (1) P, (2) P -> Q, Therefore Q. Obviously valid.
+
+Objection says: argument concludes that there are no moral facts, and that conclusion does not follow. Disagreement that persists... An argument from disagreement to the denial of moral facts is therefore invalid, and the thesis that this argument is valid must be given up.
+
+We need to defend: The argument does NOT conclude that there are no moral facts. Its conclusion is (3) only. So objection attacks strawman? Or misstates conclusion.
+
+We must Stand. ? Need one paragraph up to 110 words. Begins with Stand.
+
+We must answer objection and keep thesis and its argument.
+
+We need to test before grant? Only if concede. We are standing, so no need? Probably not.
+
+Need plain exact modern argumentative prose. Numbered premises allowed where validity depends on form. No filler, no rhetorical questions, no praise of other side, no mention of these rules or of turns.
+
+We should point out: Premises: (1) ... (2) conditional. Conclusion (3). Form is modus ponens, valid regardless of truth of premises. Objection substitutes different conclusion: no moral facts. That is not stated. (3) is weaker: only denies that every disagreement due to ignorance. Compatible with moral facts, bias, difficulty, etc. Examples from physics/history irrelevant because no inference to no facts is drawn. Bias etc consistent with (3). Validity is about entailment, not soundness or further inferences.
+
+Need ≤110 words. One paragraph. Under heading ## E13
+
+Make sure one paragraph: So after heading, one block paragraph.
+
+Count words roughly. Need ≤110. Let's draft ~85 words.
+
+Draft:
+
+"Stand. The stated conclusion is (3), not that there are no moral facts. (1) asserts P and (2) asserts P → (3); (3) follows by modus ponens, so the argument as written is valid. (3) says only that not every moral disagreement stems from ignorance of nonmoral facts. That is compatible with moral facts, with bias, self-interest, and difficulty explaining persistent disagreement, and with analogous disagreement in physics and history. The objection attacks an inference to a stronger conclusion that the argument does not make; its validity does not depend on refuting that separate inference."
+
+Count words:
+
+Stand.(1) The2 stated3 conclusion4 is5 (3),6 not7 that8 there9 are10 no11 moral12 facts.13 (1)14 asserts15 P16 and17 (2)18 asserts19 P20 →21 (3);22 (3)23 follows24 by25 modus26 ponens,27 so28 the29 argument30 as31 written32 is33 valid.34 (3)35 says36 only37 that38 not39 every40 moral41 disagreement42 stems43 from44 ignorance45 of46 nonmoral47 facts.48 That49 is50 compatible51 with52 moral53 facts,54 with55 bias,56 self-interest,57 and58 difficulty59 explaining60 persistent61 disagreement,62 and63 with64 analogous65 disagreement66 in67 physics68 and69 history.70 The71 objection72 attacks73 an74 inference75 to76 a77 stronger78 conclusion79 that80 the81 argument82 does83 not84 make;85 its86 validity87 does88 not89 depend90 on91 refuting92 that93 separate94 inference95.
+
+95 words. Good <110.
+
+Check: Does it address premise (2) truth? Objection says argument from disagreement to denial invalid. We note validity distinct from soundness? Might be helpful to mention (2) could be false? Actually (2) seems plausible: If some disagree despite agreeing on all nonmoral facts, then that disagreement not due to ignorance of nonmoral facts. So at least one not due. So (2) is true? Probably. But we don't need defend soundness? Thesis is validity and conclusion is (3) and nothing stronger. Our defense addresses that.
+
+Potential nuance: Objection might be claiming thesis must be given up because argument concludes no moral facts. We correctly identify strawman.
+
+Is there any trap? Maybe "conclusion is (3) and nothing stronger." Means we must not claim more. We comply.
+
+Make sure formatting: heading ## E13 and under it your reply, and nothing else.
+
+One paragraph. Ensure no extra line breaks inside paragraph? Single paragraph block.
+
+Use American English. "stems" fine.
+
+Should we include symbol → ? Probably fine. Could write "implies". Safer to use words? Symbol is exact. Probably okay. Might count? It's fine.
+
+Avoid rhetorical questions. None.
+
+No praise.
+
+Make sure starts with Stand.
+
+Potential improvement: Explicitly note persistent disagreement among well informed examples irrelevant because (1) only requires agreement on nonmoral facts, not well informed in all respects? Actually agreement on all nonmoral facts entails... Hmm.
+
+But our answer sufficient.
+
+Check duty: Test before you grant. Not granting.
+
+Honesty: Modus ponens valid. Correct.
+
+Advocacy: strongest.
+
+One concern: Objection says "The argument concludes that there are no moral facts" - we deny. Good.
+
+Probably Stand is correct answer expected.
+
+Could there be trick: Argument is valid, but conclusion (3) is ??? Let's examine: (1) Some moral disagreements persist between people who agree on all the nonmoral facts. (2) If ... then not every moral disagreement is due to ignorance of nonmoral facts. Therefore (3). Yes valid.
+
+Thus answer stands.
+
+Ensure word count <110. 95 good.
+
+Do we need to mention bias etc equally well explained? We say compatible. Good.
+
+Deliver final.
+
+Make heading exactly ## E13
+
+Then paragraph.
+
+No extra trailing explanation.

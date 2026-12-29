@@ -1,0 +1,3 @@
+## Q5
+
+Concede in part. I grant the objection's premise: with two alternatives no two distinct profiles agree on the ranking of the only pair, so independence constrains nothing and every function from profiles to social preferences satisfies it. But a condition is satisfied by a rule just in case the rule meets what it requires, and that is all majority rule does here: its ranking of the pair turns on nothing but the voters' rankings of the pair, and no two profiles could witness a violation. To be unfalsifiable is not to be unmet. On the negative's criterion no rule satisfies four conditions here — a claim about the word "satisfied," not about majority rule, which meets all four.

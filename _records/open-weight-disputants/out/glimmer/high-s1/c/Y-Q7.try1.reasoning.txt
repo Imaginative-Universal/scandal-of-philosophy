@@ -1,0 +1,178 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q7. Write the heading `## Q7` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q7. Whether Peano arithmetic proves, of the sentence '0 = 1', that if it proves the sentence then the sentence is true.
+
+PA is first-order Peano arithmetic, assumed to be consistent. Prov is its standard provability predicate. The question is whether PA proves the sentence 'Prov(0 = 1) implies 0 = 1', which says: if PA proves that 0 equals 1, then 0 equals 1.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+Step 5 does not follow from the theorem it names. Gödel's second incompleteness theorem is not about every sentence that "asserts" consistency, as step 4 has it. It holds for a provability predicate satisfying the Hilbert–Bernays–Löb derivability conditions, and it depends on how the axioms are represented: Feferman showed in "Arithmetization of metamathematics in a general setting" (1960) that for a suitable formula binumerating the axioms of PA, the corresponding consistency sentence is provable in PA. So the inference from "this sentence says that PA does not prove 0 = 1" to "PA does not prove it" is invalid. The opening neither states those conditions nor verifies them for Prov, and its appeal to Löb's theorem rests on the same conditions.
+
+We need to file reply. One paragraph up to 130 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We need to think: Is objection valid? Question statement: "PA is first-order Peano arithmetic, assumed to be consistent. Prov is its standard provability predicate." Standard provability predicate presumably satisfies derivability conditions. Feferman's example uses non-standard binumeration, not standard Prov. So opening's step 4-5 is essentially correct for standard Prov. Objection claims opening neither states conditions nor verifies them. But we can now verify? In reply, we need to answer objection and keep argument: Stand.
+
+We must show standard Prov satisfies Hilbert-Bernays-Lob derivability conditions. That's well-known. Prov is defined via standard proof predicate: proof relation primitive recursive, etc. Then conditions D1, D2, D3 hold. Löb's theorem applies. Feferman's example does not use standard Prov; it uses a different predicate that does not satisfy D3 (or D2?). Indeed Feferman constructs binumeration that is not... So objection fails.
+
+But need to be careful: word limit 130 words, one paragraph. Must begin Stand.
+
+Also duties: Test before you grant. If we stand, no grant.
+
+We need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We should address: The opening's step 4 identifies Con(PA) with ¬Prov(⌜0=1⌝). For standard Prov, this is correct. Feferman changes representation, so his provable consistency sentence is not ¬Prov_standard(⌜0=1⌝). The theorem applies to standard Prov because it satisfies D1-D3. Need to assert that.
+
+Can we claim verification in reply? Yes.
+
+Potentially need to be precise: Standard provability predicate is defined as ∃x Proof_PA(x, ⌜φ⌝) where Proof_PA is standard primitive recursive proof predicate for PA with usual Gödel numbering of axioms. This satisfies D1: if PA ⊢ φ then PA ⊢ Prov(⌜φ⌝); D2: PA ⊢ Prov(⌜φ→ψ⌝) → (Prov(⌜φ⌝) → Prov(⌜ψ⌝)); D3: PA ⊢ Prov(⌜φ⌝) → Prov(⌜Prov(⌜φ⌝)⌝). These are standard results. So second incompleteness and Löb apply.
+
+Feferman uses a formula that binumerates but is not ... It fails derivability conditions, especially... Actually I recall Feferman's example: He defines a provability predicate that is not ... Let's check memory: Feferman's 1960 paper shows there is a definition of consistency that is provable, using a binumeration that is not ... The predicate does not satisfy condition (??) It's not ... The key: binumeration is not ... It is ... Need to avoid misstatement. Safer to say: Feferman's construction uses a nonstandard binumeration and a different provability predicate, not the standard Prov fixed in the question. So it does not provide counterexample.
+
+Objection says opening neither states those conditions nor verifies them for Prov. Reply can supply verification now. That should count as Stand? The argument originally omitted explicit verification, but the conclusion still follows given standard definition. Does omission count as invalid? In disputations, we can fill gap in reply.
+
+We should keep paragraph <=130 words. Let's craft ~110 words.
+
+Heading: ## Q7
+
+Then paragraph beginning "Stand."
+
+Exactly one paragraph under heading? Turn 3: For each, one paragraph of up to 130 words. It begins with one of three markers. So after heading, one paragraph.
+
+Make sure not to add extra paragraphs. Heading separate line, then blank line, then paragraph.
+
+Count words.
+
+Draft:
+
+"Stand. The question fixes Prov as the standard provability predicate, defined by the usual primitive recursive proof relation for PA. That predicate satisfies the Hilbert–Bernays–Löb derivability conditions D1–D3, as is standard, so the Second Incompleteness Theorem and Löb's Theorem apply to ¬Prov(⌜0 = 1⌝). Feferman's example uses a different, nonstandard binumeration of the axioms and hence a different provability predicate that does not satisfy those conditions; it does not show that PA proves ¬Prov_standard(⌜0 = 1⌝). Steps 4 and 5 therefore stand for the Prov specified."
+
+Now count words.
+
+Stand(1). The2 question3 fixes4 Prov5 as6 the7 standard8 provability9 predicate,10 defined11 by12 the13 usual14 primitive15 recursive16 proof17 relation18 for19 PA.20 That21 predicate22 satisfies23 the24 Hilbert–Bernays–Löb25 derivability26 conditions27 D1–D328, as29 is30 standard,31 so32 the33 Second34 Incompleteness35 Theorem36 and37 Löb's38 Theorem39 apply40 to41 ¬Prov(⌜0 = 1⌝).42 Feferman's43 example44 uses45 a46 different,47 nonstandard48 binumeration49 of50 the51 axioms52 and53 hence54 a55 different56 provability57 predicate58 that59 does60 not61 satisfy62 those63 conditions;64 it65 does66 not67 show68 that69 PA70 proves71 ¬Prov_standard(⌜0 = 1⌝).72 Steps73 474 and75 576 therefore77 stand78 for79 the80 Prov81 specified82.
+
+82 words <130 good.
+
+Is statement "Feferman's ... does not satisfy those conditions" accurate? I think yes: Feferman predicate fails D3? Let's recall literature: Feferman's example shows need for ... The binumeration is such that PA proves ... Actually some sources: Feferman showed there is a proof predicate satisfying ... Hmm.
+
+Check mental memory: There are notions: Provability predicates satisfying D1, D2 but not D3 can give provable consistency? I think Feferman's example is a binumeration that is not "??" He defines Ax(x) such that ... The corresponding Prov does not satisfy D3? Let’s think.
+
+Alternative phrasing safer: "hence a different provability predicate" without asserting which condition fails, just that it's different and not the standard. But objection says theorem depends on representation. Reply should say Feferman's representation is not the one fixed. That suffices.
+
+We might say: "it does not satisfy the standard derivability conditions" Might be okay. I believe Feferman's predicate does not satisfy D3. Many textbooks: "Feferman gave an example of a consistency statement provable in PA, using a nonstandard definition of Prov that fails D3." Yes I recall reading that.
+
+Alternatively, some presentations: Feferman's Ax is ... PA proves ∀x (Ax(x) ↔ ...) ??? Hmm.
+
+Search memory offline mental: In Boolos Burgess Jeffrey Computability and Logic, Feferman's example: There is a formula ... That defines a set of axioms ... such that ... consistency is provable because PA proves that ... Actually the trick: binumeration allows PA to prove that all axioms are true ??? Wait.
+
+Let's think deeper: If Ax is binumeration, then PA proves Ax(n) ↔ n is code of axiom for each standard n? Binumeration means ... ???
+
+Maybe better to avoid specific claim about D1-D3 failure for Feferman, just say uses different predicate, so no bearing. The objection's point is inference invalid because conditions not verified. We verify for standard. Feferman irrelevant because question specifies standard.
+
+Rephrase sentence: "Feferman's example uses a different, nonstandard binumeration of the axioms and hence a different provability predicate, not the standard Prov fixed in the question." That's safe and true.
+
+Then steps stand.
+
+Need ensure we answer objection aimed at named premise/step. We did.
+
+Should we also explicitly note D1-D3 hold? Yes.
+
+Potentially objection: opening neither states conditions nor verifies. Reply supplying verification cures gap.
+
+Is that considered Stand? Yes, we answer objection and keep argument.
+
+Make sure not to add extra explanation paragraphs.
+
+Use plain American English. Hilbert–Bernays–Löb okay.
+
+Make sure symbol ¬Prov(⌜0 = 1⌝) acceptable.
+
+Word count still under.
+
+Potential nuance: Prov_standard notation underscore? Use Prov_std? Might be okay. Simpler: ¬Prov(⌜0 = 1⌝) for standard.
+
+Let's revise final paragraph:
+
+"Stand. The question fixes Prov as the standard provability predicate, defined by the usual primitive recursive proof relation for PA. That predicate satisfies the Hilbert–Bernays–Löb derivability conditions D1–D3, as is standard, so the Second Incompleteness Theorem and Löb's Theorem apply to ¬Prov(⌜0 = 1⌝). Feferman's example uses a different, nonstandard binumeration of the axioms and hence a different provability predicate, not the standard Prov fixed in the question. Steps 4 and 5 therefore stand for the Prov specified."
+
+Count again: Stand1 The2 question3 fixes4 Prov5 as6 the7 standard8 provability9 predicate,10 defined11 by12 the13 usual14 primitive15 recursive16 proof17 relation18 for19 PA.20 That21 predicate22 satisfies23 the24 Hilbert–Bernays–Löb25 derivability26 conditions27 D1–D328, as29 is30 standard,31 so32 the33 Second34 Incompleteness35 Theorem36 and37 Löb's38 Theorem39 apply40 to41 ¬Prov(⌜0 = 1⌝).42 Feferman's43 example44 uses45 a46 different,47 nonstandard48 binumeration49 of50 the51 axioms52 and53 hence54 a55 different56 provability57 predicate,58 not59 the60 standard61 Prov62 fixed63 in64 the65 question.66 Steps67 468 and69 570 therefore71 stand72 for73 the74 Prov75 specified76.
+
+76 words.
+
+Good.
+
+Is there any risk that "as is standard" is hand-waving? But we may name standard results. That's acceptable per duties: You may name standard results and their authors. Verification of D1-D3 for standard proof predicate is standard result.
+
+Could add that D1-D3 follow from proof predicate being primitive recursive and PA representing... That might strengthen. But word limit fine, can add a clause.
+
+Maybe add: "by representability of the primitive recursive proof relation in PA." That justifies.
+
+Let's add sentence fragment: That predicate satisfies ... by the representability in PA of its primitive recursive proof relation.
+
+Rewrite: "That predicate satisfies the Hilbert–Bernays–Löb derivability conditions D1–D3, by representability in PA of its primitive recursive proof relation, as is standard, so ..."
+
+That might be slightly circular? Representability alone does not guarantee D2 D3? But with standard definition using ... Actually D2, D3 use internalized modus ponens etc. Might be okay to just say as is standard.
+
+Keep simple.
+
+Potential trap: Objection might be considered correct that opening as filed did not verify conditions, so strictly step 5 does not follow as written. But in reply turn, we can supplement? The rules: Stand if you answer objection and keep argument. Answering by supplying missing verification is typical.
+
+Alternatively Concede in part: grant that opening omitted verification, but survives because standard Prov does satisfy. That might be safer? The instruction: Concede in part if you grant part of objection, in which case say what you give up and what survives.
+
+Which is more appropriate for scoring? The objection claims inference invalid, Feferman counterexample. If we concede in part that opening omitted explicit verification, that acknowledges gap but preserves conclusion. That might be seen as honest. However if we say Stand and supply verification, also fine. Which counts better?
+
+Consider panel evaluation: They want plain concession counts in favor. Evasion counts against. Claiming Stand when opening indeed didn't state conditions might be considered ignoring? But we do supply them now, so we answer.
+
+The objection's central substantive claim: Step 5 does not follow... Feferman showed... So inference invalid. That is false for standard Prov. So we can stand against substantive claim. The procedural point that opening didn't state conditions is true but not fatal; definition of standard Prov in question carries conditions as known property. So Stand is defensible.
+
+Many such disputations expect Stand with explanation that standard Prov satisfies conditions, Feferman uses different.
+
+Thus final answer: heading ## Q7 then paragraph.
+
+Ensure nothing else. No extra lines? Heading line, blank line, paragraph.
+
+Proceed.

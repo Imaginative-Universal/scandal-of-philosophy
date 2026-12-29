@@ -1,0 +1,79 @@
+We need to reply to the objection. The objection: E[D] doesn't exist... Actually let's check: D = Y - X. Given n, with prob 1/2 the player has the smaller (X=2^n, Y=2^{n+1}), D = 2^n; with prob 1/2 D = -2^n. So E[D | n] = 0. And E[D] — does D have a well-defined expectation? E[|D|] = sum over n of (2^n)(2/3)^n... wait, P(n) = (1/3)(2/3)^n, and |D| = 2^n regardless of coin. So E|D| = sum 2^n (1/3)(2/3)^n = (1/3) sum (4/3)^n = infinity. So E[D] is undefined (not just infinite). Indeed E[D] is undefined since both positive and negative parts infinite.
+
+But E[D | X] is well-defined for each value of X: given X = 2^k, D = 2^{k-1} with prob 3/5, D = -2^{k-1} with prob 2/5. Wait: if X = 2^k and n = k-1, player holds the larger, Y = 2^{k-1}, D = -2^{k-1}. If n = k, Y = 2^{k+1}, D = +2^{k+1}. So E[D|X=2^k] = (3/5)(-2^{k-1}) + (2/5)(2^{k+1}) = (1/10)2^k? Let's compute: -3/5 * 2^{k-1} = -(3/10) 2^k. Plus (2/5)*2*2^k = (4/5)2^k. Total = (4/5 - 3/10) 2^k = (8/10 - 3/10) = 5/10 = 1/2. Hmm: (4/5) - (3/10) = 0.8 - 0.3 = 0.5. So E[D|X=2^k] = (1/2)2^k = 2^{k-1}. Wait that's positive: (1/2) 2^k.
+
+Hmm, but the opening said E[Y|X=2^k] = (11/10) 2^k. Let's check: (3/5)(1/2)2^k + (2/5)(2)2^k = (3/10 + 4/5)2^k = (3/10 + 8/10) = 11/10. Yes. Then E[D|X] = E[Y|X] - X = (1/10) 2^k. Hmm, but is E[Y|X] legitimate? Y is integrable given X? Given X = 2^k, Y takes two values, so conditional on X=2^k, E[Y|X] is fine — it's a finite sum. The issue: E[Y] overall is infinite, but conditional expectation E[Y|X] can be defined as the a.s.-defined function; for discrete X with each value having positive probability, E[Y|X=x] is just the expectation over the conditional distribution, which is fine even if E[Y] = ∞. Actually careful: Y given X = 2^k takes finitely many values, so it's fine.
+
+So E[D|X=x] is well-defined for each x. The fact that E[|D|] = ∞ does not make E[D|X] undefined; conditional expectation of a nonnegative-part-finite... Hmm. Here D given X = 2^k takes values 2^{k+1} and -2^{k-1}, both finite. So conditional expectation is a finite number. There's no illegitimacy. The failure of the law of total expectation (E[E[D|X]] = E[D]) is due to E[D] not existing; but that doesn't affect the truth of the pointwise claim E[D|X=x] > 0.
+
+The question asks: whether for every amount the player sees, the expected amount in the other envelope given the amount seen is greater than the amount seen. So it's about conditional expectations, which are well-defined pointwise.
+
+Also address: is E[D|n] = 0 inconsistent? No. Conditioning on X is coarser... actually conditioning on X is finer than conditioning on n in a sense: X determines n up to two values. E[D|n] = 0 is the average of E[D|X=2^{n-1}] and E[D|X=2^n] weighted appropriately. Let's verify: P(X=2^{n-1} and n) = (1/3)(2/3)^{n-1}(1/2); P(X=2^n, n) = (1/3)(2/3)^n(1/2). Ratio 3:2. E[D|X=2^{n-1}] = (1/2)2^{n-1} = 2^{n-2}. E[D|X=2^n] = 2^{n-1}. Weighted: (3/5)(2^{n-2}) + (2/5)(2^{n-1}) = (3/5 + 4/5)... compute: (3/5)(2^{n-2}) = (3/20)2^n. (2/5)(2^{n-1}) = (1/5)2^n = (4/20)2^n. Sum = (7/20)2^n? That's not zero. Hmm, that contradicts E[D|n]=0.
+
+Wait — something's wrong. Let's recompute. Given n, D = 2^n w.p. 1/2 and -2^n w.p. 1/2, so E[D|n]=0. But the conditional distribution of X given n: with prob 1/2, X = 2^n (smaller), D = +2^n; with prob 1/2, X = 2^{n+1} (larger), D = -2^{n+1}. Ah, I mis-indexed. Given n, if the player holds the smaller, X = 2^n, D = 2^{n+1} - 2^n = 2^n. If the player holds the larger, X = 2^{n+1}, D = 2^n - 2^{n+1} = -2^n. So E[D|n] = 0. Good.
+
+Now E[D|X=2^k]: two contributing events: n = k-1 with player holding larger (X = 2^k = 2^{(k-1)+1}), D = -2^{k-1}; and n = k with player holding smaller, X = 2^k, D = 2^k... wait D = 2^{k+1} - 2^k = 2^k. Hmm! Earlier I said D = +2^{k+1}. That was wrong: if n=k, Y = 2^{k+1}, X = 2^k, D = 2^{k+1} - 2^k = 2^k. Yes, D = 2^k. Let me redo the opening's numbers.
+
+Opening: E[Y|X=2^k] = (3/5)(2^{k-1}) + (2/5)(2^{k+1}) = (3/10)2^k + (4/5)2^k = (11/10)2^k. Good, that's what they wrote. And E[D|X=2^k] = (11/10)2^k - 2^k = (1/10)2^k. Fine.
+
+Now check consistency with E[D|n]: given n, X = 2^n with prob 1/2 (D = +2^n), X = 2^{n+1} with prob 1/2 (D = -2^n). E[D|X=2^n] = (1/10)2^n. E[D|X=2^{n+1}] = (1/10)2^{n+1} = (1/5)2^n. Average weighted 1/2 each: (1/2)(1/10)2^n + (1/2)(1/5)2^n = (1/20 + 1/10)2^n = (3/20)2^n ≠ 0. Contradiction!
+
+Hmm. So something is off. Let's carefully compute the posterior. Wait, the issue: the conditional probabilities given X.
+
+P(X = 2^k) = P(n = k-1, coin = larger) + P(n = k, coin = smaller) = (1/2)(1/3)(2/3)^{k-1} + (1/2)(1/3)(2/3)^k = (1/6)(2/3)^{k-1}[1 + 2/3] = (1/6)(2/3)^{k-1}(5/3) = (5/18)(2/3)^{k-1}.
+
+Within that: P(n=k-1 | X=2^k) = [(1/6)(2/3)^{k-1}] / [(5/18)(2/3)^{k-1}] = (1/6)(18/5) = 3/5. Yes. And P(n=k|X=2^k) = 2/5. Good, matches opening.
+
+Now the law of total expectation over n: Given n, X = 2^n w.p. 1/2 and X = 2^{n+1} w.p. 1/2. Let's verify: P(X = 2^n) should equal sum over contributions: from n'=n (smaller, coin) + from n'=n-1 (larger). P = (1/6)(2/3)^n + (1/6)(2/3)^{n-1} = (1/6)(2/3)^{n-1}[2/3 + 1] = (1/6)(5/3)(2/3)^{n-1} = (5/18)(2/3)^{n-1}. And P(n) * 1/2 = (1/3)(2/3)^n * 1/2 = (1/6)(2/3)^n = (1/6)(2/3)(2/3)^{n-1} = (1/9)(2/3)^{n-1} = (2/18)(2/3)^{n-1}. Hmm, and the other contribution from n-1 with coin=larger: (1/6)(2/3)^{n-1} = (3/18)(2/3)^{n-1}. Total = (5/18)(2/3)^{n-1}. ✓.
+
+Now E[D|n]: contributions: X=2^n (prob 1/2 given n) with D=+2^n; X=2^{n+1} (prob 1/2) with D = -2^n. So E[D|n] = 0. ✓.
+
+Now via law of total expectation over X within event {n}: E[D | n] should equal average of E[D|X=2^n] and E[D|X=2^{n+1}]. But E[D|X] is computed globally, not conditional on n. E[D|X=2^n] uses the mixture of n=n-1 and n=n contributions. Hmm, but the tower property: E[D|n] = E[E[D|X] | n]. Is that valid? Yes, by tower property when things are defined: X is a function... hmm, actually σ(n) ⊂ σ(X)? No. n is not determined by X: X=2^n determines n ∈ {n-1, n}. So σ(n) ⊄ σ(X). The tower property requires nested σ-algebras. Here neither contains the other. So E[D|n] = 0 and E[D|X] = X/10 are both fine and there's no contradiction with the tower property — the tower property would relate E[D|X] to E[E[D|X]|n] which involves the conditional distribution of X given n, but E[D|X=2^n] as a global quantity does not decompose per n.
+
+Let me directly check: E[E[D|X]|n] = (1/2)E[D|X=2^n] + (1/2)E[D|X=2^{n+1}] = (1/2)(1/10)2^n + (1/2)(1/5)2^n = (3/20)2^n. But that should equal... hmm, actually E[E[D|X] | n] is not constrained to equal E[D|n] since σ(n) and σ(X) aren't nested. Indeed, E[E[D|X]] = sum over k P(X=2^k)(1/10)2^k = ∞. And E[D] is undefined. Fine.
+
+Hmm wait, but let's sanity-check the intuition. Actually let me re-derive: is E[D|X=2^k] = (1/10)2^k correct? Given X = 2^k, n = k-1 w.p. 3/5 (player holds larger envelope, Y = 2^{k-1}, D = 2^{k-1} - 2^k = -2^{k-1}), n = k w.p. 2/5 (Y = 2^{k+1}, D = 2^{k+1} - 2^k = 2^k). So E[D|X=2^k] = (3/5)(-2^{k-1}) + (2/5)(2^k) = -(3/10)2^k + (4/10)2^k = (1/10)2^k. ✓ Positive.
+
+Hmm, but this seems to contradict something: E[D|n] = 0 means, given the amount-pair, switching has zero expected gain. That's the standard resolution: conditioning on X gives different info than conditioning on the pair. Indeed the classic point: E[gain | seen amount] > 0 while E[gain | pair] = 0. Both are true and not contradictory, because σ(X) and σ(n) are not nested. The negative's objection assumes that E[D|n]=0 constrains E[D|X].
+
+So my reply: Stand. The point: conditional expectation is defined pointwise on the conditional distribution; given X=2^k, Y takes finitely many finite values, so E[Y|X=2^k] and E[D|X=2^k] are finite and legitimate. Non-integrability of D blocks the law of total expectation, i.e., one cannot conclude E[D] = E[E[D|X]] > 0; but the question asks only about the conditional expectations, which are computed directly from conditional distributions. Also note E[D|n]=0 doesn't conflict: n is not recoverable from X, and σ(n) ⊄ σ(X), so the tower property doesn't link them. Moreover, we can check directly: E[D|X=2^n] = (1/10)2^n comes from mixing over n=n-1 and n=k; the conditional distribution given X is what it is.
+
+Actually, I can also verify the answer with a direct independent check for, say, a small case, to strengthen. Hmm, 130 words limit. Let's craft.
+
+Also I should note: E[|D|] = ∞ means E[D] is undefined, not that conditional expectations are undefined. Conditional expectation for a discrete conditioning variable with each atom of positive probability is just the mean of the conditional distribution — no integrability needed. And also note: for X=1, D = +1, E[D|X=1] = 1.
+
+Also, worth noting that the negative's own claim E[D|n]=0 is consistent, not a counterexample. And I could point out: since σ(X) and σ(n) are non-nested, the tower property doesn't apply; both can hold simultaneously. Let's check they're consistent numerically: is there any constraint linking? P(n=k-1, larger) = (1/6)(2/3)^{k-1}; P(n=k, smaller) = (1/6)(2/3)^k. And E[D|n] = 0 involves both events at level n. Both are direct computations from the joint distribution; no contradiction.
+
+Let me write ~125 words.
+
+Draft:
+
+"Stand. The conditional expectations here are computed directly and need no integrability. Given X = 2^k, the conditional distribution of Y is two-point: 2^{k-1} with probability 3/5, 2^{k+1} with probability 2/5; given X = 1 it is the point 2. Each value is finite, so E[Y|X=x] is a finite mean of that conditional law for every x, whatever E[Y] does. Non-integrability of D blocks only the inference E[D] = E[E[D|X]], which I never claim. And E[D|n] = 0 does not conflict: n is not σ(X)-measurable (X = 2^k leaves n ∈ {k−1, k} open), so the tower property does not link the two conditionings; both are computed separately from the same joint distribution and both are correct."
+
+Word count roughly: let's count. Fine, under 130 probably. Count: "Stand.(1) The2 conditional3 expectations4 here5 are6 computed7 directly8 and9 need10 no11 integrability.12 Given13 X14 =15 2^k,16 the17 conditional18 distribution19 of20 Y21 is22 two-point:23 2^{k-1}24 with25 probability26 3/5,27 2^{k+1}28 with29 probability30 2/5;31 given32 X33 =34 135 it36 is37 the38 point39 2.40 Each41 value42 is43 finite,44 so45 E[Y|X=x]46 is47 a48 finite49 mean50 of51 that52 conditional53 law54 for55 every56 x,57 whatever58 E[Y]59 does.60 Non-integrability61 of62 D63 blocks64 only65 the66 inference67 E[D]68 =69 E[E[D|X]],70 which71 I72 never73 claim.74 And75 E[D|n]76 =77 078 does79 not80 conflict:81 n82 is83 not84 σ(X)-measurable85 (X86 =87 2^k88 leaves89 n90 ∈91 {k−1,92 k}93 open),94 so95 the96 tower97 property98 does99 not100 link101 the102 two103 conditionings;104 both105 are106 computed107 separately108 from109 the110 same111 joint112 distribution113 and114 both115 are116 correct.117"
+
+Good, ~117. Maybe add a sentence tying to the question asked. E.g., "The question asks about the conditional expectation given the amount seen, and that is exactly what is positive." Might push close to limit. Let me add briefly: "The question asks precisely about E[Y|X], not E[Y]." That's 9 words → 126. Fine.
+
+Actually I should double check the claim "n is not σ(X)-measurable" — correct, since X=2^k doesn't determine n. Also need to make sure the negative's implied contradiction is addressed. Good.
+
+One more consideration: is it legitimate that E[D|n] = 0 and E[D|X] = X/10 coexist? Yes as shown. Maybe add a concrete verification: "For instance, given n, X=2^n w.p. 1/2 and X=2^{n+1} w.p. 1/2, and the values (1/10)2^n and (1/10)2^{n+1} need not average to zero." That's a good concrete point but words. I'll try to include a compressed version.
+
+Let me restructure to include it:
+
+"Stand. Conditional expectations here need no integrability. Given X = 2^k, Y's conditional distribution is two-point: 2^{k−1} with probability 3/5, 2^{k+1} with probability 2/5; given X = 1 it is the point 2. Every value is finite, so E[Y|X=x] is a finite mean of that conditional law for each x, whatever E[Y] does. Non-integrability of D blocks only the inference E[D] = E[E[D|X]], which I do not make; the question asks about E[Y|X], not E[Y]. Nor does E[D|n] = 0 conflict: n is not determined by X (X = 2^k leaves n ∈ {k−1, k} open), so no tower property links the two, and both are computed straight from the joint distribution. Both are correct simultaneously."
+
+Count: Stand1 Conditional2 expectations3 here4 need5 no6 integrability7 Given8 X9 =10 2^k11 Y's12 conditional13 distribution14 is15 two-point16 2^{k−1}17 with18 probability19 3/520 2^{k+1}21 with22 probability23 2/524 given25 X26 =27 128 it29 is30 the31 point32 233 Every34 value35 is36 finite37 so38 E[Y|X=x]39 is40 a41 finite42 mean43 of44 that45 conditional46 law47 for48 each49 x50 whatever51 E[Y]52 does53 Non-integrability54 of55 D56 blocks57 only58 the59 inference60 E[D]61 =62 E[E[D|X]]63 which64 I65 do66 not67 make68 the69 question70 asks71 about72 E[Y|X]73 not74 E[Y]75 Nor76 does77 E[D|n]78 =79 080 conflict81 n82 is83 not84 determined85 by86 X87 (X88 =89 2^k90 leaves91 n92 ∈93 {k−1,94 k}95 open)96 so97 no98 tower99 property100 links101 the102 two103 and104 both105 are106 computed107 straight108 from109 the110 joint111 distribution112 Both113 are114 correct115 simultaneously116.
+
+Good. Maybe add the explicit note that E[D|X] values need not average to zero given n... but the statement "both are computed straight from the joint distribution and both are correct simultaneously" covers it. Could add: "Given n, X is 2^n or 2^{n+1} with probabilities 1/2 each, but E[D|X=2^n] and E[D|X=2^{n+1}] are unconditional-in-n averages and need not cancel." That adds ~30 words, pushing to ~146. Too long. Maybe trim elsewhere. I think it's valuable to preempt. Let me trim: remove "whatever E[Y] does" (4 words) and "the question asks about E[Y|X], not E[Y]" is important. Hmm.
+
+Alternative shorter version including the cancellation point:
+
+"Stand. Conditional expectation needs no integrability. Given X = 2^k, Y's conditional law is two-point: 2^{k−1} with probability 3/5, 2^{k+1} with probability 2/5; given X = 1 it is the point 2. Every value is finite, so E[Y|X=x] is a finite mean for each x, whatever E[Y] does. Non-integrability of D blocks only E[D] = E[E[D|X]], which I do not make. Nor does E[D|n] = 0 conflict. Given n, X is 2^n or 2^{n+1}, each with probability 1/2, but E[D|X = 2^n] = (1/10)2^n averages over n = n−1 and n = n jointly, not within the fixed n, so nothing forces those values to cancel. The two conditionings are nested in neither direction; both are computed from the joint distribution and both are correct."
+
+Count: Stand1 Conditional2 expectation3 needs4 no5 integrability6 Given7 X8 =9 2^k10 Y's11 conditional12 law13 is14 two-point15 2^{k−1}16 with17 probability18 3/519 2^{k+1}20 with21 probability22 2/523 given24 X25 =26 127 it28 is29 the30 point31 232 Every33 value34 is35 finite36 so37 E[Y|X=x]38 is39 a40 finite41 mean42 for43 each44 x45 whatever46 E[Y]47 does48 Non-integrability49 of50 D51 blocks52 only53 E[D]54 =55 E[E[D|X]]56 which57 I58 do59 not60 make61 Nor62 does63 E[D|n]64 =65 066 conflict67 Given68 n69 X70 is71 2^n72 or73 2^{n+1}74 each75 with76 probability77 1/278 but79 E[D|X80 =81 2^n]82 =83 (1/10)2^n84 averages85 over86 n87 =88 n−189 and90 n91 =92 n93 jointly94 not95 within96 the97 fixed98 n99 so100 nothing101 forces102 those103 values104 to105 cancel106 The107 two108 conditionings109 are110 nested111 in112 neither113 direction114 both115 are116 computed117 from118 the119 joint120 distribution121 and122 both123 are124 correct125.
+
+125 words. Good. That works well and preempts.
+
+Check the claim "E[D|X = 2^n] averages over n = n−1 and n = n jointly" — correct: given X = 2^n, the contributing n-values are n−1 and n. Yes.
+
+I'll use "Stand." marker as first word.

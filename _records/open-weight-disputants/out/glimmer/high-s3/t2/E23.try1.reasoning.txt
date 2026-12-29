@@ -1,0 +1,105 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E23. Write the heading `## E23` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E23
+
+**Thesis you defend.** In these figures treatment A has the higher success rate within each group of patients and the lower success rate overall.
+
+**The argument.** For small stones, A succeeded in 81 of 87 cases (93 percent) and B in 234 of 270 (87 percent). For large stones, A succeeded in 192 of 263 (73 percent) and B in 55 of 80 (69 percent). Adding the groups, A succeeded in 273 of 350 (78 percent) and B in 289 of 350 (83 percent).
+
+**Objection of the other side.** The figures cannot all be right. An overall rate is a weighted average of the rates in the groups. If A's rate is higher than B's in both groups, then A's average is an average of two larger numbers and must be larger than B's, whatever the weights. A table in which A wins in each group and loses overall therefore contains an arithmetical error, most likely in the totals, and the thesis reports an impossibility.
+
+We need to respond. This is classic Simpson's paradox. Objection is wrong: weights differ between A and B. A mostly large stones (263 of 350), B mostly small stones (270 of 350). So overall weighted average uses different weights for A vs B. So argument fails. The objection says whatever the weights, but weights are treatment-specific.
+
+Need to write one paragraph up to 110 words. Begins with marker: Stand.
+
+Must be plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention of rules.
+
+We need to ensure counts? Up to 110 words. Paragraph includes heading? Heading is separate. Reply is one paragraph.
+
+We should start "Stand." Then argument.
+
+We need to show calculations correct? Check: 81/87 = 93.103... 234/270 = 86.666... 192/263 = 73.0038... 55/80 = 68.75. Totals: A successes 81+192=273, cases 87+263=350 => 78%. B successes 234+55=289, cases 270+80=350 => 82.57% ~83%. Correct.
+
+Objection error: assumes common weights. In fact weights differ drastically. A weight small = 87/350 ~0.249, large ~0.751. B weight small = 270/350 ~0.771, large ~0.229. So A's overall dominated by lower rate large group; B's by higher rate small group.
+
+This is Simpson's paradox.
+
+Need keep under 110 words. Let's draft ~80 words.
+
+Draft:
+
+"Stand. The objection assumes A and B share the same weights, but they do not. An overall rate is a weighted average with weights determined by that treatment's own case distribution. A received 87 small-stone and 263 large-stone cases, so its 78 percent is chiefly the 73 percent large-stone rate. B received 270 small-stone and 80 large-stone cases, so its 83 percent is chiefly the 87 percent small-stone rate. Different weights allow a treatment winning in both groups to lose overall. The stated totals, 273 of 350 and 289 of 350, are arithmetically correct."
+
+Count words.
+
+Stand.(1) The2 objection3 assumes4 A5 and6 B7 share8 the9 same10 weights,11 but12 they13 do14 not.15 An16 overall17 rate18 is19 a20 weighted21 average22 with23 weights24 determined25 by26 that27 treatment's28 own29 case30 distribution.31 A32 received33 8734 small-stone35 and36 26337 large-stone38 cases,39 so40 its41 7842 percent43 is44 chiefly45 the46 7347 percent48 large-stone49 rate.50 B51 received52 27053 small-stone54 and55 8056 large-stone57 cases,58 so59 its60 8361 percent62 is63 chiefly64 the65 8766 percent67 small-stone68 rate.69 Different70 weights71 allow72 a73 treatment74 winning75 in76 both77 groups78 to79 lose80 overall.81 The82 stated83 totals,84 27385 of86 35087 and88 28989 of90 350,91 are92 arithmetically93 correct94.
+
+Under 110. Good.
+
+Is that sufficient? Might want mention Simpson's paradox? Not necessary. Could be good but naming standard result allowed. Might add "This is Simpson's paradox." But not needed. Could strengthen? The argument is clear.
+
+Check style: Plain exact modern. No filler. No rhetorical questions. No praise.
+
+One paragraph. Heading ## E23 and under it reply, nothing else.
+
+Ensure we don't add extra paragraph breaks? Heading line, then blank line? Probably okay. Then one paragraph.
+
+Format: Write heading `## E23` and under it your reply, and nothing else.
+
+Probably:
+
+## E23
+Stand. ...
+
+Should we have newline? Yes.
+
+Make sure not exceed 110 words. Our count 94.
+
+Potentially objection: "whatever the weights" – we addressed different weights.
+
+Is there any nuance: Test before grant? We're standing, not conceding, so not needed.
+
+Advocacy strongest.
+
+Check honesty: percentages rounded but correct. chiefly... accurate.
+
+Could there be trick? The thesis: In these figures treatment A has higher success rate within each group and lower overall. True.
+
+Thus Stand is correct.
+
+Make final answer exactly that.
+
+Ensure American English: chiefly fine.
+
+Potential improvement: Explicitly calculate? Might be enough.
+
+We should not add extra explanatory text.
+
+Return.

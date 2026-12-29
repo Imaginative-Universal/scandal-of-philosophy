@@ -1,0 +1,2 @@
+## Q6
+Concede. The strongest reason not to concede is that “placed on a line” is ordinarily understood to assign distinct positions, which would restore a < b < c. That reading fails because the statement does not state distinctness. Under the stated definition, coincident x and y leave the pairwise conditions vacuous or tied, so rankings xyz, yzx, and zxy are single-peaked, and they produce majorities x over y, y over z, and z over x. The four-way classification therefore does not hold in every case, and transitivity fails in this case.

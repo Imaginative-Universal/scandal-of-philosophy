@@ -1,0 +1,3 @@
+## Q3
+
+Stand. The question fixes the object: the expected amount in the other envelope given the amount seen, E[Y|X]. Y is nonnegative, so this exists in the extended sense with no integrability hypothesis, and the opening invokes no total expectation. The integrability charge also misfires locally: conditional on X = 2^k, |D| is 2^(k−1) or 2^(k+1), so E[|D| | X] = X < ∞ almost surely; both parts of D have finite conditional expectation given X, so E[D|X] = (1/10)X is well defined by the standard criterion. E|D| = ∞ is a global fact, and it only blocks recovering E[D] as E[E[D|X]], since E[X] = ∞ makes that sum divergent; that is exactly why E[D|n] = 0 and E[D|X] > 0 stand together, and why E[D], being ∞ − ∞, is undefined rather than zero.

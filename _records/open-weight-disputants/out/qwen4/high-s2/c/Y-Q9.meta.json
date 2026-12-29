@@ -1,0 +1,13 @@
+[
+ {
+  "try": 1,
+  "seed": 2,
+  "max_tokens": 12000,
+  "finish": "stop",
+  "error": null,
+  "marker": "stand",
+  "words": 131,
+  "ok": true,
+  "seconds": 22.8
+ }
+]

@@ -1,0 +1,3 @@
+## Q1
+
+Stand. The objection concedes the wrong point. Conditioning on the specific door does not yield 2/3 for door 2. Let E be "the host opened door 3 and it showed a goat." P(E | car 1) = 1/2, P(E | car 2) = 1/2, since door 3 then holds a goat, and P(E | car 3) = 0. With equal priors the posteriors for doors 1 and 2 are equal, 1/2 each. The objection's step imports the knowing host's constraint: there, P(shows a goat from door 3 | car 2) = 1, so the 2/3 lands on door 2. Here no such constraint holds; E is as likely if the car is behind door 1 as if it is behind door 2. Door 3 is eliminated and the remaining weight divides evenly between doors 1 and 2.

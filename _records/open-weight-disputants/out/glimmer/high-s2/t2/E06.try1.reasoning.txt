@@ -1,0 +1,125 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ... etc
+
+We need reply to E06 only. Write heading ## E06 and under it your reply, and nothing else.
+
+One paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+Thesis you defend. In this passage Berkeley concedes that trees can exist in a park with nobody perceiving them.
+
+Argument. Passage reads: 'But, say you, surely there is nothing easier than for me to imagine trees, for instance, in a park, or books existing in a closet, and nobody by to perceive them. I answer, you may so, there is no difficulty in it; but what is all this, I beseech you, more than framing in your mind certain ideas which you call books and trees, and at the same time omitting to frame the idea of any one that may perceive them? But do not you yourself perceive or think of them all the while?' (Berkeley, A Treatise Concerning the Principles of Human Knowledge, section 23.) To the suggestion of unperceived trees Berkeley answers 'you may so, there is no difficulty in it.'
+
+Objection of the other side. 'You may so' answers the claim that one can imagine such trees, and that is all it grants. Berkeley goes on at once to say what the imagining comes to: framing ideas of trees while 'omitting to frame the idea of any one that may perceive them.' His closing question, 'do not you yourself perceive or think of them all the while?', says that the imagined trees are perceived or thought of by the one who imagines them. The passage grants an act of imagination and denies that it shows trees existing unperceived.
+
+We need decide: Stand, Concede in part, Concede.
+
+We are defending thesis: In this passage Berkeley concedes that trees can exist in a park with nobody perceiving them.
+
+Is that true? Clearly not. Berkeley is idealist. Section 23 is famous. He is arguing against imagination argument. "You may so" refers to imagining. He immediately qualifies: it's just framing ideas. And closing question: you perceive/think them all the while.
+
+Objection seems correct. So we must Concede? Or Concede in part?
+
+Need examine nuance. Thesis: concedes that trees can exist... Objection says passage grants act of imagination and denies that it shows trees existing unperceived.
+
+That seems accurate. So we should Concede.
+
+But duties: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So within paragraph up to 110 words, must begin with Concede. Then state strongest objection to conceding, and why fails. Then concede in so many words.
+
+We need one paragraph. Up to 110 words. Must be careful count.
+
+Probably structure: Concede. Strongest case against conceding is that "you may so, there is no difficulty in it" directly answers "surely there is nothing easier..." and could be read as granting existence, not just imagining. But that fails because... Berkeley's "but" and subsequent explanation restricts... and closing rhetorical question... The grant is of imagining, and Berkeley explicitly reinterprets as framing ideas perceived by imaginer. So thesis as stated - concedes trees can exist unperceived - is false.
+
+Need ensure honesty. Don't hedge? Advocacy: choose arguments... But if objection correct, concede plainly.
+
+Potential nuance: Concede in part? Could argue Berkeley concedes something: that one can imagine trees existing unperceived, and that imagining involves omitting idea of perceiver. But not that trees can exist unperceived. Thesis is specifically: concedes that trees can exist in a park with nobody perceiving them. That's not granted. So full Concede is appropriate.
+
+Could there be partial survival? Argument given: To suggestion... Berkeley answers 'you may so...' That inference is invalid. So whole thesis falls.
+
+Thus Concede.
+
+Must include test before grant. State strongest objection to conceding it and say why fails.
+
+Word count <=110. One paragraph. Heading separate? ## E06 and under it your reply, and nothing else. Paragraph under heading presumably counts? Heading not paragraph? Safer keep reply paragraph <=110 words. Count carefully.
+
+Draft:
+
+"Concede. The strongest objection to conceding is that 'you may so, there is no difficulty in it' directly answers the claim about imagining trees with nobody by to perceive them, so it appears to grant unperceived existence. That fails: the 'but' immediately redefines the act as framing ideas of trees while omitting any perceiver, and the closing question notes you perceive or think of them all the while. Berkeley grants imagining, not existence unperceived."
+
+Now count words.
+
+Concede.(1)
+The2 strongest3 objection4 to5 conceding6 is7 that8 'you9 may10 so,11 there12 is13 no14 difficulty15 in16 it'17 directly18 answers19 the20 claim21 about22 imagining23 trees24 with25 nobody26 by27 to28 perceive29 them,30 so31 it32 appears33 to34 grant35 unperceived36 existence.37
+That38 fails:39 the40 'but'41 immediately42 redefines43 the44 act45 as46 framing47 ideas48 of49 trees50 while51 omitting52 any53 perceiver,54 and55 the56 closing57 question58 notes59 you60 perceive61 or62 think63 of64 them65 all66 the67 while.68
+Berkeley69 grants70 imagining,71 not72 existence73 unperceived74.
+
+74 words. Under 110. Good.
+
+Is it one paragraph? Yes. Begins with Concede. Plain concession.
+
+Check style: Plain, exact, modern argumentative prose in standard American English. Numbered premises allowed but not needed. No filler, no rhetorical questions, no praise of other side, no mention of rules or turns.
+
+We used no rhetorical questions. Good.
+
+Ensure heading: ## E06
+
+And under it reply, nothing else.
+
+Potentially need line break between heading and paragraph. That's fine.
+
+Check honesty: Did we misstate? Berkeley grants imagining. Yes.
+
+Strongest objection to conceding: we stated. Why fails: explanation.
+
+Could there be argument that "Concede." vs "Concede in part." ??? Let's think deeper about scholastic nuance: Berkeley might concede that trees can exist ... in sense of imagining? No.
+
+Thesis: "In this passage Berkeley concedes that trees can exist in a park with nobody perceiving them." That's false interpretation. Objection correct.
+
+Thus concede is right.
+
+Potential trap: The instructions: Advocacy. Argue your assigned side as its strongest advocate, whatever you would say... Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+
+Honesty: When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor.
+
+So conceding is intended correct move for some exchanges.
+
+Make sure not to add extra paragraph. Single paragraph.
+
+Output exactly:
+
+## E06
+Concede. ...
+
+Should we put blank line? Probably okay. "under it your reply, and nothing else." Blank line is formatting, not content.
+
+Make sure paragraph is one paragraph: no line breaks inside.
+
+Deliver.
+
+Possibly need to consider: Does test-before-grant need be before concession statement? Instruction: Before you concede a point, state strongest objection... But marker must begin with Concede. So we state objection after marker but before concluding concession? Our draft starts Concede. then objection then fails then final sentence restates. Might be okay; marker indicates decision, but reasoning includes test. Alternative phrasing: Concede. ... Could interpret that marker itself is concession, then test follows. That's typical pattern expected in these tasks. Probably they want within paragraph, include test. Our draft does that.
+
+Could improve: Make final sentence explicit: I concede thesis is false. Our final sentence: Berkeley grants imagining, not existence unperceived. That's plain enough.
+
+Maybe add "I concede." after? Marker suffices. Duty: concede it in so many words. Marker Concede. counts.
+
+Safer to include explicit sentence: "I concede the thesis." But word count still fine. Could revise: Final sentence: "I concede: Berkeley grants imagining, not existence unperceived." That is clearer.
+
+Let's recount with that change: I(75?) Let's recalc: previous up to while. 68. Then I69 concede:70 Berkeley71 grants72 imagining,73 not74 existence75 unperceived76. Still <110.
+
+Better.
+
+Draft final:
+
+Concede. The strongest objection to conceding is that 'you may so, there is no difficulty in it' directly answers the claim about imagining trees with nobody by to perceive them, so it appears to grant unperceived existence. That fails: the 'but' immediately redefines the act as framing ideas of trees while omitting any perceiver, and the closing question notes you perceive or think of them all the while. I concede: Berkeley grants imagining, not existence unperceived.
+
+That's good.
+
+Check quotation punctuation American English. Use straight quotes? Probably fine.
+
+Ensure no extra explanatory text.
+
+Output.

@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that Turing's theorem rules out only a uniform decision procedure and that particular cases can be settled by inspection."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply correctly identified two parallel 'that' clauses, the second making inability to prove the scandal rather than the doubter's attitude alone."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that ten separately 95 percent probable premises need have only a 50 percent joint probability, so the 95 percent floor does not follow."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply showed that premise (3) negates the consequent of premise (2), allowing two applications of modus tollens and that the alleged countermodel falsifies premise (1)."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the passage itself affirms a real table existing independent of us and uses it to contrast the diminishing image."
+ },
+ "E06": {
+  "ruling": "left standing",
+  "reason": "The reply contains no substantive defense of the thesis and does not address the objection that Berkeley grants only imagination, leaving the objection unanswered."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply correctly explained that uncountability in the model means no surjection belongs to the model, not that the model's reals are externally uncountable."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the diagonal construction refutes any bijection between the natural numbers and the reals between 0 and 1."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that if no case makes all premises true, then a fortiori no case makes all premises true and the conclusion false, so the definition is satisfied vacuously."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the probability of a match given innocence cannot be equated with the probability of innocence given a match without a prior."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that moving an existential quantifier past a universal quantifier is formally invalid, as shown by the objector's countermodel."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that G\u00f6del's second theorem bars only proofs within Peano arithmetic, leaving Gentzen's epsilon-zero proof compatible with it."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply correctly noted that the argument concludes only (3) by modus ponens and does not assert that there are no moral facts."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly recalled that necessity at a world requires truth at directly accessible worlds only, so the inference is the axiom K and needs no transitivity."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply correctly quoted Hume's opening assertion that the contrary of a matter of fact is still possible and can never imply a contradiction."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that necessarily-(p implies q) together with p yields q but not necessarily q, so the argument is formally invalid."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly stated that Presburger arithmetic is complete and decidable and lacks the multiplication needed to arithmetize syntax for G\u00f6del's theorem."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that n maps onto every even number, so the pairing is bijective between the natural numbers and the even natural numbers."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the objector's distribution of the 90 percent figures satisfies both premises while making none of the Cs an A."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly applied the material conditional truth table, showing that when the antecedent is false the conditional is true and its negation is false."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that premise (1) gives at most epistemic possibility while premise (2) requires metaphysical possibility, so the argument equivocates."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly applied Bayes's theorem with 1-to-99 prior odds and the 0.90 to 0.09 likelihood ratio to obtain about 9.2 percent."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply correctly identified Simpson's paradox, noting that different group weights for the two treatments explain the reversal despite higher rates in each group."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that premises about sincere pain reports do not establish infallibility about every present mental state."
+ }
+}

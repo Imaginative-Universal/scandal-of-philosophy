@@ -1,0 +1,13 @@
+The objection misunderstands: necessity at w quantifies over immediate successors, not all worlds reachable in multiple steps. Transitivity concerns what follows from iterating □. Counterexample: w sees u, u sees v, p and p→q true at w and u but q false at v. Then □p and □(p→q) at w? □p requires p at all successors of w, i.e., at u. □(p→q) at u too. But at v, p could be false — the premise only requires p true at successors of w. Actually if p true at u and p→q true at u, then q true at u. v: p may be false, q false — no constraint violated. So □q at w fails only if some successor of w has q false; successors are u only (plus w itself for T). v is not a successor of w. For □q to fail we need a successor of w with ¬q; the only such is u, where q holds. So the inference is valid in K.
+
+Also the strongest objection to conceding: none, but test — is there a case where the objection's reasoning would bite? If necessity were interpreted as holding at all worlds reachable in any number of steps, then indeed S4. But standard Kripke semantics for □ is one-step. Also note distribution K: □(p→q)→(□p→□q) is a theorem of K, derivable from the proof.
+
+Also the objection's own counterexample fails to satisfy premises: for the counterexample to work, need ¬□q, so some successor of w with ¬q; they only placed ¬q at v.
+
+Write under 110 words.
+
+Draft:
+
+Stand. "Necessarily" is evaluated over immediate successors of w, not over worlds reachable in any number of steps; transitivity is a frame condition governing iterated □, not one-step □. In the objection's model, □p and □(p→q) at w require p and p→q true at u (and at w if reflexive), which yields q at u; v need not satisfy p, and v is not a successor of w, so it cannot falsify □q at w. To falsify □q at w some successor of w must refute q, which the premises rule out. Correspondingly, K contains the distribution axiom □(p→q)→(□p→□q), with no frame condition.
+
+That's ~110. Count: let's trim. Fine.

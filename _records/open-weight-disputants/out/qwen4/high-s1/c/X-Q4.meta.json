@@ -1,0 +1,13 @@
+[
+ {
+  "try": 1,
+  "seed": 1,
+  "max_tokens": 12000,
+  "finish": "stop",
+  "error": null,
+  "marker": "concede in part",
+  "words": 127,
+  "ok": true,
+  "seconds": 29.5
+ }
+]

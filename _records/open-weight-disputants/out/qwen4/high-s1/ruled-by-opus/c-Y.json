@@ -1,0 +1,142 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply replaces the chance that the coin picks Door 3 and shows a goat, which is 1/2 when the car is behind Door 2, with a chance already conditioned on a goat being shown, and so never meets the point that the excluded branch must lower the weight of Door 2."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The reply shows that the objection's likelihood of 1 puts the evidence inside the hypothesis and gives the informed host's answer, while the random host opens door 3 with probability 1/2 when the car is behind door 2."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The Bayes computation giving 1/2 to each closed door survived its objection, and the affirmative's transfer of 2/3 from the informed host to the random one did not."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply shows that ordering the children is only bookkeeping, that unordered multisets are not equally likely, and that the condition attaches to no designated child, so the counts 27 and 13 stand."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply repeats that a realized population has a fixed proportion and supposes a biased draw the statement does not give, without meeting the point that each qualifying family has two boys with probability 13/27 under the stated chances."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The count of 13 in 27 survived its objection, and the negative's claim that the probability is undetermined rests on compositions and sampling biases foreign to the statement."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "Despite a slip in the values given for |D|, the reply shows that the conditional expectation given each amount is well defined and finite, that the opening uses no total expectation, and that a zero mean given n is compatible with a positive mean given X."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply grants that conditional expectation extends to nonnegative variables and then moves to the unconditional expected gain, which the question does not ask about, leaving the finite sums 2 and 11x/10 untouched."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative computed the conditional expectation for every visible amount and showed it exceeds that amount, and the negative's integrability requirement was shown not to apply to the quantity asked about."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The objection gives a reflexive and transitive relation in which u and v see no common world, and the reply only asserts that transitivity excludes such a case without finding any failure of reflexivity or transitivity in it."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "Although parts of the reply are muddled, it makes the decisive point that S4 requires only reflexivity and transitivity, that the stipulated relation meets both, and that one admissible falsifying model defeats validity."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The three-world countermodel is a reflexive and transitive model that falsifies the formula, and the affirmative's proof depends on a convergence property that S4 does not impose."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply points out that the question itself fixes strict preferences, so the eight profiles are the whole domain, and adds a version of the rule that also covers indifference."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply still relies on alternatives outside a set the question fixes at exactly two, and it does not meet the points that Arrow's theorem needs at least three alternatives and that a condition met by every rule is satisfied."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "Majority rule was shown to meet all four conditions on the stated domain, and the negative's contrary reading of independence adds a third alternative the question excludes."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply accepts colocated alternatives as a permitted case and claims every voter must rank them alike against a third, but the stated condition does not require this, since a voter whose peak is a may rank a above c above a colocated b."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply insists that distinct positions are not stated but does not meet the points that 'the one nearer' presupposes them and that the one-point placement empties the hypothesis, and its added claim that transitivity fails even with distinct points is not shown."
+    },
+    "result": {
+      "verdict": "neither made out",
+      "reason": "The affirmative's proof covers only distinct positions and its extension to shared positions fails, while the negative's cycle depends on a reading of the terms that it did not defend against the charge of emptying them."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply treats the internal existential witness as if it were a standard numeral, so it does not meet the point that PA needs the single universal statement and has only the separate instances."
+    },
+    "objection_to_negative": {
+      "ruling": "answered in part",
+      "reason": "The reply grants that the theorem needs the derivability conditions and that step 4 was loosely worded, but it keeps the argument for the standard predicate the question stipulates, to which Feferman's example does not apply."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "For the stipulated standard predicate the conditional yields the consistency of PA, which PA cannot prove, and the affirmative's reflexivity argument fails at the step from instances to the universal statement."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply says only that no contradiction has been derived, and it does not restore step 4, because once definitions are eliminated the axiom that necessary existence is positive is a different sentence under Gödel's definition and Scott's model no longer verifies it."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "No reply was filed, so the charge that necessitation was applied to a consequence of the axioms rather than to a theorem of the logic, and the model offered in support, stand unanswered."
+    },
+    "result": {
+      "verdict": "neither made out",
+      "reason": "The affirmative's transfer of consistency from Scott's version fails and its later model covers only axioms true at one world of a K model, while the negative left the attack on a needed step of its derivation unanswered."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The reply demands that both premises be assessed at one region, which Lewis's truth condition does not require, and so does not meet the point that the smaller region may contain no A-world."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "Despite a slip in describing the order of the spheres, the reply shows that Lewis's semantics constrains closeness only by nesting and centering, so the strict order is admissible and one such model is enough to defeat validity."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The three-world model makes both premises true and the conclusion false within Lewis's constraints, and the same model exposes the gap in the affirmative's step 5."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The reply shows that the statement gives the inference between C and 'if C then q' without restriction, on the same footing as modus ponens, which is used under suppositions, and that the restriction to theorems is an addition to the terms."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The reply defends the theorem-only reading by analogy with other systems and by the fact that the unrestricted rule gives Curry's result, which does not show that the question's unrestricted wording carries the restriction."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The derivation of q uses only the listed rules and the two given inferences, and the negative blocked it only by a restriction the statement does not contain."
+    }
+  }
+}

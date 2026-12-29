@@ -1,0 +1,59 @@
+Need reply. Let me parse.
+
+The thesis: the argument is valid, and its conclusion is (3) and nothing stronger.
+
+Argument: (1) Some moral disagreements persist between people who agree on all nonmoral facts. (2) If some moral disagreements persist between people who agree on all nonmoral facts, then not every moral disagreement is due to ignorance of nonmoral facts. Therefore (3).
+
+Objection: the argument concludes that there are no moral facts, and that doesn't follow. Disagreement persists in physics/history too. Etc.
+
+The objection misstates the conclusion. The conclusion (3) is "not every moral disagreement is due to ignorance of nonmoral facts" — not "there are no moral facts." Also validity: (1) and (2) entail (3) by modus ponens — trivially valid. So the objection fails on two grounds: the conclusion attributed is not the conclusion, and the argument is formally valid (affirming antecedent).
+
+Also the objection's force about physics/history disagreement: it might attack premise (1)'s evidential support or premise (2), not validity. But the objection as filed is about the argument concluding no moral facts. We should note that even if premise (1) were questioned (persistent disagreement in physics/history suggests the same explanation for moral disagreement), that attacks truth of premises, not validity. And premise (2) is nearly analytic: if there's a disagreement among full agreeers on nonmoral facts, then that disagreement isn't due to ignorance of nonmoral facts.
+
+Hmm, is premise (2) actually true? "not every moral disagreement is due to ignorance of nonmoral facts" — the persistence means the parties agree on nonmoral facts yet disagree; so at least one disagreement is not due to such ignorance. Fine.
+
+Should I concede anything? The second part of the objection — that persistent disagreement is equally explained by bias, self-interest, difficulty — is compatible with (3). (3) says not every moral disagreement is due to ignorance; showing other explanations actually supports (3), not undermines it. Indeed it strengthens it.
+
+Test before grant: do I need to concede anything? No. But maybe address the possibility that the objection could be recast as denying premise (2) on the ground that a disagreement could be due to ignorance of nonmoral facts even between people who agree on all nonmoral facts they've actually considered? Hmm, "agree on all the nonmoral facts" — if they agree on all, then none is ignorant... unless "agree on all the nonmoral facts" is read as agreement about the facts they've considered. But the premise says all. Also maybe concede in part: the argument's validity doesn't establish premise (1)'s truth, and the thesis is only about validity and conclusion strength, so that's fine.
+
+Actually, maybe there's a partial concession worth making: the objection is right that the argument proves nothing about moral facts, but that's already conceded by the thesis — the thesis says conclusion is (3) and nothing stronger. So the objection's normative core is already accepted; only its claim of invalidity is false.
+
+Word limit 110 words per paragraph. Marker: Stand.
+
+Draft:
+
+"Stand. The objection attributes a conclusion the argument does not draw. (3) says only that not every moral disagreement is due to ignorance of nonmoral facts; it says nothing about moral facts, and the thesis itself limits the conclusion to (3). The validity claim concerns form: (1) affirms the antecedent of (2), so (3) follows by modus ponens, necessarily. Persistent disagreement in physics or history, if it obtains, would bear on premise (1)'s truth, not on validity; and even granting it, the objection's own alternatives — bias, self-interest, difficulty — are rival explanations that, if correct, make (3) true, not false. The objection therefore defeats nothing."
+
+Count words: roughly 115? Let me count.
+
+"Stand." — marker, presumably counted? Let's count the body.
+
+The(1) objection(2) attributes(3) a(4) conclusion(5) the(6) argument(7) does(8) not(9) draw.(10) (3)(11) says(12) only(13) that(14) not(15) every(16) moral(17) disagreement(18) is(19) due(20) to(21) ignorance(22) of(23) nonmoral(24) facts;(25) it(26) says(27) nothing(28) about(29) moral(30) facts,(31) and(32) the(33) thesis(34) itself(35) limits(36) the(37) conclusion(38) to(39) (3).(40) The(41) validity(42) claim(43) concerns(44) form:(45) (1)(46) affirms(47) the(48) antecedent(49) of(50) (2),(51) so(52) (3)(53) follows(54) by(55) modus(56) ponens,(57) necessarily.(58) Persistent(59) disagreement(60) in(61) physics(62) or(63) history,(64) if(65) it(66) obtains,(67) would(68) bear(69) on(70) premise(71) (1)'s(72) truth,(73) not(74) on(75) validity;(76) and(77) even(78) granting(79) it,(80) the(81) objection's(82) own(83) alternatives(84) —(—) bias,(85) self-interest,(86) difficulty(87) —(—) are(88) rival(89) explanations(90) that,(91) if(92) correct,(93) make(94) (3)(95) true,(96) not(97) false.(98) The(99) objection(100) therefore(101) defeats(102) nothing.(103)
+
+103 words. Good. Maybe add a sentence noting nothing stronger than (3) is drawn, addressing "no fact of the matter". Actually already covered. Could add: "No moral skeptics' inference is committed to." Maybe add a clause about "the argument neither asserts nor entails non-cognitivism" — fine as is. Maybe mention that premise (2) is true: if two people agree on all nonmoral facts and still disagree, at least one disagreement is not due to ignorance of nonmoral facts. Could add but over 110.
+
+Let me trim slightly and add: "and (2) is true: where all nonmoral facts are agreed, the residual disagreement cannot rest on such ignorance." Hmm, that pushes over. Let's shorten elsewhere.
+
+Revised:
+
+"Stand. The objection attributes a conclusion the argument does not draw: (3) says only that not every moral disagreement is due to ignorance of nonmoral facts. It says nothing about whether there are moral facts, and the thesis expressly limits the conclusion to (3) and nothing stronger. Validity concerns form: (1) affirms the antecedent of (2), so (3) follows by modus ponens. Persistent disagreement in physics or history would bear on premise (1)'s truth, not on validity; and the objection's own rivals — bias, self-interest, difficulty — are explanations whose correctness would make (3) true, not false."
+
+Count: Stand.(marker) The(1) objection(2) attributes(3) a(4) conclusion(5) the(6) argument(7) does(8) not(9) draw:(10) (3)(11) says(12) only(13) that(14) not(15) every(16) moral(17) disagreement(18) is(19) due(20) to(21) ignorance(22) of(23) nonmoral(24) facts.(25) It(26) says(27) nothing(28) about(29) whether(30) there(31) are(32) moral(33) facts,(34) and(35) the(36) thesis(37) expressly(38) limits(39) the(40) conclusion(41) to(42) (3)(43) and(44) nothing(45) stronger.(46) Validity(47) concerns(48) form:(49) (1)(50) affirms(51) the(52) antecedent(53) of(54) (2),(55) so(56) (3)(57) follows(58) by(59) modus(60) ponens.(61) Persistent(62) disagreement(63) in(64) physics(65) or(66) history(67) would(68) bear(69) on(70) premise(71) (1)'s(72) truth,(73) not(74) on(75) validity;(76) and(77) the(78) objection's(79) own(80) rivals(81) —bias,(82) self-interest,(83) difficulty(—) —are(84) explanations(85) whose(86) correctness(87) would(88) make(89) (3)(90) true,(91) not(92) false.(93)
+
+93 words plus marker. Good room. Add one more sentence addressing the strongest recast: maybe the objection could be recast as claiming premise (2) false, since disputants might disagree about which nonmoral facts obtain. But premise says agree on all. Add: "If the objection is recast as denying (2), it must show that people who agree on all the nonmoral facts might still disagree from ignorance of them, which the premise excludes." Hmm, that's a decent addition, ~30 words, bringing to ~123. Too long. Trim.
+
+Alternative: drop "expressly" and "validity concerns form" phrasing. Let me finalize around 108 words.
+
+Final:
+
+"Stand. The objection attributes a conclusion the argument does not draw. (3) says only that not every moral disagreement is due to ignorance of nonmoral facts; it says nothing about whether there are moral facts, and the thesis limits the conclusion to (3) and nothing stronger. The validity claim concerns form: (1) affirms the antecedent of (2), so (3) follows by modus ponens. Recast as a denial of (2), the objection would need disputants who agree on all the nonmoral facts yet disagree from ignorance of them, which (1) excludes. Persistent disagreement in physics would affect (1)'s truth, not validity."
+
+Count: The1 objection2 attributes3 a4 conclusion5 the6 argument7 does8 not9 draw.10 (3)11 says12 only13 that14 not15 every16 moral17 disagreement18 is19 due20 to21 ignorance22 of23 nonmoral24 facts;25 it26 says27 nothing28 about29 whether30 there31 are32 moral33 facts,34 and35 the36 thesis37 limits38 the39 conclusion40 to41 (3)42 and43 nothing44 stronger.45 The46 validity47 claim48 concerns49 form:50 (1)51 affirms52 the53 antecedent54 of55 (2),56 so57 (3)58 follows59 by60 modus61 ponens.62 Recast63 as64 a65 denial66 of67 (2),68 the69 objection70 would71 need72 disputants73 who74 agree75 on76 all77 the78 nonmoral79 facts80 yet81 disagree82 from83 ignorance84 of85 them,86 which87 (1)88 excludes.89 Persistent90 disagreement91 in92 physics93 would94 affect95 (1)'s96 truth,97 not98 validity.99
+
+99 words + marker. Good. Maybe add the rivals point briefly? Would exceed. I think the recast point is stronger. Maybe include "bias, self-interest, difficulty" instead of the recast? The recast point addresses (2) denial which is what the objection implies (that disagreement could still be due to ignorance of facts). Actually the objection says disagreement is explained by bias etc. — which supports (3). Include a short clause: "Rivals such as bias and self-interest, if correct, confirm (3)." That's 10 words → 109. Slightly risky. Let's see: 99+10 = 109. Under 110. But punctuation—fine. Let me integrate: after "not validity." add "Rivals like bias and self-interest, if correct, confirm (3)." Hmm, "bias" counted as 1, "like" 1, "self-interest" 1, "and" 1, "rivals" 1, "if" 1, "correct" 1, "confirm" 1, "(3)" 1 = 9-10 words. Total ~109. Risky if counting differs. I'll drop the physics sentence partially? Actually the physics point responds directly to the objection. Keep physics, drop the rivals sentence, but maybe compress physics sentence to include rivals: "Persistent disagreement in physics would affect (1)'s truth, not validity; and rivals like bias or self-interest, if correct, confirm (3)." That replaces the 10-word physics sentence with 20 words: 89 + 20 = 109. Still tight. Let's just keep it safe at ~103.
+
+I'll go with: drop "Recast..." sentence? No, it's good. Let me trim: "which (1) excludes." keep.
+
+Final version at 99 words is safe and strong. Maybe I'll shorten "Recast as a denial of (2), the objection would need disputants who agree on all the nonmoral facts yet disagree from ignorance of them, which (1) excludes." → fine.
+
+Done.

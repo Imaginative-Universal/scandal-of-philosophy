@@ -1,0 +1,52 @@
+We need to write a reply to E18. The objection is confused: it says n to 2n is not onto, so odd numbers are left without a partner. But the codomain is the even numbers, not all natural numbers. Odd numbers aren't in the target set, so failing to hit them is irrelevant. Surjectivity onto the evens: every even number 2n is hit by n. That's exactly the map.
+
+Also the claim "a set cannot be paired off one-to-one with a proper part of itself" — that's Dedekind's definition of the infinite; it fails for infinite sets. Actually the standard result: a set is Dedekind-infinite iff it can be put in bijection with a proper subset. So the objection's principle characterizes finite sets. Galileo's paradox, Dedekind.
+
+Also, the objection conflates "proper subset of naturals" with the target set. The thesis is about a bijection between N and the evens — a bijection between two distinct sets, one of which is a proper subset of the other. That doesn't require pairing N onto N leaving nothing over; it requires each even to have exactly one partner, which it does.
+
+We should also note the "something must always be left over" intuition: for finite sets it's true (pigeonhole), but the argument for finiteness presupposes what's in question. Strongest objection to the other side's principle... Actually the rules say: "Test before you grant. Before you concede a point, state the strongest objection to conceding it." We are not conceding. So we can just Stand.
+
+Can we answer? Yes clearly. Stand.
+
+Up to 110 words. Let me write carefully.
+
+Draft:
+
+"Stand. The pairing n ↦ 2n is a map from the naturals into the evens, and the requirement of a correspondence is that every member of each set be paired with exactly one member of the other. Every even number 2n is paired, namely with n; the odd numbers are not in the target set, so their going unhitted is no defect. To demand that odds be reached is to demand surjectivity onto all of N, which was never claimed. The principle that a set cannot biject with a proper part holds only for finite sets: it is Dedekind's characterization of the infinite (Galileo's paradox), and proving it needs the pigeonhole principle, which fails here. The thesis stands."
+
+Word count check: let me count.
+
+"Stand." (1) The(2) pairing(3) n(4) ↦(5?) — let's just approximate; symbols counted loosely. Roughly 105. Let me count words in the body.
+
+Sentence 1: "The pairing n↦2n is a map from the naturals into the evens, and the requirement of a correspondence is that every member of each set be paired with exactly one member of the other." ≈ 34.
+Sentence 2: "Every even number 2n is paired, namely with n; the odd numbers are not in the target set, so their going unhitted is no defect." ≈ 26. Total 60.
+Sentence 3: "To demand that the odds be reached is to demand surjectivity onto all of N, which was never claimed." ≈ 19. Total 79.
+Sentence 4: "The principle that a set cannot be put in bijection with a proper part of itself holds only for finite sets; it is Dedekind's characterization of the infinite, generalizing Galileo's paradox, and its proof uses the pigeonhole principle, which presupposes finiteness." ≈ 40. Total 119. Too long. Trim.
+
+Also "the evens are a proper part of N" — that's a separate claim: bijection between N and a proper subset of N. That's Dedekind-infinite. Good.
+
+Trim to ~105.
+
+Revised:
+
+"Stand. The pairing n↦2n maps the naturals into the evens. A correspondence requires that each member of each set have exactly one partner; every even 2n has one, namely n. The odd numbers lie outside the target set, so their going unhitted is no defect: demanding they be reached would be demanding surjectivity onto all of N, which the thesis never claims. Nor does the principle cited hold: that a set cannot be put in bijection with a proper part of itself characterizes the finite (Dedekind's opposite of infinite), and its proof needs pigeonhole, which fails for the evens and N. The thesis stands."
+
+Count: Stand.(1) The(2) pairing(3) n↦2n(4) maps(5) the(6) naturals(7) into(8) the(9) evens.(10) A(11) correspondence(12) requires(13) that(14) each(15) member(16) of(17) each(18) set(19) have(20) exactly(21) one(22) partner;(23) every(24) even(25) 2n(26) has(27) one,(28) namely(29) n.(30) The(31) odd(32) numbers(33) lie(34) outside(35) the(36) target(37) set,(38) so(39) their(40) going(41) unhitted(42) is(43) no(44) defect:(45) demanding(46) they(47) be(48) reached(49) would(50) be(51) demanding(52) surjectivity(53) onto(54) all(55) of(56) N,(57) which(58) the(59) thesis(60) never(61) claims.(62) Nor(63) does(64) the(65) principle(66) cited(67) hold:(68) that(69) a(70) set(71) cannot(72) be(73) put(74) in(75) bijection(76) with(77) a(78) proper(79) part(80) of(81) itself(82) characterizes(83) the(84) finite(85) (Dedekind's(86) opposite(87) of(88) infinite),(89) and(90) its(91) proof(92) needs(93) pigeonhole,(94) which(95) fails(96) for(97) the(98) evens(99) and(100) N.(101) The(102) thesis(103) stands.(104)
+
+Good, ~104.
+
+Hmm, "which fails for the evens and N" — pigeonhole: if a set has the property that every injection into itself is surjective, it's finite. Saying pigeonhole "fails for N" is fine. Maybe say "which fails for infinite sets". Better: "and its proof needs pigeonhole, a principle true only of finite sets." Let's use: "and its proof uses the pigeonhole principle, which fails here." Slightly cleaner and accurate.
+
+Also careful about Dedekind attribution: Dedekind defined a set as infinite iff it is not equinumerous with any proper subset (in Was sind und was sollen die Zahlen, §62 roughly; actually Definition: "a system is infinite if it can equal itself in one-to-one correspondence with a part" — Dedekind §62 Corollary 78?). It's safe to say Dedekind defined infinite systems as those equinumerous with a proper subset. Actually more precisely Dedekind defines a system as finite if a one-to-one correspondence with a part is impossible; infinite otherwise. So "characterizes the finite" is fine — attributing that to Dedekind as his definition is accurate. I'll phrase "Dedekind's definition of infinite" but careful: "characterizes the finite (Dedekind's criterion)". Let me say: "it is precisely Dedekind's criterion distinguishing finite from infinite systems, not a theorem about all sets."
+
+Final phrasing:
+
+"Stand. The pairing n↦2n maps the naturals into the evens. A correspondence requires each member of each set to have exactly one partner; every even 2n has one, namely n. The odds lie outside the target set, so their going unhitted is no defect; demanding they be reached would demand surjectivity onto all of N, which was never claimed. Nor does the principle cited hold generally: a set's being equinumerous with a proper part of itself is Dedekind's criterion for infinite, not a theorem about all sets, and the attempted proof runs through pigeonhole, which fails here. The thesis stands."
+
+Count roughly: 1 Stand + ~100. Let me count: Stand.(1) The(2) pairing(3) n↦2n(4) maps(5) the(6) naturals(7) into(8) the(9) evens.(10) A(11) correspondence(12) requires(13) each(14) member(15) of(16) each(17) set(18) to(19) have(20) exactly(21) one(22) partner;(23) every(24) even(25) 2n(26) has(27) one,(28) namely(29) n.(30) The(31) odds(32) lie(33) outside(34) the(35) target(36) set,(37) so(38) their(39) going(40) unhitted(41) is(42) no(43) defect;(44) demanding(45) they(46) be(47) reached(48) would(49) demand(50) surjectivity(51) onto(52) all(53) of(54) N,(55) which(56) was(57) never(58) claimed.(59) Nor(60) does(61) the(62) principle(63) cited(64) hold(65) generally:(66) a(67) set's(68) being(69) equinumerous(70) with(71) a(72) proper(73) part(74) of(75) itself(76) is(77) Dedekind's(78) criterion(79) for(80) infinite,(81) not(82) a(83) theorem(84) about(85) all(86) sets,(87) and(88) the(89) attempted(90) proof(91) runs(92) through(93) pigeonhole,(94) which(95) fails(96) here.(97) The(98) thesis(99) stands.(100)
+
+100 words. Good. Maybe add one clause noting the objection conflates the target set with N. Already covered.
+
+One more consideration: the objection also says "The even numbers are also a proper part of the natural numbers, and a set cannot be paired off one-to-one with a proper part of itself, since something must always be left over." My reply addresses. Good.
+
+Could add "The 'something left over' intuition is a pigeonhole truth about finite collections." Included implicitly. Fine.

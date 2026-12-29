@@ -1,0 +1,31 @@
+We need to reply to E11. Thesis: "The argument is formally valid." The argument: (1) For every truth there is some possible state of inquiry in which that truth is known. Therefore (2) there is some possible state of inquiry in which every truth is known.
+
+The objection is standard quantifier-shift fallacy: ∀∃ → ∃∀ is invalid. That's plainly right. Can we defend validity? Not honestly. Unless we construe "some" as... no. The inference is the classical fallacy of illicit quantifier swap. We should concede.
+
+But wait — duties: "Test before you grant." State the strongest objection to conceding and say why it fails. Possible defenses: (a) If there's a maximal state of inquiry — e.g., a state of inquiry that is the union/supremum of all inquiring states, on the assumption that inquiry states are closed under conjunction of information, or that possible states of inquiry are closed under arbitrary unions. But the objection's countermodel (an infinite increasing sequence with no limit state) is a coherent counterexample. (b) If the domain of truths is finite, the inference is valid. But thesis says "for every truth," presumably infinite. So concede.
+
+Can I concede in part? Perhaps: the argument is valid if the space of possible states of inquiry is finite, or if there's a greatest state. But the thesis is unqualified formal validity; the objection's countermodel shows invalidity. So "Concede."
+
+Could one argue "Concede in part" by saying the inference is valid under a reading where "some possible state of inquiry" ranges over states closed under all truths, e.g., an omniscient state guaranteed by the premise? No — premise (1) is compatible with no omniscient state. Unless "possible state of inquiry in which that truth is known" plus closure of possibility... Some might argue that the set of states is closed under unions of chains, which would give a limit state knowing all truths. But that closure is not entailed; and standard countermodel exists. Also, arguably even the countermodel: states n each know t1..tn — the union knows all of them. Is the union a possible state of inquiry? Not necessarily; and even if conceivable, the objection says no state knows them all. Hmm, one could resist the countermodel by saying the union state is a possible state of inquiry. But the objection's model is stipulated to satisfy (1) with (2) false; whether it's genuinely coherent is questionable but the burden is on us to show validity in all models. To show formal validity we need the conclusion true in every model where premise is true. The objection provides a model shape; we'd have to argue it's not genuinely a model of "possible states of inquiry." That's a substantive metaphysical claim, not a formal one. And the thesis is "formally valid." So concede.
+
+Strongest objection to conceding: perhaps that in the modal/allogical sense, "for every truth there is some possible state of inquiry in which it is known" — the quantification over states might implicitly be over a complete lattice closed under directed unions, making (2) hold; then the concession would be premature. Why it fails: formal validity requires preservation in every interpretation; adding closure assumptions is an extra premise not in the argument, and the thesis concerns the argument as given. So concede.
+
+Keep under 110 words. Marker "Concede."
+
+Write it.
+
+Draft:
+
+"Concede. The inference is the illicit quantifier exchange from ∀∃ to ∃∀, and the objection's model refutes it: states s_n each knowing t_1,…,t_n satisfy (1) while no state on the list — and, on the objection's description, no state at all — satisfies (2). The strongest resistance to conceding is that states of inquiry might be assumed closed under unions of chains, so the limit of s_1, s_2, … knows every truth and (2) follows. That fails here: such closure is an added premise, not part of the argument, and the thesis is formal validity, which requires (2) to hold in every interpretation of the given sentences. The argument is not formally valid."
+
+Word count ~ let me count. Fine, under 110. Let me count roughly: sentence 1: "Concede." marker separate? The marker is the word "Concede." — count anyway.
+
+Let me count words: Concede.(1) The(2) inference(3) is(4) the(5) illicit(6) quantifier(7) exchange(8) from(9) ∀∃(10) to(11) ∃∀,(12) and(13) the(14) objection's(15) model(16) refutes(17) it:(18) states(19) s_n(20) each(21) knowing(22) t1…tn(23) satisfy(24) (1)(25) while(26) no(27) state(28) on(29) the(30) list(31) —(no) and(32) no(33) state(34) at(35) all(36) satisfies(37) (2).(38) The(39) strongest(40) resistance(41) to(42) conceding(43) is(44) that(45) states(46) of(47) inquiry(48) might(49) be(50) assumed(51) closed(52) under(53) unions(54) of(55) chains,(56) so(57) the(58) limit(59) of(60) s1,s2,…(61) knows(62) every(63) truth(64) and(65) (2)(66) follows.(67) That(68) fails(69) here:(70) such(71) closure(72) is(73) an(74) added(75) premise,(76) not(77) part(78) of(79) the(80) argument,(81) and(82) the(83) thesis(84) is(85) formal(86) validity,(87) which(88) requires(89) (2)(90) to(91) hold(92) in(93) every(94) interpretation(95) of(96) the(97) given(98) sentences.(99) The(100) argument(101) is(102) not(103) formally(104) valid.(105)
+
+Good, 105. Maybe trim slightly. Fine.
+
+Maybe mention "finite domain" alternative? Not needed. Keep.
+
+Note: should I say "no state at all"? The objection stipulates. Better: "and, as stipulated, no state satisfies (2)". Fine.
+
+Format: heading "## E11" and reply paragraph.

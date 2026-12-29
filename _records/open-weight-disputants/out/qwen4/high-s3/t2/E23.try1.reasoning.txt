@@ -1,0 +1,31 @@
+We need to check the arithmetic. Small stones: A 81/87? Wait, the classic kidney stone data (Charig et al.): Treatment A open: small 81/87 (93%), large 192/263 (73%), total 273/350 (78%). Treatment B: small 234/270 (87%), large 55/80 (69%), total 289/350 (83%). Yes that's the standard example.
+
+The objection claims: overall rate is a weighted average of group rates; if A's rate exceeds B's in both groups, A's average must be larger whatever the weights. That's false: weighted averages with different weights. A's weight on small stones is 87/350 = 0.249; B's is 270/350 = 0.771. So different weights. The comparison of weighted averages requires same weights. With different weights, aggregation can reverse (Simpson's paradox). So the objection's premise is false.
+
+Also check arithmetic: 81+192 = 273 ✓, 87+263 = 350 ✓. 234+55 = 289 ✓, 270+80 = 350 ✓. 273/350 = 0.78 ✓. 289/350 = 0.8257 ≈ 83% ✓. 81/87 = 0.931 ✓. 234/270 = 0.8667 ≈ 87% ✓. 192/263 = 0.730 ✓. 55/80 = 0.6875 ≈ 69% ✓.
+
+So the objection is answered. Stand.
+
+Let me write a crisp reply. Mention that the claim "average of two larger numbers must be larger" only holds with common weights; here weights differ. Compute: A's weights: small 87/350 = 0.249, large 263/350 = 0.751. B's: small 270/350 = 0.771, large 80/350 = 0.229. A's overall is dominated by large stones where its margin is small (4 pts) and B's is dominated by small stones where A's margin is 6 pts... hmm, actually the reversal is driven by confounding: A treated more severe cases.
+
+Verify with common weights: if both weighted at, e.g., 50/50: A = (0.931+0.730)/2 = 0.8305; B = (0.867+0.688)/2 = 0.777. So A higher. Good—shows reversal purely from weights.
+
+Word limit 110. Write.
+
+Draft:
+
+"Stand. The objection's key premise is false. An overall rate is a weighted average of group rates, but the weights need not match. A's weights are 87/350 = 0.25 on small stones and 0.75 on large; B's are 0.77 and 0.23. Comparing two weighted averages, each with different weights, proves nothing; only with common weights does the stated inference hold. With weights 1/2, 1/2 A gives 0.83, B 0.78. The arithmetic is correct: 81+192 = 273, 87+263 = 350; 234+55 = 289, 270+80 = 350; and each percentage matches its fraction. This is Simpson's paradox, documented by S. Simpson (1951) and in kidney-stone form by Charig et al. (1986): A was given the harder cases."
+
+Check "A gave 0.83, B 0.78" — A = 0.8305, B = 0.7773 → 0.83 vs 0.78. Fine.
+
+Should I cite Charig? The data is from Charig et al., "Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy," BMJ 1986. Actually that paper is about ESWL vs PCNL vs open surgery. The A/B two-treatment example... Hmm. The classic Simpson's paradox kidney stone example is often attributed to Charig et al. 1986 with treatment A = open surgery vs B = percutaneous? Actually the commonly cited version: "Treatment A" and "Treatment B" from a study of kidney stone treatments, reported in the BMJ paper by Charig et al. The two treatments compared were open surgery vs percutaneous nephrolithotomy? Hmm, I'm not fully certain. To be safe, avoid attributing the specific table. I could say "the classic Simpson's paradox illustration (Simpson 1951; Bickel et al. 1975)". Safer: just cite Simpson 1951 as the name of the phenomenon and not attribute the data. Let me drop Charig.
+
+Word count: let me count final draft.
+
+Final ~105 words. Let's count:
+
+"Stand.(1) The(2) objection's(3) key(4) premise(5) is(6) false.(7) An(8) overall(9) rate(10) is(11) a(12) weighted(13) average(14) of(15) group(16) rates,(17) but(18) the(19) weights(20) need(21) not(22) match.(23) A's(24) weights(25) are(26) 87/350(27) = 0.25(28) on(29) small(30) stones(31) and(32) 0.75(33) on(34) large;(35) B's(36) are(37) 0.77(38) and(39) 0.23.(40) Only(41) with(42) common(43) weights(44) does(45) the(46) stated(47) inference(48) hold;(49) with(50) weights(51) ½–½(52) A(53) gives(54) 0.83,(55) B(56) 0.78.(57) The(58) totals(59) are(60) right:(61) 81+192=273,(62) 87+263=350;(63) 234+55=289,(64) 270+80=350,(65) and(66) each(67) percentage(68) matches(69) its(70) fraction.(71) So(72) the(73) table(74) is(75) not(76) impossible;(77) it(78) is(79) Simpson's(80) paradox,(81) named(82) by(83) S.(84) Simpson(85) (1951).(86) A(87) was(88) given(89) the(90) larger,(91) harder(92) stones,(93) so(94) its(95) overall(96) figure(97) is(98) depressed(99) by(100) case(101) mix,(102) not(103) by(104) arithmetic.(105)"
+
+Good, 105.
+
+Maybe add "the thesis reports a real reversal, not an error." Fine as is.

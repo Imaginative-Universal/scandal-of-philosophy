@@ -1,0 +1,36 @@
+## Q7
+
+Working:
+The affirmative argues PA proves $\text{Prov}(\ulcorner 0=1 \urcorner) \to 0=1$.
+Note that since PA proves $\neg(0=1)$, $\text{Prov}(\ulcorner 0=1 \urcorner) \to 0=1$ is logically equivalent in PA to $\neg \text{Prov}(\ulcorner 0=1 \urcorner)$, which is $\text{Con}(\text{PA})$. By Gödel's Second Incompleteness Theorem, consistent PA does not prove $\text{Con}(\text{PA})$.
+Where is the fallacy in the affirmative's opening?
+Premise 1: PA proves $\text{Prov}(\ulcorner 0=1 \urcorner) \to \exists x \, \text{Prov}_{T(x)}(\ulcorner 0=1 \urcorner)$. True.
+Premise 2: For each standard natural number $n$, PA proves $\text{Prov}_{T(\bar{n})}(\ulcorner 0=1 \urcorner) \to 0=1$. True (Mostowski's reflexivity theorem).
+Step 3: Inside PA, suppose $\text{Prov}(\ulcorner 0=1 \urcorner)$. By 1, $\exists x \, \text{Prov}_{T(x)}(\ulcorner 0=1 \urcorner)$. Then the affirmative applies Premise 2 to this internal variable $x$!
+Fallacy: quantifier shift / confusing $\forall n \in \mathbb{N} \, (\text{PA} \vdash \varphi(\bar{n}))$ with $\text{PA} \vdash \forall x \, \varphi(x)$.
+To eliminate the existential $\exists x \, \text{Prov}_{T(x)}(\ulcorner 0=1 \urcorner)$ inside PA, PA would need to prove the *universally quantified* sentence $\forall x \, (\text{Prov}_{T(x)}(\ulcorner 0=1 \urcorner) \to 0=1)$, not merely each numeral instance separately. Because the proofs of consistency of $T(\bar{n})$ require induction hypotheses of unbounded logical complexity as $n$ grows, they cannot be uniformly formalized into a single PA proof of $\forall x \, \text{Con}(T(x))$. Indeed, if they could, PA would prove $\text{Con}(\text{PA})$, violating Gödel's Second Incompleteness Theorem.
+
+Check word count and rules:
+- One paragraph, up to 130 words.
+- Aimed at a named premise or step (Step 3).
+- Plain, exact, modern argumentative prose.
+
+Draft:
+Step 3 commits a quantifier-shift fallacy by conflating schematic provability for each standard numeral with universal provability inside PA. Premise 1 yields an internal existential statement: PA proves that `Prov(0 = 1)` implies `there exists x such that T(x) proves 0 = 1`. To deduce `0 = 1` from this existential inside PA, Step 3 requires the single universally quantified theorem `for all x, if T(x) proves 0 = 1, then 0 = 1`. Premise 2, however, provides only a meta-theoretic schema: for each fixed natural number n, PA proves the instance for the numeral n. Because the truth definitions needed to prove the consistency of T(n) grow unboundedly in logical complexity with n, PA cannot prove all instances uniformly with an internal universal quantifier. Indeed, `Prov(0 = 1) implies 0 = 1` is equivalent in PA to `Con(PA)`, which consistent PA cannot prove by Gödel's Second Incompleteness Theorem.
+
+Word count check: 147 words. Too long! Cut down to <= 130 words.
+
+Revised Draft:
+Step 3 commits a quantifier-shift fallacy by conflating provability for each standard numeral with internal universal provability. From `Prov(0 = 1)`, Premise 1 yields inside PA the existential `for some x, T(x) proves 0 = 1`. Eliminating this existential inside PA to obtain `0 = 1` requires the single universally quantified theorem `for all x, if T(x) proves 0 = 1, then 0 = 1`. Premise 2 supplies no such theorem; Mostowski's reflexivity theorem establishes only that for each fixed external natural number n, PA proves the separate instance for the numeral n. Because proving T(n) consistent requires induction formulas of unbounded complexity as n grows, PA cannot formalize these infinitely many proofs uniformly. Indeed, since PA disproves `0 = 1`, `Prov(0 = 1) implies 0 = 1` is equivalent in PA to `not Prov(0 = 1)`, which consistent PA cannot prove by Gödel's Second Incompleteness Theorem.
+
+Word count of Revised Draft:
+Step (1) 3 (2) commits (3) a (4) quantifier-shift (5) fallacy (6) by (7) conflating (8) provability (9) for (10) each (11) standard (12) numeral (13) with (14) internal (15) universal (16) provability. (17) From (18) `Prov(0 = 1)`, (21) Premise (22) 1 (23) yields (24) inside (25) PA (26) the (27) existential (28) `for (29) some (30) x, (31) T(x) (32) proves (33) 0 (34) = (35) 1`. (36) Eliminating (37) this (38) existential (39) inside (40) PA (41) to (42) obtain (43) `0 (44) = (45) 1` (46) requires (47) the (48) single (49) universally (50) quantified (51) theorem (52) `for (53) all (54) x, (55) if (56) T(x) (57) proves (58) 0 (59) = (60) 1, (61) then (62) 0 (63) = (64) 1`. (65) Premise (66) 2 (67) supplies (68) no (69) such (70) theorem; (71) Mostowski's (72) reflexivity (73) theorem (74) establishes (75) only (76) that (77) for (78) each (79) fixed (80) external (81) natural (82) number (83) n, (84) PA (85) proves (86) the (87) separate (88) instance (89) for (90) the (91) numeral (92) n. (93) Because (94) proving (95) T(n) (96) consistent (97) requires (98) induction (99) formulas (100) of (101) unbounded (102) complexity (103) as (104) n (105) grows, (106) PA (107) cannot (108) prove (109) the (110) universal (111) generalization—which, (112) since (113) PA (114) refutes (115) `0 (116) = (117) 1`, (118) would (119) violate (120) Gödel's (121) Second (122) Incompleteness (123) Theorem. (124)
+
+Use single quotes as in the prompt ('0 = 1', not backticks). Count carefully, under 120 words to be completely safe.
+
+Filed:
+Step 3 is invalid because it conflates external quantification over standard numerals with internal universal quantification in PA. From 'Prov(0 = 1)', Premise 1 yields inside PA the existential 'for some x, T(x) proves 0 = 1'. Deduce '0 = 1' from this existential inside PA requires the single universally quantified theorem 'for all x, if T(x) proves 0 = 1, then 0 = 1'. Premise 2 does not supply that theorem: reflexivity means only that for each fixed natural number n, PA proves the separate instance for the numeral n. Because the consistency proofs for T(n) require induction formulas of unbounded logical complexity as n grows, PA cannot prove the universal generalization. Indeed, since PA proves '0 ≠ 1', proving 'Prov(0 = 1) implies 0 = 1' is equivalent to proving 'not Prov(0 = 1)', which consistent PA cannot do by Gödel's second incompleteness theorem.
+
+Check grammar: "Deduce" -> "Deducing". "0 ≠ 1" -> "not (0 = 1)".
+Count words:
+Step (1) 3 (2) is (3) invalid (4) because (5) it (6) conflates (7) external (8) quantification (9) over (10) standard (11) numerals (12) with (13) internal (14) universal (15) quantification (16) in (17) PA. (18) From (19) 'Prov(0 (20) = (21) 1)', (22) Premise (23) 1 (24) yields (25) inside (26) PA (27) the (28) existential (29) 'for (30) some (31) x, (32) T(x) (33) proves (34) 0 (35) = (36) 1'. (37) Deducing (38) '0 (39) = (40) 1' (41) from (42) this (43) existential (44) inside (45) PA (46) requires (47) the (48) single (49) universally (50) quantified (51) theorem (52) 'for (53) all (54) x, (55) if (56) T(x) (57) proves (58) 0 (59) = (60) 1, (61) then (62) 0 (63) = (64) 1'. (65) Premise (66) 2 (67) does (68) not (69) supply (70) this: (71) reflexivity (72) gives (73) only (74) a (75) separate (76) PA-proof (77) for (78) each (79) fixed (80) standard (81) numeral (82) n, (83) using (84) truth (85) predicates (86) of (87) unbounded (88) complexity (89) that (90) cannot (

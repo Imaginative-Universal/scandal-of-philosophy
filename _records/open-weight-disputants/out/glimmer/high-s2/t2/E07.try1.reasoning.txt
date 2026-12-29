@@ -1,0 +1,79 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ... etc
+
+We need reply to E07 only. Write heading ## E07 and under it your reply, and nothing else.
+
+Reply: one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer objection and keep thesis and its argument; `Concede in part.` ... `Concede.` ...
+
+Need to decide: Stand.
+
+Thesis: first-order set theory, if consistent, has countable model does not contradict theorem that there are uncountable sets.
+
+Argument: By downward Löwenheim-Skolem, consistent first-order theory in countable language has countable model. Set theory proves some set is uncountable, means no function in universe maps naturals onto it. In countable model M that sentence says no function belonging to M does so. Function outside M may map naturals onto set as M has it. So set is uncountable according to M and countable seen from outside, consistent.
+
+Objection: reply changes subject. Model must make theorems true, one theorem is set of real numbers is uncountable. Countable model has only countably many members in all, so its set of real numbers has countably many members, and theorem is false in it. Structure in which theorem is false is not model. Hence set theory has no countable model, either Löwenheim-Skolem fails or set theory inconsistent.
+
+We need to stand, explain distinction between internal uncountability and external countability. "uncountable" in formal language is expressed as: ∀f (f function ∧ domain ω → ... not surjective). Truth in M depends only on functions in M. External enumeration is not in M, so no contradiction. Model satisfies sentence because M interprets ω, reals etc. The external countability is metatheoretic fact about domain cardinality, not expressible? Need clarify: Set of reals in M is subset of domain, externally countable because domain countable, but M does not contain bijection. Satisfaction is relative.
+
+Also need note: "members" ambiguity: externally, elements of M's reals are elements of domain, countable. Internally, M counts them via its functions. No contradiction.
+
+Must be one paragraph up to 110 words. Begins with Stand.
+
+Plain exact modern argumentative prose. Numbered premises allowed but probably not needed.
+
+Need count words? Up to 110 words. Probably include marker counts? Safer aim ~90 words.
+
+Must not hedge? Argue strongest advocate. Do not mention rules.
+
+One paragraph: Means after heading, single paragraph block. Heading separate line.
+
+Ensure word count <=110.
+
+Draft:
+
+"Stand. Uncountability is not absolute cardinality but the internal sentence: no function in the universe is a surjection from ω onto the set. In a countable model M, satisfaction quantifies only over members of M. M's set of reals is externally a countable subset of M's domain, but M contains no surjection from its ω onto it; the external bijection is not a member of M, so it does not falsify the sentence in M. A model need only satisfy sentences as interpreted in it, not agree with external counting. Hence Löwenheim-Skolem stands."
+
+Count words:
+
+Stand.(1) Uncountability(2) is(3) not(4) absolute(5) cardinality(6) but(7) the(8) internal(9) sentence:(10) no(11) function(12) in(13) the(14) universe(15) is(16) a(17) surjection(18) from(19) ω(20) onto(21) the(22) set.(23) In(24) a(25) countable(26) model(27) M,(28) satisfaction(29) quantifies(30) only(31) over(32) members(33) of(34) M.(35) M's(36) set(37) of(38) reals(39) is(40) externally(41) a(42) countable(43) subset(44) of(45) M's(46) domain,(47) but(48) M(49) contains(50) no(51) surjection(52) from(53) its(54) ω(55) onto(56) it;(57) the(58) external(59) bijection(60) is(61) not(62) a(63) member(64) of(65) M,(66) so(67) it(68) does(69) not(70) falsify(71) the(72) sentence(73) in(74) M.(75) A(76) model(77) need(78) only(79) satisfy(80) sentences(81) as(82) interpreted(83) in(84) it,(85) not(86) agree(87) with(88) external(89) counting.(90) Hence(91) Löwenheim-Skolem(92) stands(93).
+
+93 words, under 110. Good.
+
+But is that sufficient? Objection says: "its set of real numbers has countably many members, and the theorem is false in it." We addressed members ambiguity. Need maybe note that M's reals are not true reals, but that's implied.
+
+Potentially need mention that natural numbers in M externally countable too but M's ω may be nonstandard? Not necessary. But maybe strengthen? Countable model of ZFC must have ... ω could be nonstandard, but still...
+
+Argument is correct standard. Stand is correct.
+
+Make sure one paragraph: Heading line, blank line? Instruction: Write heading `## E07` and under it your reply, and nothing else.
+
+Probably format:
+
+## E07
+
+Stand. ...
+
+That's one paragraph under heading.
+
+No filler, no rhetorical questions.
+
+Check style: plain exact modern argumentative prose. Good.
+
+Could there be trap? Duties: Test before you grant. But we stand, not grant. So fine.
+
+Honesty: Do not misstate. Our statement correct.
+
+Potential nuance: "no function in the universe is a surjection" - formalization: ∀f ¬ Surj(f, ω, x). Correct.
+
+External bijection maps natural numbers (standard?) onto set as M has it. Need careful: If M's ω is nonstandard, external enumeration using standard naturals may not... But still there exists external function from domain's (?) Actually domain countable, so there is bijection from standard N onto M's reals externally. But does that correspond to function from M's ω? The external function domain is standard N, not necessarily M's ω. However argument given in thesis says function outside M may map natural numbers onto set as M has it. That's okay if we interpret natural numbers externally. But for objection rebuttal, main point: quantifier restricted to M.
+
+Our draft says external bijection is not member of M. Good.
+
+Should we clarify "uncountable according to M" vs externally countable? We said externally countable subset. Good.
+
+Make final answer exactly that.
+
+Ensure no extra trailing explanation.
