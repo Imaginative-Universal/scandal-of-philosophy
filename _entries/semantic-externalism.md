@@ -4,7 +4,7 @@ slug: semantic-externalism
 summary: "What words mean and what thoughts are about depend on the world and on other speakers, and not only on what is in the head. This entry sets out the arguments, says how far they defeat doubt about the external world, and argues that meaning is communal and world-involving at once."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -16,6 +16,31 @@ related:
   - phenomenology
   - deleuze-guattari
 positions:
+  - author: Xunzi
+    work: "Xunzi, chapter 22"
+    year: -250
+    stance: "Names are fixed by agreement; likeness and difference are found by the senses."
+    section: deference
+  - author: Śabara
+    work: Commentary on the Mīmāṃsā-sūtra
+    year: 400
+    stance: "No one made the tie between a word and what it denotes."
+    section: survives
+  - author: Śāntarakṣita and Kamalaśīla
+    work: Tattvasaṅgraha
+    year: 760
+    stance: "Nothing real is expressed by words."
+    section: evidence
+  - author: Leibniz
+    work: New Essays Concerning Human Understanding
+    year: 1704
+    stance: "Men determine only the name."
+    section: deference
+  - author: Mead
+    work: "Mind, Self, and Society"
+    year: 1934
+    stance: "Meaning is there in social conduct before there is mind."
+    section: triangulation
   - author: Kripke
     work: Naming and Necessity
     year: 1972
@@ -90,6 +115,129 @@ positions:
     year: 2018
     stance: "In a lifelong simulation most ordinary beliefs stay true."
     section: vat-objections
+traditions:
+  - name: "Analytic philosophy of language and mind (Frege and Russell, Putnam, Kripke, Burge, Davidson, Lewis, and their critics)"
+    family: analytic
+    standing: included
+    question: [external-world-q1, language-and-truth-q1]
+    meets: [answer, condition, argument]
+    where: "section twin-earth; section chains; section burge; section vat; section triangulation; section more-theory; section scheme; semantic-externalism-c3, on the rejection of condition external-world-q1.2"
+  - name: "Locke and Leibniz"
+    family: early-modern
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section internalism; section deference"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: external-world-q1
+    meets: [answer]
+    where: "section verdict-skepticism; semantic-externalism-c6"
+  - name: "Saussure and the writers called post-structuralist (Foucault, Derrida, Deleuze and Guattari)"
+    family: structuralism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section conflict; section deference; section more-theory; semantic-externalism-c9; semantic-externalism-c14"
+  - name: "Heidegger and Gadamer"
+    family: phenomenology
+    standing: included
+    question: [external-world-q1, language-and-truth-q1]
+    meets: [condition, argument]
+    where: "section verdict-skepticism, where Heidegger rejects condition external-world-q1.2; section chains; section scheme; semantic-externalism-c16"
+  - name: "The Buddhist logicians' theory of exclusion, as Śāntarakṣita and Kamalaśīla state it"
+    family: buddhist
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section evidence; semantic-externalism-c1, as an objection; semantic-externalism-p9"
+  - name: "Nyāya and the realists whom the Buddhist logicians answer"
+    family: indian
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section evidence, for the argument that a word with no basis in things would apply to all things alike; section deference"
+  - name: "Mīmāṃsā (Śabara)"
+    family: indian
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section survives"
+  - name: "Mead"
+    family: pragmatism
+    standing: included
+    question: external-world-q1
+    meets: [argument]
+    where: "section triangulation; semantic-externalism-c2"
+  - name: "Haslanger on the reference of words for social kinds"
+    family: feminist
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section deference; semantic-externalism-c12"
+  - name: "Xunzi"
+    family: chinese
+    standing: left_out
+    question: language-and-truth-q1
+    read: "Xunzi, chapter 22, in Homer Dubs's translation, The Works of Hsüntze (1928), pp. 281–289"
+    reason: "The chapter holds that names are fixed by agreement and that the likenesses and differences they mark are found by the senses. That is the division the entry defends in semantic-externalism-c12, so the chapter gives no answer that the entry lacks. Its ground for the division is the purpose of names, which is to mark likenesses and differences so that people understand one another, and the section on deference argues from the same purpose in its account of conventions. It rejects none of the conditions. The section on deference cites it for the age of the division."
+  - name: "The later Mohist Canons"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing of the Canons was read. A. C. Graham's edition is the first thing to read."
+  - name: "Dignāga and Dharmakīrti in their own works; later Buddhist writers on exclusion; Madhyamaka"
+    family: buddhist
+    standing: not_examined
+    reason: "The theory of exclusion was read only in Śāntarakṣita's chapter with Kamalaśīla's commentary. Dharmakīrti's own statement of it is the first thing to read, for semantic-externalism-p9."
+  - name: "Uddyotakara and later Nyāya writers against the theory of exclusion"
+    family: indian
+    standing: not_examined
+    reason: "The realists' objection was read only as Śāntarakṣita and Kamalaśīla state it. Uddyotakara's commentary on Nyāya-sūtra 2.2.66 is the first thing to read."
+  - name: "Kumārila and Prabhākara"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of their own works was read. Kumārila's Ślokavārttika, on the relation of a word with its meaning and against the theory of exclusion, is the first thing to read."
+  - name: "Bhartṛhari and the grammarians; Vedānta"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
+  - name: "Peirce"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. The papers on icon, index, and symbol are the first things to read."
+  - name: "Vygotsky; Voloshinov"
+    family: marxism
+    standing: not_examined
+    reason: "Short excerpts of chapter 5 of Vygotsky's Thinking and Speech were read in an online text that does not name its translation. Sections 4, 8, and 10 of that chapter are the first things to read whole. Nothing of Voloshinov was read."
+  - name: "Fricker on concepts that a community lacks"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. Chapter 7 of Epistemic Injustice (2007) is the first thing to read."
+  - name: "Winch on understanding another society"
+    family: analytic
+    standing: not_examined
+    reason: "One sentence of 'Understanding a Primitive Society' (1964) was matched where other authors quote it, and the copies found are for lending only. The paper is the first thing to read against semantic-externalism-c16."
+  - name: "Wiredu and other African philosophers on translation between languages"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. Wiredu's Cultural Universals and Particulars (1996) is the first thing to read against semantic-externalism-c16, and the copies found are for lending only."
+  - name: "Ockham and other medieval Latin writers on signs"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Nothing was read. The first chapters of Ockham's Summa Logicae and Claude Panaccio's study of his account of concepts are the first things to read."
+  - name: "Plato, Aristotle, the Stoics, and the Epicureans on names"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Nothing was read for this entry. Plato's Cratylus and the opening chapters of Aristotle's On Interpretation are the first things to read."
+  - name: "Mill and other nineteenth-century writers on names"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. Mill's account of names in A System of Logic, which Kripke discusses, is the first thing to read."
+  - name: "Philosophy in the Islamic world and medieval Jewish philosophy; Japanese and Korean philosophy; the philosophies of the Americas; the ancient Near East"
+    family: [islamic-jewish, japanese-korean, americas, ancient-near-east]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. For the Islamic world, the dispute over whether language began by agreement or by divine teaching is the first thing to read."
 claims:
   - id: semantic-externalism-c1
     claim: "What a speaker's words are true of is not fixed by the speaker's internal states alone, and the developed forms of internalism concede this much."
@@ -104,6 +252,7 @@ claims:
     objections:
       - "Segal (2000) denies the Twin Earth judgment and accepts that the discovery of the composition of water changed what 'water' meant."
       - "Judgments about reference vary with culture and context (Machery et al. 2004; van Dongen et al. 2021; Nichols, Pinillos, and Mallon 2016), so the cases support a mixed view and not a pure causal theory."
+      - "The Buddhist exclusion theory denies that a general word stands for anything real and places its basis in consciousness (Tattvasaṅgraha, ch. 16, texts 869 and 1034 to 1037). The entry answers that on this theory the nature of the things still restricts which of them a word applies to. That reading is not secure, because the theory rests the sameness of effects on a single conception and because it has an idealist reading (semantic-externalism-p9)."
   - id: semantic-externalism-c2
     claim: "Davidson's triangulation thesis is two theses, T1 that communication requires a common world and T2 that thought requires communication. Burge's objection bears only on T2, the reply to linguistic idealism needs only T1, and Davidson's reply to the skeptic needs T2."
     level: 1
@@ -117,6 +266,7 @@ claims:
     objections:
       - "Myers and Verheggen (2016) hold that only linguistic triangulation fixes determinate content. If they are right, T1 without T2 secures less than this entry assumes."
       - "Ludwig's other objection, that a second creature does not single out one common cause, limits how much content T1 can fix."
+      - "A narrower thesis than T2 would serve a reply to the skeptic: that awareness of one's own responses as responses, which the skeptic has, requires communication (Mead 1934). Burge's objection does not bear on it. The entry has not examined whether Ludwig's objection defeats it."
   - id: semantic-externalism-c3
     claim: "The global skeptical scenario assumes semantic internalism, because it requires that in the bad case I would have the very beliefs I have now."
     level: 2
@@ -232,7 +382,8 @@ claims:
     section: deference
     depends_on: [semantic-externalism-c10, semantic-externalism-c11]
     objections:
-      - "For social kinds such as money the community settles both questions, and the entry does not draw the boundary of that class."
+      - "For social kinds such as money the community settles both questions, and the entry does not draw the boundary of that class. Haslanger (2005) argues that a community can be mistaken about what its word applies to even there."
+      - "The division is not new. Xunzi (ch. 22) and Leibniz (New Essays III.vi.35) state it. The entry claims as its own only the use of the division against the inference from communal to closed."
       - "The claim is argued from empirical and natural kind terms. It is not shown for mathematical, evaluative, or logical vocabulary."
   - id: semantic-externalism-c13
     claim: "Communication requires a common world (T1): two speakers can mean something to each other only by way of objects and events available to both."
@@ -361,6 +512,12 @@ problems:
     test: "A sender and receiver model without world states in which a convention is stable, with an account of what its signals carry information about, or a proof that no such convention is stable."
     bears_on: [semantic-externalism-c13]
     status: open
+  - id: semantic-externalism-p9
+    question: "In the Buddhist exclusion theory, does anything outside the consciousness of the one who applies a general word restrict the word to some particulars and not to others, given that the theory rests the sameness of effects on a single conception (Tattvasaṅgraha, texts 1036 and 1037) and that Śāntarakṣita is also read as denying external objects?"
+    kind: textual
+    test: "Passages of Dharmakīrti, Śāntarakṣita, or Kamalaśīla that say what makes it correct to apply one word to several particulars when the sameness of their effects is a matter of how they are conceived, and what does so for a reader who denies external objects, together with a statement by a scholar of the tradition on whether that restriction lies outside the consciousness of the one who applies the word."
+    bears_on: [semantic-externalism-c1, semantic-externalism-c12]
+    status: open
 ---
 
 Semantic externalism is the thesis that what a speaker's words mean, and what her thoughts are about, depend in part on things outside her: on the stuff and the objects she has had to do with, and on the other people from whom she has her words. Its slogan is Hilary Putnam's: "Cut the pie any way you like, 'meanings' just ain't in the head!" (1975: 144). The thesis was established in the 1970s by a handful of thought experiments due to Saul Kripke, Putnam, and Tyler Burge, and by Donald Davidson's account of what it takes to interpret another speaker. It has been the leading view in analytic philosophy of language and mind since then, though never an undisputed one.
@@ -379,7 +536,7 @@ On language: meaning is communal and world-involving at once, and the two featur
 
 Putnam introduced externalism as the denial of a pair of assumptions that he found in almost all earlier theories of meaning (1975: 135–136). The first is that knowing the meaning of a term is a matter of being in a certain psychological state. The second is that the meaning of a term determines its extension, the set of things it is true of. Together they imply that a speaker's psychological state determines what her words are true of. "Psychological state" is here meant narrowly: a state that a subject could be in whatever else exists, so that being in it presupposes nothing beyond the subject herself.
 
-The picture is an old one. Locke held that words in their primary signification stand for ideas in the mind of the person who uses them (*Essay* III.ii.2). The description theories of names that descend from Frege and Russell are a refined version of it: a name refers to whatever satisfies the descriptions the speaker associates with it, and the associated descriptions are something the speaker grasps. Call any view of this kind *internalism*. What a subject means and thinks is fixed by how things are within her, and the world's part is only to supply, or fail to supply, things that fit.
+The picture is an old one. Locke held that words in their primary signification stand for ideas in the mind of the person who uses them (*Essay* III.ii.2). Leibniz replied, in a book written around 1704, that ordinary speakers mean more than that by the name of a substance: "in the complex idea of gold is included the thought that it is a thing having a real essence, whose constitution is unknown to us in detail otherwise than that upon it depend such qualities as malleability" (*New Essays* III.x.18; 1896: 384). [Section 5.3](#deference) returns to his exchange with Locke. The description theories of names that descend from Frege and Russell are a refined version of it: a name refers to whatever satisfies the descriptions the speaker associates with it, and the associated descriptions are something the speaker grasps. Call any view of this kind *internalism*. What a subject means and thinks is fixed by how things are within her, and the world's part is only to supply, or fail to supply, things that fit.
 
 Two positions depend on internalism, although neither looks at first like a thesis about meaning. The skeptic about the external world describes a case in which everything in my mind is as it is and nothing outside corresponds. If my thoughts would not be the same thoughts in such a case, the description fails. That is the subject of [section 4](#skepticism). And the view that language constitutes reality needs a communal form of internalism, on which the meanings of a community's words are settled by facts about the community's practice that could be stated without mentioning its surroundings. That is the subject of [section 5](#communal).
 
@@ -425,7 +582,7 @@ That help need not be a description that the speaker could state. The respect in
 
 ### How strong is the case? {#evidence}
 
-The case for externalism is a set of judgments about cases together with an account of practice that makes sense of them. It can be resisted in three ways.
+The case for externalism is a set of judgments about cases together with an account of practice that makes sense of them. It can be resisted in four ways, of which the first three belong to the recent debate.
 
 The first grants the thought experiments and adds a second kind of content. On the two-dimensional view of Frank Jackson (1998) and David Chalmers (2002), the two Oscars share a "narrow" content, roughly that of *the clear drinkable liquid around here*, and this content together with the environment each is in determines what his word refers to. This is a real disagreement with Putnam and Burge about the mind, but it concedes the point that matters for this entry, because narrow content determines a referent only when an environment is supplied. What the word is true of, and whether sentences containing it are true, still depends on the surroundings.
 
@@ -434,6 +591,12 @@ The second denies the judgments. Gabriel Segal (2000) argues that the two Oscars
 The third asks whether the judgments are as widely shared as philosophers assumed. Machery, Mallon, Nichols, and Stich (2004) found that participants in Hong Kong were more likely than participants in the United States to give the description theorist's answer in cases like that of Gödel and Schmidt. A meta-analysis of thirteen studies with 4,691 participants found that the difference is real for cases of that kind, that it is moderate in size, and that it varies a good deal from study to study (van Dongen et al. 2021). For natural kind terms, experiments find that both the underlying nature of a stuff and its appearance and use affect whether people count something as falling under the term, often in the same person, and that context can shift the weight between them (Genone and Lombrozo 2012; Nichols, Pinillos, and Mallon 2016; Haukioja, Nyquist, and Jylkkä 2021).
 
 *This entry's assessment* is that these results count against a pure causal theory, on which history and hidden nature settle everything, and do not help internalism. None of the studies finds a population whose judgments follow associated descriptions alone, and in each of them history and hidden nature decide the answers of many participants. What the evidence supports is a mixed view on which a speaker's conception, the community's history of use, and the nature of the things all play a part. That is enough for what follows, since the arguments of [section 4](#skepticism) and [section 5](#communal) need only the claim that reference is not fixed by what is in the head, or in the community's stock of accepted descriptions, alone. The finding that communities differ somewhat in how they tie words to things is taken up in [section 5.3](#deference), where it turns out to be what the view defended there predicts.
+
+The fourth way is much older, and the recent debate does not discuss it. The arguments about water and gold assume that samples of a stuff share something, a kind, of which the word is true. The Buddhist logicians of India denied that there are kinds. In the eighth-century statement of Śāntarakṣita and his commentator Kamalaśīla, "there is nothing real that is expressed by words," and all verbal cognition is in error, "because it proceeds by imposing non-difference upon things that are really different" (1937: 466). The basis of general words is "the seed located in the purely subjective consciousness" (1937: 467). The realists whom they answer object that general words "cannot be held to be baseless. Nor can they apply promiscuously to all things" (1937: 466). The Nyāya school is realist in this sense, since its founding text holds that a word means an individual, its form, and its kind together (*Nyāya-sūtra* 2.2.66). The Buddhists answer that the restriction comes from what the things do: "whenever more than one thing is seen to be performing one and the same function, the property of 'oneness' is imposed on them and the same word is applied to them." The commentary explains that "the basis of such application lies in the fact of several things performing the same fruitful function," and that things do so "by their very nature" (1937: 546). The example used earlier in the chapter is of unlike plants that all allay a fever (1937: 534). When the opponent presses that the effects of the several things differ as much as the things do, the answer is that the cognitions of those effects, though distinct, give rise to "a single (comprehensive) conception" and are for that reason counted as one (1937: 547).
+
+None of the positions above gives this answer. It is internalist about what a general word expresses, which on this account is a construction of the mind to which no kind corresponds. It is not internalist about which things the word is correctly applied to. Which plants allay a fever depends on the plants, and on the account just given it is by their nature that things bring about the conception under which they are counted as alike. The conclusion of this section therefore does not depend on there being kinds. It needs only that the application of a word be restricted by something that neither the speaker's conception nor the agreement of speakers supplies, and the theory that denies kinds appears to grant that much. Kamalaśīla's statement of the theory allows that where a cognition has an "indirect connection with an entity, there is some sort of agreement with the object, even though the Cognition is really wrong" (1937: 466). This reading is the entry's own and is not secure. The last step of the Buddhist answer rests the sameness of effects on a single conception, and Śāntarakṣita is also read as an idealist, for whom the particulars themselves lie within consciousness. The entry has not examined what restricts the application of a word once both points are taken into account.
+
+The realists' objection can be separated from their belief in kinds. It starts from the fact that a general word applies to some things and not to others, and argues that a word with no basis in things would have nothing to restrict it. The argument needs no imagined case, and it bears on the view examined in [section 5](#communal), on which facts about a community's own practice fix what its words are true of. The Buddhist thesis that verbal cognition is always in error is a form of the claim that language falsifies what it describes, which the entry on [language and truth](language-and-truth) examines in its European forms.
 
 ## The contribution of society {#society}
 
@@ -531,6 +694,8 @@ The second creature is needed for another reason. To have a belief is to underst
 
 The conclusion is that knowledge of my own mind, knowledge of other minds, and knowledge of a shared world come together or not at all. They stand, in Davidson's image, like the legs of a tripod (1991). On this view the skeptic who grants himself the first and asks for a proof of the third starts from knowledge that he could not have had without the third.
 
+The thesis that thought requires communication had been defended half a century earlier, by another route, by George Herbert Mead. For Mead the basis of meaning is a "threefold or triadic relation between gesture, adjustive response, and resultant of the social act which the gesture initiates." That basis is "objectively there in social conduct," and meaning "need not be conscious at all" (1934: 80). An animal that brings out a meaning for another animal in this way is not, Mead says, bringing out the same meaning for itself, "for he has no mind, no thought" (1934: 81). Mind on his account is a later development: "Mind arises in the social process only when that process as a whole enters into, or is present in, the experience of any one of the given individuals involved in that process" (1934: 134). That happens when a creature comes to respond to its own gesture as others respond to it.
+
 Kirk Ludwig (2011) objects that a second creature does not solve the problem of the many causes, since two creatures' responses have many common causes too, earlier and later along the chain, and that the contrast between how things seem and how they are could be supplied by one creature comparing its own states at different times. Burge (2010) argues at length that perception already represents an objective world of bodies, in animals and infants that have no language and no concept of belief, and that Davidson shares with Strawson and Quine the mistake of supposing that a creature can represent objective things only if it can also represent the conditions that make its representations objective. Robert Myers and Claudine Verheggen (2016) defend Davidson by distinguishing the primitive triangulation that animals engage in from the linguistic kind, and argue that only the second fixes determinate propositional content. They grant that the argument moves in a circle of language, thought, and objectivity and deny that the circle is vicious.
 
 *This entry's proposal* is that the triangulation thesis is two theses, and that the objections just reported count against only one of them.
@@ -538,7 +703,7 @@ Kirk Ludwig (2011) objects that a second creature does not solve the problem of 
 - **(T1) No communication without a common world.** Two creatures can mean something to each other only by correlating each other's responses with objects and events that are available to both.
 - **(T2) No thought without communication.** A creature that has never been in communication with another has no beliefs and no idea of an objective world.
 
-Burge's objection and the second of Ludwig's are objections to T2. If perception is objective on its own, or if one creature can play both parts over time, then thought does not need a second person. Neither touches T1, which says only what communication needs. Ludwig's first objection, about the many common causes, limits how much content a second creature fixes and is consistent with T1. The two halves also serve different purposes. Davidson's reply to the skeptic needs T2: it starts from the fact that I think, infers that I have been in communication, and then uses T1 to infer a shared world. His reply to the view that language owes its meanings to nothing outside it needs only T1. So the anti-skeptical use of triangulation rests on the contested half, and the use that matters for the entry on [language and truth](language-and-truth) rests on the secure one. T1 is defended in [section 5.3](#deference).
+Burge's objection and the second of Ludwig's are objections to T2. If perception is objective on its own, or if one creature can play both parts over time, then thought does not need a second person. Neither touches T1, which says only what communication needs. Ludwig's first objection, about the many common causes, limits how much content a second creature fixes and is consistent with T1. Mead's argument, on this entry's reading of it, supports a narrower thesis than T2. What it traces to communication is a creature's awareness of its own responses as responses, and Burge's evidence about perception in animals and infants does not count against that. The narrower thesis would still serve against the skeptic, who has that awareness when he asks whether his beliefs are true. It remains open to Ludwig's second objection, so an argument from thought to a shared world rests on a contested premise in either version. The two halves also serve different purposes. Davidson's reply to the skeptic needs T2: it starts from the fact that I think, infers that I have been in communication, and then uses T1 to infer a shared world. His reply to the view that language owes its meanings to nothing outside it needs only T1. So the anti-skeptical use of triangulation rests on the contested half, and the use that matters for the entry on [language and truth](language-and-truth) rests on the secure one. T1 is defended in [section 5.3](#deference).
 
 ### How far global doubt is defeated {#verdict-skepticism}
 
@@ -607,17 +772,19 @@ Consider who defers to whom in the division of linguistic labor. The ordinary sp
 
 This removes the apparent conflict of [section 5.1](#conflict). The conflict arose from asking who has the last word, the community or the world, as if there were one question for the two of them to settle. There are two questions. The community settles *how* a word is tied to the world: by which samples, through which experts, under which tests, with what tolerance. The world settles *what* the word is thereby tied to. A convention of the form "let this word apply to whatever is of the same kind as these" is a convention, and it is one by which a community makes what its word applies to depend on something it does not control. Philosophers of language mark the two levels by distinguishing metasemantics, the account of what makes it the case that words mean what they do, from semantics, the account of what they mean. The social contribution is real and is mostly of the first kind.
 
+The division is old. Xunzi, in the third century BCE, held that names are fixed by agreement: "There are no terms assuredly appropriate of themselves. There was an agreement and things were named" (1928: 286). What the names mark is settled in another way: the likenesses and differences among things are found by "the senses given by Nature" (1928: 284), and names are then given "in accordance with that" (1928: 285). Leibniz drew the same line against Locke, and for the kind of case that Putnam would use. Locke's spokesman asks whether a body with all the qualities of gold except malleability would be gold, and answers that "it depends upon men to decide. They are then the ones who determine the species of things." Leibniz replies: "Not at all; they would determine only the name" (*New Essays* III.vi.35; 1896: 357). The two differ about the part that agreement does not settle, which for Xunzi is what the senses find alike and for Leibniz is an inner constitution that may be unknown. The experiments of [section 2.3](#evidence) find both at work, appearance and hidden nature, often in one speaker. Both authors hold that agreement settles the name and does not settle what the name marks, and what this entry adds is the use of that division against the inference from the premise that language is communal to the conclusion that it is closed.
+
 Three considerations support the view that this is how communal language works in general, and that T1 of [section 4.4](#triangulation) holds.
 
-*Publicity.* For one speaker to learn a word from another, or correct another's use, there must be occasions on which both can tell whether the word has been applied correctly. What two subjects can both observe is, by that very fact, not the private state of either but something in their common surroundings. Wilfrid Sellars (1954) pointed out that a language differs from a game like chess in having moves that lead into it from perception and out of it into action, as well as moves from one position in the language to another. A practice with only the third kind of move would be a calculus, with rules and with nothing that amounted to saying how things are.
+*Publicity.* For one speaker to learn a word from another, or correct another's use, there must be occasions on which both can tell whether the word has been applied correctly. What two subjects can both observe is, by that very fact, not the private state of either but something in their common surroundings. A handbook of the Nyāya school of India describes how a word is learned in such surroundings with no one teaching it. One elder says "Bring a jar," and another brings it. A boy standing near, who then hears "Remove the jar" and "Bring the cow," works out "by a process of inclusion and exclusion" which word goes with which thing (Viśvanātha 1954: 152). The scene has two speakers, things that both of them handle, and a learner who must perceive the speakers and the things alike. Wilfrid Sellars (1954) pointed out that a language differs from a game like chess in having moves that lead into it from perception and out of it into action, as well as moves from one position in the language to another. A practice with only the third kind of move would be a calculus, with rules and with nothing that amounted to saying how things are.
 
 *Models of convention.* The best account we have of how a convention of meaning can arise without prior agreement is David Lewis's (1969), developed as a theory of signaling by Brian Skyrms (2010). A sender observes a state of the world and produces a signal, a receiver observes the signal and acts, and both do well when the act suits the state. Regularities that solve this problem are conventions, and they are arbitrary in the sense that others would have served. What a signal means, in these models, is a matter of which states it is correlated with. The communal and the world-involving features are therefore present together from the start, and without the states there would be no problem for the convention to solve.
 
 *Variation.* If the community settles how words are tied to things, communities might settle it somewhat differently, and so might one community for different words or on different occasions. That is what the experimental work reported in [section 2.3](#evidence) finds: some variation between cultures in how names are taken to refer, and sensitivity to context in whether hidden nature or appearance governs a kind term. On the present view this is variation in how words are tied to things, and it is no evidence against the world's part in settling what they are tied to. Measurement is a parallel case: communities adopt different standards of length, and the lengths of things are then not up to them.
 
-The strongest denial that deference ends in things is in Deleuze and Guattari, who hold that passing on what one has been told is the basic function of language. Language, they write, "necessarily goes from a second party to a third party, neither of whom has seen" (1987: 77), and information is only "the strict minimum necessary for the emission, transmission, and observation of orders as commands" (1987: 76). Their example of the minimum is that a hearer must be informed enough not to confuse "Fire!" with "Fore!". The example concedes the point at issue. The two orders differ in what would count as carrying them out, and whether an order has been carried out depends on what was done and not on what anyone goes on to say. So the minimum of information that an order needs already ties its words to things. The entry on [Deleuze and Guattari](deleuze-guattari#compliance) gives this reply in full, and observes that the first sentence quoted argues from the fact that language can pass between parties who have not seen to the conclusion that it must. Their thesis is correct as a description of most words and most speakers. The chain of deference is seldom followed to its end, and a speaker's competence with most of her words consists in passing them on as she received them. The division of linguistic labor implies as much. It adds that where a word does apply to something, the chain reaches someone who deals with the thing, and nothing in their argument shows otherwise.
+The strongest denial that deference ends in things is in Deleuze and Guattari, who hold that passing on what one has been told is the basic function of language. Language, they write, "necessarily goes from a second party to a third party, neither of whom has seen" (1987: 77), and information is only "the strict minimum necessary for the emission, transmission, and observation of orders as commands" (1987: 76). Their example of the minimum is that a hearer must be informed enough not to confuse "Fire!" with "Fore!". The example concedes the point at issue. The two orders differ in what would count as carrying them out, and whether an order has been carried out depends on what was done and not on what anyone goes on to say. So the minimum of information that an order needs already ties its words to things. The entry on [Deleuze and Guattari](deleuze-guattari#compliance) gives this reply in full, and observes that the first sentence quoted argues from the fact that language can pass between parties who have not seen to the conclusion that it must. Their thesis is correct as a description of most words and most speakers. The chain of deference is seldom followed to its end, and a speaker's competence with most of her words consists in passing them on as she received them. The division of linguistic labor implies as much. It adds that where a word does apply to something, the chain reaches someone who deals with the thing, and nothing in their argument shows otherwise. The Nyāya school asked more of testimony than this. Testimony that gives knowledge is "the instructive assertion of a reliable person" (*Nyāya-sūtra* 1.1.7), and the translator's gloss on the sūtra counts as reliable anyone "who as an expert in a certain matter is willing to communicate his experiences of it." On that definition every speaker whose word is to be trusted has experience of the matter, where the claim made here asks only that someone in the chain have it.
 
-There is a class of words for which the community settles both questions. Money, marriage, borders, and offices exist only because they are collectively treated as existing, and here communal acceptance helps to constitute the facts and not just the meanings. The limits of that class are the subject of the entry on [social construction](social-construction). Its existence does not support communal internalism for the rest. Even for these words there is a difference between the practice that makes something money and the truth of the claim that this piece of paper is money, which someone can get wrong.
+There is a class of words for which the community settles both questions. Money, marriage, borders, and offices exist only because they are collectively treated as existing, and here communal acceptance helps to constitute the facts and not just the meanings. The limits of that class are the subject of the entry on [social construction](social-construction). Its existence does not support communal internalism for the rest. Even for these words there is a difference between the practice that makes something money and the truth of the claim that this piece of paper is money, which someone can get wrong. Sally Haslanger (2005) argues that a whole community can be wrong about the kind as well. She applies externalism to the words for social kinds, and says of the cases that social constructionists study, among them race and gender, that "we are tracking something social when we think we're tracking something natural" (2005: 20). If she is right, a community's shared conception of the kind that its word picks out can be mistaken even where the community's own practice makes the kind. Agreement in conception then fails to settle reference in the case most favorable to the communal view.
 
 ### Is the world's contribution just more language? {#more-theory}
 
@@ -667,7 +834,7 @@ Externalism and the tradition that descends from Saussure agree on more than is 
 
 They agree that meaning is not something present to the mind of the speaker. "Meanings ain't in the head" is a denial that what I mean is fixed by anything I am aware of when I speak. Burge's speakers do not fully understand their own words, and Kripke's do not know how their names reach their bearers. They also agree that a word means what it does because of its history, each use depending on earlier uses by other people, so that the practice comes first in the order of explanation and there is no private act of meaning from which it derives.
 
-They disagree about one thing: on the externalist account the chain of uses passes through things as well as through speakers, and on the other account it does not. An objection from the other side is that the externalist needs an origin, a first naming in which a word was attached to a thing that was simply present, and that no such moment is to be found, since every act of naming already takes place in a language. The objection is right about origins, and the qua problem of [section 2.2](#chains) is a version of it. But the amended picture does not need an origin. On Evans's account what ties a name to its bearer is the continuing flow of information from the thing into the practice, which can be lost and can shift. The tie is kept up continuously by the practice's dealings with the thing, and was not made once at the beginning. A practice whose signs led only to other signs would be one in which nothing was ever checked against anything, and that does not describe a practice in which gold is assayed and predictions are tested.
+They disagree about one thing: on the externalist account the chain of uses passes through things as well as through speakers, and on the other account it does not. An objection from the other side is that the externalist needs an origin, a first naming in which a word was attached to a thing that was simply present, and that no such moment is to be found, since every act of naming already takes place in a language. The objection is right about origins, and the qua problem of [section 2.2](#chains) is a version of it. The Mīmāṃsā school of India had made the same argument in support of a different conclusion. The sūtra on which Śabara comments says that the relation of a word with what it denotes is "inborn," which he explains as constant (1933: 8). His commentary gives the argument that no one can have created the relation, since whoever set out to create it "could do so only by means of words," and the question would then be who created the relations of those words (1933: 24). What is observed, the commentary says, is that the young learn words from older people, who "when they were young, understood the words as used by the older people at the time," and so on "without any beginning in time" (1933: 24). The conclusion drawn there is not that words lead only to other words. The word for a cow denotes the animal wherever it is used (1933: 24), and what is denied is that anyone ever made the tie. The amended picture likewise needs no origin. On Evans's account what ties a name to its bearer is the continuing flow of information from the thing into the practice, which can be lost and can shift. The tie is kept up continuously by the practice's dealings with the thing, and was not made once at the beginning. A practice whose signs led only to other signs would be one in which nothing was ever checked against anything, and that does not describe a practice in which gold is assayed and predictions are tested.
 
 The position that results was stated by Wittgenstein, who is often cited for the communal view alone. To the question whether human agreement then decides what is true and what is false, he replies: "It is what human beings say that is true and false; and they agree in the language they use. That is not agreement in opinions but in form of life" (1953: §241). Agreement fixes what we are saying and does not fix whether what we say is so. Kripke's reading of Wittgenstein (1982), on which there is nothing more to meaning one thing and not another than the community's acceptance of one's responses, would erase that distinction if it were the whole story, since then whatever the community accepted would be correct. The results of [section 5.2](#consensus) show that our practice does not treat its own agreement as the last word. The entry on [self-knowledge](self-knowledge) discusses the argument about rules and private language from which that reading comes.
 
@@ -734,21 +901,25 @@ Fourth, such a system is not a counterexample to T1. The text it learns from was
 - Foley, R. and R. Fumerton, 1985, "Davidson's Theism?," *Philosophical Studies*, 48(1): 83–89.
 - Foucault, M., 1972, *The Archaeology of Knowledge*, A. M. Sheridan Smith (trans.), New York: Pantheon.
 - Gadamer, H.-G., 2004, *Truth and Method*, 2nd revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London: Continuum. First published in German in 1960.
+- Gautama, 1930, *The Nyāya Sūtras of Gotama*, S. C. Vidyābhūṣaṇa (trans.), revised by N. L. Sinha, 2nd edition, Allahabad: Pāṇini Office. Cited by book, chapter, and sūtra.
 - Genone, J. and T. Lombrozo, 2012, "Concept Possession, Experimental Semantics, and Hybrid Theories of Reference," *Philosophical Psychology*, 25(5): 717–742.
 - Hacking, I., 1982, "Language, Truth and Reason," in M. Hollis and S. Lukes (eds.), *Rationality and Relativism*, Oxford: Blackwell, 48–66.
 - Hahn, L. E. (ed.), 1999, *The Philosophy of Donald Davidson* (Library of Living Philosophers, Volume 27), Chicago: Open Court.
+- Haslanger, S., 2005, "What Are We Talking About? The Semantics and Politics of Social Kinds," *Hypatia*, 20(4): 10–26.
 - Haukioja, J., M. Nyquist and J. Jylkkä, 2021, "Reports from Twin Earth: Both Deep Structure and Appearance Determine the Reference of Natural Kind Terms," *Mind & Language*, 36(3): 377–403.
 - Heidegger, M., 1962, *Being and Time*, J. Macquarrie and E. Robinson (trans.), New York: Harper & Row. First published in German in 1927. Cited by the pages of the German edition (SZ).
 - Jackson, F., 1998, *From Metaphysics to Ethics: A Defence of Conceptual Analysis*, Oxford: Clarendon Press.
 - Kripke, S., 1972, "Naming and Necessity," in D. Davidson and G. Harman (eds.), *Semantics of Natural Language*, Dordrecht: Reidel, 253–355 and 763–769. Reissued as Kripke 1980.
 - Kripke, S., 1980, *Naming and Necessity*, Cambridge, MA: Harvard University Press.
 - Kripke, S., 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
+- Leibniz, G. W., 1896, *New Essays Concerning Human Understanding*, A. G. Langley (trans.), New York: Macmillan. Written in 1704 and first published in 1765.
 - Lewis, D., 1969, *Convention: A Philosophical Study*, Cambridge, MA: Harvard University Press.
 - Lewis, D., 1984, "Putnam's Paradox," *Australasian Journal of Philosophy*, 62(3): 221–236.
 - Ludwig, K., 2011, "Triangulation Triangulated," in M. C. Amoretti and G. Preyer (eds.), *Triangulation: From an Epistemological Point of View*, Frankfurt: Ontos, 69–95.
 - Machery, E., R. Mallon, S. Nichols and S. Stich, 2004, "Semantics, Cross-Cultural Style," *Cognition*, 92(3): B1–B12.
 - McDowell, J., 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
 - McKinsey, M., 1991, "Anti-Individualism and Privileged Access," *Analysis*, 51(1): 9–16.
+- Mead, G. H., 1934, *Mind, Self, and Society: From the Standpoint of a Social Behaviorist*, C. W. Morris (ed.), Chicago: University of Chicago Press.
 - Millikan, R. G., 1984, *Language, Thought, and Other Biological Categories*, Cambridge, MA: MIT Press.
 - Myers, R. H. and C. Verheggen, 2016, *Donald Davidson's Triangulation Argument: A Philosophical Inquiry*, New York: Routledge.
 - Nagel, T., 1986, *The View from Nowhere*, New York: Oxford University Press.
@@ -759,6 +930,8 @@ Fourth, such a system is not a counterexample to T1. The text it learns from was
 - Putnam, H., 1980, "Models and Reality," *Journal of Symbolic Logic*, 45(3): 464–482.
 - Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
 - Putnam, H., 1994, "Sense, Nonsense, and the Senses: An Inquiry into the Powers of the Human Mind," *Journal of Philosophy*, 91(9): 445–517.
+- Śabara, 1933, *Shabara-bhāṣya*, vol. 1, G. Jha (trans.), Baroda: Oriental Institute.
+- Śāntarakṣita, 1937, *The Tattvasaṅgraha of Śāntarakṣita with the Commentary of Kamalaśīla*, vol. 1, G. Jha (trans.), Baroda: Oriental Institute.
 - Saussure, F. de, 1916 [1959], *Course in General Linguistics*, W. Baskin (trans.), New York: Philosophical Library.
 - Segal, G., 2000, *A Slim Book about Narrow Content*, Cambridge, MA: MIT Press.
 - Sellars, W., 1954, "Some Reflections on Language Games," *Philosophy of Science*, 21(3): 204–228.
@@ -766,11 +939,13 @@ Fourth, such a system is not a counterexample to T1. The text it learns from was
 - Stroud, B., 1999, "Radical Interpretation and Philosophical Scepticism," in Hahn 1999: 139–161.
 - Tymoczko, T., 1989, "In Defense of Putnam's Brains," *Philosophical Studies*, 57(3): 281–297.
 - van Dongen, N., M. Colombo, F. Romero and J. Sprenger, 2021, "Intuitions About the Reference of Proper Names: A Meta-Analysis," *Review of Philosophy and Psychology*, 12(4): 745–774.
+- Viśvanātha, 1954, *Bhāṣā-pariccheda with Siddhānta-muktāvalī*, Swami Madhavananda (trans.), 2nd edition, Calcutta: Advaita Ashrama.
 - Warfield, T. A., 1998, "A Priori Knowledge of the World: Knowing the World by Knowing Our Minds," *Philosophical Studies*, 92(1–2): 127–147.
 - Williams, M., 1991, *Unnatural Doubts: Epistemological Realism and the Basis of Scepticism*, Oxford: Blackwell.
 - Wittgenstein, L., 1953, *Philosophical Investigations*, G. E. M. Anscombe (trans.), Oxford: Blackwell.
 - Wright, C., 1992, "On Putnam's Proof That We Are Not Brains-in-a-Vat," *Proceedings of the Aristotelian Society*, 92: 67–94.
 - Wright, C., 2000, "Cogency and Question-Begging: Some Reflections on McKinsey's Paradox and Putnam's Proof," *Philosophical Issues*, 10: 140–163.
+- Xunzi, 1928, *The Works of Hsüntze*, H. H. Dubs (trans.), London: Arthur Probsthain.
 
 ## Other Internet Resources
 
