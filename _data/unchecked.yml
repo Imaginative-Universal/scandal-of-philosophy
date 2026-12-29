@@ -43,13 +43,14 @@ external-world:
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
 grounding-problem:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Shumailov et al. 2024, “a degenerative process affecting generations of learned generative models.” A search finds the phrase in the article, but the article itself could not be opened."
     - "Bender et al. 2021, the phrase that ends “any model of the reader’s state of mind.”"
     - "Lindsey et al. 2025, the exact wording of the prompt about the state containing Dallas."
   works: "Most likely Burge 2010; Dennett 1987; Dretske 1981; Firth 1957; Harris 1954; Lewis 1979 (last page) and 1984; Millikan 1984; Perry 1979 (last page); Putnam 1975; Shea 2018. No item-by-item record was kept for the rest, most of which were checked."
   notes:
+    - "Steele, Wen, and Han 2026 and Nelson and Shiller 2026 are preprints. They were read through a tool that answers questions about a page. Their main findings were confirmed by direct questions on the full texts, and nothing is quoted from them."
     - "The accounts of Searle, Sellars, Harris, Firth, Saussure, Dretske, Millikan, Shea, Newman, Lewis, and Burge rest partly on general knowledge."
     - "Gurnee et al. 2026 is used through its authors’ published summary."
     - "Dreyfus 1972 and Haugeland 1998 are described from general knowledge, and their publication details were not checked."
