@@ -351,6 +351,8 @@ claims:
   self-knowledge-c15: { for: "e59388", label: "Models have some couplings to their states and no general introspection" }
   self-knowledge-c16: { for: "c137d6", label: "A model's 'I' does three jobs, done by three things" }
   self-knowledge-c17: { for: "f9d5e0", label: "A model can be wrong about which words were its own" }
+  self-knowledge-c18: { for: "5f1d7c", label: "Being answerable needs actual others, and knowing one's own states does not" }
+  self-knowledge-c19: { for: "59972b", label: "A model is an answerable speaker only so far as it could have disagreed" }
   semantic-externalism-c1: { for: "9cb2e8", label: "What words are true of is not fixed inside the speaker" }
   semantic-externalism-c2: { for: "21496b", label: "Triangulation is two theses, and only one was refuted" }
   semantic-externalism-c3: { for: "e65b6d", label: "Global skepticism assumes that content is internal" }
