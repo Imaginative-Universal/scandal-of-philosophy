@@ -13,8 +13,8 @@ module Labels
   PLURALS = { "thesis" => "theses" }.freeze
   # What may stand between the labels of "theses 1 to 5" or "sections 2, 3, and 4".
   JOIN = /, and |, or |, | and | or | to |[–-]/
-  # A section number after one of these belongs to the work cited: "(1995: section 3)".
-  CITED = /(?:\d{4}[a-z]?(?: \[[^\]]*\])?[:,;]|Ideas,)\s*\z/
+  # A section number after one of these belongs to the work cited: "(1995: section 3)", "part I, section 4".
+  CITED = /(?:\d{4}[a-z]?(?: \[[^\]]*\])?[:,;]|Ideas,|\b[Pp]art [IVX]+,)\s*\z/
 
   # Words that often go with a number or letter. One that is not linked goes into the report.
   UNKNOWN = /(?<![\w-])(?:[Tt]hes[ei]s|(?:[Cc]laim|[Pp]remise|[Ss]tep|[Aa]rgument|[Oo]bjection|[Ss]tatement|[Aa]ssumption|[Cc]ondition|[Cc]lause|[Pp]rinciple|[Pp]roposal|[Ss]ection)s?) (?:\(?\d{1,2}(?:\.\d+)?[a-z]?\)?|[A-HJ-Z]\d?|\([a-z]\))(?![\w])/

@@ -82,12 +82,24 @@ questions:
   consciousness-q5:
     label: "Is awareness of a state the state itself or a second state?"
     for: "9c001b"
+  deleuze-guattari-q1:
+    label: "Does knowledge have the shape of a tree?"
+    year: 1976
+    for: "75d1b2"
+  deleuze-guattari-q2:
+    label: "Is passing on orders the first function of language?"
+    year: 1980
+    for: "eccbd1"
   external-world-q1:
     label: "Can I know that anything exists besides my mind?"
     for: "e34261"
   external-world-q2:
     label: "Is what exists what I take it to be?"
     for: "4f8d93"
+  transcendental-arguments-q1:
+    label: "Can a transcendental argument prove how the world is?"
+    year: 1968
+    for: "df4038"
   free-will-q1:
     label: "Does anyone deserve praise or blame?"
     for: "813365"
@@ -459,6 +471,8 @@ claims:
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
   deleuze-guattari-c17: { for: "10ec7e", label: "Reasons as links, no circles, and no order within arguments cannot all hold" }
+  deleuze-guattari-c18: { for: "bdfa47", label: "The descriptive thesis needs only connection through intermediaries" }
+  deleuze-guattari-c19: { for: "a4436f", label: "The strong order-word thesis is not in the Voloshinov pages the plateau cites" }
   functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
   functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
   functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
