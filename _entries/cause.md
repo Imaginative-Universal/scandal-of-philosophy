@@ -4,7 +4,7 @@ slug: cause
 summary: "From Aristotle to causal modeling, the question 'What is a cause?' has been asked with at least nine different aims. This entry dates the versions, says what prompted each, and tests whether an old answer would settle a later version. It argues that the test cannot by itself tell a new question from a disagreement, that one dispute runs through the whole history, and that one late version has been answered while the older ones stay open."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - free-will
@@ -26,12 +26,22 @@ positions:
     year: -350
     stance: "We know a thing when we have grasped its 'why,' and there are four ways of giving it."
     section: aristotle
+  - author: The later Mohists
+    work: Mohist Canons
+    year: -300
+    stance: "A minor cause is one without which a thing is surely not so. A major cause is one with which it surely is so."
+    section: definitions
   - author: Seneca
     work: Moral Letters to Lucilius
     year: 65
     stance: "There is one cause, that which makes. If everything without which a thing cannot be made is a cause, Aristotle has named too few."
     reply: Rejects Aristotle
     section: stoics
+  - author: Ishvarakrishna
+    work: Samkhya-karika
+    year: 400
+    stance: "The effect is there before the cause operates, since what does not exist cannot be brought into existence and not everything comes from everything."
+    section: beforehand
   - author: Avicenna
     work: The Metaphysics of the Healing
     year: 1027
@@ -44,6 +54,22 @@ positions:
     stance: "The connection between what is habitually believed to be a cause and its effect is not necessary."
     reply: Rejects Avicenna
     section: occasionalism
+  - author: Averroes
+    work: The Incoherence of the Incoherence
+    year: 1180
+    stance: "Whoever denies causes must deny the intellect, because to know a thing is to know it with its causes."
+    reply: Answers al-Ghazali
+    section: occasionalism
+  - author: Aquinas
+    work: Summa contra Gentiles
+    year: 1264
+    stance: "God and the natural agent each produce the whole effect, in different ways."
+    section: occasionalism
+  - author: Annambhatta
+    work: Tarkasamgraha
+    year: 1650
+    stance: "A cause is what invariably precedes its effect and is not superfluous to it."
+    section: definitions
   - author: Malebranche
     work: The Search after Truth
     year: 1674
@@ -100,6 +126,7 @@ positions:
     section: shipwreck
 claims:
   - id: cause-c1
+    answers: historicism-q1
     claim: "Whether an old answer, if true, would settle a later question does not show whether the question has changed: an old answer can leave the later question unsettled because it denies something the later question assumes, and it can settle part of a later question that was asked for a different purpose."
     level: 2
     status: claimed
@@ -113,6 +140,7 @@ claims:
       - "A defender of the test may say that a question whose assumption an earlier author denied is for that reason a different question, and that disagreement about the assumption is a third question."
       - "Hume might replace 'distinct events' with 'distinguishable descriptions,' and it is disputed how much of the question would survive."
   - id: cause-c2
+    answers: historicism-q1
     claim: "One dispute runs through the changing question of cause: whether something without which the effect would not have happened is for that reason a cause of it. Plato, Seneca, and Mill deny it, and Aristotle's lost pilot and Lewis's theory are on the other side."
     level: 5
     status: claimed
@@ -130,6 +158,7 @@ claims:
       - "Mill counts negative conditions in the sum total that he calls the cause 'philosophically speaking,' so his denial concerns only what produces."
       - "Plato opposes necessary conditions to purposes, and Mill opposes them to positive conditions, so the two denials have different grounds."
   - id: cause-c3
+    answers: historicism-q1
     claim: "Collingwood's own history of cause contradicts his general account of how presuppositions change: he holds that the change is the work of unconscious thought and that asking whether a presupposition is true is nonsense, and he then describes physics giving up causes by drawing out the logic of Newton's principles and finding no truth in the idea."
     level: 3
     status: claimed
@@ -142,6 +171,7 @@ claims:
     objections:
       - "The commentators on Collingwood were searched only briefly, and the tension may already be described in print."
   - id: cause-c4
+    answers: cause-q2
     claim: "The completeness of the rules for calculating the effects of interventions answers one version of the question of cause and leaves the question what causing consists in where it was, because the theorem takes a causal diagram as given."
     level: 5
     status: claimed
@@ -154,6 +184,7 @@ claims:
     objections:
       - "The point is a standard one. Cartwright's slogan 'no causes in, no causes out' (1989) states it, and Woodward says of his own account that it is not reductive. The entry adds only its use as a case of a question that was answered while its ancestors were not."
   - id: cause-c5
+    answers: cause-q2
     claim: "Two situations can agree in everything that is ever observed, including the order of events and their constant conjunction, and differ in what would happen if someone intervened. So Hume's first definition of cause, if true, would not answer the question about interventions."
     level: 2
     status: claimed
@@ -166,6 +197,7 @@ claims:
       - "The kind of case is old: Mill uses day and night, and the causal hierarchy theorem of Bareinboim and others (2022) generalizes it."
       - "A defender of regularities may answer that the two situations differ in some regularity elsewhere in the world."
   - id: cause-c6
+    answers: historicism-q1
     claim: "In the steps from Malebranche to Hume and from Hume to Kant the later question arose because the later author accepted part of the earlier answer, so a question can change through argument and not only because its assumptions are dropped."
     level: 5
     status: claimed
@@ -176,6 +208,20 @@ claims:
     denied_by: "Collingwood 1940, p. 48, note, for changes in absolute presuppositions. Whether the two steps are changes of that kind is open."
     objections:
       - "MacIntyre 1977 and Williams 2000 describe such changes in general, so only the application to these two steps could be new, and historians of Hume have long noted his debt to Malebranche."
+  - id: cause-c7
+    answers: historicism-q1
+    claim: "The dispute over indispensable conditions was also carried on outside the line from Plato to Lewis. The later Mohists call a condition without which a thing would not be so a minor cause, and the Nyaya school denies that every such antecedent is a cause, on a ground that Plato, Seneca, and Mill do not give: some antecedents precede the effect only by way of another."
+    level: 5
+    status: claimed
+    premises:
+      - "Mohist Canons, Explanation to A1: a minor cause is one lacking which something surely is not so."
+      - "Nyaya, as Dasgupta reports it: the potter's father precedes the pot invariably and is not a cause of it, because he precedes it only as an antecedent of the potter."
+      - "Plato's ground is purpose, Seneca's is that the list would have no end, and Mill's is that an absence produces nothing."
+    section: shipwreck
+    denied_by: "nobody"
+    objections:
+      - "The Mohist word covers reasons as well as causes, so the text may concern what a claim rests on."
+      - "The Nyaya writers were read in translation and through modern accounts, by authors who knew Hume and Mill."
 questions:
   - id: cause-q1
     question: "In what does one thing's causing another consist, stated without using any causal notion?"
@@ -185,6 +231,11 @@ questions:
       - "There is one relation to be described and not several (assumed by Hume's request for a definition)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Hume, A Treatise of Human Nature 1.3.14 (1739), is the first text found here to demand that no causal word be used. Definitions that meet the demand are older: the Nyaya school's, in Annambhatta's Tarkasamgraha (17th century) and before."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
   - id: cause-q2
     question: "When can the result of an action be calculated from observations made without acting?"
     conditions:
@@ -193,6 +244,11 @@ questions:
       - "An action on one variable leaves the other mechanisms as they were (Pearl)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Pearl, 'Causal Diagrams for Empirical Research' (1995). Wright, 'Correlation and Causation' (1921), had calculated from diagrams on narrower assumptions."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
   - id: cause-q3
     question: "Is something without which the effect would not have happened for that reason a cause of it?"
     conditions:
@@ -200,6 +256,37 @@ questions:
       - "'Cause' has a single sense in the question (denied by Hall)."
     held: disputed
     outcome: open
+    topic: [time-cause-existence]
+    dated: "Plato, Phaedo 99a-b (about 380 BCE), who answers no."
+    persisted: disputed
+    kind: theoretical
+    worked_on: true
+    case: "A ship is wrecked while its pilot is away. The ship would have been safe if the pilot had been there. Is the pilot's absence a cause of the wreck?"
+  - id: cause-q4
+    question: "Why does this cause give rise to this effect and not to another: is the effect already in it?"
+    conditions:
+      - "What does not exist in any way cannot be brought into existence (Samkhya; denied by Nyaya)."
+      - "Not everything comes from everything: curds come from milk and not from water (Samkhya and Nyaya)."
+      - "The regularity has an explanation in the nature of the cause (Samkhya; denied by Hume)."
+    held: disputed
+    outcome: open
+    topic: [time-cause-existence]
+    dated: "Ishvarakrishna, Samkhya-karika, verse 9 (about the 4th or 5th century). The dispute is probably older than this text."
+    persisted: disputed
+    kind: theoretical
+    worked_on: false
+  - id: cause-q5
+    question: "Does anything besides God truly act?"
+    conditions:
+      - "God gives existence to everything at every moment (al-Ghazali, Aquinas, Malebranche)."
+      - "To act is to give rise to something by a power of one's own (denied by Hume)."
+    held: disputed
+    outcome: open
+    topic: [time-cause-existence, god-and-meaning]
+    dated: "al-Ghazali, The Incoherence of the Philosophers, discussion 17 (1095), is the earliest text used here. He was defending a theological school older than himself."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
 problems:
   - id: cause-p1
     question: "Does Aristotle count the absence of the pilot as a cause in his own voice, and under which of the four kinds?"
@@ -219,6 +306,111 @@ problems:
     test: "A study in which the same readers judge cases of omission in words for dependence and in words for production, with the prediction, stated beforehand, that agreement with 'cause' follows the first."
     bears_on: [cause-c2]
     status: open
+traditions:
+  - name: "Plato, Aristotle, and the Stoics (through Seneca)"
+    family: greek-hellenistic
+    standing: included
+    question: cause-q3
+    meets: [answer, argument]
+    where: "section aristotle; section stoics; section shipwreck; cause-c2"
+  - name: "Nyaya and Vaisheshika"
+    family: indian
+    standing: included
+    question: [cause-q1, cause-q3]
+    meets: [answer, argument]
+    where: "section definitions; section shipwreck; cause-c7"
+  - name: "Samkhya"
+    family: indian
+    standing: included
+    question: cause-q4
+    meets: [answer, argument]
+    where: "section beforehand"
+  - name: "The later Mohists"
+    family: chinese
+    standing: included
+    question: cause-q3
+    meets: [answer]
+    where: "section definitions; section shipwreck; cause-c7"
+  - name: "Madhyamaka (Nagarjuna), with the early Buddhist formula of dependence"
+    family: buddhist
+    standing: included
+    question: cause-q1
+    meets: [condition]
+    where: "section nagarjuna, which rejects condition cause-q1.1 on the reading given there"
+  - name: "al-Ghazali and Averroes"
+    family: islamic-jewish
+    standing: included
+    question: cause-q5
+    meets: [answer, argument]
+    where: "section occasionalism"
+  - name: "Aquinas on the action of creatures"
+    family: medieval-latin
+    standing: included
+    question: cause-q5
+    meets: [answer, argument]
+    where: "section occasionalism"
+  - name: "Malebranche and Hume"
+    family: early-modern
+    standing: included
+    question: [cause-q1, cause-q5]
+    meets: [answer, argument]
+    where: "section occasionalism; section hume"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: cause-q1
+    meets: [condition]
+    where: "section kant, which rejects condition cause-q1.2, since for Kant the concept of cause is not made out of others"
+  - name: "Mill"
+    family: nineteenth-century
+    standing: included
+    question: cause-q3
+    meets: [argument]
+    where: "section mill; section shipwreck; cause-c2"
+  - name: "Russell, Anscombe, Lewis, Hall, and Pearl"
+    family: analytic
+    standing: included
+    question: [cause-q1, cause-q2, cause-q3]
+    meets: [answer, condition, argument]
+    where: "section sciences; section recent; section persists; conditions cause-q1.2 and cause-q3.2; cause-c4"
+  - name: "Collingwood"
+    family: nineteenth-century
+    standing: included
+    question: cause-q1
+    meets: [condition]
+    where: "section collingwood, which rejects condition cause-q1.3"
+  - name: "Suarez"
+    family: medieval-latin
+    standing: not_examined
+    reason: "A web reader's extract of one section of Disputation 18 was read, and it is not the section on this question. To read first: Metaphysical Disputations 18, section 1, and 22."
+  - name: "Advaita Vedanta"
+    family: indian
+    standing: not_examined
+    reason: "Only a sentence in Dasgupta's history was read. To read first: Shankara on Brahma-sutra 2.1."
+  - name: "Mimamsa and Jain accounts of cause"
+    family: indian
+    standing: not_examined
+    reason: "Only a sentence or two in Dasgupta's history was read on each."
+  - name: "Correlative thought (Dong Zhongshu)"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. To read first: the chapter of the Chunqiu fanlu on things of the same kind activating one another."
+  - name: "Heidegger"
+    family: phenomenology
+    standing: not_examined
+    reason: "Only extracts of the essay on technology were read, on the four causes as ways of being responsible. To read first: that essay."
+  - name: "Husserl"
+    family: phenomenology
+    standing: not_examined
+    reason: "Nothing was read. To read first: Ideas II, on motivation."
+  - name: "Akan thought as Kwame Gyekye describes it"
+    family: african
+    standing: not_examined
+    reason: "Gyekye's An Essay on African Philosophical Thought (1987) was not available. Its chapter on causality is the place to begin."
+  - name: "Egypt, Mesopotamia, and the Hebrew Bible; Japanese and Korean philosophy; Indigenous philosophies of the Americas and Latin American philosophy; Marxism and critical theory; structuralism and post-structuralism; pragmatism; feminist philosophy"
+    family: [ancient-near-east, japanese-korean, americas, marxism, structuralism, pragmatism, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, and no work was identified in which they take up one of its questions."
 ---
 
 Aristotle, asked for the cause of a statue, could name the bronze, the shape, the sculptor, and the purpose. A statistician, asked for the cause of a disease, wants to know what would happen to the number of cases if something were changed. Between the two lie about twenty-three centuries in which philosophers went on asking what a cause is. This entry asks whether they were asking the same thing.
@@ -243,7 +435,7 @@ What a given notion of cause does to human freedom belongs to the entry on [free
 | Analysis | Lewis, 1973, with Anscombe, 1971, against | What does "*c* caused *e*" come to, in other terms? | Failures of the regularity account |
 | Intervention | Wright, 1921; Pearl, 1995 and 2000 | What would happen if we changed this, and can we tell without changing it? | Data from fields where experiments are impossible |
 
-The divisions could be drawn elsewhere. Hume alone asks at least two of these questions and offers a definition that starts a third. The list also follows one line of descent, from Greek through Arabic and Latin to modern European philosophy, and [section 3.3](#nagarjuna) describes a version that lies outside it.
+The divisions could be drawn elsewhere. Hume alone asks at least two of these questions and offers a definition that starts a third. The list also follows one line of descent, from Greek through Arabic and Latin to modern European philosophy. Sections [3.3](#nagarjuna), [3.4](#definitions), and [3.5](#beforehand) describe work that lies outside it.
 
 ## Explanation and agency {#ancient}
 
@@ -277,11 +469,39 @@ If God gives existence at every moment, it can be asked whether anything is left
 
 Malebranche asked the question again in 1674, after Descartes had identified matter with extension. We have only two sorts of ideas, he says, of minds and of bodies, and nothing in the idea of a body includes a power to move anything. "A true cause as I understand it is one such that the mind perceives a necessary connection between it and its effect" (*Search* VI.2.3, trans. Lennon and Olscamp 1997: 450), and the mind perceives such a connection only between the will of an all-powerful being and what it wills. Hence "there is only one true cause because there is only one true God," and a ball that strikes another is "not a real and true but only an occasional cause" (1997: 448, 451). The purpose is religious as well as theoretical. Whatever can truly act on us deserves love and fear, so to credit natural things with power is a kind of paganism.
 
+Between these two came answers that keep the action of creatures. Averroes replied to al-Ghazali that his doubt destroys more than he meant it to. "To deny the existence of efficient causes which are observed in sensible things is sophistry," he writes, and, since intelligence is "nothing but the perception of things with their causes," "he who denies causes must deny the intellect" (*Incoherence of the Incoherence*, trans. Van den Bergh 1954: 318–319). He grants that whether these causes suffice by themselves, or need an external cause to complete their act, is not evident and has to be investigated. Al-Ghazali had asked what observation shows. Averroes asks what would be left of knowledge if it showed no causes. Al-Ghazali had foreseen the charge that on his view we could not know that the book at home has not turned into something else. God, he answers, "created for us the knowledge that He did not enact these possibilities," and the "continuous habit" of what happens "fixes unshakably in our minds the belief in their occurrence" (*Incoherence*, discussion 17, §15). Averroes would call such a belief opinion and not knowledge, and there the two divide.
+
+Aquinas gives a third answer to the question itself. If creatures did nothing, he says, "there is withdrawn from us all investigation of natural science," since we know the nature of a cause through its effects (*Summa contra Gentiles* 3.69). Nor is the work divided between God and the creature: "the whole effect is produced by both, though in different ways," as an effect is attributed wholly to the instrument and wholly to the one who uses it (3.70). For al-Ghazali's first theory and for Malebranche, God's action leaves nothing over for the fire to do. Aquinas denies that the two compete.
+
 ### A version outside the line {#nagarjuna}
 
 Nagarjuna's *Fundamental Verses on the Middle Way*, written in Sanskrit in about the second century, open their first chapter with a denial: "Neither from itself nor from another, / Nor from both, / Nor without a cause, / Does anything whatever, anywhere arise" (I.1, trans. Garfield 1995: 3). The verse is directed at anyone who thinks that things have natures of their own and that one such thing brings about another. Jay Garfield reads the chapter as rejecting causes with a power to produce while keeping conditions, on which things regularly depend. He notes that other interpreters, including Tsongkhapa's tradition, take it to refute both (1995: 103–105).
 
 The question depends on an assumption about natures that Hume does not mention, and the conclusion is meant to loosen attachment to things. On Garfield's reading, though, Nagarjuna separates dependence from production, which is the distinction that Ned Hall drew in 2004. The entry gives this as a possible case of the [independent emergence](historicism#independent) that the entry on historicism looks for, with the caution stated there: a translator who knows Hume may have helped to produce the resemblance.
+
+Nagarjuna was working on a formula already old in his time. The learned disciple, in the early discourses, considers that "this exists when that exists, this originates from the origination of the other; this does not exist when that does not exist, this ceases from the cessation of the other" (*Samyutta Nikaya* 12.62, trans. Warren 1896: 151). It states dependence by presence and absence and names no power. It is not offered as a definition of cause. It is applied to feeling, craving, and suffering, to show that what depends on something will end when that thing is removed.
+
+### Definitions in China and India {#definitions}
+
+The later Mohists, writing between the late fourth and the middle of the third century BCE, open their *Canons* with a definition of *gu*, a word that covers both reasons and causes. It is "what must be obtained before something is completed/brought about" (A1, trans. Fraser 2020: 1). The explanation divides it in two:
+
+> A minor cause is one with which something may not necessarily be so, but without which it will never be so. ... A major cause is one with which something will of necessity be so, and without which it will never be so. (trans. Hu 1922)
+
+These are a necessary condition and a condition both necessary and sufficient, and no word for making or power is needed to state them. Hu Shih, who was writing for readers of Mill, glosses the major cause as the "sum-total of conditions," so some of the likeness to Mill may be his. The division itself is also in Chris Fraser's translation, made a century later. Whether the text is about causes or about the grounds of a claim is harder to say. A later canon uses dampness and the illness it brings as its example, which favors causes.
+
+The Nyaya school in India defined a cause as what invariably precedes its effect, and saw that this lets in too much. The color of the thread always precedes the cloth, and the potter's father always precedes the pot. So a clause was added: the antecedent must not be superfluous (*anyathasiddha*), which is to say that its preceding the effect must not be established only by way of something else. Thread-color precedes cloth only because thread does, and the potter's father only because the potter does (Dasgupta 1922: 319–322; Ganeri 2023: §6.3). Annambhatta's *Tarkasamgraha*, a manual of the seventeenth century, gives the definition in this form. The school also rejected any hidden causal power. On Surendranath Dasgupta's account it "finds nothing in the cause other than unconditional invariable complements of operative conditions" (1922: 322).
+
+Mill wrote in 1843 that a cause is what an event "invariably and unconditionally" follows, and for a similar reason, since night invariably precedes day and is not its cause. The Nyaya definition therefore bears on the date of the question of analysis. It is an answer of the kind that Hume asked for, given by writers who owed nothing to him. No Nyaya text read for this entry makes Hume's further demand, that causal words be kept out of the definition because the idea has to be traced to its origin. The answer is older than Hume in India, and the demand is his as far as this entry has found.
+
+### Whether the effect exists beforehand {#beforehand}
+
+The Indian schools divided over a question that none of the nine versions contains. Milk gives curds and water does not. Is that because the curds are in some way already in the milk? The Samkhya school said that they are:
+
+> Effect subsists (antecedently to the operation of cause); for what exists not, can by no operation of cause be brought into existence. Materials, too, are selected which are fit for the purpose: every thing is not by every means possible: what is capable, does that to which it is competent; and like is produced from like. (*Samkhya-karika* 9, trans. Colebrooke 1837)
+
+The cause makes manifest what was there. Nyaya answered that the effect is new. Annambhatta defines an effect by its own earlier absence. To the objection that, if the nonexistent could be produced, a hare's horn could be, the school replied that what is produced was nonexistent, and that it does not follow that anything nonexistent can be produced (Dasgupta 1922: ch. 8).
+
+What is at issue is why the regularities hold. Hume thinks that no such explanation is to be had from the objects, and a pattern of invariable antecedence, whether Hume's or Nyaya's, leaves open why it is this pattern. Samkhya takes the pattern as evidence of something in the cause. The question is recorded as [`cause-q4`](#solved). Aristotle's talk of what a thing is potentially comes near it, and the comparison is not made here.
 
 ## Idea and right {#modern}
 
@@ -294,6 +514,8 @@ The step from Malebranche is made in the open. The Cartesians, Hume says, found 
 > Since these philosophers, therefore, have concluded that matter cannot be endowed with any efficacious principle, because it is impossible to discover in it such a principle, the same course of reasoning should determine them to exclude it from the Supreme Being. (*Treatise* 1.3.14)
 
 Hume thus accepts the occasionalists' argument about nature and applies it to their conclusion. What is left to ask is how we come by an idea that nothing answers to, and what we are doing when we rely on it.
+
+The negative half of the argument had been stated in Latin four centuries earlier. Nicholas of Autrecourt, in a letter to Bernard of Arezzo written in 1335 or 1336, held that "from the fact that some thing is known to be, it cannot be inferred evidently" that some other thing exists, if "evidently" means with the certainty of the principle of contradiction. Bernard's counterexamples included fire brought to hemp with nothing in the way, from which heat should follow. Nicholas denied that this inference is evident in the strict sense. He allowed that it is probable, on the ground that he once found himself hot when he put his hand toward the fire (second letter, §§11, 20–24). What he leaves unasked in that letter is where the idea of a necessary connection comes from, and that is what Hume added.
 
 The *Enquiry* of 1748 gives two definitions. The first has a gloss that has become famous. A cause is "an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second. Or in other words where, if the first object had not been, the second never had existed" (*Enquiry* 7.29). The two sentences are not "other words" for one thing, since a regularity says nothing directly about what would have happened if one of its instances had been missing. Later philosophers have built different theories on each.
 
@@ -388,7 +610,9 @@ If one question had been asked throughout, one example should bring that out. Th
 |---|---|
 | Plato | No. The bones and muscles are needed, and are not why Socrates stays. |
 | Aristotle | He reports without objection that we ascribe the wreck to the pilot's absence. |
+| The Mohists | Yes. It is a "minor cause." |
 | Seneca | No. If it did, time, place, and motion would be causes too. |
+| Nyaya | Not always. The potter's father is needed for the pot and is no cause of it. |
 | Mill | It is a condition, and part of the whole on which the event follows. It produces nothing. |
 | Lewis | Yes, for events, and in his later work for absences as well. |
 | Hall | Yes in one sense of "cause," dependence. No in the other, production. |
@@ -398,6 +622,8 @@ Mill's version is almost exactly Aristotle's. An army is surprised because its s
 > All that is really meant is, that the event would not have happened if he had been at his duty. His being off his post was no producing cause, but the mere absence of a preventing cause: it was simply equivalent to his non-existence. From nothing, from a mere negation, no consequences can proceed. (*System of Logic* III.v)
 
 Mill here states the condition that Lewis made the center of his theory in 1973, and denies that satisfying it makes something a producer. For Lewis nothing more is needed. The two are answering one question, and since Mill had said that he would leave efficient causes alone, it is not a question that his version of the inquiry was designed to raise.
+
+The two rows from outside the European line matter for the claim that follows, because no source read here suggests that the Mohists or the Nyaya writers took the question from Greece. The Nyaya reason for saying no is also different from the others. The potter's father is no mere absence, and he is not a condition of everything, as time and place are. He is left out because he precedes the pot only through the potter. Lewis has to say the opposite. He makes causation run along chains of dependence, so that whatever causes a cause of the pot is a cause of the pot. A theory of causes has to choose between them, and the choice does not depend on what anyone in the dispute wanted causes for.
 
 **The question what a cause is has changed its assumptions and its purpose several times. Whether an indispensable condition is thereby a cause has been disputed throughout, by people who wanted causes for ethics, for theology, for physics, and for logic.** The search made for this entry found no work that follows this dispute from Plato to Hall, though parts of the comparison may well be in print.
 
@@ -425,15 +651,19 @@ Collingwood is right that the versions have different assumptions and that a cri
 
 ## What has been solved {#solved}
 
-The project counts a question as solved only under stated conditions, and only if it has been proved or its conditions have been shown false. Three of the versions can be stated precisely enough to be judged by that rule, and they are listed with their conditions at the start of this entry's results.
+The project counts a question as solved only under stated conditions, and only if it has been proved or its conditions have been shown false. "What is a cause?" has been asked with too many different conditions to be judged by that rule, so an outcome is recorded for a version of it and never for the question under its general name. Three questions can be stated precisely enough to be judged by it, and they are listed with their conditions at the start of this entry's results. The first two are the last two versions in the [table](#versions). The third is the dispute that runs across the versions. Two more are recorded because traditions brought in here answer them, the question whether anything besides God acts and the Indian question whether the effect exists beforehand. The other six versions are described in this entry without being recorded in that form.
 
 The first is the question of analysis (`cause-q1`). It arises for someone who holds that causes and effects are distinct, that their relation can be described without causal words, and that there is one such relation. Each condition is denied by someone who is working on the subject or whose work is still argued over. Defenders of powers deny the first, Anscombe and Woodward the second, and Hall, Cartwright, and Psillos the third. These are named works and not a survey. If any of the denials were established, the question would be dissolved. None has been, and the counterfactual analysis, which is the leading attempt to answer it, still faces cases that Lewis revised the theory to meet.
 
-The second is a version of the question about interventions (`cause-q2`). Suppose that the causal diagram of a situation is known, including the places where unobserved common causes may lie, and that the probabilities of everything observed are known exactly. When can the effect of an action be calculated? Pearl gave three rules in 1995. In 2006 Huang and Valtorta, and also Shpitser and Pearl, proved that the rules are complete: if an effect can be calculated at all, repeated use of the rules will calculate it, and there is a procedure that finds the calculation or shows that there is none. **For anyone who grants the conditions, this is a proved answer to a question that descends from "What is a cause?"** The conditions are disputed. Statisticians who work with potential outcomes often decline to begin from diagrams, and in practice the diagram is the least certain thing in the study. The entry therefore records the outcome as open and proposes to the project's editor that it be considered for "proved" under those conditions. The proof belongs to the authors named. The project has not checked it.
+The table dates the version by Lewis, whose paper began the present discussion, but the demand is Hume's. The words "efficacy, agency, power, force, energy, necessity, connection, and productive quality" are, he says, "all nearly synonymous; and therefore it is an absurdity to employ any of them in defining the rest" (*Treatise* 1.3.14). Lewis asks for the same thing and begins from Hume's own definition, so the question is recorded as having persisted since 1739. An answer that meets the demand was given [earlier in India](#definitions), apparently without the demand. The aims of the two authors differ, since Hume wants to know where the idea comes from and asks for the definition on the way.
+
+The second is a version of the question about interventions (`cause-q2`). Suppose that the causal diagram of a situation is known, including the places where unobserved common causes may lie, and that the probabilities of everything observed are known exactly. When can the effect of an action be calculated? Pearl gave three rules in 1995. In 2006 Huang and Valtorta, and also Shpitser and Pearl, proved that the rules are complete: if an effect can be calculated at all, repeated use of the rules will calculate it, and there is a procedure that finds the calculation or shows that there is none. **For anyone who grants the conditions, this is a proved answer to a question that descends from "What is a cause?"** The conditions are disputed. Statisticians who work with potential outcomes often decline to begin from diagrams, and in practice the diagram is the least certain thing in the study. The entry therefore records the outcome as open and proposes to the project's editor that it be considered for "proved" under those conditions. The proof belongs to the authors named. The project has not checked it. This version is dated to Pearl's paper of 1995, since Wright's calculations of 1921 rested on narrower assumptions. The second condition sets aside the problem of induction. A real study has a limited sample, and the theorem does not say how to get from the sample to the probabilities.
 
 The theorem does not touch the first question. The arrows in the diagram already say what causes what, so an answer that begins from the diagram cannot say what an arrow means. Cartwright's slogan is "no causes in, no causes out" (1989). An opponent who hopes that progress on the late version will retire the early ones would have to show that nothing is left to ask once we can calculate the effects of actions, and Russell's question, why the equations of physics contain no such arrows, is still there.
 
-The third is the persistent dispute (`cause-q3`), and it is open. Hall's distinction, if accepted, would dissolve it in part by denying that the word has one sense in the question.
+The third is the persistent dispute (`cause-q3`), and it is open. Hall's distinction, if accepted, would dissolve it in part by denying that the word has one sense in the question. It is dated by its first appearance here, in the *Phaedo*. Whether it has persisted is recorded as disputed. This entry [argues that it has](#shipwreck), but Collingwood denies that any problem does, and the reasons that Plato and Mill give for the same answer are different. Of the three questions this is the one the project is working on, and its open problems bear on it. Its age is not the reason, since its persistence is in dispute. The reason is that the case of the absent pilot puts the question without first defining "cause," and that the question comes up wherever blame is assigned for a harm that someone failed to prevent.
+
+The two others are listed for the record, and the project is not working on them. Whether the effect is already in its cause (`cause-q4`) arises for someone who holds that nothing comes from what in no way exists and also that each thing comes only from certain others. Nyaya escapes it by denying the first, and Hume by denying that the regularity has an explanation in the cause. It was argued from the *Samkhya-karika* to the seventeenth century at least. Whether it has lasted since was not examined, so its persistence is recorded as disputed. Whether anything besides God acts (`cause-q5`) arises for someone who holds both that God gives existence at every moment and that creatures seem to do things. It is still argued in the terms al-Ghazali, Aquinas, and Malebranche used (Freddoso 1991, 1994), and a reader who does not believe in such a God is not faced with it.
 
 A language model is a present-day case for the second and first questions together. Its training text is a record, and nothing in the training is an experiment on the world the text describes. If the text were only a record of what went with what, the result described in [section 6.3](#intervention) would limit what could be learned from it. But much of the text consists of causal claims and reports of experiments, made by people who had intervened. So the limit does not apply in that simple form, and a model's causal judgments may be as good as the testimony they come from. Whether a system that has the testimony understands what a cause is depends on which version of the question is meant. For Pearl's it would be enough that it answers correctly about new interventions. For Anscombe, who thought that we learn the concept from words such as "scrape," "push," and "carry," it might matter that it has never pushed anything.
 
@@ -441,7 +671,7 @@ A language model is a present-day case for the second and first questions togeth
 
 "What is a cause?" has no answer until it is said which question is meant, and the choices are more than differences of emphasis. An account of what gives existence, an account of the origin of an idea, and a rule for calculating the effects of actions could all be correct together.
 
-The versions are also not sealed off from one another. Hume and Lewis share a question. Aristotle and Hume disagree about whether acting and undergoing are two events. Mill in 1843 rejected the view that Lewis defended in 1973. Whether an indispensable condition is a cause has been argued over since the *Phaedo*, while nearly everything around it changed.
+The versions are also not sealed off from one another. Hume and Lewis share a question. Aristotle and Hume disagree about whether acting and undergoing are two events. Mill in 1843 rejected the view that Lewis defended in 1973. Whether an indispensable condition is a cause has been argued over since the *Phaedo*, while nearly everything around it changed. It was also argued over in China and India.
 
 For the practice of asking whether an old answer would settle a new question, the case has a lesson. A negative result may mean that the subject has changed, or it may mean that the old author would have rejected the new question. The two can be told apart only by finding what the new question assumes and what the old author said about it. What the lesson means for a project that hopes to solve such questions is taken up in the entry on [questions that change](changing-questions).
 
@@ -450,25 +680,32 @@ For the practice of asking whether an old answer would settle a new question, th
 ### Primary sources
 
 - al-Ghazali, 1095, *The Incoherence of the Philosophers*, trans. M. E. Marmura, 2nd ed., Provo: Brigham Young University Press, 2000.
+- Annambhatta, *Tarka-samgraha with Dipika*, trans. Swami Virupakshananda, Madras: Sri Ramakrishna Math.
 - Anscombe, G. E. M., 1971, *Causality and Determination*, Cambridge: Cambridge University Press. Reprinted in *Collected Philosophical Papers*, vol. 2, *Metaphysics and the Philosophy of Mind*, Oxford: Blackwell, 1981, 133–147.
 - Aquinas, Thomas, *Summa Theologiae*, trans. Fathers of the English Dominican Province.
+- Aquinas, Thomas, *Summa contra Gentiles*, Book III, trans. English Dominican Fathers.
 - Aristotle, *Physica*, trans. R. P. Hardie and R. K. Gaye, in *The Works of Aristotle*, ed. W. D. Ross, vol. 2, Oxford: Clarendon Press, 1930.
+- Averroes, *Tahafut al-Tahafut (The Incoherence of the Incoherence)*, trans. S. Van den Bergh, London: Luzac, 1954.
 - Avicenna, *The Metaphysics of the Healing*, trans. M. E. Marmura, Provo: Brigham Young University Press, 2005.
 - Collingwood, R. G., 1940, *An Essay on Metaphysics*, Oxford: Clarendon Press.
 - Hume, David, 1739, *A Treatise of Human Nature*, Book I.
 - Hume, David, 1748, *An Enquiry Concerning Human Understanding*, ed. L. A. Selby-Bigge, Oxford: Clarendon Press.
+- Ishvarakrishna, *The Sankhya Karika*, trans. H. T. Colebrooke, with the *Bhashya* of Gaudapada, trans. H. H. Wilson, Oxford, 1837.
 - Kant, Immanuel, 1781/1787, *Critique of Pure Reason*, trans. P. Guyer and A. W. Wood, Cambridge: Cambridge University Press, 1998.
 - Lewis, David, 1973, "Causation," *The Journal of Philosophy* 70(17): 556–567.
 - Lewis, David, 2000, "Causation as Influence," *The Journal of Philosophy* 97(4): 182–197.
 - Long, A. A., and D. N. Sedley, 1987, *The Hellenistic Philosophers*, vol. 1, Cambridge: Cambridge University Press.
 - Malebranche, Nicolas, 1674–75, *The Search after Truth*, trans. T. M. Lennon and P. J. Olscamp, Cambridge: Cambridge University Press, 1997.
 - Mill, John Stuart, 1843, *A System of Logic, Ratiocinative and Inductive*. Quoted from the reprint of London: Routledge, 1905.
+- *The Mohist Dialectics*, trans. C. Fraser, 2020. Digital supplement to *The Essential Mozi*, Oxford: Oxford University Press.
 - Nagarjuna, *The Fundamental Wisdom of the Middle Way*, trans. J. L. Garfield, New York: Oxford University Press, 1995.
+- Nicholas of Autrecourt, "Skepticism about Substance and Causality" (letters to Bernard of Arezzo), in *Medieval Philosophy*, ed. G. Klima, Malden, MA: Blackwell, 2007, 134–142.
 - Pearl, Judea, 1995, "Causal Diagrams for Empirical Research," *Biometrika* 82(4): 669–688.
 - Pearl, Judea, 2000, *Causality: Models, Reasoning, and Inference*, Cambridge: Cambridge University Press. 2nd ed., 2009.
 - Plato, *Phaedo*, trans. B. Jowett.
 - Russell, Bertrand, 1913, "On the Notion of Cause," *Proceedings of the Aristotelian Society* 13: 1–26. Reprinted in *Mysticism and Logic*, London: Allen and Unwin, 1918.
 - Seneca, *Ad Lucilium Epistulae Morales*, vol. 1, trans. R. M. Gummere, London: Heinemann, 1917.
+- Warren, Henry Clarke, 1896, *Buddhism in Translations*, Cambridge, MA: Harvard University Press.
 - Wright, Sewall, 1921, "Correlation and Causation," *Journal of Agricultural Research* 20: 557–585.
 
 ### Secondary sources
@@ -476,9 +713,13 @@ For the practice of asking whether an old answer would settle a new question, th
 - Bareinboim, Elias, Juan D. Correa, Duligur Ibeling, and Thomas Icard, 2022, "On Pearl's Hierarchy and the Foundations of Causal Inference," in *Probabilistic and Causal Inference: The Works of Judea Pearl*, New York: ACM, 507–556.
 - Cartwright, Nancy, 1989, *Nature's Capacities and Their Measurement*, Oxford: Oxford University Press.
 - Cartwright, Nancy, 2004, "Causation: One Word, Many Things," *Philosophy of Science* 71(5): 805–819.
+- Dasgupta, Surendranath, 1922, *A History of Indian Philosophy*, vol. 1, Cambridge: Cambridge University Press.
+- Freddoso, Alfred J., 1991, "God's General Concurrence with Secondary Causes: Why Conservation Is Not Enough," *Philosophical Perspectives* 5: 553–585.
+- Freddoso, Alfred J., 1994, "God's General Concurrence with Secondary Causes: Pitfalls and Prospects," *American Catholic Philosophical Quarterly* 68(2): 131–156.
 - Frede, Michael, 1980, "The Original Notion of Cause." Reprinted in *Essays in Ancient Philosophy*, Minneapolis: University of Minnesota Press, 125–150.
 - Hall, Ned, 2004, "Two Concepts of Causation," in *Causation and Counterfactuals*, ed. J. Collins, N. Hall, and L. A. Paul, Cambridge, MA: MIT Press, 225–276.
 - Hocutt, Max, 1974, "Aristotle's Four Becauses," *Philosophy* 49: 385–399.
+- Hu Shih, 1922, *The Development of the Logical Method in Ancient China*, Shanghai: Oriental Book Company.
 - Huang, Yimin, and Marco Valtorta, 2006, "Pearl's Calculus of Intervention Is Complete," in *Proceedings of the 22nd Conference on Uncertainty in Artificial Intelligence*.
 - MacIntyre, Alasdair, 1977, "Epistemological Crises, Dramatic Narrative and the Philosophy of Science," *The Monist* 60(4): 453–472.
 - Marmodoro, Anna, 2007, "The Union of Cause and Effect in Aristotle: *Physics* III 3," *Oxford Studies in Ancient Philosophy* 32: 205–232.
@@ -489,7 +730,9 @@ For the practice of asking whether an old answer would settle a new question, th
 
 ## Other Internet Resources
 
+- Ganeri, Jonardon, 2023, "Analytic Philosophy in Early Modern India," *Stanford Encyclopedia of Philosophy*.
 - Lee, Sukjae, "Occasionalism," *Stanford Encyclopedia of Philosophy*.
+- Fraser, Chris, "Mohist Canons," *Stanford Encyclopedia of Philosophy*.
 - Menzies, Peter, and Helen Beebee, "Counterfactual Theories of Causation," *Stanford Encyclopedia of Philosophy*.
 - Moore, Michael, 2019, "Causation in the Law," *Stanford Encyclopedia of Philosophy*.
 - Woodward, James, "Causation and Manipulability," *Stanford Encyclopedia of Philosophy*.

@@ -7,7 +7,7 @@ permalink: /method/
 summary: Why philosophy has not converged on answers, what would count as solving one of its questions, and the method and checks this project uses to try.
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related: [external-world, language-and-truth, truth, quaestio-external-world]
 ---
@@ -98,7 +98,7 @@ The list of defensible positions on a question is stable when further rounds of 
 
 A question can also stop being asked because its conditions are no longer held, although nobody has shown any of them to be false. The project records such a question as abandoned and does not count it as solved. It remains open for anyone who holds the conditions, and it becomes dissolved only when someone supplies the argument that one of them is false.
 
-The reference to conditions, and the record of abandoned questions, were added on December 27, 2026. The entry on [historicism](historicism#solved) had objected that a list of positions which survives every attack may show only that nobody is any longer questioning the concepts in which the positions are stated. On the earlier definition, a question that had been answered and a question that had stopped being asked could look the same. The entry first proposed a fourth kind of solution, for questions that have been superseded, and withdrew it after the objection that a question would then count as solved once its assumptions went out of fashion. The project’s editor adopted the present form. The conditions of the questions listed [below](#great-questions) have not yet been written down, and until they are, none of those questions can be called solved in this sense.
+The reference to conditions, and the record of abandoned questions, were added on December 27, 2026. The entry on [historicism](historicism#solved) had objected that a list of positions which survives every attack may show only that nobody is any longer questioning the concepts in which the positions are stated. On the earlier definition, a question that had been answered and a question that had stopped being asked could look the same. The entry first proposed a fourth kind of solution, for questions that have been superseded, and withdrew it after the objection that a question would then count as solved once its assumptions went out of fashion. The project’s editor adopted the present form. Conditions have so far been written down only for the versions listed [below](#versions). Only a question whose conditions are written down can be called solved in this sense, and none has been.
 
 Until December 27, 2026 this section also counted a classified question as solved, on the model of mathematical problems that count as solved once every case has been classified. On that day the editor ruled that classification alone does not count as solving a question. The outcome is still recorded under the same name. A classified question becomes solved only if one of its surviving answers is later proved or one of its conditions is shown to be false.
 
@@ -158,6 +158,48 @@ A claim enters the ledger only through step 6, and an objection filed against an
 7. **Expose.** Publish the result, and let anyone file an objection against a claim by its ID. A claim’s status is raised only after it has survived the objections filed against it.
 
 The site’s two formats serve different steps. The disputed question is where step 4 is carried out, since its form is objection and reply. The encyclopedia essay reports what step 6 determined and explains it to the reader.
+
+### Which traditions an entry draws on {#traditions}
+
+Step 2 records positions, and until December 29, 2026 no rule said whose positions an entry had to record. In practice three things decided it. Each entry began from the authors who first put its question and disputed it. The editor asked for what was missing, and this led to the entries on phenomenology, on Deleuze and Guattari, and on the active intellect in Avicenna and Averroes, and to tests of other entries from continental positions. The entries also favored works that the models know well and that could be opened and checked, which are mostly well-known works in English. The result is mostly Western. A search of the twenty-eight entries on that day, before any of them had been checked against the rule below, found Buddhist thought mentioned in eight of them and Nyāya in four, and found no mention of Confucius, Mencius, Zhuangzi, or Laozi.
+
+On December 29, 2026 the editor adopted a rule. An entry brings in a tradition when, on the question the entry works on, the tradition does at least one of three things: it gives an answer that the positions already in the entry do not give, it rejects one of the conditions under which the question arises, or it has an argument that the others lack. A tradition is not brought in so that an entry appears to cover more. Each entry also records which traditions it left out, and why.
+
+The essay adds four provisions for applying the rule, and the editor may reverse any of them.
+
+A tradition is named at the grain at which answers differ. Nyāya defends a self that lasts and most Buddhist schools deny one, so on a question about the self “Indian philosophy” is at least two traditions. For the same reason a family is not covered because one of its schools is in the entry. The check described below found that the largest omissions lay inside families an entry already drew on: the Jewish philosophers in the entry on the active intellect, for instance, and Fichte and Hegel in the entry on transcendental idealism. The record therefore has a line for each school or author that there is reason to think meets one of the tests and that the entry does not use.
+
+The three tests are applied to a [version](#versions) of a question, with its conditions. Where a tradition asked a different question under the same name, the entry lists that question as a further version under the topic and does not present the tradition as one more answer to its own question.
+
+To say that a tradition gives no different answer, rejects no condition, and has no further argument is to make a claim about its texts, and that claim is held to the same rules as any other report of a source. The record therefore separates two cases. A tradition is “left out” when works of it were read for the entry and none of the three tests was met, and the record names the works. It is “not examined” when nothing of it was read for the entry, or too little to apply the three tests. The record then says what little was read and why no more was, for instance that no text could be opened and checked, and it says nothing about what the tradition holds on the question.
+
+So that an omission is a decision and not an oversight, every entry goes through one list of families of traditions and gives each a standing. The list has nineteen families:
+
+- the ancient Near East and its scriptures: Egypt, Mesopotamia, and the Hebrew Bible
+- ancient Greek and Hellenistic philosophy
+- medieval Latin philosophy
+- philosophy in the Islamic world, and medieval Jewish philosophy
+- the Indian schools other than the Buddhist ones, among them Nyāya and Vaiśeṣika, Mīmāṃsā, Vedānta, Sāṃkhya and Yoga, and the Jain and materialist schools
+- the Buddhist schools of India, Tibet, and East Asia
+- the Chinese schools: Confucian, Daoist, Mohist, and Legalist
+- Japanese and Korean philosophy
+- African and Africana philosophy
+- the Indigenous philosophies of the Americas, and Latin American philosophy
+- early modern European philosophy
+- Kant and German idealism
+- European and American philosophy of the nineteenth and early twentieth centuries outside the other families, such as Mill, Kierkegaard, Nietzsche, the neo-Kantians, Bergson, and Whitehead
+- phenomenology, hermeneutics, and existentialism
+- Marxism and critical theory
+- structuralism and post-structuralism
+- pragmatism
+- analytic philosophy
+- feminist philosophy
+
+The list has the fault it is meant to correct. More than half of its families are European or North American, and African and Africana philosophy together have one. It was drawn up for this essay on December 29, 2026 with seventeen families, and the check of the entries added two the same day and widened a third. Work that belongs to no family, such as Roman law, sociology, and psychoanalysis, is recorded as “other” under its own name. The list remains a draft.
+
+Two kinds of page fall outside the record. For an entry about one author or school, the works that the author drew on belong to the entry’s account of the author, and a gap there is recorded as an open problem. The rule asks something else of such an entry: which traditions answer, or reject, the question that the author’s thesis answers. A disputed question that has been run is a record and is not revised, so the rule applies when the next one is designed.
+
+That check began the same day with the entry on [justice](justice), whose record is the first. The entry now draws on Mencius and Xunzi for its question about the shares a society gives its members, and on the Mohists, who reject one of the conditions of its question why a person should be just. It read two early Buddhist discourses on kingship and left them out. Of the seventeen families then on the list, it records ten as not examined, among them philosophy in the Islamic world, Marxism, feminist philosophy, and African philosophy. The check of all twenty-eight entries was finished the same day, and its findings went to the writers of the entries, who add the record at the next revision. An entry that does not yet show a record should be read as having examined no tradition that it does not cite. The rule does not remove the third influence named above. A tradition whose texts the project cannot open and check stays not examined, and the records will show how often that happens.
 
 ### A pilot {#pilot}
 
@@ -237,15 +279,21 @@ Every claim in the ledger has one of five statuses, and a claim has to pass thro
 
 ## The great questions {#great-questions}
 
-The list below has fifteen questions. Each meets four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
+The list below has fifteen topics. A topic is a name, such as justice or free will, under which more than one question has been asked. Each topic was chosen by four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
 
-It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list.
+It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list. The [rule on traditions](#traditions) adopted on December 29, 2026 governs what an entry draws on for a question it already has. It has not been applied to the choice of the fifteen topics. A question from another tradition that falls under none of them is listed as a version under the topic “other.”
+
+The check of the entries against that rule raised an objection to this list that goes further than the one from historicism. Historicism holds that a question does not stay the same from one period to another. The further objection holds that there is no single set of questions of philosophy at any period, and that the fifteen topics are the questions of European philosophy presented as everyone’s. This essay concedes that the list has that origin, and it has not read the literature in which the objection is made. What the project needs is less than the list assumes: that some versions are asked, with the same arguments, in traditions that had no contact with one another. The entry on [historicism](historicism#independent) collects cases of this kind and reports them at second hand. Two findings would count for the objection. One is a topic under which no version is found outside European philosophy. The other is a growing number of questions that are central to another tradition and fall under “other.” Both can be read off the versions as the entries date them, and the list of topics is to be revised if either is found.
+
+Until December 28, 2026 this section called the fifteen items questions. The entry on [questions that change](changing-questions#list) examined four of the names: justice, the soul or mind, cause, and free will. In each of the four, one name covers several questions with different conditions, and at least one narrower question has persisted. Whether the same holds for the rest of the list has not been tested. The entry proposed that the fifteen be treated as topics, and on December 28, 2026 the editor decided that they are. Under each topic the project lists versions. A version is one question as it was put at a certain date under stated conditions. It is what the definition of [“solved”](#solved) applies to, and a topic has no outcome of its own, because the versions under one name have different conditions. Every claim in the ledger is to name the version it answers, and the entries are adding this to their records.
+
+The essay adopted the entry’s other proposals with that decision, and the editor may reverse any of them. For each version the record says whether the question has gone on being asked in the same sense. If it has, the changing of questions cannot be used to explain why it is unsolved. If it has not, its age cannot be given as the reason for working on it, and the record gives the reason. A practical question, one about what to do, lists among its conditions what an answer has to do besides being true. The list of versions under a topic stays open, and the record says who disputes that two versions are different questions, since that can be the very point at issue. In choosing a version to work on, the project looks first for a described case on which philosophers of distant periods have disagreed, such as the wrongdoer who will never be found out, and it prefers the question which that case puts to the name under which the question is filed. When a version is reported as proved or dissolved, the report names it and says what remains open under the same topic, and no count of solved questions is given without this. The entry also found that the row on justice below set figures about political philosophy in general beside a question about legitimacy, and the row now says so.
 
 ![Diagram of the fifteen questions in four layers. Language, truth and method: meaning, truth, method. Knowledge and reality: external world, induction and laws, mathematics and the a priori, time, cause and being. Mind: machine thinking, consciousness, the self, free will. Value: moral facts, right action, justice, God and meaning. Each question is marked high, medium, or low for openness to progress.]({{ "/assets/img/method/great-questions.png" | relative_url }})
 
-In the diagram, the answer to a question depends mostly on the questions in the layer above it, so work should begin near the top. The table adds the dependencies that the diagram leaves out.
+In the diagram, the answer to a question depends mostly on the questions in the layer above it, so work should begin near the top. The table adds the dependencies that the diagram leaves out. The question printed beside each topic is the one this essay first set there, with one exception. The row for justice asked only what makes authority legitimate, and it was widened on December 28, 2026, because the entry on justice showed that the old wording fit one of its three versions and left out the other two. A printed question is not a dated version, and the versions written down so far are listed [after the table](#versions).
 
-| Question | Why it belongs | Expert opinion | Depends on | Prospects for progress |
+| Topic | Why it belongs | Expert opinion | Depends on | Prospects for progress |
 | --- | --- | --- | --- | --- |
 | **Meaning.** How do words and thoughts come to be about anything? | Every other question is stated in language | Content externalism 58%, internalism 26% | None | High: language models are a direct test |
 | **Truth.** Is truth more than what a community accepts? | Decides whether any answer here can be right | Correspondence 51%, deflationary 25%, epistemic 10% | Meaning | High: the question formalizes more readily than any other, and the pilot is done |
@@ -260,7 +308,7 @@ In the diagram, the answer to a question depends mostly on the questions in the 
 | **Free will.** Is anyone responsible for what they do? | Blame, praise, and law assume an answer | Compatibilism 59%, libertarian 19%, no free will 11% | Time and cause | Medium: the arguments formalize well |
 | **Moral facts.** Is anything right or wrong apart from opinion? | Bears on what values AI systems should hold | Realism 62%, anti-realism 26% | Truth | Low: what counts as evidence is disputed |
 | **Right action.** What ought we to do? | The most evenly split question | Virtue 37%, deontology 32%, consequentialism 31% | Moral facts, The self | Medium: impossibility theorems apply here |
-| **Justice.** What makes authority legitimate? | Concerns the terms on which people live together | Egalitarian 44%, communitarian 27%, libertarian 13% | Right action, Free will | Medium: social choice theory supplies theorems |
+| **Justice.** What makes a person, a distribution of goods, or an authority just? | Concerns the terms on which people live together | No figure on justice as such. On political philosophy in general: egalitarian 44%, communitarian 27%, libertarian 13% | Right action, Free will | Medium: social choice theory supplies theorems |
 | **God and meaning.** Is there a point to it all? | Kant’s “What may I hope?” | Atheism 67%, theism 19% | Moral facts, Existence | Low: few new tools |
 
 The first two questions are a good place to start. Between them they cover meaning, truth, and the external world, which are near the top of the diagram, and two of those three are among the four questions rated most open to progress. Induction and machine thinking are the other two, and they should come next.
@@ -268,6 +316,12 @@ The first two questions are a good place to start. Between them they cover meani
 Consciousness is probably the question on which most depends for AI, but there is no agreed evidence that could decide between theories of it. For now the project should limit itself to setting out what each theory implies about AI systems and which plausible claims each theory has to deny.
 
 Philosophers have disagreed about which questions come first: Descartes began from knowledge, Aristotle from being, and much twentieth-century philosophy from language. The diagram uses a narrower test. One question depends on another when its main arguments use a premise that belongs to the other, which means that the dependencies can later be computed from the ledger.
+
+### Versions written down so far {#versions}
+
+The versions that entries have written down with their conditions are listed on the [page of versions]({{ "/topics/" | relative_url }}), which the site generates from the entries’ own records. Under each topic the page gives every version with the date at which it was first put, whether it has lasted, the case that puts it where the entry has one, its outcome, and a link to its conditions. A version can stand under more than one topic. The entry on the soul and mind, for example, places the question whether a human being goes on existing after death under the self and under God and meaning.
+
+On December 28, 2026 the entries had written down versions under eleven of the fifteen topics. The entries on the soul and mind, justice, cause, and free will had placed their versions themselves. The placing of the others was this essay’s and had not been confirmed by their entries. No version had been written down for meaning, induction and laws, mathematics and the a priori, or moral facts, and induction is a topic that this essay names as one to take up next. Every version was open.
 
 ## The first two questions {#first-two}
 
@@ -333,6 +387,7 @@ The main risk is that the project produces a large amount of persuasive text tha
 | Fabricated scholarship | Quotations that do not exist | Claims are held back until their quotations match the sources |
 | Shared blind spots | One model family reviews its own work | A model from a second lab, and human review |
 | Overclaiming | A result is called “solved” before anyone outside the project agrees | The five statuses, taken in order |
+| A narrow set of traditions | Entries draw on the same few traditions, and the others appear as names or not at all | A tradition is brought in when it changes a question’s answers, conditions, or arguments, and each entry records what it left out and what it did not examine |
 | Retreat under criticism | Claims are reworded after each objection until nobody would deny them | Each rewording records what the claim gave up and who still denies it, and a claim that nobody denies is not counted as progress |
 | Poor reception | Philosophers discount work written by AI | Disclosure of AI authorship, a public ledger, and results that can be checked |
 | Results nobody understands | A result is certified and no person can explain it | A claim reaches Reviewed only when a person can restate it |
@@ -352,7 +407,7 @@ Even if most questions end classified, the project will have learned something, 
 
 ## How the project works and what has not been checked {#transparency}
 
-The project’s goal is to solve the questions listed above where they can be solved, and otherwise to establish which positions remain defensible and what each of them has to deny. This section describes how the work is done at present and where it falls short of the method set out above.
+The project’s goal is to solve the questions under the topics listed above where they can be solved, and otherwise to establish which positions remain defensible and what each of them has to deny. This section describes how the work is done at present and where it falls short of the method set out above.
 
 The entries, including this essay, are drafted by Claude, an AI model made by Anthropic. A human editor chooses the questions, reads the drafts, asks for revisions, and makes the determinations at step 6. No entry has yet been reviewed by a philosopher outside the project.
 

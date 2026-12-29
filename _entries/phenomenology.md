@@ -4,7 +4,7 @@ slug: phenomenology
 summary: "Husserl, Heidegger, and Merleau-Ponty each held that the problem of the external world should be given up and not solved, and each for a different reason. This entry sets out the three replies, treats Heidegger's answer to Kant's 'scandal of philosophy' as a rival approach to the problem, argues that his diagnosis and Kant's proof need each other and that the proof narrows the skeptic's starting point without removing it, and applies the result to language models."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -141,6 +141,7 @@ claims:
     claim: "Husserl, Heidegger, and Merleau-Ponty give three different replies to the problem of the external world and not one, because the problem needs three assumptions (an inner domain, the world as a posit, existence beyond experience) and each of them rejects a different part."
     level: 5
     status: claimed
+    answers: external-world-q1
     premises:
       - "A skeptical argument about the external world needs all three assumptions."
       - "Husserl rejects the third assumption and keeps the first in the form of self-sufficiency: consciousness needs no thing in order to exist (*Ideas* §49), and a reality beyond possible experience is a countersense (§55)."
@@ -155,6 +156,7 @@ claims:
     claim: "For the world in Heidegger's existential sense, his verdict that the question of its existence makes no sense is correct without further premises, because a being to whom there merely seemed to be a whole of significance would have one."
     level: 5
     status: claimed
+    answers: external-world-q1
     premises:
       - "A world in Heidegger's third sense is a whole of significance: things to be used, tasks, and purposes (SZ 64–65, §18)."
       - "For a thing to be significant in that sense is for a being to take it up in a use or for a purpose."
@@ -168,6 +170,7 @@ claims:
     claim: "On the question Kant asked, Heidegger's reply is a thesis of dependence of the same logical kind as the conclusion of the Refutation of Idealism; it meets Stroud's weakening move at the same point, and against the assumption the move relies on *Being and Time* gives a challenge and an error theory and no refutation."
     level: 5
     status: claimed
+    answers: external-world-q1
     premises:
       - "Kant: determining my existence in time depends on something persistent outside me. Heidegger: knowing, believing, doubting, and the distinction of inner and outer are possible only for a being already dealing with entities (SZ 60–62, 205–206)."
       - "The weakening move assumes that a state with a given content could exist whatever lies outside its subject, which is the self-sufficiency clause of the first assumption."
@@ -200,6 +203,7 @@ claims:
     claim: "No reply to the skeptic about the external world has all three of neutrality (reasoning only from the subject's own states and what the skeptic's argument uses), thickness (concluding that the things we take ourselves to deal with exist), and independence (their existence not consisting in or depending on experience or understanding)."
     level: 4
     status: claimed
+    answers: [external-world-q1, external-world-q2]
     premises:
       - "An argument from experience alone establishes at most what is common to every possible source of that experience."
       - "The skeptical scenarios are alternative sources of the same experience."
@@ -213,6 +217,7 @@ claims:
     claim: "Heidegger's account of equipment yields, on a premise independent of structuralism about physics, the verdict that a lifelong inhabitant of a vat or simulation has a world of real things whose constitution it does not know."
     level: 5
     status: claimed
+    answers: external-world-q2
     premises:
       - "Heidegger: readiness-to-hand is the way entities are defined as they are in themselves (SZ 71), so an everyday thing is what it is by its place in a whole of assignments."
       - "Heidegger: what entities are as present-at-hand can remain concealed (SZ 203)."
@@ -228,6 +233,7 @@ claims:
     claim: "The objection that space is not structural fails for lived space, which Heidegger and Merleau-Ponty describe as a structure of possible action and which is preserved in the vat; it stands for the space of physics."
     level: 5
     status: claimed
+    answers: external-world-q2
     premises:
       - "Heidegger: nearness and direction are fixed by concern (SZ §§22–24)."
       - "Merleau-Ponty: orientation is fixed by the body as a system of possible actions (PhP 249–250)."
@@ -240,6 +246,7 @@ claims:
     claim: "Each phenomenological reply secures a structure of the one who asks (the world as correlate, the world as significance, being-with, the world in general, being looked at) with a certainty like that of the cogito, and leaves a matter of fact that the structure does not settle."
     level: 5
     status: claimed
+    answers: external-world-q1
     premises:
       - "Husserl: the existence of the world remains presumptive, and others are only appresented."
       - "Heidegger: the real as present-at-hand can remain concealed (SZ 203), and being-with holds even when no other is present (SZ 120)."
@@ -267,6 +274,7 @@ claims:
     claim: "A bare text-trained language model comes closer than any human being to satisfying the first two assumptions of the skeptical problem, so Heidegger's rhetorical question 'who else would raise it?' has a candidate answer, and for that candidate the problem of the external world is well formed."
     level: 5
     status: claimed
+    answers: [external-world-q1, llm-dasein-q1]
     premises:
       - "The model's states during a run are fixed by its input text and parameters and would be the same whatever produced that text."
       - "All that it has of the world reaches it through text."
@@ -281,6 +289,7 @@ claims:
     claim: "Dreyfus's thesis that commonsense understanding requires a body is false of each system taken singly and unrefuted as a thesis about the source of the competence: every system that has so far shown such understanding acquired it from the record left by embodied agents."
     level: 6
     status: claimed
+    answers: none
     premises:
       - "Glenberg and Robertson 2000; Jones and colleagues 2022; Gjerde, Cheung, and Lagnado 2025 on judgments of affordance."
       - "Dreyfus 1992: in supervised learning the person who chooses the examples furnishes the intelligence."
@@ -295,6 +304,7 @@ claims:
     claim: "The output of a bare language model satisfies Heidegger's definition of idle talk by construction, and a system escapes the definition only in domains where something it did not produce can contradict what it says."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Heidegger: idle talk is discourse that has lost, or never achieved, its primary relation to the entity talked about and communicates by passing the word along (SZ 168)."
       - "A bare model's output is produced from what has been said, by a system with no other access to what is talked about."
@@ -307,6 +317,7 @@ claims:
     claim: "In Husserl's terms a bare language model has fulfilled intentions of text and only empty intentions of what the text is about, and in generation it is in the structural position of imagining and not of perceiving."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Husserl: an empty intention is fulfilled when what was meant is itself given, and can be disappointed by what is given (Sixth Investigation)."
       - "Applied structurally, fulfillment requires meeting something the system did not produce and that could have gone against the expectation."
@@ -320,6 +331,7 @@ claims:
     claim: "A system has a world in Heidegger's sense to the extent that things can be unusable, missing, or in the way for it relative to ends it is pursuing, and to the extent that such failures bring those ends and the alternative means to them into play; this condition is independent of the test of re-identification."
     level: 5
     status: claimed
+    answers: llm-dasein-q1
     premises:
       - "Heidegger: the world announces itself in the conspicuousness, obtrusiveness, and obstinacy of equipment (SZ 73–75)."
       - "A system that pursues tasks with tools can meet failures of all three kinds."
@@ -332,6 +344,7 @@ claims:
     claim: "For entities, Heidegger's verdict depends on the premise that a world is disclosed only together with entities discovered in it, and with that premise it secures their existence as things dealt with and leaves open what they are as present-at-hand."
     level: 5
     status: claimed
+    answers: [external-world-q1, external-world-q2]
     premises:
       - "Heidegger: with the disclosedness of the world, the 'world' has in each case been discovered too (SZ 203)."
       - "Heidegger: entities as merely present-at-hand are the very things that can remain concealed (SZ 203)."
@@ -344,15 +357,20 @@ claims:
     claim: "Heidegger's thesis that being depends on Dasein passes the test for a transcendental dependence only if 'being' means the intelligibility of entities; so read it is true and close to trivial, and the objection from ancestral time fails against it."
     level: 5
     status: claimed
+    answers: external-world-q1
     premises:
       - "Dasein has a date, so a dependence of entities on Dasein would be an empirical idealism."
       - "Heidegger denies that entities depend on Dasein (SZ 211–212, 227; Heidegger 1928 [1984: 156])."
       - "The sentence that without Dasein it cannot be said that entities are or are not (SZ 212) concerns what can be said and understood."
+      - "The objection from ancestral time has a part about what existed before the condition and a part about what would have existed if the condition had never obtained (transcendental-idealism-c19). A thesis about what is understood asserts nothing under either part."
+      - "Heidegger: entities once uncovered show themselves 'precisely as entities which beforehand already were' (SZ 227), and as long as there is an understanding of being 'it can indeed be said that in this case entities will still continue to be' (SZ 212)."
     section: two-senses
-    depends_on: [transcendental-idealism-c1, transcendental-idealism-c13]
+    depends_on: [transcendental-idealism-c1, transcendental-idealism-c19]
     objections:
       - "Blattner reads SZ 212 as a claim that the question has no answer from the transcendental standpoint, not as a remark about what can be said."
       - "Heidegger's later statements that being is not a product of Dasein do not settle what *Being and Time* held."
+      - "Heidegger's denials that entities depend on Dasein are put in terms of when and how long Dasein exists (SZ 211–212, 227). None is stated as a counterfactual about a universe in which Dasein never arises, which is the case the second part of the objection turns on (transcendental-idealism-c19). On Carman's reading they cover that case. On Blattner's the question would have no answer from the transcendental standpoint, and the reply that separates two levels is then owed the premise named in transcendental-idealism-c17."
+      - "Until December 29, 2026 this claim depended on transcendental-idealism-c13, which held that the objection refutes every idealism whose condition has a date. That claim is withdrawn. The wording of this claim did not use it and is unchanged."
   - id: phenomenology-c17
     claim: "Kant's Refutation of Idealism and Heidegger's rejection of proofs need each other, within a limit: the diagnosis needs an argument addressed to someone who finds the Cartesian description compelling, and the Refutation in repaired form is one, which for anyone who grants its four premises refutes the inner domain as a series of states the subject is aware of; the premises are not all ones the skeptic grants, and each can be refused by adopting a position that the external world entry describes; and the argument does not reach a subject that is sufficient to itself and has states or properties it does not witness, against which neither Kant nor Heidegger gives a proof."
     level: 5
@@ -419,6 +437,7 @@ claims:
     claim: "Merleau-Ponty's thesis that there is no world without an existence that sustains its structure has two readings, and the test that Heidegger's thesis passes divides them: as a thesis about what there was before bodily existence it is an idealism whose condition has a date, and the objection from ancestral time refutes it; as a thesis about what understanding a statement about that time requires it is compatible with the statement's literal truth, and the sentence that Laplace's nebula is 'in front of us in the cultural world' must then be given up or read as a figure."
     level: 5
     status: claimed
+    withdrawn: true
     premises:
       - "Merleau-Ponty: every word of the statement that the earth issued from a nebula presupposes our pre-scientific experience of the world, and Laplace's nebula is not behind us but in front of us in the cultural world (PhP 432)."
       - "Merleau-Ponty: the thesis means that consciousness always finds itself already at work in the world, and not that the world is constituted by consciousness (PhP 432)."
@@ -430,10 +449,15 @@ claims:
       - "Merleau-Ponty holds that time 'arises from my relation to things' and is 'not a real process' (PhP 412). A defender may say that the condition is then the source of dates and has none, as Kant's subject has none. The entry has not examined whether a bodily existence can be a condition of that kind."
       - "The weaker reading may not be his, since the sentence about the nebula is the one he chose to answer the objection with (continental-tests-3#nebula)."
       - "His later writings on nature and on the flesh revise the position of 1945, and were not read for this claim."
+      - "Withdrawn as worded on December 29, 2026. The claim used the objection from ancestral time as a single test, as transcendental-idealism-c13 stated it, and that claim is withdrawn. A reading on which bodily existence at some time sustains the whole world in time is a thesis about what there was, and the objection does not refute it (transcendental-idealism-c19). What the entry holds is stated in phenomenology-c24."
   - id: phenomenology-c21
     claim: "Kant's Refutation of Idealism and Heidegger's rejection of proofs need each other, within a limit: the diagnosis needs an argument addressed to someone who finds the Cartesian description compelling, and the Refutation in repaired form is one, which shows anyone who grants its four premises that what he knows of his own past depends on how things stood besides the states he was aware of; this excludes a subject that consists of the states it is aware of and needs nothing else, except in the case where the subject's actual past left nothing besides those states and any other past would have left something; the premises are not all ones the skeptic grants, and each can be refused by adopting a position that the external world entry describes; and the argument does not reach a subject that is sufficient to itself and has states or properties it does not witness, against which neither Kant nor Heidegger gives a proof."
     level: 5
     status: claimed
+    replaces: phenomenology-c17
+    gave_up: "That the repaired Refutation refutes, for anyone who grants its premises, the inner domain as a series of states the subject is aware of. Where the subject's actual past left nothing besides those states and any other past would have left something, every premise holds of such a subject, so the claim now states a dependence and names the case it leaves (attack-1#round-one, on external-world-c19)."
+    denied_by: "Heidegger denies the main assertion on his side, that his diagnosis needs a proof addressed to the skeptic: 'If Dasein is understood correctly, it defies such proofs, because, in its Being, it already *is* what subsequent proofs deem necessary to demonstrate for it' (SZ 205). Kant denies the limit. His theorem is that the consciousness of my own existence proves 'the existence of objects in space outside me' (B275), where the claim says that the proof in its repaired form leaves a subject that is sufficient to itself and has states it does not witness. Nobody is shown to grant the four premises and deny what the claim says they exclude."
+    answers: external-world-q1
     premises:
       - "Heidegger's diagnosis asserts that there is no worldless subject and does not refute one who claims to be such a subject (phenomenology-c3)."
       - "The Refutation can be read as an argument against the inner domain that starts from the skeptic's knowledge of his own states, and not as an inference from inner knowledge to outer things (B275–276)."
@@ -457,6 +481,10 @@ claims:
     claim: "Read with Merleau-Ponty, the argument from memory of the external world entry tells against a conception of the subject before it proves anything about an external world: it excludes the subject as a series of states present to itself that needs nothing else, in every case but the one in which the subject's actual past left nothing besides those states; he and the argument agree about what is excluded and not about what replaces it, since a body satisfies the argument only as an organism whose condition at each moment depends on what happened earlier, and he denies that a trace of that kind makes memory intelligible."
     level: 5
     status: claimed
+    replaces: phenomenology-c18
+    gave_up: "That the argument refutes the conception of the subject as a series of states present to itself. It now excludes that subject only where it is also said to need nothing else, and not in the case where its actual past left nothing besides those states (attack-1#round-one, on external-world-c19)."
+    denied_by: "nobody"
+    answers: external-world-q1
     premises:
       - "The argument from memory concludes that at some moment how things stood besides the representations I was aware of differed according to a fact about my past (external-world-c23). It does not show that what differed is distinct from me or that it is a body, and in one case it does not show that anything besides those representations existed."
       - "Merleau-Ponty: what makes the sleeper's return to the world possible is impersonal functions (PhP 164)."
@@ -470,10 +498,15 @@ claims:
       - "His rejection of traces may go beyond their insufficiency. Recollection requires 'a sort of direct contact with the past in its own domain' (PhP 413), which can be read as denying that the past bears on the present only through states in between, and so as denying a premise of the argument (continental-tests-1#traces)."
       - "Husserl denies in the *Ideas* that the stream of consciousness has gaps (§§49, 81)."
       - "Merleau-Ponty rejects the subject as a series of states present to itself in every case, and the argument leaves one, so the agreement about what is excluded is not complete."
+      - "Nobody is shown to deny the claim as now worded. Merleau-Ponty may reject a premise of the argument (the second objection above), which would be a denial of the argument and not of what this claim says the argument excludes. Under the rule on reworded claims the claim is therefore not counted as progress."
   - id: phenomenology-c23
     claim: "For anyone who grants the premises of the argument from memory, the first assumption of the skeptical problem survives in two forms: as the thesis that what bears a subject's past is the subject itself, in states or properties it does not witness, and needs nothing else, which is Leibniz's position and that of Husserl's *Cartesian Meditations*; and as the single case in which nothing bears it, because the subject's actual past left nothing besides the states it was aware of and any other past would have left something. In the first form the dispute over the skeptic's starting point becomes the dispute between Husserl and his successors over what bears what a subject has acquired."
     level: 5
     status: claimed
+    replaces: phenomenology-c19
+    gave_up: "That the first assumption survives only as the thesis that the subject itself bears its past. It survives as well in the single case where nothing bears it, because the subject's actual past left nothing besides the states it was aware of (attack-1#round-one, on external-world-c19)."
+    denied_by: "Kant holds a position the claim rules out. On his account the persistent thing by which my existence in time is determined cannot be something in me: perception of it is possible 'only through a thing outside me and not through the mere representation of a thing outside me' (B275, trans. Kemp Smith). The claim says that, for all the repaired argument shows, states or properties of the subject that it does not witness can do this work. Nobody is shown to deny what the claim says of the single case."
+    answers: external-world-q1
     premises:
       - "external-world-c23 concludes that at some moment how things stood besides the states I was aware of differed according to the fact. A subject that needs nothing else therefore either has states or properties it was not aware of, which differed with the fact, or has had the past that left nothing else."
       - "Husserl: with every act the Ego acquires an abiding property, which persists through heavy sleep and is not a filling of immanent time with subjective processes (*Cartesian Meditations* §32)."
@@ -488,8 +521,31 @@ claims:
       - "Husserl gives the lived body a part in habit in the second book of the *Ideas*, which this entry did not read, so the opposition between Ego and body may be less sharp than stated."
       - "Merleau-Ponty's customary body and Heidegger's having-been are not carriers in the argument's sense, so the three answers may not be answers to the question the argument leaves (phenomenology-c22)."
       - "A skeptic who refuses a premise of external-world-c23 keeps the first assumption whole."
-      - "Merleau-Ponty holds that there is no world without an existence that sustains its structure (PhP 432). On the stronger reading of that thesis the body and the things it is among depend on each other, and his answer then does not make the subject depend on anything independent of it (phenomenology-c20; continental-tests-3#nebula)."
+      - "Merleau-Ponty holds that there is no world without an existence that sustains its structure (PhP 432). On the first two readings of that thesis the things the body is among depend in turn on bodily existence, and his answer then does not make the subject depend on anything independent of it (phenomenology-c24; continental-tests-3#nebula)."
       - "Whether the second form can be excluded for a subject that is twice aware of the same things has not been examined (phenomenology-p9)."
+  - id: phenomenology-c24
+    claim: "Merleau-Ponty's thesis that there is no world without an existence that sustains its structure has three readings, and the two parts of the objection from ancestral time treat them differently. If there is a world at a time only when bodily existence has arisen by then, the dates the sciences give refute the thesis. If bodily existence at some time sustains the whole world in time, its past included, the dates do not reach the thesis, and the sentence that Laplace's nebula is 'in front of us in the cultural world' can be meant literally; the thesis then implies that there would have been no world in time if no body had ever arisen, which the laws that date the formation of the earth contradict, and this does not refute it, since its holder can deny what those laws imply or can say that a world without life is described by those who live in one, an answer that gives up this reading for the third. If the thesis concerns what understanding a statement about that time requires, it is compatible with the statement's literal truth, and the sentence about the nebula must be withdrawn or read as a figure."
+    level: 5
+    status: claimed
+    replaces: phenomenology-c20
+    gave_up: "That the objection from ancestral time refutes the thesis on every reading that concerns what there was, and that the sentence about Laplace's nebula can only be a claim about when something is. Where bodily existence at some time is taken to sustain the whole world in time, the dates the sciences give do not reach the thesis, and the part of the objection that does reach it is weaker than a refutation (transcendental-idealism-c19, from a test made for the project on December 28, 2026)."
+    denied_by: "Meillassoux denies what the claim says of the second reading. For him a past that is reached by going back from the present is not the past the sciences date: an ancestral statement 'has a realist sense, and only a realist sense, or it has no sense at all' (*After Finitude*, p. 17). Nobody is shown to deny what the claim says of the first and third readings, or that the second reading conflicts with what the laws imply about a world without life."
+    answers: external-world-q1
+    premises:
+      - "Merleau-Ponty: every word of the statement that the earth issued from a nebula presupposes our pre-scientific experience of the world, nothing will bring home to his comprehension what a nebula that no one sees could be, and Laplace's nebula is not behind us but in front of us in the cultural world (PhP 432)."
+      - "Merleau-Ponty: the thesis means that consciousness always finds itself already at work in the world, and not that the world is constituted by consciousness (PhP 432)."
+      - "Merleau-Ponty: 'there are no events without someone to whom they happen' (PhP 411), and the instants of a world posited in itself 'have no temporal character' (PhP 412)."
+      - "The existence he means is bodily, and bodies came to exist at some time."
+      - "The temporal part of the objection refutes only a doctrine on which what exists at a time requires the condition at that time or earlier. The counterfactual part reaches every doctrine on which there would have been no world if the condition had never obtained, and it is weaker than a refutation (transcendental-idealism-c19)."
+      - "A dependence that is the same for every statement gives no reason to qualify any one of them (transcendental-idealism-c1)."
+    section: two-senses
+    depends_on: [transcendental-idealism-c1, transcendental-idealism-c19, phenomenology-c16]
+    objections:
+      - "Which reading he held in 1945 is not settled here. The sentence about the nebula is the one he chose to answer the objection with, which tells against the third (continental-tests-3#nebula; phenomenology-p10)."
+      - "Merleau-Ponty holds that time 'arises from my relation to things' and is 'not a real process' (PhP 412). A defender may say that the condition is then the source of dates and has none, as Kant's subject has none. The second reading does not need this, since a condition that has a date can sustain the whole of time without contradiction (transcendental-idealism-c19). Whether a bodily existence can be a condition without a date has not been examined."
+      - "A holder of the second reading may have a further answer, that the laws of physics hold within the world that existence sustains and settle nothing about whether there would be such a world. The entry on transcendental idealism records this reply and has not shown that it comes to one of the two answers named here (transcendental-idealism-c19)."
+      - "The division of the objection into two parts is in print, in the sources named under transcendental-idealism-c19, and Merleau-Ponty has been defended against Meillassoux in print (Toadvine 2014; Booth 2018; Ramírez 2021). Those defenses were seen only in part, and whether any of them separates the three readings was not established. The claim should not be counted as new until they have been read."
+      - "His later writings on nature and on the flesh revise the position of 1945, and were not read for this claim."
 problems:
   - id: phenomenology-p1
     question: "Does Heidegger anywhere argue, from premises a Cartesian skeptic accepts, that there is no inner domain or that a world is disclosed only together with entities?"
@@ -544,6 +600,12 @@ problems:
     kind: theorem
     test: "A formal statement and proof, or a counterexample, of the following. If nothing exists besides what a subject is aware of, the subject is aware of the same things at two moments, and how things stand at a moment fixes what follows in the same way whenever it occurs, then the subject's life after the second moment repeats its life after the first. The statement must mark the last premise, which is not part of premise L of external-world-c23, and say whether a skeptic who grants L can refuse it. The argument does not use premise R, and it does not reach a subject whose awareness never recurs exactly."
     bears_on: [phenomenology-c21, phenomenology-c23, external-world-c23]
+    status: open
+  - id: phenomenology-p10
+    question: "Which of the three readings of his thesis that there is no world without an existence that sustains its structure did Merleau-Ponty hold in the *Phenomenology of Perception*, and do his lectures on nature of 1956 to 1960 keep it?"
+    kind: textual
+    test: "Passages in the chapter on temporality or in the lectures on nature that say what there would have been if no perceiving body had ever arisen, or whether the past before life has its order from a later existence. The defenses of Merleau-Ponty against Meillassoux (Toadvine 2014; Booth 2018; Ramírez 2021) should be read for such passages and for any earlier statement of the three readings."
+    bears_on: [phenomenology-c24, phenomenology-c23]
     status: open
 ---
 
@@ -909,7 +971,7 @@ Of the three authors Merleau-Ponty comes nearest to saying what Meillassoux atta
 
 He adds at once that the thesis does not mean "that the world is constituted by consciousness, but on the contrary that consciousness always finds itself already at work in the world."
 
-Heidegger's distinction between entities and being is his answer, and [section 4](#entities-and-being) set out the dispute over what it amounts to. The entry on [transcendental idealism](transcendental-idealism#ancestrality) proposes a test for any dependence thesis of this kind. If the condition on which things are said to depend is something with a date and a place, such as a species, a community, or a language, the thesis is an empirical idealism, and the ancestral objection succeeds against it. If the condition is formal, the objection fails. [Section 8](#two-senses) applies the test to Heidegger and to Merleau-Ponty.
+Heidegger's distinction between entities and being is his answer, and [section 4](#entities-and-being) set out the dispute over what it amounts to. The entry on [transcendental idealism](transcendental-idealism#ancestrality) proposes a test for any dependence thesis of this kind. If the condition on which things are said to depend is something with a date and a place, such as a species, a community, or a language, the thesis is an empirical idealism. It is then a claim about the world, and the objection from ancestral time applies to it in one of two parts, which that entry [separates](transcendental-idealism#sorting). A thesis on which what exists at a time requires the condition at that time or earlier is refuted by the dates the sciences give. A thesis on which the condition's obtaining at some time is enough for the whole world in time is consistent with those dates. It implies that there would have been no world if the condition had never obtained, and the laws by which the sciences date the early earth, which mention neither life nor language, imply the contrary. If the condition is formal, neither part applies. [Section 8](#two-senses) applies the test to Heidegger and to Merleau-Ponty.
 
 ## Assessment {#assessment}
 
@@ -927,9 +989,19 @@ The bridging premise is not argued for in section 43. Its support is the analysi
 
 A sentence from the same analysis states a stronger dependence, of things in use on things as present-at-hand: "only by reason of something present-at-hand, 'is there' anything ready-to-hand" (SZ 71). The bridging premise does not rest on it. Heidegger grants it "for the nonce" in his next sentence, and asks whether it would follow that readiness-to-hand is founded on presence-at-hand. He does not put it forward there as a thesis of his own.
 
-On the dispute over idealism, the test from the entry on [transcendental idealism](transcendental-idealism#criterion) gives a clear result. Dasein has a date. A thesis that entities depend on Dasein would be an empirical idealism, and the ancestral objection would refute it. Heidegger denies that thesis three times over: in the sentence that the real can be what it is in itself whether or not Dasein exists (SZ 211–212), in the passage on Newton (SZ 227), and in the lecture of 1928 that makes Dasein's existence presuppose the existence of nature. What he says depends on Dasein is being. **If being means the intelligibility of entities, their being understood as anything, then the thesis that being depends on Dasein is no idealism about entities, and it is true and close to trivial**, since where no one understands, nothing is understood. Blattner's stronger reading turns on the sentence that without Dasein "it cannot be said that entities are, nor can it be said that they are not." The surrounding sentences favor taking this as a remark about what can be said and understood in that case, which is nothing, and not as a remark about a gap in what there is. The entry therefore sides with Carman's reading. On that reading Heidegger keeps the third assumption of [section 1](#assumptions) in the sense that matters to a realist, and Meillassoux's objection, which succeeds against Husserl if transcendental consciousness has a date and place, does not succeed against him. The cost is that "being depends on Dasein" says less than it appears to.
+On the dispute over idealism, the test from the entry on [transcendental idealism](transcendental-idealism#criterion) gives a clear result. Dasein has a date. A thesis that entities depend on Dasein would be an empirical idealism, and the objection from ancestral time would apply to it in one of the two parts distinguished [above](#idealism). Heidegger denies that thesis three times over: in the sentence that the real can be what it is in itself whether or not Dasein exists (SZ 211–212), in the passage on Newton (SZ 227), and in the lecture of 1928 that makes Dasein's existence presuppose the existence of nature. In *Being and Time* the denials are put in terms of time. Entities once uncovered show themselves "precisely as entities which beforehand already were" (SZ 227), and of the case in which Dasein does not exist he writes that, as long as there is an understanding of being, "it can indeed be said that in this case entities will still continue to be" (SZ 212). Neither sentence is put as a counterfactual about a universe in which Dasein never arises, which is the case the second part of the objection turns on. On the reading adopted below they cover that case, since on that reading entities do not depend on Dasein in any way. What he says depends on Dasein is being. **If being means the intelligibility of entities, their being understood as anything, then the thesis that being depends on Dasein is no idealism about entities, and it is true and close to trivial**, since where no one understands, nothing is understood. Blattner's stronger reading turns on the sentence that without Dasein "it cannot be said that entities are, nor can it be said that they are not." The surrounding sentences favor taking this as a remark about what can be said and understood in that case, which is nothing, and not as a remark about a gap in what there is. The entry therefore sides with Carman's reading. On that reading Heidegger keeps the third assumption of [section 1](#assumptions) in the sense that matters to a realist, and Meillassoux's objection, which reaches Husserl in one part or the other if transcendental consciousness has a date and place, does not reach him. The cost is that "being depends on Dasein" says less than it appears to.
 
-The same test divides Merleau-Ponty's thesis that there is no world without an existence that sustains its structure. The first version of this entry did not put the test to him ([report](continental-tests-3#nebula)). The existence he means is bodily, and bodies came to exist at some time. His premise is that every word of the astronomer's statement presupposes experience of the world. That is as true of a statement about the table in front of me, and a dependence that is the same for every statement gives no reason to qualify any one of them. His conclusion nevertheless singles out the nebula and moves it from the remote past into the present of culture, which is a claim about when something is. **If the thesis is about what there was, it is an idealism whose condition has a date, and the ancestral objection refutes it. If it is about what understanding the astronomer's statement requires, it is compatible with the literal truth of that statement, and the sentence about Laplace's nebula has to be given up or read as a figure.** His remark that consciousness "always finds itself already at work in the world" favors the second reading, and this entry takes it. The choice bears on the use made of his account of the body [below](#trace). That a body exists among things shows that the subject is not sufficient to itself only if the things do not depend in turn on the body.
+The same test can be put to Merleau-Ponty's thesis that there is no world without an existence that sustains its structure. The first version of this entry did not put it to him ([report](continental-tests-3#nebula)). The second did, and held that the objection from ancestral time refutes the thesis on any reading that concerns what there was. That followed the test as the entry on transcendental idealism then stated it, and that entry has since [withdrawn](transcendental-idealism#sorting) the statement. The existence Merleau-Ponty means is bodily, and bodies came to exist at some time. His thesis can be taken in three ways.
+
+On the first, there is a world at a time only if bodily existence has arisen by then. Before life there was then no world and no nebula, and the dates the sciences give refute the thesis.
+
+On the second, bodily existence at some time sustains the whole world in time, its past included. The chapter in which the passage stands supports this reading. He writes there that "there are no events without someone to whom they happen" (PhP 411), and that the instants of a world posited in itself, being present to no one, "have no temporal character" (PhP 412). On this reading the earth did form before there was life, and it owes its before and after to an existence that came later. The sentence that Laplace's nebula is "in front of us in the cultural world" can then be meant literally. Meillassoux rejects this reading as well. A past reached by going back from the present is for him not the past that the sciences date, and an ancestral statement "has a realist sense, and only a realist sense, or it has no sense at all" (Meillassoux 2006 [2008: 17]). The entry on transcendental idealism sides against him on this point, with an argument it takes from Muller (2020): no contradiction follows from holding both that the subject arose from earlier events and that those events belong to a world that exists because it contains the subject. What does reach the second reading is the question of what there would have been if no body had ever arisen. The thesis implies that there would have been no world in time. The laws by which the formation of the earth is dated mention no life, and by them the earth would have formed all the same.
+
+On the third, the thesis concerns what understanding the astronomer's statement requires. Merleau-Ponty's premise is that every word of the statement presupposes experience of the world. That is as true of a statement about the table in front of me, and a dependence that is the same for every statement gives no reason to qualify any one of them. On this reading the astronomer's statement is true as it stands, and so is the statement of what would have happened if there had never been life.
+
+**The objection from ancestral time refutes the thesis only on the first reading. On the second it shows a conflict with what the sciences imply about a world without life, and the holder can deny what they imply or can say that such a world is described by those who live in one. The second answer gives up the second reading for the third, on which the sentence about Laplace's nebula has to be withdrawn or read as a figure.**
+
+Merleau-Ponty's page has material for each answer. "Nothing will ever bring home to my comprehension what a nebula that no one sees could possibly be" can be read as declining the description of a world without perceivers. The remark that consciousness "always finds itself already at work in the world," which he sets against the view that the world is constituted by consciousness, belongs to the third reading. Which reading was his in 1945 is left [open](#remains) here. He has been defended against Meillassoux in print (Toadvine 2014; Booth 2018; Ramírez 2021). This entry has seen those defenses only in part, and it does not know whether any of them separates the readings as is done here. For its own argument the entry takes the third reading, and the choice bears on the use made of his account of the body [below](#trace). That a body exists among things shows that the subject is not sufficient to itself only if the things do not depend in turn on the body.
 
 ### What the replies show {#shows}
 
@@ -989,7 +1061,7 @@ The charge of begging the question can be put in a general setting. Consider thr
 
 **No reply to the skeptic has all three.** The reason is the ceiling stated in the entry on [transcendental arguments](transcendental-arguments#ceiling): an argument from experience alone establishes at most what is common to every possible source of that experience. The skeptic's scenarios are constructed as alternative sources of the same experience. A neutral reply therefore concludes at most what holds in all of them. If the things we deal with are independent of experience, they are not common to all the scenarios, and the neutral reply does not reach them. If they are common to all the scenarios, that is because they have been identified with something the scenarios share, which is experience or its structure, and then they are not independent.
 
-The replies in this entry and its companions can be placed by what they give up. Husserl keeps neutrality and thickness. He begins from pure consciousness and ends with the things themselves given in person, and he gives up independence. Kant in the *Critique* makes the same choice, with the things in space as appearances. Heidegger keeps thickness and independence, on the realist reading defended above, and gives up neutrality. Moore's proof, McDowell's disjunctivism, and the externalist arguments about content make that choice as well. So does Merleau-Ponty on the weaker of the two readings of his thesis about the world before human beings ([above](#two-senses)), and on the stronger reading he belongs with Husserl. The repaired Refutation of the external world entry keeps independence and gives up thickness. It concludes that how things stood besides the states I was aware of differed with my past. Outside one case that means that something exists that is not one of those states, and the argument leaves its nature unknown. It comes nearer to neutrality than the replies of Heidegger and Moore, since none of its premises says that the subject perceives or handles things. It falls short of neutrality as defined here, since its condition on knowledge and its principle about time are not among the things the skeptic's argument uses. Structuralism about content is an attempt to recover thickness for the third option by lowering what thickness demands, so that "this table exists" is true whenever something has the right structure.
+The replies in this entry and its companions can be placed by what they give up. Husserl keeps neutrality and thickness. He begins from pure consciousness and ends with the things themselves given in person, and he gives up independence. Kant in the *Critique* makes the same choice, with the things in space as appearances. Heidegger keeps thickness and independence, on the realist reading defended above, and gives up neutrality. Moore's proof, McDowell's disjunctivism, and the externalist arguments about content make that choice as well. So does Merleau-Ponty on the third of the readings of his thesis about the world before human beings ([above](#two-senses)), and on the other two he belongs with Husserl. The repaired Refutation of the external world entry keeps independence and gives up thickness. It concludes that how things stood besides the states I was aware of differed with my past. Outside one case that means that something exists that is not one of those states, and the argument leaves its nature unknown. It comes nearer to neutrality than the replies of Heidegger and Moore, since none of its premises says that the subject perceives or handles things. It falls short of neutrality as defined here, since its condition on knowledge and its principle about time are not among the things the skeptic's argument uses. Structuralism about content is an attempt to recover thickness for the third option by lowering what thickness demands, so that "this table exists" is true whenever something has the right structure.
 
 If the trilemma is correct, the complaint that Heidegger assumes what the skeptic doubts is not a special weakness of his reply. Every reply that delivers the independent existence of the things we deal with has that feature. The choice is among the three costs, and the position of this entry is that the costs can be divided. For the thin conclusion that a subject's knowledge of itself depends on more than it is aware of, an argument is wanted that takes nothing about our dealings with things as a premise, and one is available. The thick conclusion is not to be had on those terms. Whether anything more is needed depends on the question the thin argument leaves open, which is whether what the subject depends on is other than the subject.
 
@@ -1043,6 +1115,8 @@ The formal statement of the repaired Refutation has the conclusion now claimed, 
 
 *The bridging premise.* That a world is disclosed only together with entities is stated in *Being and Time* and supported by description. Whether Heidegger has an argument for it from premises a skeptic would accept is a question about texts, including the lectures on logic of 1925–26, where McManus (2013) finds more argument than this entry has credited. It is listed as an open problem.
 
+*Merleau-Ponty's thesis.* Which of the three readings of [section 8](#two-senses) Merleau-Ponty held in 1945, and whether his lectures on nature kept it, is a question about texts that this entry has not answered. It is listed as an open problem. It bears on the use made of his account of the body [above](#trace), since on the first two readings the things the body is among depend in turn on bodily existence.
+
 *The scope of the description.* Heidegger's verdict holds for a being whose way of being is being-in-the-world. He assumed that any being able to ask the question is of that kind. [Section 9](#language-models) considers a case in which the assumption is doubtful.
 
 *Method.* The procedure of this section, which extracts claims from Heidegger's text, assigns them premises, and asks whether they are proved, treats truth as a property of assertions. Heidegger argues that assertion is a derivative mode of interpretation and that the truth of assertions rests on a prior uncovering (SZ §§33, 44). If he is right, the procedure may miss what his text is doing. That objection concerns the whole encyclopedia and is taken up under [historicism](historicism#assertion), which also argues that a description can count as a result and says how one is to be tested ([there](historicism#validity)). A related limit applies to this entry in particular. Several of its premises are descriptions of experience: of using a tool, of falling asleep, of being seen. The entry was drafted by a language model, and by the argument of [section 9](#idle-talk) a model has such descriptions only as things said, a point the entry on historicism presses against the whole project ([there](historicism#model-assessed)). The descriptions are taken here on the testimony of the authors quoted, and a reader is in a better position to check them than the drafter was.
@@ -1051,7 +1125,7 @@ The formal statement of the repaired Refutation has the conclusion now claimed, 
 
 Heidegger's reply to Kant is stronger than the usual complaint against it allows and weaker than Heidegger claimed. It is not a failed proof of Kant's conclusion. It is a denial of the premise that made a proof seem necessary, joined to a description of what we are that leaves no room for the premise, and the trilemma shows that no reply with his conclusion could have argued neutrally. He was right that being in the world is not believed or presupposed on any ground, and right, in a way his readers were slow to notice, that the everyday things in a world are what they are used as, whatever they are made of. He was right as well that the skeptic cannot be refuted from what he grants. He was wrong if he held that nothing can be argued against the premise on its own terms. Kant's Refutation, repaired, shows anyone who accepts four premises about memory that what he knows of his past depends on how things stand besides what he is aware of. He must then grant that there are things besides his mind, or that there is more to his mind than he is aware of, or that his past is the one past that left nothing else. The second and the third keep the part of the premise that the skeptic needs, that the subject needs nothing besides itself. The second leaves it where Husserl left it, and against it this entry has found a challenge, an account of how the error arises, a counter-description, and arguments about content that are disputed. Against the third it has found only a line of reply that has not been tested.
 
-Husserl's reply is the only one of the three that keeps what the skeptic needs of his starting point, and it does so by giving up the third assumption. Either transcendental consciousness is nothing in the world, and the relation between it and the human being who philosophizes is the paradox he named, or it is something in the world, and the objection from ancestral time applies. His later account of the Ego as the bearer of what it has acquired is the principal form in which the skeptic's starting point survives the argument from memory. Merleau-Ponty supplies what the other two lack, an account of who the asker is. On whether the world would be there without such an asker his text says two things, and this entry keeps the one on which the astronomer's statements about the remote past are literally true. If what bears a person's past is the body he describes, the subject is not sufficient to itself, and whether it is that body or Husserl's Ego is the question on which the dispute with the skeptic now chiefly turns.
+Husserl's reply is the only one of the three that keeps what the skeptic needs of his starting point, and it does so by giving up the third assumption. Either transcendental consciousness is nothing in the world, and the relation between it and the human being who philosophizes is the paradox he named, or it is something in the world, and the objection from ancestral time applies in one of its two parts ([above](#idealism)). His later account of the Ego as the bearer of what it has acquired is the principal form in which the skeptic's starting point survives the argument from memory. Merleau-Ponty supplies what the other two lack, an account of who the asker is. On whether the world would be there without such an asker his text can be taken in three ways ([above](#two-senses)), and this entry keeps the one on which his thesis concerns what it takes to understand the astronomer's statements and says nothing against their truth. If what bears a person's past is the body he describes, the subject is not sufficient to itself, and whether it is that body or Husserl's Ego is the question on which the dispute with the skeptic now chiefly turns.
 
 ## Language models {#language-models}
 
@@ -1142,6 +1216,7 @@ The condition also has a part that current evidence does not settle. Heidegger's
 
 - Ackermann, R. and S. Emanuilov, 2025, "How Large Language Models are Designed to Hallucinate," preprint, arXiv:2509.16297.
 - Blattner, W., 1994, "Is Heidegger a Kantian Idealist?" *Inquiry*, 37(2): 185–201.
+- Booth, R., 2018, "Merleau-Ponty, Correlationism, and Alterity," *PhaenEx*, 12(2): 37–58.
 - Carman, T., 2003, *Heidegger's Analytic: Interpretation, Discourse, and Authenticity in* Being and Time, Cambridge: Cambridge University Press.
 - Carnap, R., 1950, "Empiricism, Semantics, and Ontology," *Revue Internationale de Philosophie*, 4(11): 20–40.
 - Cavell, S., 1979, *The Claim of Reason: Wittgenstein, Skepticism, Morality, and Tragedy*, Oxford: Oxford University Press.
@@ -1176,12 +1251,15 @@ The condition also has a part that current evidence does not settle. Heidegger's
 - McManus, D., 2013, "Heidegger on Skepticism, Truth, and Falsehood," in *The Cambridge Companion to Heidegger's* Being and Time, ed. M. A. Wrathall, Cambridge: Cambridge University Press, pp. 239–259.
 - Meillassoux, Q., 2006, *Après la finitude*, Paris: Seuil. Translated as *After Finitude: An Essay on the Necessity of Contingency* by R. Brassier, London: Continuum, 2008.
 - Moore, G. E., 1939, "Proof of an External World," *Proceedings of the British Academy*, 25: 273–300.
+- Muller, F. A., 2020, "The Paradox of the Arche-fossil: An Analysis of Meillassoux's Challenge to Correlationism, Idealism included," *Dialectica*, 74(3): 439–473.
+- Ramírez, M. T., 2021, "Fenomenología de la percepción y nuevo realismo. Merleau-Ponty, Meillassoux y Markus Gabriel," *Diánoia*, 66(86): 27–49.
 - Scheler, M., 1926, *Die Wissensformen und die Gesellschaft*, Leipzig: Der Neue-Geist Verlag.
 - Schutz, A., 1957, "Das Problem der transzendentalen Intersubjektivität bei Husserl," *Philosophische Rundschau*, 5: 81–107. Translated as "The Problem of Transcendental Intersubjectivity in Husserl," in *Collected Papers III*, The Hague: Nijhoff, 1966.
 - Smith, A. D., 2003, *Routledge Philosophy Guidebook to Husserl and the* Cartesian Meditations, London: Routledge.
 - Stroud, B., 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
 - Taylor, C., 1979, "The Validity of Transcendental Arguments," *Proceedings of the Aristotelian Society*, 79: 151–166.
 - Taylor, C., 1987, "Overcoming Epistemology," in *After Philosophy: End or Transformation?*, ed. K. Baynes, J. Bohman, and T. McCarthy, Cambridge, MA: MIT Press, pp. 464–488. Reprinted in his *Philosophical Arguments*, Cambridge, MA: Harvard University Press, 1995.
+- Toadvine, T., 2014, "The Elemental Past," *Research in Phenomenology*, 44(2): 262–279.
 - Williams, M., 1991, *Unnatural Doubts: Epistemological Realism and the Basis of Scepticism*, Oxford: Blackwell.
 - Wittgenstein, L., 1969, *On Certainty*, ed. G. E. M. Anscombe and G. H. von Wright, Oxford: Blackwell.
 - Wrathall, M., 2025, "Martin Heidegger," *Stanford Encyclopedia of Philosophy*, ed. E. N. Zalta and U. Nodelman.

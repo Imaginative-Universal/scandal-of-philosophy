@@ -340,13 +340,13 @@ claims:
     level: 5
     status: claimed
     premises:
-      - "Deleuze: 'We are led to believe that problems are given ready-made, and that they disappear in the responses or the solution' (1994 [1968]: 158). The wording was confirmed in an excerpt, and the page is from memory."
-      - "Deleuze calls the work of Abel and Galois 'a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican' (1994 [1968]: 180). The wording was confirmed in an excerpt, and the page is from memory."
+      - "Deleuze: 'We are led to believe that problems are given ready-made, and that they disappear in the responses or the solution' (1994 [1968]: 158). The project's editor set the passage beside a printed copy on December 27, 2026 and confirmed it."
+      - "Deleuze calls the work of Abel and Galois 'a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican' (1994 [1968]: 180). The project's editor confirmed the sentence in a printed copy on December 27, 2026, read the passage, and found the entry's account of it right. The page number is from memory and was not separately confirmed."
       - "Abel and Galois determined from the form of an equation whether a solution by formula is possible."
       - "A cost claim says that several statements cannot be held together, and a classification lists the surviving positions with what each must deny."
     section: reply
     objections:
-      - "The pages cited from *Difference and Repetition*, the sentence on the truth a solution deserves, and the entry's summary of the passage on Abel and Galois have not been checked against the book (deleuze-guattari-p1)."
+      - "Three passages of *Difference and Repetition* that the entry paraphrases, at pages 139, 153, and 167, have not been checked against the book, and the page number of the sentence on Abel and Galois is from memory (deleuze-guattari-p1). The account of that passage has been read against the book by one person, the project's editor."
       - "Abel's question was new, and the trilemmas of this encyclopedia are built from inherited questions. The likeness may hold for the form of the result and fail for the origin of the problem, which is what Deleuze cared about."
       - "For Deleuze a problem is an Idea with its own structure and is not a set of propositions, so a classification of positions may be only what the problem looks like once it has been turned into propositions."
   - id: deleuze-guattari-c13
@@ -428,7 +428,7 @@ problems:
   - id: deleuze-guattari-p1
     question: "Do the passages of *Difference and Repetition* that this entry quotes or reports (the English preface, p. xvii; pp. 139, 153, 158–159, 167, and 180 of Patton's translation) read as given, and does Deleuze present the work of Abel and Galois as the determination of a problem's conditions of solvability?"
     kind: textual
-    test: "Each quotation set beside the printed page, and the passage on Abel and Galois (about pp. 179–182) read in full."
+    test: "Each quotation set beside the printed page, and the passage on Abel and Galois (about pp. 179–182) read in full. On December 27, 2026 the project's editor set the quotations from pp. xvii, 158, 159, and 180 beside a printed copy and found them right, read the passage on Abel and Galois, and found the entry's account of it and of the sentence in the preface right. Still to do: the passages paraphrased from pp. 139, 153, and 167, and the page number of the sentence cited to p. 180."
     bears_on: [deleuze-guattari-c12]
     status: open
   - id: deleuze-guattari-p2
@@ -889,7 +889,7 @@ The multiplicity, described [above](#principles) as relational identity without 
 
 Several matters are left open, and the ledger lists those for which a test can be stated.
 
-The entry's reading of *Difference and Repetition* rests in part on passages that could not be checked against the book. The claim about Abel and Galois in particular depends on what Deleuze says of them in the pages around the sentence quoted.
+The entry's quotations from *Difference and Repetition* were written from memory and from search excerpts. The project's editor has since set them beside a printed copy and found them right, and has read the passage on Abel and Galois, on which one of the entry's claims depends, and found the entry's account of it right. Three passages that the entry paraphrases, at pages 139, 153, and 167, have not been checked, and the page number given for the sentence on Abel and Galois is from memory.
 
 The introduction was first published separately in 1976, and the 1980 text differs from it. Whether the passages that qualify the opposition of tree and rhizome, on which the entry's reading depends, were present in 1976 has not been checked. If they were added, the reading describes the authors' second thoughts.
 

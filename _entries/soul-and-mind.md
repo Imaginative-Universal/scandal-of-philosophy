@@ -4,7 +4,7 @@ slug: soul-and-mind
 summary: "The question what the soul is has been asked for some 2,700 years, and it has not always been the same question. This entry dates nine versions of it from Homer to Chalmers, says what prompted each, asks whether an old answer, if true, would settle a later version, and argues that one version has lasted while others were handed over or came into being late."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - soul-before-descartes
@@ -19,6 +19,11 @@ positions:
     year: -700
     stance: "At death the soul leaves the limbs for Hades, where it is a phantom without its wits."
     section: shade
+  - author: Zichan
+    work: Zuozhuan
+    year: -535
+    stance: "A person has an animal soul first and then a spirit, and after a violent death they can linger as a ghost."
+    section: several-souls
   - author: Plato
     work: Phaedo
     year: -380
@@ -39,6 +44,12 @@ positions:
     work: Milindapañha
     year: 100
     stance: "Who is reborn is neither the same nor another, and is answerable all the same, with no soul to carry the debt."
+    section: india
+  - author: Vātsyāyana
+    work: Nyāyabhāṣya
+    year: 450
+    stance: "What sees and touches the same thing is one lasting soul, and without it the doer of a deed would not be the one who bears its results."
+    reply: Rejects the Buddhist view
     section: india
   - author: Fan Zhen
     work: Shenmie lun
@@ -95,6 +106,11 @@ positions:
     year: 1996
     stance: "There are two concepts of mind, one of what explains behavior and one of conscious experience, and so two mind-body problems."
     section: experience
+  - author: Wiredu
+    work: Personhood in African Thought
+    year: 2005
+    stance: "In Akan thought the life principle is an entity and the mind is not one. The mind is a capacity."
+    section: several-souls
   - author: Stoljar
     work: Philosophical Progress
     year: 2017
@@ -111,6 +127,7 @@ claims:
     claim: "In the texts surveyed here, 'What is the soul, or mind?' is a form of question, 'What is that by which a human being does or undergoes X?', and what stands for X has changed at least eight times since Homer. It is a single question only on the assumption that one thing answers to every X."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Aristotle: 'it is the soul by which primarily we live, perceive, and think' (*De Anima* 414a12–13)."
       - "Homer uses the soul for what departs at death and ascribes no activity to it in the living (*Iliad* 16.855–857; Lorenz 2009)."
@@ -121,11 +138,12 @@ claims:
     objections:
       - "A Thomist holds that one thing does answer to every X in a human being, so that the versions are parts of one inquiry into the human form."
       - "The number of versions depends on how finely X is described, and another historian could count five or fifteen."
-      - "The survey is mainly of Greek, Latin, and later European texts, with one Indian and one Chinese case."
+      - "The survey is mainly of Greek, Latin, and later European texts, with a few Indian, Chinese, and African cases."
   - id: soul-and-mind-c2
     claim: "Six of the eight changes from one version of the question to the next consist in making or giving up an identification between two things the soul had been held to do or to be, such as what gives life and what thinks, or what lasts and who I am. At most of these changes part of the reason came from outside the inquiry into the soul, for example from a creed, from a mechanical account of life, or from machines that calculate."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Plato's Socrates identifies what makes a body alive with what thinks and with himself (*Phaedo* 105c, 115c)."
       - "Descartes gives up the identification of what gives life with what thinks (Fifth Replies) and makes an identification of thought with what we are conscious of (*Principles* 1.9)."
@@ -140,6 +158,7 @@ claims:
     claim: "The test 'would the old answer, if true, settle the later question?' has two readings that give opposite verdicts in the central case. If the old answer is added to what is now believed, Aristotle's account of the soul leaves the hard problem of consciousness standing. If it is taken together with the account of matter it belonged to, it removes the problem by denying one of its presuppositions."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "An answer settles a question, relative to a body of beliefs, when together with those beliefs it entails a complete answer to the question or the falsity of something the question presupposes. This relativizes to background beliefs the relation of entailment between questions defined by Groenendijk and Stokhof (1984: 16)."
       - "The hard problem presupposes that the basic constituents of bodies have only structural and dynamical properties and that a whole has no further kind of property (soul-before-descartes-c3)."
@@ -153,6 +172,7 @@ claims:
     claim: "Whether two versions of the question are one question cannot always be decided before the philosophical dispute is decided. A functionalist and a defender of the hard problem agree about what the question 'What kind of state is a mental state?' asks and disagree about whether a true answer to it would leave the question of experience open."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Functionalists about experience hold that a complete functional account of a creature settles whether it has experience."
       - "Chalmers holds that it does not (1996: 24)."
@@ -166,6 +186,7 @@ claims:
     claim: "The question whether a human being goes on existing after death has been one question from Plato to the present. The answers of the *Phaedo* and of Epicurus, if true, would settle it as it is asked now, on either reading of the test."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Plato: Cebes reports the fear that the soul 'may be destroyed and perish' on the day of death (*Phaedo* 70a), and Socrates answers that he himself, 'the same Socrates who have been talking,' will depart (115c)."
       - "Epicurus: when the frame is broken up the soul is scattered and 'does not possess sentience' (Letter to Herodotus, Diogenes Laertius 10.65), and 'when death is come, we are not' (10.125)."
@@ -180,6 +201,7 @@ claims:
     claim: "An accepted answer to one version can take away an argument about another version without settling it. The final argument of the *Phaedo* infers that the soul is deathless from the premise that a soul is what makes any living body alive. The explanation of life by the organization of bodies removes that premise and leaves the question of survival where it was."
     level: 2
     status: claimed
+    answers: soul-and-mind-q1
     premises:
       - "Plato: the soul is that whose presence renders a body alive, it never admits the opposite of what it brings, and so it is deathless (*Phaedo* 105c–e)."
       - "Biology explains nutrition, growth, and reproduction without a further thing whose presence makes a body alive."
@@ -192,6 +214,7 @@ claims:
     claim: "The question what makes a later being answerable as the same person as an earlier one, asked apart from any question about the soul, arises where two commitments are held together: that people answer after death for what they did, and that no soul-substance can be relied on to carry the debt. The *Milindapañha* and Locke's *Essay* hold both and raise it, with no known connection."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "The *Milindapañha*: 'would not the new being be released from its evil Karma?', asked after it has been said that no permanent individual is found (2.2.6 and 2.1.1, trans. Rhys Davids)."
       - "Locke: at 'the great day' each will be judged by the consciousness that he did the deed, 'in what bodies soever they appear, or what substances soever that consciousness adheres to' (*Essay* 2.27.26)."
@@ -204,6 +227,7 @@ claims:
     claim: "At six of the changes, an author who makes the change says so, by stating that the word has been used for different things or that the question is being widened, divided, or replaced: Aristotle, Descartes, Locke, Lange, Turing, and Chalmers."
     level: 0
     status: claimed
+    answers: historicism-q1
     premises:
       - "Aristotle: earlier inquirers 'seem to have confined themselves to the human soul' (*De Anima* 402b3–5)."
       - "Descartes: the word 'soul,' when used for both principles, 'is ambiguous' (Fifth Replies, CSM II: 246)."
@@ -218,6 +242,7 @@ claims:
     claim: "Every inference about a language model from an answer to one version of the question to an answer to another, such as from its not being alive to its having no mind, or from its reasoning to its having experience, uses one of the identifications between roles that some party to this history has rejected, and so needs a separate argument for that identification."
     level: 5
     status: claimed
+    answers: consciousness-q4
     premises:
       - "The versions listed in the entry are distinct questions for anyone who does not hold the identifications (soul-and-mind-c1)."
       - "Descartes rejected the identification of what lives with what thinks, Locke that of the same substance with the same person, and Chalmers that of the mental with the conscious."
@@ -261,6 +286,12 @@ questions:
       - "There is a fact about whether some later being is the person who died (denied, on the usual reading, by the *Milindapañha*, which answers 'neither the same nor another')."
     held: disputed
     outcome: open
+    topic: [self, god-and-meaning]
+    dated: "Plato, *Phaedo* 70a and 115c (about 380 BCE), the first text in this survey that asks it of the person. Whether an earlier Greek text does so is problem soul-and-mind-p1."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
+    case: "Socrates is about to drink the poison. Will he be anywhere afterward? (*Phaedo* 115c). Plato's Socrates says that he will, and on Epicurus's account he will not."
   - id: soul-and-mind-q2
     question: "Is there one thing by which a human being lives, thinks, has experience, and is the same person over time?"
     conditions:
@@ -268,6 +299,133 @@ questions:
       - "What accounts for one of them could be what accounts for the others (held by Plato, Aristotle in part, and Aquinas; treated as an open or a mistaken assumption by most writers since Descartes)."
     held: disputed
     outcome: open
+    topic: [self, consciousness]
+    dated: "Aristotle, *De Anima* 411a26–b9 (about 350 BCE), who asks of thinking, perceiving, growth, and life whether they belong to the soul as a whole or to different parts of it. Experience and sameness over time joined the list with Descartes and Locke, and the wording with all four is the entry's."
+    persisted: disputed
+    kind: theoretical
+    worked_on: false
+  - id: soul-and-mind-q3
+    question: "What makes a later being answerable, as the same person, for what an earlier one did?"
+    conditions:
+      - "A being can be answerable now for a deed only if it is, or stands in the right relation to, the one who did it (held by Locke and by both speakers in the *Milindapañha*, and assumed in most practices of punishment)."
+      - "That relation is not supplied simply by a lasting soul-substance, because there is none, or because it cannot be known, or because its lasting would not be enough (held by Nāgasena on the first ground and by Locke on the other two; denied by those who hold that to be the same person is to have the same soul)."
+    held: disputed
+    outcome: open
+    topic: [self]
+    dated: "Locke, *An Essay Concerning Human Understanding*, second edition (1694), 2.27. The *Milindapañha* 2.2.6 (usually put between about 100 BCE and 200 CE) raises it earlier and independently."
+    persisted: disputed
+    kind: theoretical
+    worked_on: false
+    case: "A man steals mangoes and pleads that the fruit he took is not the fruit the owner planted (*Milindapañha* 2.2.6). A prince's soul, with the consciousness of the prince's past life, enters the body of a cobbler (Locke, *Essay* 2.27.15). Who is answerable for what was done before?"
+traditions:
+  - name: "Homer, Plato, Aristotle, and Epicurus"
+    family: greek-hellenistic
+    standing: included
+    question: [soul-and-mind-q1, soul-and-mind-q2]
+    meets: [answer, argument]
+    where: "section shade; section care; section life; soul-and-mind-c5; soul-and-mind-c6"
+  - name: "Aquinas"
+    family: medieval-latin
+    standing: included
+    question: [soul-and-mind-q1, soul-and-mind-q2]
+    meets: [answer]
+    where: "section subsistence"
+  - name: "Descartes and Locke"
+    family: early-modern
+    standing: included
+    question: [soul-and-mind-q2, soul-and-mind-q3]
+    meets: [answer, argument]
+    where: "section thinking-thing; section same-person; soul-and-mind-c7"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: soul-and-mind-q3
+    meets: [argument]
+    where: "section without-a-soul"
+  - name: "The early discourses and the Milindapañha"
+    family: buddhist
+    standing: included
+    question: [soul-and-mind-q1, soul-and-mind-q3]
+    meets: [answer, condition]
+    where: "section india; soul-and-mind-c7; condition soul-and-mind-q1.3"
+  - name: "Nyāya"
+    family: indian
+    standing: included
+    question: soul-and-mind-q3
+    meets: [condition, argument]
+    where: "section india; condition soul-and-mind-q3.2"
+  - name: "Fan Zhen, and the account of two souls, hun and po"
+    family: chinese
+    standing: included
+    question: [soul-and-mind-q1, soul-and-mind-q2]
+    meets: [answer, argument]
+    where: "section china; section several-souls"
+  - name: "Akan thought as Wiredu presents it"
+    family: african
+    standing: included
+    question: soul-and-mind-q2
+    meets: [answer, condition]
+    where: "section several-souls; condition soul-and-mind-q2.1"
+  - name: "William James"
+    family: pragmatism
+    standing: included
+    question: soul-and-mind-q1
+    meets: [argument]
+    where: "section without-a-soul; section survival"
+  - name: "Heidegger"
+    family: phenomenology
+    standing: included
+    question: soul-and-mind-q2
+    meets: [condition]
+    where: "section one-thing; condition soul-and-mind-q2.1"
+  - name: "Recent work on personal identity, functionalism, and Chalmers"
+    family: analytic
+    standing: included
+    question: [soul-and-mind-q2, soul-and-mind-q3]
+    meets: [answer, argument]
+    where: "section brain; section experience; section india; section one-thing"
+  - name: "Lange and Brentano"
+    family: nineteenth-century
+    standing: included
+    question: soul-and-mind-q1
+    meets: [argument]
+    where: "section without-a-soul; section survival; soul-and-mind-c5"
+  - name: "Averroes"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Not read for this entry, which mentions the dispute over one intellect for all people in a sentence and links to the entry that treats it. He would test soul-and-mind-c5."
+  - name: "Mullā Ṣadrā"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Not read. His account of the origin of the soul would test soul-and-mind-c5."
+  - name: "The Hebrew Bible on Sheol and resurrection"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Not read. It would test soul-and-mind-c5."
+  - name: "Ancient Egyptian texts on the ka, the ba, and the akh"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Not read. They bear on soul-and-mind-q2."
+  - name: "Nahua thought"
+    family: americas
+    standing: not_examined
+    reason: "Not read. López Austin's study of the animating entities (1980) is the place to begin, for soul-and-mind-q2."
+  - name: "Gyekye on the Akan person"
+    family: african
+    standing: not_examined
+    reason: "Known only from Wiredu's short article, which mentions the dispute. Gyekye 1987, chapter 6, is the place to begin."
+  - name: "Merleau-Ponty"
+    family: phenomenology
+    standing: not_examined
+    reason: "Not read for this entry."
+  - name: "Vedānta, Sāṃkhya, and the Indian materialists"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
+  - name: "Japanese and Korean philosophy; Marxism; structuralism and post-structuralism; feminist philosophy"
+    family: [japanese-korean, marxism, structuralism, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
 ---
 
 "What is the soul?" looks like a question that has been waiting for its answer since the Greeks, and "What is the mind?" looks like the same question in a modern dress. But the people who asked it wanted to know different things. For Homer the soul is what leaves a warrior when he dies. For Aristotle it is what a plant has and a stone lacks. For Descartes it is what cannot doubt that it is thinking. Locke wanted to know who will answer at the last judgment for what I do today, and David Chalmers wants to know why it feels like something to see red. A correct answer to one of these might tell another of the askers nothing that he wanted to know.
@@ -394,9 +552,9 @@ Thomas Nagel opened "What Is It Like to Be a Bat?" with the sentence "Consciousn
 
 The ninth version thus comes from giving up the identification that Descartes made in the [fifth](#thinking-thing). He had put thinking and feeling on one side of a line because we are conscious of both. When thinking could be modeled in machines, and when much of it was found to go on unconsciously, feeling was left on its own side. The older history of this version, in Galen, Plotinus, and others who attacked the atomists, is given in the entry on [the soul before Descartes](soul-before-descartes#sentient-from-insentient). In those texts it is asked together with the question how such a body could be alive.
 
-## Two cases outside Europe {#elsewhere}
+## Cases outside Europe {#elsewhere}
 
-The nine versions follow one line of texts, most of whose authors had read some of the earlier ones. If the same versions turn up elsewhere, that is some evidence that they depend on what people hold and not only on that line of transmission. Two cases are described here from translations. The entry makes no claim to have surveyed Indian or Chinese thought.
+The nine versions follow one line of texts, most of whose authors had read some of the earlier ones. If the same versions turn up elsewhere, that is some evidence that they depend on what people hold and not only on that line of transmission. The cases described here are taken from translations and, for Akan thought, from a philosopher who writes in English about his own tradition. The entry makes no claim to have surveyed Indian, Chinese, or African thought, and its record of traditions says what was not examined.
 
 ### Persons without a soul in India {#india}
 
@@ -404,13 +562,27 @@ In the early Buddhist discourses the Buddha is asked whether the soul and the bo
 
 The *Milindapañha*, a Pali work whose core is usually put between about 100 BCE and 200 CE, goes further. The monk Nāgasena tells King Milinda that "there is no permanent individuality (no soul) involved in the matter," and compares a person to a chariot, which is neither its axle nor its wheels nor something besides them (2.1.1, trans. Rhys Davids). The king asks whether one who is born remains the same or becomes another, and Nāgasena answers, "Neither the same nor another" (2.2.1). Then the king raises the difficulty: if there is no soul that passes from one life to the next, "would not the new being be released from its evil Karma?" (2.2.6). Nāgasena replies that it would not, and gives the example of a man who steals mangoes. The thief cannot excuse himself by saying that the mangoes he took are different from the ones the owner planted, since the ones he took grew from those.
 
-This is Locke's question, or close to it. Both texts hold that people answer in another life for what they did in this one. Both refuse to rest this on a lasting soul-substance, Nāgasena because he finds none and Locke because we cannot know what the substance is and because sameness of substance would not be enough. Both then have to say what does make the later being answerable. Their answers differ, since Nāgasena relies on a causal series and Locke on consciousness of the deed. Comparisons of Buddhist and Lockean views of persons are common. The point taken from this one is that the two commitments together raise the question of the same person even where the tradition that produced Locke is absent. Two cases do not make a rule, and a tradition that held both commitments and never raised the question would show that something more is needed.
+This is Locke's question, or close to it. Both texts hold that people answer in another life for what they did in this one. Both refuse to rest this on a lasting soul-substance, Nāgasena because he finds none and Locke because we cannot know what the substance is and because sameness of substance would not be enough. Both then have to say what does make the later being answerable. Their answers differ, since Nāgasena relies on a causal series and Locke on consciousness of the deed. Comparisons of Buddhist and Lockean views of persons are common. The point taken from this one is that the two commitments together raise the question of the same person even where the tradition that produced Locke is absent. Two conditions raise the question together. Someone can be answerable now for a deed only if he stands in the right relation to the one who did it, and that relation is not supplied simply by a lasting soul. The first says that there must be such a relation, and the second removes the most obvious candidate. A reader who holds that to be the same person is to have the same soul rejects the second and has an answer already. Among philosophers who now write on personal identity the two are disputed. Derek Parfit (1984) accepts the second, Swinburne (2019) defends the soul, and Eric Olson (1997), who identifies a human being with an animal, separates the question what we are from the question who is answerable. Whether Locke's question is still asked in his sense is disputed as well, because many recent discussions ask what it takes for someone to continue to exist and leave the matter of accountability aside.
+
+The Nyāya school, writing against the Buddhists, holds the first condition and rejects the second. In his commentary on the *Nyāya-sūtra*, usually put in the fifth century, Vātsyāyana argues for a lasting soul from recognition. Someone who says "that thing which I saw with my eyes I now touch with the organ of touch" refers two perceptions to one perceiver, and this cannot be the eye, which does not touch, or the skin, which does not see (on 3.1.1, trans. Jha). A second argument is about answerability. If a living being were only an aggregate of body, senses, and thoughts that is constantly replaced, the aggregate that acted would be "dissociated from what he did (and from its consequences)," while a later one "who did not do the act becomes saddled with it" (on 3.1.4). The later commentator Uddyotakara, in the same volume, has the opponent reply that doer and bearer belong to a single series related as cause and effect, which is Nāgasena's answer to the king. So the inference that Locke would call unnecessary, from answerability to a soul that lasts, was defended in India by argument, and the dispute over the second condition was carried on there directly.
+
+Two cases do not make a rule, and a tradition that held both commitments and never raised the question would show that something more is needed.
 
 ### Spirit and body in China {#china}
 
 About 507 the scholar-official Fan Zhen wrote an essay whose title can be translated *That the Spirit Is Extinguished*. Buddhists in China had been teaching that a spirit (*shen*) passes from one body to another and carries its deserts with it. Fan Zhen denied it: "The relationship of *shen* to substance is the same as sharpness to knife," and as there is no sharpness once the knife is gone, so "when (physical) form retreats *shen* is extinguished." The Emperor Wu of Liang, himself a Buddhist, had replies written.
 
 The comparison is very near to Aristotle's axe, whose being an axe would be its soul if it were alive. In both the soul is to the body as a capacity is to the thing that has it, and the conclusion about survival is drawn in the same way. But the interest that led to it is that of Epicurus. Fan Zhen wrote because he thought that the hope of reward in another life was doing harm, by leading people to give to monks what they owed to their families and the poor. The same answer served in one place for a naturalist's question about living things and in the other for a dispute over the dead, which is a reason for keeping questions and answers apart when they are compared.
+
+### Several things for the several roles {#several-souls}
+
+In the cases so far, one thing is proposed for the roles or is denied. Other accounts of a human being have several things from the start.
+
+A Chinese example is older than Socrates. In a passage that the *Zuozhuan* places in 535 BCE, the statesman Zichan is asked whether a murdered nobleman could have become a ghost. He says that he could: "When a man is born, [we see] in his first movements what is called the animal soul. After this has been produced, it is developed into what is called the spirit." The two words are *po* and *hun*. Both grow strong with what a person consumes, and after a violent death they can "keep hanging about men" (Zhao 7, trans. Legge). Later texts divide the work between the two. Ying-shih Yü reports from Han sources that the *hun* governs the spirit and the *po* the body with its senses, and that at death they "go separate ways, the former returning to heaven and the latter to earth" (1987: 376–377, 386). He adds that the idea of a soul that survives indefinitely seems to have been foreign to China before Buddhism.
+
+Kwasi Wiredu describes a second example, from Akan thought in Ghana. The *okra* is the principle whose presence in the body means life and whose absence means death, and it comes from God. The *sunsum* is what is responsible for a person's individual presence. The mind is not a further item on the list, because it is not an item at all. For the Akans "mind is the capacity to engage in various activities, such as perceiving, reasoning, feeling, talking, and dancing" (Wiredu 2005). On this account "What is the mind?" asks for a thing where there is only something that people are able to do. Wiredu's reading is disputed, and he refers to Kwame Gyekye for a contrary view, which was not read for this entry.
+
+These accounts bear on the claim that the history consists largely in making and undoing identifications. Where the roles were never given to one thing, there was no such identification to undo, and separating what gives life from what thinks would not have been the discovery that it was for Descartes. The assumption carried by the words "the soul" is therefore an assumption of some traditions, and the history told here is the history of the question in those.
 
 ## What changes between versions {#changes}
 
@@ -485,6 +657,8 @@ Three commitments give rise to the question. The body stops functioning at death
 
 Whether the conditions are held is recorded as disputed. In a survey of 36 countries published by the Pew Research Center in May 2025, majorities in most of them said that there is definitely or probably life after death, 70 percent of adults in the United States and 85 percent in Indonesia, though 38 percent in Sweden. That shows that the question is alive for a large public and does not show which conditions they would accept if asked. Among philosophers the second condition is contested. In the 2020 PhilPapers survey about 52 percent accepted or leaned toward physicalism about the mind and 32 percent toward its denial, and on personal identity about 44 percent favored a psychological view, 19 percent a biological one, and 15 percent a further fact. None of these answers fixes a view of survival by itself, but a biological view makes the second condition hard to hold.
 
+The question has gone on being asked in the same sense, on the evidence of the authors just named, who come from antiquity, the nineteenth century, and the present and who answer for the person. Its age is therefore no sign that it has been replaced, and the changes described in this entry do not explain why it is still open. The entry records it for the sake of the history. The project is not at present working on it.
+
 The strongest objection to counting this as one question is that what would make some later being *me* has itself been in dispute since Locke, so that two people may agree in the words "I shall go on existing" and mean different things. The reply is that a dispute about what survival consists in presupposes a common question about whether it happens. Cebes and a modern reader could both find out that they had been wrong about what they are, and both would still want to know whether they were going to be there. The reply fails for someone who thinks that nothing is there to be found out, which is the third condition again.
 
 William James adds a doubt about the value of the answer. The soul, "when closely scrutinized, guarantees no immortality of a sort *we care for*," since the bare lasting of a simple substance would be nothing to wish for. What matters to those who ask is that they should be there with something of what they know and love.
@@ -509,7 +683,11 @@ The historical claim that the great questions persist and the claim that each be
 
 What unites the versions is an assumption that can itself be questioned: that there is one thing by which a human being lives, thinks, has experience, and is the same over time. The question arises for anyone who holds that each of these belongs to a human being in virtue of something and that what accounts for one could be what accounts for the others. If nothing accounted for them, there would be nothing to compare, and if they could not have a common ground, the answer would be no from the start.
 
-Plato held that there is one such thing, Aquinas held it with a refinement about the person, and Aristotle held it with a doubt about intellect. The history since Descartes looks like a series of reasons against it. Life is accounted for by the organization of cells, much of thinking by processes that are not conscious, and personal identity perhaps by memory and character, which could in principle be continued in another body. But a list of separations is not a proof that nothing unites what was separated. A biological view of persons joins life and personal identity again, and those who think that only a living body can have experience join a third role to these two. Both views have able defenders. The entry records the question as open, and the point of stating it is that "What is the soul?" takes a positive answer to it for granted.
+Plato held that there is one such thing, Aquinas held it with a refinement about the person, and Aristotle held it with a doubt about intellect. The history since Descartes looks like a series of reasons against it. Life is accounted for by the organization of cells, much of thinking by processes that are not conscious, and personal identity perhaps by memory and character, which could in principle be continued in another body. But a list of separations is not a proof that nothing unites what was separated. A biological view of persons joins life and personal identity again, and those who think that only a living body can have experience join a third role to these two. Both views have able defenders. Two parties reject the first condition. Wiredu's account of [Akan thought](#several-souls) does so for thinking, since a capacity is not something in virtue of which a person thinks but the person's being able to. Heidegger does so more generally. He avoids the words "soul," "consciousness," and "person" because they are used without any inquiry into the kind of being that they name, and he holds that "man's 'substance' is not spirit as a synthesis of soul and body; it is rather *existence*" (*Being and Time* 153, H. 117). For him the search for a component that accounts for each role treats a human being as a thing with properties. An Aristotelian would accept that a capacity is no component, and would add that a soul is the capacity of a living body, so Wiredu's objection reaches Plato and Descartes more surely than Aristotle.
+
+The question is old in part. Aristotle asks whether thinking, perceiving, and growth each belong to the soul as a whole or whether "each of them requires a different part of the soul," and he adds, "So too with regard to life. Does it depend on one of the parts of soul?" (*De Anima* 411b1–6). Experience was not on his list as a separate item, and sameness of the person over time was not on it at all. So it is disputed whether his question has persisted or has been succeeded by a wider one. Whether its conditions are held is disputed too, as the disagreement between the biological and the psychological views among present writers on personal identity shows, since only the first ties the person to what makes the body live. The project is not working on this question as a whole. It works on one of its parts in the entry on [consciousness](consciousness).
+
+The entry records the question as open, and the point of stating it is that "What is the soul?" takes a positive answer to it for granted.
 
 ## Asking about machines {#machines}
 
@@ -541,6 +719,7 @@ Two questions concern the method. The definition of settling used above has not 
 - Diogenes Laertius, 1925, *Lives of Eminent Philosophers*, trans. R. D. Hicks, vol. 2, London: Heinemann. [Contains Epicurus's letters.]
 - Fan Zhen, c. 507, *Shenmie lun* [That the Spirit Is Extinguished], English translation in the teaching materials of the University of Würzburg (see Other Internet Resources).
 - Groenendijk, Jeroen, and Martin Stokhof, 1984, *Studies on the Semantics of Questions and the Pragmatics of Answers*, PhD dissertation, University of Amsterdam.
+- Heidegger, Martin, 1927, *Being and Time*, trans. John Macquarrie and Edward Robinson, New York: Harper and Row, 1962.
 - Homer, 1919, *The Odyssey*, trans. A. T. Murray, 2 vols., London: Heinemann.
 - Homer, 1924–25, *The Iliad*, trans. A. T. Murray, 2 vols., London: Heinemann.
 - Hume, David, 1739–40, *A Treatise of Human Nature*, ed. L. A. Selby-Bigge, Oxford: Clarendon Press, 1888.
@@ -553,7 +732,10 @@ Two questions concern the method. The definition of settling used above has not 
 - Martin, Michael, and Keith Augustine (eds.), 2015, *The Myth of an Afterlife: The Case against Life after Death*, Lanham: Rowman and Littlefield.
 - Martin, Raymond, and John Barresi, 2006, *The Rise and Fall of Soul and Self: An Intellectual History of Personal Identity*, New York: Columbia University Press.
 - *Milindapañha*, 1890, *The Questions of King Milinda*, trans. T. W. Rhys Davids, part 1, Sacred Books of the East 35, Oxford: Clarendon Press.
+- *Nyāya-sūtra*, with the commentaries of Vātsyāyana and Uddyotakara, trans. Ganganatha Jha, vol. 3, Allahabad: Indian Thought Series [first published in *Indian Thought*, 1912–1919].
 - Nagel, Thomas, 1974, "What Is It Like to Be a Bat?," *Philosophical Review* 83(4): 435–450.
+- Olson, Eric T., 1997, *The Human Animal: Personal Identity without Psychology*, New York: Oxford University Press.
+- Parfit, Derek, 1984, *Reasons and Persons*, Oxford: Clarendon Press.
 - Place, U. T., 1956, "Is Consciousness a Brain Process?," *British Journal of Psychology* 47(1): 44–50.
 - Plato, *Apology* and *Phaedo*, trans. Benjamin Jowett, in *The Dialogues of Plato*, vol. 1, Oxford: Clarendon Press.
 - Putnam, Hilary, 1967, "Psychological Predicates," in W. H. Capitan and D. D. Merrill (eds.), *Art, Mind, and Religion*, Pittsburgh: University of Pittsburgh Press.
@@ -564,6 +746,9 @@ Two questions concern the method. The definition of settling used above has not 
 - Stoljar, Daniel, 2017, *Philosophical Progress: In Defence of a Reasonable Optimism*, Oxford: Oxford University Press.
 - Swinburne, Richard, 2019, *Are We Bodies or Souls?*, Oxford: Oxford University Press.
 - Turing, A. M., 1950, "Computing Machinery and Intelligence," *Mind* 59(236): 433–460.
+- Wiredu, Kwasi, 2005, "Personhood in African Thought," in *New Dictionary of the History of Ideas*, ed. Maryanne Cline Horowitz, New York: Charles Scribner's Sons.
+- Yü, Ying-shih, 1987, "'O Soul, Come Back!' A Study in the Changing Conceptions of the Soul and Afterlife in Pre-Buddhist China," *Harvard Journal of Asiatic Studies* 47(2): 363–395.
+- *Zuozhuan*, in *The Chinese Classics*, vol. 5: *The Ch'un Ts'ew, with the Tso Chuen*, trans. James Legge, 1872; Hong Kong: Hong Kong University Press, 1960.
 
 ## Other Internet Resources
 
