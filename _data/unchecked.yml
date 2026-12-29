@@ -79,10 +79,9 @@ language-and-truth:
     - "The sentence of Belsey 1980 is known only as other authors quote it, and so is the sentence of Davidson 1975 (“Thought and Talk”) that the ledger quotes under claim 39. The figures of the 2020 PhilPapers Survey were read through a web reader."
     - "The credits to Andreas 2022, Carruthers 2002, Coeckelbergh and Gunkel 2023, Mácha 2026, Paolucci 2025, Ramidi and Scharp 2026, Ravfogel et al. 2025, and Restović 2026 come from a search of the literature on 2026-12-27 that could not open most journals. Their words were matched through a web reader that returns short extracts, nearly all of them asked for twice, and no page was seen directly."
 self-knowledge:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Wittgenstein, *Zettel* §§429–431."
-    - "Hume, *Treatise* 1.4.2.7, the second half of the sentence."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
@@ -96,6 +95,7 @@ self-knowledge:
     - "Chalmers 2026 could not be opened. Its view is taken from Beckmann and Butlin 2026 and an online discussion."
     - "Gopnik 1993 and Petitmengin et al. 2013 are described from memory."
     - "Zahavi’s account of a minimal self is described from general knowledge."
+    - "Peirce 1868a and 1868b: the quoted phrases were matched in web copies at peirce.org, and the arguments between them are described from extracts."
     - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
 semantic-externalism:
   as_of: 2026-12-27
@@ -446,7 +446,9 @@ consciousness:
     - "Penrose's wording of his third position was matched in search excerpts of lending-only scans of Shadows of the Mind and in Chalmers's review of the book. The chapter is given and the page was not read."
     - "The sentence quoted from Schwitzgebel 2026 was matched in the draft of October 2025 and not in the published book."
     - "For claim c3 the search could read no work likely to contain the comparison, so the absence of an earlier statement is not evidence that the comparison is new."
-    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still “claimed”. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
+    - "The record of traditions was written on 2026-12-29 from what the entry had already read. Nothing was read for it, so no tradition is recorded as read and left out, and twelve of its 24 items are not examined. What the entry says of the Buddhist epistemologists and of Advaita Vedānta, which the record counts as brought in, rests on modern studies and on one translated passage of Śaṅkara."
+    - "The dates given to the five questions rest on the works the entry cites. The second question has no date, because the entry did not look for who first asked it. The judgment that each question has lasted is the entry's own and was not tested."
+    - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still `claimed`. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
   as_of: 2026-12-26
