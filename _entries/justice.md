@@ -363,24 +363,98 @@ traditions:
     question: [justice-q1, justice-q2, justice-q3, justice-q4]
     meets: [answer, condition, argument]
     where: "section rawls; section hayek; section shares; section on-record, on those who reject conditions justice-q1.4, justice-q2.2, and justice-q4.2"
-  - name: "Philosophy in the Islamic world and medieval Jewish philosophy"
+  - name: "Mill"
+    family: nineteenth-century
+    standing: included
+    question: justice-q2
+    meets: [answer]
+    where: "section social"
+  - name: "Later Confucian and Legalist writers: Dong Zhongshu, the Great Learning, Han Feizi"
+    family: chinese
+    standing: not_examined
+    reason: "Not read for this entry. Dong Zhongshu's memorial on landholding bears on the date of the social question, and the other two on conduct that nobody sees."
+  - name: "The Analects, and Mencius on duties to kin"
+    family: chinese
+    standing: not_examined
+    reason: "Not read for this entry. The place to look, for the question about equal shares, is Analects 13.18 and Mencius 3A5 and 7A35."
+  - name: "Hindu writers on kingship and law (Arthashastra, Laws of Manu, Shanti Parva); Jain writers"
+    family: indian
+    standing: not_examined
+    reason: "Not read for this entry. They bear on the version about covenant, and on who can be owed justice."
+  - name: "Ashoka's edicts and Buddhist teaching on non-injury"
+    family: buddhist
+    standing: not_examined
+    reason: "Not read for this entry. Rock Edict 12, on how sects should treat one another, bears on Rawls's question."
+  - name: "Mutazilite and Asharite theologians"
     family: islamic-jewish
     standing: not_examined
-    reason: "Only scripture was read, two verses of the Qur'an and one of Job. The theologians' dispute about whether God is bound to be just, and Maimonides's laws on gifts to the poor, are the first things to read."
-  - name: "Marxism"
+    reason: "Not read for this entry. Their dispute about whether God is bound to be just bears on the version about the just God."
+  - name: "Islamic law on alms, and Ibn Khaldun"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Two verses of the Qur'an were read, and none of the jurists or historians. The law on alms bears on the date of the social question."
+  - name: "Jewish law on the poor, and Maimonides"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Not read for this entry. Maimonides's laws on gifts to the poor bear on the date of the social question."
+  - name: "The Hebrew Bible; Egyptian and Mesopotamian texts on justice"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "One verse of Job is quoted from later books. Leviticus 19 and 25, The Eloquent Peasant, and the prologue of Hammurabi were not read."
+  - name: "Roman law"
+    family: other
+    standing: not_examined
+    reason: "One definition from the Digest is quoted. The jurists were not read further."
+  - name: "Canon lawyers on the right of necessity"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Known only from the abstract of Van Duffel and Yap."
+  - name: "Vitoria, Las Casas, and Sepulveda on the conquest of the Americas"
+    family: [early-modern, americas]
+    standing: not_examined
+    reason: "Not read for this entry. They bear on the version about justice beyond the city."
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Not read for this entry. The Genealogy of Morals bears on the conditions of Glaucon's question."
+  - name: "Marx on justice, with Allen Wood and Norman Geras"
     family: marxism
     standing: not_examined
-    reason: "One passage of the Critique of the Gotha Program is quoted, as evidence of how the word was used. The dispute over whether Marx thought capitalism unjust (Allen Wood, Norman Geras) was not read."
-  - name: "Feminist philosophy"
+    reason: "One passage of the Critique of the Gotha Program is quoted, as evidence of how the word was used. The dispute over whether Marx thought capitalism unjust was not read."
+  - name: "Iris Marion Young"
     family: feminist
     standing: not_examined
-    reason: "Iris Marion Young, Susan Moller Okin, Carole Pateman, and Eva Kittay were not read, and Nancy Fraser is mentioned from general knowledge."
-  - name: "African and Africana philosophy; the philosophies of the Americas"
-    family: [african, americas]
+    reason: "Not read for this entry. Justice and the Politics of Difference bears on whether justice in a society is a matter of shares."
+  - name: "Susan Moller Okin, Carole Pateman, and Eva Kittay"
+    family: feminist
     standing: not_examined
-    reason: "Nothing of these was read for this entry. Kwasi Wiredu and Charles Mills are the first authors to read."
-  - name: "Japanese and Korean philosophy; German idealism; phenomenology; structuralism and what followed it; pragmatism"
-    family: [japanese-korean, german-idealism, phenomenology, structuralism, pragmatism]
+    reason: "Not read for this entry. They bear on the first condition of Rawls's question. Nancy Fraser is mentioned in the entry from general knowledge."
+  - name: "Charles Mills"
+    family: african
+    standing: not_examined
+    reason: "Not read for this entry. The Racial Contract bears on the first condition of Rawls's question."
+  - name: "Kwasi Wiredu; writers on ubuntu"
+    family: african
+    standing: not_examined
+    reason: "Not read for this entry. Wiredu's work on consensus bears on Rawls's question, and the writers on ubuntu on justice after a wrong, which the entry leaves out."
+  - name: "Indigenous philosophies of the Americas"
+    family: americas
+    standing: not_examined
+    reason: "Not read for this entry. They bear on who can be owed justice."
+  - name: "Michael Sandel, Michael Walzer, and Alasdair MacIntyre"
+    family: analytic
+    standing: not_examined
+    reason: "Not read for this entry. Walzer bears on the question about equal shares, and MacIntyre on the whole subject of this entry."
+  - name: "Levinas"
+    family: phenomenology
+    standing: not_examined
+    reason: "Not read for this entry. Otherwise than Being bears on whether justice can be given by a rule."
+  - name: "Derrida and Foucault"
+    family: structuralism
+    standing: not_examined
+    reason: "Not read for this entry. Derrida's Force of Law bears on whether justice can be given by a rule."
+  - name: "Japanese and Korean philosophy; German idealism; pragmatism"
+    family: [japanese-korean, german-idealism, pragmatism]
     standing: not_examined
     reason: "Nothing of these was read for this entry."
 ---

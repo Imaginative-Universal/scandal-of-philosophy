@@ -167,14 +167,15 @@ On December 29, 2026 the editor adopted a rule. An entry brings in a tradition w
 
 The essay adds four provisions for applying the rule, and the editor may reverse any of them.
 
-A tradition is named at the grain at which answers differ. Nyāya defends a self that lasts and most Buddhist schools deny one, so on a question about the self “Indian philosophy” is at least two traditions.
+A tradition is named at the grain at which answers differ. Nyāya defends a self that lasts and most Buddhist schools deny one, so on a question about the self “Indian philosophy” is at least two traditions. For the same reason a family is not covered because one of its schools is in the entry. The check described below found that the largest omissions lay inside families an entry already drew on: the Jewish philosophers in the entry on the active intellect, for instance, and Fichte and Hegel in the entry on transcendental idealism. The record therefore has a line for each school or author that there is reason to think meets one of the tests and that the entry does not use.
 
 The three tests are applied to a [version](#versions) of a question, with its conditions. Where a tradition asked a different question under the same name, the entry lists that question as a further version under the topic and does not present the tradition as one more answer to its own question.
 
 To say that a tradition gives no different answer, rejects no condition, and has no further argument is to make a claim about its texts, and that claim is held to the same rules as any other report of a source. The record therefore separates two cases. A tradition is “left out” when works of it were read for the entry and none of the three tests was met, and the record names the works. It is “not examined” when nothing of it was read for the entry, or too little to apply the three tests. The record then says what little was read and why no more was, for instance that no text could be opened and checked, and it says nothing about what the tradition holds on the question.
 
-So that an omission is a decision and not an oversight, every entry goes through one list of families of traditions and gives each a standing. The list has seventeen families:
+So that an omission is a decision and not an oversight, every entry goes through one list of families of traditions and gives each a standing. The list has nineteen families:
 
+- the ancient Near East and its scriptures: Egypt, Mesopotamia, and the Hebrew Bible
 - ancient Greek and Hellenistic philosophy
 - medieval Latin philosophy
 - philosophy in the Islamic world, and medieval Jewish philosophy
@@ -182,10 +183,11 @@ So that an omission is a decision and not an oversight, every entry goes through
 - the Buddhist schools of India, Tibet, and East Asia
 - the Chinese schools: Confucian, Daoist, Mohist, and Legalist
 - Japanese and Korean philosophy
-- African philosophy
+- African and Africana philosophy
 - the Indigenous philosophies of the Americas, and Latin American philosophy
 - early modern European philosophy
 - Kant and German idealism
+- European and American philosophy of the nineteenth and early twentieth centuries outside the other families, such as Mill, Kierkegaard, Nietzsche, the neo-Kantians, Bergson, and Whitehead
 - phenomenology, hermeneutics, and existentialism
 - Marxism and critical theory
 - structuralism and post-structuralism
@@ -193,9 +195,11 @@ So that an omission is a decision and not an oversight, every entry goes through
 - analytic philosophy
 - feminist philosophy
 
-The list has the fault it is meant to correct. More than half of its families are European or North American, and Africa has one. It is a first draft, drawn up for this essay on December 29, 2026, and the check of the entries is expected to change it.
+The list has the fault it is meant to correct. More than half of its families are European or North American, and African and Africana philosophy together have one. It was drawn up for this essay on December 29, 2026 with seventeen families, and the check of the entries added two the same day and widened a third. Work that belongs to no family, such as Roman law, sociology, and psychoanalysis, is recorded as “other” under its own name. The list remains a draft.
 
-That check began the same day with the entry on [justice](justice), whose record is the first. The entry now draws on Mencius and Xunzi for its question about the shares a society gives its members, and on the Mohists, who reject one of the conditions of its question why a person should be just. It read two early Buddhist discourses on kingship and left them out. It records ten of the seventeen families as not examined, among them philosophy in the Islamic world, Marxism, feminist philosophy, and African philosophy. An entry that has not been checked has no record of this kind, and for such an entry the reader should take every tradition it does not cite as not examined. The rule does not remove the third influence named above. A tradition whose texts the project cannot open and check stays not examined, and the records will show how often that happens.
+Two kinds of page fall outside the record. For an entry about one author or school, the works that the author drew on belong to the entry’s account of the author, and a gap there is recorded as an open problem. The rule asks something else of such an entry: which traditions answer, or reject, the question that the author’s thesis answers. A disputed question that has been run is a record and is not revised, so the rule applies when the next one is designed.
+
+That check began the same day with the entry on [justice](justice), whose record is the first. The entry now draws on Mencius and Xunzi for its question about the shares a society gives its members, and on the Mohists, who reject one of the conditions of its question why a person should be just. It read two early Buddhist discourses on kingship and left them out. Of the seventeen families then on the list, it records ten as not examined, among them philosophy in the Islamic world, Marxism, feminist philosophy, and African philosophy. The check of all twenty-eight entries was finished the same day, and its findings went to the writers of the entries, who add the record at the next revision. An entry that does not yet show a record should be read as having examined no tradition that it does not cite. The rule does not remove the third influence named above. A tradition whose texts the project cannot open and check stays not examined, and the records will show how often that happens.
 
 ### A pilot {#pilot}
 
@@ -278,6 +282,8 @@ Every claim in the ledger has one of five statuses, and a claim has to pass thro
 The list below has fifteen topics. A topic is a name, such as justice or free will, under which more than one question has been asked. Each topic was chosen by four tests: it is old, many other questions depend on it, experts are still divided over it, and the arrival of AI makes its answer matter more. The figures for expert opinion are the shares who “accept or lean toward” each view in the [2020 PhilPapers survey](https://survey2020.philpeople.org/survey/results/all). The list is a first draft.
 
 It is also the list of one tradition at one date. The four tests were applied to the recent literature in English, and the survey records the views of philosophers who publish in that language. The entry on [historicism](historicism#great-questions) presses the objection that a question does not stay the same from one period to another, so that calling a question old assumes what has to be shown. It proposes a different first test: for each question, state the commitments under which it arises, when they came to be held, and whether they are held now. Since December 27, 2026 the definition of [“solved”](#solved) requires the first part of that test, the statement of the commitments. Neither that part nor the rest has yet been applied to this list. The [rule on traditions](#traditions) adopted on December 29, 2026 governs what an entry draws on for a question it already has. It has not been applied to the choice of the fifteen topics. A question from another tradition that falls under none of them is listed as a version under the topic “other.”
+
+The check of the entries against that rule raised an objection to this list that goes further than the one from historicism. Historicism holds that a question does not stay the same from one period to another. The further objection holds that there is no single set of questions of philosophy at any period, and that the fifteen topics are the questions of European philosophy presented as everyone’s. This essay concedes that the list has that origin, and it has not read the literature in which the objection is made. What the project needs is less than the list assumes: that some versions are asked, with the same arguments, in traditions that had no contact with one another. The entry on [historicism](historicism#independent) collects cases of this kind and reports them at second hand. Two findings would count for the objection. One is a topic under which no version is found outside European philosophy. The other is a growing number of questions that are central to another tradition and fall under “other.” Both can be read off the versions as the entries date them, and the list of topics is to be revised if either is found.
 
 Until December 28, 2026 this section called the fifteen items questions. The entry on [questions that change](changing-questions#list) examined four of the names: justice, the soul or mind, cause, and free will. In each of the four, one name covers several questions with different conditions, and at least one narrower question has persisted. Whether the same holds for the rest of the list has not been tested. The entry proposed that the fifteen be treated as topics, and on December 28, 2026 the editor decided that they are. Under each topic the project lists versions. A version is one question as it was put at a certain date under stated conditions. It is what the definition of [“solved”](#solved) applies to, and a topic has no outcome of its own, because the versions under one name have different conditions. Every claim in the ledger is to name the version it answers, and the entries are adding this to their records.
 

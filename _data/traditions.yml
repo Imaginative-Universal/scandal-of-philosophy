@@ -1,5 +1,7 @@
 # The families of traditions that an entry's `traditions` list goes through (method essay, section "Which traditions an entry draws on").
-# A first draft of 2026-12-29 that the check of the entries may change. The master copy is in the project's ledger format.
+# A draft of 2026-12-29, widened the same day after the check of the entries. The master copy is in the project's ledger format.
+- slug: ancient-near-east
+  name: "The ancient Near East and its scriptures: Egypt, Mesopotamia, the Hebrew Bible"
 - slug: greek-hellenistic
   name: "Ancient Greek and Hellenistic philosophy"
 - slug: medieval-latin
@@ -15,13 +17,15 @@
 - slug: japanese-korean
   name: "Japanese and Korean philosophy"
 - slug: african
-  name: "African philosophy"
+  name: "African and Africana philosophy"
 - slug: americas
   name: "The Indigenous philosophies of the Americas, and Latin American philosophy"
 - slug: early-modern
   name: "Early modern European philosophy"
 - slug: german-idealism
   name: "Kant and German idealism"
+- slug: nineteenth-century
+  name: "European and American philosophy of the nineteenth and early twentieth centuries outside the other families: Mill, Kierkegaard, Nietzsche, the neo-Kantians, Bergson, Whitehead, Collingwood"
 - slug: phenomenology
   name: "Phenomenology, hermeneutics and existentialism"
 - slug: marxism
