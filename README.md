@@ -146,8 +146,8 @@ traditions:
     question: truth-q1        # or a list; with included and left_out
     meets: [answer]           # with included: answer, condition, argument
     where: "section the-objection; truth-c4; condition truth-q1.2"   # with included
-    read: "The works read for this entry, with the translations."    # with left_out
-    reason: "Why none of the tests is met, or why nothing was read." # with left_out and not_examined
+    read: "The works read for this entry, with the translations."    # with left_out only
+    reason: "Why none of the tests is met, or what little was read." # with left_out and not_examined
 ```
 
 Every family needs an item, and the check prints a warning for those that have none. Use `left_out` only where works were read. An entry without the list shows nothing, because it has not been checked against the rule.
