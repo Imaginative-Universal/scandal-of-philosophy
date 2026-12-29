@@ -404,7 +404,7 @@ traditions:
     standing: included
     meets: [answer]
     question: language-and-truth-q1
-    where: "section the-subject; section without-language; language-and-truth-c47"
+    where: "section the-subject; section without-language; language-and-truth-c48"
   - name: "Candrakīrti and the later Madhyamaka writers on conventional truth"
     family: buddhist
     standing: not_examined
@@ -495,7 +495,7 @@ claims:
     section: limits
     objections:
       - "Derrida's 'every referent, all reality has the structure of a differential trace' can be read as the strong thesis; the entry reads it as a claim about structure and has not shown that reading to be forced."
-      - "Two earlier authors assert parts of the thesis. Bhartṛhari asserted clauses (a) and (b) of a Word without beginning (language-and-truth-c45), and Voloshinov asserted clause (b) of a community's signs in 1929 while denying clause (a) (language-and-truth-c47). Neither states the strong thesis about a communal language, which needs all three clauses, so what this claim says about its assembly stands."
+      - "Two earlier authors assert parts of the thesis. Bhartṛhari asserted clauses (a) and (b) of a Word without beginning (language-and-truth-c45), and Voloshinov asserted clause (b) of a community's signs in 1929 while denying clause (a) (language-and-truth-c48). Neither states the strong thesis about a communal language, which needs all three clauses, so what this claim says about its assembly stands."
   - id: language-and-truth-c2
     claim: "The claim that truth is an illusion cannot be held together with the claim that how things are is fixed by what a community's language articulates in the statements it holds true, because calling what is held true illusory requires something that it fails to match."
     level: 3
@@ -1404,7 +1404,6 @@ claims:
     claim: "Clause (b) was asserted in 1929 by Voloshinov of signs that an organized group makes, with the word as the chief of them, in a book that denies clause (a) and holds that a sign can be true to a reality outside it; since his signs include gesture and image and are still communal, the studies of homesigners and of people with aphasia do not count against his version, and what counts against it is cognition that comes before any exchange of signs, as in infants."
     level: 0
     status: claimed
-    answers: [language-and-truth-q1, historicism-q1]
     premises:
       - "Voloshinov, Marxism and the Philosophy of Language, in the translation of Matejka and Titunik (1986), p. 11: 'consciousness itself can arise and become a viable fact only in the material embodiment of signs'. The same, p. 13: 'Consciousness takes shape and being in the material of signs created by an organized group in the process of its social intercourse', and 'Consciousness can harbor only in the image, the word, the meaningful gesture, and so forth.'"
       - "The same, p. 12: 'Signs can arise only on interindividual territory', between individuals who 'compose a group (a social unit)'. The same, p. 13: 'The word is the ideological phenomenon par excellence.'"
@@ -1420,6 +1419,34 @@ claims:
       - "That a homesigner's gestures are signs in his sense is this entry's application of his words 'the meaningful gesture'. He did not discuss such cases."
       - "The book has also been attributed to Bakhtin. The entry follows the title page."
       - "The entry on the linguistic turn reads other pages of the book, for his account of how a language comes to be thought of as fixed (linguistic-turn#beginningless), and pointed this entry to the work."
+      - "Withdrawn on December 29, 2026, the day it was written, and replaced by language-and-truth-c48. The claim said that the studies of aphasia do not count against his version and that what counts against it is cognition before any exchange of signs. He also holds that the word is 'the skeleton of inner life' (p. 29), which those studies do count against, and that even a nursing infant's cry is oriented toward its mother (p. 87), so he grants no time before social exchange. Both passages are given in the entry on language and thought (language-and-thought#dilemma)."
+    withdrawn: true
+  - id: language-and-truth-c48
+    claim: "Clause (b) was asserted in 1929 by Voloshinov of signs that an organized group makes, in a book that denies clause (a) and holds that a sign can be true to a reality outside it. The wider part of his thesis, that there is no consciousness outside such signs, which include gesture and image, is not touched by the studies of homesigners or of people with aphasia, and what counts against it is cognition that is carried in no sign that a group made, such as an infant's expectation about a hidden object. The narrower part, that the word is the skeleton of inner life and that every apprehension must have inner speech, has the studies of aphasia against it."
+    level: 0
+    status: claimed
+    answers: [language-and-truth-q1, historicism-q1]
+    premises:
+      - "Voloshinov, Marxism and the Philosophy of Language, in the translation of Matejka and Titunik (1986), p. 11: 'consciousness itself can arise and become a viable fact only in the material embodiment of signs'. The same, p. 13: 'Consciousness takes shape and being in the material of signs created by an organized group in the process of its social intercourse', and 'Consciousness can harbor only in the image, the word, the meaningful gesture, and so forth.'"
+      - "The same, p. 12: 'Signs can arise only on interindividual territory', between individuals who 'compose a group (a social unit)'. The same, p. 13: 'The word is the ideological phenomenon par excellence.'"
+      - "The same, p. 10: signs are 'particular, material things', and a sign 'may distort that reality or be true to it'. The same, p. 90: consciousness 'cannot determine the constitution of existence. It itself is part of existence'."
+      - "The same, p. 29: 'it is the word that constitutes the foundation, the skeleton of inner life. Were it to be deprived of the word, the psyche would shrink to an extreme degree'. The same, p. 87: 'Any apprehension, after all, must have inner speech'."
+      - "The same, p. 28: the sign material of the psyche is 'Any organic activity or process', and the list includes 'reaction to external stimuli'. The same, p. 13: outside the material of signs 'there remains the sheer physiological act unilluminated by consciousness'."
+      - "Homesigners invent gestures and use them with the people around them, and the people with aphasia who calculate do so with written numerals; people with severe aphasia reason about causes and about what others believe (section without-language, language-and-truth-c23). Infants expect hidden objects to persist before they use any sign for those objects (language-and-thought#dilemma)."
+    section: without-language
+    depends_on:
+      - language-and-truth-c23
+      - language-and-truth-c39
+    replaces: language-and-truth-c47
+    gave_up: "That the studies of aphasia do not count against any part of his version, and that on his account there is cognition before any exchange of signs. The first is false of his sentences about the word (pp. 29 and 87). The second he would not grant, since for him an infant is in social exchange from the start (p. 87); what the claim now says is that the infant's expectation about an object is carried in no sign that a group made."
+    denied_by: "Voloshinov, in part: 'without some kind of evaluative social orientation there is no experience. Even the cry of a nursing infant is oriented toward its mother' (1986, p. 87, where the word oriented stands in quotation marks). This denies that an infant has experience outside social signs. Nobody is named for the rest."
+    objections:
+      - "Read for this entry: pages 9 to 14, 28 and 29, 85, 87 and 88, and 90 of the translation, through the text file of an open scan. The chapters on the psyche and on verbal interaction were not read through."
+      - "That bringing the infant's expectation under his thesis needs the infant's own reactions to count as signs, and that such reactions are not made by a group, is this entry's reading of pp. 28 and 29. He might answer that a reaction has significance only through its social orientation, and the pages read do not settle what he would say of an expectation about an object."
+      - "Whether the studies of aphasia show a psyche that has not shrunk 'to an extreme degree' depends on how much that phrase allows. The sentence on p. 87, that any apprehension must have inner speech, is the definite one, and the case against it is strongest where inner speech is lost as well (language-and-thought#dilemma)."
+      - "That a homesigner's gestures are signs in his sense is this entry's application of his words 'the meaningful gesture'. He did not discuss such cases."
+      - "The book has also been attributed to Bakhtin. The entry follows the title page."
+      - "The entry on the linguistic turn pointed this entry to the work (linguistic-turn#beginningless), and the entry on language and thought gives the passages on pp. 29 and 87."
 problems:
   - id: language-and-truth-p1
     question: "Does any single text by Derrida, Foucault, Lacan, Barthes, or Baudrillard assert all three clauses of linguistic idealism?"
@@ -1812,7 +1839,9 @@ Some of the argument survives this evidence. Sellars's thesis is untouched by it
 
 Both the argument of this section and the main reply to it are far older than the evidence cited here. Kumārila brought the infant and the person without speech against Bhartṛhari's version of clause (b) in the seventh century, and the answer recorded on the other side was that an infant's cognition is accompanied by speech in a subtle form ([see above](#eternal-word)). That answer takes the second horn of the dilemma just stated, since a speech that an infant has before it has heard anyone speak is not the language of its community. The commentary on Bhartṛhari avoids the dilemma by adding that the infant used words in earlier lives.
 
-Voloshinov's version of the thesis ([see above](#the-subject)) falls between the two readings. His signs are wider than a language, since consciousness "can harbor only in the image, the word, the meaningful gesture, and so forth" (1986 [1929]: 13), and they are still communal, since signs "can arise only on interindividual territory," between individuals who "compose a group (a social unit)" (12). The homesigners do not count against him, because they exchange gestures with the people around them, and neither do the people with aphasia who calculate, because they use written numerals, which a community made. What counts against him is cognition that comes before any exchange of signs: the infant who expects a hidden object to persist, and the bird that remembers where it stored food ([language and thought](language-and-thought#dilemma)). Of whatever lies outside the material of signs he says that "there remains the sheer physiological act unilluminated by consciousness" (13). If that is a decision not to call such cognition consciousness, the thesis is made true by the choice of a word, which is the third reading that the entry on language and thought considers, and against which it objects that a thesis so read explains nothing about the creatures it leaves out. If it is the claim that nothing is perceived as anything without signs, the studies of infants are evidence against it. In the form that the evidence leaves standing, his thesis is close to Sellars's, extended from words to every sign that a group makes.
+Voloshinov's version of the thesis ([see above](#the-subject)) falls between the two readings, and it has a wider and a narrower part. In the wider part his signs are more than a language, since consciousness "can harbor only in the image, the word, the meaningful gesture, and so forth" (1986 [1929]: 13), and they are still communal, since signs "can arise only on interindividual territory," between individuals who "compose a group (a social unit)" (12). The homesigners do not count against this part, because they exchange gestures with the people around them, and neither do the people with aphasia who calculate, because they use written numerals, which a community made. The narrower part concerns the word. It is, he says, "the skeleton of inner life," so that "Were it to be deprived of the word, the psyche would shrink to an extreme degree" (29), and "Any apprehension, after all, must have inner speech" (87). The people who reason about causes and about other minds after losing their language count against those sentences, as the entry on [language and thought](language-and-thought#dilemma) observes.
+
+What counts against the wider part is cognition that is carried in no sign that a group made: the infant who expects a hidden object to persist, and the bird that remembers where it stored food. Voloshinov would not grant that an infant is ever outside social exchange, since "without some kind of evaluative social orientation there is no experience. Even the cry of a nursing infant is 'oriented' toward its mother" (87). The cry, though, is not a sign of the hidden object. To bring the infant's expectation under his thesis he would have to count the infant's own reactions as signs, and his list of the material of the psyche does include "reaction to external stimuli" (28). Reactions of that kind are not made by a group, so at this point his widening goes the way of the second reading above. Of whatever lies outside signs he says that "there remains the sheer physiological act unilluminated by consciousness" (13). If that is a decision not to call such cognition consciousness, the thesis is made true by the choice of a word, which is the third reading that the entry on language and thought considers, and against which it objects that a thesis so read explains nothing about the creatures it leaves out. If it is the claim that nothing is perceived as anything without signs, the studies of infants are evidence against it. In the form that the evidence leaves standing, his thesis is close to Sellars's, extended from words to every sign that a group makes.
 
 ### Resistance {#resistance}
 
