@@ -17,5 +17,5 @@ Times are UTC.
   - The consciousness record is the file the first two assessors received. The other was rebuilt: the brief, the rules, the four exhibits, and the fifteen texts without their lists of sources and checks. The original note on unconfirmed citations was not kept, so the organizer wrote a new one from the log and the last citation check (`long/citation-note.md`).
   - The cap on Gemini's output was doubled for these two.
   - The first line of the rebuilt record, which named the authors, was removed. One of the negative's texts mentions Gemini 4 Carbon when it describes a public page, and the exhibits name models where they report tests. Both were in what the first assessors received.
-  - Two Sonnet sessions counted the lines of the file before reading it. One Haiku session made a stray call to a tool for interrupting sessions, with no session named.
+  - Two Sonnet sessions counted the lines of the file before reading it. One Haiku session made a stray call to a tool for interrupting sessions, with no session named. The call was refused and nothing was interrupted.
   - The comparison in `long/compare.py` was written after the marks were seen.
