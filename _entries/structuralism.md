@@ -4,7 +4,7 @@ slug: structuralism
 summary: "Saussure held that a sign is what it is through its differences from other signs, in a system that exists only in a community. This entry sets out the doctrine, argues that he excluded things from the sign without denying them, and follows the line from structural linguistics to the word vectors of language models."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - language-and-truth
@@ -17,6 +17,48 @@ related:
   - social-construction
   - deleuze-guattari
 positions:
+  - author: Plato
+    work: Cratylus
+    year: -380
+    stance: "Hermogenes holds that names are correct by convention and agreement alone, Cratylus that they are correct by nature, and Socrates that things are better learned from themselves than from their names."
+    section: sign
+  - author: Aristotle
+    work: On Interpretation
+    year: -350
+    stance: "Spoken words are symbols of mental experiences, and the experiences, like the things they are images of, are the same for all."
+    section: sign
+  - author: Xunzi
+    work: Xunzi
+    year: -250
+    stance: "Names are fixed by agreement, and the likenesses and differences that they mark are found by the senses."
+    section: arbitrary-systems
+  - author: Sextus Empiricus
+    work: Against the Logicians
+    year: 200
+    stance: "The Stoics link three things: the sound that signifies, the thing signified, which is not a body, and the external object."
+    section: sign
+  - author: Kumārila
+    work: Ślokavārttika
+    year: 660
+    stance: "If the cow is the negation of the non-cow, neither idea can be had without the other, and if the cow is established first, exclusion explains nothing."
+    reply: Rejects the Buddhist theory of exclusion
+    section: apoha
+  - author: Śāntarakṣita
+    work: Tattvasaṃgraha
+    year: 760
+    stance: "A word expresses a conception that is identified by what it excludes, and things are sorted by perception and by their effects before words are assigned to them."
+    reply: Answers Kumārila
+    section: apoha
+  - author: Locke
+    work: An Essay Concerning Human Understanding
+    year: 1690
+    stance: "Words are signs of ideas by voluntary imposition, since a natural connection would have given all men one language."
+    section: sign
+  - author: Peirce
+    work: On the Algebra of Logic
+    year: 1885
+    stance: "Conventional signs cannot state which world is the subject of discourse, which can only be indicated."
+    section: limits
   - author: Saussure
     work: Course in General Linguistics
     year: 1916
@@ -28,6 +70,12 @@ positions:
     stance: "A theory of signs that neglects the things for which signs stand is cut off from verification."
     reply: Rejects Saussure
     section: four-theses
+  - author: Voloshinov
+    work: Marxism and the Philosophy of Language
+    year: 1929
+    stance: "The reality of language is verbal interaction in utterances, and a system of self-identical forms exists at no moment of historical time."
+    reply: Rejects Saussure
+    section: utterance
   - author: Bloomfield
     work: Language
     year: 1933
@@ -131,6 +179,12 @@ positions:
     stance: "Content, like expression, has a form of its own, and a language is an essentially heterogeneous reality."
     reply: Rejects autonomy and uniformity
     section: autonomy
+  - author: Bourdieu
+    work: The Production and Reproduction of Legitimate Language
+    year: 1982
+    stance: "Saussure's langue has the properties of an official language, and to speak of the language without qualification is to accept the official definition."
+    reply: Rejects Saussure
+    section: langue-and-corpus
   - author: Devitt and Sterelny
     work: Language and Reality
     year: 1987
@@ -176,11 +230,26 @@ positions:
     stance: "Language models realize structuralism: language without cognition."
     reply: Develops Saussure
     section: disanalogies
+questions:
+  - id: structuralism-q1
+    question: "Is what a sign contributes to what is said fixed by its differences from the other signs of its language alone, so that nothing outside the language contributes to it?"
+    conditions:
+      - "A language can be described as a system at one time, apart from the acts of speaking in which it is used (held by Saussure 1959 [1916]: 80, by Hjelmslev, and by the structural linguists; rejected by Voloshinov 1986 [1929]: 66, 94)."
+      - "What a sign signifies is identified by the sign's differences from other signs, and not by a thing or an idea that could be picked out without them (held by Saussure 1959 [1916]: 115–117 and by Hjelmslev, and of general words by the Buddhist school as Śāntarakṣita states it; rejected by Aristotle, On Interpretation 16a3–8, by Locke, Essay 3.2.1, and by Kumārila 1907: 311)."
+      - "The pairing of a sound with what it signifies is conventional (held by Hermogenes in Plato's Cratylus 384d, by Aristotle, On Interpretation 16a19, by Xunzi, by Locke, by the Buddhist school, and by Saussure 1959 [1916]: 67; rejected by the Cratylus of the dialogue)."
+    held: disputed
+    outcome: open
+    topic: [meaning]
+    dated: "Saussure, in lectures of 1907 to 1911 published as the Course in General Linguistics (1916), part 2, chapter 4 (1959: 111–122). A dispute of the same form about general words was carried on in India between the Buddhist school of Dignāga and its critics from the sixth century to the eighth, and the entry does not claim that it was the same question."
+    persisted: disputed
+    kind: theoretical
+    worked_on: true
 claims:
   - id: structuralism-c1
     claim: "Saussure excludes the thing from the definition of the sign and denies that things fix what a sign is, and he does not deny that there are things or that the names of things refer to them."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "Saussure: 'The linguistic sign unites, not a thing and a name, but a concept and a sound-image' (1959 [1916]: 66)."
       - "Saussure's manuscripts deny that an object can be the term on which a sign is fixed (2002: 230–231, paraphrased)."
@@ -195,6 +264,7 @@ claims:
     claim: "Read as the claim that nothing is articulated before a language divides it, the nebula passage conflicts with Saussure's own treatment of sound, which the passage puts on the same footing as thought, so the passage supports only the claim that the units of a language are not given in advance of the language."
     level: 3
     status: claimed
+    answers: structuralism-q1
     premises:
       - "Saussure: 'Phonic substance is neither more fixed nor more rigid than thought' (1959 [1916]: 111–112)."
       - "The *Course* classifies speech sounds by their articulation without reference to any particular language (1959 [1916]: 38–64)."
@@ -209,6 +279,7 @@ claims:
     claim: "The arbitrariness of the sign does not entail that the system of values is free of outside constraint: the numerals are signs that are arbitrary one by one, whose values consist in their relations to one another, and whose system of relations is the same in every language that has them."
     level: 2
     status: claimed
+    answers: structuralism-q1
     premises:
       - "Saussure: if the choice of a sound for an idea were not arbitrary, value 'would include an externally imposed element' (1959 [1916]: 113), and 'Arbitrary and differential are two correlative qualities' (118)."
       - "Nothing in the number seven calls for the sounds of *seven*, *sept*, or *sieben*."
@@ -222,6 +293,7 @@ claims:
     claim: "No account can hold all four of the following: that the value of a sign consists in its relations to other signs, that those relations are deposited by use, that use depends in part on the things spoken about, and that nothing outside the system of signs contributes to value."
     level: 4
     status: claimed
+    answers: structuralism-q1
     premises:
       - "Saussure: a word's content 'is really fixed only by the concurrence of everything that exists outside it' (1959 [1916]: 115)."
       - "Saussure: a language is 'a storehouse filled by the members of a given community through their active use of speaking' (13), and 'the types exist only if language has registered a sufficient number of specimens' (125)."
@@ -241,6 +313,7 @@ claims:
     claim: "Word vectors have three independent sources, Saussure's doctrine of value, Harris's distributional method, and Shannon's treatment of text as something to be predicted, and the reading of them as Saussurean values was made after the methods existed."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "Harris defines distribution as 'the sum of all its environments' and credits the *Course* in a footnote (1954: 146–147), while taking his exclusion of meaning from Bloomfield."
       - "Firth makes collocation one level of meaning beside the context of situation, which includes 'the relevant objects' (1957: 9, 11–12)."
@@ -254,6 +327,7 @@ claims:
     claim: "The values of signs, in Saussure's sense, can be recovered in large part from the distribution of signifiers alone, as his thesis that a language keeps two systems of differences in parallel implies."
     level: 6
     status: claimed
+    answers: structuralism-q1
     premises:
       - "Saussure: 'maintaining the parallelism between the two classes of differences is the distinctive function of the linguistic institution' (1959 [1916]: 121)."
       - "Text supplies signifiers and their arrangement, and no signifieds."
@@ -267,6 +341,7 @@ claims:
     claim: "Vectors built from text alone carry information about the things the texts are about that no sentence of the texts states, so the distribution of signs does not separate facts about a language from facts about the world."
     level: 6
     status: claimed
+    answers: [structuralism-q1, grounding-problem-q1]
     premises:
       - "A map of fifty American cities can be partly reconstructed from how their names occur together in newspapers (Louwerse and Zwaan 2009)."
       - "Projections of word vectors recover people's ratings of the properties of things, such as the sizes of animals (Grand et al. 2022)."
@@ -280,6 +355,7 @@ claims:
     claim: "The working cycle of a transformer language model realizes Saussure's two kinds of relation: the context is a syntagm, and the distribution over the next token is a weighted associative series."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Saussure: the syntagmatic relation holds 'in praesentia' among terms in a sequence, and the associative relation 'unites terms in absentia in a potential mnemonic series' (1959 [1916]: 123)."
       - "A transformer revises the vector at each position according to the vectors at the other positions, and outputs a probability for every token that could come next."
@@ -293,6 +369,7 @@ claims:
     claim: "No thesis about truth follows from the doctrine of value alone, because nothing in a language as Saussure defines it is true or false, and he assigns the sentence to speaking."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Saussure: 'The sentence is the ideal type of syntagm. But it belongs to speaking, not to language' (1959 [1916]: 124)."
       - "Signs and relations among signs are not true or false. What is true or false is what is said with a sentence on an occasion."
@@ -307,6 +384,7 @@ claims:
     claim: "A language model fits Saussure's statement that a language exists fully only in a community and contradicts his picture of identical copies in every head, since what it learns is a distribution over ways of speaking."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Saussure: 'language is not complete in any speaker; it exists perfectly only within a collectivity' (1959 [1916]: 14), and it is like 'a dictionary of which identical copies have been distributed to each individual' (19)."
       - "A model is induced from the writing of many people and reproduces differences of dialect, register, and style."
@@ -316,6 +394,41 @@ claims:
       - "Saussure's 'identical copies' may be an idealization that he would have given up without loss, in which case nothing in his doctrine is contradicted."
       - "A model is trained on writing, which is edited and unrepresentative of speech, so it is at most a model of a written community."
       - "Deleuze and Guattari, who drew the same conclusion from Weinreich in 1980, add that the unity of a language is imposed by a dominant variety (1987 [1980]: 7). Applied to a model, the collectivity whose language it has learned is fixed by which texts were collected, so the first half of the claim holds of that collection and not of a community given in advance (continental-tests-4#st-allies)."
+  - id: structuralism-c11
+    claim: "A differential account of what words express was held together with a denial of autonomy long before Saussure. The Buddhist theory of exclusion, as Śāntarakṣita and Kamalaśīla state it, holds that what a word expresses is identified by what it excludes and that the pairing of word and content is conventional, and it answers Kumārila's charge of circularity by holding that things are sorted by perception and by their effects before any word is assigned to them."
+    level: 0
+    status: claimed
+    answers: structuralism-q1
+    premises:
+      - "Śāntarakṣita, in Ganganatha Jha's translation: 'There is nothing real that is expressed by words; all verbal cognition is wrong, because it proceeds by imposing non-difference upon things that are really different' (1937: 466)."
+      - "The chapter gives Dignāga's formula in two wordings. One is that a word denotes its own meaning when it 'brings about the exclusion of other things.' The other, in an opponent's report of it, is that the word brings about 'the exclusion of what is denoted by other words' (538)."
+      - "Kumārila: 'in the absence of an idea of the cow as an established entity, there can be no idea of non-cow; and as such how could you explain the idea of the cow to be based upon the idea of the non-cow?' (1907: 311)."
+      - "Śāntarakṣita's reply: the cow and the non-cow 'are both well-established,' because there are 'distinct determinate judgments in regard to both,' while 'it is only the word that is not well-established; and hence it is applied according to the speaker's whim' (557). Different cows produce one judgment as different herbs relieve one fever (533–534)."
+      - "Kamalaśīla: the utterance of a word follows the apprehension of the object, the wish to speak of it, and the movement of the organs of speech (537)."
+    section: apoha
+    objections:
+      - "The Buddhist theory answers the problem of universals, and Saussure's doctrine says what a linguist describes. What the school's word excludes is in the first place the things that are not cows, and only in the second wording what other words denote. The comparison holds for the form of the objection and of the reply, and it may not hold further."
+      - "The reading rests on one chapter of an eighth-century restatement, in a translation of 1937. Dignāga's own chapter and Dharmakīrti were not read (structuralism-p9)."
+      - "A structuralist can answer the charge of circularity in another way, by holding that the terms of a system are defined together by the whole pattern of their relations. The entry's reply is Newman's point, in the section on what structure does not supply: a pattern of relations does not settle which things stand in it."
+      - "On the school's own view things are particular and differ from one another, so a critic can ask how perception comes to sort them alike. Śāntarakṣita answers that different particulars produce the same judgment without sharing a nature (533–534). Whether that answer succeeds was in dispute between the schools, and this entry does not decide it."
+  - id: structuralism-c12
+    claim: "A system of relations among the forms of a language exists as a pattern in what its community has said over a period, and not only, as Voloshinov held, with respect to the consciousness of its speakers. A language model is given nothing except utterances and is not a member of the community, and it induces such a system. Voloshinov's claim that no such system exists at an instant stands."
+    level: 5
+    status: claimed
+    answers: structuralism-q1
+    premises:
+      - "Voloshinov: a system of norms exists 'only with respect to the subjective consciousness of members of some particular community,' and 'From an objective point of view, no such system exists at any real instant of historical time' (1986 [1929]: 66)."
+      - "A language model is trained on recorded utterances and on nothing else, and it is not a member of the community whose utterances they are."
+      - "The relations among the vectors that such a model learns agree with speakers' judgments of meaning and can be compared across languages (structuralism-c6; Thompson, Roberts, and Lupyan 2020)."
+      - "The texts a model is trained on were written over years, so the pattern it finds is that of a period."
+      - "A model's vectors for single occurrences of a word vary with the context (Ethayarajh 2019). What they encode corresponds to what Voloshinov says matters to a speaker, 'an always changeable and adaptable sign' (68)."
+    section: langue-and-corpus
+    depends_on: [structuralism-c6]
+    objections:
+      - "The record was produced by speakers who followed the norms of their language as they were aware of them. Voloshinov can reply that the pattern exists in the record because of that awareness, so that the model shows only that the awareness leaves traces."
+      - "A model meets a language as writing, which is the position that Voloshinov holds responsible for the system view: 'the study of defunct, alien languages preserved in written monuments' (71). That a model finds a system there is what his diagnosis predicts, and it does not show that a system governs living speech."
+      - "The fixed vector of a word is an average over its occurrences. A defender of Voloshinov can hold that the average is a product of the method and that only the vectors of single occurrences correspond to anything in the use of a language."
+      - "The claim depends on structuralism-c6, and the objections to that claim apply to it."
 problems:
   - id: structuralism-p1
     question: "What is the exact wording of the passages in Saussure's manuscripts on Adam and the names (2002: 230–231), on the names of visible things (2002: 106), and on discourse (2002: 277), and do they say what this entry reports?"
@@ -359,6 +472,144 @@ problems:
     test: "A passage in the notebooks or manuscripts that places the relation of a sign to a thing in *parole* or in discourse, or one that places it elsewhere."
     bears_on: [structuralism-c1, structuralism-c9]
     status: open
+  - id: structuralism-p8
+    question: "What did Saussure's and Bloomfield's methods of describing a language take from Pāṇini and the Sanskrit grammarians, and does the first of the three sources named in structuralism-c5 begin there?"
+    kind: textual
+    test: "Saussure's references to the Indian grammarians, in the Course and in his writings on Sanskrit, and Bloomfield's, set beside a historian's study of the debt, with a statement of which procedures were taken over."
+    bears_on: [structuralism-c5]
+    findings: "2026-12-29: Two passages were found, both reported in the section on Bloomfield and Harris. The Course contrasts European grammars, which form words by proportion from whole words, with 'Hindu grammar,' which sets out roots and endings separately (Saussure 1959 [1916]: 167). Bloomfield calls Pāṇini's grammar 'one of the greatest monuments of human intelligence' (1933: 11). Neither passage says which procedures were taken over, and no study of the debt was read."
+    status: open
+  - id: structuralism-p9
+    question: "Does the reading of the Buddhist theory of exclusion in structuralism-c11 hold of Dignāga's own chapter on exclusion and of Dharmakīrti, and do they state what a word excludes as other things or as what other words denote?"
+    kind: textual
+    test: "Dignāga, Pramāṇasamuccaya, chapter 5, and Dharmakīrti's treatment of exclusion, in published translations, with the passages on what is excluded and on the charge of circularity set beside the claim."
+    bears_on: [structuralism-c11]
+    status: open
+traditions:
+  - name: "Structural linguistics: Saussure, Hjelmslev, the Prague phonologists, Benveniste, and the semantics of fields and sense relations"
+    family: structuralism
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section saussure; section after-saussure; structuralism-c1; structuralism-c2; structuralism-c3"
+  - name: "Distributional linguistics: Bloomfield, Harris, and Firth"
+    family: structuralism
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section harris; section firth; structuralism-c5"
+  - name: "Post-structuralism: Derrida, and Deleuze and Guattari"
+    family: structuralism
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section limits; section autonomy; section langue-and-corpus; structuralism-c4; structuralism-c9; structuralism-c10"
+  - name: "The Buddhist theory of exclusion (apoha), as Śāntarakṣita and Kamalaśīla state it"
+    family: buddhist
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section apoha; structuralism-c11"
+  - name: "Mīmāṃsā: Kumārila's charge that meaning by exclusion is circular"
+    family: indian
+    standing: included
+    question: structuralism-q1
+    meets: [condition, argument]
+    where: "section apoha; structuralism-c11; condition structuralism-q1.2, which his objection rejects"
+  - name: "Xunzi on names"
+    family: chinese
+    standing: included
+    question: structuralism-q1
+    meets: [answer]
+    where: "section arbitrary-systems"
+  - name: "Plato's Cratylus, Aristotle, and the Stoics on the sign"
+    family: greek-hellenistic
+    standing: included
+    question: structuralism-q1
+    meets: [answer, condition]
+    where: "section sign; section limits; conditions structuralism-q1.2, which Aristotle rejects, and structuralism-q1.3, which the Cratylus of the dialogue rejects"
+  - name: "Locke on words as signs of ideas"
+    family: early-modern
+    standing: included
+    question: structuralism-q1
+    meets: [condition]
+    where: "section sign; condition structuralism-q1.2, which he rejects"
+  - name: "Peirce on signs that indicate"
+    family: pragmatism
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section limits"
+  - name: "Voloshinov's criticism of the system of language"
+    family: marxism
+    standing: included
+    question: structuralism-q1
+    meets: [condition, argument]
+    where: "section utterance; section langue-and-corpus; structuralism-c12; condition structuralism-q1.1, which he rejects"
+  - name: "Sociology of language: Bourdieu on the official language"
+    family: other
+    standing: included
+    question: structuralism-q1
+    meets: [argument]
+    where: "section langue-and-corpus"
+  - name: "Hermeneutic phenomenology: Heidegger and Ricoeur"
+    family: phenomenology
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section discourse; section limits"
+  - name: "Analytic philosophy: Ogden and Richards, Newman, Quine, Lewis, and Devitt and Sterelny"
+    family: analytic
+    standing: included
+    question: structuralism-q1
+    meets: [answer, condition, argument]
+    where: "section four-theses; section social; section autonomy; section limits; condition structuralism-q1.2, which Devitt and Sterelny reject"
+  - name: "Empirical work on vocabulary and on distribution: studies of color and kinship terms across languages, the study of variation in speech communities, information theory, and distributional semantics in computational linguistics"
+    family: other
+    standing: included
+    question: structuralism-q1
+    meets: [answer, argument]
+    where: "section arbitrary-systems; section chomsky-shannon; section word-spaces; section world-in-vectors; section langue-and-corpus; structuralism-c6; structuralism-c7"
+  - name: "Dignāga's own chapter on exclusion, and Dharmakīrti"
+    family: buddhist
+    standing: not_examined
+    reason: "Dignāga was read only in the sentences that Śāntarakṣita and Kamalaśīla quote, and Dharmakīrti not at all. The copies of Hayes's Dignāga on the Interpretation of Signs (1988) and of Pind's translation that could be reached had no readable text. See structuralism-p9."
+  - name: "Nyāya: Uddyotakara's objections to exclusion"
+    family: indian
+    standing: not_examined
+    reason: "Read only as Kamalaśīla reports them in the chapter used here, which gives their place as the Nyāyavārttika on sūtra 2.2.63. His own text was not read."
+  - name: "The Sanskrit grammarians: Bhartṛhari on the word and the sentence"
+    family: indian
+    standing: not_examined
+    reason: "Not read for this entry. The entry on language and truth reads the Vākyapadīya for a question of its own (language-and-truth-q2). What Saussure and Bloomfield took from Pāṇini is a question about this entry's own authors and is recorded as structuralism-p8."
+  - name: "Tokieda Motoki's criticism of Saussure"
+    family: japanese-korean
+    standing: not_examined
+    reason: "No copy or translation of Kokugogaku genron (1941) was found. The check of traditions names it as a criticism of Saussure's object of study."
+  - name: "ʿAbd al-Qāhir al-Jurjānī on meaning and the construction of sentences"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "No translation was found. The check of traditions names his two books on eloquence as the place to look."
+  - name: "Augustine and the medieval Latin theories of signs"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Not read for this entry. The entry on the grounding problem reads Augustine's On the Teacher for a question of its own (grounding-problem-q2). The first thing to read here is On Christian Doctrine, book 2."
+  - name: "Humboldt on language"
+    family: german-idealism
+    standing: not_examined
+    reason: "Not read for this entry, which mentions him once and refers to the entry on the linguistic turn."
+  - name: "Nineteenth-century writers on names and on language, among them Mill and Nietzsche"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
+  - name: "Feminist philosophy of language"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. The first thing to read is Kristeva, Revolution in Poetic Language (1974), which is written in the vocabulary of Saussure's tradition."
+  - name: "The ancient Near East; African and Africana philosophy; the philosophies of the Americas"
+    family: [ancient-near-east, african, americas]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, and the check of traditions names no candidate among them."
 ---
 
 Ferdinand de Saussure (1857–1913) gave three courses of lectures on general linguistics at Geneva between 1907 and 1911. The book made from them after his death, the *Course in General Linguistics* (1916), proposed that a language is a system of signs in which each sign is what it is through its differences from the others, and that such a system can exist only in a community. Structuralism is the name later given to the research program that took this proposal as its model, first in linguistics and then, in France after 1945, in anthropology, literary criticism, and psychoanalysis.
@@ -367,7 +618,7 @@ This entry sets out what Saussure claimed about the sign, about linguistic value
 
 The entry takes a side on each question. On the first, it argues that Saussure excluded the thing from the definition of the sign and denied that things are what fix a sign's identity, and that he did not deny that there are things or that speakers apply signs to them. The reading on which each language divides a formless world as it happens to is a later construction, and the passage usually cited for it is about thought and sound. On the second, it argues that the doctrine of value is right that a sign's contribution is fixed by its relations to other signs, and wrong where it holds that nothing outside the system contributes to those relations. The relations are laid down by use, and what people say depends on what they are talking about, so the system records a good deal about things in its own structure. Distributional semantics has shown both halves of this in practice. On the third, it argues that the word vectors of language models have three independent sources and not a single line of descent: Saussure's doctrine of value, Harris's method of describing a language by the distribution of its elements, and Claude Shannon's treatment of text as something to be predicted.
 
-The first five sections report texts and history, and mark the entry's own readings and arguments where they occur. The sixth section applies Saussure's terms to word vectors, and the seventh states the entry's position as an argument. The evidence from inside trained language models is reviewed in the entry on [the grounding problem](grounding-problem), and the post-structuralist use of Saussure in the entry on [language and truth](language-and-truth#post-structuralism).
+The first five sections report texts and history, and mark the entry's own readings and arguments where they occur. The sixth section applies Saussure's terms to word vectors, and the seventh states the entry's position as an argument. The evidence from inside trained language models is reviewed in the entry on [the grounding problem](grounding-problem), and the post-structuralist use of Saussure in the entry on [language and truth](language-and-truth#post-structuralism). Older traditions are brought in at the points where they answer the entry's question differently or reject one of its assumptions: Greek and Stoic accounts of the sign, Xunzi on names, the Buddhist theory of meaning by exclusion and its critics, Peirce, and Voloshinov.
 
 ## The texts {#texts}
 
@@ -383,7 +634,11 @@ Scholars disagree about how much the editing altered. Roy Harris (1987) holds th
 
 Saussure begins from a picture that he rejects. On that picture a language is "a naming-process only—a list of words, each corresponding to the thing that it names" (1959 [1916]: 65). He makes three objections. The picture "assumes that ready-made ideas exist before words"; it does not say whether a name is a sound or something in the mind; and "it lets us assume that the linking of a name and a thing is a very simple operation—an assumption that is anything but true" (65). None of the three objections says that there are no things to name. The first concerns ideas. The third says that the link between a name and a thing is not simple, which presupposes that there is such a link.
 
-His own definition follows: "The linguistic sign unites, not a thing and a name, but a concept and a sound-image" (66). Both sides are, in his word, psychological. The sound-image is the impression that a sound makes on a hearer, as distinct from the physical sound, and the concept is what that impression calls up. He names the two sides the *signifier* and the *signified*, and keeps *sign* for the whole (67).
+The picture is old, and its classical statements differ on two points that matter here: whether the tie between a name and what it names is natural, and what a name stands for. In Plato's *Cratylus* Hermogenes holds that there is no correctness of names "other than convention and agreement" (384d, Fowler's translation), against Cratylus, for whom each thing has a right name that comes by nature (383a). Near the end of the dialogue Socrates draws a conclusion about things: realities "are to be learned and sought for, not from names but much better through themselves than through names" (439b). Aristotle gave the picture the form in which it was handed down. "Spoken words are the symbols of mental experience," and while speech sounds differ from one people to another, "the mental experiences, which these directly symbolize, are the same for all, as also are those things of which our experiences are the images" (*On Interpretation* 16a3–8, Edghill's translation). Locke repeated it in 1690 and gave the argument that Saussure would use for his first principle: words are signs of ideas "not by any natural connexion that there is between particular articulate sounds and certain ideas, for then there would be but one language amongst all men; but by a voluntary imposition, whereby such a word is made arbitrarily the mark of such an idea" (*Essay* 3.2.1). On this account the pairing of sound and idea is conventional, and the ideas are there first and are the same for everyone. Saussure accepts the first half and rejects the second.
+
+The Stoics analyzed the sign differently, in terms that Saussure's *signifiant* and *signifié* match word for word. Sextus Empiricus reports their view: "Three things are linked together, the thing signified and the thing signifying and the thing existing." The thing signifying is the sound, and the thing existing is the external object. The thing signified is what a speaker of the language grasps on hearing the sound and a foreigner who hears the same sound does not, and of the three it alone is not a body (*Against the Logicians* 2.11–12, Bury's translation). It is distinct from the sound and from the object, as Saussure's signified is. The Stoic analysis differs from his on two points that return in this entry's [assessment](#limits). It keeps the object as a third term linked to the other two, and it makes the thing signified what is true or false, though only where it is complete, as what a whole sentence says is.
+
+Saussure's own definition follows: "The linguistic sign unites, not a thing and a name, but a concept and a sound-image" (66). Both sides are, in his word, psychological. The sound-image is the impression that a sound makes on a hearer, as distinct from the physical sound, and the concept is what that impression calls up. He names the two sides the *signifier* and the *signified*, and keeps *sign* for the whole (67).
 
 Two principles govern the sign. The first is that the bond between signifier and signified is arbitrary, by which Saussure means unmotivated: nothing in the idea of a sister calls for the sounds of French *sœur*, as the existence of other languages with other words shows (67–69). Arbitrary does not mean that a speaker may choose. The second principle is that the signifier is linear, since its elements follow one another in time (70). The first principle supports both the doctrine of value and the account of language as social. The second makes possible the relations among successive elements that are described in the next subsection.
 
@@ -476,6 +731,8 @@ The inference has a gap, which can be shown by an example. Take the numerals. Th
 
 The example separates two properties that the passage runs together. A value is *relational* if it consists in the sign's relations to other signs. A system of values is *autonomous* if nothing outside the language constrains what those relations are. Arbitrariness is a property of the pairing of a sound with an idea. It shows that neither side of the sign dictates the other. It does not show that nothing else constrains either side. On the side of sound, as the next section describes, the constraint comes from the vocal tract and the ear. On the side of meaning it may come from what there is to talk about and from the kind of creature that is talking.
 
+The point was made early, in the chapter on names of the *Xunzi*, written in China in the third century BCE. Names are conventional: "There are no terms assuredly appropriate of themselves. There was an agreement and things were named" (Xunzi 1928: 286). What names mark is settled earlier and by other means. To the question how similarities and differences are found, the chapter answers: "The means are the senses given by Nature." The eye distinguishes forms and colors, the ear sounds, and the mouth flavors, and only then are names given, so that "When things are alike, they are named alike; when different, they are named differently" (284–285). On this account the senses find which things are alike, and agreement settles which sound goes with each kind. The chapter adds that agreed names are what make the likenesses recognized everywhere. Xunzi's order of explanation is the reverse of the one that has been read into Saussure's passage on the two shapeless masses, and the findings on color terms described below are what his account would lead one to expect of a domain sorted by a single sense.
+
 A single example shows only that the inference is invalid. How much of a vocabulary resembles the numerals, and how much is divided freely, is an empirical question, and semantic typology has gone some way toward answering it. Brent Berlin and Paul Kay (1969) found that the basic color terms of the world's languages are drawn from a small set of categories in a constrained order, and later work showed that the color-naming systems of languages lie near the best available partitions of the space of perceived colors (Regier, Kay, and Khetarpal 2007; Zaslavsky et al. 2018). Systems of kinship terms vary a great deal, but the attested ones lie near the best available compromises between simplicity and informativeness (Kemp and Regier 2012). A study of the patterns in which languages use one word for two meanings found a structure that is largely independent of geography and environment (Youn et al. 2016).
 
 The same methods show variation that is real. Bill Thompson and colleagues compared the neighborhoods of about a thousand meanings in word-vector spaces built separately for 41 languages. Words for number, quantity, and kinship lined up most closely across languages. Words for natural kinds, common actions, and artifacts lined up much less well, and the alignment was closer between languages whose speakers are near one another in geography, history, and culture (Thompson, Roberts, and Lupyan 2020). Molly Lewis and colleagues describe the general pattern as local similarity and global variability: words that are neighbors in meaning in one language tend to be neighbors in another, while the larger arrangement of the vocabulary differs (Lewis et al. 2023). The entry on [language and thought](language-and-thought#direction) reviews the evidence on why vocabularies divide things as they do.
@@ -516,6 +773,14 @@ Paul Ricoeur built his criticism of structuralism on this distinction. He accept
 
 Benveniste and Ricoeur thus agree with the result of [the previous section](#texts-on-referent). Reference is a feature of sentences in use, and Saussure's linguistics of the language was never an account of those.
 
+### The utterance against the system {#utterance}
+
+A more radical objection had been made a generation earlier, in Leningrad, and it was aimed at the step with which Saussure begins, the choice of the language system as the object of linguistics. Valentin Voloshinov's *Marxism and the Philosophy of Language* (1929) takes Saussure as the clearest representative of a tendency that it calls abstract objectivism (1986 [1929]: 58), and it denies that the object Saussure assigned to linguistics exists as he described it. A system of norms, Voloshinov argues, exists "only with respect to the subjective consciousness of members of some particular community," and a language taken at one moment is such a system: "From an objective point of view, no such system exists at any real instant of historical time" (66). Nor is the system what speakers attend to: "what is important for the speaker about a linguistic form is not that it is a stable and always self-equivalent signal, but that it is an always changeable and adaptable sign" (68). A hearer's task is likewise to understand the form in its context, and not to recognize it as the same form again. Voloshinov explains the opposite view by its history. Linguistics grew out of "the study of defunct, alien languages preserved in written monuments" (71), and a language met only in that way does look like a stock of fixed forms.
+
+He states his own thesis in one sentence: "The actual reality of language-speech is not the abstract system of linguistic forms, not the isolated monologic utterance, and not the psychophysiological act of its implementation, but the social event of verbal interaction implemented in an utterance or utterances" (94). A word, he says, "is a two-sided act. It is determined equally by whose word it is and for whom it is meant" (86). And because groups with opposed interests speak one language, "differently oriented accents intersect in every ideological sign" (23).
+
+Benveniste and Ricoeur added discourse to the system and left the system standing, whereas Voloshinov denies that there is a system of the kind Saussure describes. If a language is not a system apart from utterances, there is nothing whose values could owe everything to their relations with one another, since every utterance is someone's, addressed to someone, in a situation. The entry assesses the objection [below](#langue-and-corpus), where the evidence from language models bears on it.
+
 ### Beyond linguistics {#beyond-linguistics}
 
 Structuralism became a general movement through an encounter in New York. Claude Lévi-Strauss attended Jakobson's lectures on sound and meaning there in 1942, and in 1945 he proposed to treat kinship as phonology treats sounds: the terms of a kinship system have their significance through their relations within the system, and the system operates below the awareness of those who use it (Lévi-Strauss 1945). In the two decades that followed, the method was extended to myth, to literature and fashion by Roland Barthes, and to the unconscious by Jacques Lacan. The entry on [language and truth](language-and-truth#post-structuralism) takes up what Derrida and Foucault then made of it.
@@ -527,6 +792,8 @@ One feature of this history bears on the next section. Bernard Geoghegan (2023) 
 ### Bloomfield and Harris {#harris}
 
 American linguistics arrived at a method like Saussure's largely independently. Leonard Bloomfield reviewed the *Course* with approval (Bloomfield 1924). His own approach, however, was behaviorist, and it led him to a conclusion about meaning that Saussure had not drawn. The meaning of a form, for Bloomfield, is the situation in which a speaker utters it and the response it calls forth in a hearer. A scientific statement of meanings would therefore need a scientific account of everything in the speakers' world, and so "the statement of meanings is therefore the weak point in language-study, and will remain so until human knowledge advances very far beyond its present state" (Bloomfield 1933: 140). His examples in that passage are the names of colors, which he says languages mark off "quite arbitrarily," and the terms of kinship. These are the two vocabularies in which constraint has since been measured, as described [above](#arbitrary-systems). The practical consequence of his view was a search for procedures that could identify the units of a language without relying on what they mean.
+
+Bloomfield's standard for the description of a language was older than European linguistics. He called Pāṇini's grammar of Sanskrit "one of the greatest monuments of human intelligence" and wrote that "No other language, to this day, has been so perfectly described" (1933: 11). Saussure taught Sanskrit in Paris for ten years (Baskin, in Saussure 1959: xi), and the *Course* contrasts European grammars, which form new words by proportion from whole words, with "Hindu grammar," which sets out roots and endings separately and builds words from them (167). How much of the method traced in this section came from the Indian grammarians is a question this entry has not examined, and it is recorded among the entry's open problems.
 
 Zellig Harris gave those procedures their most rigorous form. The *distribution* of an element is "the sum of all its environments," and an environment is "an existing array of its co-occurrents," that is, of the other elements with which it occurs in an utterance (Harris 1954: 146). A language can be described, he held, as a structure of such distributions, stated without appeal to meaning or to history. In a footnote he credits Saussure's *Course* with having largely clarified the independent study of descriptive structure (147).
 
@@ -600,9 +867,11 @@ The comparison fails in three respects.
 
 First, the model does not learn a language in Saussure's restricted sense. It learns whatever regularities help to predict the text, and those include the grammar and vocabulary of many languages together with styles, genres, facts, common errors, and the habits of kinds of author. Nothing in the model marks where the language stops and the rest begins. The [next subsection](#world-in-vectors) and the [assessment](#autonomy) argue that this is a discovery about language and should not be counted as a defect of the model.
 
-Second, Saussure pictured the language as identical copies of one dictionary in every head. What a model acquires is better described as a distribution over ways of speaking, which is why one model can write in many dialects and registers. Uriel Weinreich, William Labov, and Marvin Herzog (1968) had argued against Saussure on this point from the study of language change: a speech community's competence includes command of orderly variation, and a theory that equates structure with uniformity cannot explain how languages change. The models bear them out: a language exists only in the collectivity, as Saussure said, but what exists there is a structured range of usage and not a single code. Deleuze and Guattari had drawn the same conclusion in 1980, citing Weinreich: "There is no ideal speaker-listener, any more than there is a homogeneous linguistic community. Language is, in Weinreich's words, 'an essentially heterogeneous reality'" (1987 [1980]: 7). They add that the unity of a language is imposed by one variety on the others: "There is no mother tongue, only a power takeover by a dominant language within a political multiplicity" (7). Whatever is made of that as history, it applies to models in one respect, since what a model treats as the ordinary form of a language depends on which texts were collected and in what proportions.
+Second, Saussure pictured the language as identical copies of one dictionary in every head. What a model acquires is better described as a distribution over ways of speaking, which is why one model can write in many dialects and registers. Uriel Weinreich, William Labov, and Marvin Herzog (1968) had argued against Saussure on this point from the study of language change: a speech community's competence includes command of orderly variation, and a theory that equates structure with uniformity cannot explain how languages change. The models bear them out: a language exists only in the collectivity, as Saussure said, but what exists there is a structured range of usage and not a single code. Deleuze and Guattari had drawn the same conclusion in 1980, citing Weinreich: "There is no ideal speaker-listener, any more than there is a homogeneous linguistic community. Language is, in Weinreich's words, 'an essentially heterogeneous reality'" (1987 [1980]: 7). They add that the unity of a language is imposed by one variety on the others: "There is no mother tongue, only a power takeover by a dominant language within a political multiplicity" (7). Whatever is made of that as history, it applies to models in one respect, since what a model treats as the ordinary form of a language depends on which texts were collected and in what proportions. Pierre Bourdieu argued the point from the history of French. Saussure's *langue*, he wrote, "has in fact all the properties commonly attributed to official language," the language that is written by those with the authority to write and is codified by grammarians and teachers. He concludes: "To speak of the language, without further specification, as linguists do, is tacitly to accept the official definition of the official language of a political unit" (1991 [1982]: 44–45). A training corpus is written text, and much of it is edited text of that kind, which helps to explain why a model writes the standard variety when nothing in the prompt calls for another.
 
 Third, value in a model has two levels where Saussure had one. The early systems gave each word a single vector, which is a value in the language: one position for the word, summing all its uses. A transformer computes a different vector for every occurrence, and the fixed vector for the word accounts for very little of the variation among them, under five percent on average in one study of three models (Ethayarajh 2019). This second level corresponds to Saussure's remark that a term in a syntagm acquires its value from what precedes and follows it. He made the remark and built nothing on it, and the models suggest that most of the work of meaning is done there.
+
+These facts bear on Voloshinov's objection ([above](#utterance)) in both directions. A model is given nothing except utterances, and what its vectors for single occurrences encode is his "changeable and adaptable sign," the way a form is to be taken in this context, which the fixed vector for the word mostly fails to capture. To that extent he was right about where meaning is settled, and Saussure, who assigned the matter to speaking and went no further, was not. A model is also in the position that Voloshinov held responsible for the system view, since it meets a language only in written monuments. What it finds there tells against his negative thesis. A learner that is not a member of the community induces, from the record alone, a system of relations among forms that is stable enough to be measured and to be compared across languages. The system therefore exists as a pattern in what a community has said, and not only as the way the language appears to each of its speakers. It is the system of a period and not of an instant, because the texts span years, and on that point Voloshinov's objection stands. Saussure had himself described what speech deposits in a community as "some sort of average" (13).
 
 The distinction between synchronic and diachronic study has also been given a computational form. William Hamilton and colleagues built a separate vector space from the texts of each decade over two centuries and aligned the spaces, so that the movement of a word's position could be measured. They reported two regularities: frequent words change meaning more slowly, and words with many senses change faster (Hamilton, Leskovec, and Jurafsky 2016). The procedure is the one Saussure prescribed, in which change is studied as the difference between successive states of a system.
 
@@ -640,7 +909,12 @@ The preceding sections reported the texts, the history, and the evidence, with t
 | The sign is arbitrary | True |
 | Nothing outside the system contributes to value (autonomy) | False as an explanation. Acceptable as a rule for describing a language-state |
 | A language exists only in a community | True. Uniformity across speakers is an idealization |
+| A language at one time is a system apart from utterances | True of a period, as a pattern in what a community has said. False of an instant |
 | Difference of meaning correlates with difference of distribution (Harris) | Confirmed, far beyond what Harris could show |
+
+The question on which these verdicts bear is whether what a sign contributes to what is said is fixed by its differences from the other signs of its language alone, so that nothing outside the language contributes to it. The question arises for someone who accepts three things. The first is that a language can be described as a system at one time, apart from the acts of speaking in which it is used. The second is that what a sign signifies is identified by the sign's differences from other signs, and not by a thing or an idea that could be picked out without them. The third is that the pairing of a sound with what it signifies is conventional. Together the three say that the signs of a language form a system of differences and that nothing natural ties a sound to what it signifies, and they leave open what makes the system of differences the one it is. Saussure inferred from the third that nothing outside the language does ([above](#arbitrary-systems)). The verdicts in the table are addressed to a reader who accepts all three.
+
+Each of the three has been rejected by someone named in this entry, and a reader who rejects one stands differently toward the question. Voloshinov rejects the first, and for him there is no system whose values could be self-contained. Aristotle and Locke reject the second, as does Kumārila, who appears [below](#apoha). For them what a word signifies is supplied from outside the language from the start, and the answer is no without further argument. The Cratylus of Plato's dialogue rejects the third. The entry's record marks the three as disputed among those who now write on the meaning of words. Devitt and Sterelny (1999) reject the second, as causal theories of reference do, while Sahlgren (2008), Gastaldi (2021), and Weatherby (2025) hold that language models bear the structuralist account out. Whether the question has lasted is marked as disputed too. Linguists stopped asking it in Saussure's terms when generative grammar replaced structural description ([above](#chomsky-shannon)), and since about 2020 it has been asked again, in a different vocabulary, of systems trained on the form of a language alone, in the dispute that the entry on [the grounding problem](grounding-problem#octopus) reviews. Whether that is the same question is part of what is disputed. The project works on the question because language models have made it one on which there is evidence.
 
 ### Relational but not autonomous {#autonomy}
 
@@ -669,13 +943,29 @@ Deleuze and Guattari rejected autonomy in 1980 by a route that starts from Hjelm
 
 The conclusion is that a language is a relational system whose relations record what a community has had occasion to say and so, indirectly and partially, what it has had to deal with. The referent, which Saussure excluded from the sign for good reasons, returns as one of the causes of the system's shape. This also explains why a learner given only the system can recover so much about things, and it is the premise from linguistic theory that the entry on the grounding problem needs for its [argument from common cause](grounding-problem#common-cause).
 
+### An earlier dispute over meaning by exclusion {#apoha}
+
+The position just defended, on which meaning is differential and is not autonomous, was reached once before, in a dispute among Indian philosophers that began in the sixth century. The Buddhist logician Dignāga held that a word signifies by excluding what is other than its object, a theory known as *apoha*, exclusion. This entry has read the theory in the form that Śāntarakṣita and his commentator Kamalaśīla gave it in the eighth century, in a chapter that quotes Dignāga and answers his critics in turn, and it has read the chief objection in the critic's own text.
+
+The theory begins from a denial that resembles Saussure's rejection of the view that words name things given in advance. "There is nothing real that is expressed by words; all verbal cognition is wrong, because it proceeds by imposing non-difference upon things that are really different" (Śāntarakṣita 1937: 466). On the school's view things are particular and differ from one another, and there is no universal, such as cowness, that all cows share. What the word "cow" conveys is a conception under which many different things are taken as one, and the conception is identified by what it leaves out. In the formula that the chapter gives as Dignāga's, "When the Word brings about the exclusion of other things, it is said to 'denote its own meaning'" (538). The same page reports the formula in a second wording, on which what a word excludes is "what is denoted by other words," and in that wording it is close to Saussure's statement that a word's content is fixed only by what exists outside it, by which he meant the other words of the language (115). Which sound does this for which conception is a matter of convention.
+
+Kumārila, of the Mīmāṃsā school, objected in the seventh century that the account moves in a circle. A cow is to be understood as what is not a non-cow, and a non-cow can be understood only as what is not a cow: "in the absence of an idea of the cow as an established entity, there can be no idea of non-cow; and as such how could you explain the idea of the cow to be based upon the idea of the non-cow?" If the Buddhist replies that the cow is established independently, "then the assumption of the Apoha would become useless" (Kumārila 1907: 311). The objection is that terms defined only by their differences from one another are not defined at all. Harnad's argument from a dictionary that defines every word by other words, discussed in the entry on [the grounding problem](grounding-problem#symbols-to-vectors), brings the same objection against a system of symbols.
+
+Śāntarakṣita's reply keeps the differences and places their basis outside the words. Things are sorted before any word is assigned to them. Cows differ from one another and nonetheless produce the same judgment in those who see them, in the way that different herbs relieve the same fever without having anything in common besides that effect (533–534). The cow and the non-cow, he says, "are both well-established," because there are "distinct determinate judgments in regard to both," whereas "it is only the word that is not well-established; and hence it is applied according to the speaker's whim" (557). The word is then connected with things by a chain of causes, which Kamalaśīla spells out: after the apprehension of the object come "the speaker's desire to speak of it; then the movement of his palate and other organs of speech; then the utterance of the word" (537).
+
+Set beside the four claims of the [last subsection](#autonomy), the school's position agrees with this entry's. It holds the first in its own terms, that what a word means is fixed by what the word excludes, and it holds the third, since things enter the use of words as causes. When it is pressed on circularity it denies the fourth: the sorting that words mark is done by perception and by what things do, before the words and apart from them. On the second claim, that the relations among signs are deposited by use, the chapter is silent. On the question of this entry's [third section](#referent) the school goes as far as Saussure and no further. It says that "Words do not even touch the object" (558), which sets the thing aside from what a word expresses, and its whole account starts from particular things that the senses apprehend.
+
+The two disputes were not about one question in every respect, since the Buddhist theory answered the problem of universals and Saussure's doctrine said what a linguist describes. What the comparison shows is that an account of meaning by difference was proposed, was charged with circularity, and was defended by resting the differences on perception and causation, more than a thousand years before the same steps were taken in the debate over symbol systems and language models.
+
 ### What structure does not supply {#limits}
 
 Two things that a theory of meaning needs are missing from value, however rich it is.
 
 The first is reference. A value is a position in a structure, and a structure can be shared by quite different collections of things. Max Newman's objection to Russell made the point in general form: to be told only that a domain has a certain structure is to be told almost nothing about what is in it (Newman 1928). A complete knowledge of the values of a language would therefore not settle what any of its signs is about. Saussure would not have counted this as an objection, since he did not offer a theory of what signs are about. It is an objection to any view that takes his theory of the language for a complete theory of meaning. The entry on the grounding problem states the difficulty under [the permutation worry](grounding-problem#permutation) and gives its answer, that structure together with the history of use fixes reference, under [common cause](grounding-problem#common-cause). The entry on [semantic externalism](semantic-externalism) gives the philosophical background.
 
-The second is assertion. Nothing in a language as Saussure defines it is true or false, since neither signs nor the relations among them are. What is true or false is what someone says with a sentence on an occasion, and Saussure assigns the sentence to speaking. It follows that no thesis about truth can be derived from the doctrine of value alone. In particular, the thesis that truth is an effect of the play of differences among signs, which the entry on language and truth examines as [clause (c) of linguistic idealism](language-and-truth#the-claims), needs a premise about how signs are put to use in sentences, and Saussure does not supply one. The entry on [truth](truth#coherence) makes the corresponding point, that the structuralist picture is a coherence account of meaning and becomes a coherence account of truth only by a further step. Benveniste and Ricoeur did supply an account of the sentence, and on their account it is the point at which a speaker and a reference to something outside the language come in.
+Peirce had stated the difficulty in 1885, together with a remedy for which Saussure's theory has no place. Conventional signs, which he then called tokens, "alone do not state what is the subject of discourse; and this can, in fact, not be described in general terms; it can only be indicated. The actual world cannot be distinguished from a world of imagination by any description. Hence the need of pronoun and indices" (*Collected Papers* 3.363). An index, in a definition of about 1903, is "a sign which refers to the Object that it denotes by virtue of being really affected by that Object" (2.248), whereas a symbol refers "by virtue of a law" (2.249). The entry on [the grounding problem](grounding-problem#earlier-forms) applies the division to language models. Saussure's is a theory of symbols alone, and it leaves out the object, which the Stoic analysis and Peirce's both keep in the relation of signifying. Peirce's division also gives a way to state what the argument against autonomy found. A word is a symbol, and the pattern of its use across a community's utterances has what Peirce made the mark of an index, since it is affected by the things the word is used about. That application is this entry's and not Peirce's.
+
+The second is assertion. Nothing in a language as Saussure defines it is true or false, since neither signs nor the relations among them are. What is true or false is what someone says with a sentence on an occasion, and Saussure assigns the sentence to speaking. The Stoics had drawn the line in the same place, counting as true or false only the complete things signified, which they called judgments ([above](#sign)). It follows that no thesis about truth can be derived from the doctrine of value alone. In particular, the thesis that truth is an effect of the play of differences among signs, which the entry on language and truth examines as [clause (c) of linguistic idealism](language-and-truth#the-claims), needs a premise about how signs are put to use in sentences, and Saussure does not supply one. The entry on [truth](truth#coherence) makes the corresponding point, that the structuralist picture is a coherence account of meaning and becomes a coherence account of truth only by a further step. Benveniste and Ricoeur did supply an account of the sentence, and on their account it is the point at which a speaker and a reference to something outside the language come in.
 
 Heidegger reached the same conclusion about systems of signs while rejecting the view that a language is one. "The essential being of language is Saying as Showing. Its showing character is not based on signs of any kind; rather, all signs arise from a showing within whose realm and for whose purposes they can be signs" (1971 [1959]: 123). On this view a system of signs presupposes that something has already been shown, and whatever is true or false belongs to the showing. Heidegger therefore agrees that nothing in a language as Saussure defines it is true or false, and he takes this as a reason to deny that a language is at bottom what Saussure defines. The entry on language and truth examines his position as [the hermeneutic version](language-and-truth#strongest-version) of the thesis that language stands behind things.
 
@@ -693,7 +983,7 @@ That entry also says that a language model is, on the side of its signs, "litera
 
 Finally, Saussure contributes less to the strong thesis of that entry than the history of his reception suggests. He supplies the premise that the individual speaker is not the source of the system, which is true and is the basis of the thesis of the decentered subject, and he supplies nothing on truth. The positive view which that entry proposes, language as inheritance, has Saussure on its side, since for him a language is always "a product inherited from preceding generations" (71).
 
-*For the grounding problem.* What that entry calls structure is, at the level of vocabulary, what Saussure called value, and the present entry gives the reason why structure learned from text is in part structure of the world. The history told [above](#firth) adds one caution for accounts of where the idea came from: Harris claimed a correlation between distribution and meaning, whereas for Firth the company a word keeps was one level of meaning beside the situation of its use.
+*For the grounding problem.* What that entry calls structure is, at the level of vocabulary, what Saussure called value, and the present entry gives the reason why structure learned from text is in part structure of the world. The history told [above](#firth) adds one caution for accounts of where the idea came from: Harris claimed a correlation between distribution and meaning, whereas for Firth the company a word keeps was one level of meaning beside the situation of its use. The dispute over exclusion ([above](#apoha)) supplies an earlier case of that entry's problem. Kumārila's objection to the Buddhist theory has the form of Harnad's objection to a dictionary that defines every word by other words, and Śāntarakṣita's reply, which rests the differences on the perception of particular things, is a reply by what that entry calls anchoring. The chain of causes that Kamalaśīla adds, from the thing to the utterance, is the first link of what it calls inheritance.
 
 *For the linguistic turn.* The entry on [the linguistic turn](linguistic-turn#trilemma) classes the structuralists' language with other conceptions of language that can be given a transcendental role only because they have been abstracted from speakers, history, and use. This holds of language as Hjelmslev and Lévi-Strauss conceived it, and of the sentence that the editors placed at the end of the *Course*. It holds less well of Saussure's own conception. His language has its seat in brains, is deposited by use, is inherited from earlier generations, and changes, so it is public and historical in the sense of that entry's first statement. What Saussure's own premises then rule out is the autonomy of the system, which corresponds to that entry's third statement. The [argument against autonomy](#autonomy) is in this respect a case of that entry's trilemma, applied to vocabulary.
 
@@ -707,10 +997,13 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 
 *Speaking without a speaker.* Saussure assigned the sentence, and with it reference and assertion, to the act of an individual. Language models produce sentences by a process that has the two operations of speech and no evident individual. Whether their output is speaking in his sense, or a new kind of use of a language, is undecided, and the structuralist tradition has the vocabulary for the question without an answer to it.
 
+*Older sources.* Two questions about texts are recorded with the entry's open problems. One is what Saussure and Bloomfield took from Pāṇini and the Indian grammarians. The other is whether the reading given [above](#apoha) of the Buddhist theory of exclusion holds of Dignāga's own chapter, which this entry has read only where later writers quote it, and of Dharmakīrti, whom it has not read.
+
 *The deposit.* Saussure held that nothing enters a language without having been tried in speaking. A growing share of what is written is now produced by models and read by people, who take up its turns of phrase. If the language is the deposit of use, models have become contributors to it, and the system from which later models and later speakers learn will include what they contributed. The entry on language and truth discusses the corresponding question about content under [the closing loop](language-and-truth#open-questions).
 
 ## Bibliography
 
+- Aristotle, 1928, *De Interpretatione*, E. M. Edghill (trans.), in *The Works of Aristotle*, W. D. Ross (ed.), vol. 1, Oxford: Clarendon Press. Cited by Bekker page and line.
 - Bengio, Yoshua, Réjean Ducharme, Pascal Vincent, and Christian Jauvin, 2003, "A Neural Probabilistic Language Model," *Journal of Machine Learning Research*, 3: 1137–1155.
 - Benveniste, Émile, 1969, "Sémiologie de la langue," *Semiotica*, 1(1): 1–12 and 1(2): 127–135. doi:10.1515/semi.1969.1.1.1
 - Benveniste, Émile, 1971 [1966], *Problems in General Linguistics*, Mary Elizabeth Meek (trans.), Coral Gables, FL: University of Miami Press. ("The Nature of the Linguistic Sign," first published 1939 in *Acta Linguistica*, 1(1): 23–29, is at pp. 43–48; "The Levels of Linguistic Analysis," first published 1964, is at pp. 101–111.)
@@ -718,6 +1011,7 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Bloomfield, Leonard, 1924, Review of *Cours de linguistique générale* by Ferdinand de Saussure, *Modern Language Journal*, 8(5): 317–319. doi:10.2307/313991
 - Bloomfield, Leonard, 1933, *Language*, New York: Henry Holt.
 - Bouquet, Simon, 1997, *Introduction à la lecture de Saussure*, Paris: Payot.
+- Bourdieu, Pierre, 1991 [1982], "The Production and Reproduction of Legitimate Language," in *Language and Symbolic Power*, John B. Thompson (ed.), Gino Raymond and Matthew Adamson (trans.), Cambridge: Polity Press. The French text appeared in *Ce que parler veut dire*, Paris: Fayard, 1982.
 - Brunila, Mikael, and Jack LaViolette, 2022, "What Company Do Words Keep? Revisiting the Distributional Semantics of J.R. Firth & Zellig Harris," in *Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies*, pp. 4403–4417. doi:10.18653/v1/2022.naacl-main.327
 - Caliskan, Aylin, Joanna J. Bryson, and Arvind Narayanan, 2017, "Semantics Derived Automatically from Language Corpora Contain Human-like Biases," *Science*, 356(6334): 183–186. doi:10.1126/science.aal4230
 - Cherry, E. Colin, Morris Halle, and Roman Jakobson, 1953, "Toward the Logical Description of Languages in Their Phonemic Aspect," *Language*, 29(1): 34–46. doi:10.2307/410451
@@ -749,6 +1043,7 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Joseph, John E., 2012, *Saussure*, Oxford: Oxford University Press.
 - Kemp, Charles, and Terry Regier, 2012, "Kinship Categories Across Languages Reflect General Communicative Principles," *Science*, 336(6084): 1049–1054. doi:10.1126/science.1218811
 - Koerner, E. F. K., 1973, *Ferdinand de Saussure: Origin and Development of His Linguistic Thought in Western Studies of Language*, Braunschweig: Vieweg.
+- Kumārila Bhaṭṭa, 1907, *Çlokavārttika* [*Ślokavārttika*], translated with extracts from the commentaries of Sucarita Miśra and Pārthasārathi Miśra by Ganganatha Jha, Calcutta: Asiatic Society (Bibliotheca Indica). The section on exclusion begins at p. 295.
 - Labov, William, 1972, *Sociolinguistic Patterns*, Philadelphia: University of Pennsylvania Press.
 - Landauer, Thomas K., and Susan T. Dumais, 1997, "A Solution to Plato's Problem: The Latent Semantic Analysis Theory of Acquisition, Induction, and Representation of Knowledge," *Psychological Review*, 104(2): 211–240. doi:10.1037/0033-295x.104.2.211
 - Lévi-Strauss, Claude, 1945, "L'analyse structurale en linguistique et en anthropologie," *Word*, 1(1): 33–53. doi:10.1080/00437956.1945.11659244. Translated as "Structural Analysis in Linguistics and in Anthropology," in *Structural Anthropology*, Claire Jacobson and Brooke Grundfest Schoepf (trans.), New York: Basic Books, 1963.
@@ -756,6 +1051,7 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Lewis, David, 1969, *Convention: A Philosophical Study*, Cambridge, MA: Harvard University Press.
 - Lewis, Molly, Aoife Cahill, Nitin Madnani, and James Evans, 2023, "Local Similarity and Global Variability Characterize the Semantic Space of Human Languages," *Proceedings of the National Academy of Sciences*, 120(51): e2300986120. doi:10.1073/pnas.2300986120
 - Linzen, Tal, 2016, "Issues in Evaluating Semantic Spaces Using Word Analogies," in *Proceedings of the 1st Workshop on Evaluating Vector-Space Representations for NLP*, pp. 13–18. doi:10.18653/v1/w16-2503
+- Locke, John, 1894 [1690], *An Essay Concerning Human Understanding*, Alexander Campbell Fraser (ed.), 2 vols., Oxford: Clarendon Press. Cited by book, chapter, and section.
 - Louwerse, Max M., and Rolf A. Zwaan, 2009, "Language Encodes Geographical Information," *Cognitive Science*, 33(1): 51–73. doi:10.1111/j.1551-6709.2008.01003.x
 - Lyons, John, 1963, *Structural Semantics: An Analysis of Part of the Vocabulary of Plato*, Oxford: Blackwell.
 - Lyons, John, 1977, *Semantics*, 2 volumes, Cambridge: Cambridge University Press.
@@ -764,20 +1060,24 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Mikolov, Tomas, Wen-tau Yih, and Geoffrey Zweig, 2013, "Linguistic Regularities in Continuous Space Word Representations," in *Proceedings of the 2013 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies*, pp. 746–751.
 - Newman, M. H. A., 1928, "Mr. Russell's 'Causal Theory of Perception,'" *Mind*, 37(146): 137–148. doi:10.1093/mind/xxxvii.146.137
 - Ogden, C. K., and I. A. Richards, 1923, *The Meaning of Meaning: A Study of the Influence of Language upon Thought and of the Science of Symbolism*, London: Kegan Paul, Trench, Trubner.
+- Peirce, Charles S., 1931–1935, *Collected Papers of Charles Sanders Peirce*, vols. 1–6, Charles Hartshorne and Paul Weiss (eds.), Cambridge, MA: Harvard University Press. Cited by volume and paragraph. Paragraphs 3.359 and following reprint "On the Algebra of Logic: A Contribution to the Philosophy of Notation" (1885), and paragraphs 2.248 and 2.249 are from a manuscript that the editors date to about 1903.
 - Pennington, Jeffrey, Richard Socher, and Christopher D. Manning, 2014, "GloVe: Global Vectors for Word Representation," in *Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing*, pp. 1532–1543. doi:10.3115/v1/d14-1162
 - Pereira, Fernando, 2000, "Formal Grammar and Information Theory: Together Again?," *Philosophical Transactions of the Royal Society of London A*, 358(1769): 1239–1253. doi:10.1098/rsta.2000.0583
 - Peters, Matthew E., Mark Neumann, Mohit Iyyer, Matt Gardner, Christopher Clark, Kenton Lee, and Luke Zettlemoyer, 2018, "Deep Contextualized Word Representations," in *Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies*, pp. 2227–2237. doi:10.18653/v1/n18-1202
+- Plato, 1926, *Cratylus*, H. N. Fowler (trans.), in *Plato*, vol. 6, Loeb Classical Library, London: William Heinemann. Cited by Stephanus page.
 - Quine, W. V., 1951, "Two Dogmas of Empiricism," *Philosophical Review*, 60(1): 20–43.
 - Regier, Terry, Paul Kay, and Naveen Khetarpal, 2007, "Color Naming Reflects Optimal Partitions of Color Space," *Proceedings of the National Academy of Sciences*, 104(4): 1436–1441. doi:10.1073/pnas.0610341104
 - Ricoeur, Paul, 1974 [1967], "Structure, Word, Event," Robert Sweeney (trans.), in *The Conflict of Interpretations: Essays in Hermeneutics*, Don Ihde (ed.), Evanston, IL: Northwestern University Press. The translation first appeared in *Philosophy Today*, 12(2): 114–129, 1968.
 - Ricoeur, Paul, 1976, *Interpretation Theory: Discourse and the Surplus of Meaning*, Fort Worth: Texas Christian University Press.
 - Rubenstein, Herbert, and John B. Goodenough, 1965, "Contextual Correlates of Synonymy," *Communications of the ACM*, 8(10): 627–633. doi:10.1145/365628.365657
 - Sahlgren, Magnus, 2008, "The Distributional Hypothesis," *Rivista di Linguistica* (*Italian Journal of Linguistics*), 20(1): 33–53.
+- Śāntarakṣita, 1937, *The Tattvasaṅgraha of Śāntarakṣita with the Commentary of Kamalaśīla*, Ganganatha Jha (trans.), vol. 1, Baroda: Oriental Institute (Gaekwad's Oriental Series 80). The chapter used is chapter 16, "Examination of the Import of Words."
 - Saussure, Ferdinand de, 1959 [1916], *Course in General Linguistics*, Charles Bally and Albert Sechehaye (eds.), with Albert Riedlinger, Wade Baskin (trans.), New York: Philosophical Library. Cited by page of this translation.
 - Saussure, Ferdinand de, 1967–1974, *Cours de linguistique générale: Édition critique*, Rudolf Engler (ed.), Wiesbaden: Harrassowitz.
 - Saussure, Ferdinand de, 1993, *Saussure's Third Course of Lectures on General Linguistics (1910–1911): From the Notebooks of Emile Constantin*, Eisuke Komatsu (ed.), Roy Harris (trans.), Oxford: Pergamon. Cited by the date of the lecture.
 - Saussure, Ferdinand de, 2002, *Écrits de linguistique générale*, Simon Bouquet and Rudolf Engler (eds.), Paris: Gallimard.
 - Saussure, Ferdinand de, 2006 [2002], *Writings in General Linguistics*, Simon Bouquet and Rudolf Engler (eds.), Carol Sanders and Matthew Pires (trans.), Oxford: Oxford University Press.
+- Sextus Empiricus, 1935, *Against the Logicians*, R. G. Bury (trans.), Loeb Classical Library, London: William Heinemann. Cited by book and section.
 - Shannon, Claude E., 1948, "A Mathematical Theory of Communication," *Bell System Technical Journal*, 27(3): 379–423 and 27(4): 623–656. doi:10.1002/j.1538-7305.1948.tb01338.x
 - Shannon, Claude E., 1951, "Prediction and Entropy of Printed English," *Bell System Technical Journal*, 30(1): 50–64. doi:10.1002/j.1538-7305.1951.tb01366.x
 - Stawarska, Beata, 2015, *Saussure's Philosophy of Language as Phenomenology: Undoing the Doctrine of the Course in General Linguistics*, New York: Oxford University Press.
@@ -787,8 +1087,10 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Trubetzkoy, N. S., 1969 [1939], *Principles of Phonology*, Christiane A. M. Baltaxe (trans.), Berkeley: University of California Press.
 - Underwood, Ted, 2023, "The Empirical Triumph of Theory," *Critical Inquiry: In the Moment* (blog), June 29, 2023.
 - Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin, 2017, "Attention Is All You Need," in *Advances in Neural Information Processing Systems 30*, pp. 5998–6008. arXiv:1706.03762
+- Voloshinov, V. N., 1986 [1929], *Marxism and the Philosophy of Language*, Ladislav Matejka and I. R. Titunik (trans.), Cambridge, MA: Harvard University Press. The translation was first published in New York by Seminar Press in 1973.
 - Weatherby, Leif, 2025, *Language Machines: Cultural AI and the End of Remainder Humanism*, Minneapolis: University of Minnesota Press.
 - Weinreich, Uriel, William Labov, and Marvin I. Herzog, 1968, "Empirical Foundations for a Theory of Language Change," in Winfred P. Lehmann and Yakov Malkiel (eds.), *Directions for Historical Linguistics: A Symposium*, Austin: University of Texas Press, pp. 95–188.
+- Xunzi, 1928, *The Works of Hsüntze*, Homer H. Dubs (trans.), London: Arthur Probsthain. Book 22, "On the Rectification of Terms," begins at p. 281.
 - Youn, Hyejin, Logan Sutton, Eric Smith, Cristopher Moore, Jon F. Wilkins, Ian Maddieson, William Croft, and Tanmoy Bhattacharya, 2016, "On the Universal Structure of Human Lexical Semantics," *Proceedings of the National Academy of Sciences*, 113(7): 1766–1771. doi:10.1073/pnas.1520752113
 - Zaslavsky, Noga, Charles Kemp, Terry Regier, and Naftali Tishby, 2018, "Efficient Compression in Color Naming and Its Evolution," *Proceedings of the National Academy of Sciences*, 115(31): 7937–7942. doi:10.1073/pnas.1800521115
 

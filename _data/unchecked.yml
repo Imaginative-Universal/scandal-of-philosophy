@@ -3,30 +3,40 @@
 # `works`: bibliography items not matched against a record.
 # `notes`: anything else a reader should know. Remove an item once it has been checked.
 active-intellect:
-  as_of: 2026-12-26
+  as_of: 2026-12-29
   quotations:
-    - "Fifth Lateran Council, Apostolici regiminis: the phrases of the block quotation were matched one by one on a web copy of Tanner's translation, and the passage was not read whole."
-    - "Condemnation of 1270, second proposition: \"that this is false or improper: man understands\" is the entry's own translation of the Latin."
+    - "Fifth Lateran Council, Apostolici regiminis: the phrases of the block quotation were matched one by one on a web copy of Tanner’s translation, and the passage was not read whole."
+    - "Condemnation of 1270, second proposition: \"that this is false or improper: man understands\" is the entry’s own translation of the Latin."
     - "Frege, \"The Thought\": the summary of the argument, and the remark that he had only a figure of speech for grasping a thought."
     - "Caston 1999: \"does not belong to human psychology at all, but rather theology\" (matched on a web copy through a tool that returns short phrases)."
     - "Agamben 2025 and 2026: the quoted phrases were matched in the English translations only, and their context was not read in full."
+    - "Gersonides, Wars of the Lord 1.4, 1.10, and 1.13: the four quotations are the entry’s own English from Kellermann’s German translation (1914). The Hebrew text and Feldman’s English translation were not consulted (problem active-intellect-p8)."
+    - "Crescas, Light of the Lord 2.6.1: the quoted phrases are the entry’s own translations of short stretches of the Hebrew text on Sefaria, read through a tool that returns short passages. The chapter was not read continuously, and Weiss’s translation (2018) was not consulted."
   secondhand:
-    - "Averroes, Long Commentary on the De Anima: every quoted phrase is taken from Davidson 1992: 288–292, who translates from Crawford's Latin."
+    - "Averroes, Long Commentary on the De Anima: every quoted phrase is taken from Davidson 1992: 288–292, who translates from Crawford’s Latin."
     - "Avicenna, \"from the one, insofar as it is one, only one can come into existence\" (as translated in Davidson 1992: 75)."
     - "Siger of Brabant and John of Jandun: all quoted phrases (as translated in Davidson 1992: 306–312)."
     - "The prologue of 1277, \"as if there were two contrary truths\" (as translated in Davidson 1992: 303)."
     - "Alexander, Themistius, Theophrastus, Philoponus, and pseudo-Philoponus: quoted from the translations printed in Sorabji 2004, not from the volumes of Todd and Charlton."
-    - "Marx, Grundrisse, the passage on the general intellect (as quoted from Nicolaus's translation in Pasquinelli 2023)."
+    - "Marx, Grundrisse, the passage on the general intellect (as quoted from Nicolaus’s translation in Pasquinelli 2023)."
     - "Frege, \"a third realm must be recognized\" (matched only where Salerno and Weed quote it)."
     - "Dante, Paradiso 10.136–138, \"syllogized invidious verities\" (matched only where The Cambridge Companion to Medieval Philosophy quotes it)."
     - "Saussure, \"is not complete in any speaker\" (taken from the entry on language and truth)."
-  works: "Not matched against a record: Brenet 2003 and 2017; Brentano 1867; Burnyeat 2008; Coccia 2005; Crawford 1953; de Libera 2004 and 2007; Frede 1996; Frege 1956; Gauthier 1982; Gerson 2004; Gilson 1929; Hasse 2001; Herder 1784–1791; Longfellow 1867; Marx 1973; Renan 1852; Tanner 1990; Wolpert 1996. Confirmed to exist, some details from memory: Kosman 1992; Averroes, Long Commentary (Taylor 2009); Hasse 2000; Kant 2007; and the publication details of the translations read as scans."
+    - "Ibn Bajja, \"one in number, with no distinction whatsoever between them\" (as translated in Davidson 1992: 146)."
+    - "Abū l-Barakāt al-Baghdādī: every quoted phrase (as translated in Davidson 1992: 158–159)."
+  works: "Not matched against a record: Feldman 1984–1999 (Gersonides), Peirce 1868 (volume and issue), the editors of the volume with Popper 1968; Brenet 2003 and 2017; Brentano 1867; Burnyeat 2008; Coccia 2005; Crawford 1953; de Libera 2004 and 2007; Frede 1996; Frege 1956; Gauthier 1982; Gerson 2004; Gilson 1929; Hasse 2001; Herder 1784–1791; Longfellow 1867; Marx 1973; Renan 1852; Tanner 1990; Wolpert 1996. Confirmed to exist, some details from memory: Kosman 1992; Averroes, Long Commentary (Taylor 2009); Hasse 2000; Kant 2007; and the publication details of the translations read as scans."
   notes:
+    - "Revision of December 29, 2026: Maimonides, the Sāṃkhya texts, Śaṅkara, Rāmānuja, Hegel, Peirce, and Popper were read in the scans named in the entry’s source notes, and every quotation from them was matched there. Only the parts named in those notes were read: of Rāmānuja two pages, of Hegel seven, of Popper six."
+    - "Hillel of Verona, Moses Narboni, Isaac Albalag, and Elijah Delmedigo are reported from Davidson 1992, Husik 1916, and two Stanford Encyclopedia articles. None of their works was read."
+    - "The order of Crescas’s argument follows Husik 1916: 399–401."
+    - "From general knowledge, not checked: that al-Biruni described Sāṃkhya in Arabic around 1030; that Abū l-Barakāt was of Jewish birth; that the Sāṃkhya Aphorisms are a late compilation; the dates of Maimonides, Gersonides, Crescas, Śaṅkara, and Rāmānuja; and the identification of Gersonides’s \"later thinkers of our time\" with Christian scholastics, which is the entry’s own."
+    - "Lu Jiuyuan’s sayings on a mind common to all people were looked for and not found in a form that could be checked, so the entry does not report them."
+    - "The value \"disputed\" for active-intellect-q3 rests on works that the consciousness entry reports (Shanahan 2024, Birch 2025, Chalmers 2026), which were not read for this entry."
     - "No Greek, Latin, or Arabic text was read in the original. Everything is quoted from the translations listed."
-    - "Averroes's Long Commentary was not read. The account of it follows Davidson 1992 and Aquinas's report, and the argument from the unity of what is understood is known only from Aquinas (problem active-intellect-p2)."
-    - "Black 1993 is cited for a verdict on Aquinas's appeal to experience from memory of the article. Only its bibliographic details were confirmed."
+    - "Averroes’s Long Commentary was not read. The account of it follows Davidson 1992 and Aquinas’s report, and the argument from the unity of what is understood is known only from Aquinas (problem active-intellect-p2)."
+    - "Black 1993 is cited for a verdict on Aquinas’s appeal to experience from memory of the article. Only its bibliographic details were confirmed."
     - "The exchange between Herder and Kant about Averroism is reported from memory, as the entry says."
-    - "The paragraph on Albert, Dietrich of Freiberg, and Eckhart, and the accounts of the Paduan masters, Boethius of Dacia, Gauthier's finding, and Gilson's label, rest on general knowledge of the secondary literature."
+    - "The paragraph on Albert, Dietrich of Freiberg, and Eckhart, and the accounts of the Paduan masters, Boethius of Dacia, Gauthier’s finding, and Gilson’s label, rest on general knowledge of the secondary literature."
     - "The one-sentence descriptions of Frede, Burnyeat, Brentano, Gerson, Wedin, Kosman, Hasse, Gutas, de Libera, Brenet, Coccia, and Ogden rest on general knowledge of the works."
     - "The studies of blind adults and of text-trained models are reported as two other entries of this encyclopedia report them, and were not reread."
 external-world:
@@ -46,6 +56,7 @@ external-world:
     - "The two quotations from Dewey on time are taken from the entry on phenomenology, which matched them against a scan."
     - "Śaṅkara’s statement that what is seen in a dream is remembered is paraphrased from memory."
     - "Burnyeat 1982, Fine 2003, and Russell 1914 were not read for this entry. The dates of Vasubandhu, Śaṅkara, the *Zhuangzi*, and al-Ghazālī’s book are from general knowledge."
+    - "Reid is quoted from an edition of 1818, which was not compared with the first edition of 1764."
 grounding-problem:
   as_of: 2026-12-29
   quotations:
@@ -89,6 +100,8 @@ language-and-truth:
     - "That Kumārila’s target in the passage on the infant is Bhartṛhari is the entry’s inference. The commentaries on which the translator’s note draws were not read."
     - "In the record of the second question, the entries for who holds its conditions now and for whether it is still asked are guesses, as the entry says."
     - "The works that the record of traditions names as not examined were listed from general knowledge or from the check of December 29, 2026, and their details were not looked up."
+    - "The commentary on Bhartṛhari is reported at second hand, through the entry on language and thought."
+    - "The italics in the quotations from Hobbes are not shown. Page 466 of the *Tattvasaṅgraha* is inferred from the running heads of the neighboring pages."
 self-knowledge:
   as_of: 2026-12-29
   quotations:
@@ -128,7 +141,7 @@ semantic-externalism:
     - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
     - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
-  as_of: 2026-12-28
+  as_of: 2026-12-29
   quotations:
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
     - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
@@ -147,6 +160,10 @@ transcendental-idealism:
     - "The search for earlier statements of the seventeenth, eighteenth, and nineteenth claims was short."
     - "Quotations from the *Critique of Pure Reason* were translated for the entry from the German text. They have not been compared line by line with a published translation."
     - "Most one-sentence accounts of the views of interpreters of Kant, and of the works discussed in the sections on language and on Meillassoux’s precedents, rest on general knowledge."
+    - "Deligiorgi 2002 and Kreines 2007 were seen only as abstracts."
+    - "Nāgārjuna was read in extracts, in one translation, and Dharmakīrti and Śaṅkara in the passages named in the record of traditions."
+    - "That Kant’s first successors gave up the thing in itself, that Maimon and the Marburg school are reported to keep it as the name of a limit, and that the comparison of Śaṅkara with Kant is an old one are stated from general knowledge."
+    - "Jones’s sentence on Kant is quoted as Schopenhauer gives it, and Jones was not opened. The German of the passage from Engels was not compared. One page of Stcherbatsky (36) was inferred from its neighbors."
 
 method:
   as_of: 2026-12-27
@@ -177,7 +194,7 @@ transcendental-arguments:
     - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6, 7, and 19 are marked as checked. On 2026-12-27 the model from the other company attacked claims 6 and 7. It found no error in a proof and found faults in the wording. The wordings were corrected, claim 19 was added, and the same model judged that all three match their theorems. No person outside the project has reviewed the files."
 
 social-construction:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Anscombe 1981 [1976: 116], the English wording of the question. It is from memory and agrees with French translations of it."
     - "Page numbers from memory: Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Hacking’s list on p. 1 of *The Social Construction of What?*"
@@ -193,6 +210,9 @@ social-construction:
     - "Foucault’s remark of 1977 that he had written only fictions is known from a secondary source. The interview was not read."
     - "Several facts used as examples are from memory, among them the dates of the 1988 Olympic 100 meters and the place of tuberculosis among causes of death before 1882."
     - "Many one-sentence accounts of what a work argues rest on general knowledge, among them those of Kripke, Haslanger on race, Guala, Kukla, Einheuser, and Quine."
+    - "The older and non-European texts added in December 2026 were read only in the passages that the record of traditions names. Their words were matched in the recognized text of scans, so italics and diacritics were not checked."
+    - "Wright 1992 was not consulted, and its two marks are described from memory. That Oyěwùmí’s ethnography has been disputed, and that *Bodies That Matter* holds Butler’s reply to the charge about words and bodies, are also from memory."
+    - "The words of Siderits and Katsura 2013 are taken from the entry on language and truth. The dates given for Xunzi, the Pali discourse, Nāgārjuna, Asaṅga, and Vasubandhu are round figures from general knowledge."
 
 language-and-thought:
   as_of: 2026-12-29
@@ -204,14 +224,15 @@ language-and-thought:
   secondhand:
     - "Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
     - "Matched against scans for the test reports (continental-tests-4#sources) and not again for this entry: Merleau-Ponty 1962, Gadamer 2004, pp. 441 and 444, and *Being and Time*, p. 156 of the German edition."
+    - "The commentary on Bhartṛhari, “the residual traces of their use of words in their former births” (Iyer’s translation, p. 109), as quoted in Thrasher 1993, p. 149."
   works: "Benveniste 1958 (including pages); Brandom 1994; Davidson 1975; Dennett 1991, 1994, and 1996; Derrida 1967; Fodor 1975; Gadamer 1960; Heidegger 1947; Humboldt 1836; Keller 1903 and 1908 (publishers); Lacan 1973; Locke 1690; Pinker 1994; Saussure 1916; Schaller 1991; Sellars 1956; Taylor 2008; Vygotsky 1934; Whorf 1956; Wittgenstein 1953; the last pages of James 1892 and Malcolm 1972; the page ranges of Mickan et al. 2014 and Spelke 2003."
   notes:
     - "For about thirty of the experimental papers an abstract or the text was read. The rest were confirmed to exist, and their findings are described from general knowledge."
     - "A correction to Martinovic et al. 2020, published in 2026, could not be read. If it changes the finding, the account of color in the section on linguistic relativity needs revision."
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge. The seven arguments in the section on the case for dependence are the entry’s own statements of views held by others."
     - "Saussure 1993 was quoted from selections published online, not from the book."
-    - "Two phrases from the commentary on Bhartṛhari, in Iyer’s translation, were read only in a transcription on the web and not matched against a scan."
     - "The italics in the quotation from Hobbes are inferred from a transcription. The Stephanus numbers of the two passages of Plato are from memory. Locke on number was matched against the edition of 1823, not Nidditch’s."
+    - "Of the commentary on Bhartṛhari in Iyer’s translation, the statement that the trace of words has no beginning was read only in a transcription on the web and not matched against a scan."
 
 truth:
   as_of: 2026-12-29
@@ -244,7 +265,7 @@ truth:
     - "Most works that the record of traditions names as the first to read were listed from general knowledge, and their details were not looked up."
 
 linguistic-turn:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "The paraphrases of Wittgenstein, *Tractatus* 6.54, and of *Philosophical Investigations* §§198, 202, 242, and 265."
     - "Paraphrases of Frege, *Foundations* §62, of Dummett on when the linguistic turn began, and of the first two “purifications” in Hamann’s essay."
@@ -264,8 +285,10 @@ linguistic-turn:
     - "The bibliographic records of Ricoeur 1963 and Lévi-Strauss 1964 were not matched."
     - "The account of what engineers add to language models rests on general knowledge of current practice, with no source cited."
     - "The example of the decipherment of Egyptian hieroglyphs rests on general knowledge."
+    - "From general knowledge: that nineteenth-century comparative grammar treated Sanskrit as the descendant of an earlier language, and that Humboldt took part in that study; and the date 932, converted from the year 320 of the Islamic calendar."
+    - "*Philosophical Investigations* §28 is paraphrased from memory."
 structuralism:
-  as_of: 2026-12-26
+  as_of: 2026-12-29
   quotations:
     - "The report that the editors of the *Course* wrote its last sentence, and that the notes contain nothing like it (Godel 1957, pp. 119 and 181)."
     - "Paraphrases of Saussure’s manuscripts (2002, pp. 230–231 and 277), on Adam and the names and on discourse."
@@ -281,6 +304,8 @@ structuralism:
     - "The history of how the *Course* was edited, and the views of Harris, Bouquet, and Stawarska on the editing, rest on general knowledge."
     - "Most one- or two-sentence accounts of other linguists and philosophers rest on general knowledge, among them those of Culler, Devitt and Sterelny, Hjelmslev, Jakobson, Labov, Lyons, Tallis, Trier, and Trubetzkoy."
     - "The reports of studies of color, kinship, word vectors, and semantic change are one-line summaries of main findings, and some were not checked against the papers."
+    - "The verses in Jha’s translation of the *Tattvasaṅgraha* are printed in small capitals that the scan reads badly, so their wording was put right by eye. Dignāga is quoted only as later writers quote him."
+    - "The dates of the Indian and Chinese authors are from general knowledge."
 quaestio-external-world:
   as_of: 2026-12-27
   quotations:
@@ -315,6 +340,7 @@ historicism:
     - "Renz 2025 and Skrzypek 2026 are cited on the authority of the test report “The Method Tested on a Dead Question.” Their bibliographic details were confirmed in Crossref and the papers were not read for this entry."
     - "Kuhn, Foucault, Marx, Sextus Empiricus, the *Zhuangzi* (in Giles’s translation of 1889), and al-Ghazālī (in Marmura’s) were read only in the passages quoted, in open scans. The year 1095 for al-Ghazālī’s book, the year 1970 for the English edition of Foucault 1966, and the dates of Sextus and of the *Zhuangzi* are from memory."
     - "The nine further cases and the absences named in historicism-p9 come from a check of the entries against the rule on traditions, which stated them from general knowledge. None was read."
+    - "What Vasubandhu’s *Twenty Verses*, the *Nyāya-sūtra*, and Kumārila say in the second case of recurrence is reported from the entry on the external world, which read them in the translations of Silk, Vidyabhusana, and Jha. Nothing was read for this entry."
     - "The Chinese dispute over whether the spirit perishes with the body is reported from the entry on the soul before Descartes, which read four pieces of the *Hongming ji* in Chinese with one reader and no second check. Nothing was read for this entry."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
@@ -395,6 +421,9 @@ functionalism:
     - "Pelczar 2026 was read in the author’s PDF, sections 4 and 6 only in part, and is cited by section because the journal’s pages were not seen. The entry’s answer to it has not been tested by anyone else."
     - "In the account of Penrose’s robot, the reasoning from the mechanism as a supposition, the ensemble of histories, and the limit on length are described from memory and from McDermott’s report. Whether Penrose’s sentences deny the last clause of claim 15 is a reading. No search was made for earlier comparisons of his robot with systems made of a prover and a proof checker."
     - "The page given for Maudlin’s supervenience thesis (1989: 409) was confirmed in a scan by the organizer of the disputation on language models and not a second time for this entry. Lau 2022 was not read, and only the abstract of Steinmetz Yalon et al. 2026 was read. Both are described as the objections in the disputation describe them. Coelho Mollo and Millière 2026 is described as the entry on the grounding problem reports it."
+    - "Dillard 2011, Kripke 1982, Schweizer 1993, Nussbaum and Putnam 1992, and Burnyeat 1992 were not read. Dillard is reported as Feser gives him, and Schweizer, Nussbaum and Putnam, and Burnyeat as the entry on the soul before Descartes gives them."
+    - "Feser 2013, Ilyenkov 1977, Aristotle’s *De Anima* 2.1, and the passages of Hobbes were read through a tool that reads a page and returns short pieces. La Mettrie and the *Sāṃkhyakārikā* were matched in short extracts from scans."
+    - "The Bekker page of Aristotle and the imprints of the older editions of Aristotle, Descartes, Hobbes, and La Mettrie are from memory. So is the statement of what Turing’s universal machine does."
 soul-before-descartes:
   as_of: 2026-12-29
   quotations:
@@ -421,7 +450,7 @@ soul-before-descartes:
     - "No Greek, Latin, Arabic, or Sanskrit text was read in the original. Everything in those languages is quoted from the translations listed. The Chinese texts were read in Chinese."
     - "In the part on China, the dates (Zong Bing in the 430s, Fan Zhen about 500, Xuanzang in 659) and the attribution of the four parts of a cognition to Dharmapāla are from general knowledge, and no modern study of the controversy over the spirit was consulted."
     - "The page number 628 for the passage of Zhu Xi in Chan 1963 is inferred from the page numbers in a scan's text (the wording was matched)."
-    - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, and Dharmakīrti listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
+    - "The Indian debate is reported from the secondary literature as remembered, except for the passages of Śaṅkara, Śāntarakṣita, Mādhava, Dharmakīrti, and Kumārila listed in the source log. Kellner 2010 was seen only in abstract, and Dignāga's text was not seen."
     - "King 2007 could not be opened. The account of his argument follows the usual report of it."
     - "The summaries of Sextus, Seneca, Cicero's Tusculan Disputations 1.22, Augustine's early dialogues, the Book of Causes, Ockham's reply to the regress, and the late-medieval debates on materialism are from memory."
     - "The one-sentence descriptions of most of the modern studies rest on general knowledge of the work. The source log lists which were opened."

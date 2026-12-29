@@ -116,7 +116,7 @@ positions:
   - author: Kumārila
     work: Ślokavārttika
     year: 660
-    stance: "A cognition is not perceived at all, and it is inferred from the object's having become known."
+    stance: "A cognition is not perceived at all, and it is established afterward by presumption from the fact that its object has been comprehended."
     reply: Rejects Dignāga
     section: nyaya-mimamsa
   - author: Śaṅkara
@@ -795,7 +795,7 @@ The Buddhist analysis was taken further in a text that survives in Chinese. The 
 
 The Nyāya school, which was realist about the external world and about the self, denied that a cognition reveals itself. A cognition of a pot reveals the pot. It is known, when it is known, by a following cognition called an after-cognition (*anuvyavasāya*), which arises through the inner sense and has the form "I know the pot." The Naiyāyikas met the regress by denying its premise. A cognition does not have to be cognized in order to do its work of revealing its object, any more than an eye has to be seen in order to see, and so the after-cognition need not be followed by another. This is the reply that Ockham gave.
 
-The two schools of Mīmāṃsā took further positions. Kumārila, in the seventh century, held that a cognition is never perceived at all. It is inferred from a change in its object, which has become known. The Prābhākara school held, on the contrary, that every cognition reveals three things together, the object, the cognition, and the knower, so that the form of every awareness is "I know this." The second view is close to Olivi's claim that an act is never apprehended without its subject.
+The two schools of Mīmāṃsā took further positions. Kumārila, in the seventh century, held that a cognition is never perceived at all. The object is comprehended first, and the cognition is established afterward by presumption (*arthāpatti*), as what must have taken place for the object to be known. In Ganganatha Jha's translation, which renders cognition as "Idea" and presumption as "Apparent Inconsistency," the Mīmāṃsaka "first seeks to prove that the Comprehension of the Object precedes that of the Idea," and, against the Buddhist argument from memory, the awareness of an earlier cognition is "at that time brought about by 'Apparent Inconsistency' only" (*Ślokavārttika*, Śūnyavāda 241 and 118). The view is often summarized as an inference from the knownness that a cognition produces in its object, a formulation that the entry has not traced to a text. The Prābhākara school held, on the contrary, that every cognition reveals three things together, the object, the cognition, and the knower, so that the form of every awareness is "I know this." The second view is close to Olivi's claim that an act is never apprehended without its subject.
 
 ### The Madhyamaka critics {#madhyamaka}
 
@@ -889,7 +889,7 @@ The table collects the positions on the awareness of one's own acts that the ear
 | The awareness is not an act with an object; it belongs to having the act, or to the subject as such | Chatton; Avicenna | Śāntarakṣita; Advaita Vedānta | Pre-reflective self-awareness |
 | The subject is given in every awareness | Olivi | Prābhākara Mīmāṃsā | Views on which experience is always given as one's own |
 | A self-awareness and an awareness of it are each known by the other, and the series ends with the pair | no case in this survey | Dharmapāla, as reported in the Chinese *Cheng weishi lun* | no common counterpart |
-| The act is not perceived at all and is inferred | no clear case in this survey | Kumārila | Transparency theories |
+| The act is not perceived at all and is established afterward by inference or presumption | no clear case in this survey | Kumārila | Transparency theories |
 | Nothing can act on itself, so no act is aware of itself | Plato's *Charmides* | Nāgārjuna; Candrakīrti; Śāntideva | Objections to self-representation |
 | What is aware of itself cannot be a body | Proclus; Aquinas on the senses | Śaṅkara | no common counterpart |
 
@@ -1011,6 +1011,7 @@ The sixth problem is logical. It asks for a definition of the restricted kind of
 - Hierocles: Ramelli, Ilaria, 2009, *Hierocles the Stoic: Elements of Ethics, Fragments, and Excerpts*, David Konstan (trans.), Atlanta: Society of Biblical Literature.
 - *Hongming ji* (Collection for Spreading and Clarifying the Teaching), compiled by Sengyou, *Taishō shinshū daizōkyō*, vol. 52, no. 2102. It contains the essays of Huiyuan, Zong Bing, and Zheng Xianzhi and Fan Zhen's essay with Xiao Chen's objections. Read in the transcription of the Kanseki Repository listed under Other Internet Resources.
 - Kirk, G. S., and J. E. Raven, 1957, *The Presocratic Philosophers: A Critical History with a Selection of Texts*, Cambridge: Cambridge University Press.
+- Kumārila, *Çlokavārtika*, Ganganatha Jha (trans.), Calcutta: Asiatic Society, 1900–1908. Read in a reprint, Delhi: Sri Satguru Publications.
 - Long, A. A., and D. N. Sedley, 1987, *The Hellenistic Philosophers*, 2 vols., Cambridge: Cambridge University Press.
 - Lucretius, *On the Nature of Things*, Cyril Bailey (trans.), Oxford: Clarendon Press, 1910.
 - Mādhava, *The Sarva-Darśana-Saṃgraha, or Review of the Different Systems of Hindu Philosophy*, E. B. Cowell and A. E. Gough (trans.), London: Trübner, 1882.
