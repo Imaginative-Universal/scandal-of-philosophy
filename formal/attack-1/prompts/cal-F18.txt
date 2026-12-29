@@ -1,0 +1,22 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F18
+
+Claim: The weakening move fails for a conclusion, whatever the premise, exactly when that conclusion cannot be falsely believed, and every condition of there being belief at all is such a conclusion.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- The weakening move for Q describes a possible situation in which Q is believed and Q is false.
+- Q is a condition of there being belief at all when Q holds in every possible situation in which anything is believed.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+The weakening move is a skeptic's reply to an argument of the form: P; Q is a condition of P; so Q. The skeptic answers that only the belief that Q is a condition of P. The first premise says what the move needs: a possible situation in which Q is believed and Q is false. The move fails for Q when there is no such situation. To say that Q cannot be falsely believed is to say the same thing, that there is no possible situation in which Q is believed and false. So the move fails for Q exactly when Q cannot be falsely believed, and since nothing in this depends on P, it holds whatever the premise. For the second half, let Q be a condition of there being belief at all, and take any possible situation in which Q is believed. In that situation something is believed. By the second premise Q holds in it. So there is no possible situation in which Q is believed and false.

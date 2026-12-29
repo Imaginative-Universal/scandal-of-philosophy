@@ -1,0 +1,20 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F13
+
+Claim: No view can hold all three of the following: every fact holds only relative to some vocabulary's being in use; it is a fact which vocabularies are in use; and no fact holds relative to itself, directly or through other facts.
+
+Kind of result the author claims: a cost theorem (certain commitments cannot all be held together)
+
+Premises, as the author lists them:
+- A fact that holds only relative to a vocabulary's being in use holds relative to the fact that the vocabulary is in use.
+- 'Holds relative to', traced through other facts, carries on: if a first fact holds relative to a second and the second relative to a third, the first holds relative to the third through the second.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose a view held all three. Take any fact. By the first statement it holds only relative to some vocabulary's being in use, and by the second statement that this vocabulary is in use is itself a fact. By the first statement again, that fact holds only relative to a further fact of the same kind, and so on. Each fact in the series holds relative to the next, and through it relative to all that follow. The series cannot go on producing new facts without end, since each of its members must already hold for the one before it to hold. So at some point it returns to a fact already in the series, and that fact then holds relative to itself through the facts between, against the third statement. So no view holds all three.

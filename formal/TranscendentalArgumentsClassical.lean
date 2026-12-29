@@ -145,6 +145,16 @@ theorem believed_divergence_excludes_coincide (Bel : Proposition W → Propositi
       | Or.inl hl => hl.2 ((h p).mp hl.1)
       | Or.inr hr => hr.1 ((h p).mpr hr.2)
 
+/-- The same for a believer who accepts only the denial of the identity, that
+it is not the case that what is so is exactly what is believed. Without
+excluded middle that is weaker than believing that belief and truth differ
+somewhere, which the theorem above assumes. Added on 2026-12-27 after an
+attack by another company's model pointed out that the claim says "denial"
+(`formal/attack-1`). -/
+theorem believed_denial_excludes_coincide (Bel : Proposition W → Proposition W)
+    (w : W) (hB : Bel (fun v => ¬ Coincide Bel v) w) : ¬ Coincide Bel w :=
+  fun h => ((h (fun v => ¬ Coincide Bel v)).mpr hB) h
+
 end Constructive
 
 /-! ## Part 2. The classical statements imply excluded middle -/
@@ -367,6 +377,7 @@ theorem diverge_neverFalselyBelieved {W : Type} (Bel : Proposition W → Proposi
 #print axioms diverge_not_false_where_believed
 #print axioms no_weakeningSituation_for_diverge
 #print axioms believed_divergence_excludes_coincide
+#print axioms believed_denial_excludes_coincide
 #print axioms em_of_not_false_implies_true
 #print axioms em_of_valid_of_no_weakeningSituation
 #print axioms em_of_cannot_be_falsely_believed_of_no_weakeningSituation
@@ -459,16 +470,48 @@ theorem em_of_error_cannot_be_falsely_believed_consistent
 
 /-- The ceiling of claim c1 for the negative form of validity. If the premise
 holds in every situation of a family and the conclusion fails in one of them,
-then it is not the case that there is no counterexample. No axioms. -/
+then it is not the case that there is no counterexample. No axioms. Only the
+situation in which the conclusion fails is used: that the premise holds in
+the others plays no part in the proof (audit 7). -/
 theorem not_noCounterexample_of_fails_in_a_source
     {W ι : Type} {src : ι → W} {P Q : Proposition W}
     (hP : ∀ i, P (src i)) (i : ι) (hQ : ¬ Q (src i)) :
     ¬ NoCounterexample P Q :=
   fun hnc => hnc ⟨src i, hP i, hQ⟩
 
+/-- The other half of claim c1 for the negative form of validity, without
+axioms. If the premise holds in every situation of a family and there is no
+counterexample, then the conclusion is not false in any of them. This is
+less than saying that the conclusion holds in each. -/
+theorem noCounterexample_conclusion_not_false_in_any_source
+    {W ι : Type} {src : ι → W} {P Q : Proposition W}
+    (hP : ∀ i, P (src i)) (h : NoCounterexample P Q) (i : ι) :
+    ¬ ¬ Q (src i) :=
+  fun hQ => h ⟨src i, hP i, hQ⟩
+
+/-- That the conclusion holds in each situation of the family, and is not
+merely not false there, is equivalent, when asserted for all cases, to the
+rule that what is not false is true. So with validity in the ledger's
+negative wording, "an argument establishes at most what is common to every
+source" needs that classical rule. Without it the argument establishes at
+most what is not false in any source. With the positive form of validity
+the step needs no such rule
+(`valid_conclusion_holds_in_every_source` in `TranscendentalArguments.lean`).
+The statement is the outside auditor's (audit 7). No axioms. -/
+theorem common_to_every_source_iff_dne :
+    (∀ (W ι : Type) (src : ι → W) (P Q : Proposition W),
+      (∀ i, P (src i)) → NoCounterexample P Q → ∀ i, Q (src i)) ↔
+    (∀ R : Prop, ¬ ¬ R → R) :=
+  ⟨fun h R hR => h Unit Unit (fun _ => ()) (fun _ => True) (fun _ => R)
+      (fun _ => trivial) (fun ⟨_, _, hn⟩ => hR hn) (),
+   fun dne _ _ src _ Q hP h i =>
+    dne (Q (src i)) (fun hQ => h ⟨src i, hP i, hQ⟩)⟩
+
 #print axioms believer_believes_impossible
 #print axioms error_cannot_be_falsely_believed_of_consistent_unit
 #print axioms em_of_error_cannot_be_falsely_believed_consistent
 #print axioms not_noCounterexample_of_fails_in_a_source
+#print axioms noCounterexample_conclusion_not_false_in_any_source
+#print axioms common_to_every_source_iff_dne
 
 end Scandal.TranscendentalArgumentsClassical

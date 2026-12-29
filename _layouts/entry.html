@@ -4,7 +4,7 @@ layout: default
 {%- comment -%}
 Numbers the sections and builds the contents list from the entry's own headings.
 Everything before the first "##" heading is the preamble.
-The results and open problems and the table of positions, if the entry has them, go before the Bibliography.
+The results and open problems and the table of positions and the traditions, if the entry has them, go before the Bibliography.
 An entry with "format: quaestio" has unnumbered sections, and its arguments are labeled A1, N1
 and so on from their ids. Its arguments and exchanges carry the class of the side that speaks,
 side-a or side-n, and its main parts have the Latin formula of a scholastic question above the title.
@@ -37,16 +37,20 @@ Footnotes are lifted out of the text and shown under "Notes".
   {%- assign rest = chunk | remove_first: skip -%}
   {%- if id == "bibliography" -%}{%- assign has_bib = true -%}
     {%- if has_ledger -%}
-      {%- capture toc -%}{{ toc }}<li><a href="#results-and-problems">Results and Open Problems</a></li>{%- endcapture -%}
+      {%- capture toc -%}{{ toc }}<li class="after"><a href="#results-and-problems">Results and Open Problems</a></li>{%- endcapture -%}
       {%- capture body -%}{{ body }}{%- include ledger.html -%}{%- endcapture -%}
     {%- endif -%}
     {%- if page.positions.size > 0 -%}
-      {%- capture toc -%}{{ toc }}<li><a href="#positions">Positions</a></li>{%- endcapture -%}
+      {%- capture toc -%}{{ toc }}<li class="after"><a href="#positions">Positions</a></li>{%- endcapture -%}
       {%- capture body -%}{{ body }}{%- include positions.html list=page.positions -%}{%- endcapture -%}
+    {%- endif -%}
+    {%- if page.traditions.size > 0 -%}
+      {%- capture toc -%}{{ toc }}<li class="after"><a href="#traditions-considered">Traditions</a></li>{%- endcapture -%}
+      {%- capture body -%}{{ body }}{%- include traditions.html list=page.traditions -%}{%- endcapture -%}
     {%- endif -%}
   {%- endif -%}
   {%- if unnumbered contains id -%}
-    {%- capture toc -%}{{ toc }}<li><a href="#{{ id }}">{{ title }}</a></li>{%- endcapture -%}
+    {%- capture toc -%}{{ toc }}<li class="after"><a href="#{{ id }}">{{ title }}</a></li>{%- endcapture -%}
     {%- capture body -%}{{ body }}<section class="back {{ id }}"><h2 id="{{ id }}">{{ title }}</h2>{{ rest }}</section>{%- endcapture -%}
   {%- else -%}
     {%- assign n = n | plus: 1 -%}
@@ -72,7 +76,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   {%- endif -%}
 {%- endfor -%}
 {%- if quaestio -%}
-  {%- assign turns = "Objection,Reply,Rejoinder" | split: "," -%}
+  {%- assign turns = "Objection,Reply,Rejoinder,Last word" | split: "," -%}
   {%- for turn in turns -%}
     {%- capture a -%}<strong>{{ turn }} (affirmative){%- endcapture -%}{%- capture a2 -%}<strong class="para side-a">{{ turn }} (affirmative){%- endcapture -%}
     {%- capture b -%}<strong>{{ turn }} (negative){%- endcapture -%}{%- capture b2 -%}<strong class="para side-n">{{ turn }} (negative){%- endcapture -%}
@@ -88,6 +92,7 @@ Footnotes are lifted out of the text and shown under "Notes".
     {% if has_sections %}<li><a href="#contents">{{ noun_cap }} contents</a></li>{% endif %}
     {% if has_bib and has_ledger %}<li><a href="#results-and-problems">Results and open problems</a></li>{% endif %}
     {% if has_bib and page.positions.size > 0 %}<li><a href="#positions">Positions</a></li>{% endif %}
+    {% if has_bib and page.traditions.size > 0 %}<li><a href="#traditions-considered">Traditions</a></li>{% endif %}
     {% if has_bib %}<li><a href="#bibliography">Bibliography</a></li>{% endif %}
     {% if page.kind == "test" %}<li><a href="#sources">Sources</a></li>{% endif %}
     {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
@@ -114,18 +119,25 @@ Footnotes are lifted out of the text and shown under "Notes".
   {% assign companion = site.entries | where: "slug", page.companion | first %}
   {% if page.companion and companion %}<p class="companion">The essay on this question: <a href="{{ companion.url | relative_url }}">{{ companion.title | smartify }}</a></p>{% endif %}
   {% for e in site.entries %}{% if e.companion and e.companion == page.slug %}<p class="companion">Argued as a disputed question: <a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></p>{% endif %}{% endfor %}
+  {% if site.data.views[page.slug] %}{% assign views = "/views/" | append: page.slug | append: "/" | relative_url %}<p class="companion">The arguments of this entry in two other forms: <a href="{{ views }}#outline">an outline</a> and <a href="{{ views }}#tables">tables of statements that cannot all be true</a></p>{% endif %}
   {% if page.kind == "test" %}{% include tested.html test=page %}{% endif %}
   {% if page.kind == "essay" and site.tests.size > 0 %}<p class="companion">Attacks made on the claims of the entries so far: <a href="{{ "/tests/" | relative_url }}">Tests</a></p>{% endif %}
   {% for t in site.tests %}{% if t.tested contains page.slug %}<p class="companion">Claims of this entry have been tested in <a href="{{ t.url | relative_url }}">{{ t.title | smartify }}</a></p>{% endif %}{% endfor %}
   {% if has_sections %}
   <nav class="toc" id="contents" aria-label="{{ noun_cap }} contents"><ul>
     {{ toc }}
-    {% if halves.size > 1 %}<li><a href="#notes">Notes</a></li>{% endif %}
-    <li><a href="#academic-tools">Academic Tools</a></li>
-    {% if has_related %}<li><a href="#related-entries">Related Entries</a></li>{% endif %}
+    {% if halves.size > 1 %}<li class="after"><a href="#notes">Notes</a></li>{% endif %}
+    <li class="after"><a href="#academic-tools">Academic Tools</a></li>
+    {% if has_related %}<li class="after"><a href="#related-entries">Related Entries</a></li>{% endif %}
   </ul></nav>
   {% endif %}
-  <div class="text">{{ body }}</div>
+  {%- comment -%} The text ends at the first back section. Everything from there on is set apart. {%- endcomment -%}
+  {%- assign main = body | split: '<section class="back' | first -%}
+  <div class="text">{{ main }}</div>
+  {% if quaestio %}<p class="explicit" lang="la">Explicit quaestio disputata</p>{% endif %}
+  <div class="after">
+  <p class="after-title">{% if quaestio %}End of the disputed question{% elsif page.kind == "test" %}End of the report{% else %}End of the essay{% endif %}</p>
+  {{ body | remove_first: main }}
   {% if halves.size > 1 %}<section class="back"><h2 id="notes">Notes</h2><div class="footnotes"{{ halves[1] }}</section>{% endif %}
   <section class="back">
     <h2 id="academic-tools">Academic Tools</h2>
@@ -139,7 +151,7 @@ Footnotes are lifted out of the text and shown under "Notes".
   </section>
   {% endif %}
   {% if authors != "" %}<p class="byline">{{ authors }}</p>{% endif %}
-  {% if quaestio %}<p class="explicit" lang="la">Explicit quaestio disputata</p>{% endif %}
+  </div>
 </article>
 </main>
 </div>

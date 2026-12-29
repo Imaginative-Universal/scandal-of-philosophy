@@ -1,131 +1,131 @@
 WEBVTT
 
-00:00:02.800 --> 00:00:07.910
+00:00:02.200 --> 00:00:07.960
 Ferdinand de Saussure said that a word
 is related to other words in two ways.
 
-00:00:07.910 --> 00:00:10.790
+00:00:07.960 --> 00:00:10.680
 Take the sentence “She poured the tea.”
 
-00:00:10.790 --> 00:00:13.570
+00:00:10.680 --> 00:00:13.540
 The words stand in a row,
 and each one gets part
 
-00:00:13.570 --> 00:00:16.750
+00:00:13.540 --> 00:00:16.730
 of its value from the words
 before it and after it.
 
-00:00:16.750 --> 00:00:20.300
+00:00:16.730 --> 00:00:20.260
 These relations hold among
 words that are present together.
 
-00:00:20.300 --> 00:00:22.560
+00:00:20.700 --> 00:00:22.990
 Now look at the last place in the row.
 
-00:00:22.560 --> 00:00:27.080
+00:00:22.990 --> 00:00:27.590
 “Tea” is there, but “coffee” could
 have been, or “milk,” or “water.”
 
-00:00:27.080 --> 00:00:29.490
+00:00:27.590 --> 00:00:29.950
 These words are absent from the sentence.
 
-00:00:29.490 --> 00:00:33.170
+00:00:29.950 --> 00:00:34.220
 They are related to “tea” because
 they could take its place.
 
-00:00:33.170 --> 00:00:36.000
+00:00:34.220 --> 00:00:37.090
 So a word has a position on two axes.
 
-00:00:36.000 --> 00:00:37.590
+00:00:37.090 --> 00:00:38.690
 One runs along the sentence,
 
-00:00:37.590 --> 00:00:41.940
+00:00:38.690 --> 00:00:42.660
 and the other runs through the words
 that might have been chosen instead.
 
-00:00:41.940 --> 00:00:46.630
+00:00:42.660 --> 00:00:47.330
 Roman Jakobson later described all
 speech as the work of two operations,
 
-00:00:46.630 --> 00:00:50.010
+00:00:47.330 --> 00:00:50.790
 selecting a word and
 combining it with the others.
 
-00:00:50.010 --> 00:00:52.310
+00:00:51.870 --> 00:00:54.320
 The essay points out that
 a language model works
 
-00:00:52.310 --> 00:00:55.480
+00:00:54.320 --> 00:00:57.390
 by carrying out these
 two operations in turn.
 
-00:00:55.480 --> 00:00:58.900
+00:00:57.390 --> 00:01:00.960
 It begins with a row of words,
 or pieces of words.
 
-00:00:58.900 --> 00:01:01.000
+00:01:00.960 --> 00:01:03.100
 Inside the model, the numbers that stand
 
-00:01:01.000 --> 00:01:04.880
+00:01:03.100 --> 00:01:06.890
 for each word are adjusted according
 to the other words in the row.
 
-00:01:04.880 --> 00:01:07.090
+00:01:06.890 --> 00:01:09.390
 This is the first axis.
 
-00:01:07.090 --> 00:01:10.950
+00:01:09.390 --> 00:01:13.170
 Then the model gives a probability
 to everything in its vocabulary,
 
-00:01:10.950 --> 00:01:13.140
+00:01:13.170 --> 00:01:15.270
 as a candidate for the next place.
 
-00:01:13.140 --> 00:01:17.770
+00:01:15.270 --> 00:01:20.000
 That is a list of absent words,
 ranked by how well each of them would fit.
 
-00:01:17.770 --> 00:01:19.960
+00:01:20.000 --> 00:01:22.010
 This is the second axis.
 
-00:01:19.960 --> 00:01:22.870
+00:01:22.010 --> 00:01:25.100
 One word is drawn from the
 list and added to the row,
 
-00:01:22.870 --> 00:01:25.250
+00:01:25.100 --> 00:01:27.350
 and the whole cycle starts again.
 
-00:01:25.250 --> 00:01:29.050
+00:01:28.120 --> 00:01:31.990
 Saussure did not foresee this,
 and the comparison has limits.
 
-00:01:29.050 --> 00:01:32.320
+00:01:31.990 --> 00:01:35.330
 For him, a sign joins
 a sound to a concept,
 
-00:01:32.320 --> 00:01:36.250
+00:01:35.330 --> 00:01:39.170
 and the pieces of text in a model
 have no concept attached to them.
 
-00:01:36.250 --> 00:01:39.520
+00:01:39.170 --> 00:01:42.460
 For him, two signs are
 either distinct or not,
 
-00:01:39.520 --> 00:01:42.460
+00:01:42.460 --> 00:01:45.350
 while in a model everything
 is a matter of degree.
 
-00:01:42.460 --> 00:01:45.420
+00:01:45.350 --> 00:01:48.030
 And he thought of speaking
 as the act of a person,
 
-00:01:45.420 --> 00:01:49.020
-and nobody agrees about who is
-speaking when a model writes.
+00:01:48.030 --> 00:01:51.880
+and there is no agreement about who
+is speaking when a model writes.
 
-00:01:49.020 --> 00:01:51.680
+00:01:52.280 --> 00:01:55.030
 Still, the two kinds of
 relation that he described
 
-00:01:51.680 --> 00:01:56.190
+00:01:55.030 --> 00:01:59.510
 in his lectures turn out to be enough
 to organize a machine that writes.

@@ -1,0 +1,36 @@
+# The families of traditions that an entry's `traditions` list goes through (method essay, section "Which traditions an entry draws on").
+# A first draft of 2026-12-29 that the check of the entries may change. The master copy is in the project's ledger format.
+- slug: greek-hellenistic
+  name: "Ancient Greek and Hellenistic philosophy"
+- slug: medieval-latin
+  name: "Medieval Latin philosophy"
+- slug: islamic-jewish
+  name: "Philosophy in the Islamic world (falsafa and kalām), and medieval Jewish philosophy"
+- slug: indian
+  name: "The Indian schools other than the Buddhist ones: Nyāya and Vaiśeṣika, Mīmāṃsā, Vedānta, Sāṃkhya and Yoga, the Jain and materialist schools"
+- slug: buddhist
+  name: "The Buddhist schools of India, Tibet and East Asia"
+- slug: chinese
+  name: "The Chinese schools: Confucian, Daoist, Mohist, Legalist"
+- slug: japanese-korean
+  name: "Japanese and Korean philosophy"
+- slug: african
+  name: "African philosophy"
+- slug: americas
+  name: "The Indigenous philosophies of the Americas, and Latin American philosophy"
+- slug: early-modern
+  name: "Early modern European philosophy"
+- slug: german-idealism
+  name: "Kant and German idealism"
+- slug: phenomenology
+  name: "Phenomenology, hermeneutics and existentialism"
+- slug: marxism
+  name: "Marxism and critical theory"
+- slug: structuralism
+  name: "Structuralism and post-structuralism"
+- slug: pragmatism
+  name: "Pragmatism"
+- slug: analytic
+  name: "Analytic philosophy"
+- slug: feminist
+  name: "Feminist philosophy"

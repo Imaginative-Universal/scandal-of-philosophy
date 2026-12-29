@@ -1,0 +1,14 @@
+{%- assign q = include.question -%}
+<li id="{{ q.id }}">
+<p class="stance">{% include md.html text=q.question %}</p>
+<p class="more"><span class="state">{{ q.outcome | capitalize }}</span>{% if q.outcome == "classified" %}, which does not count as solved{% endif %} · {% case q.held %}{% when "disputed" %}Its conditions are disputed · {% when "rejected" %}Its conditions are no longer held · {% when "accepted" %}Its conditions are generally held · {% endcase %}{{ q.id }}</p>
+{% capture topics %}{% for t in site.data.topics %}{% assign here = false %}{% if q.topic %}{% if q.topic contains t.slug %}{% assign here = true %}{% endif %}{% elsif t.placed contains q.id %}{% assign here = true %}{% endif %}{% if here %}|<a href="{{ '/topics/' | relative_url }}#{{ t.slug }}">{{ t.name }}</a>{% endif %}{% endfor %}{% endcapture %}{% assign topics = topics | remove_first: "|" | split: "|" %}
+{% if topics.size > 0 %}<p class="more">A version of the topic{% if topics.size > 1 %}s{% endif %} {{ topics | array_to_sentence_string }}</p>{% endif %}
+{% include version.html question=q %}
+<p class="label">The question arises for someone who holds that</p>
+<ol class="conditions">{% for c in q.conditions %}{% assign place = forloop.index %}<li id="{{ q.id }}.{{ place }}">{% include md.html text=c %}
+{%- for link in q.condition_links -%}{%- if link.condition == place %} <span class="more">{% if link.relation == "denies" %}Argued false by{% else %}Stated by{% endif %} {% include ledger_refs.html refs=link.ids %}.</span>{%- endif -%}{%- endfor -%}
+</li>{% endfor %}</ol>
+{% for link in q.condition_links %}{% if link.condition.first %}<p class="more">Conditions {{ link.condition | array_to_sentence_string }} {% if link.relation == "denies" %}cannot all be held together, as argued by{% else %}are stated together by{% endif %} {% include ledger_refs.html refs=link.ids %}.</p>{% endif %}{% endfor %}
+{% if q.outcome_claims.size > 0 %}<p class="more">Rests on {% include ledger_refs.html refs=q.outcome_claims %}</p>{% endif %}
+</li>

@@ -1,0 +1,35 @@
+# Answer to the second attack on consciousness-c25
+
+## Objection 1
+Decision: CONCEDED
+Evidence check: TEXT, MATCHED. Chalmers, 'The Two-Dimensional Argument Against Materialism,' author's copy at https://consc.net/papers/2dargument.html, read on 2026-12-27 through a web reader that reports what a page says. It reports: ordinary Kripkean necessities have a necessary secondary intension and a contingent primary one and are weak; a 'strong necessity' has a necessary primary intension; the five premises are as the objection gives them; section 7 says that the negative form of the conceivability thesis is equivalent to there being no strong necessities. One point differs from step 4: section 3 says that the experiential statement need not have coinciding intensions for the argument to work.
+Answer: The claim gave Chalmers a thesis he rejects. He accepts Kripke's examples and holds that every necessity that cannot be known a priori is explained as they are, by a term whose way of picking out its referent depends on how the world turns out. His thesis is that there are no strong necessities, and the claim now states it so. The 'answered if' asks for a second part, that the two intensions coincide for concepts of experience. The entry reports that part and does not make it a part of the support, because in section 3 of the paper Chalmers says that the argument goes through without it: if the intensions of the experiential statement differ, materialism still fails or Russellian monism holds. The conclusion is now given in his form.
+Change made: consciousness-c25 is withdrawn and consciousness-c31 replaces it. Third premise rewritten. The paragraph on the second support in section 7.2 is rewritten, and the cost of denying M1 in the table of section 7.3 now reads 'a strong necessity.'
+
+## Objection 2
+Decision: CONCEDED IN PART
+Evidence check: none cited. The text checked for objection 1 bears on it (section 3: the coincidence of intensions for experience is not needed).
+Answer: Conceded: the entry's third premise presented the absence of a gap between appearance and reality as a step of the argument, and section 7.2 said that the second support makes no appeal to anything about experience. Both descriptions were wrong and are corrected. Not conceded: step 3. The errors that Schwitzgebel documents are errors of judgment about an experience, such as how much of the visual field is clear. What Chalmers takes from Kripke is that a state which feels like pain is pain, and a false judgment about how a state feels is not a case of a state that feels like pain and is not pain. This is the distinction the objection's last line asks for. Goff's argument that the second support needs the transparency of the concepts of experience, which would connect the two supports, is now listed as an objection, at second hand.
+Change made: Fourth premise of c31 states the distinction. Two objections added under c31: Goff 2017 as reported by Neels 2021, and a third support that the entry does not examine (White 1986; Block 2006), which the attacker's attempt (c) pointed to. 'Has been given two supports' now reads 'Two supports for the premise are examined here.'
+
+## The claim as it now stands
+
+consciousness-c25 is withdrawn and kept in the ledger with the reason. Its replacement:
+
+ID: consciousness-c31
+
+Wording: The zombie argument and the knowledge argument both need a premise that takes them from the independence of the concepts of experience from physical concepts to a difference in what those concepts pick out. Two supports for the premise are examined here. One is revelation, that having an experience of a quality reveals what the quality essentially is. The record of confident error about one's own experience, and the lasting disagreement among careful describers about what kind of thing a quality of experience is, count against it. The other is the thesis that there are no strong necessities: a statement can be necessary and yet not knowable a priori only because one of its terms picks out its referent through features that the referent might have lacked, as 'water' does, so that whatever is conceivable on ideal reflection is possible when its terms are read by the way they pick out their referents (Chalmers 1996, 2010). That thesis concerns necessity and concepts in general, and the evidence against revelation does not bear on it.
+
+Level: 2
+
+Premises:
+
+1. Loar 1990 and Lewis 1995: if a concept of experience picks out its referent directly without disclosing what the referent is, the conceivability of a zombie shows only that two concepts are distinct, and Mary may come to know an old fact under a new concept. This is the case which shows that the arguments do not go through without a further premise.
+2. Lewis 1995 and Goff 2017 state the further premise as revelation.
+3. Chalmers 2010, ch. 6, the two-dimensional argument: a physical duplicate without experience is conceivable on ideal reflection; what is so conceivable is possible when its terms are read by their primary intensions, that is, by the way they pick out their referents; so materialism is false or Russellian monism is true. The middle step comes to the denial of strong necessities. Kripke's examples, such as 'water is H2O', are allowed for, since their primary intensions are contingent. Chalmers holds that for concepts of experience the two intensions plausibly coincide, since anything that feels like consciousness is consciousness, and says that the argument does not need this. Revelation is not among the premises, and a type-B materialist must accept a strong necessity.
+4. People make large and confident errors about their current experience (Schwitzgebel 2008, 2011). These are errors of judgment about an experience. They do not show that a state could feel like pain without being pain, so they do not bear on what Chalmers says about the concepts of experience.
+5. Those who attended most carefully to the qualities of experience disagreed about what kind of thing a quality is. Husserl took sensations to be contents that are lived through, Sartre denied that consciousness has contents, Merleau-Ponty held that a pure quality is a product of analysis, and the thick conception takes qualities to be intrinsic to the experience (section 7.1). If having an experience of a quality revealed what the quality essentially is, it would be hard to explain the disagreement.
+6. Merleau-Ponty 1945, Preface: the reduction cannot be completed, because reflection is carried out in the flow of time by someone who is in the world, and 'there is no thought which embraces all our thought' (1962: xiv). That the description of experience is therefore never complete is the entry's inference from this.
+7. The first three premises give the claim about what the arguments need and about the second support. The support that the last three give to the claim about revelation is inductive.
+
+Objections listed as unanswered: 7. The full item is in the front matter of /mnt/project-files/entries/consciousness.md.

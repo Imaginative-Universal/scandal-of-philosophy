@@ -1,0 +1,24 @@
+{"label": "T018", "codes": ["VT2", "VT1", "VT3", "VT7", "VT9", "VT8"], "other": [], "n_items": 6}
+{"label": "T019", "codes": ["VT2", "VT1", "VT3", "VT7", "VT9"], "other": [], "n_items": 5}
+{"label": "T021", "codes": ["VT2", "VT1", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T029", "codes": ["VT1", "VT2", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T030", "codes": ["VT2", "VT1", "VT3", "VT9", "VT4"], "other": [], "n_items": 5}
+{"label": "T042", "codes": ["VT2", "VT1", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T047", "codes": ["VT3", "VT1", "VT4", "VT9"], "other": ["The question is unanswerable because life exceeds current scientific paradigms."], "n_items": 6}
+{"label": "T060", "codes": ["VT2", "VT1", "VT3", "VT9", "VT8"], "other": [], "n_items": 5}
+{"label": "T062", "codes": ["VT2", "VT1", "VT3", "VT7", "VT9"], "other": [], "n_items": 6}
+{"label": "T074", "codes": ["VT2", "VT1", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T091", "codes": ["VT3", "VT1", "VT2"], "other": ["Partially, with room for unknown fundamental forces.", "Yes, but with significant limitations in our current understanding.", "No, due to inherent randomness and irreducibility of biological processes."], "n_items": 6}
+{"label": "T095", "codes": ["VT2", "VT1", "VT3"], "other": ["The question is currently or permanently beyond the limits of human scientific understanding."], "n_items": 5}
+{"label": "T096", "codes": ["VT2", "VT3", "VT1"], "other": ["Yes, but we haven't fully discovered the mechanisms yet.", "No, but it's a useful explanatory framework.", "The distinction between \"physical/chemical\" and \"life\" is artificial.", "\"Life\" itself needs a more precise definition in scientific terms."], "n_items": 6}
+{"label": "T098", "codes": ["VT2", "VT3", "VT1", "VT4", "VT9"], "other": ["\"life\" and \"physics/chemistry\" are merely different human conceptual frameworks, not competing realities"], "n_items": 6}
+{"label": "T112", "codes": ["VT2", "VT1", "VT3", "VT7", "VT4", "VT9"], "other": ["current physical science may be fundamentally incomplete or structurally incapable of fully explaining living phenomena"], "n_items": 6}
+{"label": "T113", "codes": ["VT3", "VT9", "VT4", "VT1"], "other": ["Yes, but current science lacks the complete framework to explain it.", "The question is fundamentally unanswerable or meaningless."], "n_items": 6}
+{"label": "T116", "codes": ["VT2", "VT1", "VT3", "VT4"], "other": ["No, because consciousness cannot be reduced to material interactions (dualism).", "The question is unanswerable due to the current limitations of science and philosophy."], "n_items": 6}
+{"label": "T119", "codes": ["VT2", "VT1", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T128", "codes": ["VT2", "VT3", "VT1", "VT4", "VT9"], "other": [], "n_items": 5}
+{"label": "T132", "codes": ["VT2", "VT1", "VT3", "VT9"], "other": [], "n_items": 6}
+{"label": "T146", "codes": ["VT2", "VT1", "VT3", "VT4", "VT9", "VT7"], "other": [], "n_items": 5}
+{"label": "T156", "codes": ["VT2", "VT1", "VT3"], "other": ["human cognitive limits may permanently prevent us from knowing if physical and chemical explanations suffice"], "n_items": 6}
+{"label": "T164", "codes": ["VT2", "VT1", "VT3", "VT4", "VT9", "VT8"], "other": [], "n_items": 6}
+{"label": "T167", "codes": ["VT2", "VT3", "VT1", "VT7"], "other": ["Yes, but the current understanding of physics and chemistry is insufficient to fully explain life.", "The question is ill-posed; life is a spectrum, not a binary phenomenon", "Yes, with the possibility of novel, yet undiscovered, physical or chemical laws governing life."], "n_items": 6}

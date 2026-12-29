@@ -3,18 +3,21 @@ import ExternalWorld.Trace
 /-!
 # The gap argument
 
-Entry: `external-world`. Claim `external-world-c19`. Problem
-`external-world-p12`. Core Lean 4, no libraries. Uses the definitions of
-`ExternalWorld/Trace.lean`.
+Entry: `external-world`. Claim `external-world-c30`, the formal core of
+`external-world-c23`, which took the place of `external-world-c19` on
+December 27, 2026. Problem `external-world-p12`. Core Lean 4, no libraries.
+Uses the definitions of `ExternalWorld/Trace.lean`.
 
 Written by the session that drafted the entry. The method session changed
 three names to match `Trace.lean` (`LocalInTime`, `responsive_needs_retention`,
 `RepsRetain`), and adjusted three proofs after `LocalInTime` was weakened to
 allow the rule to differ from moment to moment. Nothing else was changed.
-The entry's session added `gap_needs_outer_on` after the second audit.
+The entry's session added `gap_needs_outer_on` after the second audit. The
+method session added the last two theorems, `gap_needs_outer_of_differ` and
+`gap_needs_outer_on_of_differ`, after a supplement to Audit 10.
 
-Proposed by the entry thread after the relay result, for claim
-`external-world-c19` and problem `external-world-p12`.
+Proposed by the entry's session after the relay result, for the claim that
+was then `external-world-c19` and for problem `external-world-p12`.
 
 The total state at a moment is divided in two. The first component says how
 things stand with my representations at that moment, taken as the tradition
@@ -36,6 +39,27 @@ are assumed, as in `Trace.lean`. In the three models that show a condition
 cannot be dropped, the second component has a single possible condition.
 That is forced, because those theorems say that the second component never
 differs between two histories, the starting moment included.
+
+A model of another company compared `external-world-c23` with
+`gap_needs_outer` (Audit 10 in `formal/AUDIT.md`) and judged that the theorem
+shows less than the claim says. Nothing here stands for knowledge, for the
+temporal order of my own past states, or for the fact's being about my past.
+The claim's premise that knowing a past fact requires a responsive judgment is
+represented only by `Responsive`, and the step from knowing to that condition
+is not formal. The theorem also allows the moment `j` to be the first or the
+last, where the claim says "in between".
+
+The entry has since stated the formal core as a claim of its own,
+`external-world-c30`, which says nothing of knowledge or of minds. The same
+model read it against this file (a supplement to Audit 10). It judged that
+"differ in the fact" says less than the hypotheses of `gap_needs_outer_on`,
+and it traced the one axiom that Lean then reported, `propext`, to a rewriting
+step in `Trace.lean`. That step was replaced, and the form in which the two
+alternatives merely differ in the fact was added as
+`gap_needs_outer_on_of_differ`. Lean reports no axiom for the theorems of this
+file that prove the conclusion. In a second reading the model judged that
+`gap_needs_outer_on_of_differ` and `gap_needs_outer_of_differ` match the
+claim.
 -/
 
 namespace Scandal.ExternalWorld.Gap
@@ -203,6 +227,38 @@ theorem gap_needs_outer_on {M E : Type} (d : Dynamics (M × E))
     ((responsive_needs_retention_on d hLocal C F J k hResp j hjk a b ha hb
       hEq).mp hFa)
 
+/-! `gap_needs_outer` and `gap_needs_outer_on` take the two histories to differ
+in the fact in a stated direction: it holds on the first and not on the
+second. A model of another company (a supplement to Audit 10) pointed out that
+"differ in the fact" says less, namely that it is not the case that the fact
+holds on one exactly when it holds on the other, and that without excluded
+middle this does not say on which of the two it holds. The conclusion follows
+from the weaker condition as well, and those two theorems are cases of the two
+below. -/
+
+/-- `gap_needs_outer` for two histories that differ in the fact, with no
+direction given. -/
+theorem gap_needs_outer_of_differ {M E : Type} (d : Dynamics (M × E))
+    (hLocal : LocalInTime d) (F J : M × E → Prop) (k : Nat)
+    (hResp : Responsive d F J k) (j : Nat) (hjk : j ≤ k) (a b : M × E)
+    (hSame : (d.state a j).1 = (d.state b j).1) (hDiff : ¬ (F a ↔ F b)) :
+    (d.state a j).2 ≠ (d.state b j).2 :=
+  fun hRest => hDiff
+    (responsive_needs_retention d hLocal F J k hResp j hjk a b
+      (Prod.ext hSame hRest))
+
+/-- `gap_needs_outer_on` for two alternatives that differ in the fact, with
+no direction given. This is the form that `external-world-c30` states. -/
+theorem gap_needs_outer_on_of_differ {M E : Type} (d : Dynamics (M × E))
+    (hLocal : LocalInTime d) (C F J : M × E → Prop) (k : Nat)
+    (hResp : ResponsiveOn d C F J k) (j : Nat) (hjk : j ≤ k) (a b : M × E)
+    (ha : C a) (hb : C b)
+    (hSame : (d.state a j).1 = (d.state b j).1) (hDiff : ¬ (F a ↔ F b)) :
+    (d.state a j).2 ≠ (d.state b j).2 :=
+  fun hRest => hDiff
+    (responsive_needs_retention_on d hLocal C F J k hResp j hjk a b ha hb
+      (Prod.ext hSame hRest))
+
 end Scandal.ExternalWorld.Gap
 
 /-! ## Axiom report -/
@@ -221,3 +277,7 @@ open Scandal.ExternalWorld.Gap in
 #print axioms sleeper
 open Scandal.ExternalWorld.Gap in
 #print axioms gap_needs_outer_on
+open Scandal.ExternalWorld.Gap in
+#print axioms gap_needs_outer_of_differ
+open Scandal.ExternalWorld.Gap in
+#print axioms gap_needs_outer_on_of_differ

@@ -1,0 +1,23 @@
+# The order of the films on /films/. "films" are names from _data/videos.yml, which gives the title, the caption and the place.
+# A film that is not in _data/videos.yml has its title, caption and place here.
+# A film in _data/videos.yml that is named in no group appears at the end of the page under "More films."
+- heading: "Start here"
+  films: [kants-scandal, language-models, machine-consciousness]
+- heading: "The external world"
+  films: [kant-refutation, rainbow-and-rain, limit-of-proof, testing-the-world, brain-in-a-vat, reply-trilemma, hammer-in-the-vat]
+- heading: "Language and truth"
+  films: [meaning-from-differences, arbitrary-signs, two-axes, language-trilemma, agreement-and-truth, backdated-facts, twin-earth, private-diary, thought-without-language]
+- heading: "Minds and machines"
+  films: [avicenna-averroes, one-thought-two-people, where-the-line-falls, heat-and-feeling, seven-claims, merging-neurons, rock-computer, othello-network, shuffled-words]
+- heading: "How philosophy proceeds"
+  films:
+    - medieval-disputation
+    - who-checks
+    - { name: perfect-language, title: "Let us calculate: from Leibniz to Lean", caption: "Nine minutes on the search for a language in which disputes could be settled by calculation: Llull, Wilkins, Leibniz, Boole, Frege, and the proof checker Lean, and what is still left to argue about.", place: "/method/#riemann", of: "How the project works" }
+    - rhizome
+    - tree-and-rhizome
+    - order-in-a-web
+    - problems-with-dates
+    - { name: progress, title: "What progress can look like", caption: "What this project does: one argument checked by machine, the mistake a second model found, and the public list of claims.", place: "/method/", of: "How the project works" }
+    - { name: godel-hilbert, title: "Gödel and Hilbert's program", caption: "How Gödel's theorems showed that Hilbert's plan for proving mathematics consistent could not work as first stated.", place: "/method/#closed-before", of: "How the project works" }
+    - { name: arrow-theorem, title: "Arrow's theorem", caption: "Why no rule for combining rankings of three or more options can meet all of Arrow's conditions.", place: "/method/#closed-before", of: "How the project works" }

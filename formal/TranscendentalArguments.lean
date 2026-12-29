@@ -68,7 +68,8 @@ theorem valid_conclusion_holds_in_every_source {ι : Type} (src : ι → W) (P Q
 
 /-- The same fact read as a limit: if `P` holds in every situation of the
 family and `Q` fails in one of them, the argument from `P` to `Q` is not
-valid. -/
+valid. Only the situation in which `Q` fails is used: that `P` holds in the
+others plays no part in the proof (audit 7). -/
 theorem not_valid_of_fails_in_a_source {ι : Type} (src : ι → W) (P Q : Proposition W)
     (granted : ∀ i, P (src i)) (i : ι) (fails : ¬ Q (src i)) : ¬ Valid P Q :=
   fun valid => fails (valid (src i) (granted i))

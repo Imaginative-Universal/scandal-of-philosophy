@@ -1,0 +1,23 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F01
+
+Claim: If every truth could come to be accepted, and acceptance is factive and distributes over conjunction, then every truth is accepted.
+
+Kind of result the author claims: a cost theorem (certain commitments cannot all be held together)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- Knowability: whatever is true could be accepted in some possible situation. The truths meant include truths about which statements are and are not accepted.
+- Factivity: in every possible situation, whatever is accepted there is true there.
+- Distribution: in every possible situation, if a conjunction is accepted there, each conjunct is accepted there.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose that some statement p is true and is not accepted. Then the conjunction 'p, and p is not accepted' is true. By Knowability there is a possible situation in which that conjunction is accepted. By Distribution both conjuncts are accepted in that situation, so p is accepted there, and 'p is not accepted' is accepted there. By Factivity, 'p is not accepted' is true in that situation, so p is not accepted there. So in that situation p is accepted and not accepted, which is impossible. Hence no statement is true and not accepted, and so, in classical logic, every truth is accepted.

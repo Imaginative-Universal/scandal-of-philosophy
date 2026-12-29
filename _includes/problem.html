@@ -2,6 +2,7 @@
 <li{% if include.anchor %} id="{{ q.id }}"{% endif %}>
 <p class="stance">{% include md.html text=q.question %}</p>
 <p class="more"><span class="state">{{ q.status | capitalize }}</span> · {{ q.kind | capitalize }} · {% if include.entry %}In <a href="{{ include.entry.url | relative_url }}#{{ q.id }}">{{ include.entry.title | smartify }}</a> · {% endif %}{{ q.id }}</p>
-<p class="test"><strong>What would settle it:</strong> {% include md.html text=q.test %}</p>
-{% if q.bears_on.size > 0 %}<p class="more">Bears on {% include ledger_refs.html refs=q.bears_on %}</p>{% endif %}
+<p class="test"><strong>{% if q.status == "solved" %}What was to settle it:{% else %}What would settle it:{% endif %}</strong> {% include md.html text=q.test %}</p>
+{% if q.findings and q.status == "open" %}<p class="test"><strong>Found so far:</strong> {% include md.html text=q.findings %}</p>
+{% endif %}{% if q.bears_on.size > 0 %}<p class="more">Bears on {% include ledger_refs.html refs=q.bears_on %}</p>{% endif %}
 </li>

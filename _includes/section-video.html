@@ -1,1 +1,6 @@
-{%- for v in site.data.videos -%}{%- if v.entry == page.slug and v.section == include.section -%}{%- include video.html name=v.name title=v.title caption=v.caption -%}{%- endif -%}{%- endfor -%}
+{%- for v in site.data.videos -%}{%- if v.entry == page.slug and v.section == include.section -%}
+{%- if v.shown_in -%}
+{%- assign place = v.shown_in | split: "#" -%}{%- assign host = site.entries | where: "slug", place[0] | first -%}
+{%- if host -%}<p class="film">Film: <a href="{{ host.url | relative_url }}#{{ place[1] }}">{{ v.title | smartify }}</a> {{ v.caption | smartify }}</p>{%- endif -%}
+{%- else -%}{%- include video.html name=v.name title=v.title caption=v.caption -%}{%- endif -%}
+{%- endif -%}{%- endfor -%}

@@ -1,0 +1,75 @@
+The essay is titled "The External World: Kant's Scandal of Philosophy".
+
+TARGET
+
+ID: external-world-c2
+
+Claim: The priority thesis is false: no subject has determinate knowledge of the contents and order of its own states while everything outside those states remains in question.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Premises, as the author lists them:
+- At least one of these arguments is sound: Kant's from time-determination, Wittgenstein's from rule-following, Sellars's from the conditions of reporting how things look, Putnam's and Davidson's from the conditions of content.
+- The arguments have different premises, so the failure of one does not bring down the others.
+
+Other claims this one uses, with their wording:
+- self-knowledge-c3: The private language argument establishes that the standards for the correct use of any meaningful sign, words for sensations included, must be ones that another person could in principle learn and apply.
+- self-knowledge-c12: Priority in security holds only for a narrow class of self-ascriptions, and in each case something other than superior access explains it: reports of how things look claim less, some thoughts make themselves true, and avowals of sensation express the state they ascribe.
+
+Objections the author lists as unanswered:
+- Each of the arguments is disputed on its own, and agreement among disputed arguments is not a proof.
+- The independence of the arguments from one another has been asserted here and not shown.
+- The thesis denied has two forms. One says that my mind consists of states I am aware of. The other says that my mind, whatever it contains, could be as it is with nothing else in existence. The skeptic needs only the second. The argument from memory (external-world-c19) shows that the two cannot be held together by someone who knows his own past, so the skeptic can keep the second by giving up the first. Against the second the claim rests on the arguments about content alone (continental-tests-1#two-senses).
+
+OTHER CLAIMS OF THE SAME ESSAY, SHOWN FOR CONTEXT ONLY
+
+- external-world-c1: The classical skeptical arguments about the external world (Kant's Fourth Paralogism form, the closure argument, and the underdetermination argument) each need the priority thesis: that I have evidence about my own states whose content is fixed however the world is.
+- external-world-c19: If I know a fact about my own past, and at some moment in between my representations were the same whichever way the fact stood, then at that moment the fact was carried by something that is not one of the representations I was aware of, whether or not any one thing lasts.
+- external-world-c20: Stroud's substitution of a belief in a trace, or a representation of persisting things, for the trace is not available against the trace argument in the form of external-world-c19, and no verification principle is used in that argument.
+- external-world-c8: The evil demon, the brain in a vat, the simulation, and Berkeley's world sustained by God all satisfy the conclusion of the trace argument, so they dispute what the world is and not whether anything exists beyond my representations.
+- external-world-c9: Realism about the things we perceive, together with reserve about their ultimate nature, follows from the trace argument and a structuralist account of content, without Kant's premise that space is a form of our sensibility.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET
+
+### The form of the doubt {#doubt}
+
+Kant states the skeptic's argument in the first edition of the *Critique*, in the Fourth Paralogism (A366–367). In paraphrase:
+
+1. Whatever can only be inferred as the cause of given perceptions has a merely doubtful existence.
+2. Outer things are not perceived immediately. Their existence can only be inferred as the cause of given perceptions.
+3. Therefore the existence of all objects of outer sense is doubtful.
+
+The first premise rests on the point that an inference from an effect to one particular cause is never secure, since the same effect could have had another cause. Kant calls the doctrine expressed in the conclusion idealism, and he divides it. *Problematic* idealism, which he ascribes to Descartes, holds that the existence of objects in space is "merely doubtful and indemonstrable." *Dogmatic* idealism, which he ascribes to Berkeley, holds that it is "false and impossible" (B274).
+
+Contemporary epistemology usually states the doubt differently (see Comesaña and Klein 2019). The *closure* argument runs: I do not know that I am not a brain in a vat being fed experiences; if I do not know that, I do not know that I have hands; so I do not know that I have hands. The *underdetermination* argument runs: my evidence would be exactly the same whether I were in the ordinary world or in a skeptical scenario; so my evidence favors neither; so I am not justified in believing the one over the other.
+
+All three versions rely on the assumption that there is a body of evidence, namely how things seem to me, which is available to me whichever scenario obtains and whose content is fixed independently of how the world is. In the closure argument the reliance is indirect: the reason usually given for its first premise is that my evidence would be the same if I were a brain in a vat. This assumption is the priority thesis of the fourth question above. The arguments depend on it because, if what I can know of my own states depended on my standing in relations to things outside me, there would be no neutral starting point from which the doubt could be raised.
+
+### What the question takes for granted {#conditions}
+
+The question whether anything exists besides my own mind does not arise for everyone. It arises for someone who holds certain commitments together, and the results of this entry are addressed to a reader who holds them. They are listed with the entry's results as the conditions of the question.
+
+1. I know my own states, their contents and their order in time, immediately and with certainty, and my mind contains nothing but states of which I am aware.
+2. My mind could be exactly as it is, with the same states and the same contents, whatever exists besides it, or if nothing did.
+3. Whatever I know of things outside my mind I know by inference from my own states to their cause, and an inference from an effect to one particular cause is never secure.
+4. A belief in things outside me needs a proof if it is to be more than faith, and the proof must start from what the doubter grants.
+
+No one of these raises the question alone. The first gives me a body of knowledge that is beyond doubt. The second says that this knowledge would be the same whether or not there were a world, so that nothing in it tells the two cases apart. The third says that I have no way to outer things except through it. Together the three leave the existence of outer things undetermined by everything I know. The fourth then asks for a proof, and no proof can satisfy it, because every premise about outer things is one that the doubter does not grant. The first two conditions make up the priority thesis.
+
+A reader who rejects one of the conditions is differently placed. Someone who rejects the first, and holds that the mind has states it does not notice, can accept the argument from memory given in [section 6](#something) and still doubt that anything exists besides himself. Someone who rejects the second holds that what I think and experience already depends on what there is. That is the position of the arguments from content reported in [section 5](#externalism), and for that reader the skeptical scenarios are not ones in which everything in my mind stays the same. Someone who rejects the third holds that outer things are perceived and not inferred, which is the form of Kant's first answer ([section 3](#fourth-paralogism)). Someone who rejects the fourth holds, with Moore, Heidegger, or Wittgenstein, that the belief needs no proof of that kind ([section 5](#after-kant)). The arguments of section 6 are addressed to a reader who begins by holding all four. They are that the first two conditions cannot both be held by someone who knows his own past, and that the second is false.
+
+The second question of this entry, whether what exists is what I take it to be, has other conditions: that something exists which does not depend on my being aware of it, that all I know of it I know through the experiences it produces in me, and that the same course of experience could have had sources of different kinds. Realists hold the first of these, and so do the defenders of the demon, the vat, and the simulation, each of which is a source of that kind. The three together leave open which source is the actual one. A reader who rejects the second, holding that perception presents things as they are, or the third, holding that experience such as ours could only have come from bodies in space, does not face the question, and the result about deception scenarios in [section 6](#structure) is not addressed to that reader.
+
+### The priority thesis is false {#priority}
+
+The most secure result of two centuries of argument is a negative one: there is no stage of knowledge at which a subject has determinate knowledge of its own states, their contents and their order, while everything outside it remains in question.
+
+Several arguments with different starting points reach this conclusion. Kant argues it from the conditions of time-determination. Wittgenstein argues it from the conditions of following a rule and meaning something by a word, and Sellars from the conditions of reporting even how things look (Sellars 1956). Putnam and Davidson argue it from the conditions of having thoughts with content. Williams argues that the opposite assumption is a piece of theory and not a datum. Experimental psychology has added that people's reports of their own mental processes are often reconstructions from general knowledge, delivered with the same confidence as accurate reports (Nisbett and Wilson 1977). Because the arguments start from different premises, an objection to one of them does not automatically count against the others. How far they are independent of one another has not been shown here, and it is listed among this entry's open problems. The entry on [the linguistic turn](linguistic-turn#object-side) argues that the arguments of Kant, Wittgenstein, Sellars, and Davidson share one form, in which something inner is taken to be determinate and the standard of its determinacy is shown to lie outside the individual. If that is right, an objection to the shared form bears on all four together. Stroud's is the objection of that kind most often made, and it is considered below.
+
+The entry on [self-knowledge](self-knowledge#verdict-priority) distinguishes five senses in which self-knowledge might be prior. It concludes that the thesis is false in the genetic, conceptual, and justificatory senses, and that the greater security of some first-person reports holds only for a narrow class and is explained in each case without supposing superior access. It also observes that the skeptic's premise, that everything would seem the same in the deceptive scenario, is itself a claim about how things seem across cases, which is the kind of claim that the experimental record shows to be unreliable ([self-knowledge](self-knowledge#limits)).
+
+The result is weaker than a proof that the external world exists, and Stroud's objection does not apply to it, because it is a conclusion about us and not about the world (see [transcendental arguments](transcendental-arguments#about-us)). How much the result achieves depends on the kind of dependence involved. Suppose the most that can be shown is that self-knowledge requires *believing in* outer things. Then the Cartesian procedure, in which I retain full knowledge of my inner states while suspending all belief about outer ones, cannot be carried out. A skeptic who keeps the belief and denies that it amounts to knowledge is not yet answered. That skeptic is answered only if beliefs about outer things serve as *grounds* for judgments about my own states, as when I settle which of two experiences came first by appeal to what I know of the events I witnessed, since a judgment is no better justified than the grounds it rests on. Guyer's reading of Kant claims dependence of this second kind, and the entry on self-knowledge argues that priority fails in the justificatory sense as well. If they are right, the classical argument of [section 2](#doubt) loses its second premise, that outer things are inferred from inner states known first.
+
+The thesis denied here has two parts, and they can be held separately. One concerns awareness: that my mind consists of states I am aware of. The other concerns dependence: that my mind, whatever it contains, could be just as it is with nothing else in existence. Descartes held both. Leibniz held the second without the first, since a monad has perceptions it does not notice and depends on no other created thing. The arguments from content bear on the second part, because they hold that a state has no determinate content apart from things and other speakers. The argument from memory in the [next subsection](#something) shows that the two parts cannot be held together by someone who knows his own past. It does not show which of them is to be given up, and a skeptic can keep the second by giving up the first, as is explained there.
+
+This answers the Priority question, and it removes the scandal in the form in which Kant stated it. Things outside us are not accepted "merely on faith" when compared with a self-knowledge that rests on something better. The two stand or fall together.

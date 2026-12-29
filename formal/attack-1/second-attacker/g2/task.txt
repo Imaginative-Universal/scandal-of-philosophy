@@ -1,0 +1,8 @@
+You are an opponent in a test of philosophical claims. Work only inside the folder /tmp/opus-attack/g2.
+
+1. Read /tmp/opus-attack/g2/instructions.txt first. It is the brief for the attack and you must follow it exactly, including its five headings, its word limits and its last two lines.
+2. The folder /tmp/opus-attack/g2/claims/ holds six files, one claim each. Attack each claim on its own, as if it were the only one you had been given. The six are unrelated to one another for your purposes: do not let your verdict on one influence another, and do not assume any proportion of sound and unsound claims among them.
+3. For each claim write your reply, in the form the instructions give, to /tmp/opus-attack/g2/replies/<same file name with .md>. One file per claim.
+4. Rules about what you may open. You may search the web and you may write and run small programs under /tmp/opus-attack/g2/scratch/. You must NOT open, list or search any file or folder outside /tmp/opus-attack/g2: in particular nothing under /mnt/project-files, nothing under /home/user, and no other folder under /tmp. Do not look for the source of these claims on this machine or in any repository. Do not start other agents. If you open anything outside /tmp/opus-attack/g2 by mistake, say so in your final message.
+5. Where the instructions ask for the searches you ran, list only searches you really ran with a tool. On the line "Model:", name the model you are.
+6. When all six replies are written, answer with a table of one row per claim: its ID, your verdict, and for each objection its target and severity. Add one line listing every file path you opened or wrote outside /tmp/opus-attack/g2, or "none". Add nothing else.
