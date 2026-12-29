@@ -4,7 +4,7 @@ slug: disputation
 summary: "The disputation was the method of teaching, examining, and arguing in the universities of Latin Europe for about six centuries, and its written form, the quaestio, is the form in which this encyclopedia publishes disputations between language models. The entry describes three practices that went under the name, how questions in the schools were in fact closed, what the critics charged, and how long the custom lasted. It argues that a disputation shows which premises an answer depends on and does not settle the question, and that the disputations on this site are nearer to a school exercise called the obligation than to an article of the Summa."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - quaestio-external-world
@@ -20,6 +20,16 @@ positions:
     year: -350
     stance: "Arguing both sides of a question shows what follows from each answer. The choice between them remains to be made."
     section: aristotle
+  - author: Zhuangzi
+    work: "Zhuangzi, chapter 2"
+    year: -300
+    stance: "No third person can decide between two disputants, since any judge either holds the opinion of one of them or holds neither."
+    section: judge-objection
+  - author: Sextus Empiricus
+    work: Outlines of Pyrrhonism
+    year: 200
+    stance: "Arguments are set against one another until neither outweighs the other and judgment is suspended. A standard that is taken for granted proves nothing."
+    section: judge-objection
   - author: Abelard
     work: Sic et Non
     year: 1122
@@ -114,6 +124,7 @@ positions:
     section: machines
 claims:
   - id: disputation-c1
+    answers: disputation-q1
     claim: "Three practices went under the name of disputation in the medieval schools (the obligation, the magisterial disputation, and the written article), they differ in who can win and who decides, and a conclusion about what one of them can do does not carry over to another."
     level: 5
     status: claimed
@@ -126,24 +137,29 @@ claims:
       - "The account of the magisterial disputation is the standard one from secondary sources and fits Paris theology in the later thirteenth century best. Practice in other faculties and periods may blur the three kinds."
       - "A medieval master would probably have seen one art practiced at three levels, with the obligation as training for the other two."
   - id: disputation-c2
-    claim: "A respondent who follows Burley's rules for an obligation never grants a contradiction if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues."
+    answers: disputation-q1
+    claim: "A respondent who follows Burley's general rules for possible positio never grants a contradiction while the positio lasts, if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues."
     level: 1
     status: checked
     premises:
-      - "Burley's rules: concede a proposed sentence that follows from the thesis together with what has been conceded and the contradictories of what has been denied; deny one whose contradictory follows; otherwise answer according to the facts, or doubt."
+      - "Burley's general rules for possible positio, the kind of obligation in which a thesis is laid down to be upheld as true, where no stipulation is attached to it: the respondent concedes a proposed sentence that follows from the thesis together with what has been conceded and the contradictories of what has been denied, denies one whose contradictory follows, and otherwise concedes it if it is known to the respondent to be true, denies it if it is known to be false, and doubts it if neither is known."
       - "The thesis laid down is consistent."
       - "If neither a sentence nor its contradictory follows from a consistent set, the set stays consistent when either is added (classical propositional logic)."
     logic: classical
     section: consistency
     proof: formal/Disputation/Obligation.lean
+    gave_up: "That the result holds for every kind of obligation in Burley. The claim now speaks only of possible positio with no stipulation attached, and of answers given while the positio lasts (attack-1#checked-claims)."
+    denied_by: "nobody"
     objections:
+      - "Nobody is known to deny the result, and it is not new. The Stanford Encyclopedia reports as the mainstream view of current research that 'according to the standard approach (exemplified here by Burley's rules) the set of all answers will be consistent' (Yrjönsuuri 2022, section 5). The entry adds a statement of the conditions and a proof checked by machine."
       - "The two readings that compared the theorem with the claim were made by language models, one from the same company as the proof's author and one from another company (formal/AUDIT.md, Audits 8 and 9). The outside reader did not read every theorem of the file in full, and no person has compared the theorem with the claim."
       - "The theorem says that answers which follow the rules keep the commitments consistent. That the rules can always be followed is a second result, which needs a respondent who takes no sentence together with its contradictory for a fact. The outside reader ranked this point as moderate."
-      - "An attack by Gemini 4 Carbon on December 27, 2026 found that the claim is worded more widely than its proof. In Burley 'obligation' covers six kinds, and the rules in the first premise are those of positio with no stipulation attached. A narrower wording is waiting to be read against the theorem (attack-1#checked-claims)."
-      - "Consistency is understood as satisfiability by a truth table. In at least one three-valued logic the first two rules alone no longer keep the commitments consistent."
-      - "Burley's rules were read in the selections of his treatise translated by Kretzmann and Stump (1988: 379–381), in a scan, and not in the Latin. He writes 'incompatible with the positum' where the premise says that the contradictory follows, which is the same in classical logic. He also discusses theses that speak about the disputation itself, such as 'Nothing is posited to you,' and the proof does not cover those."
+      - "The claim first said 'Burley's rules for an obligation.' An attack by Gemini 4 Carbon on December 27, 2026 found that wording wider than the proof, since in Burley 'obligation' covers six kinds and these rules are those of possible positio with no stipulation attached (attack-1#checked-claims). The claim and its first premise were made more exact the same day, and the same model read the new wording against the theorem and judged that it matches (formal/AUDIT.md, Audit 10 and its supplement)."
+      - "'Consistent' means satisfiable by a truth table, and 'while the positio lasts' means at every finite stage of the exchange. In at least one three-valued logic the first two rules alone no longer keep the commitments consistent."
+      - "Burley's rules were read in the selections of his treatise translated by Kretzmann and Stump (1988: 379–381), in a scan, and not in the Latin. He writes 'incompatible with the positum' where the premise says that the contradictory follows, which is the same in classical logic. He also discusses theses that speak about the disputation itself, such as 'Nothing is posited to you,' and the proof does not cover those. The selections give no rules for impossible positio or for a positio with a stipulation attached, and the claim says nothing about them (problem disputation-p8)."
       - "Real respondents are not logically omniscient, so the result describes what the rules allow and not what a student could do."
   - id: disputation-c3
+    answers: disputation-q1
     claim: "That a thesis has survived every objection does not show that it is true when the objector's only weapon is what the defender grants: the obligation is a case in which a false thesis survives every objection under the rules."
     level: 2
     status: claimed
@@ -158,6 +174,7 @@ claims:
       - "In the obligation all the content of 'survives' is consistency: the thesis stays among the commitments whatever is answered, and a true thesis survives in the same way. That the objector may use only what the defender grants is how the exercise is defined, so the case does not show what an objector with outside evidence could do."
       - "The project's status 'survived' is defined for claims that name their premises, where an attack on the inference can be checked. The claim applies in full only to attacks on the premises."
   - id: disputation-c4
+    answers: disputation-q1
     claim: "A disputation without a judge establishes only what follows from what the parties conceded: conditionals, missing premises, and the price of holding a thesis. A determination adds an answer that settles the question only for those who accept the determiner's standing or can check his reasons themselves."
     level: 5
     status: claimed
@@ -184,7 +201,10 @@ claims:
       - "Fourteenth-century logic had lasting disputes of its own, on the liar paradox and on the rules of obligations."
       - "All the modern experiments use questions with known answers, so they do not show directly what debate does where no answer is known. Rahman et al. 2025 found gains on contested claims, though the claims had answers the experimenters knew."
       - "Three of Laughlin and Ellis's four conditions are given from memory, and the experimental papers were read only in abstract."
+      - "Withdrawn on December 29, 2026, and replaced by disputation-c10. The claim as worded was false of a disputation that turns on a step checked by a standard which both sides accepted beforehand and which is unreliable, as an authority may be. The arguments of the Zhuangzi, chapter 2, and of Sextus, Outlines 1.164 to 177, brought this out (see the subsection on two old arguments against any judge). The new claim requires that the standard be reliable for the step."
+    withdrawn: true
   - id: disputation-c6
+    answers: disputation-q1
     claim: "The form of a disputation favors distinctions as replies and as determinations, so the fact that one disputation ended by dividing its question into senses is weak evidence that the question was ambiguous."
     level: 5
     status: claimed
@@ -198,6 +218,7 @@ claims:
       - "A first calibration found that the site's format divided none of 20 short disputations on ten settled questions under the ordinary rules, and 2 of 20 before one assessor when the false side was told to grant nothing, both on a question whose terms had been left loose (disputation-calibration#contested). On that evidence the format divided only where there was an ambiguity, which counts against the claim for questions of that kind. Ten textbook questions do not fix a rate (problem disputation-p2)."
       - "A distinction produced under pressure may still be correct. The first disputation's division of 'external' has support that does not depend on the disputation."
   - id: disputation-c7
+    answers: disputation-q1
     claim: "This encyclopedia's disputations resemble the obligation in what counts as a result, the magisterial disputation in their roles, and the written article only in layout, and they lack two things the medieval disputation had: authorities that both sides were bound to accept, and a determiner whose office gave his ruling force."
     level: 5
     status: claimed
@@ -211,6 +232,7 @@ claims:
       - "The comparison rests on two disputations, and the claim was written before the second was finished."
       - "The magisterial disputation also produced concessions, so the resemblance to the obligation may be a matter of degree."
   - id: disputation-c8
+    answers: none
     claim: "The disputation was not a brief custom: as a required university exercise it lasted more than six centuries, from the Paris schools of about 1200 to Cambridge in 1840, and it survives in the public defense of a doctoral thesis. What was brief was the published literature of the quodlibet, which runs from the 1230s to the 1330s."
     level: 0
     status: claimed
@@ -223,6 +245,7 @@ claims:
       - "Schabel 2006 and Courtenay 2007 were read only through a review and an encyclopedia's report of them."
       - "The starting date is conventional. Disputation as a separate exercise is attested in the schools before there was a university."
   - id: disputation-c9
+    answers: disputation-q1
     claim: "That a side conceded an objection does not show that the objection is sound when the disputants are language models, until the rate at which such disputants concede unsound objections has been measured."
     level: 2
     status: claimed
@@ -234,6 +257,28 @@ claims:
       - "Sharma et al. tested models of 2023 in conversations with users. In a first calibration under the site's rules on December 27, 2026, none of twelve planted unsound objections was conceded by any of four defenders (disputation-calibration#planted). The objections were of textbook difficulty and quoted their sources in full. For points of that kind the condition in the claim is now met, and for points that rest on a described source or a contested premise it is not."
       - "The rules of the second disputation required a side to state the strongest objection to a point before granting it. One side did so before every concession and the other before none, under unequal conditions, so the run does not show how far the rule removes the effect."
       - "The opposite error, holding a position that should be given up, was measured in the same calibration: one of four defenders refused one of twelve sound objections."
+  - id: disputation-c10
+    answers: disputation-q1
+    replaces: disputation-c5
+    claim: "A disputation before a judge tends toward the true answer to the degree that the argument turns on a step that can be checked by a standard which both sides accepted beforehand and which is reliable for that step, and the medieval record, the research on reasoning in groups, and the experiments on debate between language models agree on this. That the standard is reliable is something the disputation cannot itself show."
+    gave_up: "That agreement on a standard beforehand is enough. A standard that both sides accept may be unreliable, as an authority may be, so this claim requires that it be reliable for the step and says that the disputation cannot show this (the arguments of the Zhuangzi, chapter 2, and of Sextus, Outlines 1.164 to 177, answered in the subsection on two old arguments against any judge)."
+    denied_by: "Sextus Empiricus, in the positive half. The claim holds that some agreed standards are reliable, so that a verdict reached by them may be accepted. Sextus concludes from the five modes that 'it is necessary to suspend the judgment altogether with regard to every thing that is brought before us' (Outlines 1.177, in Patrick 1899: 143), and the claim rules that out. Nobody is shown to deny the negative half, that where there is no such step the verdict shows only which side the judge found more persuasive."
+    level: 5
+    status: claimed
+    premises:
+      - "The Oxford calculators' results on motion passed between schools without a determination, while the dispute over universals was ended in particular places only by statutes (Sylla 1982; De Wulf 1909)."
+      - "Groups reach the correct answer on tasks whose answer is demonstrable, and the first condition of demonstrability is agreement on a system within which the problem can be solved (Laughlin and Ellis 1986, as reported by Trouche, Sander, and Mercier 2014)."
+      - "Debate improves a judge's accuracy most where the judge can verify quotations or the debaters hold information the judge lacks, gives mixed results otherwise, and can lower the accuracy of a weak judge (Khan et al. 2024; Kenton et al. 2024; Carro et al. 2026)."
+      - "In each of these three bodies of evidence the standard was one whose reliability is known apart from the disputation: a calculation or a proof, a text against which a quotation is verified, or an answer held by the experimenters."
+      - "A standard that both sides accept can be unreliable. The theologians of the schools were bound to accept the same authorities, and a point settled by citing one of them was settled correctly only if the authority was right."
+    section: judge-objection
+    objections:
+      - "The medieval comparison is not controlled: questions about motion and questions about universals differ in many respects besides having a check."
+      - "Fourteenth-century logic had lasting disputes of its own, on the liar paradox and on the rules of obligations."
+      - "All the modern experiments use questions with known answers, so they do not show directly what debate does where no answer is known. Rahman et al. 2025 found gains on contested claims, though the claims had answers the experimenters knew."
+      - "Three of Laughlin and Ellis's four conditions are given from memory, and the experimental papers were read only in abstract."
+      - "The argument of the Zhuangzi and Sextus's mode of hypothesis can be turned on the standard itself: that both sides accept it does not show that it is reliable, and a disputation about its reliability would need a further standard. The claim concedes this and is conditional on the standard, so a reader who doubts the standard is given no reason to accept the verdict (see the subsection on two old arguments against any judge)."
+      - "The Zhuangzi and Sextus were read in translations of 1891 and 1899, in scans, and only in the passages cited. The Chinese and the Greek were not read, and no modern study of either argument was consulted."
 problems:
   - id: disputation-p1
     question: "Can the consistency result for Burley's rules (disputation-c2) be proved in Lean in a form that a statement audit matches to the wording of the claim?"
@@ -269,7 +314,7 @@ problems:
     question: "Does a debate improve a judge's accuracy on questions where the judge can check no step of the argument during the debate?"
     kind: experiment
     test: "Use questions whose answers the experimenter knows and the judge cannot look up or verify, with no text to quote. Compare the judge's accuracy after a debate with accuracy after reading one careful treatment of the same length. The claim predicts no gain."
-    bears_on: [disputation-c5]
+    bears_on: [disputation-c10]
     status: open
   - id: disputation-p7
     question: "Is there evidence of transmission from Islamic legal disputation to the Latin scholastic method, as Makdisi proposed?"
@@ -278,11 +323,176 @@ problems:
     bears_on: [disputation-c1]
     status: open
   - id: disputation-p8
-    question: "Does the consistency result for positio (disputation-c2) hold for Burley's depositio and dubitatio, and for a positio with a stipulation attached?"
+    question: "Does the consistency result for possible positio (disputation-c2) hold for Burley's depositio and dubitatio, for impossible positio, and for a positio with a stipulation attached?"
     kind: theorem
-    test: "A statement of Burley's rules for each kind from his text, with the Latin for the positio that lapses and revives, which the English selections omit, and for each kind either a proof that the respondent's commitments stay consistent when what he must uphold is consistent or a run of the exercise in which they do not."
+    test: "A statement of Burley's rules for each kind from his text, with the Latin for impossible positio and for the positio that lapses and revives, which the English selections omit, and for each kind either a proof that the respondent's commitments stay consistent when what he must uphold is consistent or a run of the exercise in which they do not."
     bears_on: [disputation-c2, disputation-c3]
     status: open
+questions:
+  - id: disputation-q1
+    question: "Does the outcome of a disputation conducted under rules show which answer to the disputed question is true?"
+    conditions:
+      - "Which answer is true does not depend on which side prevails (held by the masters and by their critics alike: the charge of Vives and Locke that disputants seek victory in place of truth assumes it)."
+      - "The outcome is used as a reason to accept or reject an answer: a master's determination was taught as the answer, the judge's decision is taken as the answer in the proposal for debate between machines (Irving, Christiano, and Amodei 2018), and this project lets some results of its disputations count toward the status of a claim (held by those who dispute in order to find something out, and not by those for whom the exercise is training)."
+      - "On a question worth disputing, the parties and the judge have no way to the answer except through the arguments and what the arguments appeal to (held on all sides; where it fails, as in an exercise on a settled question, the outcome can be compared with the known answer)."
+      - "The two sides dispute one question, fixed before they begin, to which one of the proposed answers is true (assumed by the form, which needs a question that allows a yes or a no; rejected by Gadamer and by Deleuze and Guattari, as section horror reports)."
+    held: disputed
+    outcome: open
+    topic: [method]
+    dated: "The earliest statement that this entry has matched is in the second chapter of the Zhuangzi, of about 300 BCE, where a speaker asks whether the one who gets the better of another in a discussion is thereby right (Legge 1891: 195); Plato's dialogues on contentious argument are older and were not read for this entry."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+    case: "Two people argue a point, and one gets the better of the other. Is that one thereby right, and whom could the two ask to decide? (The Zhuangzi, chapter 2.)"
+traditions:
+  - name: "Latin scholasticism: the university disputation, the obligation, and the written article (Abelard, Aquinas, Burley, Swyneshed, the Oxford calculators)"
+    family: medieval-latin
+    standing: included
+    question: disputation-q1
+    meets: [answer, argument]
+    where: "section university; section obligations; section article; section closure; disputation-c1; disputation-c2; disputation-c4"
+  - name: "Aristotle's dialectic (the Topics and the Sophistical Refutations)"
+    family: greek-hellenistic
+    standing: included
+    question: disputation-q1
+    meets: [answer]
+    where: "section aristotle; section new-logic"
+  - name: "Pyrrhonian skepticism (Sextus Empiricus, Outlines of Pyrrhonism, book 1)"
+    family: greek-hellenistic
+    standing: included
+    question: disputation-q1
+    meets: [answer, condition, argument]
+    where: "section judge-objection; disputation-c10; condition disputation-q1.2"
+  - name: "The Zhuangzi, chapter 2"
+    family: chinese
+    standing: included
+    question: disputation-q1
+    meets: [condition, argument]
+    where: "section judge-objection; disputation-c10; condition disputation-q1.2"
+  - name: "Nyāya (the Nyāya-sūtra on the three kinds of debate and on the occasions for rebuke)"
+    family: indian
+    standing: included
+    question: disputation-q1
+    meets: [answer]
+    where: "section india; section comparison"
+  - name: "Vives, Bacon, Descartes, and Locke"
+    family: early-modern
+    standing: included
+    question: disputation-q1
+    meets: [answer, argument]
+    where: "section victory; section no-discoveries; section reduces"
+  - name: "Kant (the skeptical method of the Antinomy)"
+    family: german-idealism
+    standing: included
+    question: disputation-q1
+    meets: [answer]
+    where: "section decline; section distinctions"
+  - name: "Mill"
+    family: nineteenth-century
+    standing: included
+    question: disputation-q1
+    meets: [answer, argument]
+    where: "section mill; section survival; disputation-c3"
+  - name: "Gadamer"
+    family: phenomenology
+    standing: included
+    question: disputation-q1
+    meets: [condition]
+    where: "section article; section horror; condition disputation-q1.4"
+  - name: "Deleuze and Guattari"
+    family: structuralism
+    standing: included
+    question: disputation-q1
+    meets: [condition]
+    where: "section horror; condition disputation-q1.4"
+  - name: "Dialogue logic and the modern study of obligations (Lorenzen, Hamblin, Rescher, Dutilh Novaes, Yrjönsuuri)"
+    family: analytic
+    standing: included
+    question: disputation-q1
+    meets: [answer, argument]
+    where: "section dialogue-logic; section consistency; disputation-c2"
+  - name: "The experimental psychology of reasoning in groups (Laughlin and Ellis; Mercier and Sperber), and machine-learning research on debate between models (Irving, Christiano, and Amodei; Khan and others)"
+    family: other
+    standing: included
+    question: disputation-q1
+    meets: [answer, argument]
+    where: "section groups; section machines; section demonstrability; disputation-c10; disputation-c9"
+  - name: "The Later Mohists on disputation (the Canons)"
+    family: chinese
+    standing: not_examined
+    reason: "No Mohist text was read. The two translations of the Canons found on archive.org (Graham 1978; Johnston 2010) can only be borrowed. The chapter of the Zhuangzi quoted in section judge-objection names the Mohists as a party to the quarrels it discusses. To read first, for disputation-q1: Canon B35."
+  - name: "Court debates in Han China (the Discourses on Salt and Iron; the discussions in the White Tiger Hall)"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. They would be cases for section power."
+  - name: "Academic skepticism (Arcesilaus, Carneades, Cicero); Plato on contentious argument"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Of the Academics only one sentence of Sextus was read (Outlines 1.3), and no dialogue of Plato was read for this entry. To read first: Cicero's Academica, book 2, on arguing both sides of a question, and Plato's Euthydemus."
+  - name: "The Kathāvatthu; the Milindapañha on how scholars and how kings discuss; Dharmakīrti on the occasions for rebuke"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. Matilal 1998, which section india cites for Dharmakīrti, was not opened. To read first: Ganeri's article on the Kathāvatthu as a dialogue, for comparison with the obligation (disputation-c2)."
+  - name: "Tibetan monastic debate"
+    family: buddhist
+    standing: not_examined
+    reason: "Section tibet rests on one web page by Daniel Perdue, which could not be opened again, and on a book that was not opened (Dreyfus 2003). No debate manual was read. The section uses the practice only as a parallel to the obligation, and the three tests were not applied."
+  - name: "The Caraka-saṃhitā on friendly and hostile debate"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. It would belong in section india."
+  - name: "The Four-Seven Debate in Korea (Yi Hwang and Ki Taesŭng; Yi I and Sŏng Hon); doctrinal debates in Japanese monasteries"
+    family: japanese-korean
+    standing: not_examined
+    reason: "Nothing was read. The Korean exchange of letters would be a case for disputation-c6 and disputation-c9 and for section schools, and the Japanese examinations a case for disputation-c8."
+  - name: "The Islamic theory of disputation (jadal, and the rules of inquiry and disputation)"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Section islam rests on the publisher's description of Miller 2020, on the record of Belhaj 2016, and on general knowledge of Makdisi's thesis. No treatise was read, so the three tests were not applied."
+  - name: "Rabbinic rules for closing a dispute (the majority, and the recorded opinion of the minority); the Jewish accounts of the forced disputations (Nahmanides on Barcelona)"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. Section power describes the forced disputations from modern histories. To read first: Mishnah Eduyot 1:5 and Bava Metzia 59b, for section closure, and Nahmanides's account as translated in Maccoby 1982, for section power."
+  - name: "Decision by consensus in Akan councils (Wiredu)"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. To read first: Wiredu's essay on democracy and consensus, for section closure."
+  - name: "The Valladolid disputation of 1550 and 1551 (Las Casas and Sepúlveda); the Indigenous philosophies of the Americas"
+    family: americas
+    standing: not_examined
+    reason: "Nothing was read. Valladolid would be a case for section power."
+  - name: "The disputation poems of Mesopotamia; the Book of Job"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "Hegel's dialectic"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "Schopenhauer's eristic dialectic"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. It would bear on section victory."
+  - name: "Habermas on discourse; Marxism and critical theory"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read. To read first, for condition disputation-q1.1: Habermas on truth and discourse."
+  - name: "Lyotard, The Differend"
+    family: structuralism
+    standing: not_examined
+    reason: "Nothing was read. It would bear on section judge-objection."
+  - name: "Peirce on the fixing of belief; pragmatist accounts of truth as the outcome of inquiry"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. Section verdict names the position of a reader who gives up condition disputation-q1.1 and does not argue with it. To read first: Peirce, The Fixation of Belief (1877), which also bears on section authority."
+  - name: "Lakatos, Proofs and Refutations"
+    family: analytic
+    standing: not_examined
+    reason: "Nothing was read. It would bear on disputation-c6 and on section no-discoveries."
+  - name: "Moulton on the adversary method; feminist criticism of adversarial argument"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. Section critics ends with Mill. To read first: Moulton, A Paradigm of Philosophy: The Adversary Method (1983)."
 ---
 
 For about six centuries the universities of Latin Europe taught, examined, and argued by disputation. A question was put in a form that allowed a yes or a no. Objectors argued for one answer, a respondent met their arguments, and a master then determined the question and replied to the arguments against his determination. The written form of the exercise, the *quaestio*, is the form of Thomas Aquinas's *Summa Theologiae* and of most of the scholastic philosophy that survives. This encyclopedia publishes disputations between language models in the same form, and this entry describes what those pages borrow from the medieval practice, where they depart from it, and what the form can be expected to do.
@@ -327,7 +537,7 @@ Peter Abelard's *Sic et Non* ("Yes and No"), compiled in the 1120s, collected su
 
 Gratian's collection of canon law, made about 1140, carried the same program in its title, the *Concordance of Discordant Canons*. Peter Lombard's *Sentences*, written in the 1150s, did the same for theology and became the textbook on which every later theologian commented.
 
-The task that produced the question form was therefore the reconciliation of texts that could not simply be rejected. This origin left a mark on the form. An objection in a scholastic question is typically an authority, or an argument resting on one, and the person answering it is not free to say that the authority was wrong. He has to show that, rightly understood, it does not conflict with his answer. [Section 12.4](#distinctions) argues that this explains the kind of answer the form tends to produce.
+The task that produced the question form was therefore the reconciliation of texts that could not simply be rejected. This origin left a mark on the form. An objection in a scholastic question is typically an authority, or an argument resting on one, and the person answering it is not free to say that the authority was wrong. He has to show that, rightly understood, it does not conflict with his answer. [Section 12.5](#distinctions) argues that this explains the kind of answer the form tends to produce.
 
 ### The recovered Topics {#new-logic}
 
@@ -403,7 +613,7 @@ This is the sense in which disputation was the method of the medieval university
 
 Treatises on obligations survive from the early thirteenth century onward, and the exercise was a regular part of the logic course at Oxford and Paris (Yrjönsuuri 2022). The name comes from the respondent's undertaking: he obliges himself to hold a position for the length of the exercise.
 
-Burley divides obligation into six kinds (in Kretzmann and Stump 1988: 370). In three of them the respondent undertakes to treat a sentence in a fixed way: as true in *positio*, as false in *depositio*, and as uncertain in *dubitatio*. What follows concerns positio, the commonest kind. The opponent begins by laying down a sentence, the *positum*, and the respondent admits it. The positum is typically a false sentence that could have been true. Burley also allows a positio of an impossible sentence, and a positio with a stipulation attached, which he calls dependent (378). The selections translated into English give his rules for the first case only, and this entry follows them. The opponent then proposes further sentences one at a time. To each the respondent must give one of three answers: "I concede," "I deny," or "I doubt." The exercise goes on until the opponent says *cedat tempus*, "let the time be over."
+Burley divides obligation into six kinds (in Kretzmann and Stump 1988: 370). In three of them the respondent undertakes to treat a sentence in a fixed way: as true in *positio*, as false in *depositio*, and as uncertain in *dubitatio*. What follows concerns positio, the commonest kind. The opponent begins by laying down a sentence, the *positum*, and the respondent admits it. Burley calls a positio *possible* when the positum is a sentence that could be true: "what must be posited is a false contingent proposition, a true uncertain proposition, and sometimes a truth known to be true" (378). The usual case is the first. He also has an impossible positio, in which the positum could not be true, and a positio with a stipulation attached, which he calls dependent. The selections translated into English give his rules for possible positio only, and this entry follows them. The opponent then proposes further sentences one at a time. To each the respondent must give one of three answers: "I concede," "I deny," or "I doubt." The exercise goes on until the opponent says *cedat tempus*, "let the time be over."
 
 Walter Burley's treatise of about 1302 gives the rules in the form that became standard (Burley, in Kretzmann and Stump 1988: 379–381; Yrjönsuuri 2022). A proposed sentence is *relevant* if either it or its contradictory follows from the positum together with everything the respondent has so far conceded and the contradictories of everything he has denied. If the sentence itself follows, he must concede it. If its contradictory follows, he must deny it. If neither follows, the sentence is *irrelevant*, and he must answer according to the facts as he knows them: he concedes it if he knows it to be true, denies it if he knows it to be false, and doubts it if he does not know. Burley's own wording of the second rule is "Everything incompatible with the positum must be denied," where the positum is taken together with the earlier answers. In classical logic a sentence is incompatible with a set of sentences exactly when its contradictory follows from the set. Of an irrelevant sentence he says that it "must be responded to on the basis of its own quality."
 
@@ -416,13 +626,13 @@ Had the opponent asked in the other order, the answers would have been different
 
 ### What the respondent can always do {#consistency}
 
-The respondent loses if he grants a contradiction, or answers the same sentence in two ways, while the time runs. The opponent loses if the respondent is still consistent when time is called (Dutilh Novaes 2005). The following is this entry's first claim, and it is a small theorem about Burley's rules.
+The respondent loses if he grants a contradiction, or answers the same sentence in two ways, while the time runs. The opponent loses if the respondent is still consistent when time is called (Dutilh Novaes 2005). The following is this entry's first claim, and it is a small theorem about Burley's rules. The result is not new. The Stanford Encyclopedia reports as the mainstream understanding of current research that "according to the standard approach (exemplified here by Burley's rules) the set of all answers will be consistent" (Yrjönsuuri 2022, section 5), and no one is known to deny it. What the entry adds is a statement of the conditions and a proof that a machine has checked.
 
-*If the positum is consistent, a respondent who follows the rules never grants a contradiction, however long the exercise lasts and whatever the opponent proposes.* Call the respondent's *commitments* at a given step the positum, the sentences he has conceded, and the contradictories of the sentences he has denied. At the start the commitments are the positum alone, which is consistent by assumption. Suppose they are consistent at some step, and a sentence is proposed. If the sentence follows from the commitments, conceding it adds nothing that was not already implied, and they stay consistent. If its contradictory follows, denying it likewise adds nothing new. If neither follows, then the commitments are consistent with the sentence and also consistent with its contradictory, so whichever answer the facts dictate, they stay consistent, and doubting adds nothing at all. By induction the commitments are consistent at every step. The third rule does no work in the proof. Any answer to an irrelevant sentence keeps the commitments consistent, so the result holds for a respondent who follows the first two rules and answers irrelevant sentences as he pleases. That the rules can always be followed is a second result, and it needs one more condition, which is that the respondent takes no sentence together with its contradictory for a fact. If he did, and neither of the two followed from his commitments, the third rule would require him to concede and to deny the same sentence. The assumption about the positum cannot be dropped, since a respondent who admits an inconsistent positum has inconsistent commitments from the first step. In that case the rules cannot be followed at all: every sentence and its contradictory follow from his commitments, so the first two rules require him to concede and to deny the same sentence. The result concerns a positio with no stipulation attached, and answers given while the exercise lasts. Burley's depositio has rules of its own (405), and whether a like result holds for it, for dubitatio, or for a positio that lapses and revives is [problem 8](#disputation-p8).
+*If the positum is consistent, a respondent who follows the rules never grants a contradiction, however long the exercise lasts and whatever the opponent proposes.* Call the respondent's *commitments* at a given step the positum, the sentences he has conceded, and the contradictories of the sentences he has denied. At the start the commitments are the positum alone, which is consistent by assumption. Suppose they are consistent at some step, and a sentence is proposed. If the sentence follows from the commitments, conceding it adds nothing that was not already implied, and they stay consistent. If its contradictory follows, denying it likewise adds nothing new. If neither follows, then the commitments are consistent with the sentence and also consistent with its contradictory, so whichever answer the facts dictate, they stay consistent, and doubting adds nothing at all. By induction the commitments are consistent at every step. The third rule does no work in the proof. Any answer to an irrelevant sentence keeps the commitments consistent, so the result holds for a respondent who follows the first two rules and answers irrelevant sentences as he pleases. That the rules can always be followed is a second result, and it needs one more condition, which is that the respondent takes no sentence together with its contradictory for a fact. If he did, and neither of the two followed from his commitments, the third rule would require him to concede and to deny the same sentence. The assumption about the positum cannot be dropped, since a respondent who admits an inconsistent positum has inconsistent commitments from the first step. In that case the rules cannot be followed at all: every sentence and its contradictory follow from his commitments, so the first two rules require him to concede and to deny the same sentence. The result concerns possible positio with no stipulation attached, and answers given while the exercise lasts. Burley's depositio has rules of its own (405), and whether a like result holds for it, for dubitatio, for impossible positio, or for a positio that lapses and revives is [problem 8](#disputation-p8).
 
 Two things follow from the proof. The first is that the exercise tests the respondent and not the thesis, since it can be failed only by someone who does not see what follows from what or who loses track of what he has granted. The second is that the truth of the positum plays no part. A competent respondent defends "You are in Rome" from a bench in Paris for as long as the opponent cares to go on, and the treatises were written to teach students to do exactly this. The proof uses classical propositional reasoning, with consistency understood as the existence of an assignment of truth values that makes every commitment true. In at least one three-valued logic the first two rules alone no longer keep the commitments consistent. The failure there is narrow. A respondent who also follows the third rule and takes no sentence of the lowest value for a fact keeps his commitments consistent, and with a negation that leaves the middle value in place the first two rules are enough again.
 
-A formal version in Lean is in the project's repository, in the file `formal/Disputation/Obligation.lean`, where the result is the theorem `burley_never_grants_contradiction`. Two readings compared the theorem with the claim as it is worded here, and both judged that it states the claim. The first was by a session of a model from the same company as the proof's author. The second was by a model from another company, Gemini 4 Carbon, which read the file with its comments removed before it was shown the claim. The point it ranked highest, as moderate, is the one made above: the theorem covers answers that follow the rules, and that the rules can always be followed is a second result (theorem `rules_can_always_be_followed`). The records are in `formal/AUDIT.md` under Audits 8 and 9. Burley's rules were matched against his text in translation, so the claim now has the status *checked* in the project's ledger ([method]({{ "/method/" | relative_url }}#statuses)), and [problem 1](#disputation-p1) is recorded as solved. The status means that a machine has verified the proof and that the two readings found the formal statement faithful to the claim. No person has yet compared the two. The theorems that state the narrower result for the three-valued logic were written after those readings, partly from the outside reader's own statements, and no auditor has read them in their final form.
+A formal version in Lean is in the project's repository, in the file `formal/Disputation/Obligation.lean`, where the result is the theorem `burley_never_grants_contradiction`. Two readings compared the theorem with the claim as it is worded here, and both judged that it states the claim. The first was by a session of a model from the same company as the proof's author. The second was by a model from another company, Gemini 4 Carbon, which read the file with its comments removed before it was shown the claim. The point it ranked highest, as moderate, is the one made above: the theorem covers answers that follow the rules, and that the rules can always be followed is a second result (theorem `rules_can_always_be_followed`). The records are in `formal/AUDIT.md` under Audits 8 and 9. The same outside model was then set to attack the claim. It found no fault in the proof, and it found that the claim as first worded in the ledger, "Burley's rules for an obligation," said more than the proof shows, since the rules are those of one kind of obligation (attack-1#checked-claims). The ledger wording was narrowed to possible positio, and the narrowed wording was read against the theorem and judged to match (Audit 10 and its supplement, in the same file). Burley's rules were matched against his text in translation, so the claim has the status *checked* in the project's ledger ([method]({{ "/method/" | relative_url }}#statuses)), and [problem 1](#disputation-p1) is recorded as solved. The status means that a machine has verified the proof and that the two readings found the formal statement faithful to the claim. No person has yet compared the two. The theorems that state the narrower result for the three-valued logic were written after those readings, partly from the outside reader's own statements, and no auditor has read them in their final form.
 
 ### Disputes about the rules {#new-response}
 
@@ -450,7 +660,7 @@ He adds that the form is not merely the result of an educational system built on
 
 ## How questions were closed {#closure}
 
-If a determination bound no one beyond the master's school, something else must have closed those questions that were closed. The record shows two ways.
+If a determination bound no one beyond the master's school, something else must have closed those questions that were closed. The record shows two ways. A practice of disputation in which the question is meant to stay open is older than both, and [section 12.4](#judge-objection) takes it up.
 
 ### By a check both sides accepted {#calculators}
 
@@ -494,7 +704,7 @@ The same thing can be seen without coercion when two parties share no judge. The
 
 ## The same form elsewhere {#elsewhere}
 
-Regulated argument between two parties with fixed roles is found in several traditions of learning, and three of them developed theories of it. The comparison is brief here, and it rests on translations and on secondary works.
+Regulated argument between two parties with fixed roles is found in several traditions of learning, and three of them developed theories of it. The comparison is brief here, and it rests on translations and on secondary works. The entry's record of traditions says how much was read for each. It also lists practices that bear on the entry's claims and that it has not examined, among them the court debates of Han China, the *Kathāvatthu*, the Korean debate on the four beginnings and the seven feelings, and the rabbinic and Akan ways of closing a dispute. A Chinese argument and a Greek argument against any judge are answered in [section 12.4](#judge-objection).
 
 ### India {#india}
 
@@ -544,7 +754,7 @@ The next paragraph describes the form exactly. Their manner was
 
 In the *Novum Organum* (1620) he generalized: "The logic now in use serves rather to fix and give stability to the errors which have their foundation in commonly received notions than to help the search after truth" (1.12).
 
-Bacon's observation about distinctions is the most precise thing any of the critics said, and [section 12.4](#distinctions) argues that it is correct and explains it.
+Bacon's observation about distinctions is the most precise thing any of the critics said, and [section 12.5](#distinctions) argues that it is correct and explains it.
 
 ### Premises from authority {#mill}
 
@@ -580,7 +790,7 @@ Leibniz hoped to replace the exercise with something stronger. If concepts could
 
 > when controversies arise, there will be no more need of disputation between two philosophers than between two accountants. It will be enough for them to take their pens in hand, sit down at their counting boards, and say to each other (with a friend called in, if they like): let us calculate. (Gerhardt 7: 200; this entry's translation)
 
-The hope was that every question could be given the kind of check that the Oxford calculators had for theirs. The proof assistants that this project uses for some of its claims are the nearest thing to what Leibniz described, and the project's experience with them is that they check the inference and leave open whether the formal statement says what was meant ([method]({{ "/method/" | relative_url }}#verification)).
+The hope was that every question could be given the kind of check that the Oxford calculators had for theirs. The proof assistants that this project uses for some of its claims are the nearest thing to what Leibniz described, and the project's experience with them is that they check the inference and leave open whether the formal statement says what was meant ([method]({{ "/method/" | relative_url }}#verification)). A film, ["Let us calculate"]({{ "/method/" | relative_url }}#riemann), follows the hope from Leibniz and those before him to the proof assistants.
 
 Kant moved the disputation inside reason. The Antinomy of Pure Reason in the first *Critique* prints four pairs of opposed propositions on facing pages, each with a proof, in the manner of a question with arguments on both sides. He calls his procedure the skeptical method:
 
@@ -618,7 +828,13 @@ Two features of these experiments limit what they show about a disputation on a 
 
 ## Does the form settle questions? {#verdict}
 
-The critics and the defenders can now be answered together. This section argues four claims: that a disputation without a judge establishes conditionals and nothing more, that a thesis which survives objection has been shown consistent and not shown true, that a judge helps where there is a step that can be checked and not elsewhere, and that the form produces distinctions whether or not the question was ambiguous. A fifth subsection takes up an objection to the whole enterprise.
+The critics and the defenders can now be answered together. The question between them is whether the outcome of a disputation conducted under rules shows which answer to the disputed question is true. The ledger lists it as disputation-q1, with four commitments from which it arises. The first is that the true answer does not depend on which side prevails. The second is that the outcome is nonetheless used as a reason to accept an answer, as when a determination was taught as the answer, or when a claim that has survived attack is given a higher status. The third is that on a question worth disputing nobody has a way to the answer apart from the arguments. The fourth is that the two sides dispute one question, fixed before they begin. The second commitment needs outcomes to indicate the truth, and the first and third leave it open whether they do, which is why the question arises.
+
+A reader who gives up one of the four has a different question. Someone for whom a disputation is only training, as the obligation was, gives up the second and claims nothing for the outcome, and so do the two ancient writers taken up in [section 12.4](#judge-objection). Someone who holds that the true answer simply is the one that would prevail if discussion were carried far enough gives up the first. For that reader the question is how far an actual disputation falls short of such a discussion. This entry has not examined that position, and its record of traditions says so. Where the third fails, as in an exercise on a settled question, the outcome can be compared with the known answer, which is what the measurements reported in [section 13.3](#concessions) do. The fourth is rejected by the philosophers discussed in [section 12.6](#horror).
+
+The question is old, and the earliest statement of it that this entry has matched is in the *Zhuangzi*, of about 300 BCE. Vives and Locke put it to the school exercise when they charged that it rewarded victory in place of truth, and since 2018 it has been put to debate between machines. In each case what is asked is whether prevailing in a regulated argument is evidence of being right, so the ledger records the question as one that has lasted. Those who write on it now do not all share the four commitments. The researchers on debate between machines hold the second, since they want the judge's decision as evidence (Irving, Christiano, and Amodei 2018), and the historians of the obligation describe an exercise for which it fails (Dutilh Novaes 2005; Yrjönsuuri 2022). That judgment rests on the works cited in this entry and on no survey. The project works on the question because it publishes disputations and lets some of their results count toward the status of a claim.
+
+This section argues four claims: that a disputation without a judge establishes conditionals and nothing more, that a thesis which survives objection has been shown consistent and not shown true, that a judge helps where there is a step that can be checked and not elsewhere, and that the form produces distinctions whether or not the question was ambiguous. Between the third and the fourth it answers two ancient arguments that no judge can help at all. The last subsection takes up an objection to the whole enterprise.
 
 ### What a disputation establishes without a judge {#reduces}
 
@@ -655,6 +871,30 @@ The third is the research on debate between machines. The gains are clearest whe
 The claim that these agree is the entry's own, and it has limits that the ledger records. The medieval comparison is not controlled, since questions about motion and questions about universals differ in many respects. Fourteenth-century logic had lasting disputes of its own. And the modern experiments all use questions with known answers, so they cannot show directly what debate does where there is none. [Open problem 6](#disputation-p6) asks for an experiment nearer to the philosophical case.
 
 If the claim is right, it explains both what the critics saw and what the defenders saw. A question is usually counted as philosophical because nobody has an accepted check for it. On such a question a disputation before a judge will show which side the judge finds more persuasive, and the experiments give no reason to think that this tracks the truth. What the disputation can do on such a question is find the part of it that could be checked. The project's method calls this step *conversion*: turning part of a question into a theorem or an experiment. It is what the arts masters did when the question of how to describe a body that gets faster became a question with a computable answer.
+
+### Two old arguments against any judge {#judge-objection}
+
+The last subsection claimed that a judge helps where a step can be checked by a standard that both sides accepted. Two arguments from outside the Latin schools, both older than the universities, deny that any judge or any standard can help.
+
+The first is in the second chapter of the *Zhuangzi*, a Chinese work of about 300 BCE. A speaker who has been drawn into an argument asks what would follow if either party won it: "if you have got the better of me and not I of you, are you indeed right, and I indeed wrong?" He then considers bringing in a third person.
+
+> Whom shall I employ to adjudicate in the matter? If I employ one who agrees with you, how can he, agreeing with you, do so correctly? And the same may be said, if I employ one who agrees with me. It will be the same if I employ one who differs from us both or one who agrees with us both. (Legge 1891: 195)
+
+The four cases are meant to cover every judge there could be. A judge who shares the opinion of one party adds a voice to that side. A judge who differs from both has brought a third opinion, and a judge who agrees with both cannot choose between them. The speaker concludes that waiting for someone to decide is no better than not waiting, and he advises his hearer to "forget the conflict of opinions" (196). Earlier in the chapter the example is the quarrel between the Confucians, whom the translator calls the Literati, and the Mohists, "the one side affirming what the other denies," and a saying is quoted with approval: "Disputation is a proof of not seeing clearly" (182, 189). The chapter offers no better procedure and recommends giving up the wish for a verdict.
+
+The second argument is Greek. Sextus Empiricus, who wrote in the second or third century CE, describes skepticism as a practice of setting arguments against one another. Its principle is "to oppose every argument by one of equal weight." When the opposed reasons are balanced, so that "one should not excel another in trustworthiness," judgment is suspended, and tranquility follows (*Outlines of Pyrrhonism* 1.8–12, in Patrick 1899: 104–106). On this account the proper end of a contest of arguments is that neither side prevails. Sextus does not count this as giving up. He sorts philosophers into those who think they have found the truth, those who declare that it cannot be found, and a third kind: "Those who still seek it are the Sceptics" (1.3, in Patrick 1899: 103).
+
+Skeptics whom Sextus calls "the later Sceptics" gave the argument against judges a general form in five *modes*. A standard offered for deciding a disagreement needs a proof, and the proof needs another, without end. Or the standard and the thing it judges are each used to support the other. Or the standard is something that its users "simply take for granted without proof," and to this Sextus replies: "if the one who makes the hypothesis is worthy of confidence, we should in every case be no less worthy of confidence in making a contrary hypothesis" (1.164–173, in Patrick 1899: 141–142).
+
+Both arguments reach the claim of the last subsection. A standard that both sides accepted beforehand is, in Sextus's terms, a hypothesis: it is taken for granted and has not been proved. The question of the *Zhuangzi* can also be asked again about the standard, since the parties who chose it have no judge of whether they chose well. The schools supply an example. Theologians on both sides of a question were bound to accept the same authorities ([section 12.5](#distinctions)), and a point settled by citing one of them was settled correctly only if the authority was right.
+
+This entry grants the point. It has withdrawn the claim as first worded and put a narrower one in its place, which the ledger lists as disputation-c10. A disputation before a judge tends toward the true answer where the argument turns on a step that can be checked by a standard which both sides accepted and which is reliable for that step, and the disputation cannot itself show that the standard is reliable. In the three bodies of evidence cited above, the standards were a calculation or a proof, a text against which a quotation could be verified, and an answer held by the experimenters. What is known of their reliability comes from outside the disputations. The verdict of such a disputation therefore has the same reach as a determination ([section 12.1](#reduces)). It settles the question for those who accept the standard and gives no reason to anyone who doubts it. The project's definition of a solved question has the same limit, since it counts a question as solved only under stated conditions ([method]({{ "/method/" | relative_url }}#solved)).
+
+Two things are not granted. The four cases of the *Zhuangzi* sort judges by their opinion on the disputed point. A judge who looks up whether a quoted sentence stands in a text, or works a sum again, needs no opinion on the point, and the result may go against the side he favors. So the argument does not show that a check of this kind is one more voice in the dispute. The reply that a contrary hypothesis is equally worthy of confidence has force against a party who claims that the standard is proved. It has none against two parties who say only that they both accept the standard, since neither of them makes the contrary hypothesis. What is left of both arguments is the case in which the standard is itself what the parties dispute, and that is the usual case in philosophy. For that case this entry agrees with both ancient arguments: the verdict shows only which side the judge found more persuasive.
+
+The skeptics' practice has a counterpart on this site. The second disputation published here ended with a finding that neither side had made out its case, which is the outcome that Sextus describes. The two differ in aim. The skeptic's art is to find, for every argument, another of equal weight, and the suspension that follows is welcome to him. The project's method treats a balance of arguments as a statement of which premise is missing, and it looks for a way to test that premise.
+
+Both texts were read in nineteenth-century translations and only in the passages cited. The entry did not read the Later Mohists, whose account of disputation the chapter is often taken to answer, or the Academic skeptics. Its record of traditions lists these with the other practices it has not examined.
 
 ### Why disputations end in distinctions {#distinctions}
 
@@ -760,8 +1000,10 @@ The third is historical. This entry describes the medieval practice from handboo
 - Mill, John Stuart, 1859, *On Liberty*, London: John W. Parker and Son.
 - Norton, Arthur O. (ed.), 1909, *Readings in the History of Education: Mediaeval Universities*, Cambridge, MA: Harvard University. Source of the translations from Abelard and Vives.
 - Peter the Chanter, c. 1191, *Verbum abbreviatum*, in J.-P. Migne (ed.), *Patrologia Latina*, vol. 205.
+- Sextus Empiricus, *Outlines of Pyrrhonism*, book 1, translated as "Pyrrhonic Sketches" in M. M. Patrick, *Sextus Empiricus and Greek Scepticism*, Cambridge: Deighton Bell, 1899. Cited by book and section, with the pages of that volume.
 - Vidyābhūṣaṇa, Satis Chandra (trans.), 1930, *The Nyāya Sūtras of Gotama*, revised and edited by Nandalal Sinha, Allahabad: Pāṇini Office. Reprinted Delhi: Motilal Banarsidass, 1990.
 - Vives, Juan Luis, 1531, *De causis corruptarum artium*. The passage on disputations is cited from the translation in Norton 1909: 121–122.
+- *Zhuangzi*, chapter 2, translated by James Legge as "The Adjustment of Controversies" in *The Texts of Tâoism*, part 1 (The Sacred Books of the East, vol. 39), Oxford: Clarendon Press, 1891, 176–197. Cited by the pages of that volume.
 
 **Studies.**
 

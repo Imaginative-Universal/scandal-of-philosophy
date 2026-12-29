@@ -1,0 +1,8 @@
+# Whether a claim counts as denied by someone, where its "denied_by" says more than "nobody" and only a reader can tell.
+# Every claim whose "denied_by" says "(not yet matched" must be in one of the lists; scripts/check_entries.rb tests this.
+# not_counted: no matched quotation shows that anyone denies the claim's main assertion.
+# counted: a matched quotation shows it, although another one is still open.
+not_counted: [truth-c1, language-and-truth-c30, consciousness-c31, external-world-c24, external-world-c23, justice-c7]
+counted: [language-and-truth-c39]
+# in_part: a matched quotation denies something in the claim, and nobody is shown to deny its main assertion. Not counted as progress.
+in_part: [consciousness-c32, language-and-truth-c37, functionalism-c15, transcendental-idealism-c17, transcendental-idealism-c18, transcendental-idealism-c19, phenomenology-c24, justice-c10, self-knowledge-c8, self-knowledge-c10]

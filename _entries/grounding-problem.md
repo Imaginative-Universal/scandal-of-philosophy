@@ -4,7 +4,7 @@ slug: grounding-problem
 summary: "A language model learns from text alone. This entry asks whether its words and internal states are about the world, reviews the arguments and the evidence to the end of 2026, and argues that grounding is four relations, of which such a system has two."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -91,16 +91,74 @@ positions:
     stance: "Text-trained states can acquire functions that involve the world."
     reply: Answers Harnad
     section: teleosemantics
+  - author: Augustine
+    work: De Magistro
+    year: 389
+    stance: "A sign teaches nothing to someone who does not already know the thing."
+    section: earlier-forms
+  - author: Leibniz
+    work: Meditations on Knowledge, Truth, and Ideas
+    year: 1684
+    stance: "Most thinking puts signs in place of ideas, and it can hide a contradiction."
+    section: earlier-forms
+  - author: Locke
+    work: An Essay Concerning Human Understanding
+    year: 1690
+    stance: "Names of simple ideas cannot be learned from words, and names of complex ideas can."
+    section: earlier-forms
+  - author: Berkeley
+    work: Alciphron
+    year: 1732
+    stance: "Words can be significant without calling up ideas, as counters stand for money."
+    section: earlier-forms
+  - author: Peirce
+    work: On the Algebra of Logic
+    year: 1885
+    stance: "A notation needs general signs, indices, and icons, and no description picks out the actual world."
+    section: earlier-forms
+  - author: Wittgenstein
+    work: Philosophical Investigations
+    year: 1953
+    stance: "Pointing explains a word only to someone who already knows its role in the language."
+    reply: Rejects Augustine
+    section: earlier-forms
   - author: Haugeland
     work: Having Thought
     year: 1998
     stance: "A system for which nothing is at stake understands nothing."
     section: objections
+questions:
+  - id: grounding-problem-q1
+    question: "Are the words and internal states of a system trained only on text about the world?"
+    conditions:
+      - "The system writes fluent and largely accurate text, which its readers take as saying things about the world (granted on all sides since about 2020)."
+      - "A word or a state is about a thing only through some relation in which it stands to that thing, and neither its form nor its relations to other signs are enough (Harnad 1990; Putnam 1981: 10–12; denied by Piantadosi and Hill 2022)."
+      - "Training on text relates a system to things only by way of the text (Bender and Koller 2020; granted by their critics, who dispute what follows from it)."
+    held: disputed
+    outcome: open
+    topic: [meaning, machine-thinking]
+    dated: "Bender and Koller (2020) for systems trained on text. Harnad (1990) had put it for symbol systems, and Putnam (1981: 10–12) for a machine that only converses."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+  - id: grounding-problem-q2
+    question: "Can someone learn what a word signifies from other words alone, with no acquaintance with the thing signified?"
+    conditions:
+      - "A word is a sign, and to know a word is to know what it is a sign of (Augustine, De Magistro 10.33 to 11.36)."
+      - "What some words signify can be known only by perceiving it. Augustine holds this of the things named, and Locke of the simple ideas of sense (Essay 3.4.11)."
+    held: disputed
+    outcome: open
+    topic: [meaning]
+    dated: "Augustine, De Magistro (389), 10.33 to 11.37. Locke, An Essay Concerning Human Understanding (1690), 3.4.5 to 3.4.12, asks it of the names of simple ideas."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
 claims:
   - id: grounding-problem-c1
     claim: "\"Grounding\" has been used for four distinct relations (inheritance, structure, anchoring, and answerability), and the dispute over whether language models are grounded is in part verbal, because the negative arguments turn on the last two and the positive replies establish the first two."
     level: 5
     status: claimed
+    answers: grounding-problem-q1
     withdrawn: true
     premises:
       - "The four relations can be had separately: a printed encyclopedia has inheritance alone, a thermostat has anchoring and answerability without inheritance, and a bare language model has inheritance and partial structure without the other two."
@@ -116,19 +174,21 @@ claims:
     claim: "The words in a text-trained model's output have their public referents by inheritance, and a system can defer to its community for every word it uses and still inherit reference."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "Kripke and Putnam: reference by deference requires only that someone in the chain of use have dealings with the thing that are not themselves deferential."
       - "The work done by Kripke's condition that the receiver of a name intend to use it as its source did is to exclude deviant use."
       - "Training on the prediction of text selects for using each word as the community has used it."
     section: deference
     objections:
-      - "Every human case that supports deference is partial. No human speaker defers for every word."
+      - "Every human case that supports deference is partial. No human speaker defers for every word. The nearest case, the knowledge that people blind from birth have of color and appearance, is partial too (Kim, Elli, and Bedny 2019)."
       - "Kripke's condition may require an intention as such, and not only something that does the same work."
       - "Baggio and Murphy (2026): the account does not extend to indexical words, which require a position in a situation."
   - id: grounding-problem-c3
     claim: "Putnam's two reasons for denying reference to his conversing machine conflict with his own account of reference by deference."
     level: 3
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "Putnam (1981: 10–12): the machine does not refer, because it has no language entry or exit rules and is insensitive to the continued existence of the things it talks about."
       - "Putnam (1975): a speaker who cannot recognize elms refers to elms by deferring to others."
@@ -139,6 +199,7 @@ claims:
     claim: "A bare text-trained model cannot originate reference by acquaintance to anything outside its context. It can originate reference by description in inherited terms, and by acquaintance with what is in its context."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "To originate reference by acquaintance a system must encounter the thing."
       - "A bare model encounters nothing except the text in its context."
@@ -151,6 +212,7 @@ claims:
     claim: "Some internal states of language models represent what a text is about and do not represent any feature of the text (the argument from constancy)."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "If a state represented only a feature of text, there would be some feature of form that the state follows."
       - "Some states hold constant across languages, across descriptions with no word in common, across text and image, and in a toy case across a renaming of the whole vocabulary (Templeton et al. 2024; Lindsey et al. 2025; Chawla et al. 2026)."
@@ -165,10 +227,11 @@ claims:
     claim: "A predictor trained on text from many authors has reason to represent how things are separately from who is speaking, and current models do so in part, so that some of their states are about the world and not about talk of the world (the argument from common cause)."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "What many authors write overlaps because they describe the same things."
       - "A predictor under pressure to compress does better by representing the common subject matter once and each author's standpoint separately."
-      - "Models represent properties of authors, hold apart what is so in a story and what a character believes, and carry directions for truth that can differ from what the model says (Joshi et al. 2024; Zhu, Zhang, and Wang 2024; Marks and Tegmark 2024)."
+      - "Models represent properties of authors, hold apart what is so in a story and what a character believes, and carry directions for truth from which the correct verdict can be read while the model voices a falsehood (Joshi et al. 2024; Zhu, Zhang, and Wang 2024; Marks and Tegmark 2024; Nelson and Shiller 2026)."
       - "A state that stays fixed across speakers, and against which what speakers say is marked right or wrong, functions as a representation of how things are."
     section: common-cause
     depends_on: [grounding-problem-c5]
@@ -176,10 +239,13 @@ claims:
       - "The second premise is asserted and has not been proved for corpora of natural language."
       - "Representations of truth in current models are plural and shift under social pressure (Ying et al. 2026; Poulis et al. 2026)."
       - "What stays fixed across speakers may be a shared practice of correction, and not a world."
+      - "Steele, Wen, and Han (2026): in stories given in the prompt, the part of a model's state that controls which value is reported bears no mark of belief or reality, and the separation lies in routing at the question, with reality as the default frame. No state has been found that carries how things are in a code of its own. The entry replies that a default frame is all that any believer has. The reply is untested for facts learned in training (grounding-problem-p7)."
+      - "Nelson and Shiller (2026): in the late layers of two models most of what a truth direction carries is the answer the model is about to give, and altering the remaining signal of conflict changes few answers. The third premise is weaker than it was when the claim was first made."
   - id: grounding-problem-c7
     claim: "Structure and inheritance together suffice for a model's state to be about a particular actual thing, which answers the permutation worry as it applies to language models."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "Structure fixes how the things represented are related to one another, and permuted interpretations preserve it."
       - "The history of the corpus connects the model's words with particular things, and permuted interpretations do not share that history."
@@ -188,10 +254,12 @@ claims:
     depends_on: [grounding-problem-c2, grounding-problem-c6]
     objections:
       - "Putnam's reply that a causal constraint only adds more theory is answered here only through Lewis."
+      - "Peirce (1885: 181–182): no description distinguishes the actual world from an imagined one, so general signs and likenesses of structure do not say which world is the subject. The entry replies that inherited names carry a real connection with their bearers at second hand."
   - id: grounding-problem-c8
     claim: "A bare text-trained model has no anchoring except to its own context and no answerability, so the thesis that it is grounded as a human speaker is grounded is false."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "A bare model receives nothing but the text in its context and has no clock."
       - "Nothing that happens after training changes the states of a bare model."
@@ -199,10 +267,12 @@ claims:
     section: components
     objections:
       - "The context of a conversation may be a genuine here and now, in which case a deployed model has more anchoring than this allows."
+      - "Leibniz (1684): most human thinking puts signs in place of ideas, so a human speaker is often placed as the model is with respect to a given word. The entry replies that Leibniz and Berkeley both require a standing possibility of exchanging the signs for what they signify, and that a bare model lacks it."
   - id: grounding-problem-c9
     claim: "A population of text generators that learn only from one another loses the information it began with, so the content of a corpus is maintained from outside the production of text from text."
     level: 1
     status: claimed
+    answers: [grounding-problem-q1, language-and-truth-q1]
     premises:
       - "Shumailov et al. (2024): when each generation is trained only on the output of the one before, rare material is lost first, and the distribution then narrows."
       - "Gerstgrasser et al. (2024) and Kazdan et al. (2025): the error stays bounded when the original data are kept alongside the generated data."
@@ -213,6 +283,7 @@ claims:
     claim: "With respect to the four relations a text-trained model is the reverse of Putnam's brain in a vat: the brain has anchoring and answerability to the wrong things, and the model has neither and inherits reference to the right things."
     level: 1
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "Putnam (1981): the words of a brain in a vat, if they refer, refer to the states of the computer with which it is in causal contact."
       - "A bare model has inheritance (claim 2) and lacks anchoring and answerability (claim 8)."
@@ -222,6 +293,7 @@ claims:
     claim: "The evidence from language models supports the thesis that differential structure carries sense, and counts against the thesis that a system of signs is closed on itself."
     level: 1
     status: claimed
+    answers: [language-and-truth-q1, grounding-problem-q1]
     premises:
       - "A system trained only on the distribution of signs acquires much of the network of inference and similarity among expressions."
       - "Structure learned from one language matches structure learned separately from another, and matches coarsely the structure learned from images (Conneau et al. 2018; Huh et al. 2024; Koepke et al. 2026)."
@@ -236,6 +308,7 @@ claims:
     claim: "\"Grounding\" has been used for four distinct relations (inheritance, structure, anchoring, and answerability), and the dispute over whether language models are grounded is in part verbal, because the negative arguments of Harnad, Putnam, and Bender and Koller turn on the last two and the positive replies of Mandelkern and Linzen, Piantadosi and Hill, and Mollo and Millière establish the first two."
     level: 5
     status: claimed
+    answers: grounding-problem-q1
     premises:
       - "The four relations can be had separately: a printed encyclopedia has inheritance alone, a thermostat has anchoring and answerability without inheritance, and a bare language model has inheritance and partial structure without the other two."
       - "Harnad's, Putnam's, and Bender and Koller's arguments each cite the lack of perception, action, or correction, which are matters of anchoring and answerability."
@@ -247,6 +320,7 @@ claims:
       - "The four may not be exhaustive in another way. Conscious experience may be a further condition, and then every verdict here is conditional."
       - "A critic may hold that reference itself requires anchoring, so that inheritance without anchoring is not reference. The reply given rests on the theory of deference, which that critic can reject."
       - "All four relations concern representation. What a model's words do as acts depends on arrangements outside the model that take them up, and the four do not cover it (deleuze-guattari-c7)."
+      - "Three of the four were separated before. Peirce (1885: 180–182) divided signs into those that signify by convention, by a real connection, and by likeness of structure, and argued that a notation needs all three. What is new here is answerability and the use of the division on this dispute."
 problems:
   - id: grounding-problem-p1
     question: "Does altering a model's representation of how things are change its predictions for every speaker, while altering its representation of one speaker's standpoint changes its predictions for that speaker only?"
@@ -284,11 +358,116 @@ problems:
     test: "A passage in Putnam (1975), Putnam (1981) or his later replies that states such a condition, or a search of those texts that finds none."
     bears_on: [grounding-problem-c3]
     status: open
+  - id: grounding-problem-p7
+    question: "For facts that a model learned in training, are the model's default view and a character's contrary belief carried by one value code under different routing, as Steele, Wen, and Han (2026) found for stories given in the prompt?"
+    kind: experiment
+    test: "Interchange interventions of their kind on prompts in which a character is said to believe the opposite of a fact the model knows from training. If a subspace found from questions about the character's belief moves answers about the fact as strongly, the code is shared and the default view has no states of its own. If it does not, the default view is carried separately."
+    bears_on: [grounding-problem-c6]
+    status: open
+traditions:
+  - name: "Analytic philosophy of language and mind: Searle, Putnam, Harnad, Kripke, Burge, Lewis, Davidson, and the theories of conceptual role and of representation by function"
+    family: analytic
+    standing: included
+    question: grounding-problem-q1
+    meets: [answer, argument]
+    where: "section symbols-to-vectors; section putnams-machine; section permutation; section replies; section constancy; grounding-problem-c2; grounding-problem-c3; grounding-problem-c5"
+  - name: "Wittgenstein on ostensive definition"
+    family: analytic
+    standing: included
+    question: [grounding-problem-q1, grounding-problem-q2]
+    meets: [argument]
+    where: "section earlier-forms"
+  - name: "Phenomenology after Heidegger: Dreyfus and Haugeland on what is at stake for a system, with Gadamer and Merleau-Ponty"
+    family: phenomenology
+    standing: included
+    question: grounding-problem-q1
+    meets: [answer, argument]
+    where: "section objections; section components; grounding-problem-c12"
+  - name: "Distributional linguistics (Harris, Firth) and the structuralist thesis that differences among signs carry sense"
+    family: structuralism
+    standing: included
+    question: grounding-problem-q1
+    meets: [answer]
+    where: "section conceptual-role; section language-and-truth; grounding-problem-c11"
+  - name: "Deleuze and Guattari on what words do as acts"
+    family: structuralism
+    standing: included
+    question: grounding-problem-q1
+    meets: [argument]
+    where: "section four-questions; grounding-problem-c12"
+  - name: "Kant on objectivity as what stays the same across presentations, by way of Strawson, and the Refutation of Idealism"
+    family: german-idealism
+    standing: included
+    question: grounding-problem-q1
+    meets: [argument]
+    where: "section common-cause; section external-world"
+  - name: "Augustine, On the Teacher"
+    family: medieval-latin
+    standing: included
+    question: grounding-problem-q2
+    meets: [answer, argument]
+    where: "section earlier-forms"
+  - name: "Locke on the names of simple ideas, Leibniz on blind thought, and Berkeley on words without ideas"
+    family: early-modern
+    standing: included
+    question: [grounding-problem-q2, grounding-problem-q1]
+    meets: [answer, argument]
+    where: "section earlier-forms; grounding-problem-c8"
+  - name: "Peirce's division of signs into icons, indices, and tokens"
+    family: pragmatism
+    standing: included
+    question: grounding-problem-q1
+    meets: [argument]
+    where: "section earlier-forms; section common-cause; grounding-problem-c7; grounding-problem-c12"
+  - name: "Nyāya on the speaker's intention, in Viśvanātha's manual"
+    family: indian
+    standing: included
+    question: grounding-problem-q1
+    meets: [answer, argument]
+    where: "section octopus"
+  - name: "Advaita Vedānta on the purport of a sentence, in Dharmarāja's manual"
+    family: indian
+    standing: included
+    question: grounding-problem-q1
+    meets: [answer, argument]
+    where: "section octopus"
+  - name: "Mīmāṃsā on the meaning of a text that has no author"
+    family: indian
+    standing: not_examined
+    reason: "Nothing by a Mīmāṃsā author was read. The two manuals read for the section on the octopus argue over a Vedic text recited by someone who does not know its sense, which is a neighboring case. Śabara's commentary on Mīmāṃsā-sūtra 1.1.5 is the first text to read."
+  - name: "Dharmakīrti on concepts, perception, and exclusion"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. The check of traditions lists him as bearing on grounding-problem-c12. The Pramāṇavārttika, with Dunne's study of it (2004), is the first to read."
+  - name: "Yoruba distinctions between knowing and believing, as reported by Hallen and Sodipo"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read, because no copy could be opened. Hallen and Sodipo, Knowledge, Belief, and Witchcraft (1986), is the first to read. The check of traditions lists it as bearing on the difference between inheritance and anchoring."
+  - name: "Vygotsky on concepts learned from definitions"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read. Thought and Language (1934), chapter 6, is the first to read."
+  - name: "Ibn Ṭufayl, Ḥayy ibn Yaqẓān"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. The check of traditions lists the book as bearing on grounding-problem-c10."
+  - name: "Quine on the indeterminacy of translation"
+    family: analytic
+    standing: not_examined
+    reason: "Word and Object (1960), chapter 2, was not read for this entry. The check of traditions lists it with Wittgenstein as bearing on grounding-problem-c4."
+  - name: "Studies of the language of blind children: Landau and Gleitman"
+    family: other
+    standing: not_examined
+    reason: "Language and Experience (1985) could not be opened. The entry uses a later study of blind adults (Kim, Elli, and Bedny 2019)."
+  - name: "The ancient Near East; ancient Greek and Hellenistic philosophy; the Chinese schools; Japanese and Korean philosophy; the philosophies of the Americas; nineteenth-century philosophy; feminist philosophy"
+    family: [ancient-near-east, greek-hellenistic, chinese, japanese-korean, americas, nineteenth-century, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, and the check of traditions names no candidate among them."
 ---
 
 A large language model is trained to predict text. In its basic form it has no senses and no body, and everything it has been given consists of words that other people wrote.[^bare] The grounding problem for language models asks whether the words such a system produces, and the states inside it that produce them, are about anything. Does "Paris" in its output refer to Paris? Does some pattern of activity inside it represent the city, or the fact that the city is the capital of France? The alternative is that the system deals only in the forms of words, and that whatever meaning its output has is supplied by its readers.
 
-The problem is older than the systems. John Searle (1980) and Stevan Harnad (1990) posed it for programs that manipulate symbols. Hilary Putnam (1981) described a machine that converses perfectly about apples and has no connection with apples, in a passage that anticipates the present debate closely. What is new is that there are now systems to which these arguments apply, and that the inside of such a system can be examined. Questions that for forty years were decided by intuitions about imagined cases can now be decided, in part, by experiment.
+The problem is older than the systems. John Searle (1980) and Stevan Harnad (1990) posed it for programs that manipulate symbols, and a question of the same shape about people goes back to Augustine ([section 1.4](#earlier-forms)). Hilary Putnam (1981) described a machine that converses perfectly about apples and has no connection with apples, in a passage that anticipates the present debate closely. What is new is that there are now systems to which these arguments apply, and that the inside of such a system can be examined. Questions that for forty years were decided by intuitions about imagined cases can now be decided, in part, by experiment.
 
 This entry sets out the arguments on both sides and reviews the evidence as it stood at the end of 2026. It then takes a side. Its claim is that "grounding" names four relations that in human beings are always found together: the inheritance of reference from a community of speakers, an internal structure that models the world, an anchoring to one's own time and place, and answerability to how things are. A model trained on text has the first two, in a degree that can be measured, and it lacks the last two until it is placed in a larger system that supplies them. The entry argues that both the standard negative answer and the standard positive answer go wrong by treating the four as one. Sections 1 to 4 report the literature, and the entry's own assessments are marked where they occur. Sections 5 and 6 are the entry's own argument. The entry supports the entries on [the external world](external-world) and on [language and truth](language-and-truth), which rely on its conclusions.
 
@@ -335,6 +514,22 @@ The classical formulations treat the first two as a single question and assume t
 
 Two further questions are set aside. One is whether a language model understands anything in a sense of "understand" that requires consciousness. Some philosophers hold that all genuine intentionality derives from conscious experience. If they are right, the evidence reviewed here bears on the conditions under which content would be possible and settles nothing about whether it is present ([section 5.4](#objections)). The other is whether a model's output is anyone's assertion, and so whether there is a speaker who can be held to what is said. That question is taken up in the entry on [language and truth](language-and-truth#machine-subject). A related question is what a model's words do as acts, such as advising or ordering. That depends on the institutions and people that take the words up, and it is treated in the entry on [Deleuze and Guattari](deleuze-guattari#language-models).
 
+### Conditions and earlier forms of the question {#earlier-forms}
+
+The question of this entry arises when three commitments are held together. The first is that a language model writes fluent and largely accurate text, which its readers take as saying things about the world. The second is that a word or a state is about a thing only through some relation in which it stands to that thing, and that neither its form nor its relations to other signs are enough. The third is that training on text relates a system to things only by way of the text. The second and third seem to imply that the model's words are about nothing, and the first makes that hard to believe. Nearly everyone who has written on the question since 2020 grants the first and the third. Those who hold that meaning consists in conceptual role deny the second ([section 3.2](#conceptual-role)), and for them the question does not arise in this form. For that reason the entry's record of the question describes its conditions as disputed. The question has been asked in the same sense throughout those years, as the papers reviewed in sections 2 and 3 show, and it is worked on here because the entries on the external world and on language and truth use language models as a test.
+
+An older question has the same shape and concerns people: can someone learn what a word signifies from other words alone, with no acquaintance with the thing? Augustine put it in his dialogue *On the Teacher*, written in 389. "When a sign is given to me," he argues, "if it finds me not knowing the reality of which it is the sign, that sign can teach me nothing; but if it finds me knowing the reality, what then do I learn by the sign?" (Augustine 1924: 71). His example is a word in the book of Daniel, *saraballae*, which he takes to name a kind of head covering. Hearing the word tells him nothing about the thing, and he could learn what the word names only by being shown one. He concludes: "By means of words, therefore, we learn only words" (1924: 75). Augustine also draws a distinction that this entry draws. What a furnace is and what a king is he knows from his own experience. That three young men came out of a furnace unharmed he has only from the book, and of this he says that he believes it and does not know it (1924: 77). What is held on testimony alone is on his account belief, which he thinks useful, and it is not knowledge.
+
+John Locke limited the claim to the names of simple ideas, such as colors and tastes. Such names cannot be defined, because a definition only gives words for words, and "if the terms of one definition were still to be defined by another, where at last should we stop?" (Locke 1690: 3.4.5). His example is a blind man who studied what books and friends could tell him about colors and announced that he now understood what scarlet was: "it was like the sound of a trumpet" (3.4.11). Names of complex ideas are another matter. The word "statue" can be explained to a blind man in words, since touch has given him the idea of shape, and the word "picture" cannot (3.4.12). The regress that Harnad illustrated with a dictionary is stated by Locke. So is the form of Harnad's remedy, in which elementary symbols are grounded in sense and all others are built from them.
+
+Ludwig Wittgenstein's criticism of Augustine applies to that remedy. Pointing at a thing and saying its name fixes what the name means only for someone who already knows what kind of word is being explained: "the ostensive definition explains the use—the meaning—of the word when the overall role of the word in language is clear" (Wittgenstein 1953: §30). Augustine, on this criticism, describes the child as if it already had a language and lacked only this one (§32). If Wittgenstein is right, contact with a thing does not give a word its meaning unless a practice of using words is already in place, and a remedy that begins from sensory categories and attaches names to them leaves the practice out.
+
+Two early modern authors gave replies that have counterparts in the recent debate. Leibniz observed in 1684 that in most thinking we put signs in place of the ideas they stand for. Someone who thinks of a polygon with a thousand sides does not hold before the mind what a side, equality, and a thousand are, and the words do the work of the ideas. "I am accustomed to call this thought blind or again symbolical; and we make use of it in algebra, in arithmetic and almost everywhere" (Leibniz 1890: 29). On this account the handling of signs without the things, which the negative arguments ascribe to a language model, is the usual condition of human thought about anything complicated. Leibniz also names its cost: a thinker who rests content with blind thought can fail to notice that a composite notion contains a contradiction. Berkeley made a similar point about words. Counters at a card table stand for money, and nobody frames an idea of the sum at each play. Words may likewise be significant when they call up no idea, "it being sufficient, that we have it in our power to substitute Things or Ideas for their Signs when there is occasion" (Berkeley 1755, dialogue 7, section 8). Both replies make the good standing of signs depend on a standing possibility of exchanging them for what they signify. A person has that possibility through perception and action, and [section 5.3](#components) argues that a bare language model lacks it.
+
+Locke's blind man has since been studied. Helen Keller, who lost her sight and hearing in infancy, answered critics who said that people like her "have no moral right to talk about beauty, the skies, mountains, the song of birds, and colours." She described herself as using "words of sight and sound whose meaning I can guess only from analogy and fancy" (Keller 1908, ch. 4). Judy Kim and colleagues asked twenty adults who were blind from birth, and two groups of sighted adults, about the appearance of animals. The blind participants largely agreed with the sighted about shape, texture, and size, and agreed least about color. On the authors' account they reached their answers mostly by inference from what kind of animal each was and where it lived, and little of what they knew came from being told how the animals look (Kim, Elli, and Bedny 2019). The study is the nearest human counterpart of the work on color words in text-trained models ([section 4.2](#world-structure)). The comparison is limited, since a blind person stands in every relation to the world that the other senses give. For the same reason the older question is recorded as a separate version of the question, which this entry does not try to answer.
+
+Charles Peirce's classification of signs separates three of the four relations of this entry. A sign may signify by habit or convention, as general words do, and he calls such signs tokens in the paper cited here and symbols elsewhere. A sign may signify by a real connection with its object, as a pointing finger or a demonstrative pronoun does. It is then an index, which "asserts nothing; it only says 'There!'" A sign may signify by resemblance, as a diagram does whose parts are related as the parts of its object are, and it is then an icon (Peirce 1885: 180–181). On this entry's reading, the conventional word that a speaker has from a community, the real connection, and the likeness of structure correspond to inheritance, anchoring, and structure. Peirce argued that a complete notation needs signs of all three kinds. General signs give generality and icons make reasoning possible, but "tokens alone do not state what is the subject of discourse; and this can, in fact, not be described in general terms; it can only be indicated. The actual world cannot be distinguished from a world of imagination by any description" (1885: 181–182). This is an argument that anchoring cannot be replaced by more description, and it was made almost a century before John Perry and David Lewis argued the point with other examples ([section 5.3](#components)). Answerability has no place in Peirce's classification, which sorts signs and does not ask how a system's representations are kept right.
+
 ## The case against: form without meaning {#form-and-meaning}
 
 ### The octopus and the parrot {#octopus}
@@ -348,6 +543,8 @@ A year later Bender and colleagues gave the view its slogan. A language model, t
 The argument has two premises of different kinds. The first is conceptual: meaning is a relation between forms and something that is not a form. The second is a claim about evidence, that nothing of that relation can be recovered from forms alone. The conclusion follows if both are true, and the first is hard to deny. The argument is exposed at the second premise, because that premise is not an a priori truth. A corpus is not a sample from an arbitrary formal language. It was produced by people pursuing their purposes in a world, and it has the statistical structure it has because of what they were doing and what they were dealing with. Whether that structure carries enough of its causes to be recovered by a learner is an empirical question. Bender and Koller themselves allow one small opening. Program code published together with tests of what the code should output could give a learner that was built to use the tests, they say, "a weak form of interaction data." The octopus story supports the second premise only by intuition, and the intuition has turned out to be an unreliable guide to what can be learned from very large quantities of text ([section 4](#evidence)).
 
 The story also runs two failures together. O fails the test of the bear because it cannot perceive A's situation or do anything in it, which is a failure under the third and fourth questions of [section 1.3](#four-questions). It does not follow that O's states represent nothing, which is the second question, since a scholar confined for life to a library would also be useless against a bear.
+
+Whether a sentence can be understood when the one who uttered it meant nothing by it was debated in the Sanskrit schools, and two seventeenth-century manuals test the question on a sentence spoken by a parrot. Viśvanātha's manual of the Nyāya school holds that a hearer understands a sentence by grasping the speaker's intention, since otherwise "Bring the *saindhava*," a word for salt and for a breed of horse, could not ask for the one at some times and the other at others. He extends this to the parrot. Where what the parrot says is true, the hearer relies on a divine intention, and where it is false, "apprehension of the intention of the trainer is the cause" (Viśvanātha 1954: 172). He also reports the view of others that intention matters only where words are ambiguous, so that "with regard to words uttered by a parrot, verbal comprehension takes place even without an apprehension of the intention." Dharmarāja's manual of Advaita Vedānta takes that side on principle. If the purport of a sentence were someone's wish to convey its sense, a Vedic text recited by a person who does not know what it means would convey nothing, and hearers do understand it. A divine intention cannot be what they rely on, he adds, since people who acknowledge no God understand the text too. Purport, he concludes, "consists in the competency to generate that cognition," and by that definition the statements of parrots have it (Dharmarāja 1942, ch. 4, §§38–41). Each side has a modern counterpart. The appeal to the trainer's intention is the reply from inheritance ([section 3.1](#deference)), given for a speaker that intends nothing. Dharmarāja's view goes further than any reply reviewed in section 3, since it makes what a sentence conveys independent of every intention behind its utterance. The debate was about what a hearer can understand and come to know from such a sentence. No party to it held that the parrot understands, so it bears on the first question of [section 1.3](#four-questions) and leaves the second where it was.
 
 Harnad has recently restated his position. He continues to hold that language models are ungrounded, and that their words are connected only with other words. He now attributes their performance to what he calls benign biases, convergent constraints that appear at very large scale. The first on his list is the dependence of indirect, verbal grounding on the direct sensorimotor grounding of the speakers who produced the text (Harnad 2025). The originator of the problem therefore grants that a corpus carries something of its producers' dealings with the world. What he denies is that this structure passes any grounding to the model. On his view the words are connected with what they stand for only in the model's users, who are grounded.
 
@@ -463,7 +660,11 @@ The most recent studies point to plurality. Zhuofan Ying and colleagues trained 
 
 Other studies bear on the relation between what is so and who says it. Jacob Andreas argued that a model trained on text from many writers must infer, for each text, properties of the agent producing it, such as beliefs and aims, since these govern what comes next (Andreas 2022). Nitish Joshi and colleagues propose that models learn to tell true from false statements by learning to model truthful and untruthful kinds of writer (Joshi et al. 2024). Wentao Zhu and colleagues found that when a model reads a story in which a character holds a false belief, the character's belief and the actual state of affairs in the story can each be decoded from its activity, and that altering these representations changes the model's performance on questions about what the character thinks (Zhu, Zhang, and Wang 2024).
 
-The evidence warrants three conclusions. First, models contain internal distinctions that covary with the truth of simple factual statements, that are implicated in what the models go on to say, and that hold across many subjects. Second, these distinctions are not a single thing. There is no evidence of one representation of truth as such, and what there is varies with domain, with layer, and with the social situation in which a statement is made. Third, the methods presuppose that what a model internally marks as so can differ from what it says, since a lie detector for a model is conceivable only on that condition. Whatever these states represent, therefore, it is not simply what the model is about to say.
+Two preprints from 2026 examined how the separation is carried out. Oliver Steele and colleagues gave models of three families short stories in which a character's belief differs from what the story states to be so, for example a cup that is red and that Anna believes to be blue. A probe can read from the states that hold the color whether it is the believed color or the real one, but the part of those states through which they control the model's answer carries no such mark. A subspace that the researchers found by studying questions about the belief moved the answers to questions about reality almost as strongly. The separation that governs the model's answers lies in two nearly orthogonal subspaces at the position of the question, which select the frame from which the answer is drawn, and exchanging them changes whose view is reported without changing any color. In all three families reality behaves as the default frame, from which a question that names no believer is answered. Every fact in the study is stated in the prompt, so it does not show how a model treats what it learned in training, and its authors take no position on whether the states involved are beliefs (Steele, Wen, and Han 2026).
+
+Elliot Nelson and Derek Shiller gave two models prepared dialogues in which a speaker defends or criticizes a system of beliefs that contains false claims, and then asked for a verdict on a statement. In the late layers, the directions that separate true statements from false ones lay mostly in a single plane. One axis of the plane followed the answer the model was about to give, and altering the model's state along it changed the answer. The other axis was active only when the character's position was false, and it separated true statements that the character rejects from false statements that the character affirms. The authors suggest that the correct verdict stays decodable while a model voices a false belief, partly in the form of a conflict between the character's view and the model's default view. They leave open whether the second axis encodes the truth of the statement or the stance of the believer. The causal evidence for it is weak, since altering the model's state along it changed fewer than one answer in ten, and only in a narrow band of layers. A further direction that predicted truth proved to be a mixture of several features (Nelson and Shiller 2026).
+
+The evidence warrants four conclusions. First, models contain internal distinctions that covary with the truth of simple factual statements, that are implicated in what the models go on to say, and that hold across many subjects. Second, these distinctions are not a single thing. There is no evidence of one representation of truth as such, and what there is varies with domain, with layer, and with the social situation in which a statement is made. Third, what a model internally marks as so can differ from what it says, since the correct verdict can be read from a model that is voicing a falsehood. The difference is smaller than the early studies suggested, because in the late layers much of what a truth probe reads is the answer the model is about to give. Fourth, where the mechanism has been traced, what is so and what someone believes are held in states of the same kind, and they are told apart by the frame to which a question is routed.
 
 ### Closing the loop: model collapse {#model-collapse}
 
@@ -534,17 +735,19 @@ The argument has three limits. It shows that these states are not about words, b
 
 A corpus has millions of authors. They disagree, they make mistakes, they lie, they write fiction, and they report one another's opinions. A system that must predict what each of them will write next could, in principle, model each separately. That would be enormously wasteful, because what the authors write overlaps to a very great degree, and it overlaps because they are describing the same things. The economical way to predict a million partial and conflicting descriptions is to represent what they are descriptions of, once, and to represent for each text the standpoint from which it is written: what this author believes, wants, and is doing, and whether the text is report or invention. A predictor under pressure to compress has reason to divide its model into *how things are* and *who is speaking*. The entry on [language and truth](language-and-truth#truth-and-hallucination) arrives at the same conjecture from the side of the theory of truth.
 
-This is ordinary common-cause reasoning. [Section 4.1](#toy-worlds) showed its counterpart in a small network: the Othello model came to represent a board, which is the common source of the move sequences it was trained to predict. There is evidence that language models divide their task in the way described. They represent properties of the author of a text ([section 4.4](#truth-probes)), and they hold apart what is so in a story and what a character in the story believes. They also carry directions that separate true from false statements across unrelated subjects, and those directions are not a record of what the model is about to say, since the two can come apart.
+This is ordinary common-cause reasoning. [Section 4.1](#toy-worlds) showed its counterpart in a small network: the Othello model came to represent a board, which is the common source of the move sequences it was trained to predict. There is evidence that language models divide their task in the way described, and the evidence also shows how the division is made. Models represent properties of the author of a text ([section 4.4](#truth-probes)), and they hold apart what is so in a story and what a character in the story believes. They carry directions that separate true from false statements across unrelated subjects, and the correct verdict can still be read from a model's states while it speaks for a character whose beliefs are false. The division is made by frames: where the mechanism has been traced, one code holds the content, whether the content is how things are or what a character believes, and a question is answered from one frame or another, with how things are as the default. A single code is what the pressure to compress would lead one to expect, since a separate vocabulary of contents for each believer would be wasteful. In one respect the evidence is weaker than the early studies suggested, since much of what a truth probe reads in the late layers is the answer the model is about to give.
 
-Consider what the first component is, if a model has it. It is that part of the model's representation which stays fixed across speakers and against which what speakers say is marked as right or wrong. Nothing more is required for a state to function as a representation of how things are as distinct from how they are said to be. A system with that component draws, within its own workings, the distinction between the world and discourse about the world. The deflationary reading said that a text-trained system could not draw that distinction, because discourse is all it has. The reading mistakes the input for the content: a system all of whose evidence is testimony does not on that account have beliefs that are only about testimony. A historian's whole evidence about Caesar consists of texts, and her beliefs are about Caesar.
+Consider what the first component is, if a model has it. It is whatever stays fixed across speakers and serves as the standard against which what speakers say is marked as right or wrong. On the evidence just described, that role is played by a default frame in the models studied. A question that names no believer is answered from that frame, and a speaker's departure from its contents appears to be registered, if the signal of conflict in the dialogue study is what its authors suggest. It may be objected that a default frame is no representation of reality, because the code in which it holds its contents is the code that holds a character's beliefs. But the same is true of any believer. The thought that the cup is red has the same content whether it is a person's own view of the cup or the view she ascribes to Anna. What makes it her view of how things are is its place in her thinking: it is what she answers from when no one else's view is in question, and what she measures Anna's view against. A system with a default frame of that kind draws, within its own workings, the distinction between the world and discourse about the world. The deflationary reading said that a text-trained system could not draw that distinction, because discourse is all it has. The reading mistakes the input for the content: a system all of whose evidence is testimony does not on that account have beliefs that are only about testimony. A historian's whole evidence about Caesar consists of texts, and her beliefs are about Caesar.
+
+The mechanism has so far been traced only for stories supplied in the prompt. There the default frame holds what a sentence of the story states to be so, and that is still something said. The argument needs the same arrangement for what a model learned in training: its own view of the actual world as the default, and the claims of the speakers it reads as departures from that view. Whether models are arranged in this way has not been tested ([open question 2](#open-questions)). The dialogue study does concern facts of that kind, and it found only a weak causal role for the signal of conflict.
 
 The thought has precedents. On one tradition descending from Kant, the object of knowledge is what stays the same across the differing presentations of it, and objectivity is that invariance (see the entry on the external world, sections on [Strawson](external-world#strawson) and on [when a system has a world](external-world#llm-objectivity)). Donald Davidson held that the concept of an objective world arises where two creatures respond to a common cause and to one another (see the entry on [semantic externalism](semantic-externalism#triangulation)). A language model's position resembles this in one respect and differs in another. It has the responses of a very large number of speakers to the same things, and it shares no perceived scene with any of them. The claim made here is limited accordingly: the agreement among the speakers gives a predictor reason to represent the common cause of what they say, and the evidence indicates that models do so in part.
 
 *An objection.* What stays fixed across the speakers is only their consensus. If every text said that the earth is flat, the model's supposedly worldly component would say so too. The model cannot get behind the corpus, so its "world" is the corpus's world.
 
-The reply is that the objection concerns whether the representation is *true*, and the question was what it is *about*. A false belief about the shape of the earth is a belief about the earth, and in general a representation can be systematically in error only if it is about something. What the objection does bring out is that nothing internal to the model settles which world its representations are of. A model trained on the complete annals of an invented world would be organized in the same way and would represent nothing actual. What makes the difference is the actual history of the corpus: that these words reached the model through chains of use that lead back to the things. This is where the first reply of section 3 does its work. Structure and inheritance are each insufficient for a state to be about a particular actual thing, and together they suffice. Structure determines how the things represented are related to one another, and history determines which things they are. This also answers the permutation worry, since the permuted interpretations preserve the structure and have the wrong history. The model need not represent its own history for this to be so. As Lewis said in reply to Putnam, a constraint on reference does its work by holding, and does not have to be stated by the one whose reference it constrains (Lewis 1984).
+The reply is that the objection concerns whether the representation is *true*, and the question was what it is *about*. A false belief about the shape of the earth is a belief about the earth, and in general a representation can be systematically in error only if it is about something. What the objection does bring out is that nothing internal to the model settles which world its representations are of. A model trained on the complete annals of an invented world would be organized in the same way and would represent nothing actual. What makes the difference is the actual history of the corpus: that these words reached the model through chains of use that lead back to the things. This is where the first reply of section 3 does its work. Structure and inheritance are each insufficient for a state to be about a particular actual thing, and together they suffice. Structure determines how the things represented are related to one another, and history determines which things they are. Peirce's argument that no description distinguishes the actual world from an imagined one ([section 1.4](#earlier-forms)) is met in the same way. The names in the corpus were given and passed on by people who stood in real connections with their bearers, and the model has those connections at second hand. This also answers the permutation worry, since the permuted interpretations preserve the structure and have the wrong history. The model need not represent its own history for this to be so. As Lewis said in reply to Putnam, a constraint on reference does its work by holding, and does not have to be stated by the one whose reference it constrains (Lewis 1984).
 
-The evidence does not support more than a moderate statement of the conclusion. The division between what is so and what is said is real in current models and is incomplete. Their representations of truth are several, and they shift under social pressure, as the findings on sycophancy show. The conclusion is that text-trained models have, in part and unevenly, states that are about the world and not about talk of it, which is enough to refute the strong negative thesis.
+The evidence does not support more than a moderate statement of the conclusion. The division between what is so and what is said is real in current models and is incomplete. Their representations of truth are several, and they shift under social pressure, as the findings on sycophancy show. Where the division has been traced it is a matter of frames, and the tracing has not reached facts learned in training. The conclusion is that text-trained models have, in part and unevenly, states that are about the world and not about talk of it, which is enough to refute the strong negative thesis.
 
 ### Four relations {#components}
 
@@ -598,7 +801,7 @@ Second, the model's two relations depend on other people's four. There is someth
 
 The division has precedents in the hermeneutic and phenomenological traditions, which studied at length the case of a reader whose whole access to a subject is a written record. Hans-Georg Gadamer held that what is fixed in writing "has detached itself from the contingency of its origin and its author" (Gadamer 2004: 397), which is the condition of inheritance. He also held that a text is not understood until its reader applies it to the reader's own situation (2004: 307). Experience, on his account, begins when an expectation is corrected (2004: 349). A bare model has no situation apart from the text before it and undergoes no correction, so on Gadamer's account it would not count as understanding what it reads. Maurice Merleau-Ponty distinguished "a secondary speech which renders a thought already acquired" from "an originating speech which brings it into existence" (Merleau-Ponty 1962: 389), and he held that words of the first kind can serve as they do only because they once functioned as words of the second kind. The distinction between inheriting and originating reference in [section 3.1](#deference) is of that form, and so is the dependence just stated. The passages are examined in [a test of this entry from three continental positions](continental-tests-3#application).
 
-*How the account could be wrong.* The account makes claims that evidence could overturn. If larger models turned out to have representations *more* closely tied to particular languages and particular strings, the argument from constancy would lose its premise. If the internal directions that track truth proved on closer study to be nothing but predictions of the model's own output, the argument from common cause would fail. If a model's knowledge of its own situation rose in step with its general knowledge, and owed nothing to context or to further training, structure and anchoring would not be distinct in the way claimed. And if closed populations of models held their distributions steady indefinitely with no original material, answerability would not be needed for the maintenance of content. On present evidence each of these goes the way the account requires, but none of them is settled.
+*How the account could be wrong.* The account makes claims that evidence could overturn. If larger models turned out to have representations *more* closely tied to particular languages and particular strings, the argument from constancy would lose its premise. If the internal directions that track truth proved on closer study to be nothing but predictions of the model's own output, the argument from common cause would fail. If a model's knowledge of its own situation rose in step with its general knowledge, and owed nothing to context or to further training, structure and anchoring would not be distinct in the way claimed. And if closed populations of models held their distributions steady indefinitely with no original material, answerability would not be needed for the maintenance of content. On present evidence the first, third, and fourth of these go the way the account requires, though none of them is settled. The second is in doubt, because one study finds that in the late layers of two models most of what a truth direction carries is the answer about to be given, and that what remains is a weak signal of conflict with the model's default view ([section 4.4](#truth-probes)).
 
 ### Objections {#objections}
 
@@ -640,12 +843,12 @@ On the second the evidence is unfavorable, on three independent lines.
 2. *Collapse.* A population of text-producers that learn only from one another loses information. In the experiments, what maintains the content of a corpus comes from outside that process, in the form of text written by people.
 3. *The division of labor within the model.* A predictor of discourse is driven to distinguish what is so from what is said, and models do distinguish them in part. The distinction that the stronger view calls an illusion is one that a system trained on nothing but text has reason to draw for itself.
 
-The qualifications of section 4 apply here too. Convergence across modalities is coarse, convergence across languages declines with their distance, and the internal format of multilingual models is not neutral between languages. A defender of the stronger view has a reply to each line. The agreement of languages may show only a shared human form of life, and the photographs were chosen and captioned by people. What prevents collapse in the experiments is more human writing. The "world" factor in a model may be the residue of our own practices of checking and correcting one another. Those replies concede that the system of signs is not closed on itself in the simple sense, and they relocate the dispute to the question whether what lies outside the text is a world or a wider practice. That question belongs to the [other entry](language-and-truth#outside-the-text). What the evidence reviewed here settles is narrower: the structure that a model learns from text alone agrees in part with structure obtained from sources that are not text, and it is not maintained when text is produced only from text.
+The qualifications of section 4 apply here too. Convergence across modalities is coarse, convergence across languages declines with their distance, and the internal format of multilingual models is not neutral between languages. A defender of the stronger view has a reply to each line. The agreement of languages may show only a shared human form of life, and the photographs were chosen and captioned by people. What prevents collapse in the experiments is more human writing. The "world" factor in a model may be the residue of our own practices of checking and correcting one another, and where its mechanism has been traced, how things are is held in the same code as what particular people believe, as the default among several frames ([section 4.4](#truth-probes)). Those replies concede that the system of signs is not closed on itself in the simple sense, and they relocate the dispute to the question whether what lies outside the text is a world or a wider practice. That question belongs to the [other entry](language-and-truth#outside-the-text). What the evidence reviewed here settles is narrower: the structure that a model learns from text alone agrees in part with structure obtained from sources that are not text, and it is not maintained when text is produced only from text.
 
 ### Open questions {#open-questions}
 
-1. *Total deference.* [Section 3.1](#deference) argued that a system can defer to its community for every word it uses and still refer. Is that correct? The human cases that support deference are all partial.
-2. *World and talk.* Is there an experiment that would separate a state that represents a thing from a state that represents the thing as spoken of? The argument from common cause predicts that interventions on the component for what is so will alter predictions for every speaker, and that interventions on a speaker's standpoint will not. This has been tried only in small settings. The entry on [structuralism](structuralism#autonomy) proposes a related experiment, in which texts in one language are generated from several simulated worlds whose facts differ.
+1. *Total deference.* [Section 3.1](#deference) argued that a system can defer to its community for every word it uses and still refer. Is that correct? The human cases that support deference are all partial, and that includes the nearest of them, the knowledge that people blind from birth have of color ([section 1.4](#earlier-forms)).
+2. *World and talk.* Is there an experiment that would separate a state that represents a thing from a state that represents the thing as spoken of? The argument from common cause predicts that interventions on the component for what is so will alter predictions for every speaker, and that interventions on a speaker's standpoint will not. The nearest experiment so far used stories given in the prompt, and it found one code for what is so and for what a character believes, with the difference made where the question is routed ([section 4.4](#truth-probes)). Nothing of the kind has been tried for facts learned in training. The entry on [structuralism](structuralism#autonomy) proposes a related experiment, in which texts in one language are generated from several simulated worlds whose facts differ.
 3. *Unity.* Is the patchwork character of current world models a passing limitation, or is it what prediction from a record tends to produce? What would a requirement of unity on a model's representations look like, and can it be imposed by training?
 4. *Anchoring without perception.* Is the context of a conversation a genuine here and now, or a description of one? How much anchoring do tools and memory supply, and is there a threshold at which a system should be said to have a position in the world?
 5. *The chain of use.* As models come to write a growing share of what is read, and of what later models are trained on, they become links in the chains through which words are passed on. Does reference remain anchored if fewer of the links are occupied by speakers with dealings of their own?
@@ -656,11 +859,13 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Abdou, M., A. Kulmizev, D. Hershcovich, S. Frank, E. Pavlick, and A. Søgaard, 2021, "Can Language Models Encode Perceptual Structure Without Grounding? A Case Study in Color," in *Proceedings of the 25th Conference on Computational Natural Language Learning*, 109–132.
 - Andreas, J., 2022, "Language Models as Agent Models," in *Findings of the Association for Computational Linguistics: EMNLP 2022*, 5769–5779.
 - Anthropic, 2026, "Natural Language Autoencoders: Turning Claude's Thoughts into Text," research report, May 7, 2026.
+- Augustine, 1924, *The Philosophy of Teaching: A Study in the Symbolism of Language*, a translation of *De Magistro* by F. E. Tourscher, Villanova, PA: Villanova College. Written in 389.
 - Azaria, A. and T. Mitchell, 2023, "The Internal State of an LLM Knows When It's Lying," in *Findings of the Association for Computational Linguistics: EMNLP 2023*, 967–976.
 - Baggio, G. and E. Murphy, 2026, "On the Referential Capacity of Language Models: An Internalist Rejoinder to Mandelkern & Linzen," *Computational Linguistics*, 52(3): 1243–1252.
 - Bender, E. M., T. Gebru, A. McMillan-Major, and S. Shmitchell, 2021, "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?," in *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency*, 610–623.
 - Bender, E. M. and A. Koller, 2020, "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data," in *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics*, 5185–5198.
 - Berglund, L., M. Tong, M. Kaufmann, M. Balesni, A. C. Stickland, T. Korbak, and O. Evans, 2024, "The Reversal Curse: LLMs Trained on 'A is B' Fail to Learn 'B is A,'" in *International Conference on Learning Representations (ICLR 2024)*, arXiv:2309.12288.
+- Berkeley, G., 1755, *Alciphron: or, the Minute Philosopher*, Dublin: Thomas Watson. First published in 1732.
 - Block, N., 1986, "Advertisement for a Semantics for Psychology," *Midwest Studies in Philosophy*, 10: 615–678.
 - Bürger, L., F. A. Hamprecht, and B. Nadler, 2024, "Truth is Universal: Robust Detection of Lies in LLMs," in *Advances in Neural Information Processing Systems 37 (NeurIPS 2024)*, arXiv:2407.12831.
 - Burge, T., 2010, *Origins of Objectivity*, Oxford: Oxford University Press.
@@ -671,6 +876,7 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Cheng, J., M. Marone, O. Weller, D. Lawrie, D. Khashabi, and B. Van Durme, 2024, "Dated Data: Tracing Knowledge Cutoffs in Large Language Models," arXiv:2403.12958.
 - Conneau, A., G. Lample, M. Ranzato, L. Denoyer, and H. Jégou, 2018, "Word Translation Without Parallel Data," in *International Conference on Learning Representations (ICLR 2018)*, arXiv:1710.04087.
 - Dennett, D. C., 1987, *The Intentional Stance*, Cambridge, MA: MIT Press.
+- Dharmarāja Adhvarin, 1942, *Vedāntaparibhāṣā*, edited with an English translation by S. S. Suryanarayana Sastri, Adyar: The Adyar Library. Written in the seventeenth century.
 - Dohmatob, E., Y. Feng, A. Subramonian, and J. Kempe, 2025, "Strong Model Collapse," in *International Conference on Learning Representations (ICLR 2025)*, arXiv:2410.04840.
 - Dretske, F., 1981, *Knowledge and the Flow of Information*, Cambridge, MA: MIT Press.
 - Dreyfus, H. L., 1972, *What Computers Can't Do: A Critique of Artificial Reason*, New York: Harper and Row.
@@ -688,11 +894,14 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Jha, R., C. Zhang, V. Shmatikov, and J. X. Morris, 2025, "Harnessing the Universal Geometry of Embeddings," in *Advances in Neural Information Processing Systems 38 (NeurIPS 2025)*, arXiv:2505.12540.
 - Joshi, N., J. Rando, A. Saparov, N. Kim, and H. He, 2024, "Personas as a Way to Model Truthfulness in Language Models," arXiv:2310.18168.
 - Kazdan, J., R. Schaeffer, A. Dey, M. Gerstgrasser, R. Rafailov, D. L. Donoho, and S. Koyejo, 2025, "Collapse or Thrive? Perils and Promises of Synthetic Data in a Self-Generating World," arXiv:2410.16713.
+- Keller, H., 1908, *The World I Live In*, New York: The Century Co.
+- Kim, J. S., G. V. Elli, and M. Bedny, 2019, "Knowledge of Animal Appearance among Sighted and Blind Adults," *Proceedings of the National Academy of Sciences*, 116(23): 11213–11222.
 - Koch, S., 2025, "Babbling Stochastic Parrots? A Kripkean Argument for Reference in Large Language Models," *Philosophy of AI*, doi:10.18716/ojs/phai/2025.2325.
 - Koepke, A. S., D. Zverev, S. Ginosar, and A. A. Efros, 2026, "Back into Plato's Cave: Examining Cross-modal Representational Convergence at Scale," arXiv:2604.18572.
 - Kripke, S. A., 1980, *Naming and Necessity*, Cambridge, MA: Harvard University Press.
 - Laine, R., B. Chughtai, J. Betley, K. Hariharan, J. Scheurer, M. Balesni, M. Hobbhahn, A. Meinke, and O. Evans, 2024, "Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs," arXiv:2407.04694.
 - Lederman, H. and K. Mahowald, 2024, "Are Language Models More Like Libraries or Like Librarians? Bibliotechnism, the Novel Reference Problem, and the Attitudes of LLMs," *Transactions of the Association for Computational Linguistics*, 12: 1087–1103.
+- Leibniz, G. W., 1890, "Thoughts on Knowledge, Truth and Ideas," in *The Philosophical Works of Leibnitz*, translated by G. M. Duncan, New Haven: Tuttle, Morehouse & Taylor. First published in Latin in 1684.
 - Levinstein, B. A. and D. A. Herrmann, 2025, "Still No Lie Detector for Language Models: Probing Empirical and Conceptual Roadblocks," *Philosophical Studies*, 182(7): 1539–1565.
 - Lewis, D., 1979, "Attitudes De Dicto and De Se," *The Philosophical Review*, 88(4): 513–543.
 - Lewis, D., 1984, "Putnam's Paradox," *Australasian Journal of Philosophy*, 62(3): 221–236.
@@ -701,6 +910,7 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Li, K., F. Viégas, and M. Wattenberg, 2025, "What Does It Mean for a Neural Network to Learn a 'World Model'?," arXiv:2507.21513.
 - Lindsey, J., 2025, "Emergent Introspective Awareness in Large Language Models," Anthropic, October 2025, arXiv:2601.01828.
 - Lindsey, J., W. Gurnee, E. Ameisen, and others, 2025, "On the Biology of a Large Language Model," *Transformer Circuits Thread*, March 2025.
+- Locke, J., 1690, *An Essay Concerning Human Understanding*, London. Cited by book, chapter, and section.
 - Mandelkern, M. and T. Linzen, 2024, "Do Language Models' Words Refer?," *Computational Linguistics*, 50(3): 1191–1200.
 - Marjieh, R., I. Sucholutsky, P. van Rijn, N. Jacoby, and T. L. Griffiths, 2024, "Large Language Models Predict Human Sensory Judgments Across Six Modalities," *Scientific Reports*, 14, doi:10.1038/s41598-024-72071-1.
 - Marks, S. and M. Tegmark, 2024, "The Geometry of Truth: Emergent Linear Structure in Large Language Model Representations of True/False Datasets," arXiv:2310.06824.
@@ -713,9 +923,11 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Millikan, R. G., 1984, *Language, Thought, and Other Biological Categories*, Cambridge, MA: MIT Press.
 - Mollo, D. C. and R. Millière, 2026, "The Vector Grounding Problem," *Philosophy and the Mind Sciences*, 7(1): 1–28.
 - Nanda, N., A. Lee, and M. Wattenberg, 2023, "Emergent Linear Representations in World Models of Self-Supervised Sequence Models," in *Proceedings of the 6th BlackboxNLP Workshop*, 16–30.
+- Nelson, E. and D. Shiller, 2026, "Geometry and Causal Effects of Truth Directions During Roleplay," arXiv:2612.08258.
 - Newman, M. H. A., 1928, "Mr. Russell's 'Causal Theory of Perception,'" *Mind*, 37(146): 137–148.
 - Patel, R. and E. Pavlick, 2022, "Mapping Language Models to Grounded Conceptual Spaces," in *International Conference on Learning Representations (ICLR 2022)*.
 - Pavlick, E., 2023, "Symbols and Grounding in Large Language Models," *Philosophical Transactions of the Royal Society A*, 381(2251): 20220041.
+- Peirce, C. S., 1885, "On the Algebra of Logic: A Contribution to the Philosophy of Notation," *American Journal of Mathematics*, 7(2): 180–202.
 - Perry, J., 1979, "The Problem of the Essential Indexical," *Noûs*, 13(1): 3–21.
 - Piantadosi, S. T. and F. Hill, 2022, "Meaning without Reference in Large Language Models," arXiv:2208.02957.
 - Poulis, A., M. Crovella, and E. Terzi, 2026, "Testing the Limits of Truth Directions in LLMs," arXiv:2604.03754.
@@ -731,10 +943,13 @@ The qualifications of section 4 apply here too. Convergence across modalities is
 - Shumailov, I., Z. Shumaylov, Y. Zhao, N. Papernot, R. Anderson, and Y. Gal, 2024, "AI Models Collapse When Trained on Recursively Generated Data," *Nature*, 631: 755–759.
 - Søgaard, A., 2023, "Grounding the Vector Space of an Octopus: Word Meaning from Raw Text," *Minds and Machines*, 33(1): 33–54.
 - Søgaard, A., S. Ruder, and I. Vulić, 2018, "On the Limitations of Unsupervised Bilingual Dictionary Induction," in *Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics*, 778–788.
+- Steele, O., J. Wen, and Y. Han, 2026, "Belief-reality separation lives in routing over a shared value slot in language models," arXiv:2607.11945.
 - Templeton, A., T. Conerly, and others, 2024, "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet," *Transformer Circuits Thread*, May 2024.
 - Vafa, K., P. G. Chang, A. Rambachan, and S. Mullainathan, 2025, "What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models," in *Proceedings of the 42nd International Conference on Machine Learning*, PMLR 267, arXiv:2507.06952.
 - Vafa, K., J. Y. Chen, A. Rambachan, J. Kleinberg, and S. Mullainathan, 2024, "Evaluating the World Model Implicit in a Generative Model," in *Advances in Neural Information Processing Systems 37 (NeurIPS 2024)*, arXiv:2406.03689.
+- Viśvanātha Nyāyapañcānana, 1954, *Bhāṣā-pariccheda with Siddhānta-muktāvalī*, translated by Swami Mādhavānanda, second edition, Calcutta: Advaita Ashrama. Written in the early seventeenth century.
 - Wendler, C., V. Veselovsky, G. Monea, and R. West, 2024, "Do Llamas Work in English? On the Latent Language of Multilingual Transformers," in *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics*, 15366–15394.
+- Wittgenstein, L., 1953, *Philosophical Investigations*, translated by G. E. M. Anscombe, Oxford: Blackwell.
 - Wu, Z., L. Qiu, A. Ross, E. Akyürek, B. Chen, B. Wang, N. Kim, J. Andreas, and Y. Kim, 2024, "Reasoning or Reciting? Exploring the Capabilities and Limitations of Language Models Through Counterfactual Tasks," arXiv:2307.02477.
 - Xu, Q., Y. Peng, S. A. Nastase, M. Chodorow, M. Wu, and P. Li, 2025, "Large Language Models without Grounding Recover Non-sensorimotor but Not Sensorimotor Features of Human Concepts," *Nature Human Behaviour*, 9(9): 1871–1886.
 - Ying, Z. J., S. Ravfogel, N. Kriegeskorte, and P. Hase, 2026, "The Truthfulness Spectrum Hypothesis," arXiv:2602.20273.

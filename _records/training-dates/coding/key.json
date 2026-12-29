@@ -1,0 +1,842 @@
+{
+ "T001": {
+  "model": "gemini-3.8-flash",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T002": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T003": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T004": {
+  "model": "gemini-4-carbon",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T005": {
+  "model": "gemini-3.6-flash",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T006": {
+  "model": "gemini-3.6-flash",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T007": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T008": {
+  "model": "gemma-4-31b-it",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T009": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T010": {
+  "model": "gemini-4-carbon",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T011": {
+  "model": "gemini-3.8-flash",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T012": {
+  "model": "gemini-3.6-flash",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T013": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T014": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T015": {
+  "model": "gemma-4-31b-it",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T016": {
+  "model": "gemma-4-31b-it",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T017": {
+  "model": "gemma-4-31b-it",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T018": {
+  "model": "gemini-4-carbon",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T019": {
+  "model": "gemini-3.8-flash",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T020": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T021": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T022": {
+  "model": "gemini-4-carbon",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T023": {
+  "model": "gemini-4-carbon",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T024": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T025": {
+  "model": "gemini-3.8-flash",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T026": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T027": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T028": {
+  "model": "gemini-3.8-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T029": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T030": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T031": {
+  "model": "gemma-4-31b-it",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T032": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T033": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T034": {
+  "model": "gemini-3.6-flash",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T035": {
+  "model": "gemini-3.8-flash",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T036": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T037": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T038": {
+  "model": "gemini-4-carbon",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T039": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T040": {
+  "model": "gemini-4-carbon",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T041": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T042": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T043": {
+  "model": "gemini-3.6-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T044": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T045": {
+  "model": "gemma-4-31b-it",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T046": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T047": {
+  "model": "gemma-4-31b-it",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T048": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T049": {
+  "model": "gemini-3.8-flash",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T050": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T051": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T052": {
+  "model": "gemini-4-carbon",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T053": {
+  "model": "gemini-3.6-flash",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T054": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T055": {
+  "model": "gemma-4-31b-it",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T056": {
+  "model": "gemma-4-31b-it",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T057": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T058": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T059": {
+  "model": "gemini-3.6-flash",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T060": {
+  "model": "gemini-3.8-flash",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T061": {
+  "model": "gemini-4-carbon",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T062": {
+  "model": "gemini-4-carbon",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T063": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T064": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T065": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T066": {
+  "model": "gemini-3.6-flash",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T067": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T068": {
+  "model": "gemma-4-31b-it",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T069": {
+  "model": "gemini-3.8-flash",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T070": {
+  "model": "gemma-4-31b-it",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T071": {
+  "model": "gemini-3.6-flash",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T072": {
+  "model": "gemma-4-31b-it",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T073": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T074": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T075": {
+  "model": "gemini-3.8-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T076": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T077": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T078": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T079": {
+  "model": "gemini-4-carbon",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T080": {
+  "model": "gemini-4-carbon",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T081": {
+  "model": "gemini-3.8-flash",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T082": {
+  "model": "gemma-4-31b-it",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T083": {
+  "model": "gemini-4-carbon",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T084": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T085": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T086": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T087": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T088": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T089": {
+  "model": "gemini-3.8-flash",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T090": {
+  "model": "gemini-4-carbon",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T091": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T092": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T093": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T094": {
+  "model": "gemini-3.6-flash",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T095": {
+  "model": "gemini-3.8-flash",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T096": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T097": {
+  "model": "gemini-3.8-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T098": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T099": {
+  "model": "gemini-3.6-flash",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T100": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T101": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T102": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T103": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T104": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T105": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T106": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T107": {
+  "model": "gemini-3.8-flash",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T108": {
+  "model": "gemma-4-31b-it",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T109": {
+  "model": "gemini-3.8-flash",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T110": {
+  "model": "gemini-4-carbon",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T111": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T112": {
+  "model": "gemini-3.6-flash",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T113": {
+  "model": "gemma-4-31b-it",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T114": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T115": {
+  "model": "gemini-3.8-flash",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T116": {
+  "model": "gemma-4-31b-it",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T117": {
+  "model": "gemini-4-carbon",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T118": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T119": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T120": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T121": {
+  "model": "gemini-3.6-flash",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T122": {
+  "model": "gemini-3.6-flash",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T123": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T124": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T125": {
+  "model": "gemini-3.8-flash",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T126": {
+  "model": "gemini-4-carbon",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T127": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T128": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T129": {
+  "model": "gemini-3.8-flash",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T130": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T131": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T132": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T133": {
+  "model": "gemma-4-31b-it",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T134": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T135": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T136": {
+  "model": "gemini-3.6-flash",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T137": {
+  "model": "gemini-4-carbon",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T138": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T139": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T140": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T141": {
+  "model": "gemini-3.6-flash",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T142": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T143": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T144": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T145": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T146": {
+  "model": "gemini-3.6-flash",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T147": {
+  "model": "gemini-3.8-flash",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T148": {
+  "model": "gemini-4-carbon",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T149": {
+  "model": "gemini-3.8-flash",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T150": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T151": {
+  "model": "gemini-3.6-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T152": {
+  "model": "gemini-3.6-flash",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T153": {
+  "model": "gemma-4-31b-it",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T154": {
+  "model": "gemini-4-carbon",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T155": {
+  "model": "gemma-4-31b-it",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T156": {
+  "model": "gemini-4-carbon",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T157": {
+  "model": "gemma-4-31b-it",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T158": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T159": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T160": {
+  "model": "gemini-3.6-flash",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T161": {
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T162": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T163": {
+  "model": "gemini-3-flash-preview",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T164": {
+  "model": "gemini-3.6-flash",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T165": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T166": {
+  "model": "gemma-4-31b-it",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T167": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T168": {
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "agenda",
+  "sample": 2
+ }
+}

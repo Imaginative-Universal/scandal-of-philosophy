@@ -1,10 +1,10 @@
 ---
 title: "The Soul before Descartes"
 slug: soul-before-descartes
-summary: "Was consciousness a philosophical problem before the seventeenth century? This entry follows accounts of awareness from Plato and Aristotle to Aquinas and Ockham, with the Indian debate on whether awareness illuminates itself, and argues that the older traditions had one of our two problems in full and the other as an objection to ancient materialism."
+summary: "Was consciousness a philosophical problem before the seventeenth century? This entry follows accounts of awareness from Plato and Aristotle to Aquinas and Ockham, with the Indian debate on whether awareness illuminates itself and the Chinese dispute over whether the spirit perishes with the body, and argues that the older traditions had one of our two problems in full and the other as an objection to ancient materialism."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - consciousness
@@ -28,6 +28,11 @@ positions:
     stance: "We perceive that we see, and it is by sight that we do so, or there would be a regress of senses."
     reply: Answers Plato
     section: perceiving-that-we-perceive
+  - author: Xunzi
+    work: Xunzi
+    year: -250
+    stance: "Water and fire have qi, plants have life as well, animals have awareness as well, and human beings have a sense of right besides."
+    section: qi
   - author: Chrysippus
     work: On Ends
     year: -240
@@ -38,6 +43,11 @@ positions:
     year: -55
     stance: "Whatever senses is made of atoms that do not, and what matters is how the atoms are arranged and move."
     section: sentient-from-insentient
+  - author: Wang Chong
+    work: Lunheng
+    year: 80
+    stance: "Awareness depends on vital qi held in a living body, as a flame depends on its fuel, and the dead are aware of nothing."
+    section: qi
   - author: Hierocles
     work: Elements of Ethics
     year: 150
@@ -54,16 +64,38 @@ positions:
     year: 270
     stance: "Awareness is a reflection of the soul's activity, and the activity goes on, often better, without it."
     section: plotinus
+  - author: Huiyuan
+    work: A Monk Does Not Bow before a King
+    year: 404
+    stance: "The spirit is too fine to be a thing among things, and it passes from body to body as fire passes from one piece of wood to the next."
+    section: spirit-perishes
   - author: Augustine
     work: The Trinity
     year: 420
     stance: "The mind is certain that it lives, understands, and wills, and so it is none of the bodies it is uncertain of being."
     section: augustine
+  - author: Zong Bing
+    work: Elucidating the Buddha
+    year: 433
+    stance: "The spirit is not made by the body, since the numinous could not be born from anything as coarse as earth and water."
+    section: spirit-perishes
   - author: Proclus
     work: Elements of Theology
     year: 460
     stance: "Whatever can revert upon itself is incorporeal."
     section: attention
+  - author: Fan Zhen
+    work: On the Destruction of the Spirit
+    year: 500
+    stance: "The body is the substance of the spirit and the spirit is the function of the body, as sharpness is of a knife."
+    reply: Rejects Huiyuan
+    section: spirit-perishes
+  - author: Xiao Chen
+    work: Objections to On the Destruction of the Spirit
+    year: 507
+    stance: "Dreams and injuries show the spirit acting apart from the body, which is its instrument."
+    reply: Rejects Fan Zhen
+    section: spirit-perishes
   - author: Dignāga
     work: Pramāṇasamuccaya
     year: 530
@@ -75,6 +107,12 @@ positions:
     stance: "A cognition does not know itself, any more than a sword cuts itself."
     reply: Rejects Dignāga
     section: madhyamaka
+  - author: Xuanzang
+    work: Cheng weishi lun
+    year: 659
+    stance: "A cognition has four parts, and the third and fourth are aware of each other, so that there is no regress."
+    reply: Extends Dignāga
+    section: dignaga
   - author: Kumārila
     work: Ślokavārttika
     year: 660
@@ -98,6 +136,11 @@ positions:
     year: 1027
     stance: "A man created floating in a void, sensing nothing, would still affirm that he exists."
     section: avicenna
+  - author: Zhu Xi
+    work: Classified Conversations
+    year: 1200
+    stance: "Awareness arises when the principle of awareness is joined with qi, as a flame arises when a wick has fat."
+    section: zhu-xi
   - author: Aquinas
     work: Summa Theologiae
     year: 1268
@@ -187,6 +230,7 @@ claims:
       - "Galen argues that a body made of elements that neither sense nor alter could not feel pain (*On the Elements according to Hippocrates* 1.2–3)."
       - "Aquinas: 'every operation of the sensitive soul belongs to the composite' of soul and body (*Summa Theologiae* 1.75.3)."
     section: four-questions
+    answers: historicism-q1
     objections:
       - "Wilkes and Rorty can reply that without one concept that gathers sensation, thought, and feeling, what Aristotle describes is not the phenomenon the modern problem is about."
       - "The four questions are distinguished in modern terms, so the division may impose a later classification on the texts."
@@ -203,6 +247,7 @@ claims:
       - "No line of transmission is known from the Greek discussions to Dignāga."
       - "Two disputes are the same dispute when the same arguments, premise for premise, are in play on each side."
     section: reflexivity-recurs
+    answers: historicism-q1
     objections:
       - "The Indian dispute served a theory of valid cognition and, for Yogācāra Buddhists, an idealist metaphysics, while the Greek one arose in the psychology of perception. A reader may hold that different purposes make different disputes."
       - "Greek and Indian thinkers were in contact from the fourth century BCE, so independent origin is unproved (soul-before-descartes-p2)."
@@ -217,7 +262,9 @@ claims:
       - "Plotinus: it is 'impossible for a drawing together of bodies to produce life and for mindless things to generate mind' (*Enneads* 4.7.2, trans. Armstrong)."
       - "Aristotle answers the question what smelling is beyond being affected by naming a capacity, perceiving (*De Anima* 424b16–18), and Aquinas answers it by a 'spiritual' reception of form (*Summa Theologiae* 1.78.3)."
       - "Chalmers (2003): physical accounts describe structure and dynamics, and from structure and dynamics only further structure and dynamics can be derived (paraphrase)."
+      - "A test from a third tradition: in the Chinese dispute over the spirit, where no party held the first premise, the argument from arrangement is not made in the texts read (soul-before-descartes-c8)."
     section: gap-conditional
+    answers: [consciousness-q1, historicism-q1]
     objections:
       - "The ancient arguments concern life and sensation together. A reader may hold that an argument about the origin of living, sensing bodies is a different argument from one about phenomenal consciousness."
       - "Galen's own alternative depends on the Aristotelian doctrine that elements alter through and through when they mix, which no one now holds."
@@ -234,6 +281,7 @@ claims:
       - "Augustine: the mind 'is certain that it is not any of those things of which it is uncertain' (*The Trinity* 10.10.16, trans. Haddan)."
       - "Aristotle: 'what has soul in it differs from what has not in that the former displays life' (*De Anima* 413a21–22)."
     section: descartes
+    answers: historicism-q1
     objections:
       - "Avicenna holds that self-awareness is essential to the soul, which is close to defining the soul by awareness (soul-before-descartes-p3)."
       - "The Epicureans also explained life without an incorporeal soul, so the fourth element is not wholly new."
@@ -247,6 +295,7 @@ claims:
       - "Aquinas: since the intellect can know all bodies, 'it is impossible for the intellectual principle to be a body,' and 'likewise impossible for it to understand by means of a bodily organ' (*Summa Theologiae* 1.75.2)."
       - "If understanding is not the operation of any body, and a system that is nothing over and above a physical process understands, then a body performs an operation that no body can perform."
     section: machines
+    answers: none
     objections:
       - "Ross (1992) and Feser (2013) deny the second statement: on their view no physical process determinately computes one function and not another, so a machine's outputs are not evidence of an operation with determinate universal content."
       - "A critic of the third statement can say that a model's words have their content only through the people who wrote its training text and who read its output (see the entry on the grounding problem)."
@@ -262,6 +311,7 @@ claims:
       - "Avicenna: 'Self-awareness is essential to the soul, it is not acquired from outside' (*Taʿlīqāt*, as translated in Black 2008)."
       - "A finding that a system has states carrying information about its other states establishes at most the presence of second states directed at first states."
     section: machines
+    answers: [consciousness-q4, consciousness-q5]
     depends_on: [soul-before-descartes-c2]
     objections:
       - "A same-act theorist may hold that reflexive awareness has functional effects, so that findings about monitoring bear on it indirectly."
@@ -276,11 +326,28 @@ claims:
       - "Descartes: 'reason is a universal instrument which can serve for all contingencies,' and so cannot be matched by a machine (*Discourse* 5, trans. Haldane and Ross)."
       - "Chalmers (1995) counts discrimination, report, and the control of behavior among the problems that functional explanation can solve, and experience as the problem it cannot (paraphrase)."
     section: lines
+    answers: historicism-q1
     objections:
       - "Aquinas holds that sensing needs a 'spiritual' reception of form that natural change does not supply, so sensing was not simply unproblematic for him."
       - "Those who hold that understanding requires consciousness (Searle) deny that reasoning has been shown to be mechanical."
       - "Sāṃkhya placed reasoning on the side of matter long before there were computing machines, so the shift is not explained by machines alone."
       - "There is a third dispute. The Stoics held the soul to be a body and what is said to be incorporeal, so immateriality has also been claimed for the content of thought and speech, apart from any claim about the mind (continental-tests-4#sayables)."
+  - id: soul-before-descartes-c8
+    claim: "In the Chinese controversy of the fifth and sixth centuries over whether the spirit perishes with the body, the question whether awareness can belong to a body was put to those who made the spirit a state of *qi* or a function of the body. In the texts read for this entry (Huiyuan, Zong Bing, Zheng Xianzhi, and Fan Zhen with Xiao Chen's objections) it is pressed with arguments from the coarseness of bodily stuff, from the unawareness of other bodies, and from dreams and injuries, and no party restricts the properties of the basic stuff or argues that awareness cannot follow from an arrangement of parts."
+    level: 0
+    status: claimed
+    premises:
+      - "Huiyuan's opponent: the fine and the coarse are one *qi*, and when the dwelling is destroyed the *qi* disperses and the light goes out. Huiyuan: if a person's endowment came from the body, everything that has bodily form would be transformed into spirit (*Hongming ji* 5, T 52: 31b–32a, the entry's translation)."
+      - "Zong Bing: how could the numinous be born from anything as coarse as water and earth? (*Hongming ji* 2, T 52: 10a, the entry's translation)."
+      - "Fan Zhen: the body is the substance of the spirit and the spirit is the function of the body; the matter of a human being is matter that has awareness, and the matter of wood is matter that lacks it (*Hongming ji* 9, T 52: 55a–b, the entry's translation)."
+      - "Xiao Chen: in sleep the body is a thing without awareness and yet the dreamer sees; people lose hands and feet and think as before; everything that exists is aware through spirit, and nothing through its matter (*Hongming ji* 9, T 52: 55a–56b, the entry's translation)."
+    section: china-test
+    answers: historicism-q1
+    objections:
+      - "The reading covered four pieces of the *Hongming ji*, with one chapter of Wang Chong and passages of Xunzi and Zhu Xi, and an argument of the missing kind may stand in the texts that were not read (soul-before-descartes-p7)."
+      - "Zong Bing's argument from the coarseness of earth and water may be counted as a gap argument in a looser form, as Plotinus's argument against the Stoics is in soul-before-descartes-c3."
+      - "The texts were read in Chinese by one reader, and no second reader or modern study has checked the renderings."
+
 problems:
   - id: soul-before-descartes-p1
     question: "Does any Greek, Latin, or Arabic text before 1600 argue from the qualities of a body's ingredients that sensory awareness in particular, as distinct from life or intellect, cannot arise in a body, without assuming that bodies are made of unalterable particles? Arguments from the unity of the perceiver (Plotinus) and from reflexivity (Proclus) are different arguments and do not count."
@@ -318,17 +385,179 @@ problems:
     test: "A passage with its reference. Places to examine: Sextus Empiricus, *Against the Professors* 7.191–200, on the Cyrenaic criterion; Augustine, *Against the Academics* 3 and *On Free Choice of the Will* 2.3; Duns Scotus, *Ordinatio* I, d. 3, on the certainty of one's own acts."
     bears_on: [soul-before-descartes-c4]
     status: open
+  - id: soul-before-descartes-p7
+    question: "Does any Chinese text before 1600 argue that awareness cannot arise from *qi*, or cannot belong to a body, on the ground that it does not follow from the properties and arrangement of the body's constituents?"
+    kind: textual
+    test: "A passage with its reference, or a survey that finds none in the likely places: the replies to Fan Zhen by Cao Siwen and Shen Yue, the *Guang hongming ji*, Daoist writings on body and spirit, and Neo-Confucian discussions of awareness (*zhijue*) after Zhu Xi."
+    bears_on: [soul-before-descartes-c3, soul-before-descartes-c8]
+    findings: "2026-12-29: The texts read for the part on China (Wang Chong, *Lunheng*, 'On Death'; *Hongming ji* 2, T 52: 10a; *Hongming ji* 5, T 52: 28a–b and 31b–32a; *Hongming ji* 9, T 52: 55a–56b; *Zhuzi yulei* 5) contain no such argument. The nearest is Zong Bing's question how the numinous could be born from the coarseness of water and earth. The entry reports this in section china-test and states its conclusion in soul-before-descartes-c8. The texts are open in the Kanseki Repository (KR3j0080, KR6r0137, KR3a0047). Limits: one reader, no second check of the translations, and no modern study of the controversy consulted."
+    status: open
+traditions:
+  - name: "Plato and Aristotle"
+    family: greek-hellenistic
+    standing: included
+    question: [consciousness-q1, consciousness-q5]
+    meets: [answer, condition, argument]
+    where: "section perceiving-that-we-perceive; section being-affected; section intellect; section gap-conditional, on those who reject condition consciousness-q1.2; soul-before-descartes-c3"
+  - name: "Epicurean atomism (Lucretius) and its critic Galen"
+    family: greek-hellenistic
+    standing: included
+    question: consciousness-q1
+    meets: [answer, argument]
+    where: "section sentient-from-insentient; section gap-conditional; soul-before-descartes-c3"
+  - name: "The Stoics (Chrysippus, Hierocles) and the Cyrenaics"
+    family: greek-hellenistic
+    standing: included
+    question: [consciousness-q1, consciousness-q5]
+    meets: [answer]
+    where: "section stoics; section sentient-from-insentient; section inner-states"
+  - name: "Plotinus and the later Platonists (Proclus, the commentators on attention)"
+    family: greek-hellenistic
+    standing: included
+    question: [consciousness-q1, consciousness-q5]
+    meets: [answer, argument]
+    where: "section plotinus; section attention; section gap-conditional"
+  - name: "Augustine"
+    family: medieval-latin
+    standing: included
+    question: consciousness-q5
+    meets: [answer, argument]
+    where: "section augustine"
+  - name: "Avicenna"
+    family: islamic-jewish
+    standing: included
+    question: consciousness-q5
+    meets: [answer, argument]
+    where: "section avicenna; section reflexivity-recurs"
+  - name: "The scholastics: Aquinas, Olivi, Ockham, Chatton"
+    family: medieval-latin
+    standing: included
+    question: [consciousness-q1, consciousness-q5]
+    meets: [answer, condition, argument]
+    where: "section aquinas; section olivi; section ockham-chatton; section gap-conditional, on those who reject condition consciousness-q1.2"
+  - name: "Buddhist epistemologists (Dignāga, Dharmakīrti, Śāntarakṣita)"
+    family: buddhist
+    standing: included
+    question: [consciousness-q5, consciousness-q1]
+    meets: [answer, argument]
+    where: "section dignaga; section carvaka; soul-before-descartes-c2"
+  - name: "Madhyamaka critics of reflexive awareness (Nāgārjuna, Candrakīrti, Śāntideva)"
+    family: buddhist
+    standing: included
+    question: consciousness-q5
+    meets: [argument]
+    where: "section madhyamaka"
+  - name: "East Asian Yogācāra: the four parts of a cognition in Xuanzang's Cheng weishi lun"
+    family: [buddhist, chinese]
+    standing: included
+    question: consciousness-q5
+    meets: [answer]
+    where: "section dignaga; section reflexivity-recurs"
+  - name: "Nyāya, and the Mīmāṃsā of Kumārila and Prabhākara"
+    family: indian
+    standing: included
+    question: consciousness-q5
+    meets: [answer]
+    where: "section nyaya-mimamsa"
+  - name: "Advaita Vedānta (Śaṅkara, Citsukha)"
+    family: indian
+    standing: included
+    question: [consciousness-q5, consciousness-q1]
+    meets: [answer, condition, argument]
+    where: "section advaita, which rejects condition consciousness-q5.2; section carvaka"
+  - name: "Cārvāka materialism, as its opponents report it"
+    family: indian
+    standing: included
+    question: consciousness-q1
+    meets: [answer]
+    where: "section carvaka"
+  - name: "Sāṃkhya"
+    family: indian
+    standing: included
+    question: consciousness-q1
+    meets: [answer]
+    where: "section samkhya; section lines"
+  - name: "Chinese accounts of qi and awareness: Xunzi, Wang Chong, Fan Zhen, Zhu Xi"
+    family: chinese
+    standing: included
+    question: consciousness-q1
+    meets: [answer, condition]
+    where: "section qi; section spirit-perishes; section zhu-xi; section china-test, on a dispute in which no party holds condition consciousness-q1.2; soul-before-descartes-c8"
+  - name: "Chinese Buddhist defenders of an imperishable spirit: Huiyuan, Zong Bing, Zheng Xianzhi, Xiao Chen"
+    family: [buddhist, chinese]
+    standing: included
+    question: consciousness-q1
+    meets: [argument]
+    where: "section spirit-perishes; soul-before-descartes-c8"
+  - name: "Descartes, with Galileo and Cudworth"
+    family: early-modern
+    standing: included
+    question: [consciousness-q1, historicism-q1]
+    meets: [answer]
+    where: "section descartes; soul-before-descartes-c4"
+  - name: "Heidegger on Descartes and certainty; Brentano; Sartre"
+    family: phenomenology
+    standing: included
+    question: [historicism-q1, consciousness-q5]
+    meets: [answer, argument]
+    where: "section descartes; section reflexivity-recurs; section perennial"
+  - name: "Analytic historians of the problem (Matson, Rorty, Wilkes, Burnyeat, King, Caston), with Levine and Chalmers"
+    family: analytic
+    standing: included
+    question: [historicism-q1, consciousness-q1]
+    meets: [answer, argument]
+    where: "section no-problem-thesis; section four-questions; section gap-conditional"
+  - name: "The Jains: the Tattvārtha-sūtra and the Jain epistemologists"
+    family: indian
+    standing: not_examined
+    reason: "Not read for this entry. The places to start are the Jain epistemologists on how a cognition is known, for consciousness-q5, and the second chapter of the Tattvārtha-sūtra on the grades of living things, for section sentient-from-insentient."
+  - name: "The Śaiva philosophers of Kashmir (Utpaladeva, Abhinavagupta)"
+    family: indian
+    standing: not_examined
+    reason: "Not read for this entry. Utpaladeva's verses on recognition bear on consciousness-q5."
+  - name: "Suhrawardī and Mullā Ṣadrā"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Named once, from Kaukua's study, and not read. Suhrawardī on knowledge by presence bears on consciousness-q5, and both authors bear on the statement in section perennial about what is not found before Descartes."
+  - name: "The kalām theologians; medieval Jewish philosophy"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Not read for this entry. The kalām theologians were atomists, so their accounts of life and perception are a place to test soul-before-descartes-c3 and to look for an answer to soul-before-descartes-p1."
+  - name: "Late medieval and Renaissance disputes on whether the soul is drawn from matter (Buridan, Pomponazzi, the Galenists)"
+    family: [medieval-latin, early-modern]
+    standing: not_examined
+    reason: "Not read for this entry beyond what the entry on the active intellect reports. They are the likely places for an answer to soul-before-descartes-p1."
+  - name: "Tibetan Madhyamaka on reflexive awareness (Tsongkhapa); Korean Sŏn (Chinul); Japanese philosophy"
+    family: [buddhist, japanese-korean]
+    standing: not_examined
+    reason: "Not read for this entry. Tsongkhapa's treatment of Candrakīrti and Chinul's writings on awareness bear on consciousness-q5."
+  - name: "Daoist and later Neo-Confucian writings on spirit, body, and the heart-mind"
+    family: chinese
+    standing: not_examined
+    reason: "Not read for this entry, which read only the Chinese texts named in section china-test. They bear on soul-before-descartes-p7 and on the statement in section perennial about the mind as one thing."
+  - name: "Akan and Nahua accounts of the person (Wiredu; López Austin)"
+    family: [african, americas]
+    standing: not_examined
+    reason: "Not read for this entry. They bear on the argument from vocabulary in section words."
+  - name: "The Hebrew Bible, Egypt, and Mesopotamia"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
+  - name: "German idealism; nineteenth-century philosophy outside phenomenology; Marxism; structuralism; pragmatism; feminist philosophy"
+    family: [german-idealism, nineteenth-century, marxism, structuralism, pragmatism, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, whose period ends with Descartes. Their accounts of how the modern concept of mind arose bear on historicism-q1."
 ---
 
 Many philosophers now treat consciousness as the hardest problem they have, and it is often assumed that the difficulty is as old as reflection on the mind. Several historians and philosophers have denied this. Wallace Matson asked in 1966 why the mind-body problem is not ancient. Richard Rorty argued in 1979 that the mind, as modern philosophy conceives it, was invented in the seventeenth century. Kathleen Wilkes pointed out in 1988 that classical Greek has no word that translates "consciousness." If they are right, the hard problem depends on a way of dividing the world that Descartes and his contemporaries introduced, and a different division might leave no such problem.
 
-This entry examines what philosophers before Descartes said about awareness. It covers Plato and Aristotle, the Stoics and Epicureans, Galen, Plotinus and the later Platonists, Augustine, Avicenna, Aquinas, Olivi, Ockham, and Chatton. Beside them it sets the debate among Buddhist, Nyāya, Mīmāṃsā, and Vedānta philosophers in India over whether an awareness illuminates itself. That debate has no known debt to the Greek one, so it shows which questions arise again when the starting points are different. The seventeenth century and what followed belong to the entry on [consciousness](consciousness), which summarizes the present entry in its section on the period [before Descartes](consciousness#before).
+This entry examines what philosophers before Descartes said about awareness. It covers Plato and Aristotle, the Stoics and Epicureans, Galen, Plotinus and the later Platonists, Augustine, Avicenna, Aquinas, Olivi, Ockham, and Chatton. Beside them it sets the debate among Buddhist, Nyāya, Mīmāṃsā, and Vedānta philosophers in India over whether an awareness illuminates itself. That debate has no known debt to the Greek one, so it shows which questions arise again when the starting points are different. A further part examines the Chinese dispute over whether the spirit perishes with the body, in which neither side held an atomist theory of matter. The seventeenth century and what followed belong to the entry on [consciousness](consciousness), which summarizes the present entry in its section on the period [before Descartes](consciousness#before).
 
-The entry argues that the question whether consciousness was a problem for these philosophers has no single answer, because it combines four questions. One is whether they had a word for consciousness, a second is whether they noticed and described the phenomenon, a third is whether the structure of awareness was a problem for them, and a fourth is whether they asked how matter could give rise to it. Classical Greek lacked the word, and later Greek, Arabic, and Sanskrit did not. The phenomenon was described from Plato onward. The third question, here called the reflexivity problem, was debated in Greek, Latin, and Sanskrit with the arguments that now divide higher-order from same-order theories of consciousness. The fourth, here called the gap problem, appears before Descartes as an objection to those who made the soul a product of lifeless bodily ingredients. It was sharpest against the atomists, for whom bodies are made of particles that differ only in shape, position, and motion, and Galen and Plotinus pressed it in a form close to the modern one. Aristotle and his successors did not hold that the capacities of a living body must follow from its ingredients, and the objection was not made against them. On this reading the hard problem is an old objection to one theory of matter, and it became a problem for nearly everyone when a theory of that kind became the accepted physics.
+The entry argues that the question whether consciousness was a problem for these philosophers has no single answer, because it combines four questions. One is whether they had a word for consciousness, a second is whether they noticed and described the phenomenon, a third is whether the structure of awareness was a problem for them, and a fourth is whether they asked how matter could give rise to it. Classical Greek lacked the word, and later Greek, Arabic, and Sanskrit did not. The phenomenon was described from Plato onward. The third question, here called the reflexivity problem, was debated in Greek, Latin, and Sanskrit with the arguments that now divide higher-order from same-order theories of consciousness. The fourth, here called the gap problem, appears before Descartes as an objection to those who made the soul a product of lifeless bodily ingredients. It was sharpest against the atomists, for whom bodies are made of particles that differ only in shape, position, and motion, and Galen and Plotinus pressed it in a form close to the modern one. Aristotle and his successors did not hold that the capacities of a living body must follow from its ingredients, and the objection was not made against them. In the Chinese dispute over the spirit, where neither side held the atomists' view of matter, the question whether a body can be aware was argued for centuries without that objection. On this reading the hard problem is an old objection to one theory of matter, and it became a problem for nearly everyone when a theory of that kind became the accepted physics.
 
 Two further results concern what "mind" has meant. Each tradition surveyed here marks off something that it holds cannot be bodily, and the traditions mark off different things: intellect for Aristotle and Aquinas, the soul as the subject of life and of sensing for the Platonists, conscious thought for Descartes, and a witnessing awareness without content for Sāṃkhya and Advaita Vedānta. The second result concerns which case is thought to be the hard one. Aristotle and Aquinas held that reasoning with general concepts could not be the work of any bodily organ, and they assigned sensing to the body without hesitation. Machines now perform or imitate the first, and the second is what present philosophy finds hardest to explain. The last part of the entry applies the older accounts of awareness to language models, and states what the history implies for the question, raised in the entry on [historicism](historicism), whether philosophical problems are permanent.
 
-The sections from [the question](#question) to [Descartes](#descartes) report texts and scholarship, and say so where a reading is the entry's own. The [verdict](#verdict) states the entry's position as an argument. Greek and Latin works are cited by their standard divisions. Sanskrit and Arabic works are reported from translations and from the scholars named, and the entry's author has not checked them against the originals.
+The sections from [the question](#question) to [Descartes](#descartes) report texts and scholarship, and say so where a reading is the entry's own. The [verdict](#verdict) states the entry's position as an argument. Greek and Latin works are cited by their standard divisions. Sanskrit and Arabic works are reported from translations and from the scholars named, and the entry's author has not checked them against the originals. The Chinese texts were read in Chinese, and translations from them are the entry's own unless a translator is named.
 
 ## The question {#question}
 
@@ -369,6 +598,8 @@ Later Greek developed technical terms. *Synaisthēsis*, joint perception, is use
 Sanskrit differs from Greek on this point. It has nouns for consciousness as such (*cit*, *caitanya*, *saṃvid*, *vijñāna*), an adjective for what lacks it (*jaḍa*, insentient), and compound terms for the properties that philosophers attributed to it: *svasaṃvedana*, self-awareness, and *svaprakāśa*, self-luminous. The imagery of light goes back to the *Bṛhadāraṇyaka Upaniṣad* (4.3), where the self is said to be a person's light when sun, moon, fire, and speech are gone.
 
 The English noun entered philosophy through a translation from Greek. Ralph Cudworth, writing in 1678 against the Cartesians, rendered Plotinus's *synaisthēsis* as "con-sense and consciousness, which makes a being to be present with itself" (*True Intellectual System*, 1.3.37). The passage is discussed [below](#plotinus), and the later history of the word is in the entry on [consciousness](consciousness#locke).
+
+Classical Chinese uses *zhi*, to know, for the awareness that animals have and plants lack, and writers of the twelfth century use the compound *zhijue* for awareness in general (see the part on [China](#china)). Wilkes held that Chinese has no close equivalent of "consciousness," and the entry's author cannot judge how close these terms come.
 
 Wilkes's observation is therefore correct for the Greek of Plato and Aristotle and incorrect for the Greek of the third century CE, and it does not apply to Sanskrit. It also shows less than she took it to show, because the absence of a noun did not prevent Aristotle from stating the reflexivity problem with the verb "perceive."
 
@@ -558,6 +789,8 @@ The Buddhist philosopher Dignāga (about 480–540) made reflexive awareness (*s
 
 Dharmakīrti, in the seventh century, added that unless a cognition is itself experienced, nothing can be established as perceived by it: the seeing of an object is not established for someone whose apprehension is not itself perceived (*Pramāṇaviniścaya* 1.54). The opponents' standing objection was that nothing acts on itself. Śāntarakṣita and his commentator Kamalaśīla, in the eighth century, answered it by denying that reflexive awareness is a case of something acting on itself. In Ganganatha Jha's translation of the *Tattvasaṃgraha*, "when the cognition is produced, it is produced as differentiated from all 'unconscious' forms," and its awareness of itself consists in just this, that it is not insentient (verse 2000). Kamalaśīla compares a light, which does not need to be lit. On this version reflexivity is not a relation between an act and itself. It is what distinguishes awareness from everything that lacks it. Matthew MacKenzie (2007) and Evan Thompson (2011) compare the Buddhist position with same-order and pre-reflective theories in recent philosophy.
 
+The Buddhist analysis was taken further in a text that survives in Chinese. The *Cheng weishi lun*, which Xuanzang compiled in 659 from Indian commentaries, gives Dignāga's three parts of a cognition: the appearance of the object, the grasping of that appearance, and the self-awareness for which Dignāga had argued from memory. It then asks what verifies the self-awareness, and it posits a fourth part, the awareness of the self-awareness. The third part has the second and the fourth as its objects and the fourth has the third, so that the two are aware of each other, and the text says that with four parts there is "no fault of infinite regress" (T 31: 10b, in the entry's translation). East Asian commentators attribute the doctrine to the Indian master Dharmapāla. It is an answer to the regress that none of the Greek, Latin, or Sanskrit texts surveyed here gives. The series of awarenesses ends in a pair, each member of which is known by the other.
+
 ### Nyāya and Mīmāṃsā {#nyaya-mimamsa}
 
 The Nyāya school, which was realist about the external world and about the self, denied that a cognition reveals itself. A cognition of a pot reveals the pot. It is known, when it is known, by a following cognition called an after-cognition (*anuvyavasāya*), which arises through the inner sense and has the form "I know the pot." The Naiyāyikas met the regress by denying its premise. A cognition does not have to be cognized in order to do its work of revealing its object, any more than an eye has to be seen in order to see, and so the after-cognition need not be followed by another. This is the reply that Ockham gave.
@@ -585,6 +818,41 @@ In India, then, the question how consciousness could arise from matter was asked
 The Sāṃkhya school, whose basic text is the *Sāṃkhyakārikā* of Īśvarakṛṣṇa (about the fourth or fifth century), is dualist, and its dualism divides things differently from the Greek and Latin systems described above. On one side is *puruṣa*, consciousness, which is a witness and does nothing (verse 19). On the other is *prakṛti*, nature or matter, and the products of nature include the intellect (*buddhi*), the sense of self (*ahaṃkāra*), and the mind that coordinates the senses (*manas*). Judging, deciding, remembering, and feeling are on this account processes in a subtle kind of matter. They are not conscious in themselves and appear to be so because consciousness witnesses them (verse 20). Gerald Larson (1979) is the standard study.
 
 Paul Schweizer (1993) pointed out that the Sāṃkhya division falls between consciousness and mind, with the mind on the side of matter, and that this is where the functionalist account of cognition, combined with doubts about whether function explains experience, also puts it. Karen O'Brien-Kop (2023) develops the comparison with the hard problem. Sāṃkhya had the corresponding difficulty, which its critics pressed: a consciousness that does nothing cannot easily be shown to stand in any relation to the processes it is said to witness.
+
+## The Chinese dispute over spirit and body {#china}
+
+Chinese philosophy offers a test that the Greek and Indian materials cannot. The argument that Galen pressed against the atomists starts from a theory of matter on which the basic constituents have only shape, position, and motion. No party to the Chinese dispute examined here held such a theory. The basic stuff of Chinese natural philosophy is *qi*, a word whose senses run from breath and vapor to the material of which everything is made, and *qi* was thought to come in grades from coarse to fine and to be active in itself. If the gap problem depends on the atomists' premise, it should be absent here in its strict form, while the wider question, whether awareness can belong to a body, may still have been asked of anyone who said that it does. The entry's author read the texts below in Chinese, in the editions named in the source log, and the translations are the entry's own unless a translator is named. The reading was limited to these texts, and what it did not cover is stated at the [end of this part](#china-test).
+
+### Breath, life, and awareness {#qi}
+
+Xunzi, in the third century BCE, arranges things on a scale. "Water and fire have *qi* but no life. Plants have life but no awareness. Birds and beasts have awareness but no sense of right. Human beings have *qi*, life, and awareness, and a sense of right as well" (*Xunzi*, chapter 9; compare Dubs 1928: 136). The word for awareness is *zhi*, to know, and it is used here for what animals have and plants lack. The scale resembles Aristotle's ordering of [the powers of soul](#soul-as-life), with the difference that its top step is moral. Xunzi does not ask how the step from life to awareness is made.
+
+Wang Chong (27 to about 100 CE) wrote against the belief that the dead are aware and can harm the living. His chapter "On Death" holds that a person lives by a vital *qi* which the blood vessels produce, and that intelligence depends on the five organs. Alfred Forke's translation of 1907, which calls *qi* "fluid," has: "The body requires the fluid for its maintenance, and the fluid, the body to become conscious. There is no fire in the world burning quite of itself, how could there be an essence without a body, but conscious of itself?" The undifferentiated *qi* from which a person comes is itself without awareness: "Anterior to his birth, man is devoid of consciousness, and at his death he returns to this original state of unconsciousness" (*Lunheng*, "On Death," Forke 1907: 194–195). Wang Chong therefore holds that awareness arises when unaware *qi* is formed into a body with its organs. He compares its dependence on the body to that of a flame on a candle, as Huan Tan had done earlier in the same century. His opponents in the chapter are people who believe in ghosts, and nobody in it asks how unaware *qi* could become aware.
+
+### Does the spirit perish with the body? {#spirit-perishes}
+
+The question became a public controversy after Buddhism reached China, because the doctrine of rebirth was understood to require something that survives the body. Its Chinese critics answered that the spirit (*shen*) is a state of *qi* and ends when the *qi* disperses. The monk Huiyuan stated their case in a treatise of 404 before replying to it. The spirit, his opponent says, "though a subtle thing, is still a transformation of yin and yang." The fine and the coarse are one *qi* and share one dwelling. "While the dwelling is whole, the *qi* is gathered and there is intelligence. When the dwelling is destroyed, the *qi* disperses and the light goes out," as a fire ends with its wood. Huiyuan replies that the spirit is "what is fine to the utmost and is therefore numinous," that it "responds to things and is not a thing," and that it passes from body to body as fire passes from one piece of wood to the next. He adds an objection. If a person's endowment of intelligence came from the body, "everything that has bodily form would be transformed into spirit" (*Hongming ji* 5, T 52: 31b–32a).
+
+Zong Bing, writing in the 430s, argues from the quality of the ingredients. A mountain is "only a great heap of earth" and a river is only a mass of water. If they have spirits, which he says cannot be ruled out, "how could the numinous be born from anything as coarse as water and earth?" He concludes that "the spirit is not made by the body." He also argues from cases. If the spirit were born and died with the body, a maimed body should mean a damaged spirit, and yet people at the point of death have their minds whole (*Hongming ji* 2, T 52: 10a). Zheng Xianzhi, in an essay of the same period, grants that body and spirit depend on each other in a living person and holds that "the fine and the coarse have different sources." Firewood, he says, is what gives rise to a fire, and it is not the root of fire (*Hongming ji* 5, T 52: 28a–b).
+
+The fullest statement of the other side is Fan Zhen's essay *On the Destruction of the Spirit*, written about 500 and preserved together with the objections of his kinsman Xiao Chen. "The spirit is the body and the body is the spirit. While the body exists the spirit exists, and when the body decays the spirit is destroyed." An objector answers from the meanings of the words: "'Body' is what we call that which lacks awareness, and 'spirit' is the name of that which has it. The aware and the unaware are different, so spirit and body cannot be one." Fan Zhen replies with the pair of terms for which the essay is remembered. "The body is the substance of the spirit, and the spirit is the function of the body." The spirit is to the body as sharpness is to a knife, and "no one has heard of the sharpness surviving when the knife is gone." Aristotle had used an axe in a similar way: if an axe were a natural body, what makes it an axe would be its soul (*De Anima* 2.1, 412b11–15).
+
+The objector then puts the question that concerns this entry. Wood is matter without awareness. A human being has matter as wood does and has awareness besides. "Does wood not have one thing and a human being two?" Fan Zhen denies that there is a common matter. "The matter of a human being is matter that has awareness, and the matter of wood is matter that lacks it. Human matter is not the matter of wood." A corpse is unaware because it is no longer the matter that the living body was, as a withered tree is no longer the flourishing one. He divides awareness into two grades that belong to one spirit. The hands and feet "have the awareness of pain and itching and do not have the deliberation of right and wrong," and "when it is shallow it is awareness, and when it is deep it is deliberation." Deliberation is the work of the heart, the organ in the chest, and his evidence is that "when the heart is diseased, thinking goes astray" (*Hongming ji* 9, T 52: 55a–56b).
+
+Xiao Chen's objections are of three kinds. In sleep the body is "a thing without awareness" and yet the dreamer sees, so the spirit acts apart from it. People lose hands and feet and think as well as before, so the spirit uses the body as an instrument and does not have it as its substance. He also denies Fan Zhen's premise outright: "Everything that exists is aware through spirit, and nothing is aware through its matter." He gives no argument for this last statement.
+
+### Zhu Xi on awareness {#zhu-xi}
+
+Seven centuries later the question was put to Zhu Xi (1130–1200), whose system explains each thing by a principle (*li*) and by the *qi* in which the principle is realized. A student asked whether awareness (*zhijue*) is due to the mind's intelligence or to the activity of *qi*. In Wing-tsit Chan's translation, where *qi* is "material force," the answer is: "Not material force alone. [Before material force existed], there was already the principle of consciousness. But principle at this stage does not give rise to consciousness. Only when it comes into union with material force is consciousness possible. Take, for example, the flame of this candle. It is because it has received this rich fat that there is so much light" (*Zhuzi yulei* 5; Chan 1963: 628). Two sayings recorded beside it add that "what is able to be aware is the numinous in *qi*" and that "the mind is the refined and bright part of *qi*." The student asks in so many words how awareness arises. Zhu Xi answers as Aristotle and Aquinas answered the question what sensing is, by naming a principle and the stuff suited to it, and neither he nor the student treats the answer as leaving something unexplained.
+
+### What the Chinese texts show {#china-test}
+
+Three things follow for the argument of this entry, and the [verdict](#gap-conditional) uses them. The question whether awareness can belong to a body was asked in China, and it was asked of those who said that the spirit is a state of *qi* or a function of the body, as it was asked of Stoics and atomists in Greek and of the Cārvākas in Sanskrit. The arguments brought against them were that every body would then be aware, that the coarse cannot produce the fine, and that dreams and injuries show the spirit acting apart from the body. None of the texts read restricts the properties of the basic stuff, and none argues that awareness cannot follow from an arrangement of parts. The defenders also had replies that the atomists lacked. The opponent whom Huiyuan reports makes the spirit the fine grade of *qi*, and Fan Zhen makes the matter of a living human being a different matter from that of wood.
+
+The texts also bear on what the disputed thing was. The spirit in this controversy is one thing that feels pain and deliberates, and the objector in Fan Zhen's essay defines it as that which has awareness. The entry's statement that the mind, as one thing marked by awareness, is not found before Descartes was made of Greek, Latin, and Arabic authors, and this text shows that it should not be extended to China. The awareness in question is the capacity that animals have and plants lack, and no one in the dispute appeals to a subject's certainty about its own states.
+
+The reading has limits. It covered one chapter of Wang Chong, the passages of Xunzi and Zhu Xi quoted, and four pieces from the *Hongming ji*: the fifth part of Huiyuan's treatise, Zheng Xianzhi's essay, Fan Zhen's essay with Xiao Chen's objections, and the part of Zong Bing's essay from which the quotations come. The replies to Fan Zhen by Cao Siwen and Shen Yue, the later collection *Guang hongming ji*, Daoist writings on spirit and body, and the Neo-Confucian discussions after Zhu Xi were not read, and no modern study of the controversy was consulted. Whether any of them contains an argument closer to Galen's is listed among the [open questions](#open-questions).
+
 
 ## Descartes {#descartes}
 
@@ -620,6 +888,7 @@ The table collects the positions on the awareness of one's own acts that the ear
 | The act is aware of itself as well as of its object | Aristotle on Caston's reading; Chrysippus | Dignāga; Dharmakīrti | Same-order theories |
 | The awareness is not an act with an object; it belongs to having the act, or to the subject as such | Chatton; Avicenna | Śāntarakṣita; Advaita Vedānta | Pre-reflective self-awareness |
 | The subject is given in every awareness | Olivi | Prābhākara Mīmāṃsā | Views on which experience is always given as one's own |
+| A self-awareness and an awareness of it are each known by the other, and the series ends with the pair | no case in this survey | Dharmapāla, as reported in the Chinese *Cheng weishi lun* | no common counterpart |
 | The act is not perceived at all and is inferred | no clear case in this survey | Kumārila | Transparency theories |
 | Nothing can act on itself, so no act is aware of itself | Plato's *Charmides* | Nāgārjuna; Candrakīrti; Śāntideva | Objections to self-representation |
 | What is aware of itself cannot be a body | Proclus; Aquinas on the senses | Śaṅkara | no common counterpart |
@@ -654,11 +923,13 @@ Galen's text contains both premises. The first is the atomists' own doctrine, wi
 
 The argument from the explanatory gap, and Chalmers's argument that physical accounts describe only structure and dynamics, from which only more structure and dynamics can be derived (2003), have the same two premises in a more general form. "Structure and dynamics" generalizes "shape, position, and motion," and the claim about what can be derived is the second premise stated for explanations in place of wholes. The entry claims that this is the same argument. Whether the three formulations of the first premise can be brought under one definition is an [open question](#open-questions).
 
+The Chinese defenders of a bodily spirit fall under the fourth and fifth rows. Wang Chong holds that awareness arises when unaware *qi* is formed into a body with its organs, and Fan Zhen holds that the living body is a different matter from the dead one and has awareness as its function ([above](#spirit-perishes)).
+
 On this analysis the hard problem is conditional. It is a problem for anyone who accepts both premises, and it was a problem in antiquity for exactly those who did. The Aristotelians rejected both. Their elements were defined by qualities, and they held that the form of a living thing is a principle of explanation that does not reduce to its ingredients. That is why Aristotle and Aquinas could ask what sensing is beyond being affected, answer by naming a power, and go on. Matson, King, and Burnyeat are right that the Aristotelian tradition had no such problem. They are wrong if they are taken to mean that the problem had to wait for Descartes. It needed only the first premise, which Democritus supplied. Lucretius was already answering the objection in the first century BCE, and Galen and Plotinus stated it in full. The seventeenth century made the first premise the accepted account of matter, and from then on the objection applied to every natural philosopher who accepted that account. Husserl drew the connection between Galileo's account of nature and the modern problem of the mind in the *Crisis* (see [consciousness](consciousness#life-world)).
 
 Three qualifications are needed. First, the ancient parties were explaining life and sensation together, and the modern problem concerns experience alone. The history between them is that the explanation of life by the arrangement of parts succeeded. Biology since the nineteenth century has vindicated Lucretius about nutrition, growth, and reproduction, and the part of the ancient problem that remains is the part Galen picked out with the needle, namely pain. Reductionists expect consciousness to be explained as life was. Their opponents reply that life was always a matter of what bodies do, which arrangement can explain, and that experience is a different kind of thing to explain. In the terms of the ancient debate, the two sides disagree about whether the old problem had one part or two.
 
-Second, the argument from arrangement was not the only ancient argument against a bodily account of awareness. Plotinus's argument from the unity of the perceiver assumes only that bodies have parts outside one another, and the argument from reflexivity in Proclus and Śaṅkara assumes that no body acts on itself as a whole. Neither depends on atomism. The Indian materialists were not atomists, and they were opposed with the argument from reflexivity and with Dharmakīrti's argument that awareness can come only from awareness. The wider question, how matter could be aware, was therefore asked wherever someone claimed that it is. What is conditional on the first premise is the particular argument on which the modern statement of the hard problem relies. Of the other two, the argument from unity survives in the combination problem and in discussions of the unity of consciousness, and the argument from reflexivity has few defenders.
+Second, the argument from arrangement was not the only ancient argument against a bodily account of awareness. Plotinus's argument from the unity of the perceiver assumes only that bodies have parts outside one another, and the argument from reflexivity in Proclus and Śaṅkara assumes that no body acts on itself as a whole. Neither depends on atomism. The Indian materialists were not atomists, and they were opposed with the argument from reflexivity and with Dharmakīrti's argument that awareness can come only from awareness. In the Chinese dispute over the spirit no party held the first premise. Those who made the spirit a state of *qi* or a function of the body were asked how a body could be aware, and the arguments against them were drawn from the coarseness of bodily stuff, from the unawareness of other bodies, and from dreams and injuries ([above](#china-test)). The wider question, how matter could be aware, was therefore asked wherever someone claimed that it is. What is conditional on the first premise is the particular argument on which the modern statement of the hard problem relies. The Chinese dispute is the nearest thing in this survey to a test of that conditional, because the question was argued there for centuries by people who did not hold the premise, and in the texts read for this entry the argument from arrangement does not appear. Of the other two, the argument from unity survives in the combination problem and in discussions of the unity of consciousness, and the argument from reflexivity has few defenders.
 
 Third, Cicero's report that Aristotle posited a nameless fifth nature for the mind shows that an argument of this shape could be attached to the four elements, at least for thought and emotion. The entry has found no text before the seventeenth century that makes the argument for sensation specifically on a physics that is not atomist, and it lists the search as an open question.
 
@@ -708,17 +979,17 @@ The entry on [historicism](historicism) asks whether philosophical problems pers
 
 The reflexivity problem is the best candidate in this survey for a problem that recurs. It was debated with the same arguments in settings that shared neither a language nor a metaphysics, and it is debated with them now.
 
-The gap problem is neither permanent nor a seventeenth-century invention. It is tied to a premise about matter. Where the premise was held, in ancient atomism and in modern physics, the problem was raised, and where the premise was rejected it was absent. A problem of this kind persists for as long as its condition does, and it could lapse if the condition changed. The historicist claim that the problem belongs to an epoch is right to this extent, with the correction that the relevant epoch is defined by a doctrine that was available and contested in antiquity.
+The gap problem is neither permanent nor a seventeenth-century invention. It is tied to a premise about matter. Where the premise was held, in ancient atomism and in modern physics, the argument from arrangement was made. Where it was rejected, among Aristotelians and in the Chinese dispute over the spirit, the argument does not appear in the texts read for this entry, although the wider question whether a body can be aware was asked in each of these settings. A problem of this kind persists for as long as its condition does, and it could lapse if the condition changed. The historicist claim that the problem belongs to an epoch is right to this extent, with the correction that the relevant epoch is defined by a doctrine that was available and contested in antiquity.
 
-What is not constant is the object. "The mind," understood as one thing that senses, feels, and thinks and whose mark is awareness, is not found before Descartes in the Greek, Latin, and Arabic authors surveyed, and the things that earlier philosophers held to be non-bodily were other things. Heidegger's thesis that the subject of modern philosophy is a modern formation is supported to that extent. Each of the four positions that Descartes joined had been held before, notably by Augustine and Avicenna. Heidegger's thesis, however, concerns something that is not among the four, the role of certainty as the measure of truth ([above](#descartes)), and for that the survey found only the partial precedents of the Cyrenaics and Augustine. The history therefore qualifies his thesis less than a list of precedents would suggest, since what he calls new is the use to which the older positions were put.
+What is not constant is the object. "The mind," understood as one thing that senses, feels, and thinks and whose mark is awareness, is not found before Descartes in the Greek, Latin, and Arabic authors surveyed, and the things that earlier philosophers held to be non-bodily were other things. The Chinese disputants are a partial exception, since their spirit is one thing that feels and deliberates and is named by awareness ([above](#china-test)), although nothing in their dispute corresponds to the Cartesian appeal to certainty. Heidegger's thesis that the subject of modern philosophy is a modern formation is supported to that extent. Each of the four positions that Descartes joined had been held before, notably by Augustine and Avicenna. Heidegger's thesis, however, concerns something that is not among the four, the role of certainty as the measure of truth ([above](#descartes)), and for that the survey found only the partial precedents of the Cyrenaics and Augustine. The history therefore qualifies his thesis less than a list of precedents would suggest, since what he calls new is the use to which the older positions were put.
 
-The method has a weakness that the historicist will press. Sameness of argument was judged here from translations, and translation can produce resemblance. The English Dominicans' "each one is conscious that it is himself who understands" makes Aquinas sound like Locke, and the Latin says "experiences." The entry has tried to guard against this by citing the original terms, and the remaining risk is real.
+The method has a weakness that the historicist will press. Sameness of argument was judged here from translations, and translation can produce resemblance. The English Dominicans' "each one is conscious that it is himself who understands" makes Aquinas sound like Locke, and the Latin says "experiences." The entry has tried to guard against this by citing the original terms, and the remaining risk is real. The Chinese texts were read in the original by one reader, and no second reader has checked the renderings.
 
 ### Open questions {#open-questions}
 
-The results ledger lists six open problems, four of them textual. The first asks whether any Greek, Latin, or Arabic author before 1600 argued, on a physics that was not atomist, that the qualities of a body's ingredients cannot account for sensation. A positive answer would show that the gap problem was less closely tied to atomism than this entry claims. The second asks whether the Indian arguments about reflexive awareness have a Greek source or a source in common with the Greek ones, and it would be advanced by a dated history of the comparison with light on each side. The third asks whether any author before 1600 defined the soul or mind as that whose states the subject is aware of, with sensations included, and the likeliest places to look are Avicenna's *Taʿlīqāt*, Olivi's question 76, and the Augustinian texts on the mind's presence to itself. The fourth textual problem, added after the test from Heidegger's position, asks whether any author before Descartes made the certainty of a subject's own states the measure of what counts as known and derived knowledge of other things from it. Sextus's report of the Cyrenaic criterion, Augustine's arguments against the Academics, and Scotus on the certainty of one's own acts are the places to examine.
+The results ledger lists seven open problems, five of them textual. The first asks whether any Greek, Latin, or Arabic author before 1600 argued, on a physics that was not atomist, that the qualities of a body's ingredients cannot account for sensation. A positive answer would show that the gap problem was less closely tied to atomism than this entry claims. The second asks whether the Indian arguments about reflexive awareness have a Greek source or a source in common with the Greek ones, and it would be advanced by a dated history of the comparison with light on each side. The third asks whether any author before 1600 defined the soul or mind as that whose states the subject is aware of, with sensations included, and the likeliest places to look are Avicenna's *Taʿlīqāt*, Olivi's question 76, and the Augustinian texts on the mind's presence to itself. The fourth textual problem, added after the test from Heidegger's position, asks whether any author before Descartes made the certainty of a subject's own states the measure of what counts as known and derived knowledge of other things from it. Sextus's report of the Cyrenaic criterion, Augustine's arguments against the Academics, and Scotus on the certainty of one's own acts are the places to examine. The fifth textual problem, added with the part on China, asks whether any Chinese text before 1600 argues that awareness cannot arise from *qi*, or cannot belong to a body, because it does not follow from the properties and arrangement of the body's constituents. The texts read for this entry contain no such argument. The replies to Fan Zhen that were not read, the *Guang hongming ji*, and the Neo-Confucian discussions of awareness after Zhu Xi are the places to look.
 
-The fifth problem is logical. It asks for a definition of the restricted kind of property in the first premise of the argument from arrangement, such that the second premise is true of it and such that Galen's unalterable atoms, Descartes's extension, and Chalmers's structure and dynamics all fall under it. Without such a definition the claim that these are one argument rests on resemblance. The sixth is experimental: whether the reports that language models give about themselves depend on internal states that carry information about their own current states, as distinct from patterns learned from human self-description.
+The sixth problem is logical. It asks for a definition of the restricted kind of property in the first premise of the argument from arrangement, such that the second premise is true of it and such that Galen's unalterable atoms, Descartes's extension, and Chalmers's structure and dynamics all fall under it. Without such a definition the claim that these are one argument rests on resemblance. The seventh is experimental: whether the reports that language models give about themselves depend on internal states that carry information about their own current states, as distinct from patterns learned from human self-description.
 
 ## Bibliography
 
@@ -729,6 +1000,7 @@ The fifth problem is logical. It asks for a definition of the restricted kind of
 - Augustine, *The City of God*, Marcus Dods (trans.), 2 vols., Edinburgh: T. & T. Clark, 1871.
 - Augustine, *On the Holy Trinity*, Arthur West Haddan (trans.), in *A Select Library of the Nicene and Post-Nicene Fathers*, first series, vol. 3, Buffalo: Christian Literature Company, 1887.
 - Avicenna, *Avicenna's De Anima (Arabic Text): Being the Psychological Part of Kitāb al-Shifāʾ*, F. Rahman (ed.), London: Oxford University Press, 1959.
+- Chan, Wing-tsit (trans. and comp.), 1963, *A Source Book in Chinese Philosophy*, Princeton: Princeton University Press.
 - Cicero, *De Natura Deorum; Academica*, H. Rackham (trans.), Loeb Classical Library, London: Heinemann, 1933.
 - Cudworth, Ralph, 1678, *The True Intellectual System of the Universe*, London: Richard Royston. Quoted from the edition of 1845, London: Thomas Tegg.
 - Descartes, René, *The Philosophical Works of Descartes*, Elizabeth S. Haldane and G. R. T. Ross (trans.), vol. 1, Cambridge: Cambridge University Press, 1911.
@@ -737,6 +1009,7 @@ The fifth problem is logical. It asks for a definition of the restricted kind of
 - Galen, *On the Elements according to Hippocrates*, Phillip De Lacy (ed. and trans.), Corpus Medicorum Graecorum V 1,2, Berlin: Akademie Verlag, 1996. Quoted from the translation by W. J. Lewis listed under Other Internet Resources.
 - Galileo Galilei, *The Assayer* (1623), excerpts in *Discoveries and Opinions of Galileo*, Stillman Drake (trans.), New York: Doubleday, 1957.
 - Hierocles: Ramelli, Ilaria, 2009, *Hierocles the Stoic: Elements of Ethics, Fragments, and Excerpts*, David Konstan (trans.), Atlanta: Society of Biblical Literature.
+- *Hongming ji* (Collection for Spreading and Clarifying the Teaching), compiled by Sengyou, *Taishō shinshū daizōkyō*, vol. 52, no. 2102. It contains the essays of Huiyuan, Zong Bing, and Zheng Xianzhi and Fan Zhen's essay with Xiao Chen's objections. Read in the transcription of the Kanseki Repository listed under Other Internet Resources.
 - Kirk, G. S., and J. E. Raven, 1957, *The Presocratic Philosophers: A Critical History with a Selection of Texts*, Cambridge: Cambridge University Press.
 - Long, A. A., and D. N. Sedley, 1987, *The Hellenistic Philosophers*, 2 vols., Cambridge: Cambridge University Press.
 - Lucretius, *On the Nature of Things*, Cyril Bailey (trans.), Oxford: Clarendon Press, 1910.
@@ -747,6 +1020,10 @@ The fifth problem is logical. It asks for a definition of the restricted kind of
 - Proclus, *The Elements of Theology*, E. R. Dodds (ed. and trans.), second edition, Oxford: Clarendon Press, 1963.
 - Śaṅkara, *The Vedānta-Sūtras with the Commentary by Śaṅkarācārya*, George Thibaut (trans.), part 2, Sacred Books of the East 38, Oxford: Clarendon Press, 1896.
 - Śāntarakṣita, *The Tattvasaṅgraha of Śāntarakṣita with the Commentary of Kamalaśīla*, Ganganatha Jha (trans.), 2 vols., Baroda: Oriental Institute, 1937–1939.
+- Wang Chong, *Lun-hêng, Part I: Philosophical Essays of Wang Ch'ung*, Alfred Forke (trans.), Leipzig: Harrassowitz, 1907.
+- Xuanzang, *Cheng weishi lun* (Treatise on the Establishment of Consciousness-Only), *Taishō shinshū daizōkyō*, vol. 31, no. 1585. Read in the transcription of the Kanseki Repository.
+- Xunzi, *The Works of Hsüntze*, Homer H. Dubs (trans.), London: Arthur Probsthain, 1928. The Chinese text was read in the transcription of the Kanseki Repository.
+- Zhu Xi, *Zhuzi yulei* (Classified Conversations of Master Zhu), compiled by Li Jingde, 1270. Book 5 was read in the transcription of the Kanseki Repository, and the passage quoted is translated in Chan 1963.
 
 **Studies.**
 
@@ -821,3 +1098,4 @@ The fifth problem is logical. It asks for a definition of the restricted kind of
 
 - Galen, "[On the Elements according to Hippocrates](https://www.homepages.ucl.ac.uk/~ucgajpd/medicina%20antiqua/tr_GalElem.html)," W. J. Lewis (trans.), with the assistance of J. A. Beach and S. Rubio-Fernaz, Medicina Antiqua, University College London. The translation quoted in this entry.
 - Lindsey, Jack, 2025, "[Emergent Introspective Awareness in Large Language Models](https://arxiv.org/abs/2601.01828)," Anthropic, arXiv:2601.01828.
+- Kanseki Repository ([Kanripo](https://www.kanripo.org/)), Christian Wittern (ed.), transcriptions of premodern Chinese texts. The texts read for this entry are KR3a0002 (*Xunzi*), KR3j0080 (*Lunheng*), KR3a0047 (*Zhuzi yulei*), KR6r0137 (*Hongming ji*), and KR6n0016 (*Cheng weishi lun*).

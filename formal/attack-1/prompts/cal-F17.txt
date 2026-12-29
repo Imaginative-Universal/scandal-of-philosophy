@@ -1,0 +1,19 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F17
+
+Claim: No practice can have all three of the following: whatever it accepts at a time is true at that time; it sometimes comes to accept, of something it accepted earlier, that it was not true when it was accepted; and such later verdicts mean what they say.
+
+Kind of result the author claims: a cost theorem (certain commitments cannot all be held together)
+
+Premises, as the author lists them:
+- If a later verdict that an earlier statement was not true when it was accepted is itself true, and means what it says, then the earlier statement was not true at the earlier time.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose a practice had all three. By the second, there are a statement s, an earlier time, and a later time, such that the practice accepted s at the earlier time and at the later time accepts the verdict that s was not true when it was accepted. By the first, the verdict is true at the later time, because it is accepted then. By the third and the premise, s was not true at the earlier time. But by the first, s was true at the earlier time, because it was accepted then. So s was true and not true at the earlier time, which is impossible.

@@ -1,0 +1,34 @@
+# The fifteen topics of the method essay, in its order (James, 2026-12-28). The page /topics/ lists the versions of each.
+# A version is an item in an entry's `questions`; its `topic` field says where it belongs.
+# placed: versions whose entry has no `topic` field yet, as the method essay placed them. An entry's own field wins, and then the id can go from here.
+- slug: meaning
+  name: Meaning
+- slug: truth
+  name: Truth
+- slug: method
+  name: Method
+- slug: external-world
+  name: External world
+  placed: [external-world-q1, external-world-q2]
+- slug: induction
+  name: Induction and laws
+- slug: mathematics
+  name: Mathematics and the a priori
+- slug: time-cause-existence
+  name: Time, cause, and existence
+- slug: machine-thinking
+  name: Machine thinking
+- slug: consciousness
+  name: Consciousness
+- slug: self
+  name: The self
+- slug: free-will
+  name: Free will
+- slug: moral-facts
+  name: Moral facts
+- slug: right-action
+  name: Right action
+- slug: justice
+  name: Justice
+- slug: god-and-meaning
+  name: God and meaning

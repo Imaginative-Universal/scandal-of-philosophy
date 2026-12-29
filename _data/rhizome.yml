@@ -1,8 +1,8 @@
 # Short labels for the map at /map/. The map shows a label when there is no room for the full
 # text and always shows the full claim when a reader zooms in or selects it.
 #
-# "for" is a fingerprint of the claim that the label was written for. When an entry rewords a
-# claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
+# In claims, "for" is a fingerprint of the claim that the label was written for. When an entry
+# rewords a claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
   active-intellect: The Active Intellect
@@ -27,6 +27,12 @@ entries:
   consciousness: Consciousness
   soul-before-descartes: The Soul before Descartes
   disputation: Medieval Disputation
+  cause: What Is a Cause?
+  soul-and-mind: What Is the Soul, or Mind?
+  free-will: Are We Free?
+  justice: What Is Justice?
+  changing-questions: Questions That Change
+  llm-dasein: The Dasein of Language Models
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -34,6 +40,121 @@ same_person:
   Gottlob Frege: Frege
   Victor Caston: Caston
   Pietro Pomponazzi: Pomponazzi
+# Questions, shown under their topics in order of date. "for" is a fingerprint of the question and
+# its `dated` line. The date shown is the first one in that line. Where that date misleads, give
+# "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
+questions:
+  llm-dasein-q1:
+    label: "Can a language model be a case of Dasein?"
+    for: "802e51"
+  llm-dasein-q2:
+    label: "What would concern a language model, if anything did?"
+    for: "1ea3c9"
+  cause-q1:
+    label: "What does causing consist in?"
+    for: "64a5aa"
+  cause-q2:
+    label: "When can effects be calculated without acting?"
+    for: "f78fe0"
+  cause-q3:
+    label: "Is a necessary condition for that reason a cause?"
+    for: "f2e812"
+  cause-q4:
+    for: "9cb73c"
+    year: 400
+    when: "4th or 5th century"
+    label: "Is the effect already in its cause?"
+  cause-q5:
+    for: "7ce680"
+    label: "Does anything besides God act?"
+  consciousness-q1:
+    label: "How could a physical description explain experience?"
+    for: "122a6e"
+  consciousness-q2:
+    label: "Which systems have experience?"
+    for: "fc472d"
+  consciousness-q3:
+    label: "Why do people judge that experience can’t be explained?"
+    for: "3d5a2f"
+  consciousness-q4:
+    label: "Does a language model have experience?"
+    for: "68d699"
+  consciousness-q5:
+    label: "Is awareness of a state the state itself or a second state?"
+    for: "9c001b"
+  external-world-q1:
+    label: "Can I know that anything exists besides my mind?"
+    for: "e34261"
+  external-world-q2:
+    label: "Is what exists what I take it to be?"
+    for: "4f8d93"
+  free-will-q1:
+    label: "Does anyone deserve praise or blame?"
+    for: "813365"
+  free-will-q2:
+    label: "If the future is settled, is effort useless?"
+    for: "a6ea34"
+    year: -300
+    when: "3rd century BCE"
+  free-will-q3:
+    label: "If God foreknows an act, can it be free?"
+    for: "d102cb"
+  free-will-q4:
+    label: "Can we will what is good without grace?"
+    for: "c1d08d"
+  free-will-q5:
+    label: "Does free choice belong to intellect or will?"
+    for: "9d575a"
+    year: 1270
+    when: "late 13th century"
+  free-will-q6:
+    label: "Do conscious decisions make a difference?"
+    for: "79d145"
+  historicism-q1:
+    label: "Do the questions of philosophy stay the same?"
+    for: "95c02f"
+  justice-q1:
+    label: "Why be just if injustice would pay?"
+    for: "ed6b20"
+  justice-q2:
+    label: "Are a society’s shares just?"
+    for: "cce2b0"
+    year: 1790
+    when: "about 1790 to 1875"
+  justice-q3:
+    label: "What could free and equal citizens agree on?"
+    for: "8ceccc"
+  justice-q4:
+    label: "Equal in what respect?"
+    for: "e02087"
+  language-and-truth-q1:
+    label: "Is language the ultimate being, and truth an illusion?"
+    for: "123e27"
+    year: 1970
+    when: "1970s"
+  language-and-truth-q2:
+    label: "Is a Word without beginning the being of all things?"
+    for: "000f37"
+  grounding-problem-q1:
+    label: "Are a text-trained system’s words about the world?"
+    for: "6cc4b1"
+  grounding-problem-q2:
+    label: "Can words be learned from words alone?"
+    for: "a2a29b"
+    year: 389
+    when: "389"
+  disputation-q1:
+    label: "Does the outcome of a disputation show which answer is true?"
+    for: "8dbc87"
+  soul-and-mind-q1:
+    label: "Do we go on existing after death?"
+    for: "e9f523"
+  soul-and-mind-q2:
+    label: "Does one thing make us live, think, and stay the same?"
+    for: "db50fd"
+  soul-and-mind-q3:
+    label: "What makes someone answerable for an earlier deed?"
+    for: "5e5749"
 claims:
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
@@ -113,7 +234,7 @@ claims:
   language-and-truth-c14: { for: "eaa3ea", label: "Modeling text well requires separating the facts from the speaker" }
   language-and-truth-c15: { for: "b4233a", label: "Training on language alone can produce an 'I'" }
   language-and-truth-c16: { for: "a33c41", label: "Language is how a community keeps what it has learned, not the ground of reality (withdrawn)" }
-  language-and-truth-c17: { for: "53fec2", label: "A practice that corrects itself cannot make its verdicts true" }
+  language-and-truth-c17: { for: "16fb3d", label: "A practice that corrects itself cannot make its verdicts true" }
   language-and-truth-c18: { for: "8289da", label: "Language makes a few capacities of mind, and not experience (withdrawn)" }
   language-and-truth-c19: { for: "5819ce", label: "Not every fact can be relative to a vocabulary" }
   language-and-truth-c20: { for: "9ce747", label: "A 'better audience' needs some idea of how things are (withdrawn)" }
@@ -127,7 +248,7 @@ claims:
   language-and-truth-c28: { for: "05737e", label: "What can be a candidate for truth has a history" }
   language-and-truth-c29: { for: "609bab", label: "Everything held true cannot be an illusion if what is held true fixes how things are" }
   language-and-truth-c30: { for: "8d13dc", label: "If language shapes a formless content, the argument from mediation removes both" }
-  language-and-truth-c31: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
+  language-and-truth-c31: { for: "1019fd", label: "Language is the chief medium in which a community hands on what it holds, not the ground of reality (withdrawn)" }
   language-and-truth-c32: { for: "6c3474", label: "'A better audience might disagree' must count what the audience has found, or miss cases where new evidence decides (withdrawn)" }
   language-and-truth-c33: { for: "ec8f8c", label: "What survives of the pragmatist version, on reality and truth, is a view of the concept of truth (withdrawn)" }
   language-and-truth-c34: { for: "a974e6", label: "Gadamer's thesis fails of perception; grasping that others can be wrong is what needs language to acquire (withdrawn)" }
@@ -137,6 +258,10 @@ claims:
   language-and-truth-c38: { for: "95b533", label: "Gadamer's priority of language fails for recognition without language and holds only of what is stated" }
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
+  language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
+  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made" }
+  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c44: { for: "2b9dfc", label: "Nāgārjuna answers the charge of self-refutation by letting his thesis fall under itself" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -231,8 +356,8 @@ claims:
   transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
   transcendental-arguments-c4: { for: "db7c97", label: "Stroud's weakening move needs support of its own" }
   transcendental-arguments-c5: { for: "603b89", label: "'Belief would be enough' assumes a theory of content" }
-  transcendental-arguments-c6: { for: "d008da", label: "The move fails for whatever cannot be falsely believed" }
-  transcendental-arguments-c7: { for: "65b0d3", label: "'Some belief is false' cannot be a false belief" }
+  transcendental-arguments-c6: { for: "cc35e6", label: "The move fails for whatever cannot be falsely believed" }
+  transcendental-arguments-c7: { for: "131d4c", label: "'Some belief is false' cannot be falsely believed" }
   transcendental-arguments-c8: { for: "7f0cb3", label: "The move cannot touch the step from an achievement (withdrawn)" }
   transcendental-arguments-c9: { for: "0168a4", label: "A modest argument rules out both denial and suspense" }
   transcendental-arguments-c10: { for: "42aaaf", label: "Every argument for doubt needs a premise about us" }
@@ -249,19 +374,22 @@ claims:
   transcendental-idealism-c2: { for: "69bc09", label: "The Refutation excludes the phenomenalist reading of Kant" }
   transcendental-idealism-c3: { for: "46cae5", label: "The Refutation does not show that things are spatial in themselves" }
   transcendental-idealism-c4: { for: "bc3be6", label: "Something exists that we did not make, of unknown nature" }
-  transcendental-idealism-c5: { for: "71e324", label: "The demon and the vat do not compete with bodies in space" }
+  transcendental-idealism-c5: { for: "71e324", label: "The demon and the vat do not compete with bodies in space (withdrawn)" }
   transcendental-idealism-c6: { for: "41630e", label: "In the place of the categories, language would ground objectivity" }
   transcendental-idealism-c7: { for: "d1df01", label: "Making objects depend on a community's language is empirical idealism" }
   transcendental-idealism-c8: { for: "6e823e", label: "Access through language does not make language what exists" }
   transcendental-idealism-c9: { for: "02b51b", label: "A language with speakers presupposes lasting things" }
   transcendental-idealism-c10: { for: "c4131e", label: "'Truth is an illusion' does not follow from idealism (withdrawn)" }
   transcendental-idealism-c11: { for: "b75ffc", label: "For Kant, statements about the time before life are literally true" }
-  transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together" }
-  transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date" }
+  transcendental-idealism-c12: { for: "c8d7b7", label: "Meillassoux runs two kinds of dependence together (withdrawn)" }
+  transcendental-idealism-c13: { for: "b6c5be", label: "Ancestral time refutes every idealism with a date (withdrawn)" }
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
   transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   transcendental-idealism-c16: { for: "42e55e", label: "Idealism about knowledge does not make our judgments untrue without a further premise" }
-  truth-c1: { for: "3947a9", label: "If every truth can be accepted, every truth is accepted" }
+  transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
+  transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
+  transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
+  truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
   truth-c4: { for: "cfb1a7", label: "'Nothing is true' entails everything" }
@@ -288,16 +416,16 @@ claims:
   historicism-c10: { for: "418dd8", label: "Idle talk: no force against proofs, some against readings, full against descriptions" }
   historicism-c11: { for: "0d3f75", label: "Machine origin does not make a text idle talk; what readers do decides" }
   historicism-c12: { for: "a7f18d", label: "A seventh explanation of non-convergence: the questions change" }
-  historicism-c13: { for: "2f3b9e", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
+  historicism-c13: { for: "3ca57f", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
   phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
   phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
   phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
-  phenomenology-c4: { for: "091e09", label: "Heidegger's diagnosis and Kant's proof need each other" }
+  phenomenology-c4: { for: "091e09", label: "Heidegger's diagnosis and Kant's proof need each other (withdrawn)" }
   phenomenology-c5: { for: "91d3cd", label: "No reply is neutral, reaches the things we deal with, and keeps them independent" }
   phenomenology-c6: { for: "f4b390", label: "Heidegger's account of equipment gives the vat verdict on its own premise" }
   phenomenology-c7: { for: "28b7bf", label: "Lived space survives in the vat; the space of physics is another question" }
   phenomenology-c8: { for: "f698e6", label: "Each phenomenological reply secures a structure and leaves a fact open" }
-  phenomenology-c9: { for: "197b39", label: "The trace argument refutes a picture of the subject, and the body carries the past" }
+  phenomenology-c9: { for: "197b39", label: "The trace argument refutes a picture of the subject, and the body carries the past (withdrawn)" }
   phenomenology-c10: { for: "cf46c1", label: "A bare language model is the worldless subject Heidegger called a construct" }
   phenomenology-c11: { for: "db3318", label: "Dreyfus was wrong about each system and may be right about the source" }
   phenomenology-c12: { for: "5cb9c5", label: "A bare model's output is idle talk by construction" }
@@ -308,10 +436,12 @@ claims:
   phenomenology-c17: { for: "b0f762", label: "Kant's proof refutes the transparent mind and leaves the self-sufficient one (withdrawn)" }
   phenomenology-c18: { for: "22050b", label: "The trace argument and Merleau-Ponty agree on what is refuted, not on what replaces it (withdrawn)" }
   phenomenology-c19: { for: "7d60fc", label: "After the proof the skeptic's starting point is Husserl's Ego as bearer of its past (withdrawn)" }
-  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other" }
+  phenomenology-c20: { for: "fffbe0", label: "Merleau-Ponty's world without us: refuted on one reading, harmless on the other (withdrawn)" }
   phenomenology-c21: { for: "9d95f8", label: "Kant's proof makes self-knowledge depend on what lies beyond awareness, with one case left over" }
   phenomenology-c22: { for: "67f889", label: "The memory argument and Merleau-Ponty agree on what is excluded, not on what replaces it" }
   phenomenology-c23: { for: "1fac1e", label: "After the proof the skeptic's starting point survives as Husserl's Ego or as one solitary past" }
+  phenomenology-c24: { for: "46ef58", label: "Merleau-Ponty's world without us has three readings, and the ancestral objection refutes one" }
+  phenomenology-c25: { for: "6a6fee", label: "Dewey gave the diagnosis and an argument in 1915, and the argument stops at the subject" }
   deleuze-guattari-c1: { for: "e108a0", label: "The tree model is four separable theses, and the rhizome denies all four" }
   deleuze-guattari-c2: { for: "239655", label: "Deleuze and Guattari do not say hierarchies are unreal or networks good" }
   deleuze-guattari-c3: { for: "33d97d", label: "Sentence trees arise in language models that were given no grammar" }
@@ -343,6 +473,7 @@ claims:
   functionalism-c12: { for: "5f3755", label: "Language models are the first real case of multiple realization of a broad human capacity" }
   functionalism-c13: { for: "0ddc2c", label: "The schema has a third place, extent, which no choice of grain fills" }
   functionalism-c14: { for: "1e0b9e", label: "The replacement argument does not settle whether experience is fixed inside the skin" }
+  functionalism-c15: { for: "2b290b", label: "Penrose's robot already has a fallible part and a marked part; a proof checker differs in certifying by proof alone" }
   consciousness-c1: { for: "708872", label: "Explanation, distribution, and the meta-question are three problems" }
   consciousness-c2: { for: "b60885", label: "In antiquity the gap was raised only against atomism (withdrawn)" }
   consciousness-c20: { for: "25567f", label: "Before the seventeenth century only bodily theories of the soul were asked how a body could be aware" }
@@ -378,7 +509,8 @@ claims:
   consciousness-c22: { for: "87ee4b", label: "Every reason for model experience assumes a grain (withdrawn)" }
   consciousness-c29: { for: "1b3292", label: "The four reasons for model experience fail or assume a grain (withdrawn)" }
   consciousness-c34: { for: "933a7e", label: "The four reasons for model experience fail or assume a grain, and an induction in two parts tells against" }
-  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence" }
+  consciousness-c19: { for: "2b15d8", label: "Ability and experience vary independently, so ability is weak evidence (withdrawn)" }
+  consciousness-c37: { for: "8f03a2", label: "Ability and experience each occur without the other, so a machine's ability is weak evidence" }
   soul-before-descartes-c1: { for: "8c84d4", label: "Whether the ancients had the problem is four questions with different answers" }
   soul-before-descartes-c2: { for: "004d41", label: "Greek, Latin, and Sanskrit philosophers had the same dispute about awareness of awareness" }
   soul-before-descartes-c3: { for: "2640d4", label: "The hard problem is the ancient objection to atomism, and it depends on a premise about matter" }
@@ -386,12 +518,64 @@ claims:
   soul-before-descartes-c5: { for: "c6a3eb", label: "Aquinas's immaterial intellect, performance as evidence, and a physical language model cannot all stand" }
   soul-before-descartes-c6: { for: "521cff", label: "What counts as evidence of a model's self-awareness depends on the reflexivity dispute" }
   soul-before-descartes-c7: { for: "b4e8bd", label: "Aristotle put sensing in the body and thought outside it, and philosophy now does the reverse" }
+  soul-before-descartes-c8: { for: "7215f5", label: "The Chinese dispute over the spirit asked how a body could be aware without the argument from arrangement" }
   disputation-c1: { for: "9f8137", label: "Three practices were called disputation, and they differ in who can win and who decides" }
-  disputation-c2: { for: "c16d79", label: "Under Burley's rules a consistent thesis can be defended forever, true or false" }
+  disputation-c2: { for: "405130", label: "Under Burley's rules for positio a consistent thesis can be defended forever, true or false" }
   disputation-c3: { for: "901f20", label: "Surviving every objection shows consistency when the objector can use only what the defender grants" }
   disputation-c4: { for: "a0ebac", label: "Without a judge a disputation yields conditionals, and a determination binds only those who accept the judge" }
-  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand" }
+  disputation-c5: { for: "1ec857", label: "A judged disputation tends to truth only where a step can be checked by a standard accepted beforehand (withdrawn)" }
   disputation-c6: { for: "525cdf", label: "The form favors distinctions, so a divided question is weak evidence of ambiguity" }
   disputation-c7: { for: "5d73c2", label: "This site's disputations are nearer to the obligation than to an article of the Summa" }
   disputation-c8: { for: "daf772", label: "The disputation lasted six centuries as an exercise, and only its quodlibetal literature was brief" }
   disputation-c9: { for: "8e80d2", label: "A language model's concession does not show that the objection was sound" }
+  disputation-c10: { for: "e912d9", label: "A judged disputation tends to truth only where a step can be checked by an agreed and reliable standard" }
+  cause-c1: { for: "751983", label: "An old answer that leaves a later question unsettled may deny what that question assumes" }
+  cause-c2: { for: "5c8f0c", label: "Whether an indispensable condition is thereby a cause has been disputed from Plato to Lewis" }
+  cause-c3: { for: "520d3f", label: "Collingwood's history of cause contradicts his own account of how presuppositions change" }
+  cause-c4: { for: "4aa030", label: "The theorem on interventions leaves the nature of causing open" }
+  cause-c5: { for: "c360a1", label: "Two situations can agree in all that is observed and differ in what intervening would do" }
+  cause-c6: { for: "b0e371", label: "Hume and Kant changed the question by accepting part of the earlier answer" }
+  cause-c7: { for: "739b8e", label: "Mohists and Nyaya writers also dispute whether an indispensable condition is a cause" }
+  soul-and-mind-c1: { for: "e6ca78", label: "The question asks by what we do X, and what stands for X has changed eight times" }
+  soul-and-mind-c2: { for: "15d1a5", label: "Six of eight changes make or give up an identification, such as what lives with what thinks" }
+  soul-and-mind-c3: { for: "06e7e5", label: "Whether Aristotle's answer settles the hard problem depends on whether his physics comes with it" }
+  soul-and-mind-c4: { for: "4d687c", label: "Whether two versions are one question can depend on who is right about consciousness" }
+  soul-and-mind-c5: { for: "ae605d", label: "Whether we go on existing after death has been one question since Plato" }
+  soul-and-mind-c6: { for: "964bdd", label: "Explaining life removes the Phaedo's last argument and leaves survival open" }
+  soul-and-mind-c7: { for: "89a5a9", label: "The Milindapañha and Locke ask who is answerable under the same two commitments" }
+  soul-and-mind-c8: { for: "fe5ea0", label: "Six authors who changed the question said that they were changing it" }
+  soul-and-mind-c9: { for: "152448", label: "Arguments from one version to another about language models each need a disputed identification" }
+  free-will-c1: { for: "ab04a2", label: "Two charges: blame would be useless, and blame would be undeserved" }
+  free-will-c2: { for: "4fab3f", label: "The idle argument is invalid for every kind of settled future" }
+  free-will-c3: { for: "a32ad5", label: "Acting unforced from one's own nature does not answer Luther's question" }
+  free-will-c4: { for: "903606", label: "Without alternatives, foreknowledge is harmless and causes are only partly so" }
+  free-will-c5: { for: "1e46a4", label: "The strongest argument against desert does not need determinism" }
+  free-will-c6: { for: "d2293f", label: "Three kinds of threat; only those that fix the act share an argument" }
+  free-will-c7: { for: "e0ff8b", label: "Refutations of desert travel between versions, defenses do not" }
+  free-will-c8: { for: "bb4757", label: "Whether a settled future makes effort useless is one question throughout" }
+  free-will-c9: { for: "652dc6", label: "Whether one's own character is enough for desert is one question throughout" }
+  free-will-c10: { for: "4a0a43", label: "We are free in the sense that effort and accountability need" }
+  justice-c1: { for: "9cf8bf", label: "Plato's whole answer would settle a society's shares, and Rawls's leaves Glaucon's question open" }
+  justice-c2: { for: "f922bb", label: "A true answer can fail to be an admissible one" }
+  justice-c3: { for: "b24c93", label: "Glaucon's question is asked in both the Republic and Leviathan" }
+  justice-c4: { for: "8a6c52", label: "Hobbes's reply to the fool depends on the chance of being caught" }
+  justice-c5: { for: "14cb5d", label: "The meaning of justice shifted within the Republic, and later readers noticed" }
+  justice-c6: { for: "d8b121", label: "The social question needs three beliefs, and their combination is recent (withdrawn)" }
+  justice-c7: { for: "4d04ec", label: "Hayek's argument does not dissolve the social question" }
+  justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
+  justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
+  justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
+  changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
+  changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
+  changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }
+  changing-questions-c4: { for: "09ff73", label: "The nearest solution in each case leaves a lasting question open" }
+  changing-questions-c5: { for: "7277fd", label: "Changing questions do not excuse failure on the questions that last" }
+  changing-questions-c6: { for: "d6f8f1", label: "New versions come from outside, so a named question cannot be closed" }
+  changing-questions-c7: { for: "364db2", label: "Whether two versions are one question can be the point in dispute" }
+  changing-questions-c8: { for: "e7a4f8", label: "The list of fifteen states one of the six lasting questions found" }
+  llm-dasein-c1: { for: "fdd157", label: "Having no death does not show that a language model lacks care" }
+  llm-dasein-c2: { for: "4dfe83", label: "A model has a counterpart of each part of care except the word \"itself\"" }
+  llm-dasein-c3: { for: "5fd485", label: "Which being is at issue for a model can be changed by a description" }
+  llm-dasein-c4: { for: "011539", label: "On Haugeland's reading a model is a part of Dasein and not a case of it" }
+  llm-dasein-c5: { for: "a43d99", label: "What would concern a model divides by whether it depends on what the model is" }
+  llm-dasein-c6: { for: "17d780", label: "Fear of shutdown is not a concern that a model's situation gives it" }

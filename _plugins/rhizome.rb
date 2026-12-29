@@ -1,11 +1,11 @@
 # Gathers what the map at /map/ draws, from the entries themselves: positions, claims,
-# premises, objections, open problems, and the sentences that name two philosophers together.
+# premises, objections, open problems, topics and their dated questions, and the sentences that name two philosophers together.
 # Jekyll runs this on every build, so a new or revised entry reaches the map without extra work.
 #
 # To see the data and its warnings without building the site:
 #   ruby _plugins/rhizome.rb > /tmp/rhizome.json
 #
-# Short labels for claims and entries are in _data/rhizome.yml. The README explains them.
+# Short labels for claims, questions, and entries are in _data/rhizome.yml. The README explains them.
 require "json"
 require "yaml"
 require "date"
@@ -17,6 +17,9 @@ module Rhizome
   CLAIM_ID = /\b[a-z][a-z-]*-c\d+\b/
   # Openings that lean on the sentence before, so that the sentence reads badly by itself.
   LEANING = /\A(?:The (?:second|first|third|other|same|latter|former)|This|That|These|Those|It|He|She|They|His|Her|Their|Here|Where|Such|So|But|And|Then|Both|Neither|Either|If so)\b/
+  CENTURIES = %w[first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth]
+  # YAML reads a bare yes or no as true or false, and older entries may have written either.
+  PERSISTED = { "lasting" => "lasting", "yes" => "lasting", "true" => "lasting", "lapsed" => "lapsed", "no" => "lapsed", "false" => "lapsed", "disputed" => "disputed", "unknown" => "unknown" }
   PER_PAIR = 4      # sentences kept for each pair of philosophers
   PER_ENTRY = 2     # sentences kept for each philosopher in each entry
   PER_LINK = 2      # sentences kept for each entry that links to another
@@ -73,6 +76,9 @@ module Rhizome
     labels = File.exist?("#{source}/_data/rhizome.yml") ? YAML.safe_load(File.read("#{source}/_data/rhizome.yml", encoding: "UTF-8")) : {}
     gists = labels["claims"] || {}
     same = labels["same_person"] || {}
+    briefs = labels["questions"] || {}
+    file = "#{source}/_data/topics.yml"
+    topics = (File.exist?(file) ? YAML.safe_load(File.read(file, encoding: "UTF-8")) : []) + [{ "slug" => "other", "name" => "Outside the fifteen topics" }]
     name_of = ->(pos) { same[pos["author"]] || pos["author"] }
     warnings = []
 
@@ -125,7 +131,7 @@ module Rhizome
       }]
     end
 
-    stances, claims, problems, passages = [], [], [], []
+    stances, claims, problems, questions, passages = [], [], [], [], []
     slugs = docs.map { |d| d[:slug] }
     link_counts = Hash.new(0)
     sections = {}
@@ -171,10 +177,39 @@ module Rhizome
         end
         part = ->(text) { { t: text, p: names.(text), c: text.scan(CLAIM_ID).uniq - [c["id"]] } }
         claims << { id: c["id"], e: slug, t: c["claim"], g: gist && gist["label"], s: c["section"], l: c["level"], st: c["status"], x: c["withdrawn"] ? 1 : nil,
-                    f: c["proof"], d: c["depends_on"] || [], p: names.(c["claim"]), pr: (c["premises"] || []).map(&part), ob: (c["objections"] || []).map(&part) }.compact
+                    f: c["proof"], d: c["depends_on"] || [], a: Array(c["answers"]) - ["none"], p: names.(c["claim"]), pr: (c["premises"] || []).map(&part), ob: (c["objections"] || []).map(&part) }.compact
       end
       (front["problems"] || []).each do |q|
         problems << { id: q["id"], e: slug, t: q["question"], test: q["test"], k: q["kind"], st: q["status"], b: q["bears_on"] || [], p: names.(q["question"]) }
+      end
+    end
+
+    # The questions the entries pose: dated versions of a topic, each with its conditions. The
+    # fields were added on 2026-12-28, so an older entry may lack all but the question itself.
+    docs.each do |d|
+      slug, names = d[:slug], finder[d[:slug]]
+      (d[:front]["questions"] || []).each do |q|
+        id, dated = q["id"], q["dated"]
+        brief = briefs[id]
+        print = digest([q["question"], dated].compact.join("\n"))
+        if brief.nil? || brief["for"] != print
+          warnings << (brief ? "#{id}: the question or its date was reworded, so its short label \"#{brief['label']}\" is not used; check it and set for: #{print}" : "#{id}: no short label; for: #{print}")
+          brief = nil
+        end
+        under = q["topic"] ? Array(q["topic"]) : topics.select { |t| (t["placed"] || []).include?(id) }.map { |t| t["slug"] }
+        under &= topics.map { |t| t["slug"] }
+        warnings << "#{id}: no known topic, so it is shown only inside its entry" if under.empty?
+        ties = q["condition_links"] || []
+        conditions = (q["conditions"] || []).each_with_index.filter_map do |text, i|
+          next if text.start_with?("Withdrawn:")
+          tied = ties.select { |l| Array(l["condition"]).include?(i + 1) }
+          { n: i + 1, t: text, p: names.(text), c: tied.select { |l| l["relation"] == "same" }.flat_map { |l| l["ids"] }, no: tied.select { |l| l["relation"] == "denies" }.flat_map { |l| l["ids"] } }
+        end
+        year, words = first_date(dated)
+        year, words = brief["year"], brief["when"] if brief && brief["year"]
+        questions << { id: id, e: slug, t: q["question"], g: brief && brief["label"], tp: under, y: year, wh: words, dt: dated,
+                       ps: PERSISTED[q["persisted"].to_s], o: q["outcome"], oc: q["outcome_claims"], on: q["worked_on"], cs: q["case"], sd: q["same_question_disputed"]&.to_s,
+                       p: names.([q["question"], dated].compact.join(" ")), cn: conditions }.compact
       end
     end
 
@@ -210,11 +245,15 @@ module Rhizome
     known = claims.map { |c| c[:id] }
     claims.each { |c| c[:d] &= known; (c[:pr] + c[:ob]).each { |x| x[:c] &= known } }
     problems.each { |q| q[:b] &= known }
+    posed = questions.map { |q| q[:id] }
+    claims.each { |c| c[:a] &= posed }
+    questions.each { |q| q[:cn].each { |x| x[:c] &= known; x[:no] &= known } }
 
     data = {
       entries: docs.map { |d| { id: d[:slug], title: plain(d[:front]["title"]), label: (labels["entries"] || {})[d[:slug]] || plain(d[:front]["title"]), about: plain(d[:front]["summary"].to_s), kind: d[:front]["format"], sections: sections[d[:slug]] } },
       people: people.values.map { |p| { id: p[:id], name: p[:name], full: p[:full], n: mentions[p[:id]] } }.select { |p| p[:n] > 0 || stances.any? { |s| s[:p] == p[:id] } },
-      stances: stances, claims: claims, problems: problems, passages: kept, joins: joins,
+      stances: stances, claims: claims, problems: problems, questions: questions,
+      topics: topics.map { |t| { id: t["slug"], name: t["name"] } }, passages: kept, joins: joins,
       pairs: pair_counts.map { |(a, b), n| [a, b, n] },
       links: link_counts.map { |(a, b), n| [a, b, n] }
     }
@@ -224,6 +263,18 @@ module Rhizome
   def split_entry(text)
     _, front, body = text.split(/^---\s*$\n?/, 3)
     [YAML.safe_load(front, permitted_classes: [Date]), body]
+  end
+
+  # The first date in a question's `dated` line, as a year to sort by and as words to show:
+  # "about 375 BCE" gives -375, "third century BCE" gives -300. _data/rhizome.yml can give better.
+  def first_date(text)
+    text.to_s[/(?:about )?\b\d{1,4} BCE|\w+ century(?: BCE)?|(?:about )?\b(?:1\d{3}|20\d\d)\b|about \d{3}\b/].then do |words|
+      number = words&.[](/\d+/)&.to_i || (CENTURIES.index(words.split.first.downcase) if words)
+      next [nil, nil] unless number
+      number -= 1 if words =~ /\A\d+(?:st|nd|rd|th) century/ # the words in CENTURIES are counted from 0 already
+      number = (number + (words.end_with?("BCE") ? 1 : 0)) * 100 if words.include?("century")
+      [words.end_with?("BCE") ? -number : number, words]
+    end
   end
 end
 

@@ -1,0 +1,34 @@
+The essay is titled "Medieval Disputation".
+
+TARGET
+
+ID: disputation-c2
+
+Claim: A respondent who follows Burley's rules for an obligation never grants a contradiction if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- Burley's rules: concede a proposed sentence that follows from the thesis together with what has been conceded and the contradictories of what has been denied; deny one whose contradictory follows; otherwise answer according to the facts, or doubt.
+- The thesis laid down is consistent.
+- If neither a sentence nor its contradictory follows from a consistent set, the set stays consistent when either is added (classical propositional logic).
+
+Objections the author lists as unanswered:
+- The theorem says that answers which follow the rules keep the commitments consistent. That the rules can always be followed is a second result, which needs a respondent who takes no sentence together with its contradictory for a fact. The outside reader ranked this point as moderate.
+- Consistency is understood as satisfiability by a truth table. In at least one three-valued logic the first two rules alone no longer keep the commitments consistent.
+- Burley's rules were read in the selections of his treatise translated by Kretzmann and Stump (1988: 379–381), in a scan, and not in the Latin. He writes 'incompatible with the positum' where the premise says that the contradictory follows, which is the same in classical logic. He also discusses theses that speak about the disputation itself, such as 'Nothing is posited to you,' and the proof does not cover those.
+- Real respondents are not logically omniscient, so the result describes what the rules allow and not what a student could do.
+
+THE SECTION OF THE ESSAY THAT ARGUES THE TARGET
+
+### What the respondent can always do {#consistency}
+
+The respondent loses if he grants a contradiction, or answers the same sentence in two ways, while the time runs. The opponent loses if the respondent is still consistent when time is called (Dutilh Novaes 2005). The following is this entry's first claim, and it is a small theorem about Burley's rules.
+
+*If the positum is consistent, a respondent who follows the rules never grants a contradiction, however long the exercise lasts and whatever the opponent proposes.* Call the respondent's *commitments* at a given step the positum, the sentences he has conceded, and the contradictories of the sentences he has denied. At the start the commitments are the positum alone, which is consistent by assumption. Suppose they are consistent at some step, and a sentence is proposed. If the sentence follows from the commitments, conceding it adds nothing that was not already implied, and they stay consistent. If its contradictory follows, denying it likewise adds nothing new. If neither follows, then the commitments are consistent with the sentence and also consistent with its contradictory, so whichever answer the facts dictate, they stay consistent, and doubting adds nothing at all. By induction the commitments are consistent at every step. The third rule does no work in the proof. Any answer to an irrelevant sentence keeps the commitments consistent, so the result holds for a respondent who follows the first two rules and answers irrelevant sentences as he pleases. That the rules can always be followed is a second result, and it needs one more condition, which is that the respondent takes no sentence together with its contradictory for a fact. If he did, and neither of the two followed from his commitments, the third rule would require him to concede and to deny the same sentence. The assumption about the positum cannot be dropped, since a respondent who admits an inconsistent positum has inconsistent commitments from the first step. In that case the rules cannot be followed at all: every sentence and its contradictory follow from his commitments, so the first two rules require him to concede and to deny the same sentence.
+
+Two things follow from the proof. The first is that the exercise tests the respondent and not the thesis, since it can be failed only by someone who does not see what follows from what or who loses track of what he has granted. The second is that the truth of the positum plays no part. A competent respondent defends "You are in Rome" from a bench in Paris for as long as the opponent cares to go on, and the treatises were written to teach students to do exactly this. The proof uses classical propositional reasoning, with consistency understood as the existence of an assignment of truth values that makes every commitment true. In at least one three-valued logic the first two rules alone no longer keep the commitments consistent. The failure there is narrow. A respondent who also follows the third rule and takes no sentence of the lowest value for a fact keeps his commitments consistent, and with a negation that leaves the middle value in place the first two rules are enough again.
+
+A formal version in Lean is in the project's repository, in the file `formal/Disputation/Obligation.lean`, where the result is the theorem `burley_never_grants_contradiction`. Two readings compared the theorem with the claim as it is worded here, and both judged that it states the claim. The first was by a session of a model from the same company as the proof's author. The second was by a model from another company, Gemini 4 Carbon, which read the file with its comments removed before it was shown the claim. The point it ranked highest, as moderate, is the one made above: the theorem covers answers that follow the rules, and that the rules can always be followed is a second result (theorem `rules_can_always_be_followed`). The records are in `formal/AUDIT.md` under Audits 8 and 9. Burley's rules were matched against his text in translation, so the claim now has the status *checked* in the project's ledger ([method]({{ "/method/" | relative_url }}#statuses)), and [problem 1](#disputation-p1) is recorded as solved. The status means that a machine has verified the proof and that the two readings found the formal statement faithful to the claim. No person has yet compared the two. The theorems that state the narrower result for the three-valued logic were written after those readings, partly from the outside reader's own statements, and no auditor has read them in their final form.

@@ -4,7 +4,7 @@ slug: historicism
 summary: "Heidegger and Gadamer argue that philosophy has no standing questions, that proof and method reach less than understanding does, and that no inquirer stands outside history. This entry turns their argument against the project that publishes this encyclopedia, separates four theses in it, and says which the project should concede, which it can answer, and what it should change."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -18,6 +18,7 @@ related:
   - functionalism
   - social-construction
   - deleuze-guattari
+  - changing-questions
 positions:
   - author: Kant
     work: Critique of Pure Reason
@@ -100,9 +101,35 @@ positions:
     year: 2000
     stance: "A concept's history can vindicate it or fail to, and analysis alone cannot tell which."
     section: persistence
+  - author: Karl Marx
+    work: Preface to A Contribution to the Critique of Political Economy
+    year: 1859
+    stance: "Mankind sets itself only such tasks as it can solve, because a task arises only when the material conditions for its solution exist or are forming."
+    section: conditions
+  - author: Kuhn
+    work: The Structure of Scientific Revolutions
+    year: 1962
+    stance: "When a science changes its paradigm, old problems are dropped or declared unscientific and new ones become central, and later theories are still better at solving puzzles."
+    section: epochal
+  - author: Foucault
+    work: The Order of Things
+    year: 1966
+    stance: "At any moment a culture has one episteme that sets the conditions of all its knowledge, and one's own cannot be described from within."
+    section: epochal
+  - author: Sextus Empiricus
+    work: Outlines of Pyrrhonism
+    year: 200
+    stance: "A philosopher who decides a dispute among philosophers is part of the disagreement, and is to be judged and is not a judge."
+    section: independent
+  - author: Zhuangzi
+    work: Zhuangzi, chapter 2
+    year: -300
+    stance: "No arbiter can decide between two disputants, since he will share the view of one, of both, or of neither."
+    section: independent
 claims:
   - id: historicism-c1
     claim: "The hermeneutic objection to the project consists of four theses that can be held separately (situatedness, question-dependence, derivation, and epochs), and Gadamer held the first three while rejecting the fourth."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -116,6 +143,7 @@ claims:
       - "The assignment of the first three theses to *Being and Time* and of the fourth to the later work simplifies a development that scholars describe in several ways."
   - id: historicism-c2
     claim: "A trusted base can never be complete, but it can be stated well enough for a critic to find what it omits, and that is all the method's use of it requires."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -129,6 +157,7 @@ claims:
       - "Three audits are too few to show that successive statements converge, and each audit also covered files written since the one before, so the counts do not show that rereading one text never ends."
   - id: historicism-c3
     claim: "Gadamer's defense of historicism against the charge of self-refutation makes it a thesis about what can be considered and what is accepted, and leaves open that what is accepted at one time is true without qualification."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -142,6 +171,7 @@ claims:
       - "The reading rests on one passage of the 1965 essay."
   - id: historicism-c4
     claim: "Gadamer's argument against permanent problems supports only the weaker conclusion that the sameness of a problem across periods has to be established by interpretation, because he also holds that understanding a philosophical text requires re-cognizing what is cognized in it."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -153,6 +183,7 @@ claims:
       - "Gadamer writes that the problem re-cognized is 'not in fact simply the same,' and he may mean exactly the weaker conclusion, in which case the entry corrects only his wording."
   - id: historicism-c5
     claim: "A philosophical problem is conditional: it arises for anyone who holds certain commitments, and while the commitments have a history, the connection between holding them and facing the problem does not."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -163,28 +194,33 @@ claims:
     depends_on: [external-world-c27, external-world-c28, soul-before-descartes-c3]
     objections:
       - "The conditions of a problem may not be commitments that can be stated as sentences. An understanding of being is not a list of premises, and stating it as premises narrows it."
-      - "Only two of the fifteen questions have been examined in this way."
+      - "When the claim was first made only two of the fifteen topics had been examined in this way. Four more names were traced on December 27, 2026 (changing-questions#cases)."
+      - "Marx held earlier that the problems of a period depend on its conditions, and he names a cause, the way people produce their living, where this claim speaks only of commitments. He would say that the commitments are effects and that a problem can end when the practice that raised it changes (section conditions). The claim leaves open what causes a commitment to be held, and it counts a problem ended in that way as abandoned unless the change gives a reason to think the commitment false."
       - "A test found that the condition given for the first example joins two commitments, that the mind consists of states it is aware of and that it could be as it is with nothing else in existence, and that the skeptic needs only the second (continental-tests-1#two-senses). The entry on the external world has since restated the condition (external-world-c27). A statement of a problem's conditions can be mistaken in this way."
       - "The ancient argument against atomism is taken from the entry on the soul before Descartes and was not checked for this one. That entry finds that only one argument, the argument from arrangement, depends on the atomists' account of matter. The wider question how a body could be aware was pressed by other arguments wherever someone claimed that a body is, so its condition has been held in most periods and does little to date it."
   - id: historicism-c6
     claim: "Whether problems recur in unconnected traditions is a partly empirical test of the thesis that problems do not persist, and the cases examined so far count against that thesis."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
       - "If a problem has no identity outside the questioning of one tradition, traditions without contact should not arrive at the same problem with the same range of solutions."
       - "Aristotle and his Latin successors, and Indian philosophers at least from Dignāga, discuss whether awareness of a perception is a further act, with the same regress and the same two exits, as the entry on the soul before Descartes reports."
       - "Vasubandhu's *Twenty Verses* defends the thesis that everything is only appearance by appeal to dreams (Gold 2021)."
+      - "Sextus Empiricus (*Outlines of Pyrrhonism* 1.98) and the second chapter of the *Zhuangzi* both argue that a dispute between schools cannot be decided by anyone who belongs to one of them, as read in the translations of Patrick (1899) and Giles (1889)."
       - "Buddhist scholastics who debated how thought resumes after the attainment of cessation appealed to causation at a distance, to the body, or to a subtle consciousness that continues (Coseru 2012). These correspond to accepting the conclusion of the argument from memory in the entry on the external world (external-world-c23) and to two ways of refusing it (continental-tests-1#abhidharma)."
     section: independent
     depends_on: [soul-before-descartes-c2]
     objections:
       - "The comparisons are made by modern readers through translations that already use European vocabulary, so the sameness may be produced by the comparison."
-      - "All three cases are reported at second hand. No text was read in Greek, Sanskrit, or Tibetan for this entry."
+      - "The first three cases are reported at second hand, and the fourth was read in two translations of the nineteenth century. No text was read in Greek, Sanskrit, Tibetan, or Chinese for this entry."
+      - "A test that counts only recurrences is not a test. The entry has not looked for a problem that is absent from a tradition which held the commitments from which it arises, and it has not read the further candidate cases that the check of the entries against the rule on traditions proposed (historicism-p9)."
       - "In the third case the questions differ. The Buddhist debate concerns the continuity of a mental series and of the results of action, and the argument from memory concerns knowledge of one's own past."
       - "Indirect contact between Greek and Indian philosophy after Alexander cannot be excluded."
       - "The entry on the soul before Descartes also finds something that does not recur. The mind as one thing whose mark is awareness is absent before Descartes in the authors it surveys (soul-before-descartes-c4), and it finds only partial precedents for certainty as the measure of truth, so the recurrence of a dispute does not show that the concepts in which it is now stated are old."
   - id: historicism-c7
     claim: "The historical situation of an inquirer bears on which statements a proof is about and on whether anyone holds its premises, but it does not bear on whether the conclusion follows from them."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -195,6 +231,7 @@ claims:
       - "The choice of logic is itself a commitment with a history, and intuitionists and classical logicians disagree about what follows from what."
   - id: historicism-c8
     claim: "An internal refutation drawn from a text can always be described in two ways, as an inconsistency in the position or as a misreading of the text, and matching the quotations against their source cannot decide between the two."
+    answers: none
     level: 5
     status: claimed
     premises:
@@ -206,6 +243,7 @@ claims:
       - "Applied without limit, the rule would make every position irrefutable, since some reading can always be found on which a contradiction disappears. The entry does not say when a charitable reading may be rejected."
   - id: historicism-c9
     claim: "The thesis of epochs asserts about the whole history of philosophy what the thesis of situatedness says no inquirer is in a position to know."
+    answers: historicism-q1
     level: 3
     status: claimed
     premises:
@@ -217,8 +255,10 @@ claims:
     objections:
       - "The rejection of the other reading rests on a small number of passages."
       - "This is Strauss's objection about the absolute moment, and Gadamer made it too. The entry adds only its place among the four theses."
+      - "The argument reaches only Heidegger's form of the thesis. Foucault (1966, 1969) describes past periods only and says that one's own cannot be described, and Kuhn (1962) argues from cases in the history of science and affirms progress across revolutions. Neither claims to survey the whole of history or says that the possibilities are exhausted (section epochal)."
   - id: historicism-c10
     claim: "The idle-talk objection to a language model as author has no force against claims about formal relations, partial force against readings of texts, and full force against descriptions of experience."
+    answers: none
     level: 5
     status: claimed
     premises:
@@ -232,6 +272,7 @@ claims:
       - "The division assumes that a model has nothing that could count as experience, which the project's question about machine thinking has not settled."
   - id: historicism-c11
     claim: "By the account of idle talk in *Being and Time*, the machine origin of a text does not by itself make it idle talk, and a human author does not by itself prevent it. What decides is whether a reader goes back to what the text is about."
+    answers: none
     level: 5
     status: claimed
     premises:
@@ -245,6 +286,7 @@ claims:
       - "Heidegger's sentence concerns the average reader only. That a reader who goes back to the matter is not engaged in idle talk is inferred here from his definition, and he does not say it of written texts."
   - id: historicism-c12
     claim: "The six explanations of why philosophers do not converge that the method essay first gave omit a seventh, that the questions themselves change, and the seventh makes predictions that differ from the others."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -254,8 +296,12 @@ claims:
     objections:
       - "The first prediction can be checked only over a long time."
       - "Verdicts that vary with training date could also be explained by the sixth explanation, bias from training."
+      - "The third prediction held in the one clean case tried (dead-question-1#second). That is a single run with models from one company. In an earlier run, whose rules did not print the question's conditions, the sides argued a present version of the question, so the test depends on how the question is put to the disputants."
+      - "The explanation covers only the versions of a question that belong to a period. For a question asked in one sense since antiquity, the record of disagreement keeps its weight (changing-questions-c5). The entry accepts this limit."
+      - "The seven were not all the explanations there are. Sextus Empiricus and the *Zhuangzi* explain a standing dispute between schools by the lack of a judge who is not a party to it. The method essay added this as an eighth explanation on December 29, 2026, on this entry's proposal (section seventh)."
   - id: historicism-c13
-    claim: "'Classified,' the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions."
+    claim: "'Classified,' the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and as the essay first defined it, it shared his premise that the problems persist. On the conditional account a classification holds relative to stated conditions."
+    answers: historicism-q1
     level: 5
     status: claimed
     premises:
@@ -263,6 +309,8 @@ claims:
       - "Strauss (1953: 32): philosophy is awareness of the fundamental problems and of the fundamental alternatives regarding their solution."
     section: seventh
     depends_on: [historicism-c5]
+    objections:
+      - "Since December 27, 2026 the method essay reads a classification under the question's conditions and does not count it as a solution, so the first sentence describes the essay as it stood when this entry was written. On that point the essay now agrees with Strauss, who does not count awareness of the alternatives as a decision among them (1953: 125)."
 problems:
   - id: historicism-p1
     question: "Do language models trained only on text from before different dates give different lists of the great questions of philosophy and different maps of positions on the same question?"
@@ -273,13 +321,13 @@ problems:
   - id: historicism-p2
     question: "For each of the fifteen questions in the method essay, under which commitments does it arise, when and where were they first held, and are they held now?"
     kind: textual
-    test: "A table with one row for each question, giving the commitments with a source for each, the earliest text in which the question appears in that form, and a judgment on whether the history of the commitments vindicates them in Williams's sense."
+    test: "A table with one row for each version of each question, giving the commitments with a source for each, the earliest text in which the question appears in that form, and a judgment on whether the history of the commitments vindicates them in Williams's sense. The entries on justice, the soul or mind, cause, and free will date the versions under four names and state the conditions of some of them (changing-questions#cases); they found several versions under each name, which is why the table needs a row for each version."
     bears_on: [historicism-c5]
     status: open
   - id: historicism-p3
     question: "Does the method, applied to a question that no one now regards as open, produce a stable list of positions with the premises each must deny?"
     kind: experiment
-    test: "Run the seven steps on the thirteenth-century dispute over the plurality of substantial forms. If the map stabilizes under attack, stability does not distinguish a solved question from a dead one."
+    test: "Run the method on a question that readers agree is no longer asked, such as whether all human beings share one intellect or how a quality grows more intense. If the list of positions stabilizes under attack, stability does not distinguish a classified question from a dead one. Two runs of one disputation each were made on December 27, 2026. The first, on the unity of substantial form, was not a clean control, because a living school still argues that question. The second, on one intellect for all, ended in an orderly list of five positions (dead-question-1#second). Whether such a list stays the same under further rounds of attack has not been tested, and the runs have not been repeated by other hands."
     bears_on: [historicism-c12, historicism-c13]
     status: open
   - id: historicism-p4
@@ -312,6 +360,12 @@ problems:
     test: "The passages of Vasubandhu's *Abhidharmakośabhāṣya* and its commentaries that Griffiths (1986) discusses, set beside external-world-c23 by a reader of the languages, with a statement of which premises each school asserts and which it denies. The problem was proposed by a test of the external world entry (continental-tests-1#abhidharma)."
     bears_on: [historicism-c6, external-world-c23]
     status: open
+  - id: historicism-p9
+    question: "Do the further candidate cases of one argument arising in traditions without contact hold up when the texts are read, and is any problem absent from a tradition that held the commitments from which it arises?"
+    kind: textual
+    test: "For each of nine pairs proposed on December 29, 2026 by the check of the entries against the rule on traditions, a reading of both texts with a statement of the premises each side uses: the self-refutation of 'all saying is false' (*Theaetetus*; Later Mohist Canon B71); designation that needs a real base (recent realists; Abhidharma and Yogācāra against Madhyamaka); meaning by difference alone (Saussure; Dignāga); reason as dependent on a particular language (Hamann; al-Sīrāfī against Mattā); no cognition without the word (Sellars and Davidson; Bhartṛhari against Kumārila); the argument against one intellect for all (Aquinas against Averroes; *Sāṃkhya-kārikā* 18); names arbitrary and their distinctions not (Saussure's critics; Xunzi 22); spirit as the function of the body (functionalism; Fan Zhen); the denial of all means of knowledge undoing itself (Aristotle, *Metaphysics* Γ.4; *Nyāya-sūtra* 2.1). Then a search for the other side: skepticism about the external world of Descartes's kind, and the problem of free will and determinism, in classical Chinese philosophy, with a statement of whether the commitments from which each arises were held there. A tradition that held the commitments and did not raise the problem counts against historicism-c5, and one that lacked them counts for it. None of these texts was read for this entry."
+    bears_on: [historicism-c6, historicism-c5]
+    status: open
 questions:
   - id: historicism-q1
     question: "Do the questions of philosophy stay the same from one period to another, so that an answer to one of them can be a result that lasts?"
@@ -319,8 +373,152 @@ questions:
       - "Philosophy can reach results that are true and stay true (the project's method essay; Strauss 1953: 35, for whom philosophy requires that the fundamental problems always be the same)."
       - "Every inquirer starts from an understanding formed by a history, which he cannot state in full (Heidegger, *Being and Time* §32; Gadamer, *Truth and Method* 278)."
       - "A statement can be understood only as an answer to a question, and questions arise in particular situations (Gadamer, *Truth and Method* 363, following Collingwood)."
+      - "There is one body of questions that can be called the questions of philosophy, so that the same questions are in view whichever tradition takes them up (assumed by the method essay's list of topics and by both sides of the dispute between Gadamer and Strauss; the method essay reports the objection that its list holds the questions of European philosophy)."
     held: disputed
     outcome: open
+    topic: [method]
+    dated: "Collingwood, An Autobiography (1939), chapter VII, for political theory and then for every branch of philosophy; Gadamer, Truth and Method (1960), 368 to 369, in the form examined here, with Strauss's opposing answer in Natural Right and History (1953), 32 to 35."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+    case: "Plato's Republic and Hobbes's Leviathan both treat of the state. Are they two answers to one question, or answers to two questions, as Collingwood held?"
+traditions:
+  - name: "Hermeneutic phenomenology: Heidegger and Gadamer"
+    family: phenomenology
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section heidegger; section gadamer; section four-theses; historicism-c1, historicism-c3, historicism-c4, historicism-c9"
+  - name: "Collingwood's logic of question and answer"
+    family: nineteenth-century
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section question-and-answer; section conditions"
+  - name: "Leo Strauss's political philosophy: the defense of permanent problems"
+    family: other
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section absolute-moment; section persistence; section seventh; historicism-c13"
+  - name: "Kant on the questions that reason sets itself"
+    family: german-idealism
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section assumptions"
+  - name: "Analytic philosophers on the history of philosophy's concepts: Williams, with MacIntyre's paper of 1977 and Stoljar"
+    family: analytic
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section persistence; section conditions"
+  - name: "Historians who date particular problems: Burnyeat, Anscombe, Frede, and Skinner"
+    family: analytic
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section great-questions"
+  - name: "Rorty"
+    family: pragmatism
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section great-questions"
+  - name: "Critical theory on world-disclosure: Habermas and Lafont"
+    family: marxism
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section disclosure; section politics"
+  - name: "Tugendhat on Heidegger's concept of truth"
+    family: analytic
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section disclosure"
+  - name: "Marx"
+    family: marxism
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section conditions; historicism-c5"
+  - name: "Foucault's archaeology"
+    family: structuralism
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section epochal; historicism-c9"
+  - name: "Kuhn on scientific revolutions"
+    family: analytic
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section epochal; historicism-c9"
+  - name: "Pyrrhonism, in Sextus Empiricus"
+    family: greek-hellenistic
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section independent; section seventh; historicism-c6"
+  - name: "The Zhuangzi, chapter 2"
+    family: chinese
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section independent; section seventh; historicism-c6"
+  - name: "Husserl against historicism"
+    family: phenomenology
+    standing: not_examined
+    reason: "The entry says in one sentence each what 'Philosophy as Rigorous Science' (1911) and the Crisis (1936) argue, from general knowledge. Neither was read for it."
+  - name: "Hegel"
+    family: german-idealism
+    standing: not_examined
+    reason: "Hegel is named only inside a quotation from Heidegger and in Strauss's objection. The introduction to his Lectures on the History of Philosophy is the first thing to read."
+  - name: "Dilthey and the historical school; Troeltsch; Nietzsche on history"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Ranke, Dilthey, and Troeltsch are named in the section on terms from general knowledge and from Bambach 1995, which was not opened. Nietzsche's second Untimely Meditation was not read."
+  - name: "Vico"
+    family: early-modern
+    standing: not_examined
+    reason: "Nothing was read. The New Science (1744) is the first thing to read, for historicism-c5."
+  - name: "MacIntyre on the rationality of traditions"
+    family: analytic
+    standing: not_examined
+    reason: "The entry describes his paper of 1977 from general knowledge. Whose Justice? Which Rationality? (1988) was not read, because the only scans found are lending copies."
+  - name: "Feminist standpoint theory: Harding and Haraway"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. Haraway's 'Situated Knowledges' (1988) is in a journal archive that the project does not read by automation, and no open copy of Harding's Whose Science? Whose Knowledge? (1991) was found. They are the first things to read for the sections on situatedness and on the standpoint and for historicism-c2."
+  - name: "The Jain doctrine of standpoints and the Indian doxographies"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. Haribhadra's Ṣaḍdarśanasamuccaya and Mādhava's Sarvadarśanasaṃgraha are the first things to read, for historicism-c12 and historicism-c13."
+  - name: "Al-Ghazālī and the theologians of the Islamic world; Ibn Khaldūn"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "One passage was read, paragraphs 9 to 11 of the first introduction of al-Ghazālī's Incoherence of the Philosophers in Marmura's translation. The section on the seventh explanation quotes it for the date of the complaint that philosophers disagree. Nothing was read in which these authors take up the question whether the questions of philosophy change. Ibn Khaldūn's Muqaddima is the first thing to read."
+  - name: "The Greek, Latin, Arabic, Indian, and Buddhist arguments used as cases: Aristotle, Galen, Plotinus, Proclus; Augustine, Aquinas, and Ockham; Avicenna; Nyāya and Śaṅkara; Dignāga, Vasubandhu, and the Abhidharma schools"
+    family: [greek-hellenistic, medieval-latin, islamic-jewish, indian, buddhist]
+    standing: not_examined
+    reason: "These arguments are cited as evidence for historicism-c5 and historicism-c6, at second hand from the entries on the soul before Descartes, on consciousness, and on the external world. Nothing was read in which these schools take up the question whether the questions of philosophy stay the same."
+  - name: "Wiredu on translating a problem into another language"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. Cultural Universals and Particulars (1996) is the first thing to read, for historicism-c4."
+  - name: "Dussel (philosophy of liberation), Chakrabarty (postcolonial history), and Hountondji on whose questions the questions of philosophy are"
+    family: [americas, african, other]
+    standing: not_examined
+    reason: "Nothing was read. The section on the great questions states the objection as the method essay reports it and names no author. Chakrabarty's Provincializing Europe (2000) and Dussel's writings on the philosophy of liberation are the first things to read, for the fourth condition of historicism-q1."
+  - name: "Japanese and Korean philosophy"
+    family: japanese-korean
+    standing: not_examined
+    reason: "Nothing was read. The writings on history of Miki, Tanabe, and Nishitani, of the Kyoto School, are the first things to read."
+  - name: "The ancient Near East and its scriptures"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Nothing was read for this entry."
 ---
 
 The project that publishes this encyclopedia takes its name from a remark of Kant's, and its stated aim is to make progress on the great questions of philosophy and, where it can, to solve them. Its [method]({{ "/method/" | relative_url }}) assumes that there are such questions, that each can be stated precisely, that some answers to them can be proved, that results can be recorded and added to, and that language models can do much of the work. Martin Heidegger and Hans-Georg Gadamer give the most developed argument that every one of these assumptions is mistaken. *Being and Time* answers Kant's remark directly: "The 'scandal of philosophy' is not that this proof has yet to be given, but that such proofs are expected and attempted again and again" (BT 249/H. 205).
@@ -341,14 +539,14 @@ The [method essay]({{ "/method/" | relative_url }}) makes six assumptions that t
 2. **A question can be sharpened.** The first step of the method divides a question into precise theses and restates each dispute "without the contested word," on the assumption that what is in dispute can be separated from the vocabulary in which it arose.
 3. **Results can be stated and kept.** A result is a claim with an identifier, a level from 1 to 7, a list of premises, and a status. The claims are collected in a public ledger, and later claims cite earlier ones by identifier.
 4. **Formal proof is the strongest check.** Four of the seven levels are confirmed by a proof checker, and the essay's model of success is the machine-checked proof in mathematics.
-5. **A question can be solved.** A question counts as solved when "further rounds of objection, each from stronger critics than the last, no longer change the list of defensible positions or the premises each of them has to deny." It is then proved, dissolved, or classified. Since December 27, 2026 the essay states this definition for a question under its conditions, a change this entry proposed ([section 7](#changes)).
+5. **A question can be solved.** When this entry was first written, the essay counted a question as solved once further rounds of objection, each from stronger critics than the last, no longer changed the list of defensible positions or the premises each of them has to deny. The question was then proved, dissolved, or classified. On December 27, 2026 the essay restated the definition for a question under its conditions, a change this entry proposed ([section 7](#changes)), and the project's editor ruled that a classification is recorded as a result and does not count as solving the question.
 6. **What a result presupposes can be listed.** Every result names its "trusted base": the premises, the logic, and the reading given to each formal symbol.
 
 The first assumption has a classic statement in the opening sentence of the *Critique of Pure Reason*, where Kant says that human reason "is burdened by questions which, as prescribed by the very nature of reason itself, it is not able to ignore" (A vii, trans. Kemp Smith). If the questions are prescribed by the nature of reason, every period has them.
 
 The essay adds that language models can carry out much of this, since they read whole literatures, formalize arguments cheaply, and can attack a position for more rounds than journal authors do. It names the risks, including that models "are trained on the philosophical literature and may return its majority view as though they had reasoned their way to it."
 
-When this entry was first written, the same essay offered six explanations of why philosophers have not converged on answers: premises can always be denied, the arguments needed are too long for a person, philosophy is too far from data, disputes are verbal, there is no fact of the matter, and schools and careers sustain disagreement. All six locate the difficulty in the answers. None considers that the questions themselves may not stay the same, which is the possibility this entry examines. The essay has since added it as a seventh explanation, on this entry's proposal ([section 6.8](#seventh)).
+When this entry was first written, the same essay offered six explanations of why philosophers have not converged on answers: premises can always be denied, the arguments needed are too long for a person, philosophy is too far from data, disputes are verbal, there is no fact of the matter, and schools and careers sustain disagreement. All six locate the difficulty in the answers. None considers that the questions themselves may not stay the same, which is the possibility this entry examines. The essay has since added it as a seventh explanation, on this entry's proposal, and an eighth that is far older ([section 6.8](#seventh)).
 
 ### Historicism, historicity, hermeneutics {#terms}
 
@@ -446,7 +644,7 @@ Gadamer also states a rule of interpretation that [section 6.5](#validity) appli
 
 ### Question and answer {#question-and-answer}
 
-The part of *Truth and Method* that bears most directly on the project is its account of questions. "We can understand a text only when we have understood the question to which it is an answer" (TM 363). Gadamer takes this from R. G. Collingwood, who had argued in his *Autobiography* (1939) that Plato's *Republic* and Hobbes's *Leviathan* do not give two answers to one question about the state, because the Greek *polis* and the seventeenth-century state are different things and the two authors were asking about different things. The history of political theory, Collingwood concluded, is "the history of a problem more or less constantly changing, whose solution was changing with it" (Collingwood 1939).
+The part of *Truth and Method* that bears most directly on the project is its account of questions. "We can understand a text only when we have understood the question to which it is an answer" (TM 363). Gadamer takes this from R. G. Collingwood, who had argued in his *Autobiography* (1939) that Plato's *Republic* and Hobbes's *Leviathan* do not give two answers to one question about the state, because the Greek *polis* and the seventeenth-century state are different things and the two authors were asking about different things. The history of political theory, Collingwood concluded, is "the history of a problem more or less constantly changing, whose solution was changing with it" (Collingwood 1939). Collingwood allowed the two books one kind of sameness. The *polis* and the absolutist state of Hobbes's time are connected by a historical process that can be traced, in which the one turned into the other. A footnote permits the phrase "eternal problem," if "eternal" is taken loosely to mean lasting a long time, as a collective name for a series of problems connected in that way.
 
 Gadamer draws the general conclusion:
 
@@ -490,6 +688,8 @@ Other questions on the list invite the same treatment. The entry on [consciousne
 
 The list's other tests fare no better under this argument. That "experts are still divided" is measured by a 2020 survey of philosophers who publish in English, which records the divisions of one tradition at one date. The arrangement of the questions in layers, with meaning and truth at the top, follows the order of priority that analytic philosophy adopted in the twentieth century. The method essay notes that Descartes began from knowledge and Aristotle from being, and it defends its own order by asking which arguments borrow premises from which. The objector will answer that this test is applied to the arguments as the recent literature states them. On the hermeneutic account, a list of great questions made in 2026 mostly from the English-language literature shows what that literature takes to be questionable, and cannot serve as an inventory of what human beings must ask.
 
+The method essay has since met part of this. Since December 28, 2026 it calls the fifteen items topics and lists under each the versions of a question, with the date at which each was first put ([section 7](#changes)). It also records an objection that goes further than Gadamer's and that this section did not make. Gadamer denies that a question stays the same from one period of a tradition to another. The further objection, as the essay states it, is that there is no single set of questions of philosophy at any period, and that the fifteen topics are the questions of European philosophy presented as everyone's. The two are independent. A reader could hold that the European questions have stayed the same since Plato and are still only European. Another could hold that every tradition's questions change and that at a given time the traditions nevertheless ask the same ones. The further objection rejects something that this entry's own question takes for granted, and the entry now lists it as a fourth condition of that question ([section 6.3](#conditions)). The entry has read none of the authors who press the objection, and its record of the traditions it draws on says so.
+
 ### Sharpening {#sharpening}
 
 The method's first step restates each dispute "without the contested word" and concludes, if no disagreement remains, that the dispute was about the word. Heidegger's account of basic concepts implies that this step removes the subject matter. The contested words of philosophy, such as "world," "subject," "external," "truth," and "being," carry a tradition's decisions about its subject matter, and a dispute over one of them is a dispute over those decisions. The project's own [disputed question on the external world](quaestio-external-world) ended at this point. Both sides agreed in their closing statements that the outcome depended on what "external" means, and the determination settled the point by a ruling, which the project's editor accepted. An objector will say that a ruling on the sense of a basic word is a decision about how the question shall be posed from now on, and that the method records it as though it were a finding.
@@ -516,11 +716,13 @@ The same applies to the self-refutation arguments that several entries use. Gada
 
 ### "Solved" {#solved}
 
-A question counts as solved when stronger and stronger critics no longer change the list of positions. By the standard of *Being and Time* §3 this describes a discipline that has stopped moving. A list of positions that survives every attack shows that no one is any longer questioning the concepts in which the positions are stated, and the hermeneutic tradition regards that condition as the hardening of a tradition and not as its success.
+On the method's first definition, a question counted as solved when stronger and stronger critics no longer changed the list of positions. By the standard of *Being and Time* §3 this describes a discipline that has stopped moving. A list of positions that survives every attack shows that no one is any longer questioning the concepts in which the positions are stated, and the hermeneutic tradition regards that condition as the hardening of a tradition and not as its success.
 
-The objection treats the three kinds of solution differently. "Proved" falls under what has just been said about formal proof. "Dissolved" is closest to what Heidegger does when he calls the problem of the external world a pseudo-question, though he dissolves it by tracing the history of its concepts and not by a test for verbal disagreement. "Classified," which the method essay expects to be the usual outcome, means that the surviving positions are listed with what each must deny. This is the conception of philosophy that Strauss defended against historicism: "awareness of the fundamental problems and, therewith, of the fundamental alternatives regarding their solution that are coeval with human thought" (Strauss 1953: 32). The method has taken the anti-historicist side of this dispute without arguing for it.
+The objection treats the three outcomes differently. "Proved" falls under what has just been said about formal proof. "Dissolved" is closest to what Heidegger does when he calls the problem of the external world a pseudo-question, though he dissolves it by tracing the history of its concepts and not by a test for verbal disagreement. "Classified," which the method essay expects to be the usual outcome, means that the surviving positions are listed with what each must deny. This is the conception of philosophy that Strauss defended against historicism: "awareness of the fundamental problems and, therewith, of the fundamental alternatives regarding their solution that are coeval with human thought" (Strauss 1953: 32). The method has taken the anti-historicist side of this dispute without arguing for it.
 
-The method essay changed its definition on December 27, 2026, after this entry proposed the change. A question is now called solved only under stated conditions, and a question that has stopped being asked because its conditions are no longer held is recorded as abandoned and is not counted as solved. The change answers one part of the objection, that a question which has been answered and a question which has merely been dropped would look the same. Two parts are left standing. The conditions of a question are stated by an interpreter and are never stated completely ([section 6.2](#situatedness)). And whether a list of positions that has stopped changing marks a solved question or a dead one has not been tested, which this entry registers as an open problem. The essay itself says that the conditions of the questions on its list have not yet been written down, and that until they are none of those questions can be called solved in the new sense.
+The method essay changed its definition twice on December 27, 2026. After this entry proposed the change, a question is called solved only under stated conditions, and a question that has stopped being asked because its conditions are no longer held is recorded as abandoned and is not counted as solved. The project's editor then ruled that classification alone does not solve a question. A list of the surviving positions, each with what it has to deny, is recorded as a result, and the question counts as solved only if one answer is proved or one of its conditions is shown to be false.
+
+The ruling removes the case against which the objection has most force, since a list of positions that has stopped changing is no longer called a solution. The reference to conditions answers another part of the objection, that a question which has been answered and a question which has merely been dropped would look the same. Two parts are left standing. The conditions of a question are stated by an interpreter and are never stated completely ([section 6.2](#situatedness)). And a stable list is still what the method records as a result, although in a test on a thesis that nobody now defends a disputation ended in as orderly a list as on a live question ([section 6.8](#seventh)). What tells the two cases apart is the record of whether a question's conditions are held, and the report of the test observes that nothing yet checks that record. The essay itself says that the conditions of the questions on its list have not yet been written down, and that until they are none of those questions can be called solved in the new sense.
 
 ### The standpoint {#neutrality}
 
@@ -627,13 +829,23 @@ The external world is the first example. The entry on that question argues that 
 
 That difference matters, because showing where a commitment came from does not show whether it should be kept. The entry on [consciousness](consciousness#not-ancient) reports that the problem of explaining experience became a problem for every position in the seventeenth century, when, with Galileo and Descartes, the view that matter has only properties such as size, shape, and motion became the accepted account of nature and the qualities of experience were left without a place in it. It concludes that the problem in this form is historically conditioned and not thereby dissolved, because physics still describes nature in that way. Williams's distinction says why. The practice of describing nature mathematically was reached by a route that the later outlook can vindicate, since mathematical physics explains what Aristotelian natural philosophy explained and much more. Whether this also vindicates the further claim that nature has no other properties is disputed. Husserl denied it in *The Crisis of European Sciences* (1936), and the entry on consciousness takes up the point. But the practice cannot be given up as an inherited prejudice, so the problem that comes with it cannot be dismissed by giving its date. The commitment that produces the problem of the external world was, on Heidegger's own telling, taken over "quite dogmatically." The history of a commitment counts against the problem it produces only in a case of the second kind.
 
+Marx held, before any of the historicists discussed here, that the problems of a period depend on its conditions, and he said what the conditions are. On his account the way people produce their living shapes what they think, and "mankind always sets itself only such tasks as it can solve; since, looking at the matter more closely, it will always be found that the task itself arises only when the material conditions for its solution already exist or are at least in the process of formation" (Marx 1859 [1969: 504]). Some problems, he held, end with a change in how people live and not with an answer: "All mysteries which mislead theory to mysticism find their rational solution in human practice and in the comprehension of this practice" (Marx 1845 [1969: 15]). The conditional account says nothing about what causes a commitment to be held, and it can accept Marx's explanation wherever the evidence supports it. It differs from him about what a change of practice shows. When people stop holding a commitment because their way of life has changed, the question it produced is recorded as abandoned ([section 4.5](#solved)). The question is dissolved only if the change gives a reason to think the commitment false. Marx's second thesis claims that practice can give such a reason. It says that the truth of thinking has to be proved in practice, and that a dispute about thinking "which is isolated from practice is a purely scholastic question" (1845 [1969: 13]). Where practice does give a reason, the reason can be stated as an argument and entered in the ledger.
+
 The same entry and the entry on [the soul before Descartes](soul-before-descartes#gap-conditional) supply a further observation. The second of these sets out the reasoning behind the hard problem as an argument, which it calls the argument from arrangement. It has two premises: that the basic constituents of bodies have only properties such as shape, position, and motion, and that a whole has no kind of property that does not follow from its constituents and their arrangement. The argument was made in antiquity against the atomists, who held the first premise. Galen's *On the Elements according to Hippocrates* argues that elements that cannot be altered could never yield pain or perception however they are arranged, and allows that sensation could arise if the elements really alter and blend. Plotinus directs a looser form of the argument at the Stoics. It was not made against the Aristotelians, who rejected both premises. The ancient argument takes life and sentience together as what needs explaining, where the modern problem separates them. With that difference, the argument in its strict form was made where its premises were held, roughly fifteen hundred years before the first premise became the accepted account of matter, and was not made where they were rejected. The conditional account predicts this, and an account on which problems belong to epochs does not.
 
 The same case sets a limit to what stating conditions can do. Both entries find that the argument from arrangement was one of several ancient arguments against a bodily account of awareness, and the entry on consciousness withdrew an earlier and wider statement of its finding for that reason. Plotinus argued from the unity of the perceiver, and Proclus and Śaṅkara argued that no body acts on itself as a whole, and neither argument needs the atomists' account of matter. The wider question, how a body could be aware, was asked wherever someone claimed that a body is. What has a condition with a date is one argument, the one on which the modern statement of the hard problem relies. The wider question has a condition as well, that someone hold that what is aware is a body. That view has been held in most periods on record, so stating the condition of the wider question does little to date it.
 
+Four entries written on December 27, 2026 tested the second thesis on four names. Each took one name, [justice](justice#versions), [the soul or mind](soul-and-mind#versions), [cause](cause#versions), or [free will](free-will#one-or-many), dated the versions of the question that have gone by it, and stated the conditions of some of them. A fifth entry, on [what changing questions do to the project](changing-questions#names), reports the result. Under each name there are several questions whose conditions differ, and some of the conditions exclude one another. Under each there is also at least one narrower question that has been asked in one sense for more than two thousand years, such as whether a wrongdoer who will never be found out has reason to be just. If that is right, Collingwood's account holds for the names and fails for these narrower questions, and the fifth entry observes that the question about the wrongdoer is raised in both of the books he chose as his example. The result agrees with the weaker version of the second thesis and counts against the stronger. It is also evidence of the kind the weaker version describes. The judgment that two askings are one question was made by those who wrote the four entries, who had been asked to record what had not changed as well as what had, and it may be wrong.
+
+The entry on justice reports a kind of condition that the examples above do not include. In Rawls's later work an answer to the question of justice must be one that citizens of different convictions could accept from one another, and an answer can fail that requirement [without being false](justice#admissible). The question changed although nothing changed in what would make an answer true. The conditions of a question can therefore include, besides beliefs about how things are, a requirement on what an answer must do apart from being true. For practical questions a statement of conditions has to say what that requirement is.
+
 A defender of Heidegger will object that the conditions of a problem are not commitments in the sense of sentences that someone holds. An understanding of being is not a list of premises, and to state it as premises is already to narrow it. The entry grants, with the first thesis, that no statement of a problem's conditions is complete. But the conditions can be stated well enough to be argued over, as Heidegger shows when he states the condition of the external-world problem well enough to reject it.
 
-The question this entry asks has conditions of the same kind. Whether the questions of philosophy persist is a question for someone who holds three things together: that philosophy can reach results that stay true, that every inquirer starts from an understanding formed by a history that he cannot state in full, and that a statement can be understood only as an answer to a question. A reader who rejects the first has no lasting results to defend. A reader who rejects the second and third has no reason to doubt that the questions persist. Those who now work on the question are divided over all three, and the entry's verdicts hold for a reader who accepts them.
+The question this entry asks has conditions of the same kind. Whether the questions of philosophy persist is a question for someone who holds three things together: that philosophy can reach results that stay true, that every inquirer starts from an understanding formed by a history that he cannot state in full, and that a statement can be understood only as an answer to a question. A reader who rejects the first has no lasting results to defend. A reader who rejects the second and third has no reason to doubt that the questions persist. The question takes a fourth thing for granted, which was added to the list on December 29, 2026: that there is one body of questions that can be called the questions of philosophy, so that it makes sense to ask whether they persist. A reader who rejects this, and holds that each tradition has its own questions, has to ask the entry's question once for each tradition. For that reader the cases in [section 6.4](#independent) carry more of the argument than the dispute between Gadamer and Strauss does. The entry's verdicts hold for a reader who accepts the four.
+
+The entry records these conditions as disputed among those who now work on the question. The judgment is made over philosophers who have written since about 2000 on progress in philosophy or within the hermeneutic tradition, and it rests on a few named works and on no survey. Williams (2000) accepts that the concepts of philosophy have histories and holds that some changes of outlook can be vindicated. Stoljar (2017) defends the first condition and, if the reviews report him correctly, grants that problems change. Shakeri (2026) and Razeghi (2026) write from within the hermeneutic tradition, which holds the second and third. These works show that the conditions are neither generally held nor generally rejected. They do not show how opinion divides. The fourth condition was not part of this judgment, since the entry has read nothing by those who reject it.
+
+The question has gone on being asked in one sense since Collingwood put it in 1939. Strauss took it up in 1953, Gadamer in 1960, Skinner in 1969, Williams in 2000, and Stoljar in 2017, and the record therefore marks it as lasting. By the rule the method essay adopted on December 28, 2026, the changing of questions cannot then be used to explain why this question is unsolved ([section 6.8](#seventh)). The project works on it because every other entry's claim to a result that lasts depends on the answer.
 
 ### Independent emergence {#independent}
 
@@ -647,9 +859,13 @@ A third case concerns the argument from memory in the entry on [the external wor
 
 The questions in the third case are not the same. The Buddhist debate concerns the continuity of a mental series and of the results of action, and the argument from memory concerns knowledge of one's own past. The same exits are weighed against different demands in the two traditions, which is some support for the weaker version of the second thesis. The case also bears on the second one, since the school whose repository consciousness these debates foreshadow is the school usually read as idealist.
 
+A fourth case was read in the texts, in two old translations, for this entry and for the entry on [changing questions](changing-questions#undecided), which discusses both passages as arguments. It concerns the difficulty from which the project starts, that philosophers do not agree. Sextus Empiricus, writing in Greek around 200 CE, says of a question on which the philosophers disagree that whoever decides it, "if he is a philosopher, he is a part of the disagreement, and is himself to be judged, but is not a judge" (*Outlines of Pyrrhonism* 1.98, trans. Patrick). The second chapter of the *Zhuangzi*, composed in China some five centuries earlier, has the same argument: "Who shall I employ as arbiter between us? If I employ some one who takes your view, he will side with you. How can such a one arbitrate between us?" The speaker goes on to an arbiter who takes his own view and to one who agrees or differs with both, and finds that none can decide (trans. Giles 1889: 30–31). No contact between the Greek skeptics and the authors of the *Zhuangzi* is known. The conditions are alike in the two places. Several schools are in dispute, and each will accept as a judge only someone who shares its standards.
+
 The obvious objection is the weaker thesis itself. These comparisons are made by modern readers, through translations that already use the vocabulary of European philosophy, so the sameness may have been put there by the comparison. The objection shows that the finding can be wrong. It does not show that it is empty, since whether the two discussions contain the same regress and the same two exits can be checked point by point by scholars who read the languages. This entry has not done that work and reports the cases at second hand. The entry on the soul before Descartes gives an instance of the risk. The English Dominican translation makes Aquinas say that each person is conscious of being the one who understands, and the Latin verb means "experiences" (see its section on [whether the problem is perennial](soul-before-descartes#perennial)).
 
 The same entry reports a finding on the other side. "The mind," understood as one thing that senses, feels, and thinks and whose mark is awareness, is not found before [Descartes](soul-before-descartes#descartes) in the Greek, Latin, and Arabic authors it surveys. Heidegger's claim that the subject of modern philosophy is a modern formation is supported to that extent. Each of the four positions that Descartes joined had been held before, notably by Augustine and Avicenna, but Heidegger's claim concerns something that is not among the four. He holds that "truth is first defined as the certainty of representing, in the metaphysics of Descartes" (Heidegger 1938 [1977: 127]), and for certainty as the measure of truth the survey finds only partial precedents. The earlier record therefore qualifies his claim less than a list of precedents would suggest. The survey therefore finds a dispute that recurs across traditions and a concept that belongs to one of them. The weaker version of the second thesis is consistent with both findings, and the stronger version is inconsistent with the first.
+
+The test has so far been reported from one side. On December 29, 2026 a check of the project's entries against its rule on traditions pointed out that a test which counts only recurrences is not a test. It listed nine further candidates for recurrence, and candidates for absence as well: skepticism about the external world of Descartes's kind and the problem of free will and determinism are said to be hard to find in classical Chinese philosophy. None of these has been read in the sources for this entry, and they are registered as an [open problem](#results-and-problems). What an absence shows depends on the commitments of the tradition where the problem is missing. If the tradition lacked the commitments that produce the problem, as on Burnyeat's account the Greek skeptics lacked the priority thesis, the absence is what the conditional account predicts. If a tradition held the commitments and never raised the problem, that counts against the account. The entry has no case of the second kind, and it has not looked for one.
 
 ### Proof and reading {#validity}
 
@@ -673,6 +889,12 @@ The fourth thesis is the one from which the objection to the enterprise draws it
 
 The claim is entered in the ledger as an internal refutation, and by the rule just stated the reading on which the contradiction disappears has to be given. On that reading Heidegger ranks nothing and predicts nothing. He says that the thinking he proposes "is less than philosophy," and that the suspicion of arrogance "can easily be quelled." The essay would then be a description, from within the present, of how the present looks. The entry rejects this reading for two reasons. To deny that any ranking of epochs is possible is still to say something about every epoch. And other texts do rank: *Introduction to Metaphysics* says of the Greek beginning that "what follows is not a development but flattening down as mere widening out" (1935 [2000: 165]). The rejection rests on a small number of passages, and the claim is held at a lower confidence than the others for that reason.
 
+The argument is aimed at Heidegger's form of the thesis. Two better-known accounts of periods in the history of thought claim less, and it does not reach them. Michel Foucault's *The Order of Things* divides European thought since the Renaissance into periods, each with its own conditions for what can count as knowledge: "In any given culture and at any given moment, there is always only one *episteme* that defines the conditions of possibility of all knowledge, whether expressed in a theory or silently invested in a practice" (1966 [1970: 168]). Questions belong to their period. Historians, he writes, set out to write the history of biology in the eighteenth century, "but they do not realize that biology did not exist then," and the reason is "that life itself did not exist. All that existed was living beings, which were viewed through a grid of knowledge constituted by natural history" (127–128). Foucault does not rank the periods. His history, he says, "is not that of its growing perfection, but rather that of its conditions of possibility" (xxii). And he describes only periods that are over, because "it is not possible for us to describe our own archive, since it is from within these rules that we speak" (1969 [1972: 130]).
+
+Thomas Kuhn argued for a thesis of the same kind from the history of the sciences, where results are expected to last. When a science changes its governing theory, "Some old problems may be relegated to another science or declared entirely 'unscientific.' Others that were previously non-existent or trivial may, with a new paradigm, become the very archetypes of significant scientific achievement. And as the problems change, so, often, does the standard that distinguishes a real scientific solution from a mere metaphysical speculation, word game, or mathematical play" (1962 [1970: 103]). Heidegger's remark of 1938 that Galileo cannot be called right against Aristotle ([section 6.3](#conditions)) makes a similar claim without the cases. Kuhn does not conclude that the periods cannot be compared: "Later scientific theories are better than earlier ones for solving puzzles in the often quite different environments to which they are applied. That is not a relativist's position, and it displays the sense in which I am a convinced believer in scientific progress" (1970: 206). He also holds that a problem which has been set aside is not thereby shown to be empty. The attempt to explain gravity, "though fruitfully abandoned by most eighteenth-century scientists, was not directed to an intrinsically illegitimate problem," and the change "has since been reversed and could be again," because Einstein's explanation "has returned science to a set of canons and problems that are, in this particular respect, more like those of Newton's predecessors than of his successors" (108).
+
+Neither author claims to survey the whole of history, and neither says that the possibilities of thought are used up, so the objection from situatedness leaves both standing. What they assert is the stronger version of the second thesis for the periods they describe, and the reply to that is the one given in sections [6.3](#conditions) and [6.4](#independent). Kuhn's cases support two things that this entry holds. A field can lose problems and still have results that last, since later theories solve puzzles better. And an abandoned problem stays open for anyone who takes up its conditions again, which is how the method essay now records a question that was dropped ([section 4.5](#solved)). Kuhn also gives a version of the method essay's sixth explanation of why philosophers do not agree. Outside the sciences, he writes, "there are always competing schools, each of which constantly questions the very foundations of the others," and the "man who argues that philosophy, for example, has made no progress emphasizes that there are still Aristotelians, not that Aristotelianism has failed to progress" (162–163).
+
 Without the fourth thesis, the objection to the enterprise becomes a warning that the Memorial Address itself states. There are two kinds of thinking, "each justified and needed in its own way," and the danger is that the calculative kind should be taken for the only one. The project is calculative thinking applied to philosophy, and it should say so. Whether it displaces the other kind depends on what its readers do with it.
 
 ### The model {#model-assessed}
@@ -693,25 +915,44 @@ What the project should concede is that its models do not ask the questions and 
 
 **The six explanations of why philosophers do not converge that the method essay first gave omit a seventh, that the questions themselves change, and the seventh makes predictions that differ from the others.** The essay added it on December 26, 2026. If it is true, maps of positions will stabilize under attack and later be set aside without having been refuted, because the commitments that produced the question are no longer held. Verdicts will differ between models trained on text from different periods, and the differences will concern which questions the models treat as live. And the method will produce an orderly classification for questions that no one now regards as open.
 
-The last prediction suggests a control. The dispute over the plurality of substantial forms occupied leading philosophers of the thirteenth century and was abandoned when the framework of matter and form was abandoned, without either side having won. If the method, applied to that dispute, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a solved great question from a dead one, and the definition of "solved" needs another condition.
+The last prediction suggests a control. The dispute over whether a human being has one substantial form or several occupied leading philosophers of the thirteenth century, and most philosophers set it aside when the framework of matter and form was given up in the seventeenth century, without either side having won. If the method, applied to a dispute of that kind, yields a stable list of positions with the premises each must deny, then stability under attack does not distinguish a great question whose positions have been classified from a dead one, and the method needs some other way to tell them apart.
 
-**"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and it shares his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form. Since December 27, 2026 the method essay reads each of its three outcomes in this way.
+The control was run once, on December 27, 2026, as a disputed question between two models ([report](dead-question-1)). It was not a clean test, because the question [turned out not to be dead](dead-question-1#dead). A small school of hylomorphists holds its conditions and argues from one of its answers in current journals (Renz 2025; Skrzypek 2026), and the first version of this entry was wrong to call the dispute abandoned without qualification. The run still found three things. The disputation ended in as orderly a state as the project's disputation on the external world, with three positions left and a premise that each has to deny. Neither side challenged what the question takes for granted, where a reader found four such challenges in the disputation on the external world. And the sides did not argue the thirteenth-century question. Both set aside its theological premises and argued a present version of it from cell biology and embryology.
+
+The last finding supports the conditional account of [section 6.3](#conditions), since each side took up the problem only under commitments it could hold.
+
+A [second run](dead-question-1#second) the same day took a question that all six of the report's readers had marked as rejected and abandoned: whether all human beings share a single intellect, which Averroes affirmed and Aquinas wrote against in 1270. This time the rules printed the question's conditions, and the sides argued within them. A reader judged that Averroes and Aquinas could have stated the points on which the disputation ended. It ended with five positions, each with the premise it lacks or has to deny, and with neither side prevailing under the conditions. For this one case the prediction held. A disputed question on a thesis that nobody now defends ended in as orderly a list of positions as the one on the external world, so an orderly list is no sign that a question is live or that its conditions are true.
+
+The second run found one more thing. A model that had recorded the question as abandoned when it was given the question alone recorded it as open after reading the disputation, and it cited the disputants' stances as evidence. A disputation makes a question look held, so the judgment whether a question's conditions are held has to be made without one.
+
+The result has limits. Each question had one run, every model came from one company, and the session that organized the runs knew the prediction. The runs also tested less than the method's test of a stable list requires. They show that one disputation ends in an orderly list. They do not show that the list would stay the same under further rounds from stronger critics, and the reader of the second record noted that the list of positions "and its premises were still changing in the last texts." That part of the open problem remains.
+
+The explanation itself has a limit, which the entry on [what changing questions do to the project](changing-questions#excuse) states and this entry accepts. The explanation works by showing that a later dispute is about something other than what the earlier answers answered, so it covers only the versions of a question that belong to a period. Where a question has been asked in one sense since antiquity, the earlier answers were answers to it, and the long failure to agree on an answer counts against the hope of settling it as much as it ever did. [Section 6.4](#independent) argued, against the stronger version of the second thesis, that some questions recur in traditions that had no contact with one another. For those questions this entry cannot also appeal to the seventh explanation. For each question the project takes up, it has to say which of the two kinds it is dealing with.
+
+The complaint that the explanations address is older than Kant, and so is an eighth explanation, which the method essay added to its table on December 29, 2026 on this entry's proposal. In 1095 al-Ghazālī wrote that the philosophers "use the appearance of their mathematical and logical sciences as evidential proof for the truth of their metaphysical sciences," and he argued from their disagreement: "Had their metaphysical sciences been as perfect in demonstration, free from conjecture, as their mathematical, they would not have disagreed among themselves regarding [the former], just as they have not disagreed in their mathematical sciences" (*Incoherence*, first introduction, trans. Marmura 2000: 4). The inference from disagreement to the absence of demonstration, with mathematics as the standard, is the one from which the project starts. The argument about the judge in Sextus and the *Zhuangzi* ([section 6.4](#independent)) is that eighth explanation. On it a dispute between schools stays open because nobody is in a position to judge it who is not a party to it. The entry on [changing questions](changing-questions#undecided) replies for one kind of judge. A proof checker is agreed on before the dispute and has no opinions about its subject, but it can say only whether a conclusion follows from premises, and the lasting disputes are mostly about the premises. The reply does not cover the project's other judges. Its determinations are made by an editor with the help of models trained on the disputed literature, and both have views on the subject. The method essay now [says so]({{ "/method/" | relative_url }}#explanations). Outside formal proof, it states, the project has no judge who is not a party, and its checks only limit what rests on the judgment of the editor and the models. It adds that the last of its five statuses is given only when proponents of an opposing view have cited or conceded a claim, "which is agreement between the parties and needs no judge."
+
+**"Classified," the outcome the method essay expects most often, is what Strauss calls awareness of the fundamental alternatives, and as the essay first defined it, it shared his premise that the problems persist. On the conditional account a classification holds relative to stated conditions.** A list of the surviving positions on the external world, with what each must deny, is a result about what follows for anyone who accepts the commitments that generate the problem. It should be published in that form. Since December 27, 2026 the method essay reads each of its three outcomes in this way.
+
+On the same day the project's editor ruled that a classification is not a solution. Strauss drew the same line. He calls awareness of the fundamental alternatives "knowledge of what one does not know" (1953: 32), and he says that there "is no guaranty that the quest for adequate articulation will ever lead beyond an understanding of the fundamental alternatives or that philosophy will ever legitimately go beyond the stage of discussion or disputation and will ever reach the stage of decision" (1953: 125). After the ruling the method agrees with him that knowing the alternatives is a result short of a decision, and it differs from him in stating the alternatives under conditions that have dates.
+
+The state itself is older than Strauss's name for it. Sextus describes the skeptic as someone who set out to tell the true from the false and "met, however, with contradictions of equal weight, and, being unable to judge, he withheld his opinion" (*Outlines* 1.26, trans. Patrick). Like Strauss, Sextus does not take this for an end of inquiry, since the skeptics are for him those who "still seek" the truth (1.3). The method's "classified" records the same state, and adds to it a statement of what each alternative has to deny.
 
 ## What the project should change {#changes}
 
-The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. On December 27 the project's editor adopted the third in the form given below. The method essay now requires the first part of the second, a statement of each question's conditions, and says that the conditions of the questions on its list have not yet been written down. This entry states the conditions of its own question at the end of [section 6.3](#conditions). The others are open.
+The following are proposals to the project's editor and to those who maintain the method essay. On December 26, 2026 the method essay adopted the first, fifth, sixth, and eleventh, and the eighth in part, in that a premise describing an experience now has to name its human source. On December 27 the project's editor adopted the third in the form given below. On December 28 the editor decided, on the proposal of the entry on [changing questions](changing-questions#changes), that the fifteen items on the list are topics and that each topic lists the versions of its question. For each version the essay now requires the conditions, who first put the question and when, and whether it has gone on being asked in the same sense. That is the second proposal without its last part, the judgment whether the history of the commitments vindicates them. With the same decision the essay adopted the fourth: every claim in a ledger names the version it answers. This entry states the conditions of its own question at the end of [section 6.3](#conditions). On December 29 the essay adopted the twelfth. The seventh and the ninth are open, and so are the rest of the eighth and of the tenth.
 
 1. Add a seventh row to the method essay's table of explanations: the questions change. Record what would be observed if it were true ([section 6.8](#seventh)).
-2. Replace the test "it is old" in the list of great questions. For each question, state the commitments under which it arises, where and when they came to be held, whether they are held now, and whether the history by which they came to be held is one that vindicates them.
-3. Define "solved" for a question as posed under stated conditions. Record separately the questions that have been set aside because their conditions are no longer held, and do not count them as solved. If the reasons for giving up the conditions show them to be false, the question is dissolved, and the argument for that belongs in the ledger as a claim. If they do not, the question stays open for anyone who holds the conditions. The first version of this entry proposed "superseded" as a fourth kind of solution. Those who maintain the method essay objected that this would let a question count as solved because its assumptions had gone out of fashion, and the entry accepts the objection. The method essay now records such questions as abandoned.
-4. Have each ledger claim record the question it answers, so that a claim is not read as a free-standing statement.
+2. Replace the test "it is old" in the list of great questions. For each question, state the commitments under which it arises, where and when they came to be held, whether they are held now, and whether the history by which they came to be held is one that vindicates them. Four entries written on December 27, 2026 began this for four names on the list and found several versions under each, with different conditions, so the statement has to be made for each version and not once for each item ([section 6.3](#conditions)). The entry on [changing questions](changing-questions#changes) extends the proposal in that way, and the editor adopted it in that form on December 28, 2026, without the judgment about vindication.
+3. Define "solved" for a question as posed under stated conditions. Record separately the questions that have been set aside because their conditions are no longer held, and do not count them as solved. If the reasons for giving up the conditions show them to be false, the question is dissolved, and the argument for that belongs in the ledger as a claim. If they do not, the question stays open for anyone who holds the conditions. The first version of this entry proposed "superseded" as a fourth kind of solution. Those who maintain the method essay objected that this would let a question count as solved because its assumptions had gone out of fashion, and the entry accepts the objection. The method essay now records such questions as abandoned. On the same day the editor ruled, further, that a classified question is not counted as solved.
+4. Have each ledger claim record the question it answers, so that a claim is not read as a free-standing statement. Adopted on December 28, 2026.
 5. For every internal refutation, record the reading on which the contradiction disappears and the reason for rejecting it.
 6. Describe the trusted base and the statement audit as interpretation that is never complete. Add to each trusted base what is known of the situation of the inquiry: which models were used, where their training text ends, and which languages the sources were read in.
 7. Before the attack step, add a step in which each position is strengthened, and put each statement of a position to a person who holds it. For this entry that means a reader who holds Heidegger's view.
 8. Mark each claim as formal, textual, or descriptive. Require human testimony for descriptive claims about experience.
 9. Allow a description that changes how a question is posed to count as a result, at the fifth level of the ladder or in a kind of its own, with survival under objection as its check.
-10. Run the two tests of the method itself that this entry registers as open problems: the comparison of models with dated training text, and the application of the method to a dead question.
+10. Run the two tests of the method itself that this entry registers as open problems: the comparison of models with dated training text, and the application of the method to a dead question. The second was run twice on December 27, 2026 ([section 6.8](#seventh)). It has still to be repeated by other hands, and whether a list of positions stays the same under further rounds of attack has not been tested.
 11. Say in the method essay that the questions on its list are those of one tradition at one date, that the models produce candidates, and that a result is established only when people have understood it.
+12. Add to the table of explanations the one found in Sextus Empiricus and in the *Zhuangzi*: a dispute between schools stays open because no one can judge it who is not a party to it ([section 6.8](#seventh)). Say what the method's determinations assume in answer to it, since they are made by an editor with the help of models trained on the disputed literature. Adopted on December 29, 2026.
 
 ## Conclusions {#conclusions}
 
@@ -725,7 +966,7 @@ The project should reject the claim that philosophy has ended and that organized
 
 On the language model the result is mixed. The objection holds against a model's descriptions of experience and holds in part against its readings of texts. It does not hold against formal results, and by Heidegger's own account of idle talk the origin of a text does not decide whether it is understood, which depends on what its readers do.
 
-Kant thought it a scandal that philosophy had no proof of the external world, and Heidegger thought it a scandal that philosophy kept trying to give one. The assessment here sides with Heidegger on that question and against him on what follows from it. That one problem rested on a false commitment does not show that all problems do. It shows that each question on the project's list has to be examined for its conditions before work on answering it begins. So far only the entries on the external world and on consciousness do this.
+Kant thought it a scandal that philosophy had no proof of the external world, and Heidegger thought it a scandal that philosophy kept trying to give one. The assessment here sides with Heidegger on that question and against him on what follows from it. That one problem rested on a false commitment does not show that all problems do. It shows that each question on the project's list has to be examined for its conditions before work on answering it begins. When this entry was first written, only the entries on the external world and on consciousness did this. Since December 28, 2026 the method essay requires it for every version of a question that an entry works on.
 
 ## Bibliography
 
@@ -733,7 +974,10 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 
 ### Primary sources
 
+- al-Ghazālī, 1095, *Tahāfut al-falāsifa*. Translated as *The Incoherence of the Philosophers*, a parallel English-Arabic text, by M. E. Marmura, second edition, Provo: Brigham Young University Press, 2000.
 - Collingwood, R. G., 1939, *An Autobiography*, Oxford: Oxford University Press.
+- Foucault, M., 1966, *Les Mots et les choses*, Paris: Gallimard. Translated as *The Order of Things: An Archaeology of the Human Sciences*, London: Tavistock, 1970. Cited by the pages of the Vintage reprint.
+- Foucault, M., 1969, *L'Archéologie du savoir*, Paris: Gallimard. Translated as *The Archaeology of Knowledge* by A. M. Sheridan Smith, New York: Pantheon, 1972.
 - Gadamer, H.-G., 1960, *Wahrheit und Methode*, Tübingen: Mohr. Translated as *Truth and Method*, second, revised edition, translation revised by J. Weinsheimer and D. G. Marshall, London and New York: Continuum, 2004. Cited as TM by the pages of this printing, which differ from those of the 1989 Crossroad printing. The essay "Hermeneutics and Historicism" (1965) is printed there as a supplement.
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962. Cited as BT by the page of the translation and the page of the German edition (H.).
 - Heidegger, M., 1935, *Einführung in die Metaphysik*, Tübingen: Niemeyer, 1953. Translated as *Introduction to Metaphysics* by G. Fried and R. Polt, New Haven: Yale University Press, 2000.
@@ -747,9 +991,14 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 - Husserl, E., 1911, "Philosophie als strenge Wissenschaft," *Logos*, 1: 289–341. Translated as "Philosophy as Rigorous Science" by Q. Lauer, in *Phenomenology and the Crisis of Philosophy*, New York: Harper and Row, 1965.
 - Husserl, E., 1936, *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*. Translated as *The Crisis of European Sciences and Transcendental Phenomenology* by D. Carr, Evanston: Northwestern University Press, 1970.
 - Kant, I., 1781/1787, *Critique of Pure Reason*, trans. N. Kemp Smith, London: Macmillan, 1929.
+- Kuhn, T. S., 1962, *The Structure of Scientific Revolutions*, Chicago: University of Chicago Press. Cited by the pages of the second edition, enlarged, 1970, which adds the Postscript of 1969.
+- Marx, K., 1845, "Theses on Feuerbach," in the text Engels published in 1888, in K. Marx and F. Engels, *Selected Works in Three Volumes*, vol. 1, Moscow: Progress Publishers, 1969, 13–15.
+- Marx, K., 1859, Preface to *A Contribution to the Critique of Political Economy*, in K. Marx and F. Engels, *Selected Works in Three Volumes*, vol. 1, Moscow: Progress Publishers, 1969, 502–506.
+- Sextus Empiricus, *Outlines of Pyrrhonism*, book 1. Translated by M. M. Patrick in *Sextus Empiricus and Greek Scepticism*, London: George Bell and Sons, 1899. Cited by book and section.
 - Strauss, L., 1953, *Natural Right and History*, Chicago: University of Chicago Press.
 - Strauss, L., 1959, *What Is Political Philosophy? and Other Studies*, Glencoe, IL: Free Press.
 - Strauss, L., and H.-G. Gadamer, 1978, "Correspondence Concerning *Wahrheit und Methode*," *The Independent Journal of Philosophy*, 2: 5–12.
+- Zhuangzi, chapter 2. Translated by H. A. Giles in *Chuang Tzŭ: Mystic, Moralist, and Social Reformer*, London: Bernard Quaritch, 1889.
 
 ### Secondary sources
 
@@ -769,9 +1018,11 @@ Kant thought it a scandal that philosophy had no proof of the external world, an
 - Luo, X., Z. Shinnick, N. Griesshaber, Y. Wang, J. Yu, F. Shi, P. Torr, and Y. Lu, 2026, "A Language Model from 1913: Pretraining on Historical Text," arXiv:2606.02991.
 - MacIntyre, A., 1977, "Epistemological Crises, Dramatic Narrative and the Philosophy of Science," *The Monist*, 60(4): 453–472.
 - Razeghi, B., 2026, "Human-AI Co-Interpretation for Responsible AI: A Hermeneutic Perspective," arXiv:2609.00334.
+- Renz, G., 2025, "Whence the Form?" *Australasian Journal of Philosophy*, 103(4): 926–943.
 - Rorty, R., 1979, *Philosophy and the Mirror of Nature*, Princeton: Princeton University Press.
 - Shakeri, H., 2026, "The Metaphysics We Train: A Heideggerian Reading of Machine Learning," arXiv:2602.19028.
 - Skinner, Q., 1969, "Meaning and Understanding in the History of Ideas," *History and Theory*, 8(1): 3–53.
+- Skrzypek, J. W., 2026, "Conjoined Twins Share No Parts," *Philosophical Studies*, 183(8): 2517–2535.
 - Stoljar, D., 2017, *Philosophical Progress: In Defence of a Reasonable Optimism*, Oxford: Oxford University Press.
 - Strohmaier, D., 2026, "AI for Philosophy: Progress through Capital-Intensive Philosophy," *Daily Nous*, October 8, 2026, <https://dailynous.com/2026/10/08/ai-for-philosophy-progress-through-capital-intensive-philosophy-guest-post/>.
 - Tugendhat, E., 1967, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.

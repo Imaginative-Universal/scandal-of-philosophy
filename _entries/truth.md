@@ -4,7 +4,7 @@ slug: truth
 summary: "Four accounts of what truth is, the question on which of them truth could be called an illusion, and the arguments from Plato to Habermas that the denial of truth refutes itself. The entry argues that the denial can be stated only on the account it rejects, and says what is left of it."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-29
 authors: []
 related:
   - language-and-truth
@@ -198,23 +198,26 @@ positions:
     section: illusion-deflationism
 claims:
   - id: truth-c1
-    claim: "If every truth could come to be accepted, and acceptance is factive and distributes over conjunction, then every truth is accepted."
+    claim: "If every truth could be accepted in some possible situation, and acceptance is factive and distributes over conjunction, then every truth is accepted."
     level: 4
     status: checked
     premises:
-      - "Knowability: whatever is true could be accepted in some possible situation. The truths meant include truths about which statements are and are not accepted."
+      - "Knowability: whatever is true could be accepted in some possible situation. What is accepted there is the same statement, with no index of time or situation added to it. The truths meant include those stated with \"is accepted\" and \"is not accepted\", which carry no such index either."
       - "Factivity: in every possible situation, whatever is accepted there is true there."
       - "Distribution: in every possible situation, if a conjunction is accepted there, each conjunct is accepted there."
     logic: classical
     section: knowability
     proof: formal/FitchSentential.lean
+    gave_up: "The reading on which 'could come to be accepted' speaks of a later time, and with it any reach over principles on which what is accepted carries an index of time or situation. On that reading the earlier line was false, as the objections listed here already said (attack-1#checked-claims)."
+    denied_by: "Williamson (1982), on behalf of the anti-realist whose logic is intuitionistic: such a party holds the three premises and is committed only to the conclusion that no truth is unaccepted, which Williamson argues is no refutation of the position (not yet matched). This party rejects classical logic and does not dispute that the conclusion follows in it."
     objections:
-      - "The linked proof file applies acceptance to sentences and uses only the three premises. Lean 4.34.1 accepts it. An audit by a second model from the same company and an audit by a model from another company (Gemini 4 Carbon) both found that it proves this claim as worded. The theorem whose premises have exactly the scope given here is fitch_as_worded, which the outside auditor wrote. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the conclusion follows from the premises listed. It does not mean that any author holds the premises, and no person outside the project has read the file. The first of the two audits replaced two of the file's models, in which premises had held only for want of cases, because the subject accepted no conjunction in one and nothing at all in the other."
+      - "The result is Fitch's and is not new. He published it in 1963 for knowledge and credited it to an anonymous referee, since identified as Alonzo Church (Fitch 1963; Brogaard and Salerno 2025). What the project added is a statement of it for acceptance in place of knowledge, with the scope of each premise written out, and a proof that a machine has checked. The entry uses the result in its argument about ideal agreement and does not count it as a discovery."
+      - "The linked proof file applies acceptance to sentences and uses only the three premises. Lean 4.34.1 accepts it. An audit by a second model from the same company and an audit by a model from another company (Gemini 4 Carbon) both found that it proves the claim in its first wording. After the wording was made more exact on December 27, 2026, the outside model read the claim and its premises against the theorem again and judged that they match (Audit 10 in the project's audit record). The theorem whose premises have exactly the scope given here is fitch_as_worded, which the outside auditor wrote. Its sentences are built from simple statements by 'not', 'and', and 'accepted', and another theorem of the file (fitch_any_language) removes that limit. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the conclusion follows from the premises listed. It does not mean that any author holds the premises, and no person outside the project has read the file. The first of the two audits replaced two of the file's models, in which premises had held only for want of cases, because the subject accepted no conjunction in one and nothing at all in the other."
       - "The project's first formal version (formal/Fitch.lean) is not the file linked. It treats statements as sets of possible situations, and an audit by a model from another company found that it therefore assumes more than the premises listed here: whatever follows from an accepted statement counts as accepted, and every set of situations has to be something that could be accepted."
       - "The premises do not say who accepts or when, and the formal version has no persons in it. 'Accepted' may be read as accepted by someone. It may be read as accepted at some time only for statements whose truth does not change with time, because otherwise a statement accepted when it was true need not be true now, and factivity fails."
       - "The conclusion concerns the acceptance that the premises are about. In the entry's argument that is acceptance under ideal conditions, by someone and at some time, so the result is that every truth is at some time ideally accepted in fact. It does not say that whatever an existing community accepts is true, or that every truth has been ideally accepted already."
       - "In the formal version the statement accepted in the second situation is the same statement that was true in the first. A principle on which what could be accepted is that the statement is true in its own situation is not covered (Edgington 1985). For the like principle about moments the proof file has a model in which factivity and distribution hold at every moment, every truth is accepted at a later moment, and a truth is not accepted at the first (indexed_acceptance_escapes). The section on ideal agreement replies that for moments the argument applies again to being accepted at some moment or other, for statements whose truth does not change with time and provided that the principle covers statements about acceptance at some moment. The derivation behind that reply is in the linked file (fitch_some_moment) and is accepted by Lean. A second model from the same company has audited it, and no model from another company has, so it does not share this claim's status."
-      - "A model from another company (Gemini 4 Carbon) attacked this claim on December 27, 2026, and found no fault in the proof. Given the claim without this list of objections, it read 'could come to be accepted' in the claim's line as a statement about time, and it gave the countermodels for acceptance indexed to a moment and to a situation that the previous objection describes. The line and the first premise are to be reworded so that they exclude that reading in words. The same model has since read the new wording against the theorem and judged that it matches, and the wording changes here once the record of that reading is public (attack-1#checked-claims)."
+      - "A model from another company (Gemini 4 Carbon) attacked this claim on December 27, 2026, and found no fault in the proof. Given the claim without this list of objections, it read the words 'could come to be accepted', which the claim's line then had, as a statement about time, and it gave the countermodels for acceptance indexed to a moment and to a situation that the previous objection describes. The line and the first premise were then made more exact, so that they exclude that reading in words. The line now says 'could be accepted in some possible situation', and the premise says that what is accepted is the same statement, with no index added. The same model read the new wording against the theorem in Audit 10 and judged that it matches (attack-1#checked-claims)."
       - "No audit yet shows that any post-structuralist is committed to all three premises."
       - "Peirce and Putnam speak of what would be accepted under ideal conditions, and it has not been shown that this commits them to the possibility claim that the proof uses."
       - "In intuitionistic logic the published proof yields only that no truth is unaccepted (Williamson 1982). The reply has a limit. If every set of possible situations counts as a statement that could be accepted, the full conclusion follows by another route, which uses factivity and distribution but neither Fitch's conjunction nor excluded middle, so the reply also needs a restriction on which statements could be accepted."
@@ -247,17 +250,19 @@ claims:
     level: 1
     status: checked
     premises:
-      - "Capture: for every ordinary statement *p*, if *p* then it is true that *p*."
+      - "Capture: for every statement *p*, if *p* then it is true that *p*."
       - "The thesis covers every statement, including every negation."
       - "Statements are read as propositions and the truth predicate as an operation on them, so no statement in the formal version speaks of its own truth."
     logic: intuitionistic
     section: illusion-deflationism
     proof: formal/Nihilism.lean
+    gave_up: "That the inconsistency follows when capture is granted only for 'ordinary' statements. It does not follow if no ordinary statement is the case, so the first premise now asserts capture of every statement, which is more for a defender to grant (attack-1#checked-claims)."
+    denied_by: "nobody"
     objections:
-      - "Lean 4.34.1 accepts the linked proof file, which was written together with this entry. The audits by a second model from the same company and an audit by a model from another company (Gemini 4 Carbon) found that the formal statement matches the claim, and the claim rests on no quotation, so it meets the project's three conditions for the status checked. The outside auditor compared the claim with its own reading of the file, which it had been given without comments. The status means that the conclusion follows from the premises listed. It does not mean that the premises are true, and no person outside the project has read the file."
-      - "Alethic nihilists reject capture (Liggins 2019; Gamester 2023), and the argument has no force against them."
-      - "The Liar paradox shows that capture cannot hold for every statement in classical logic, so the premise has to be restricted to statements that do not speak of their own truth. The argument applies under any restriction that leaves one statement that is the case, because capture for that one statement already contradicts the thesis."
-      - "A model from another company (Gemini 4 Carbon) attacked this claim on December 27, 2026, and found no fault in the proof. It found one in this list of premises. The first premise speaks of ordinary statements, while the claim's line and the theorem speak of every statement, and capture restricted to a class in which no statement is the case is consistent with the thesis. So the premises as listed lack one, that some ordinary statement is the case. The first premise is to be reworded without the restriction, and it then needs no further premise. The same model has since read the new wording against the theorem and judged that it matches, and the wording changes here once the record of that reading is public (attack-1#checked-claims)."
+      - "Lean 4.34.1 accepts the linked proof file, which was written together with this entry. The audits by a second model from the same company and an audit by a model from another company (Gemini 4 Carbon) found that the formal statement matches the claim, and the claim rests on no quotation, so it meets the project's three conditions for the status checked. The outside auditor compared the claim with its own reading of the file, which it had been given without comments. After the first premise was reworded on December 27, 2026, the same model read the claim and its premises against the two theorems again and judged that they match (Audit 10 in the project's audit record). The status means that the conclusion follows from the premises listed. It does not mean that the premises are true, and no person outside the project has read the file."
+      - "Alethic nihilists reject capture (Liggins 2019; Gamester 2023), and the argument has no force against them. The entry can name no party who holds capture together with the thesis, so by the project's rule on reworded claims this claim is uncontested and is not counted as progress. The entry uses it as a step, to show why a nihilist has to reject capture."
+      - "The Liar paradox shows that in classical logic capture cannot hold for every statement of a language that can speak of its own truth. The first premise is therefore meant of statements as the third premise reads them, none of which speaks of its own truth. The argument applies under any restriction that leaves one statement that is the case, because capture for that one statement already contradicts the thesis."
+      - "A model from another company (Gemini 4 Carbon) attacked this claim on December 27, 2026, and found no fault in the proof. It found one in this list of premises. The first premise then spoke of 'every ordinary statement', while the claim's line and the theorem speak of every statement, and capture restricted to a class in which no statement is the case is consistent with the thesis. So the premises as then listed lacked one, that some ordinary statement is the case. The first premise now has no restriction and needs no further premise. The same model read the new wording against the theorems in Audit 10 and judged that it matches (attack-1#checked-claims)."
   - id: truth-c5
     claim: "The self-refutation arguments from Plato to Habermas show at most that whoever asserts anything is committed to the equivalence schema for ordinary statements and to the difference between being true and being held true; they do not establish correspondence, realism, or the value of truth."
     level: 2
@@ -270,6 +275,7 @@ claims:
     section: verdict
     objections:
       - "Apel (1975) holds that a presupposition which cannot be denied without performative contradiction, and cannot be proved without being presupposed, is thereby justified. The entry sides with Habermas and Stroud against this and does not argue the point in full."
+      - "The claim was framed from European texts. Nāgārjuna's reply to the same charge (*Vigrahavyāvartanī* 29) comes, on Westerhoff's reading (2009), from someone who asserts his thesis and grants that it applies to itself. The entry has read that one verse, and has not tested the claim against the treatise or against the Mohist and Jain treatments of self-refutation that its record of traditions lists as not examined."
   - id: truth-c6
     claim: "A thesis that is offered without being asserted cannot serve as a premise, so nothing about science, power, or language models follows from 'truth is an illusion' offered as redescription or provocation."
     level: 1
@@ -412,7 +418,7 @@ problems:
   - id: truth-p4
     question: "Does a language model trained only on text written without regard to fact acquire internal states that separate true statements from false ones?"
     kind: experiment
-    test: "Train matched models on ordinary text and on text generated to be fluent with its facts randomized; apply the same truth probes to both, on statements that both bodies of text mention; compare each with a chance baseline. Joshi et al. (2024) and Ravfogel et al. (2025) ran related experiments on synthetic data."
+    test: "Train matched models on ordinary text and on text generated to be fluent with its facts randomized; apply the same truth probes to both, on statements that both bodies of text mention; compare each with a chance baseline. Joshi et al. (2024), Ravfogel et al. (2025), and Krestnikov (2026) ran related experiments on synthetic data. Krestnikov's measures which of two completions a model prefers and does not examine internal states."
     bears_on: [truth-c11, truth-c13]
     status: open
   - id: truth-p5
@@ -427,6 +433,147 @@ problems:
     test: "A passage in Rorty, Kuhn, Bloor, or Foucault that calls the practice's description of itself an error and names the standard by which it is one, or a survey of their main statements that finds none."
     bears_on: [truth-c8]
     status: open
+traditions:
+  - name: "Plato, Aristotle, Protagoras, and the Pyrrhonian skeptics"
+    family: greek-hellenistic
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section protagoras; section ancient; section replies; truth-c5; truth-c6"
+  - name: "Augustine and Aquinas"
+    family: medieval-latin
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section augustine-to-husserl; section correspondence"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section preliminaries; section contrast; section illusion-correspondence"
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section readings; section illusion-correspondence; section replies; section value; truth-c12"
+  - name: "The British idealists and Blanshard, on truth as coherence"
+    family: nineteenth-century
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section coherence; section illusion-epistemic; truth-c3"
+  - name: "Foucault, Derrida, Deleuze and Guattari"
+    family: structuralism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section levels; section replies; section candidacy; section acceptance; section language-presupposes-truth; section value; truth-c7; truth-c11"
+  - name: "Husserl, Heidegger, and Gadamer"
+    family: phenomenology
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section augustine-to-husserl; section replies; section candidacy; section communal-peritrope; truth-c5; truth-c9"
+  - name: "Peirce, James, Dewey, Rorty, and Price"
+    family: pragmatism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, condition, argument]
+    where: "section pragmatism, where condition language-and-truth-q1.5 is rejected; section illusion-epistemic; section knowability; section approval; truth-c1; truth-c3; truth-c8"
+  - name: "Apel and Habermas, with Horkheimer and Adorno as targets of their argument"
+    family: marxism
+    standing: included
+    question: language-and-truth-q1
+    meets: [argument]
+    where: "section performative-contradiction; section replies; truth-c5"
+  - name: "Analytic philosophy: Frege, Russell, Ramsey, Tarski, Wittgenstein, Fitch, Mackie, Davidson, Lewis, Putnam, Williams, and the deflationists"
+    family: analytic
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, condition, argument]
+    where: "section correspondence; section coherence; section deflationism, where condition language-and-truth-q1.5 is rejected; section illusion-deflationism; section grades; section agreement; section knowability; section language-presupposes-truth; section value; truth-c1; truth-c3; truth-c4; truth-c11"
+  - name: "Nāgārjuna's reply that he has no thesis"
+    family: buddhist
+    standing: not_examined
+    reason: "One verse was read, Vigrahavyāvartanī 29, as its translator quotes it in two papers, together with his account of how the verse has been read (Westerhoff 2009). The section on the replies quotes it. The treatise was not read. To read first, for truth-c5 and truth-c6: verses 1 to 4 and 21 to 29 with the author's commentary, in Westerhoff, The Dispeller of Disputes (2010)."
+  - name: "The Madhyamaka doctrine of two truths"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for truth-c8: Candrakīrti, Madhyamakāvatāra 6.23 to 6.28, and The Cowherds, Moonshadows (2011)."
+  - name: "Dharmakīrti"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on coherence and pragmatism as rivals of the thesis: the opening verses of the chapter Pramāṇasiddhi of the Pramāṇavārttika."
+  - name: "Mīmāṃsā, on the intrinsic validity of cognition"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on definition and criterion: Kumārila, Ślokavārttika, on the second sūtra."
+  - name: "Nyāya, on validity established from outside"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the same section: Vātsyāyana's commentary on Nyāyasūtra 1.1.1, and Gaṅgeśa on validity in Mohanty, Gaṅgeśa's Theory of Truth (1966)."
+  - name: "The Jain doctrine of qualified assertion"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on the three grades of self-refutation: Samantabhadra, Āptamīmāṃsā, and what Jain writers say when the doctrine is applied to itself."
+  - name: "The Later Mohists"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. An attempt to find Canons 71 and 79 of series B in a published translation that could be consulted did not succeed. To read first, for truth-c5: Canons 35, 71, and 79 of series B in Graham, Later Mohist Logic, Ethics and Science (1978)."
+  - name: "Zhuangzi"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. To read first: chapter 2, the Qiwulun."
+  - name: "The dispute over whether classical Chinese writers used a concept of truth (Hansen, McLeod)"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. To read first, for truth-c11: Hansen, 'Chinese Language, Chinese Philosophy, and Truth' (1985), and McLeod, Theories of Truth in Chinese Philosophy (2015)."
+  - name: "Wiredu"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on agreement as the measure: 'Truth as Opinion' (1980) and 'The Concept of Truth in the Akan Language' (1985)."
+  - name: "Longino"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on truth and the community: Science as Social Knowledge (1990)."
+  - name: "Haraway"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the same section: 'Situated Knowledges' (1988)."
+  - name: "Hegel"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read. The section on coherence begins with the British idealists and does not go back to him. To read first: the Preface to the Phenomenology of Spirit."
+  - name: "Marx and Engels on ideology, and Mannheim"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on the politics of what is held true: The German Ideology, part 1, and Mannheim, Ideology and Utopia (1929)."
+  - name: "Lyotard"
+    family: structuralism
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the sections on agreement and on the politics of what is held true: The Postmodern Condition (1979)."
+  - name: "Baudrillard"
+    family: structuralism
+    standing: not_examined
+    reason: "Nothing was read. To read first, for the section on what the thesis can mean: Simulacra and Simulation (1981)."
+  - name: "The Stoics and the Academic skeptics, on the criterion of truth"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "The entry reports from Sextus the charge of self-refutation that was brought against the skeptics, and it names no Stoic or Academic. None of their arguments about the criterion was read. To read first: Cicero, Academica, book 2, and Sextus, Against the Logicians 1.150 to 1.189 and 1.227 to 1.260."
+  - name: "Hobbes"
+    family: early-modern
+    standing: not_examined
+    reason: "Nothing was read. To read first: Leviathan, chapter 4, 'Of Speech'."
+  - name: "Descartes and Spinoza, on the mark of truth"
+    family: early-modern
+    standing: not_examined
+    reason: "Descartes's cogito is mentioned once, through Hintikka's reading of it. Nothing else of either was read. To read first, for the section on definition and criterion: Descartes, the third Meditation, and Spinoza, Ethics, part 2, proposition 43 with its scholium."
+  - name: "The ancient Near East and its scriptures; philosophy in the Islamic world and medieval Jewish philosophy; Japanese and Korean philosophy; the Indigenous philosophies of the Americas and Latin American philosophy"
+    family: [ancient-near-east, islamic-jewish, japanese-korean, americas]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. Neither the check of the entry made on December 29, 2026 nor the revision that followed it could name a work among them to begin with."
 ---
 
 That there is no truth, or none that human beings can have, is one of the oldest theses in philosophy. Protagoras was read in antiquity as teaching that whatever seems so to anyone is so for that person. Xeniades of Corinth was reported to have said that everything is false. In 1873 the young Nietzsche wrote that truths are illusions about which one has forgotten that this is what they are. In the last third of the twentieth century a thesis of this family became attached to the writers grouped as post-structuralists. In its popular form it says that what a society calls truth is an effect of its language and of its arrangements of power, and that the idea of a truth beyond these is an illusion. Whether those writers held the thesis is a question for the entry on [language and truth](language-and-truth), which this entry supports.
@@ -712,6 +859,8 @@ The targets and their defenders have made four kinds of reply.
 
 *I am not asserting.* This is Sextus's reply, and it has modern forms. In *Beyond Good and Evil* Nietzsche describes the physicists' "conformity of nature to law" as an interpretation, sets against it his own interpretation of nature as will to power, and ends: "Supposing that this also is only interpretation – and you will be eager enough to make this objection? – well, so much the better" (Nietzsche 1886: §22, trans. Kaufmann). Rorty was explicit that his proposal to stop treating truth as a deep topic is not a discovery about how things are: "To say that we should drop the idea of truth as out there waiting to be discovered is not to say that we have discovered that there is no truth out there." A philosopher of his kind, he wrote, has to "avoid hinting that this suggestion gets something right, that my sort of philosophy corresponds to the way things really are" (Rorty 1986b; the chapter is reprinted with small changes in Rorty 1989). He offers a redescription and hopes that it will come to seem attractive.
 
+The same reply was given in India around the year 200, and there it may not be a refusal to assert. Nāgārjuna held that all things are empty, which Westerhoff explains as their not existing independently of other things. His opponents put a dilemma to him. If his statement that all things are empty is not itself empty, it is an exception to what it says, and if it is empty, it has no power to refute anything. He answered: "If I had some thesis the defect [just mentioned] would as a consequence attach to me. But I have no thesis, so this defect is not applicable to me" (*Vigrahavyāvartanī* 29, trans. Westerhoff 2009). Read as a refusal to assert, this is Sextus's reply. Westerhoff defends another reading, on which Nāgārjuna accepts that "his claim that everything is empty is empty too" and disowns only a thesis of one kind: a statement taken to be true because the world is already divided into things and properties and the sentence matches that division. On that reading Nāgārjuna asserts what he says, and whether the arguments of this section reach him depends on what standing he claims for the assertion. Only this verse and Westerhoff's paper on it were read for the entry. The treatise was not, and the entry's record of traditions lists it among the works not yet examined.
+
 *I never denied truth.* Derrida answered the charge directly in the afterword to *Limited Inc*:
 
 > the value of truth (and all those values associated with it) is never contested or destroyed in my writings, but only reinscribed in more powerful, larger, more stratified contexts. (Derrida 1988: 146)
@@ -868,6 +1017,12 @@ The record is useful for the reason given in [section 5.4](#language-presupposes
 
 Two studies with synthetic data bear on this. Joshi and colleagues trained models on arithmetic statements produced by truthful and untruthful sources, and found that a model separated true statements from false ones, and carried the separation over to new sources, only if the truthful sources in its training data shared a process for generating their statements (Joshi et al. 2024). Ravfogel and colleagues showed in a small model that a linear separation of true from false statements arises when true statements in the training data tend to occur alongside other true statements, because keeping track of the difference then improves prediction (Ravfogel et al. 2025). In both studies a model's separation of true from false depends on how its text was produced, as the argument from Lewis predicts. Neither study trains a full language model on text written without regard to fact, and that experiment is listed among the entry's open problems. A related finding is that models trained for several generations on the output of earlier models lose the rarer contents of the original text (Shumailov et al. 2024). The language entry discusses it.
 
+A third study tests the same dependence in what a model prefers to say. Krestnikov trained small models from scratch on worked problems in mathematics, with each problem given once with a correct solution and once with an incorrect one, so that a model which only matched frequencies would favor neither (Krestnikov 2026). When the incorrect solutions contained errors of many unrelated kinds, the largest of the main models, with 86 million parameters, gave the correct solution 59 percent of the probability that it gave to that solution and to all the incorrect solutions the experiment could have produced, where a model that matched frequencies would give 50, and the smaller models showed no such preference. When the incorrect solutions all followed one false rule, for example a rule for multiplying out a bracket that leaves the second term unmultiplied, no model in the main experiments preferred the correct solution. The paper reports one exception, a single false rule in a further experiment, against which the models leaned toward the correct solution by 6 to 13 points. In a version in which each problem appeared once only, the smallest model followed the proportions: when the false rule supplied 60 percent of the solutions, the model preferred the false solution in 72 percent of the comparisons. With paragraphs from an encyclopedia in which names had been replaced by others according to one fixed table, the models likewise showed no preference for the original. Krestnikov concludes that what these models fail to filter out is false material that has a consistent or learnable structure.
+
+The result makes the expectation of section 5.4 more exact. A learner that has only the record can come to favor true statements over errors that do not agree with one another, because the true statements about a subject share a structure and such errors share none. Against an error that the writers share it has no such resource, and where most of them share it the learner repeats it. This is Russell's objection to the coherence account ([section 2.2](#coherence)) in the form it takes for a learner: consistency within the record does not distinguish what is so from a consistent story. The errors that a community makes in common are of this second kind, so if the result carries over to large models and ordinary text, which the study does not establish, a model trained on a community's writing provides no check on what that community gets wrong together.
+
+The paper's title calls truth an artifact of compression. Its author reports that two experiments designed to show compression at work did not do so, and treats compression as the motive for the study and not as a mechanism it has measured. Nor does the study show that truth, for such a system, is whatever is regular in its text. The experiment could be run only because the correct solutions had been fixed by calculation, independently of the corpus and of what any model came to prefer, and what it measured was how far a preference learned from the record agrees with them. In the terms of [section 1.1](#preliminaries), regularity in the record is the only criterion such a learner has, and the study shows where that criterion fails. Its data are synthetic mathematics and altered encyclopedia paragraphs, it does not examine the models' internal states, and its author notes that the principal measure requires a complete list of the possible errors, which ordinary text does not allow. The experiment listed among the entry's open problems therefore remains to be done.
+
 Section 5.4 also sets a limit to what the record can be expected to supply. The argument from Lewis and Davidson covers what writers say about things they deal with in common, and much of any body of text is of the other kind, in which a writer passes on what someone else said. A model trained on text alone is in the position of Deleuze and Guattari's third party toward all of it, since it has seen none of what is reported, as the entry on [Deleuze and Guattari](deleuze-guattari#hearsay) observes. The argument therefore gives a reason to expect the record to be mostly right about what its writers dealt with themselves, and no reason to expect this of what they only repeated.
 
 ### Fluent falsehood {#hallucination}
@@ -1017,6 +1172,7 @@ Three questions remain that none of the tests listed for this entry would settle
 - Kalai, A. T. and S. S. Vempala, 2024, "Calibrated Language Models Must Hallucinate," in *Proceedings of the 56th Annual ACM Symposium on Theory of Computing (STOC 2024)*. arXiv:2311.14648
 - Kalai, A. T., O. Nachum, S. S. Vempala and E. Zhang, 2025, "Why Language Models Hallucinate," preprint. arXiv:2509.04664
 - Kölbel, M., 2011, "Global Relativism and Self-Refutation," in S. D. Hales (ed.), *A Companion to Relativism*, Oxford: Wiley-Blackwell, 11–30.
+- Krestnikov, K., 2026, "Truth as a Compression Artifact in Language Model Training," preprint, version 4 of November 4, 2026, presented as a poster at the Conference on Neural Information Processing Systems (NeurIPS 2026). arXiv:2603.11749
 - Kripke, S. A., 1975, "Outline of a Theory of Truth," *Journal of Philosophy*, 72(19): 690–716.
 - Kripke, S. A., 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
 - Kuhn, T. S., 1962, *The Structure of Scientific Revolutions*, Chicago: University of Chicago Press. Page reference to the 2nd ed., 1970.
@@ -1067,6 +1223,7 @@ Three questions remain that none of the tests listed for this entry would settle
 - Tugendhat, E., 1967, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.
 - Vlastos, G., 1956, "Introduction," in Plato, *Protagoras*, trans. B. Jowett, rev. M. Ostwald, Indianapolis: Bobbs-Merrill.
 - Walker, R. C. S., 1989, *The Coherence Theory of Truth: Realism, Anti-Realism, Idealism*, London: Routledge.
+- Westerhoff, J., 2009, "The No-Thesis View: Making Sense of Verse 29 of Nāgārjuna's *Vigrahavyāvartanī*," in M. D'Amato, J. L. Garfield and T. J. F. Tillemans (eds.), *Pointing at the Moon: Buddhism, Logic, Analytic Philosophy*, Oxford: Oxford University Press, 25–37.
 - Williams, B., 2002, *Truth and Truthfulness: An Essay in Genealogy*, Princeton: Princeton University Press.
 - Williamson, T., 1982, "Intuitionism Disproved?," *Analysis*, 42(4): 203–207.
 - Wright, C., 1992, *Truth and Objectivity*, Cambridge, MA: Harvard University Press.

@@ -1,0 +1,23 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F15
+
+Claim: Given the principle that if p then it is true that p, the statement that nothing is true is inconsistent and entails every statement.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- Capture: for every ordinary statement p, if p then it is true that p.
+- The thesis that nothing is true covers every statement, including every negation.
+- Statements are read as propositions and the truth predicate as an operation on them, so no statement in the formal version speaks of its own truth.
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Suppose that nothing is true. Take any ordinary statement q and form 'if q then q', which holds whatever q says. By Capture, it is true that if q then q. So something is true, against the supposition. The supposition therefore leads to a contradiction, which is what it is for the statement that nothing is true to be inconsistent given Capture, and from a contradiction every statement follows.

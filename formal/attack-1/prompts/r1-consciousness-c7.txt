@@ -1,0 +1,126 @@
+The essay is titled "Consciousness".
+
+TARGET
+
+ID: consciousness-c7
+
+Claim: Seven claims are jointly inconsistent: that there are experiences (R); that every physical event that has a cause has a sufficient physical cause (C); that experiences, if there are any, are among the causes of what we say about them (E); that the truths of physics do not entail the truths about experience a priori (G); that what the truths of physics do not entail a priori they do not necessitate (M1); that if they do not necessitate the truths about experience, experiences are wholly distinct from everything physical (M2); and that no event regularly has a cause wholly distinct from a sufficient cause of it (X). Illusionism, interactionist dualism, epiphenomenalism, type-A materialism, type-B materialism, Russellian monism, and overdetermination dualism each deny exactly one.
+
+Kind of result the author claims: a cost theorem (certain commitments cannot all be held together)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- From G, M1, and M2: experiences are wholly distinct from everything physical.
+- From R and E: some experience is a cause of a report, and a report is a physical event.
+- From C: the report has a sufficient physical cause. So the report has a cause wholly distinct from a sufficient cause of it, which X denies.
+- Kim 1998 for the argument from exclusion; Chalmers 2002 for the classification of positions.
+
+Objections the author lists as unanswered:
+- It has not been shown formally that every six of the seven are consistent. See consciousness-p1.
+- Howell 2015 argues that Russellian monism must in the end deny E or C, so its place in the table is unstable.
+- Positions that deny more than one of the seven, such as an idealism that denies C and M2 together, do not appear in the table.
+- Bergson (Matter and Memory, 1896) rejects the question that the seven claims answer, on the ground that the brain does not produce representations. He is most plausibly placed with those who deny C, and the table does not show a position that refuses the question (continental-tests-2#bergson).
+
+OTHER CLAIMS OF THE SAME ESSAY, SHOWN FOR CONTEXT ONLY
+
+- consciousness-c4: The explanatory gap follows from the way physical description was constructed, by keeping what can be measured and setting aside how things appear. It is therefore to be expected whether or not experience is a physical process, and it is not by itself evidence about what experience is.
+- consciousness-c6: The zombie argument and the knowledge argument both need the premise that having an experience reveals its nature, and the record of error in introspection, together with phenomenology's finding that the description of experience is never complete, counts against that premise.
+- consciousness-c23: An account that identifies experience with a physical process can explain experience without letting the facts about experience be derived from the physical description. If the identification is true, nothing about why the process is accompanied by experience remains to be derived. The account explains when and in whom experience occurs by explaining the process, and it explains why no derivation is available by the history of physical description given in consciousness-c4. Derivation is therefore not a condition on explaining experience.
+- consciousness-c8: For any level of organization L, a view on which experience depends on something that can vary while L is fixed must allow two systems alike at L to differ in experience, and a view on which it depends on L alone must allow that every realization of L has it. With L as the level that fixes reports, the second horn is behaviorism. With L as the level that fixes judgment, a view escapes both horns only by placing judgment itself at the grain where it places experience, as Searle does.
+- consciousness-c11: No one can hold together that whether a system has experience is a determinate fact, that for systems like us at a coarse grain and unlike us at finer grains the fact can be found by experiment alone, and that reports and behavior are fixed at the coarse grain.
+- consciousness-c22: On present evidence, every reason for attributing experience to language models of the present kind assumes that experience is fixed at the grain of cognitive organization. There is one inductive reason against the attribution: the cases in which experience is widely attributed share life, a regulated body, and affect, which these systems lack, and do not share language or abstract reasoning, which these systems have. On views that require an awareness of one's own states that can be communicated, the cases secure without a theory are human, and the reason is weaker without being removed: these systems still lack what every such case has, and the sample no longer shows that language is not required.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET
+
+### Three questions {#three-problems}
+
+*The division in this section is the entry's own, though each part of it is familiar.*
+
+Three different questions are asked under the heading of the problem of consciousness.
+
+The *question of explanation* asks why and how the physical processes in a body are accompanied by experience at all. A complete account of how the visual system discriminates wavelengths, guides the hand, and produces the report "red" seems to leave open why any of this is accompanied by the look of red. Joseph Levine (1983) called this the explanatory gap, and David Chalmers (1995) called the question the hard problem.
+
+The *question of distribution* asks which things have experience: newborn infants, patients who do not respond, octopuses, bees, and now artificial systems. It is the question with practical consequences, since it decides who can be harmed.
+
+The *meta-question* asks why human beings say and judge that experience poses a special problem. Chalmers (2018) named it the meta-problem. It is a question about judgments and speech, and so it can in principle be answered by the ordinary methods of psychology and neuroscience.
+
+An answer to one of these does not settle the others, with one exception. A full answer to the question of explanation would settle distribution, because it would say what it is about a system that makes experience arise. The reverse does not hold. A criterion of distribution may be correct and unexplained, as a reliable correlation may be known before its cause, and most scientific work on consciousness proceeds in that way: it looks for the conditions under which experience occurs and leaves aside why those conditions suffice. An answer to the meta-question is compatible with every position on the other two. If the mechanism that produces our judgments about experience were fully known, a realist would say that the mechanism works by tracking experience, and an illusionist would say that it shows the judgments to be mistaken.
+
+Arguments about zombies and about what Mary learns concern explanation. The theories of the neuroscientists, which are theories of when a state is conscious, concern distribution within the human brain. The debate about machines is about distribution outside the class of living things, and [section 7.5](#underdetermination) argues that this is the case in which a criterion that is correct and unexplained is hardest to obtain.
+
+### The conditions of the questions {#conditions}
+
+A question arises only for someone who holds certain commitments, and the list at the end of this entry states each of its four questions together with the commitments that give rise to it. This section says how they do so, and what follows for a reader who rejects one of them.
+
+The question of explanation arises for someone who holds three things: that things appear to subjects; that the physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out; and that an explanation of experience would have to let the facts about experience be derived from that description. The three do not contradict one another. Held together, they leave experience unexplained, because the first says that there is something to explain, the second fixes what an explanation may use, and the third sets a standard that cannot be met with those means ([section 7.2](#gap)). A reader who rejects the first, as an illusionist of the strongest kind does, has nothing left to explain except why people believe otherwise. A reader who rejects the second, as an Aristotelian does, has no gap, since on that view the qualities were never left out of nature. The cost is a physics that nobody now accepts ([section 2.5](#not-ancient)). A reader who rejects the third keeps the gap and denies that it is a failure of explanation, which is the course this entry takes in [section 7.3](#cost-map). The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) argues that the second and third conditions are the two premises of the ancient argument from arrangement in a more general form. The results of sections 7.2 and 7.3 are addressed to readers who hold the first two.
+
+The question of distribution arises for someone who holds that human beings at least have experience, that whether a given system has it is a determinate matter of fact, and that having it depends on how a system is made or organized. These are consistent as well, and what they jointly leave undetermined is the level of organization on which experience depends ([section 7.4](#grain)). A reader who rejects the second will take the question about an insect or a machine to become, past some point, a question about how to extend a word, and [section 7.5](#underdetermination) argues that this reader may be right. For that reader the results about grain say what each way of extending the word would commit one to.
+
+The third question, why people judge that experience cannot be explained in physical terms, arises for anyone who grants that such judgments are made and that their causes can be studied without first deciding whether the judgments are true. A dualist who holds that experience itself is among the causes rejects the second of these. For that reader the third question is part of the first and cannot be answered apart from it.
+
+The question about language models adds two conditions to those of the question of distribution: that a model in use offers a candidate subject to which the question can be put ([section 8.2](#which-subject)), and that experience could be present in a system that is not alive. A reader who rejects the last, on the life-based views of [section 6.4](#enactivism), has an answer already. The verdict of [section 8.5](#verdict) is addressed to those who leave the matter open, and it tells the other reader what the remaining parties are entitled to claim.
+
+### Thin and thick {#thin-thick}
+
+The exchange between realists and illusionists reported in sections 5.2 and 5.6 has not advanced in thirty years. One reason is that two different things are meant by "phenomenal consciousness," and the parties have seldom been arguing about the same one.
+
+On the *thick* conception, an experience has qualities that are intrinsic to it, cannot be put into words, are accessible to its subject alone, and are known to that subject directly and without the possibility of error. An experience so conceived resembles an inner object, complete in itself and wholly present to the one who has it. This is the conception that Dennett listed and attacked in 1988. It is also the one that the classic thought experiments need. The supposition that my experience of red might be qualitatively like your experience of green, with no difference in anything either of us could say or do, makes sense only if the quality is something apart from all of its relations.
+
+On the *thin* conception, there is a difference for the subject between a thing's appearing and its merely being processed: between the word that was seen and the word that was masked, or between a pinprick felt and one given under anesthetic. Things appear to someone, from a point of view, in a setting, and as something. Nothing in this requires that the appearing be intrinsic, beyond words, private in principle, or immune to error. Eric Schwitzgebel (2016) has shown that the notion can be fixed by examples of this kind without any theory of what the examples share.
+
+The phenomenological tradition rejected the thick conception from the beginning. Husserl held in the Fifth Investigation that what is seen is the colored thing, and that the sensation is lived through and not perceived ([section 4.1](#logical-investigations)). Sartre held that consciousness has no contents and is exhausted in being directed at what is other than itself. Merleau-Ponty opened the *Phenomenology of Perception* with an attack on the very notion of a sensation, arguing that a pure quality is a product of analysis and is never met with in perception, where the least that is given is a figure against a background. Heidegger avoided the word "consciousness" in part because it suggested an inner sphere. The same tradition found that describing experience is slow, disputable, and never finished ([section 4.5](#body)). Wittgenstein reached a similar result by another route when he argued that an inner object to which nobody else has access plays no part in the use of the words for sensations ([self-knowledge](self-knowledge#sensations)).
+
+*The entry's own claim.* The dispute between illusionists and phenomenologists is therefore partly verbal. When the illusionist says that phenomenal consciousness does not exist and explains "phenomenal" by the four marks of the thick conception, the phenomenologist has no reason to disagree, and Dan Zahavi's complaint (2007) that Dennett mistook phenomenology for introspective psychology is evidence of how little the two sides have engaged with each other. What remains in dispute once the thick conception is set aside is one question: whether a thing's appearing to a subject is anything beyond the subject's dispositions to judge and to react.
+
+On that remaining question the entry sides with the realist, for two reasons.
+
+The first concerns what the ordinary judgments are about. Illusionism says that introspection misrepresents our states as having phenomenal properties. A subject in a masking experiment who says "I saw the word that time" is not attributing an ineffable intrinsic property to an inner state. She is saying that she saw the word, and what she says is usually true. The judgments that would be mistaken, if the illusionist is right, are the judgments of the thick conception, and the evidence suggests that those are made by people with philosophical training and are not delivered by introspection as such. Untrained subjects do not group mental states as the thick conception predicts ([section 5.6](#illusionism)), and whole philosophical cultures lacked the conception ([section 2.5](#not-ancient)). Illusionism is best understood as a correct theory of error about a philosophical doctrine. It has been presented as a theory of error about experience.
+
+The second reason answers an objection. Frankish (2012) argues that there is no stable position between the thick conception and his own. Either "what it is like" means something intrinsic and ineffable, or it means only the dispositions that the illusionist accepts, and an intermediate notion has no content of its own. The reply is that the thin notion gets its content from its role. It is whatever differs for the subject between the seen and the unseen condition, the thing that the reports in a contrast experiment answer to. The notion leaves open whether that difference will turn out to be identical with some condition of the brain's organization, as the ordinary notion of water left open that water is a compound of hydrogen and oxygen. A realist needs no more than this. Realism about experience is the claim that there is something here to be explained, and it carries no commitment to the explanation's being non-physical.
+
+The thin conception also requires the realist to give something up. The inverted spectrum that no test could detect, and the conviction that a perfect functional duplicate might lack experience simply because experience is intrinsic, are products of the thick conception and cannot be used as data. The question of explanation survives in a plainer form: why, and under what conditions, does anything appear to a system at all?
+
+### The cost map {#cost-map}
+
+*The individual points in this section are due to Kim (1998) and Chalmers (1996, 2002). The arrangement as a single inconsistent set is the entry's own.*
+
+The main positions on the question of explanation can be placed by one piece of logic. Consider seven claims.
+
+- **R.** There are experiences.
+- **C.** Every physical event that has a cause has a sufficient physical cause.
+- **E.** If there are experiences, they are among the causes of what we say and judge about them.
+- **G.** The truths of physics do not entail the truths about experience a priori.
+- **M1.** What the truths of physics do not entail a priori, they do not necessitate.
+- **M2.** If the truths of physics do not necessitate the truths about experience, then experiences are wholly distinct from everything physical.
+- **X.** No event regularly has a cause that is wholly distinct from a sufficient cause of it.
+
+The seven cannot all be true. By G, M1, and M2, experiences are wholly distinct from everything physical. By R and E, some experience is a cause of a report, which is a physical event. By C, the report has a sufficient physical cause. So the report regularly has a cause wholly distinct from a sufficient cause of it, and X denies that this happens.
+
+Each of the familiar positions gives up exactly one of the seven and keeps the rest.
+
+| Position | Denies | What the denial costs |
+|---|---|---|
+| Illusionism | R | It must hold that nothing appears to anyone, in the thin sense as well as the thick. |
+| Interactionist dualism | C | It must hold that some events in the brain have no sufficient physical cause, for which there is no evidence. |
+| Epiphenomenalism | E | Our reports of experience would be just as they are if there were none, so the reports are not evidence of it. |
+| Type-A materialism | G | It must hold that a full account of the brain's functions would leave nothing further to ask. |
+| Type-B materialism | M1 | It must accept a necessity that cannot be known a priori even in principle. |
+| Russellian monism | M2 | It must say how the natures of small things combine into the experience of one subject, and what those natures do. |
+| Overdetermination dualism | X | It must accept that every report of experience has two independent sufficient causes. |
+
+The table does not choose among the positions. It states what each one has to accept, which this entry calls the cost of the position, and it allows the arguments of the entry to be stated as arguments that a given cost is higher or lower than it has been taken to be.
+
+The cost of denying M1 has usually been put as follows. Everywhere else in nature, when the lower-level truths necessitate the higher-level ones, the higher can in principle be derived from the lower. The type-B materialist must say that consciousness is the one exception, and an exception without an explanation looks like a device for saving the theory (Chalmers 1996). [Section 7.2](#gap) supplies the explanation. Consciousness is the exception because every other derivation worked by moving the appearances into the mind. The denial of M1 is therefore cheaper than it has been taken to be.
+
+The cost of denying E has risen with the meta-problem. If experience does not cause our judgments about it, then the complete explanation of why philosophers believe in the hard problem makes no mention of experience, and their belief would be exactly as strong if it were false. Chalmers called this the paradox of phenomenal judgment (1996, ch. 5) and accepted it as a cost of his own position at the time.
+
+Russellian monism faces an old objection. If the experience of a person is composed of the experiential natures of its smallest parts, it has to be explained how many small subjects make one large one. Lucretius used the point against those who gave sensation to atoms: such atoms, he said, would make only "a crowd and mob of living things" (2.920–923, trans. Bailey). The position also has difficulty saying what the intrinsic natures contribute to causation if the structure described by physics already suffices (Howell 2015), so that on closer inspection it seems to require the denial of E or C.
+
+*The entry's position* is to deny M1. It holds that experience is real, that it is a process in living bodies, and that the impossibility of deriving it from physical description has the source given in section 7.2. This is a form of type-B materialism whose account of the gap is historical where the usual account is psychological.
+
+*The entry's own claim.* The denial of M1 brings with it a view about explanation, and the entry states the view as a claim so that it can be denied. Levine (1983) and Chalmers (1996) hold that to explain experience in physical terms would be to let the facts about experience be derived from the physical description. The entry holds that an account identifying experience with a physical process can explain it without such a derivation. The demand is drawn from cases such as heat and water, and [section 7.2](#gap) showed that each of those derivations succeeded because the appearance had first been assigned to the mind, so they are no precedent for deriving appearances. If the identification is true, the question why the process is accompanied by experience has the form of the question why a thing is accompanied by itself, and an identity is not the kind of fact that receives an explanation (Block and Stalnaker 1999; Papineau 2002). Two things are then explained: when and in whom experience occurs, by explaining the process, and why no derivation is to be had, by the history of physical description.
+
+The objections to the claim that the entry cannot answer are listed with it among the results at the end of the entry. Two of them are these. Levine granted that the identification might be true and held that it would still leave unexplained why the process feels as it does. The reply available to the entry is that an identity leaves nothing of that form to explain, and a reader for whom Levine's question stays open will find that this restates the claim. Chalmers (2002) objects that elsewhere in science identifications are grounded in explanations, and that a principle accepted without derivation is a fundamental law under another name, so that the account has the explanatory structure of the nonreductive theories it rejects.
+
+The position leaves the question of distribution entirely open, because it does not say which physical processes are the ones. Until that is said, the claim about explanation gives only the form that an explanation would take. The remaining sections concern that question.

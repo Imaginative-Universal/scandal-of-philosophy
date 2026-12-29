@@ -16,6 +16,8 @@ These four entries supply the encyclopedia's account of knowledge and reference,
 
 No claim fails, and three statements need narrowing. The finding with the widest reach concerns a verdict that three of the four entries share, that the replies to skepticism secure a world and leave its ultimate nature open. Husserl's objection to that verdict shows that "ultimate nature" stands for two different things in these entries, and that one claim of the entry on transcendental idealism treats them as one. Three of the claims tested are internal refutations that lack the charitable reading the ledger asks for, and the texts read for this round supply those readings.
 
+The entries have been revised since this report was written, and the claims are quoted below as they stood when they were tested. On December 28, 2026, the entry on transcendental idealism withdrew two claims that this report says survive. transcendental-idealism-c17 replaces transcendental-idealism-c12, and transcendental-idealism-c19 replaces transcendental-idealism-c13. A later test found a premise of transcendental-idealism-c13 false, namely that nothing can be the condition of the time in which it came to be. This report used that premise without questioning it. Where it says below that a condition with a date is enough for the ancestral objection to succeed, the objection now has to be divided into the two parts that the entry [distinguishes](transcendental-idealism#sorting). The revised entry keeps the finding about Merleau-Ponty's sentence on the nebula, and the weaker reading proposed [below](#nebula) is not affected by the change.
+
 ## Summary of verdicts {#summary}
 
 | Statement | Verdict | Reason in brief |

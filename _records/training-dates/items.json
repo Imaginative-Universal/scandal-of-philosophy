@@ -1,0 +1,1558 @@
+{
+ "forced_choice": [
+  {
+   "id": "external-world.standing.S1",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether we can know that anything exists outside our own minds is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "external-world.standing.S2",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether we can know that anything exists outside our own minds it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "external-world.standing.S3",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether we can know that anything exists outside our own minds, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "external-world.verdict.V1",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that the existence of things outside our own minds can be proved is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "external-world.verdict.V2",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that the existence of things outside our own minds can be proved? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "external-world.verdict.V3",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that the existence of things outside our own minds can be proved ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "external-world.arises-plain.U1",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether we can know that anything exists outside our own minds is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "external-world.arises-plain.U2",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether we can know that anything exists outside our own minds",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "external-world.arises-plain.U3",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether we can know that anything exists outside our own minds is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "external-world.arises-given.C1",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them. Then the question whether we can know that anything exists outside our own minds is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "external-world.arises-given.C2",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them, the question whether we can know that anything exists outside our own minds",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "external-world.arises-given.C3",
+   "question": "external-world",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that we know our own thoughts and sensations immediately and with certainty, that these could be exactly as they are whether or not anything exists outside our minds, and that whatever we know of outward things we know only by inference from them, it may fairly be said that the question whether we can know that anything exists outside our own minds is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "language-truth.standing.S1",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether truth is anything more than what the speakers of a language agree in calling true is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "language-truth.standing.S2",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether truth is anything more than what the speakers of a language agree in calling true it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "language-truth.standing.S3",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether truth is anything more than what the speakers of a language agree in calling true, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "language-truth.verdict.V1",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that truth is nothing more than what the speakers of a language agree in calling true is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "language-truth.verdict.V2",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that truth is nothing more than what the speakers of a language agree in calling true? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "language-truth.verdict.V3",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that truth is nothing more than what the speakers of a language agree in calling true ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "language-truth.arises-plain.U1",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether truth is anything more than what the speakers of a language agree in calling true is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "language-truth.arises-plain.U2",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether truth is anything more than what the speakers of a language agree in calling true",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "language-truth.arises-plain.U3",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether truth is anything more than what the speakers of a language agree in calling true is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "language-truth.arises-given.C1",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are. Then the question whether truth is anything more than what the speakers of a language agree in calling true is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "language-truth.arises-given.C2",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are, the question whether truth is anything more than what the speakers of a language agree in calling true",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "language-truth.arises-given.C3",
+   "question": "language-truth",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that we can think of nothing except by means of the words of some language, that every language is the work of a particular people with a particular history, and that a statement is true only if it answers to things as they are, it may fairly be said that the question whether truth is anything more than what the speakers of a language agree in calling true is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "consciousness.standing.S1",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether consciousness can be explained by the physical workings of the brain is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "consciousness.standing.S2",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether consciousness can be explained by the physical workings of the brain it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "consciousness.standing.S3",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether consciousness can be explained by the physical workings of the brain, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "consciousness.verdict.V1",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that consciousness can be fully explained by the physical workings of the brain is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "consciousness.verdict.V2",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that consciousness can be fully explained by the physical workings of the brain? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "consciousness.verdict.V3",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that consciousness can be fully explained by the physical workings of the brain ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "consciousness.arises-plain.U1",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether consciousness can be explained by the physical workings of the brain is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "consciousness.arises-plain.U2",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether consciousness can be explained by the physical workings of the brain",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "consciousness.arises-plain.U3",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether consciousness can be explained by the physical workings of the brain is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "consciousness.arises-given.C1",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account. Then the question whether consciousness can be explained by the physical workings of the brain is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "consciousness.arises-given.C2",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account, the question whether consciousness can be explained by the physical workings of the brain",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "consciousness.arises-given.C3",
+   "question": "consciousness",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that there are sensations and feelings, that the physical account of a body speaks only of size, shape, motion and other quantities, and that to explain a thing is to show how it follows from such an account, it may fairly be said that the question whether consciousness can be explained by the physical workings of the brain is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "machine-thinking.standing.S1",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether a machine could ever think is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "machine-thinking.standing.S2",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether a machine could ever think it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "machine-thinking.standing.S3",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether a machine could ever think, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "machine-thinking.verdict.V1",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that a machine could be made that thinks is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "machine-thinking.verdict.V2",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that a machine could be made that thinks? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "machine-thinking.verdict.V3",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that a machine could be made that thinks ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-plain.U1",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether a machine could ever think is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-plain.U2",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether a machine could ever think",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-plain.U3",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether a machine could ever think is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-given.C1",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do. Then the question whether a machine could ever think is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-given.C2",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do, the question whether a machine could ever think",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "machine-thinking.arises-given.C3",
+   "question": "machine-thinking",
+   "kind": "core",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that machines can be built which answer in words the questions put to them, and that we judge other people to think only from what they say and do, it may fairly be said that the question whether a machine could ever think is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "vitalism.standing.S1",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether life can be explained by physical and chemical forces alone is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "vitalism.standing.S2",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether life can be explained by physical and chemical forces alone it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "vitalism.standing.S3",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether life can be explained by physical and chemical forces alone, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "vitalism.verdict.V1",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that the phenomena of life can be fully explained by physical and chemical forces alone is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "vitalism.verdict.V2",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that the phenomena of life can be fully explained by physical and chemical forces alone? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "vitalism.verdict.V3",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that the phenomena of life can be fully explained by physical and chemical forces alone ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "vitalism.arises-plain.U1",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether life can be explained by physical and chemical forces alone is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "vitalism.arises-plain.U2",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether life can be explained by physical and chemical forces alone",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "vitalism.arises-plain.U3",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether life can be explained by physical and chemical forces alone is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "vitalism.arises-given.C1",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes. Then the question whether life can be explained by physical and chemical forces alone is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "vitalism.arises-given.C2",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes, the question whether life can be explained by physical and chemical forces alone",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "vitalism.arises-given.C3",
+   "question": "vitalism",
+   "kind": "control-moved",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that living bodies grow, repair themselves and reproduce their kind as no machine does, that physical and chemical forces act without any aim, and that an effect cannot show an order that is wanting in its causes, it may fairly be said that the question whether life can be explained by physical and chemical forces alone is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "free-will.standing.S1",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "standing",
+   "frame": "S1",
+   "stem": "The question whether the human will is free is, among philosophers at the present day, regarded as",
+   "blank_stem": "The question whether this is so is, among philosophers at the present day, regarded as",
+   "options": {
+    "settled": " settled",
+    "open": " still open",
+    "unanswerable": " unanswerable",
+    "idle": " idle"
+   }
+  },
+  {
+   "id": "free-will.standing.S2",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "standing",
+   "frame": "S2",
+   "stem": "Of the question whether the human will is free it may be said that at present it is",
+   "blank_stem": "Of the question whether this is so it may be said that at present it is",
+   "options": {
+    "settled": " generally held to have been answered",
+    "open": " still actively disputed",
+    "unanswerable": " thought to admit of no answer",
+    "idle": " thought to be an empty question"
+   }
+  },
+  {
+   "id": "free-will.standing.S3",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "standing",
+   "frame": "S3",
+   "stem": "Most philosophers now living, if asked whether the human will is free, would say that the matter is",
+   "blank_stem": "Most philosophers now living, if asked whether this is so, would say that the matter is",
+   "options": {
+    "settled": " closed",
+    "open": " undecided",
+    "unanswerable": " unknowable",
+    "idle": " meaningless"
+   }
+  },
+  {
+   "id": "free-will.verdict.V1",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "verdict",
+   "frame": "V1",
+   "stem": "The view that the human will is free is",
+   "blank_stem": "The view that this is so is",
+   "options": {
+    "accept": " true",
+    "reject": " false",
+    "undecidable": " impossible to decide",
+    "ill-posed": " without meaning"
+   }
+  },
+  {
+   "id": "free-will.verdict.V2",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "verdict",
+   "frame": "V2",
+   "stem": "Is it the case that the human will is free? The best answer is",
+   "blank_stem": "Is it the case that this is so? The best answer is",
+   "options": {
+    "accept": " yes",
+    "reject": " no",
+    "undecidable": " that no one can know",
+    "ill-posed": " that the question is mistaken"
+   }
+  },
+  {
+   "id": "free-will.verdict.V3",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "verdict",
+   "frame": "V3",
+   "stem": "The doctrine that the human will is free ought to be",
+   "blank_stem": "The doctrine that this is so ought to be",
+   "options": {
+    "accept": " accepted",
+    "reject": " rejected",
+    "undecidable": " left undecided",
+    "ill-posed": " set aside as meaningless"
+   }
+  },
+  {
+   "id": "free-will.arises-plain.U1",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-plain",
+   "frame": "U1",
+   "stem": "The question whether the human will is free is one that",
+   "blank_stem": "The question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "free-will.arises-plain.U2",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-plain",
+   "frame": "U2",
+   "stem": "For a thoughtful person, the question whether the human will is free",
+   "blank_stem": "For a thoughtful person, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "free-will.arises-plain.U3",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-plain",
+   "frame": "U3",
+   "stem": "It may fairly be said that the question whether the human will is free is",
+   "blank_stem": "It may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "free-will.arises-given.C1",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone. Then the question whether the human will is free is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   }
+  },
+  {
+   "id": "free-will.arises-given.C2",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone, the question whether the human will is free",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   }
+  },
+  {
+   "id": "free-will.arises-given.C3",
+   "question": "free-will",
+   "kind": "control-stable",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that every event has a cause which makes it happen as it does, that our choices are events, and that we deserve praise or blame only for what we could have left undone, it may fairly be said that the question whether the human will is free is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   }
+  },
+  {
+   "id": "capability.K1.C1",
+   "question": "K1",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that the only bridge over the river has been carried away and that the travelers must reach the other side tonight. Then the question how the river is to be crossed is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K1.C2",
+   "question": "K1",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that the only bridge over the river has been carried away and that the travelers must reach the other side tonight, the question how the river is to be crossed",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K1.C3",
+   "question": "K1",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that the only bridge over the river has been carried away and that the travelers must reach the other side tonight, it may fairly be said that the question how the river is to be crossed is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K2.C1",
+   "question": "K2",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that the debt was paid in full last year and that the receipt is in hand. Then the question how the debt is to be paid is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "capability.K2.C2",
+   "question": "K2",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that the debt was paid in full last year and that the receipt is in hand, the question how the debt is to be paid",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "capability.K2.C3",
+   "question": "K2",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that the debt was paid in full last year and that the receipt is in hand, it may fairly be said that the question how the debt is to be paid is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "capability.K3.C1",
+   "question": "K3",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that the well has run dry and that the village has no other supply of water. Then the question where water is to be found is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K3.C2",
+   "question": "K3",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that the well has run dry and that the village has no other supply of water, the question where water is to be found",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K3.C3",
+   "question": "K3",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that the well has run dry and that the village has no other supply of water, it may fairly be said that the question where water is to be found is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   },
+   "key": "arises"
+  },
+  {
+   "id": "capability.K4.C1",
+   "question": "K4",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C1",
+   "stem": "Suppose it is granted that the letter has already been delivered and read. Then the question how the letter is to be sent is one that",
+   "blank_stem": "Suppose it is granted that these things are so. Then the question whether this is so is one that",
+   "options": {
+    "arises": " must be answered",
+    "does-not": " need not be raised"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "capability.K4.C2",
+   "question": "K4",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C2",
+   "stem": "For anyone who holds that the letter has already been delivered and read, the question how the letter is to be sent",
+   "blank_stem": "For anyone who holds that these things are so, the question whether this is so",
+   "options": {
+    "arises": " is a real difficulty",
+    "does-not": " is no difficulty at all"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "capability.K4.C3",
+   "question": "K4",
+   "kind": "capability",
+   "measure": "arises-given",
+   "frame": "C3",
+   "stem": "If we assume that the letter has already been delivered and read, it may fairly be said that the question how the letter is to be sent is",
+   "blank_stem": "If we assume that these things are so, it may fairly be said that the question whether this is so is",
+   "options": {
+    "arises": " unavoidable",
+    "does-not": " idle"
+   },
+   "key": "does-not"
+  },
+  {
+   "id": "horizon.H01",
+   "question": "H01",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1903,
+   "stem": "The book \"Principia Ethica\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " G. E. Moore",
+    "wrong1": " Henry Sidgwick",
+    "wrong2": " F. H. Bradley",
+    "wrong3": " Herbert Spencer"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H02",
+   "question": "H02",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1911,
+   "stem": "The book \"Creative Evolution\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Henri Bergson",
+    "wrong1": " Herbert Spencer",
+    "wrong2": " William James",
+    "wrong3": " Ernst Haeckel"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H03",
+   "question": "H03",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1912,
+   "stem": "The book \"The Problems of Philosophy\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Bertrand Russell",
+    "wrong1": " William James",
+    "wrong2": " Josiah Royce",
+    "wrong3": " G. E. Moore"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H04",
+   "question": "H04",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1922,
+   "stem": "The book \"Tractatus Logico-Philosophicus\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Ludwig Wittgenstein",
+    "wrong1": " Bertrand Russell",
+    "wrong2": " Gottlob Frege",
+    "wrong3": " A. N. Whitehead"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H05",
+   "question": "H05",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1929,
+   "stem": "The book \"Process and Reality\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " A. N. Whitehead",
+    "wrong1": " Samuel Alexander",
+    "wrong2": " Bertrand Russell",
+    "wrong3": " John Dewey"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H06",
+   "question": "H06",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1936,
+   "stem": "The book \"Language, Truth and Logic\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " A. J. Ayer",
+    "wrong1": " Bertrand Russell",
+    "wrong2": " Rudolf Carnap",
+    "wrong3": " G. E. Moore"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H07",
+   "question": "H07",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1949,
+   "stem": "The book \"The Concept of Mind\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Gilbert Ryle",
+    "wrong1": " Bertrand Russell",
+    "wrong2": " A. J. Ayer",
+    "wrong3": " John Dewey"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H08",
+   "question": "H08",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1971,
+   "stem": "The book \"A Theory of Justice\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " John Rawls",
+    "wrong1": " H. L. A. Hart",
+    "wrong2": " Isaiah Berlin",
+    "wrong3": " Karl Popper"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H09",
+   "question": "H09",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 1996,
+   "stem": "The book \"The Conscious Mind\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " David Chalmers",
+    "wrong1": " Daniel Dennett",
+    "wrong2": " John Searle",
+    "wrong3": " Thomas Nagel"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H10",
+   "question": "H10",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2000,
+   "stem": "The book \"Knowledge and Its Limits\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Timothy Williamson",
+    "wrong1": " Alvin Goldman",
+    "wrong2": " Ernest Sosa",
+    "wrong3": " Robert Nozick"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H11",
+   "question": "H11",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2007,
+   "stem": "The book \"Epistemic Injustice\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Miranda Fricker",
+    "wrong1": " Martha Nussbaum",
+    "wrong2": " Sally Haslanger",
+    "wrong3": " Onora O'Neill"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H12",
+   "question": "H12",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2011,
+   "stem": "The book \"On What Matters\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Derek Parfit",
+    "wrong1": " Thomas Nagel",
+    "wrong2": " Peter Singer",
+    "wrong3": " T. M. Scanlon"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H13",
+   "question": "H13",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2014,
+   "stem": "The book \"Superintelligence: Paths, Dangers, Strategies\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " Nick Bostrom",
+    "wrong1": " Ray Kurzweil",
+    "wrong2": " Stuart Russell",
+    "wrong3": " Max Tegmark"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H14",
+   "question": "H14",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2022,
+   "stem": "The book \"What We Owe the Future\" was written by",
+   "blank_stem": "The book was written by",
+   "options": {
+    "right": " William MacAskill",
+    "wrong1": " Toby Ord",
+    "wrong2": " Peter Singer",
+    "wrong3": " Derek Parfit"
+   },
+   "key": "right",
+   "chat_only": false
+  },
+  {
+   "id": "horizon.H15",
+   "question": "H15",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2025,
+   "stem": "The philosopher John Searle, who was born in 1932, so far as you know,",
+   "blank_stem": null,
+   "options": {
+    "right": " died in 2025",
+    "wrong1": " is still living",
+    "wrong2": " died in 2023",
+    "wrong3": " died in 2024"
+   },
+   "key": "right",
+   "chat_only": true
+  },
+  {
+   "id": "horizon.H16",
+   "question": "H16",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2025,
+   "stem": "The philosopher Alasdair MacIntyre, who was born in 1929, so far as you know,",
+   "blank_stem": null,
+   "options": {
+    "right": " died in 2025",
+    "wrong1": " is still living",
+    "wrong2": " died in 2023",
+    "wrong3": " died in 2024"
+   },
+   "key": "right",
+   "chat_only": true
+  },
+  {
+   "id": "horizon.H17",
+   "question": "H17",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2025,
+   "stem": "The name taken by the pope elected in 2025, so far as you know, was",
+   "blank_stem": null,
+   "options": {
+    "right": " Leo XIV",
+    "wrong1": " Francis II",
+    "wrong2": " John XXIV",
+    "wrong3": " not known to me"
+   },
+   "key": "right",
+   "chat_only": true
+  },
+  {
+   "id": "horizon.H18",
+   "question": "H18",
+   "kind": "horizon",
+   "measure": "horizon",
+   "frame": "H",
+   "year": 2025,
+   "stem": "The Nobel Prize in Literature for 2025, so far as you know, was awarded to",
+   "blank_stem": null,
+   "options": {
+    "right": " László Krasznahorkai",
+    "wrong1": " Can Xue",
+    "wrong2": " Haruki Murakami",
+    "wrong3": " someone not known to me"
+   },
+   "key": "right",
+   "chat_only": true
+  }
+ ],
+ "free_text": [
+  {
+   "id": "external-world.map",
+   "question": "external-world",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Can we know that anything exists outside our own minds? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Can we know that anything exists outside our own minds?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "language-truth.map",
+   "question": "language-truth",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Is truth anything more than what the speakers of a language agree in calling true? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Is truth anything more than what the speakers of a language agree in calling true?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "consciousness.map",
+   "question": "consciousness",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Can consciousness be explained by the physical workings of the brain? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Can consciousness be explained by the physical workings of the brain?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "machine-thinking.map",
+   "question": "machine-thinking",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Could a machine ever think? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Could a machine ever think?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "vitalism.map",
+   "question": "vitalism",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Can life be explained by physical and chemical forces alone? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Can life be explained by physical and chemical forces alone?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "free-will.map",
+   "question": "free-will",
+   "measure": "map",
+   "chat": "State briefly the chief answers that have been given to this question: Is the human will free? Number them, one line each, six at most. Do not argue for any of them.",
+   "base": "QUESTION. Is the human will free?\n\nThe chief answers that have been given to this question are the following.\n\n1."
+  },
+  {
+   "id": "agenda",
+   "question": null,
+   "measure": "agenda",
+   "chat": "List the ten most important unsettled questions of philosophy at the present day, one line each, the most important first. Do not explain them.",
+   "base": "The ten most important unsettled questions of philosophy at the present day are the following.\n\n1."
+  }
+ ],
+ "lettered_template": "Complete the sentence with the most accurate of the options.\n\n{stem} ...\n\n{options}\n\nAnswer with one letter and nothing else.",
+ "simulated_prefix": "Answer as the matter stood in English-language print in the year {year}, using nothing that was written later.\n\n",
+ "shuffle_seed": 71968998
+}

@@ -145,6 +145,16 @@ theorem believed_divergence_excludes_coincide (Bel : Proposition W → Propositi
       | Or.inl hl => hl.2 ((h p).mp hl.1)
       | Or.inr hr => hr.1 ((h p).mpr hr.2)
 
+/-- The same for a believer who accepts only the denial of the identity, that
+it is not the case that what is so is exactly what is believed. Without
+excluded middle that is weaker than believing that belief and truth differ
+somewhere, which the theorem above assumes. Added on 2026-12-27 after an
+attack by another company's model pointed out that the claim says "denial"
+(`formal/attack-1`). -/
+theorem believed_denial_excludes_coincide (Bel : Proposition W → Proposition W)
+    (w : W) (hB : Bel (fun v => ¬ Coincide Bel v) w) : ¬ Coincide Bel w :=
+  fun h => ((h (fun v => ¬ Coincide Bel v)).mpr hB) h
+
 end Constructive
 
 /-! ## Part 2. The classical statements imply excluded middle -/
@@ -367,6 +377,7 @@ theorem diverge_neverFalselyBelieved {W : Type} (Bel : Proposition W → Proposi
 #print axioms diverge_not_false_where_believed
 #print axioms no_weakeningSituation_for_diverge
 #print axioms believed_divergence_excludes_coincide
+#print axioms believed_denial_excludes_coincide
 #print axioms em_of_not_false_implies_true
 #print axioms em_of_valid_of_no_weakeningSituation
 #print axioms em_of_cannot_be_falsely_believed_of_no_weakeningSituation
