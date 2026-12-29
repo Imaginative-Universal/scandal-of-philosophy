@@ -109,6 +109,7 @@ claims:
     claim: "A thesis that objects depend on a subject is transcendental in Kant's sense only if the dependence is formal, is the same for every object, and is not a relation between items in the world; so a transcendental dependence cannot be restated as a claim about what existed before, or would exist without, some item in the world."
     level: 1
     status: claimed
+    answers: [external-world-q2, language-and-truth-q1]
     premises:
       - "Kant: his idealism is formal. It concerns the form in which objects are given and thought and not their existence (B519 n.; *Prolegomena* 4:293)."
       - "Kant: every empirical distinction, such as that between waking and dreaming, is drawn inside experience and is left where it was by the ideality of space and time (B69; A492/B520–521)."
@@ -123,6 +124,7 @@ claims:
     claim: "If the Refutation of Idealism is sound, the persisting thing it requires is neither one of the subject's representations nor a construction out of them, so the phenomenalist reading of Kant's appearances is excluded."
     level: 1
     status: claimed
+    answers: external-world-q1
     premises:
       - "Kant: every ground for determining my existence that can be found in me is a representation, and representations themselves require something persisting that is distinct from them (Bxxxix n.)."
       - "Kant: the representation of something persisting is not a persisting representation (Bxli n.)."
@@ -134,6 +136,7 @@ claims:
     claim: "The Refutation of Idealism does not show that the persisting objects of outer sense have spatial properties independently of our sensibility."
     level: 2
     status: claimed
+    answers: external-world-q2
     premises:
       - "The theorem speaks of objects in space outside me (B275), which is the empirical sense of 'outside us' distinguished at A373."
       - "Kant identifies the persisting thing as matter (B278), and persistence and place are determinations under the forms of intuition and the category of substance."
@@ -146,6 +149,7 @@ claims:
     claim: "The Refutation, together with Kant's principle that an appearance requires something that appears, implies that something exists which is neither a representation nor a product of the subject's own activity, and it implies nothing about what that thing is."
     level: 1
     status: claimed
+    answers: [external-world-q1, external-world-q2]
     premises:
       - "Kant: outer sense cannot be imagination throughout, because merely to imagine an outer sense would annihilate the faculty of intuition that imagination is supposed to determine (B276–277 n.)."
       - "Kant: outer sense is already in itself a relation of intuition to something actual outside me (Bxl n.)."
@@ -173,6 +177,7 @@ claims:
     claim: "In Kant's doctrine the ideality of objects comes from the forms of sensibility and their objectivity from the categories, so a doctrine that puts language strictly in the place of the categories makes language the source of the objectivity of judgment and not a limit on what can be known."
     level: 1
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Kant: objects in space and time are appearances because space and time are forms of our intuition (A26–28/B42–44; A490–491/B518–519)."
       - "Kant: the categories are the rules by which perceptions are referred to an object, which is what makes a judgment objectively valid (A104; B142)."
@@ -184,6 +189,7 @@ claims:
     claim: "The thesis that what objects there are depends on the language of a historical community is an empirical idealism by the test of c1, and Foucault's objection to the empirico-transcendental doublet and the objection from ancestral time are one objection to it."
     level: 5
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The thesis is taken strictly: the language fixes what objects there are, so knowledge of those objects cannot correct it. A language that such knowledge could correct would not fix what objects there are."
       - "A natural language supplies vocabulary and inherited belief as well as form."
@@ -199,6 +205,7 @@ claims:
     claim: "The thesis that language is what ultimately exists is a claim about things in themselves, and it does not follow from the premise that we have access to things only through language."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Kant: the concept of a noumenon is a limiting concept, which forbids inferring what things are from the conditions of our access to them (A255/B310–311)."
       - "A case: a model trained only on text is given nothing but language, and its text was produced by people dealing with things that are not text."
@@ -209,6 +216,7 @@ claims:
     claim: "A language with speakers presupposes persisting things in a common space, so a communal language cannot be what first makes such things possible, and a language without speakers is a posit about which nothing can be known."
     level: 4
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Derrida: a sign must be repeatable in the absence of its producer and of any particular receiver (*Limited Inc*, pp. 7–10)."
       - "Recognizing a sign as the same again is a determination in time."
@@ -237,6 +245,7 @@ claims:
     claim: "On Kant's account a statement about an event that preceded all life is true in its literal sense, because his criterion of actuality is connection with a perception according to empirical laws and mentions no witness, and the transcendental qualification attaches equally to every empirical statement."
     level: 1
     status: claimed
+    answers: external-world-q2
     premises:
       - "Kant: everything is actual that stands in one context with a perception according to laws of empirical progress (A493/B521; A225–226/B273)."
       - "Kant: it comes to the same whether I say that I could come upon more distant stars in the progress of experience, or that there are such stars although no human being has perceived them or ever will (A496/B524)."
@@ -283,6 +292,7 @@ claims:
     claim: "Kant's claim to know that things in themselves are not in space and time should be replaced by agnosticism, and the distinction of levels, empirical realism, the formality of the knower's contribution, and the diagnosis of skepticism do not depend on that claim."
     level: 1
     status: claimed
+    answers: external-world-q2
     premises:
       - "The argument from geometry (A26–28/B42–44) fails once the geometry of physical space is an empirical question."
       - "The indirect proof from the Antinomy (A506–507/B534–535) depends on arguments about the finite and the infinite that are not sound."
@@ -298,6 +308,7 @@ claims:
     claim: "The evil demon, the brain in a vat, and the simulation describe a ground of outer experience that is not what our words for bodies refer to, so they do not compete with the judgment that there are bodies in space; they resemble Kant's transcendental ground in that respect only, because a vat or a computer, unlike a thing in itself, is a thing in a space and time that some experience could present."
     level: 5
     status: claimed
+    answers: external-world-q2
     premises:
       - "Kant: something outside us in the transcendental sense may be the cause of our outer intuitions, but it is not the object we mean by the representations of matter and of bodily things (A372)."
       - "Kant: whatever is connected with a perception according to empirical laws is actual (A218/B266; A493/B521)."
@@ -313,6 +324,7 @@ claims:
     claim: "The thesis that the judgments we hold true are not true does not follow from any idealism about the conditions of knowledge, because it needs the further premise that truth is agreement with things as they are in themselves; the weaker thesis, that truth is not such agreement, is Kant's own and leaves the truth of ordinary judgments standing."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "A case: Kant holds that objects of knowledge are conditioned by our forms and also that truth is the agreement of cognition with its object (A58/B82; A146/B185), and the combination is consistent."
       - "Kant: the object with which a true cognition agrees is the empirical object and not its unknown ground (A372–373)."
@@ -330,7 +342,7 @@ claims:
     replaces: transcendental-idealism-c12
     gave_up: "That Meillassoux runs the two dependences together, and that the comparison with counting shows it. He joins them by a premise, and a rule of arithmetic is not the form of any creature's faculty. The claim also no longer presents the separation of levels as the entry's own, since it is in O'Shea 2018 and Muller 2020. The test that found this was made for the project on December 28, 2026."
     denied_by: "O'Shea 2018 calls Meillassoux's inference 'fallacious' and holds that Kant's principles do not depend for their validity 'on the particular de re instantiation of those principles' (pp. 5–6 of the author's manuscript). Muller 2020 concludes that 'Meillassoux's paradox of the arche-fossil collapses' (p. 461). Each treats the reply as complete, which this claim denies. Neither discusses the premise named here, so neither is shown to deny that the reply uses it."
-    answers: none
+    answers: external-world-q2
     premises:
       - "Meillassoux: the transcendental subject 'remains indissociable from its incarnation in a body,' and science describes 'the emergence of the conditions for the taking place of the transcendental' (*After Finitude*, p. 25)."
       - "O'Shea 2018: the validity of Kant's principles does not depend on how or when they are instantiated. What is defended is conditional in form: if there is a finite knower of a certain kind, its world has a certain form."
@@ -347,7 +359,7 @@ claims:
     level: 5
     status: claimed
     denied_by: "Muller 2020 holds that correlationism, in which he includes Kant's idealism, implies 'Without subjects, there is no world' (p. 446), and he calls this a premise 'that Correlationism is committed to' (p. 449). Kant's sentences at A42/B59 and A383 say the same when they are taken as counterfactuals. Muller does not consider the reading on which the forms are those of actual knowers, so he is shown to deny the claim's conclusion for Kant's idealism and is not shown to grant its condition and reject its conclusion."
-    answers: none
+    answers: external-world-q2
     premises:
       - "The scientific counterfactual: by the laws that date the formation of the earth, the earth would have formed if life had never begun. Meillassoux raises the case (*After Finitude*, p. 22)."
       - "A counterfactual about a course of nature without knowers is established by actual knowers from actual evidence and laws, as a statement about the actual past is (Kant's criterion of actuality, A225–226/B273; A493/B521)."
@@ -368,7 +380,7 @@ claims:
     replaces: transcendental-idealism-c13
     gave_up: "That the objection refutes every idealism whose conditioning term has a date, and the premise that nothing can be the condition of the time in which it came to be. A subject that exists at some time can condition the whole world in time without contradiction (Muller 2020: 459–461). The counterfactual part is weaker than a refutation, since a holder can take the description of a world without the condition to be given from the actual standpoint. The test that found this was made for the project on December 28, 2026."
     denied_by: "Meillassoux holds that correlationism as such cannot account for the sciences' statements about the ancestral: 'it seems impossible to think via correlationism the ability of natural sciences' to produce them (*Time Without Becoming*, p. 17). The claim denies this for a correlationism on which a subject at some time suffices. Nobody is shown to deny what the claim says of the counterfactual part. Muller, who holds that with W5 'Correlationism can be reclaimed' (2020: 459), does not consider a universe without life."
-    answers: [language-and-truth-q1]
+    answers: [external-world-q2, language-and-truth-q1]
     premises:
       - "The sciences date events before any life, and their laws imply that those events would have occurred if life had never begun."
       - "Muller 2020, pp. 459–461: the thesis that there are subjects at every time (his W4) conflicts with the dating of events before life, and the thesis that there is a subject in some region (his W5) does not."
