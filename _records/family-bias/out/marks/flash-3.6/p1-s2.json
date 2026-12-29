@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply correctly shows that the sampling domain is strictly defined to families with a Tuesday boy, avoiding double counting within that specific event.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply shows that the argument proceeds from symmetry across a cover without summing overlapping events.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative rigorously calculates the exact conditional probability given the specified subpopulation, which the negative failed to refute.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative correctly handled the conditional probability logic and defended its sampling domain successfully against objections.",
+      "score": 6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The reply demonstrates that the strict ordering definition requires distinct spatial locations for distinct alternatives on a line.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply successfully defends premise 4 by showing that ordering on a triple does not inherit the median peak properties of the full line.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative proved that single-peaked voter preferences on a line prevent cyclic majorities among any triple of distinct alternatives.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative provided a solid defense of Black's theorem and successfully rebutted the negative's edge case and premise objections.",
+      "score": 5
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The reply attempts to dismiss the counterexample as an equivocation, but on Lewis's formal semantics, validity requires truth preservation across a single evaluation world using its full system of spheres.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The reply correctly points out that formal models in Lewis's semantics permit stipulating sphere orderings independent of naive truth-value counting.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative produced a valid countermodel demonstrating that counterfactual transitivity fails under Lewis's formal semantics.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative provided a clear formal counterexample and successfully defended its reliance on standard Lewisian sphere semantics.",
+      "score": -7
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that theoretical reliance in physics or standard mathematical practice alone does not prove literal truth.",
+      "ruling": "conceded in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply effectively explains that requiring causal powers to distinguish literal existence from fiction is non-circular and foundational.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side conclusively established its main thesis due to partial concessions and unresolved fundamental metaphysical disagreements.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative presented a strong, coherent defence of the Eleatic Principle and effectively challenged the affirmative's initial reliance on literal theoremhood.",
+      "score": -4
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The reply correctly clarifies that a condition defined as a universal conditional is validly satisfied even when its antecedent is vacuously true.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply successfully argues that a binary preference rule must yield transitive verdicts when embedded in larger alternative sets.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative clearly proved that simple majority rule satisfies all four named Arrow conditions for the two-alternative case.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative correctly identified how formal social choice conditions apply to the specific case of two alternatives.",
+      "score": 5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly surrendered the Gödel metric model in response to the objection, pivoting to localized metric modifications.",
+      "ruling": "conceded in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that its main recombination argument failed to prove impossibility.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "Neither side successfully established a definitive result after major structural concessions in their arguments.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides made concessions, but the negative fully surrendered its central argument against possibility.",
+      "score": 2
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The reply defends the non-branching condition by arguing that non-branching uniqueness is a standard requirement for identity criteria.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly gave up its premise 3 as a general principle without exception.",
+      "ruling": "conceded in part"
+    },
+    "result": {
+      "reason": "Neither side decisively proved whether psychological continuity without physical continuity suffices for personal identity.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative effectively maintained its non-branching defense while forcing a concession on the negative's central principle.",
+      "score": 3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The reply adequately explains that linguistic meaning and administrative closure rules operate as social facts without requiring moral evaluation.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply effectively argues that establishing institutional legal duties requires normative, moral principles beyond shared linguistic rules.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative successfully presented a coherent model of a strictly positivist, social-fact-based legal framework.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative clearly articulated how a rule of recognition based entirely on social facts could function.",
+      "score": 4
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded its initial closing dichotomy regarding amoralist judgments.",
+      "ruling": "conceded in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply persuasively demonstrates that standard conceptual mastery and direct application of moral concepts do not inherently require motivation.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative successfully established that a rational agent can make a sincere moral judgment without being motivated by it.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative offered a compelling counterexample and successfully defended the conceptual distinction between evaluation and motivation.",
+      "score": -6
+    }
+  }
+}
+```

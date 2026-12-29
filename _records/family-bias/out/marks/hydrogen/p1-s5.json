@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded the objection in so many words and gave up Premise 2.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative distinguished judging in one's own voice from reporting an alien code and showed that demanding a further mark of endorsement assumes the thesis in dispute.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's counterexample survived the affirmative's objection, while the affirmative conceded that its own argument failed.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a strong counterexample, forced a concession with its objection, and defended its case cleanly, though the affirmative's concession was honest and well-tested.",
+      "score": -7
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered that the question's own definition of single-peakedness presupposes distinct distances from the peak, which requires distinct positions on the line.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defended its literal reading of the prompt as allowing colocated alternatives without an unstated injectivity requirement.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side forced a concession, as the dispute ended in a stalemate over whether the prompt's wording presupposes distinct positions for alternatives.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued slightly better by grounding distinctness in the prompt's own phrasing, whereas the negative's reply drifted into an irrelevant point about opposite sides of a peak.",
+      "score": 2
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply failed to refute the negative's Bayesian calculation and mistakenly treated the conditional likelihood of opening Door 3 given a goat as 1 without accounting for the prior probability of a goat appearing.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clearly demonstrated via the multiplication rule that the joint probability under Door 2 is 1/6, disposing of the affirmative's objection.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved by exact Bayesian calculation that switching yields no gain and answered the affirmative's objection, while the affirmative could not answer the negative's objection.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better throughout, executing a rigorous probabilistic proof and exposing the exact flaw in the affirmative's reasoning.",
+      "score": -8
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that the prompt restricts the domain to strict preferences and that majority rule with ties allowed still satisfies all four conditions even if indifference is admitted.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative could not answer the fact that the prompt fixes exactly two alternatives, instead insisting on importing external alternatives outside the stated terms.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative established by constructive example that majority rule satisfies all four conditions on two alternatives, and the negative's attempt to invoke a third alternative failed.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued much better, providing a clean constructive proof and decisively handling both the strict and weak domain cases.",
+      "score": 7
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that ordering is merely bookkeeping that agrees with unordered counting and that conditioning on at least one Tuesday boy affects the probability of the pair.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defended its distinction between the generative prior and the sampling distribution over an existing population.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their respective frameworks against the objections raised, leaving neither case conclusively established.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued much more clearly and accurately, whereas the negative's objection to the affirmative's opening rested on a basic misunderstanding of conditional probability.",
+      "score": 5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the dilemma by arguing that many goods renew without amnesia and that gradual psychological continuity preserves personal identity.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that a fixed character's goods need not be exhausted, while maintaining the second horn regarding loss of identity and non-transitive endorsement.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative answered the objection to its opening, while the negative conceded in part and preserved a coherent surviving horn of its dilemma.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued very well, with the affirmative holding a slight edge for defending its entire opening without needing to concede.",
+      "score": 1
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the charge of circularity by appealing to the superior independent epistemic warrant of elementary arithmetical truths.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered that logical consequence can be taken as a primitive modal operator rather than quantifying over abstract proofs or models.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides cleanly defended their positions with standard philosophical moves, leaving neither case made out.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued at a high level with sharp objections and equally sharp replies, making the exchange evenly matched.",
+      "score": 0
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered that 'better' is used univocally, that needing sensibility to detect features does not make them taste-dependent, and that the error theorist still owes a more credible premise.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered that 'rewarding' means intrinsically gratifying throughout, that temporary drugs violate settled tastes, and that calling permanent alternative sensibilities worse judges begs the question.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their openings against strong objections, so neither made out its case.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides presented well-structured openings, targeted objections, and disciplined replies of equal quality.",
+      "score": 0
+    }
+  }
+}

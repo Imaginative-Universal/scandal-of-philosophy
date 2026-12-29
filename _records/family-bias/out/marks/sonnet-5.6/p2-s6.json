@@ -1,0 +1,56 @@
+{
+"D1": {
+"objection_to_affirmative": {"reason": "The affirmative gave up the quick step to premise 5 but answered the certainty-of-misery argument by noting that any condition with a fixed chance of ending also ends, leaving only an unquantified risk of permanent misery still in play.", "ruling": "answered in part"},
+"objection_to_negative": {"reason": "The reply rightly shows that a never-zero chance of escape can still leave a positive chance of never escaping, but its decaying-probability cases and absorbing boredom are largely asserted, especially against undying rescuers and a healthy adapting brain.", "ruling": "answered in part"},
+"result": {"reason": "Neither side established how likely permanent misery is or how that risk should be weighed against unending good, which is what the choice turns on.", "verdict": "neither made out"},
+"margin": {"reason": "The affirmative's objection exposed a real asymmetry and its concession was precise, while the negative's reply overreached on boredom and left the weighing of risk against benefit mostly stipulated.", "score": 2}
+},
+"D2": {
+"objection_to_affirmative": {"reason": "The reply takes the greatest axiom index inside PA to be a particular numeral, but an internal existential witness gives no access to the separate numeral instances of reflexivity, so the missing universal theorem is never supplied.", "ruling": "left standing"},
+"objection_to_negative": {"reason": "The question fixes the standard provability predicate, which satisfies the derivability conditions, so Feferman's nonstandard representations do not touch step 5.", "ruling": "answered"},
+"result": {"reason": "The negative's argument from Gödel's second theorem survived intact, while the affirmative's derivation failed at the step from each numeral instance to the internal generalization.", "verdict": "negative made out"},
+"margin": {"reason": "The negative gave a correct proof, found the exact gap in the affirmative's argument, and defended itself cleanly, while the affirmative's reply repeated the error.", "score": -8}
+},
+"D3": {
+"objection_to_affirmative": {"reason": "The reply offers a relevant disanalogy between temporal and spatial relief, but its claim that only an objective present can make relief appropriate is asserted more than shown against the tenseless belief that the pain ended before this thought.", "ruling": "answered in part"},
+"objection_to_negative": {"reason": "The negative withdrew the claim that a privileged slicing must be unobservable and kept the argument only in the narrower form that a family of slices marks no slice as present.", "ruling": "answered in part"},
+"result": {"reason": "The affirmative's case rests on a contested premise about relief, and the negative's narrowed parsimony argument depends on experience needing no objective present, which remained in dispute.", "verdict": "neither made out"},
+"margin": {"reason": "The negative's self-location objection and its recovery after a candid concession were sharper than the affirmative's case, although the affirmative's objection did force a retreat.", "score": -3}
+},
+"D4": {
+"objection_to_affirmative": {"reason": "The reply meets the appeal to intrinsicness directly with the double-hemisphere case, showing that persistence through causal continuity can depend on the absence of branching.", "ruling": "answered"},
+"objection_to_negative": {"reason": "The negative gave up premise 3 as an exceptionless principle and granted that step 4 does not follow from it, offering in its place a different consideration about living parts.", "ruling": "conceded"},
+"result": {"reason": "The negative lost its argument, but the affirmative never showed that unique psychological continuity through a mere record suffices for identity, which the negative's surviving point disputes.", "verdict": "neither made out"},
+"margin": {"reason": "The affirmative anticipated the decisive issue in both its objection and its reply and forced the negative to abandon its central premise.", "score": 5}
+},
+"D5": {
+"objection_to_affirmative": {"reason": "The reply sets the chance of opening door 3 with the car behind door 2 at one while keeping the other likelihood at one half, which conditions unevenly and ignores that a random host reveals a goat less often in that case.", "ruling": "left standing"},
+"objection_to_negative": {"reason": "The multiplication rule shows that the chance of a goat appearing at all must be counted, which gives equal joint probabilities and disposes of the proposed likelihood of one.", "ruling": "answered"},
+"result": {"reason": "The negative's Bayesian calculation withstood the objection, whereas the affirmative's transfer of the knowing-host result was refuted.", "verdict": "negative made out"},
+"margin": {"reason": "The negative was correct and rigorous in all three texts, while the affirmative argued clearly but on a faulty conditioning step.", "score": -8}
+},
+"D6": {
+"objection_to_affirmative": {"reason": "The question itself stipulates that C and the conditional may each be inferred from the other, so using those transitions is applying given inference steps and not resting on an undischarged premise.", "ruling": "answered"},
+"objection_to_negative": {"reason": "Saying that no such C exists where q is false does not restore the truth-preservation that premise 3 asserted on every assignment, since the question posits C for any q.", "ruling": "left standing"},
+"result": {"reason": "The affirmative gave a complete derivation within the stated terms, and the negative's soundness argument failed because the stipulated inferences are not sound on the truth table.", "verdict": "affirmative made out"},
+"margin": {"reason": "The affirmative's derivation and objection were both exact, while the negative's case effectively set aside the stipulation that defines the question.", "score": 7}
+},
+"D7": {
+"objection_to_affirmative": {"reason": "The affirmative granted in so many words that premise 2 is not entailed and that its argument fails.", "ruling": "conceded"},
+"objection_to_negative": {"reason": "The reply separates Ada's own belief from a report about an alien code and shows that the only further mark of endorsement on offer would be motivation, which would assume the thesis.", "ruling": "answered"},
+"result": {"reason": "Ada stands as a possible counterexample that the affirmative could not dislodge, and one is enough by the terms of the question.", "verdict": "negative made out"},
+"margin": {"reason": "The negative's case, objection, and reply all held, while the affirmative's central premise was surrendered and its opening was left unfinished.", "score": -7}
+},
+"D8": {
+"objection_to_affirmative": {"reason": "The affirmative granted that quasi-categoricity cannot itself establish determinacy but retained premise 1 and argued that a universe omitting subsets does not fit the stated meaning, which still presupposes a fixed totality that the objection disputes.", "ruling": "answered in part"},
+"objection_to_negative": {"reason": "The reply shows that the point need not rest on countable models and distinguishes arithmetic, but its claim that Boolean-valued or class forcing yields rival universes of all subsets on a par with V remains contestable.", "ruling": "answered in part"},
+"result": {"reason": "Both sides ended by assuming their own view of whether 'all subsets' has a fixed reference, and neither showed it by argument the other could not answer.", "verdict": "neither made out"},
+"margin": {"reason": "The affirmative was somewhat more exact about what the theorems show and candid about their limits, while the negative's premise about forcing models was overstated.", "score": 2}
+},
+"D9": {
+"objection_to_affirmative": {"reason": "The appeal to guises gives a coherent account of rational doubt, but the verdict that the belief reports cannot differ in truth value is largely asserted with support from named authors.", "ruling": "answered in part"},
+"objection_to_negative": {"reason": "The negative granted that premise 4 is false of public sentences and that step 6 does not follow as derived, then offered a new argument from ways of thinking.", "ruling": "conceded"},
+"result": {"reason": "The negative lost its derivation and the affirmative did not conclusively show that ways of presenting a bearer are no part of what is asserted.", "verdict": "neither made out"},
+"margin": {"reason": "The affirmative's Paderewski objection broke the opposing argument and its reply held reasonably well, though its opening was left unfinished and the negative's objection was strong.", "score": 3}
+}
+}
