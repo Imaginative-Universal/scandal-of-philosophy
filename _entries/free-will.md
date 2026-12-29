@@ -4,7 +4,7 @@ slug: free-will
 summary: "Fate, foreknowledge, sin, the laws of nature, and the brain have each been said to take our freedom away. This entry dates each version of the question and asks whether the best answer to one would settle the next. It finds two questions that have stayed the same since antiquity, one of them answered and one open, and several that belong to their own times."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-28
+last_revised: 2026-12-29
 authors: []
 related:
   - cause
@@ -150,7 +150,7 @@ claims:
       - "The reply is Chrysippus' own, and Hobbes and Leibniz repeat it, so the claim is not new."
       - "It assumes that it makes sense to say what would have happened if the patient had not been treated, although in a settled world that was not going to happen."
   - id: free-will-c3
-    answers: historicism-q1
+    answers: free-will-q4
     claim: "That an act comes unforced from the agent's own nature and wishes does not settle the question about free will that was disputed between Luther and Erasmus, because Luther asserts that sinners act in this way and denies that they have free will."
     level: 2
     status: claimed
@@ -162,7 +162,7 @@ claims:
     objections:
       - "A follower of Hobbes may say that Luther merely uses the words \"free will\" for something else, so that nothing about freedom is left open."
   - id: free-will-c4
-    answers: free-will-q3
+    answers: [free-will-q1, free-will-q3]
     claim: "If responsibility does not require that the agent could have done otherwise, the threats from truth and from foreknowledge are answered completely, and the threats from causes and from a creating God only in part."
     level: 5
     status: claimed
@@ -175,7 +175,7 @@ claims:
       - "The point about foreknowledge is Hunt's (1996, 1999)."
       - "If God's knowledge is the cause of what it knows, as Aquinas holds, the second premise is false."
   - id: free-will-c5
-    answers: none
+    answers: free-will-q1
     claim: "The strongest present argument against deserved blame does not assume that anything fixes our actions in advance, so no answer to fate, foreknowledge, or determinism, taken only as an answer to that threat, is an answer to it."
     level: 0
     status: claimed
@@ -361,6 +361,123 @@ questions:
     persisted: lasting
     kind: theoretical
     worked_on: false
+traditions:
+  - name: "Aristotle, the Stoics, Epicurus, Carneades, and Alexander"
+    family: greek-hellenistic
+    standing: included
+    question: [free-will-q1, free-will-q2]
+    meets: [answer, condition, argument]
+    where: "section future-truth; section causes; section idle; free-will-c2; conditions free-will-q1.4 and free-will-q2.2"
+  - name: "Latin Christian writers from Augustine and Boethius to Aquinas, Scotus, and Luther"
+    family: medieval-latin
+    standing: included
+    question: [free-will-q3, free-will-q4, free-will-q5]
+    meets: [answer, argument]
+    where: "section foreknowledge; section grace; section intellect-will; free-will-c3"
+  - name: "al-Ashʿarī"
+    family: islamic-jewish
+    standing: included
+    question: free-will-q1
+    meets: [answer]
+    where: "section creation"
+  - name: "Mohism"
+    family: chinese
+    standing: included
+    question: free-will-q2
+    meets: [answer, condition]
+    where: "section complaints; section fatalists; condition free-will-q2.1"
+  - name: "The fatalism attributed to Makkhali Gosāla"
+    family: indian
+    standing: included
+    question: free-will-q2
+    meets: [answer]
+    where: "section fatalists"
+  - name: "Hobbes, Bramhall, Leibniz, Edwards, Hume, and Reid"
+    family: early-modern
+    standing: included
+    question: [free-will-q1, free-will-q2]
+    meets: [answer, condition, argument]
+    where: "section idle; section hobbes; section hume; condition free-will-q1.3"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: free-will-q1
+    meets: [answer, condition]
+    where: "section kant; condition free-will-q1.3"
+  - name: "Frankfurt, P. F. Strawson, van Inwagen, Galen Strawson, and Pereboom"
+    family: analytic
+    standing: included
+    question: free-will-q1
+    meets: [answer, condition, argument]
+    where: "section consequence; section alternatives; section source; free-will-c4; free-will-c5; condition free-will-q1.1"
+  - name: "The Muʿtazilites"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "No work of theirs was read. They are described from al-Ashʿarī's side and from general knowledge. They bear on free-will-q1."
+  - name: "Maimonides"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q3: Guide of the Perplexed 3.20, and Mishneh Torah, Repentance 5."
+  - name: "Gersonides"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q3: Wars of the Lord, book 3."
+  - name: "Crescas"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1 and free-will-q3: Light of the Lord 2.5."
+  - name: "Śāntideva"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Bodhicaryāvatāra 6.22-33."
+  - name: "The early Buddhist discourses on action and effort, and the later Buddhist schools on action without an agent"
+    family: buddhist
+    standing: not_examined
+    reason: "Of the discourses only the report of Makkhali Gosāla in the Sāmaññaphala Sutta was read, and nothing of the later schools. To read first: Aṅguttara Nikāya 3.61, for free-will-q2."
+  - name: "Shinran and Pure Land Buddhism in Japan"
+    family: japanese-korean
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q4: the Tannishō."
+  - name: "Śrī Vaiṣṇava theology"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q4: the texts of the two schools that divided over whether the soul contributes to its salvation."
+  - name: "The Indian debate on fate and effort in the epics and the Yogavāsiṣṭha"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. It bears on free-will-q2."
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Beyond Good and Evil 21, and Twilight of the Idols, The Four Great Errors 7."
+  - name: "Bergson"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Time and Free Will, chapter 3."
+  - name: "Sartre"
+    family: phenomenology
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Being and Nothingness, part 4."
+  - name: "William James"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: The Dilemma of Determinism."
+  - name: "Yoruba accounts of destiny"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q2: Gbadegesin 1991."
+  - name: "Akan accounts of destiny"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q2: Gyekye 1987."
+  - name: "Relational accounts of autonomy"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Mackenzie and Stoljar, eds., 2000."
+  - name: "Ancient Egypt, Mesopotamia, and the Hebrew Bible; the Indigenous philosophies of the Americas and Latin American philosophy; Marxism and critical theory; structuralism and post-structuralism; Korean philosophy"
+    family: [ancient-near-east, americas, marxism, structuralism, japanese-korean]
+    standing: not_examined
+    reason: "Nothing was read, and no work was named as a candidate."
 ---
 
 Whether human beings are free is usually given as the clearest example of a question that philosophers have always asked and never answered. David Hume thought it had been "canvassed and disputed with great eagerness, since the first origin of science and philosophy" (*Enquiry* §62). Historians of the subject have doubted this. Some hold that no ancient author before about 200 CE asked the question that is asked now, and others that the notion of a free will was put together in late antiquity for purposes that few philosophers still share. The quarrel matters to an encyclopedia that hopes to make progress on such questions, because an answer can only be kept and built on if the later inquirer is asking what the earlier one answered.
@@ -603,7 +720,7 @@ The second charge also has a constant part. Whether it is enough for desert that
 
 Against this, historians have argued that the notion of free will has a beginning and that there was therefore a time when nobody asked about it. Albrecht Dihle (1982) placed the beginning in Augustine, Frede (2011) among the later Stoics, and Bobzien (1998) in the generations before Alexander. Olivier Boulnois (2021), as his reviewers report him, treats free will as an invention and the problem as a false one.
 
-These studies establish that the *terms* had beginnings, and that some of the questions asked with them did too. Three questions in this history depend on beliefs that many philosophers no longer share. Whether an unaided human being can turn to God depends on the doctrines of sin and grace. Whether freedom belongs to the intellect or the will depends on treating these as distinct powers. How God's foreknowledge leaves us free depends on there being a God who knows the future. A person who holds these beliefs still faces the questions, and they are discussed today by philosophers who do. Other people are not obliged to answer them, though they can still find in the answers something of use, as Frankfurt's readers found in Augustine.
+These studies establish that the *terms* had beginnings, and that some of the questions asked with them did too. Three questions in this history depend on beliefs that many philosophers no longer share. Whether an unaided human being can turn to God depends, as Augustine and Luther ask it, on the doctrines of sin and grace. Disputes that look similar, about whether a person contributes anything to being saved, are known from Pure Land Buddhism in Japan and from Śrī Vaiṣṇava theology in South India. Their texts were not read for this entry. If they ask the same question, it belongs to a kind of belief found in several religions and not to one controversy among Christians. Whether freedom belongs to the intellect or the will depends on treating these as distinct powers. How God's foreknowledge leaves us free depends on there being a God who knows the future. A person who holds these beliefs still faces the questions, and they are discussed today by philosophers who do. Other people are not obliged to answer them, though they can still find in the answers something of use, as Frankfurt's readers found in Augustine.
 
 The studies do not show that the question about character and desert is modern. It can be stated without the word "will," and in Cicero's report it is stated in terms of desire, assent, and what is situated within us. Bobzien's argument is that the ancient debate was not about freedom to do otherwise. That may be so, and Frankfurt's argument suggests that the freedom to do otherwise was never the center of the matter. If so, the Hellenistic debate was closer to the present one than the debate of the 1980s was.
 
@@ -619,7 +736,7 @@ The ledger lists six questions under the name of free will, each with a date and
 
 Whether the question about desert has persisted is marked as disputed, although this entry argues that it has, since Bobzien and others hold that the ancient debate was about something else. The questions about usefulness and foreknowledge are marked as persisting on the evidence of the authors discussed above, down to Leibniz for the first and to Law for the second. For grace the evidence here runs from Augustine to Luther and Erasmus, and its later history among theologians was not followed. The question about intellect and will is marked as not having persisted, because it is seldom asked in that form outside the study of medieval philosophy.
 
-Whether the beliefs behind a question are still held depends on whom one asks. For the questions about foreknowledge and grace the value given is meant for philosophers of religion and theologians, and for the others for philosophers in general. These are judgments from the works read for this entry and from general knowledge, and no survey stands behind them. No claim of this entry answers the question about desert: the claims that concern it say what an answer would need, and what would not be enough.
+Whether the beliefs behind a question are still held depends on whom one asks. For the questions about foreknowledge and grace the value given is meant for philosophers of religion and theologians, and for the others for philosophers in general. These are judgments from the works read for this entry and from general knowledge, and no survey stands behind them. This entry gives no answer to the question about desert. The two claims recorded under it (free-will-c4 and free-will-c5) say which replies to a threat would not be enough.
 
 All six are theoretical questions, since each asks what is the case and an answer to it need only be true, even where the answer would affect what we ought to do.
 
