@@ -1,7 +1,7 @@
 {%- assign q = include.question -%}
 <li id="{{ q.id }}">
 <p class="stance">{% include md.html text=q.question %}</p>
-<p class="more"><span class="state">{{ q.outcome | capitalize }}</span>{% if q.outcome == "classified" %}, which does not count as solved{% endif %} · {% case q.held %}{% when "disputed" %}Its conditions are disputed · {% when "rejected" %}Its conditions are no longer held · {% when "accepted" %}Its conditions are generally held · {% endcase %}{{ q.id }}</p>
+<p class="more"><span class="state">{{ q.outcome | capitalize }}</span>{% if q.outcome == "classified" %}, which does not count as solved{% endif %} · {% case q.held %}{% when "disputed" %}Its conditions are disputed · {% when "rejected" %}Its conditions are no longer held · {% when "accepted" %}Its conditions are generally held · {% when "unknown" %}Whether its conditions are held now is not known · {% endcase %}{{ q.id }}</p>
 {% capture topics %}{% for t in site.data.topics %}{% assign here = false %}{% if q.topic %}{% if q.topic contains t.slug %}{% assign here = true %}{% endif %}{% elsif t.placed contains q.id %}{% assign here = true %}{% endif %}{% if here %}|<a href="{{ '/topics/' | relative_url }}#{{ t.slug }}">{{ t.name }}</a>{% endif %}{% endfor %}{% endcapture %}{% assign topics = topics | remove_first: "|" | split: "|" %}
 {% if topics.size > 0 %}<p class="more">A version of the topic{% if topics.size > 1 %}s{% endif %} {{ topics | array_to_sentence_string }}</p>{% endif %}
 {% include version.html question=q %}

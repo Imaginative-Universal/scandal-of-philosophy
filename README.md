@@ -120,12 +120,12 @@ questions:                    # optional: the questions the entry poses, shown f
   - id: truth-q1
     question: "One question."
     conditions: ["A commitment under which the question arises, and who holds it."]
-    held: disputed            # accepted, disputed or rejected: are the conditions held now
+    held: disputed            # accepted, disputed, rejected or unknown: are the conditions held now
     outcome: open             # open, proved, dissolved, classified or abandoned
     outcome_claims: [truth-c1]  # with proved, dissolved and classified
     topic: [truth]            # slugs from _data/topics.yml, or [other]
     dated: "Who first put the question in this sense, and when."
-    persisted: disputed       # lasting, lapsed or disputed: is it still asked in the same sense
+    persisted: disputed       # lasting, lapsed, disputed or unknown: is it still asked in the same sense
     kind: theoretical         # or practical
     worked_on: true           # false if it is only listed for the record
     case: "A described situation that puts the question."                        # optional
@@ -146,7 +146,7 @@ traditions:
     question: truth-q1        # or a list; with included and left_out
     meets: [answer]           # with included: answer, condition, argument
     where: "section the-objection; truth-c4; condition truth-q1.2"   # with included
-    read: "The works read for this entry, with the translations."    # with left_out only
+    read: "The works read for this entry, with the translations."    # with left_out; optional with included
     reason: "Why none of the tests is met, or what little was read." # with left_out and not_examined
 ```
 

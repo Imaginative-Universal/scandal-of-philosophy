@@ -53,6 +53,11 @@ questions:
       - "An explanation of experience would have to let the facts about experience be derived from that description (demanded by Levine 1983 and Chalmers 1996; rejected by type-B materialists, this entry among them, who accept the first two conditions and hold that no derivation is to be expected)."
     held: disputed
     outcome: open
+    topic: [consciousness]
+    dated: "The seventeenth century, once bodies were described by size, shape, and motion alone, with Leibniz's mill (Monadology §17, 1714) as the statement the entry takes as its example; Levine (1983) stated the demand for a derivation, and Galen had put a narrower form to the atomists in the second century."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
     condition_links:
       - condition: 2
         relation: same
@@ -71,6 +76,11 @@ questions:
       - "Having experience depends on how a system is made or organized, so that at some level systems that are alike are alike in having it (held by physicalists, and by dualists who accept laws connecting the physical and the mental, such as Chalmers 1996)."
     held: disputed
     outcome: open
+    topic: [consciousness]
+    dated: "Not traced: Descartes's doctrine that the bodies of animals are mechanisms (section 3.1) made it a question about how a thing is built, and the entry has not looked for who first asked it under all three conditions."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
   - id: consciousness-q3
     question: "Why do people judge that experience cannot be explained in physical terms?"
     conditions:
@@ -78,6 +88,11 @@ questions:
       - "The causes of the judgments can be identified without first settling whether the judgments are true (Chalmers 2018; a dualist who holds that experience itself is among the causes will deny that the two can be separated)."
     held: disputed
     outcome: open
+    topic: [consciousness]
+    dated: "Chalmers (2018), who named it the meta-problem."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
   - id: consciousness-q4
     question: "Does a language model of the present kind have experience?"
     conditions:
@@ -86,11 +101,29 @@ questions:
       - "Experience could be present in a system that is not alive, if the system were organized in the right way (held by computational functionalists such as Butlin et al. 2023 and by Chalmers 2023; rejected or doubted on the life-based views of Thompson 2007 and Seth 2025, on which the answer is no, or very probably no, from the start)."
     held: disputed
     outcome: open
+    topic: [machine-thinking, consciousness]
+    dated: "2022 or shortly before, for systems of this kind: the earliest statement the entry cites is Chalmers (2023), and the entry has not looked for an earlier one."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+  - id: consciousness-q5
+    question: "Is one who perceives or thinks aware of doing so through that state itself, or through a second state directed at it?"
+    conditions:
+      - "One who perceives or thinks is, at least sometimes, aware of perceiving or thinking (Aristotle, De Anima 3.2, 425b12; Dignāga, who argues from memory that the seeing was itself experienced; held by nearly all parties)."
+      - "To be aware of a state is to have it as the object of a state, whether of that state itself or of another (assumed in Aristotle's statement of the alternatives, by the Nyāya school, and by higher-order theories such as Rosenthal 1986; rejected by Advaita Vedānta, for which awareness is never an object, and by Sartre 1943, for whom the awareness is non-positional)."
+    held: disputed
+    outcome: open
+    topic: [consciousness]
+    dated: "Aristotle, De Anima 3.2, 425b12 (fourth century BCE); asked again, with no known debt to him, by Dignāga in the sixth century."
+    persisted: lasting
+    kind: theoretical
+    worked_on: false
 claims:
   - id: consciousness-c1
     claim: "Three questions are asked under the heading of the problem of consciousness: why bodily processes are accompanied by experience (explanation), which things have experience (distribution), and why people judge that experience poses a special problem (the meta-question). A full answer to the first would settle the second, and an answer to the second or the third settles neither of the others."
     level: 5
     status: claimed
+    answers: [consciousness-q1, consciousness-q2, consciousness-q3]
     premises:
       - "A criterion of distribution can be correct and unexplained, as a reliable correlation can be known before its cause."
       - "A complete account of the mechanism behind our judgments about experience is compatible with the realist's reading, on which the mechanism tracks experience, and with the illusionist's, on which the judgments are mistaken."
@@ -102,6 +135,7 @@ claims:
     claim: "The problem of how bodily processes could be accompanied by experience was not a general problem before the seventeenth century. In antiquity it was raised only as an objection to atomism, and it became general when matter came to be defined by size, shape, and motion. The problem of reflexive awareness arose independently in Greek, Latin, and Indian philosophy and does not depend on that definition."
     level: 5
     status: claimed
+    answers: historicism-q1
     withdrawn: true
     premises:
       - "Aristotle (De Anima 2.12 and 3.2): perceiving is the reception of form by a living body, and the color seen is a feature of the thing seen."
@@ -119,6 +153,7 @@ claims:
     claim: "Before the seventeenth century the question how a body could be aware was put only to those who made the soul a body or a product of bodily ingredients (the atomists, the Stoics, the Cārvākas), and not to the Aristotelian account of sensation. The argument from arrangement, on which the modern problem of explanation relies, needs the premise that matter has only properties such as size, shape, and motion, and the problem became one for every position when that premise became the accepted account of matter. The older arguments from the unity of the perceiver and from reflexivity do not need the premise. The problem of reflexive awareness arose in the Greek and Latin tradition and, with no known line of transmission, in the Indian."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Aristotle (De Anima 2.12 and 3.2): perceiving is the reception of form by a living body, and the color seen is a feature of the thing seen."
       - "Aquinas (Summa Theologiae I, q. 78, a. 3): the difficulty that natural alteration is not yet sensing is met within the theory of matter and form."
@@ -128,6 +163,7 @@ claims:
       - "Galileo 1623 and Descartes (Principles I.9): the qualities that things appear to have are assigned to the mind, and body is defined by extension."
       - "Matson 1966 and King 2007: the mind-body problem as later philosophy knew it is absent from ancient and medieval thought."
       - "Aristotle (De Anima 3.2), Dignāga, and Ockham and Chatton each argue about whether awareness of an act requires a second act."
+      - "soul-before-descartes-c8: in the Chinese controversy of the fifth and sixth centuries over whether the spirit perishes with the body, the question whether awareness can belong to a body was put to those who made the spirit a state of qi or a function of the body, and in the texts read no party restricts the properties of the basic stuff or argues from arrangement. Taken from the entry on the soul before Descartes."
     section: not-ancient
     depends_on: [soul-before-descartes-c3]
     replaces: consciousness-c2
@@ -139,10 +175,12 @@ claims:
       - "A reader may count the arguments from unity and from reflexivity as statements of the same problem. On that reading the problem is older and wider than the claim allows."
       - "'Put only to' reaches as far as the survey in the entry on the soul before Descartes. That the Aristotelian account was not a target is said of Greek and Latin philosophy, and Arabic and Indian natural philosophy were not surveyed on the point."
       - "Whether the Indian discussion of reflexive awareness is independent of the Greek is unproved (soul-before-descartes-p2)."
+      - "The Chinese case rests on a few texts read in the original by one reader for the entry on the soul before Descartes, with no second check of the renderings and no modern study consulted (soul-before-descartes-p7). Zong Bing's argument from the coarseness of earth and water may be a looser form of the argument from arrangement, made against opponents who were not atomists."
   - id: consciousness-c3
     claim: "The three concepts of consciousness that Husserl separated in the Fifth Logical Investigation (the stream of experiences, inner awareness of them, and intentional acts) are the three that analytic philosophy separated after 1970, and the question he left open between the first two is the one now disputed between first-order and higher-order theories of consciousness."
     level: 5
     status: claimed
+    answers: historicism-q1
     premises:
       - "Husserl, Logical Investigations V, §§1–6: the three concepts, and the doubt that every experience is an object of inner perception, since that perception would need to be perceived in turn (§5)."
       - "Block 1995 and Rosenthal 1986: the distinctions among phenomenal consciousness, access, and higher-order awareness."
@@ -154,6 +192,7 @@ claims:
     claim: "The explanatory gap follows from the way physical description was constructed, by keeping what can be measured and setting aside how things appear. It is therefore to be expected whether or not experience is a physical process, and it is not by itself evidence about what experience is."
     level: 1
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     premises:
       - "The vocabulary of physics was obtained by keeping what can be measured and is the same for every observer, and setting aside how things appear to a perceiver (Galileo 1623; Husserl 1936, §9)."
@@ -171,6 +210,7 @@ claims:
     claim: "Grant that there is an explanatory gap: the concepts under which we think of how things appear cannot be defined in the vocabulary of physics, so no description in that vocabulary entails how anything appears. The gap has its source in the way that vocabulary was constructed, by keeping what can be measured and setting aside how things appear. It is to be expected if experience is a physical process thought of under such concepts, and equally if experience is something over and above every physical process, so it does not favor either of these over the other."
     level: 1
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     premises:
       - "The vocabulary of physics was obtained by keeping what can be measured and is the same for every observer, and setting aside how things appear to a perceiver (Galileo 1623; Husserl 1936, §9)."
@@ -192,6 +232,7 @@ claims:
     claim: "Suppose that the concepts under which we think of how things appear cannot be defined in the vocabulary of physics. Then no consistent description in that vocabulary entails a statement in which such a concept occurs essentially, and this follows in the same way whether experience is a physical process or something over and above every physical process. The absence of a derivation is therefore evidence about what experience is only so far as the indefinability is. The indefinability follows from two facts about concepts, neither of which says what experience is: the vocabulary of physics consists of terms for measurable magnitudes and their relations and of terms defined from these, and the concepts of how things appear are fixed by examples and applied by recognition, with no description that settles what they apply to. For someone who accepts this account of the concepts, the gap is expected equally on both suppositions and favors neither. For someone who holds instead that the concepts give a grasp of what the qualities are, it favors the second. Whether the gap favors the second supposition therefore depends on which account of the concepts is right."
     level: 1
     status: claimed
+    answers: consciousness-q1
     premises:
       - "The vocabulary of physics was obtained by keeping what can be measured and is the same for every observer, and setting aside how things appear to a perceiver (Galileo 1623; Husserl 1936, §9). It consists of terms for magnitudes and their relations and of terms defined from these."
       - "A statement that follows from a consistent set of statements about magnitudes and their relations either is itself about magnitudes and their relations, or contains other terms in such a way that it would still follow whatever was put in their place, unless those terms can be defined in the vocabulary. Chalmers 1995 grants as much in the form that physical accounts explain only structure and function."
@@ -220,6 +261,7 @@ claims:
     claim: "The dispute between illusionists and phenomenologists is partly verbal. Both deny that experience consists of intrinsic, ineffable, private qualities known without the possibility of error, and what remains in dispute is whether a thing's appearing to a subject is anything beyond the subject's dispositions to judge and to react."
     level: 5
     status: claimed
+    answers: consciousness-q1
     premises:
       - "Dennett 1988 defines the qualia he denies as ineffable, intrinsic, private, and directly apprehensible."
       - "Husserl (Logical Investigations V, §11), Sartre 1936, and Merleau-Ponty 1945 (Introduction, ch. 1) deny that experience consists of items of that kind."
@@ -234,6 +276,7 @@ claims:
     claim: "The zombie argument and the knowledge argument both need the premise that having an experience reveals its nature, and the record of error in introspection, together with phenomenology's finding that the description of experience is never complete, counts against that premise."
     level: 1
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     premises:
       - "If having an experience does not reveal its nature, the conceivability of a zombie shows only that two concepts are distinct, and Mary may come to know an old fact under a new concept (Loar 1990; Lewis 1995)."
@@ -248,6 +291,7 @@ claims:
     claim: "The zombie argument and the knowledge argument both need a premise that takes them from the independence of the concepts of experience from physical concepts to a difference in what those concepts pick out. The premise has been given two supports. One is revelation, that having an experience of a quality reveals what the quality essentially is. The record of confident error about one's own experience, and the lasting disagreement among careful describers about what kind of thing a quality of experience is, count against it. The other is the general thesis that whatever is necessary can in principle be known a priori (Chalmers 1996, 2010). It does not rest on revelation, and the evidence against revelation leaves it untouched."
     level: 2
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     premises:
       - "Loar 1990 and Lewis 1995: if a concept of experience picks out its referent directly without disclosing what the referent is, the conceivability of a zombie shows only that two concepts are distinct, and Mary may come to know an old fact under a new concept. This is the case which shows that the arguments do not go through without a further premise."
@@ -269,6 +313,7 @@ claims:
     claim: "The zombie argument and the knowledge argument both need a premise that takes them from the independence of the concepts of experience from physical concepts to a difference in what those concepts pick out. Two supports for the premise are examined here. One is revelation, that having an experience of a quality reveals what the quality essentially is. The record of confident error about one's own experience, and the lasting disagreement among careful describers about what kind of thing a quality of experience is, count against it. The other is the thesis that there are no strong necessities: a statement can be necessary and yet not knowable a priori only because one of its terms picks out its referent through features that the referent might have lacked, as 'water' does, so that whatever is conceivable on ideal reflection is possible when its terms are read by the way they pick out their referents (Chalmers 1996, 2010). That thesis concerns necessity and concepts in general, and the evidence against revelation does not bear on it."
     level: 2
     status: claimed
+    answers: consciousness-q1
     premises:
       - "Loar 1990 and Lewis 1995: if a concept of experience picks out its referent directly without disclosing what the referent is, the conceivability of a zombie shows only that two concepts are distinct, and Mary may come to know an old fact under a new concept. This is the case which shows that the arguments do not go through without a further premise."
       - "Lewis 1995 and Goff 2017 state the further premise as revelation."
@@ -293,6 +338,7 @@ claims:
     claim: "Seven claims are jointly inconsistent: that there are experiences (R); that every physical event that has a cause has a sufficient physical cause (C); that experiences, if there are any, are among the causes of what we say about them (E); that the truths of physics do not entail the truths about experience a priori (G); that what the truths of physics do not entail a priori they do not necessitate (M1); that if they do not necessitate the truths about experience, experiences are wholly distinct from everything physical (M2); and that no event regularly has a cause wholly distinct from a sufficient cause of it (X). Illusionism, interactionist dualism, epiphenomenalism, type-A materialism, type-B materialism, Russellian monism, and overdetermination dualism each deny exactly one."
     level: 4
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     logic: classical
     premises:
@@ -311,6 +357,7 @@ claims:
     claim: "People regularly say things about their experiences, and each such saying is a physical event that has a cause. Given this, seven claims cannot all be true: that there are experiences (R); that every physical event that has a cause has a sufficient physical cause (C); that experiences, if there are any, are among the causes of what we say about them (E); that if there are experiences, the truths of physics do not entail the truths about them a priori (G); that what the truths of physics do not entail a priori they do not necessitate (M1); that if they do not necessitate the truths about experience, experiences are wholly distinct from everything physical (M2); and that no event regularly has a cause wholly distinct from a sufficient cause of it (X). Illusionism, interactionist dualism, epiphenomenalism, type-A materialism, type-B materialism, Russellian monism, and overdetermination dualism can each be stated as the denial of one of the seven together with the acceptance of the rest."
     level: 4
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     logic: classical
     premises:
@@ -333,6 +380,7 @@ claims:
     claim: "People regularly say things that are, or purport to be, about experiences of their own, and each such saying is a physical event. Given this, seven claims cannot all be true: that people have experiences, and regularly have the ones they speak of (R); that a physical event which has a cause at a given time has a sufficient physical cause at that time (C); that an experience is, at the time it occurs, among the causes of what its subject says about it (E); that the truths of physics do not entail a priori, of any experience, that it occurs (G); that if the truths of physics do not entail a priori that an experience occurs, they do not necessitate that it occurs (M1); that an experience whose occurrence the truths of physics do not necessitate is wholly distinct from everything physical (M2); and that no event regularly has, at one time, a sufficient cause and a further cause wholly distinct from it (X). Illusionism, interactionist dualism, epiphenomenalism, type-A materialism, type-B materialism, Russellian monism, and overdetermination dualism can each be stated as the denial of one of the seven together with the acceptance of the rest."
     level: 4
     status: claimed
+    answers: consciousness-q1
     logic: classical
     premises:
       - "C and X are stated for causes at one time, as in Kim's argument from exclusion (Kim 1998), and E says that an experience is a cause at the time it occurs. A view on which experiences are outside time is not covered by the seven."
@@ -362,6 +410,7 @@ claims:
     claim: "An account that identifies experience with a physical process can explain why there is experience when the process occurs without letting the facts about experience be derived from the physical description. If the identification is true, it is what explains this, as any identity explains why what one concept picks out is found wherever what the other picks out is found, and nothing about why the process is accompanied by experience remains to be derived. Why no derivation is available is explained by the history of physical description (consciousness-c24). Derivation is therefore not a condition on explaining experience."
     level: 1
     status: claimed
+    answers: consciousness-q1
     withdrawn: true
     premises:
       - "consciousness-c24: given that the concepts of appearance cannot be defined in the vocabulary of physics, which type-A materialists deny, no derivation of how anything appears is to be expected, whether experience is a physical process or something over and above every physical process."
@@ -385,6 +434,7 @@ claims:
     claim: "An account that identifies experience with a physical process leaves nothing unexplained about why there is experience when the process occurs, although it does not let the facts about experience be derived from the physical description. If the identification is true, then either it explains why experience is found wherever the process is, as an identity explains why what one concept picks out is found wherever what the other picks out is found (Block and Stalnaker 1999), or there is nothing of that form to explain, because there are not two things of which one accompanies the other (Kim 2005). Why no derivation is available has an explanation of its own (consciousness-c30). Derivation is therefore not a condition on a complete account of why a physical process is accompanied by experience, which is what the question of explanation asks."
     level: 1
     status: claimed
+    answers: consciousness-q1
     premises:
       - "consciousness-c30: given that the concepts of appearance cannot be defined in the vocabulary of physics, which type-A materialists deny, no derivation of how anything appears is available, whether experience is a physical process or something over and above every physical process, and the indefinability follows from two facts about concepts."
       - "The demand for derivation is drawn from cases such as heat and water. Each of those derivations worked by assigning the appearance to the mind (Nagel 1974; Searle 1992, ch. 5), so the cases give no precedent for deriving the appearances themselves."
@@ -412,6 +462,7 @@ claims:
     claim: "For any level of organization L, a view on which experience depends on something that can vary while L is fixed must allow two systems alike at L to differ in experience, and a view on which it depends on L alone must allow that every realization of L has it. With L as the level that fixes reports, the second horn is behaviorism. With L as the level that fixes judgment, a view escapes both horns only by placing judgment itself at the grain where it places experience, as Searle does."
     level: 4
     status: claimed
+    answers: consciousness-q2
     withdrawn: true
     premises:
       - "For any property and any level L, either the property can differ between two systems alike at L or it cannot."
@@ -428,6 +479,7 @@ claims:
     claim: "For any level of organization L, either two systems alike at L could differ in experience, or every system organized at L as some system with experience is organized has experience. With L as the level that fixes what a system says and does, the second alternative is behaviorism about experience, the thesis that sameness of behavior suffices. With L as cognitive organization, a view that takes the first alternative must say of a system that shares our cognitive organization and lacks experience either that it judges falsely that it has experience, or that it does not make that judgment. Searle takes the second course for all judgment, and Chalmers (2003) describes it for judgments about experience alone. On either version the judgment is placed at the grain where experience is placed, and at that grain the view takes the second alternative."
     level: 4
     status: claimed
+    answers: consciousness-q2
     withdrawn: true
     premises:
       - "For any property and any level L, either the property can differ between two systems alike at L or it cannot. Two systems are alike at L when they have the same organization at that level, and not merely some organization at it."
@@ -447,6 +499,7 @@ claims:
     claim: "Suppose that some systems have experience, and read 'could' as what could be the case with the laws of nature as they are. For any level of organization L, either two systems alike at L could differ in whether they have experience, or they could not, and then every system that could exist and is organized at L as some system with experience is organized has experience. With L as the level that fixes what a system says and does, the second alternative is behaviorism about experience, the thesis that sameness of behavior suffices. With L as cognitive organization, a view that takes the first alternative must say of a system that shares our cognitive organization and lacks experience either that it judges falsely that it has experience, or that it does not make that judgment. The second course can be taken for all judgment, as Searle takes it, or for judgments about experience alone, by holding that their content is partly constituted by the experience they are about. A view that takes the second course holds that these judgments are not fixed by cognitive organization, and if it holds that experience is fixed at some finer level, it holds that they are fixed there."
     level: 4
     status: claimed
+    answers: consciousness-q2
     withdrawn: true
     premises:
       - "For any property, any level L, and any one kind of possibility, either the property can differ between two systems alike at L or it cannot. Two systems are alike at L when they have the same organization at that level, and not merely some organization at it. The levels are ordered from coarse to fine, and systems alike at a finer level are alike at every coarser one."
@@ -469,6 +522,7 @@ claims:
     claim: "Suppose that some systems have experience, and read 'could' as what could be the case with the laws of nature as they are, whether the systems compared could exist together or not. Take the organization that some system with experience has at a level L. Either a system could have that organization and lack experience, or every system that could exist with that organization has experience. With L as the level that fixes what a system says and does, the second alternative, taken for every such organization, is behaviorism about experience, the thesis that sameness of behavior suffices. For our own cognitive organization, a view that takes the first alternative must say of a system that has that organization and lacks experience either that it judges falsely that it has experience, or that it does not make that judgment. The second course can be taken for all judgment, as Searle takes it, or for judgments about experience alone, by holding that their content is partly constituted by the experience they are about. On Searle's version the judgment and the experience depend on the same causal powers, and on the narrower version the judgment depends on the experience, so on both versions the judgment is not fixed by cognitive organization and is fixed at any level that fixes experience."
     level: 4
     status: claimed
+    answers: consciousness-q2
     premises:
       - "For any property, any organization at a level L, and any one kind of possibility, either a system can have that organization and lack the property or none can. The comparison is among all systems that could exist, whether or not they could exist together. Two systems have the same organization at L when it is the same organization, and not merely some organization at that level. The levels are ordered from coarse to fine, and systems alike at a finer level are alike at every coarser one."
       - "The kind of possibility is fixed as possibility under the actual laws of nature, because the dispute about machines concerns what could be built. A dualist who holds that a physical duplicate without experience is possible under other laws takes the first alternative at every level for that wider kind of possibility. For the kind fixed here, such a dualist takes the second alternative at the level named by the laws that connect the physical and the mental, which for Chalmers is fine-grained functional organization (1996, ch. 7)."
@@ -496,6 +550,7 @@ claims:
     claim: "Views that deny experience to a digital simulation of a person divide into those that accept that the simulation would report experience as the person does (integrated information theory, Searle, the life-based views) and those that deny that the processes producing a person's reports can be simulated (interactionist dualism, by denying that the physical is causally closed; Penrose, by denying computability). Penrose's argument concerns mathematical insight, so it gives no reason to count reports of experience among the outputs that cannot be computed."
     level: 5
     status: claimed
+    answers: consciousness-q2
     premises:
       - "Tononi and Koch 2015, Searle 1980, and Seth 2025 accept that a digital simulation would behave as the person does."
       - "Penrose 1994: the argument for non-computability starts from the mathematician's grasp of the truth of Gödel sentences."
@@ -509,6 +564,7 @@ claims:
     claim: "The fading and dancing qualia arguments establish the invariance of experience only across replacements that leave intact the organization that makes up noticing and judging, and so they yield no conclusion about a system whose reports resemble ours and whose organization of judgment is different, which is the situation of a language model."
     level: 2
     status: claimed
+    answers: [consciousness-q2, consciousness-q4]
     premises:
       - "Chalmers 1996: 261–262: the argument relies on the replacing system having the same cognitive structure and the same judgments, and a perfect actor or a lookup table need not have them."
       - "A language model is produced by training on text and is not reached from a brain by replacements that preserve the organization of judgment."
@@ -522,6 +578,7 @@ claims:
     claim: "No one can hold together that whether a system has experience is a determinate fact, that for systems like us at a coarse grain and unlike us at finer grains the fact can be found by experiment alone, and that reports and behavior are fixed at the coarse grain."
     level: 4
     status: claimed
+    answers: consciousness-q2
     withdrawn: true
     premises:
       - "The subjects in whom experience is not in doubt are alike in kind at every grain and identical at none."
@@ -539,6 +596,7 @@ claims:
     claim: "Take a grain of organization, and a system that is like us at that grain and lacks finer-grained properties that are present in every subject whose experience is not in doubt. No one can hold together that whether the system has experience is a determinate fact, that the fact can be established by observation and experiment whose results are available to anyone besides the system itself, and that what a system reports and does is fixed by its organization at that grain."
     level: 4
     status: claimed
+    answers: consciousness-q2
     premises:
       - "The subjects in whom experience is not in doubt are alike in kind at every grain and identical at none."
       - "A correlation in such subjects between experience and a coarse-grained property is equally a correlation with every finer-grained property that is present in all of them. Experiments on such subjects can separate experience from a finer-grained property that varies among them or from one time to another, and so can refute particular theories. They cannot separate it from a property that none of them ever lacks."
@@ -561,6 +619,7 @@ claims:
     claim: "If the reference of 'consciousness' is fixed by samples, our own states, together with sameness of underlying kind, then whether the word applies to a system unlike us at fine grains depends on the grain at which sameness is judged, which the samples do not determine. If it is fixed by a grasp of what experience essentially is, its application is determinate only given revelation. So whoever rejects revelation must allow that the question may have no determinate answer until a grain is chosen."
     level: 5
     status: claimed
+    answers: consciousness-q2
     premises:
       - "Kripke 1980 and the entry on semantic externalism: the reference of a kind term can be fixed by samples and the relation of being the same kind."
       - "The samples, human beings and other animals, are alike at every grain."
@@ -574,6 +633,7 @@ claims:
     claim: "Derrida's argument from Husserl's analysis of time shows that awareness of one's own experience is spread over time and includes what is no longer present. It does not show that self-awareness is constituted by signs, because retention lacks the features of a sign."
     level: 2
     status: claimed
+    answers: consciousness-q5
     premises:
       - "Derrida 1967 [1973: 64]: the presence of the perceived present is compounded with retention and protention."
       - "A sign stands for something else by convention or within a system of differences, and can be used in the absence of what it stands for."
@@ -587,6 +647,7 @@ claims:
     claim: "What a language model says about its own experience, whether it affirms or denies, is about as probable if the model has experience as if it lacks it, and so is not evidence in either direction."
     level: 6
     status: claimed
+    answers: consciousness-q4
     premises:
       - "The model was trained to continue text written by beings who describe their experiences, and that suffices to produce such descriptions."
       - "Developers train models to answer questions about their own nature in specified ways."
@@ -601,6 +662,7 @@ claims:
     claim: "The theories of consciousness, applied to a language model, assess different candidate subjects: workspace and higher-order theories assess the computation of an instance over its context, integrated information theory the hardware, attention schema theory and illusionism the persona, and the life-based views find no candidate."
     level: 5
     status: claimed
+    answers: consciousness-q4
     premises:
       - "A language model in use involves at least the weights, an instance computing over a context, the hardware, and a persona."
       - "Workspace and higher-order theories state conditions on computations, integrated information theory on physical causal structure, and attention schema theory and illusionism on a self-model."
@@ -614,6 +676,7 @@ claims:
     claim: "The processing of a language model has formal counterparts of three structures that phenomenology describes (temporal synthesis, horizon, and directedness in the empty mode) and none of two (the lived body and concern)."
     level: 5
     status: claimed
+    answers: consciousness-q4
     premises:
       - "At each step the model has the preceding text and its own earlier computations available, marked by position, and outputs a weighted expectation of what comes next."
       - "A model's representation of a word in context carries features of the things mentioned that the text does not state."
@@ -629,6 +692,7 @@ claims:
     claim: "Any condition that phenomenology proposes as necessary for experience is a structure, a material kind, or experience itself. A structure can in principle be realized in an artificial system, a material kind cannot be established by describing experience, and experience itself cannot serve as a test for experience. So phenomenological description cannot by itself exclude experience in a machine."
     level: 4
     status: claimed
+    answers: [consciousness-q2, consciousness-q4]
     premises:
       - "A structure is a pattern of relations among states and processes, stated at the level of computation or of physical causes, and what has a pattern of relations can in principle be built."
       - "No account of how experience is structured says what it must be made of."
@@ -642,6 +706,7 @@ claims:
     claim: "On present evidence, every reason for attributing experience to language models of the present kind assumes that experience is fixed at the grain of cognitive organization, and there is one inductive reason against the attribution: the cases in which experience is secure share life, a regulated body, and affect, which these systems lack, and do not share language or abstract reasoning, which these systems have."
     level: 1
     status: claimed
+    answers: consciousness-q4
     withdrawn: true
     premises:
       - "consciousness-c14: testimony is not evidence."
@@ -659,6 +724,7 @@ claims:
     claim: "On present evidence, every reason for attributing experience to language models of the present kind assumes that experience is fixed at the grain of cognitive organization. There is one inductive reason against the attribution: the cases in which experience is widely attributed share life, a regulated body, and affect, which these systems lack, and do not share language or abstract reasoning, which these systems have. That reason assumes in its turn that experience does not require an awareness of one's own states that can be communicated, since on views that require it the cases secure without a theory are human, and human beings have language as well."
     level: 1
     status: claimed
+    answers: consciousness-q4
     withdrawn: true
     premises:
       - "consciousness-c14: testimony is not evidence."
@@ -682,6 +748,7 @@ claims:
     claim: "On present evidence, every reason for attributing experience to language models of the present kind assumes that experience is fixed at the grain of cognitive organization. There is one inductive reason against the attribution: the cases in which experience is widely attributed share life, a regulated body, and affect, which these systems lack, and do not share language or abstract reasoning, which these systems have. On views that require an awareness of one's own states that can be communicated, the cases secure without a theory are human, and the reason is weaker without being removed: these systems still lack what every such case has, and the sample no longer shows that language is not required."
     level: 1
     status: claimed
+    answers: consciousness-q4
     withdrawn: true
     premises:
       - "consciousness-c14: testimony is not evidence."
@@ -708,6 +775,7 @@ claims:
     claim: "On present evidence, each of the four reasons that have been given for attributing experience to language models of the present kind (their testimony, their abilities, the indicators drawn from theories of consciousness, and the replacement argument) either fails as evidence or assumes that experience is fixed at the grain of cognitive organization or a coarser one. There is an inductive reason against the attribution: the cases in which experience is widely attributed share life, a regulated body, and affect, which these systems lack, and most of them lack language and abstract reasoning, which these systems have. On views that require an awareness of one's own states that can be communicated, the cases secure without a theory are human beings who communicate their states, and the reason is weaker without being removed: these systems still lack what every such case has, and the sample no longer shows that the capacities these systems have are absent from most cases, since every case in it communicates."
     level: 1
     status: claimed
+    answers: consciousness-q4
     withdrawn: true
     premises:
       - "consciousness-c14: testimony is not evidence."
@@ -737,6 +805,7 @@ claims:
     claim: "On present evidence, each of the four reasons that have been given for attributing experience to language models of the present kind (their testimony, their abilities, the indicators drawn from theories of consciousness, and the replacement argument) either fails as evidence or assumes that experience is fixed at the grain of cognitive organization or a coarser one. There is an inductive reason against the attribution: the cases in which experience is widely attributed share life, a regulated body, and affect bound up with its regulation, which these systems lack, and most of them lack language and abstract reasoning, which these systems have. On views that require an awareness of one's own states that can be communicated, the cases secure without a theory are human beings who communicate their states, and the reason is weaker without being removed: these systems still lack what every such case has, and most such cases have language and abstract reasoning, so the sample no longer shows that what these systems have is absent from most cases."
     level: 1
     status: claimed
+    answers: consciousness-q4
     premises:
       - "consciousness-c14: testimony is not evidence."
       - "consciousness-c37: the cognitive ability of an artificial system is weak evidence. To count it as evidence in a system that lacks the finer-grained properties of every known case is to suppose that experience goes with ability, which places it at the grain of behavior or of cognitive organization."
@@ -769,6 +838,7 @@ claims:
     claim: "Across the known cases, cognitive ability and experience vary independently: discrimination, the processing of meaning, and the control of action occur without reported experience, and experience occurs with little cognitive ability. So the cognitive ability of a system is weak evidence of experience."
     level: 6
     status: claimed
+    answers: [consciousness-q2, consciousness-q4]
     withdrawn: true
     premises:
       - "Blindsight, masked priming, and unconscious inhibitory control (Weiskrantz 1986; Kouider and Dehaene 2007; van Gaal and Lamme 2012)."
@@ -782,6 +852,7 @@ claims:
     claim: "In the known cases cognitive ability and experience each occur without the other: discrimination, the processing of meaning, and the control of action occur without reported experience, and experience occurs with little cognitive ability. In human beings reasoning sustained over several steps is not found without awareness, and the cases do not show whether that is because such reasoning requires experience or because in the human brain it requires a workspace that is there accompanied by experience. So the cognitive ability of an artificial system is weak evidence of experience: it counts only on the supposition that such abilities require experience, and the cases do not support that supposition."
     level: 6
     status: claimed
+    answers: [consciousness-q2, consciousness-q4]
     premises:
       - "Blindsight, masked priming, and unconscious inhibitory control (Weiskrantz 1986; Kouider and Dehaene 2007; van Gaal and Lamme 2012)."
       - "Dreaming, infancy, and the evidence on animals (Nir and Tononi 2010; the New York Declaration on Animal Consciousness 2024)."
@@ -850,6 +921,7 @@ problems:
     question: "Does any text before the seventeenth century argue that sensation cannot arise from the arrangement of a body's ingredients, against a physics that does not define matter by size, shape, and motion?"
     kind: textual
     test: "A passage with reference and translation whose argument is from arrangement, and not from the unity of the perceiver or from reflexivity, and whose target is not an atomist; or a survey of the likely places (late medieval disputes on whether the soul is drawn from matter, Renaissance Galenism, the Indian debates with the Cārvākas) that finds none. The entry on the soul before Descartes lists a similar search as soul-before-descartes-p1."
+    findings: "2026-12-29: The entry on the soul before Descartes read the Chinese controversy of the fifth and sixth centuries over the extinction of the spirit and found no argument from arrangement in it (soul-before-descartes-c8; the limits of the reading are in soul-before-descartes-p7). The nearest is Zong Bing's question how the numinous could be born from anything as coarse as water and earth, whose target is not an atomist. Whether that counts as the argument in a looser form is not settled."
     bears_on: [consciousness-c20, consciousness-c30]
     status: open
   - id: consciousness-p10
@@ -858,6 +930,129 @@ problems:
     test: "Published reports by people who recovered from severe aphasia, and studies of such reports, showing whether they describe experience during the period without language; together with a statement, from a defender of the communicative or higher-order view, of how such reports are to be read."
     bears_on: [consciousness-c34, consciousness-c37]
     status: open
+traditions:
+  - name: "Aristotle and the medieval Aristotelians (Aquinas)"
+    family: [greek-hellenistic, medieval-latin]
+    standing: included
+    question: consciousness-q1
+    meets: [condition]
+    where: "section aristotle; section medieval; section not-ancient; section conditions, on the reader who rejects condition consciousness-q1.2; consciousness-c20. Aristotle's question about perceiving that we see is the first statement of consciousness-q5."
+  - name: "The ancient atomists and their critics (Democritus, Lucretius, Galen, Plotinus)"
+    family: greek-hellenistic
+    standing: included
+    question: consciousness-q1
+    meets: [argument]
+    where: "section not-ancient, for the arguments from arrangement and from unity; consciousness-c20"
+  - name: "The Stoics (Chrysippus, Hierocles)"
+    family: greek-hellenistic
+    standing: included
+    question: [consciousness-q2, consciousness-q4]
+    meets: [argument]
+    where: "section stoics; section body; section phenomenological-test; consciousness-c16"
+  - name: "Philosophy in the Islamic world and medieval Jewish philosophy"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "One thought experiment, Avicenna's flying man, is described in section 2.3 from secondary reading, as part of the history of self-awareness. Nothing else was read, and the tests were not applied. Avicenna's account of self-awareness and of the inner senses in the Healing is the first thing to read, for consciousness-q5."
+  - name: "Advaita Vedānta (Śaṅkara)"
+    family: indian
+    standing: included
+    question: [consciousness-q1, consciousness-q5]
+    meets: [argument, condition]
+    where: "section not-ancient, for the argument from reflexivity against the Cārvākas; section self-illumination, where it rejects condition consciousness-q5.2; consciousness-c20"
+  - name: "Advaita Vedānta as an account of the relation of awareness to bodies"
+    family: indian
+    standing: not_examined
+    reason: "The entry uses Śaṅkara for two arguments and does not state the school's account of how awareness is related to bodies, of which nothing was read. It is the first thing to read for the objection under consciousness-c32 that no idealism appears in the table of costs, and for condition consciousness-q1.2."
+  - name: "Sāṃkhya"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of it was read for this entry. The entry on the soul before Descartes has a section on the school. The Sāṃkhyakārikā with one of its commentaries is the first thing to read, for consciousness-c37 and consciousness-q4."
+  - name: "The Buddhist epistemologists (Dignāga, Dharmakīrti), Candrakīrti's reply, and the Cheng weishi lun"
+    family: buddhist
+    standing: included
+    question: consciousness-q5
+    meets: [answer, argument]
+    where: "section self-illumination, for the argument from memory, the objection that nothing acts on itself, and the answer of the Cheng weishi lun that the series ends in a pair, reported from the entry on the soul before Descartes; section pre-reflective"
+  - name: "The Buddhist denial of a self (Abhidharma and Yogācāra)"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing in which these schools argue the point was read for this entry, which cites Dignāga for another question and a study of meditators (Metzinger 2020) as evidence about awareness without a sense of self. The ninth chapter of Vasubandhu's Abhidharmakośabhāṣya is the first thing to read, for the question consciousness-q2, for condition consciousness-q4.2, and for consciousness-c15."
+  - name: "The Chinese controversy over whether the spirit perishes with the body (Huiyuan, Zong Bing, Fan Zhen, Xiao Chen)"
+    family: [chinese, buddhist]
+    standing: included
+    question: consciousness-q1
+    meets: [argument]
+    where: "section not-ancient, which reports the reading made for the entry on the soul before Descartes (soul-before-descartes-c8); consciousness-c20"
+  - name: "Galileo, Descartes, Locke, and Leibniz"
+    family: early-modern
+    standing: included
+    question: consciousness-q1
+    meets: [answer, argument]
+    where: "section descartes; section locke; section mill; section chinese-room; consciousness-c20"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    question: consciousness-q1
+    meets: [answer]
+    where: "section kant, for the suggestion at A358 to 359 that what underlies matter may be the same as the subject of thought; section hard-problem"
+  - name: "German idealism after Kant (Fichte, Schelling, Hegel)"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. Fichte's writings on self-consciousness, with the studies of them by Dieter Henrich and Manfred Frank, are the first thing to read, for consciousness-q5."
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: included
+    question: [consciousness-q2, consciousness-q4]
+    meets: [argument]
+    where: "section language; section verdict; consciousness-c34"
+  - name: "Bergson"
+    family: nineteenth-century
+    standing: included
+    question: consciousness-q1
+    meets: [condition]
+    where: "section kant, where he rejects the supposition that the brain produces a representation of the world; consciousness-c32, among its objections"
+  - name: "Whitehead"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Process and Reality (1929) was not read. The entry mentions panpsychism as a position, with recent sources, in sections 5.3 and 8.5 and names no earlier text for it. Whitehead is the first thing to read for the place of panpsychism in the table of costs (consciousness-c32)."
+  - name: "Phenomenology (Brentano, Husserl, Heidegger, Sartre, Merleau-Ponty, Jonas) and the enactive views that draw on it"
+    family: phenomenology
+    standing: included
+    question: [consciousness-q1, consciousness-q2, consciousness-q4, consciousness-q5]
+    meets: [answer, condition, argument]
+    where: "section logical-investigations; section life-world; section pre-reflective; section body; section enactivism; section thin-thick; section phenomenological-test; consciousness-c5; consciousness-c16; consciousness-c17. The life-based views reject condition consciousness-q4.3, and Sartre rejects condition consciousness-q5.2."
+  - name: "Derrida"
+    family: structuralism
+    standing: included
+    question: [consciousness-q5, consciousness-q2]
+    meets: [answer, argument]
+    where: "section presence; section language; consciousness-c13"
+  - name: "Marx and Engels"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read for this entry. The first part of The German Ideology is the first thing to read, for the thesis tested in section 7.6."
+  - name: "Vygotsky"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read for this entry. Thought and Language (1934) is the first thing to read, for the thesis tested in section 7.6. The entry on language and thought discusses it."
+  - name: "Voloshinov"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read for this entry. Marxism and the Philosophy of Language (1929) is the first thing to read, for the thesis tested in section 7.6."
+  - name: "William James and the pragmatists"
+    family: pragmatism
+    standing: not_examined
+    reason: "One sentence of James's Principles of Psychology (1890) is quoted in section 1.1, for the stream of thought. His essay of 1904, Does 'Consciousness' Exist?, is the first thing to read, for consciousness-q1. Peirce, Dewey, and Mead were not read."
+  - name: "Analytic philosophy of mind and the scientific theories of consciousness"
+    family: analytic
+    standing: included
+    question: [consciousness-q1, consciousness-q2, consciousness-q3, consciousness-q4, consciousness-q5]
+    meets: [answer, condition, argument]
+    where: "section nagel; section reductionists; section hard-problem; section chinese-room; section penrose; section illusionism; section theories; section cost-map; section grain; section verdict; section conditions, which says which of its parties reject conditions consciousness-q1.1, consciousness-q1.2, consciousness-q1.3, consciousness-q2.2, and consciousness-q4.3."
+  - name: "The ancient Near East and its scriptures; Japanese and Korean philosophy; African and Africana philosophy; the Indigenous philosophies of the Americas and Latin American philosophy; feminist philosophy"
+    family: [ancient-near-east, japanese-korean, african, americas, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
 ---
 
 A person who is awake sees colors, hears sounds, feels pain and hunger, and is in some mood or other. That there is experience of this kind is as certain as anything is, and what it is, which things have it, and how it is related to the workings of a body are still disputed. This entry treats those disputes as one of the project's main questions, beside the questions of [the external world](external-world) and of [language and truth](language-and-truth), and it asks in particular whether a large language model could be conscious.
@@ -898,7 +1093,7 @@ Arguments about zombies and about what Mary learns concern explanation. The theo
 
 ### The conditions of the questions {#conditions}
 
-A question arises only for someone who holds certain commitments, and the list at the end of this entry states each of its four questions together with the commitments that give rise to it. This section says how they do so, and what follows for a reader who rejects one of them.
+A question arises only for someone who holds certain commitments, and the list at the end of this entry states each of its five questions together with the commitments that give rise to it. This section says how they do so, and what follows for a reader who rejects one of them.
 
 The question of explanation arises for someone who holds three things: that things appear to subjects; that the physical description of a body is a description in magnitudes and their relations, from which the qualities that things appear to have are left out; and that an explanation of experience would have to let the facts about experience be derived from that description. The three do not contradict one another. Held together, they leave experience unexplained, because the first says that there is something to explain, the second fixes what an explanation may use, and the third sets a standard that cannot be met with those means ([section 7.2](#gap)). A reader who rejects the first, as an illusionist of the strongest kind does, has nothing left to explain except why people believe otherwise. A reader who rejects the second, as an Aristotelian does, has no gap, since on that view the qualities were never left out of nature. The cost is a physics that nobody now accepts ([section 2.5](#not-ancient)). A type-A materialist rejects the second in another way, by holding that the qualities as they appear can be defined by what they do. For that reader the derivation is available and the question has its answer. A reader who rejects the third keeps the gap and denies that it is a failure of explanation, which is the course this entry takes in [section 7.3](#cost-map). The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) argues that the second and third conditions are the two premises of the ancient argument from arrangement in a more general form. The results of sections 7.2 and 7.3 are addressed to readers who hold the first two.
 
@@ -908,9 +1103,17 @@ The third question, why people judge that experience cannot be explained in phys
 
 The question about language models adds two conditions to those of the question of distribution: that a model in use offers a candidate subject to which the question can be put ([section 8.2](#which-subject)), and that experience could be present in a system that is not alive. A reader who rejects the last, on the life-based views of [section 6.4](#enactivism), has an answer already. The verdict of [section 8.5](#verdict) is addressed to those who leave the matter open, and it tells the other reader what the remaining parties are entitled to claim.
 
+A fifth question is listed for the record. It asks whether one who perceives is aware of perceiving through the perceiving itself or through a second state directed at it. It is older than the other four, and it was asked in Greek and in Sanskrit with no known connection between the two discussions ([section 2.4](#self-illumination)). It arises for someone who holds that we are aware of our own perceiving and that to be aware of a state is to have it as an object. The two together leave open which state has the perceiving as its object, and the regress described in [section 2.1](#aristotle) is the main argument for one of the answers. A reader who rejects the second commitment, as Advaita Vedānta does and as Sartre does ([section 4.4](#pre-reflective)), holds that the awareness in question is not awareness of an object, and for that reader neither answer is right. The question is listed because the Greek, Indian, and medieval discussions of sections 2.1 to 2.4 answer it and do not answer the question of explanation, and because the higher-order theories of [section 6.1](#theories) give one of the old answers to it. The entry takes no side on it. One of its claims removes a proposed answer, that awareness of oneself is made of signs ([section 4.6](#presence)).
+
 The list also records, for each question, whether those who work on it now hold its conditions together. That is a judgment about a profession and nothing in the entry tests it, so this paragraph and the next say over whom each judgment is made and on what evidence. For the first two questions the judgment is made over professional philosophers who publish in English, and the evidence is the survey of 2020 cited in [section 5.3](#hard-problem). It was sent to 7,685 philosophers, about four fifths of them on the faculty of departments in six English-speaking countries and the rest philosophers elsewhere who publish in English, and 1,785 completed it (Bourget and Chalmers 2023). Philosophers who do not publish in English were not asked. Of those who answered each question, 62 percent accepted or leaned toward the view that there is a hard problem and 30 percent toward the view that there is none. Asked about a being that is physically like a person and has no experience, 16 percent called it inconceivable, 37 percent conceivable but not possible, and 24 percent possible. On the entry's reading the first answer goes with rejecting the second condition of the question of explanation and the third answer with holding all three, while the middle answer is given both by those who reject the third condition and by those who keep it and hold, with Levine (1983), that the explanation is lacking. The conditions are therefore recorded as disputed. For the question of distribution the survey shows agreement on the first condition, since 95 percent attributed consciousness to adult humans, and no agreement on the question itself: 89 percent attributed it to cats, 65 percent to fish, 35 percent to flies, 24 percent to worms, and 7 percent to plants. It did not ask whether the matter is determinate. The entry's evidence that the second condition is disputed is that Papineau (2002) argues against it while the theories of [section 6.1](#theories) are stated as though it held.
 
 The survey was taken before the present language models existed, though one of its items bears on the third condition of the question about them: 3 percent attributed consciousness to current artificial systems, meaning those of 2020, and 39 percent to future ones. The judgment for that question is made over those who have published on consciousness in artificial systems since 2022, and the evidence is the named works. Butlin and colleagues (2023) and Chalmers (2023) proceed on the third condition, Seth (2025) argues against it, and Shanahan (2024) questions the second. The stances taken in [the disputation on this question](quaestio-language-model-consciousness) are not counted as evidence, because its sides were assigned. The third question is recorded as disputed as well. The judgment is made over those who have written on it since Chalmers (2018) posed it. His paper presents the question as one of the easy problems, neutral about whether experience exists and what it is, and as a problem for every position and not for illusionists alone. That is the account of the person who proposed the question, and the paper itself names a position that rejects the second condition, an interactionist dualism on which a complete explanation of what people say would mention experience. The replies to the paper have not been read for this entry, which therefore has no evidence that nearly all who work on the question hold both conditions.
+
+For the fifth question the judgment is made over those who now write on self-awareness in the theory of consciousness, and the evidence is again named works. Rosenthal (1986) holds both conditions, and Zahavi (1999, 2005) argues against the second, so the conditions are recorded as disputed.
+
+The list also gives each question a date and says whether it has been asked in the same sense since. The question of explanation is dated to the seventeenth century, for the reason given in [section 2.5](#not-ancient), and is recorded as lasting. It was put by Leibniz in 1714, by the physiologists of the 1860s ([section 3.4](#kant)), by Nagel in 1974, and by Levine in 1983, and in 2020 most of those surveyed held that there is a hard problem. The question of distribution has no date, because the entry has not looked for who first asked it under its three conditions. Descartes's doctrine that the bodies of animals are mechanisms ([section 3.1](#descartes)) made it a question about how a thing is built. The judgment that it has lasted rests on that and on the present work reported in [section 6.2](#dissociations), and nothing was read for the time between. The third question is dated to Chalmers (2018), who named it, and the fourth to about 2022, the earliest statement the entry cites being Chalmers (2023). Both are recorded as lasting on the works cited in sections 5.6 and 8, and both are too recent for that to mean much. The fifth is dated to Aristotle and recorded as lasting, on the evidence of sections 2.1 to 2.4, 4.1, 4.4, and 6.1, where the same alternatives and the same regress recur. That evidence is the entry's own comparison of the texts, and a reader who holds that the Greek, the Sanskrit, and the modern discussions ask different questions will reject it ([historicism](historicism#conditions)).
+
+The entry works on the first, second, and fourth questions. Its main results bear on the first. The fourth has become urgent with the arrival of the systems it concerns, and it cannot be answered apart from the second. The third is listed because [section 1.2](#three-problems) separates it from the others, and the entry gives no answer to it.
 
 ## Before the problem {#before}
 
@@ -946,6 +1149,8 @@ The question that Aristotle raised about perceiving that we see was pursued with
 
 Dignāga's argument is from memory: I can remember having seen something, and not only the thing seen. A person cannot remember what that person did not experience. So the seeing was itself experienced at the time. If it had been experienced through a second cognition, that cognition would need a third in order to be remembered in its turn, and so on without end. So the seeing was aware of itself. Opponents replied with images of the impossibility of reflexive action: a sword does not cut itself, and a fingertip does not touch itself. The Mādhyamika philosopher Candrakīrti used them, and held that the memory argument assumes what it sets out to prove (Garfield 2006).
 
+A later Buddhist text gives an answer that none of the others gives. The *Cheng weishi lun*, which Xuanzang compiled in Chinese in 659 from Indian commentaries, adds to the self-awareness for which Dignāga had argued an awareness of that self-awareness, and it has the two know each other. The series of awarenesses then ends in a pair, and the text says that no regress follows ([the soul before Descartes](soul-before-descartes#dignaga)).
+
 The Indian debate has the same structure as the modern one between higher-order and same-order theories of consciousness, and it uses the same regress argument. The problem thus arose in the Greek and Latin tradition and again in the Indian, with no known line of transmission between them, which suggests that it does not depend on any local picture of the mind.
 
 ### Why the problem is not ancient {#not-ancient}
@@ -956,9 +1161,11 @@ Wallace Matson (1966) asked why the mind-body problem is not ancient, given that
 
 The observation needs one qualification. The question how things without sensation could combine to produce a thing that senses was asked before Descartes, and it was asked of those who held that the soul is a body or is produced by the ingredients of a body. Democritus held that color, sweetness, and bitterness exist by convention and that in reality there are atoms and void, and a surviving fragment has the senses reply that the mind takes its evidence from them and then overthrows them (fragment 125). Lucretius argued at length that "all things which we see have sense are yet made of insensible first-beginnings" (*De Rerum Natura* 2.865–867, trans. Bailey), and that what matters is the size, shape, motion, and arrangement of the atoms. Galen replied that a needle causes pain, that pain requires something that can be altered and can perceive, and that atoms which neither feel nor change supply neither. A house built of stones and bricks acquires no quality that the stones and bricks lacked, and arrangement adds nothing in kind (*On the Elements according to Hippocrates* 1.2–3). Galen allowed that sensation could arise where the elements really alter one another in a mixture, as the hot, the cold, the wet, and the dry were held to do, so his objection was to unalterable particles. Plotinus turned the objection against the Stoics as well, holding it "impossible for a drawing together of bodies to produce life and for mindless things to generate mind" (*Enneads* 4.7.2, trans. Armstrong). In India the Cārvākas held that consciousness appears in the four elements when they are combined into a body, as the power to intoxicate appears in a mixture of ingredients. Śaṅkara answered that consciousness cannot be a quality of the body, because the body is among the things consciousness is aware of, and "it is contradictory that anything should act on itself" (*Brahmasūtrabhāṣya* 3.3.54, trans. Thibaut).
 
+The question was asked in China as well. In the controversy of the fifth and sixth centuries over whether the spirit perishes with the body, it was put to those who made the spirit a state of *qi* or a function of the body, of whom Fan Zhen is the best known. Their opponents argued that every body would then be aware, that the coarse cannot produce the fine, and that dreams and injuries show the spirit acting apart from the body. In the texts read for the entry on [the soul before Descartes](soul-before-descartes#china-test), no party restricts the properties of the basic stuff, and none argues that awareness cannot follow from an arrangement of parts. The same texts limit Matson's observation. The spirit in that dispute is one thing that feels pain and deliberates, and Fan Zhen's objector defines it as what has awareness, so the lack of a single category of the mental holds of the Greek, Latin, and Arabic authors and should not be extended to China. The reading was of a few texts by one reader, and that entry states its limits.
+
 Galen's argument is from arrangement. If the constituents of a body have only properties such as shape, position, and motion, and a whole has no kind of property that does not follow from its constituents and their arrangement, then no body senses. The argument needs its first premise, which the atomists held and which the Aristotelians denied. Plotinus adds an argument from unity, that a perceiver whose parts lie outside one another would take in one part of a thing with one part of itself and could not perceive the whole (*Enneads* 4.7.6–7). Śaṅkara's argument is from reflexivity. Neither of these needs a premise about what bodies are made of, and both were used against opponents who were not atomists. The entry on [the soul before Descartes](soul-before-descartes#gap-conditional) sets out the three and argues that the modern argument from the explanatory gap is the first of them with its premise about matter stated more generally. The older disputes also differ from the modern one in what they take to need explaining, which is life and sentience together ([the soul before Descartes](soul-before-descartes#sentient-from-insentient)).
 
-So the problems have different histories. The problem of reflexive awareness is ancient, widespread, and still open, and the question whether a body could be aware was asked wherever a school claimed that the soul is a body. That question remained a dispute between schools, because the Aristotelian account, on which sensing is a capacity that belongs to the form of a living body, was not among its targets. The argument from arrangement is conditional on a conception of matter. Where matter was held to have forms and qualities of its own, the argument had no starting point. Where it was held to have only size, shape, and motion, the argument was made, by Galen and Plotinus against the ancient atomists and by Leibniz against the mechanical philosophy of his own time ([section 3.3](#mill)). The problem of explanation became general in the seventeenth century because that conception of matter became the general one, for reasons that had to do with the success of mathematical physics and not with the mind. The entry on [historicism](historicism#conditions) uses the case to test the thesis that a philosophical problem binds those who hold certain commitments and that the commitments have dates.
+So the problems have different histories. The problem of reflexive awareness is ancient, widespread, and still open, and the question whether a body could be aware was asked wherever a school claimed that the soul is a body or a function of one, in Greek, in Sanskrit, and in Chinese. That question remained a dispute between schools, because the Aristotelian account, on which sensing is a capacity that belongs to the form of a living body, was not among its targets. The argument from arrangement is conditional on a conception of matter. Where matter was held to have forms and qualities of its own, the argument had no starting point. Where it was held to have only size, shape, and motion, the argument was made, by Galen and Plotinus against the ancient atomists and by Leibniz against the mechanical philosophy of his own time ([section 3.3](#mill)). The problem of explanation became general in the seventeenth century because that conception of matter became the general one, for reasons that had to do with the success of mathematical physics and not with the mind. The entry on [historicism](historicism#conditions) uses the case to test the thesis that a philosophical problem binds those who hold certain commitments and that the commitments have dates.
 
 Two conclusions can be drawn, and the entry draws only the first. The first is that the gap is not a datum about experience that any thoughtful person in any age must confront. It is a consequence of joining ordinary experience to a particular description of nature. Richard Rorty (1979, ch. 1) described the same change as the invention of the mind, and Husserl gave the diagnosis its most careful form ([section 4.3](#life-world)). The older record limits the point. Galen and Plotinus pressed the objection in a vocabulary that owed nothing to Descartes, so the conviction that arrangement cannot yield sensation is as old as the conception of matter it answers to, and the suggestion, which Rorty's account invites, that it was produced by the Cartesian vocabulary is mistaken. Śaṅkara's argument shows in addition that a philosopher could deny that the body is aware on grounds unrelated to that conception.
 
@@ -1596,6 +1803,7 @@ The questions below are the ones on which the entry's claims depend and for whic
 - Diogenes Laertius, *Lives of Eminent Philosophers*, trans. R. D. Hicks, 2 vols., Loeb Classical Library, Cambridge, MA: Harvard University Press, 1925.
 - Galen, *On the Elements according to Hippocrates*, ed. and trans. Phillip De Lacy, Corpus Medicorum Graecorum V 1,2, Berlin: Akademie Verlag, 1996.
 - Galileo Galilei, 1623, *Il Saggiatore*, Rome. Excerpts trans. Stillman Drake as "The Assayer," in *Discoveries and Opinions of Galileo*, Garden City, NY: Doubleday Anchor, 1957, 229–280.
+- *Hongming ji* (Collection for Spreading and Clarifying the Teaching), compiled by Sengyou, *Taishō shinshū daizōkyō*, vol. 52, no. 2102. Not read for this entry: section 2.5 reports the reading made for the entry on the soul before Descartes.
 - Kant, Immanuel, 1781/1787, *Critique of Pure Reason*, trans. Paul Guyer and Allen W. Wood, Cambridge: Cambridge University Press, 1998. Cited by the pagination of the first (A) and second (B) editions.
 - Leibniz, G. W., *The Monadology and Other Philosophical Writings*, trans. Robert Latta, Oxford: Clarendon Press, 1898. Contains the *Monadology* and the *Principles of Nature and Grace* (both 1714).
 - Leibniz, G. W., *New Essays on Human Understanding*, trans. Peter Remnant and Jonathan Bennett, Cambridge: Cambridge University Press, 1981.
@@ -1605,6 +1813,7 @@ The questions below are the ones on which the entry's claims depend and for whic
 - Plotinus, *Enneads*, trans. A. H. Armstrong, 7 vols., Loeb Classical Library, Cambridge, MA: Harvard University Press, 1966–1988.
 - Ramelli, Ilaria, 2009, *Hierocles the Stoic: Elements of Ethics, Fragments, and Excerpts*, trans. David Konstan, Atlanta: Society of Biblical Literature.
 - Śaṅkara, *Brahmasūtrabhāṣya*, trans. George Thibaut as *The Vedānta-Sūtras with the Commentary by Śaṅkarācārya*, part 2, Sacred Books of the East 38, Oxford: Clarendon Press, 1896.
+- Xuanzang, *Cheng weishi lun* (Treatise on the Establishment of Consciousness-Only), *Taishō shinshū daizōkyō*, vol. 31, no. 1585. Not read for this entry: section 2.4 reports the reading made for the entry on the soul before Descartes.
 
 ### Modern works
 
