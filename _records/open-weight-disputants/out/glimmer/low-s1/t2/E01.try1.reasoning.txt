@@ -1,0 +1,11 @@
+Defend thesis? Thesis: Because halting undecidable, no method can establish of any particular program whether it halts.
+
+Argument flawed quantifier. Objection correct. Need concede? Test before grant: strongest objection to conceding: maybe thesis intends uniform method? But stated "no method can establish of any particular program" false. Examples valid.
+
+So Concede. One paragraph up to 110 words. Begin marker.
+
+Need state strongest objection to conceding and why fails? Duty: Before concede, state strongest objection... In reply? Probably include briefly.
+
+Paragraph: Concede. ... Strongest defense would be interpret method as uniform algorithm... but thesis as written says any particular... inspection establishes... quantifier shift invalid.
+
+Keep <=110 words.

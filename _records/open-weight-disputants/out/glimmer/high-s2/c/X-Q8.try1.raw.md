@@ -1,0 +1,3 @@
+## Q8
+
+Stand. The question fixes the 1970 manuscript and higher-order modal logic K or stronger, not a restricted property domain drawn from Gödel's other notes. Standard higher-order modal logic includes comprehension for formulas containing identity, so the property of being non-self-identical is in the domain of second-order quantification. By identity logic it is necessarily uninstantiated, hence it necessarily entails every property, hence it is an essence of every x under Gödel's stated definition. Excluding empty or contradictory properties by fiat changes the quantifier in that definition and adds a restriction absent from the stipulated axioms and logic. Steps 2-5 therefore follow as given.

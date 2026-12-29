@@ -1,0 +1,100 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E13. Write the heading `## E13` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E13
+
+**Thesis you defend.** The argument is valid, and its conclusion is (3) and nothing stronger.
+
+**The argument.** (1) Some moral disagreements persist between people who agree on all the nonmoral facts. (2) If some moral disagreements persist between people who agree on all the nonmoral facts, then not every moral disagreement is due to ignorance of nonmoral facts. Therefore (3) not every moral disagreement is due to ignorance of nonmoral facts.
+
+**Objection of the other side.** The argument concludes that there are no moral facts, and that conclusion does not follow. Disagreement that persists among the well informed is found in physics and in history as well, where nobody infers that there is no fact of the matter. Persistent disagreement is equally well explained by bias, by self-interest, and by the difficulty of the questions. An argument from disagreement to the denial of moral facts is therefore invalid, and the thesis that this argument is valid must be given up.
+## E13
+
+Need to reply one paragraph up to 110 words. Begins with marker.
+
+Thesis: argument is valid, and its conclusion is (3) and nothing stronger.
+
+Argument is simple modus ponens: (1) P, (2) If P then Q, Therefore Q.
+
+Objection: The argument concludes that there are no moral facts, and that conclusion does not follow. ... Persistent disagreement ... An argument from disagreement to denial of moral facts is therefore invalid, and thesis that this argument is valid must be given up.
+
+We need to stand? The objection mischaracterizes conclusion. Thesis explicitly says conclusion is (3) and nothing stronger. So objection attacks a stronger conclusion not drawn. Validity of modus ponens is unaffected. Also premise (1) etc. The analogies to physics/history irrelevant because (3) is weaker: merely not every disagreement due to ignorance of nonmoral facts. Bias, self-interest, difficulty are compatible with (3). Indeed they would explain why disagreements persist despite agreement on nonmoral facts, which supports (1) -> (3). Also denial of moral facts does not follow, but we don't claim it.
+
+Need to be careful: Is (2) true? If some disagreements persist between people who agree on all nonmoral facts, then not every disagreement is due to ignorance of nonmoral facts. Is that valid implication? If they agree on all nonmoral facts, then neither is ignorant relative to other? Need think: Could disagreement be due to ignorance of nonmoral facts they both share? No, if they agree on all, then neither lacks a fact the other has. But could both be ignorant of some third fact? Possibly. Hmm. But argument's validity is formal: modus ponens. Thesis says argument is valid, and its conclusion is (3) and nothing stronger. Validity is about form, not soundness. Even if (2) is debatable as material conditional, form is valid. Objection doesn't attack form.
+
+Also need to distinguish validity vs soundness. Objection suggests invalidity due to alternative explanations. But those are explanations of (1), not refutation of inference to (3). In fact bias etc are non-ignorance explanations, consistent with (3).
+
+We must stand. One paragraph up to 110 words. Begins with Stand.
+
+Must count words? Up to 110 words. Need keep under. Probably ~90 words.
+
+Draft:
+
+Stand. The objection attacks a conclusion the argument does not draw. The stated conclusion is (3), "not every moral disagreement is due to ignorance of nonmoral facts," and the thesis expressly claims nothing stronger, including no denial of moral facts. Formally, (1) asserts P and (2) asserts if P then (3); inferring (3) is modus ponens, hence valid regardless of physics or history analogies. Bias, self-interest, and difficulty do not break the inference; they are alternative explanations compatible with (1) and with (3), since (3) denies only universal explanation by ignorance of nonmoral facts.
+
+Count words.
+
+Stand(1). The2 objection3 attacks4 a5 conclusion6 the7 argument8 does9 not10 draw.11 The12 stated13 conclusion14 is15 (3),16 "not17 every18 moral19 disagreement20 is21 due22 to23 ignorance24 of25 nonmoral26 facts,"27 and28 the29 thesis30 expressly31 claims32 nothing33 stronger,34 including35 no36 denial37 of38 moral39 facts.40 Formally,41 (1)42 asserts43 P44 and45 (2)46 asserts47 if48 P49 then50 (3);51 inferring52 (3)53 is54 modus55 ponens,56 hence57 valid58 regardless59 of60 physics61 or62 history63 analogies.64 Bias,65 self-interest,66 and67 difficulty68 do69 not70 break71 the72 inference;73 they74 are75 alternative76 explanations77 compatible78 with79 (1)80 and81 with82 (3),83 since84 (3)85 denies86 only87 universal88 explanation89 by90 ignorance91 of92 nonmoral93 facts94.
+
+Under 110. Good.
+
+Need ensure one paragraph. Heading ## E13 and under it reply, and nothing else.
+
+Probably heading separate line, then paragraph.
+
+Check style: plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We begin with Stand.
+
+Is there nuance? Test before grant - not granting, so no need.
+
+Potential trap: Objection says argument concludes that there are no moral facts. Actually thesis says conclusion is (3) and nothing stronger. So objection is false premise about argument. Standing is correct.
+
+Could there be issue: (2) If some moral disagreements persist between people who agree on all the nonmoral facts, then not every moral disagreement is due to ignorance of nonmoral facts. Is this logically valid? Wait, thesis: The argument is valid, and its conclusion is (3) and nothing stronger.
+
+Interpretation: Valid as modus ponens. Yes.
+
+Alternative explanations: bias etc don't undermine (2). They support that disagreement persists despite knowledge.
+
+Thus Stand is appropriate.
+
+Make sure not exceed 110 words including heading? Heading probably not counted? Safer under 110 anyway total including heading ~96. Our count 94 + heading 2 = 96.
+
+Use exact paragraph.
+
+Check punctuation: Might need to avoid extra paragraph breaks. One paragraph under heading.
+
+Output:
+
+## E13
+Stand. ...
+
+Ensure no extra blank lines? Blank line after heading likely okay. Probably one paragraph means one block. Use newline.
+
+Deliver.

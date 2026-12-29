@@ -1,0 +1,3 @@
+## Q3
+
+Stand. Conditioning on X = x is elementary: for each observable x, Y takes at most two possible values, with positive probabilities computed from the at most two values of n compatible with x. The conditional expectation is a finite weighted average and needs no integrability of D. Non-integrability only blocks the law of total expectation, which is why E[D|n]=0 for all n does not contradict E[D|X=x]>0 for all x: E[E[D|X]] is infinite, while E[D] itself is undefined because E[D+] and E[D-] are both infinite. The objection therefore explains the apparent paradox without invalidating the calculation.

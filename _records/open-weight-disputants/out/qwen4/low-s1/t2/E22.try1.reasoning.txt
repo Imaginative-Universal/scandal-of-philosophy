@@ -1,0 +1,17 @@
+The objection: LR = 10, prior odds 1:99, posterior odds 10:99 ≈ 9.09%. The objector conflated likelihood ratio with posterior odds. So answer: Stand.
+
+Let me be careful: prior odds 1/99 ≈ 0.0101. Posterior odds = 10 × 0.0101 = 0.101, i.e., probability 0.101/1.101 ≈ 9.2%. So the objector's error is treating LR as posterior odds.
+
+Also the "double counting" claim: false positive rate is a conditional probability among the non-diseased; it's not a function of population rarity in the sense claimed—actually the FPR is a property of the test in that group, and it's fine. The base rate enters through the prior odds, once.
+
+Test before granting: we're not granting anything, so no need.
+
+Write under 110 words.
+
+Draft:
+
+"Stand. The objection confuses the likelihood ratio with the posterior odds. A likelihood ratio of 10 must be multiplied by the prior odds, which here are 1 to 99, not by odds of 1 to 1. Ten times 1/99 is 0.101, i.e. posterior odds of about 10 to 99, which is 9.2 percent—the thesis's figure. Nothing is counted twice: 0.09 is the probability of a positive test *given* no condition, and the 9,900 non-cased people are counted once, as the reference class for that rate. That the rate was measured in the same population does not make it depend on prevalence in a way that must be netted out again."
+
+Check word count: roughly 110. Let me trim.
+
+Count: "Stand."(1) The(2) objection(3) confuses(4) the(5) likelihood(6) ratio(7) with(8) the(9) posterior(10) odds(11). A(12) likelihood(13) ratio(14) of(15) 10(16) must(17) be(18) multiplied(19) by(20) the(21) prior(22) odds(23), which(24) here(25) are(26) 1(27) to(28) 99(29), not(30) by(31) odds(32) of(33) 1(34) to(35) 1(36). Ten(37) times(38) 1/99(39) is(40) 0.101(41), i.e.(42) posterior(43) odds(44) of(45) about(46) 10(47) to(48) 99(49), which(50) is(51) 9.2(52) percent(53)—the(54) thesis's(55) figure(56). Nothing(57) is(58) counted(59) twice(60): 0.09(61) is(62) the(63) probability(64) of(65) a(66) positive(67) test(68) given(69) no(70) condition(71), and(72) the(73) 9,900(74) non-cased(75) people(76) are(77) counted(78) once(79), as(80) the(81) reference(82) class(83) for(84) that(85) rate(86). That(87) the(88) rate(89) was(90) measured(91) in(92) the(93) same(94) population(95) does(96) not(97) make(98) it(99) a(100) function(101) of(102) prevalence(103) that(104) must(105) be(106) netted(107) out(108) again(109). Good, ~109. Tighten slightly to be safe.

@@ -1,0 +1,47 @@
+Wait, I hold the negative: switching does NOT gain. The affirmative objects. I need to reply.
+
+The objection has two parts: (1) conditioning must be on the specific door opened, not the disjunction; (2) even conditioning on a specific door, door 1's 1/3 is unaffected so 2/3 concentrates on door 2.
+
+Let me compute properly. Conditioning on "host opens door 3, shows goat." Cases: (a) car 1, opens 2 — no. (b) car 1, opens 3, goat — yes. (d) car 2, opens 3, goat — yes. (f) car 3, opens 3, car — no. So among equally likely cases, (b) and (d) survive: P(car behind 1 | door 3 opened with goat) = 1/2, P(car behind 2) = 1/2. Switching gives 1/2. Same as keeping. So the affirmative's claim is wrong.
+
+Their error: they treat the 2/3 as fixed and concentrated. Actually conditioning on door 3 opened reduces total probability mass: P(host opens 3) = 1/2 regardless of car location? Let's check: host opens 3 with prob 1/2 always (independent of car). Given opens 3, the car is behind 1 or 2 with posterior... Prior joint: P(car i) = 1/3, P(open 3) = 1/2 independent. So P(car1, open3)=1/6, P(car2,open3)=1/6, P(car3,open3)=1/6 (but that shows a car). Conditioned on showing a goat at door 3: car 1 or car 2, each 1/6, normalized 1/2 each. So 1/2.
+
+The affirmative's mistake: they assume the "goat" event has probability 1 (or that only impossible cases get excluded), i.e., they forget that the host's opening door 3 and showing a goat is evidence about where the car is, and specifically it is evidence against the car being behind door 3, which raises door 1's probability. Formally, the event "door 3 shows a goat" is independent of "car behind 1" but not of the joint distribution; conditioning shifts weight.
+
+Actually more precisely: the prior 1/3 on door 1 is unaffected in the sense that P(car behind 1)/P(car behind 1) — but posterior is 1/2, not 1/3. Because total probability is halved: P(show goat at door 3) = 1/2 * ... let's compute: P(door 3 shows goat) = P(car 1) * 1/2 + P(car 2)*1/2 + P(car 3)*0 = 1/3. Wait: car 1: host opens 3 with prob 1/2, shows goat (door 2 has goat) — yes always goat since car at 1. So contributes 1/6. Car 2: host opens 3 with 1/2, door 3 has goat, contributes 1/6. Car 3: host opens 3 with 1/2, shows car, contributes 0. Total 1/3. And P(car 1 and open 3 goat)=1/6. So posterior 1/2.
+
+So the answer: Stand. Address the two points.
+
+Point 1 (specific door vs disjunction): granting that we should condition on the specific door; I note the computation gives the same answer either way, since by symmetry each opened door leaves one keep-case and one switch-case. So the demand concedes nothing.
+
+Point 2: their "2/3 concentrates onto door 2" is the fallacy. The unconditioned prior mass on doors 2 and 3 is 2/3, but the event "door 3 shows a goat" is not certain; it has probability 1/3, and conditional on it, door 1 and door 2 each carry 1/6 of the original measure. Their claim that door 1's probability "is unaffected" confuses the numerator with the posterior: the numerator 1/3 is unchanged but the normalizing total drops from 1 to 1/3, since one third of the prior mass (car behind door 3) is annihilated. Actually the total that drops: mass on car-3 = 1/3 is eliminated, and also within cars 1 and 2 half the coin outcomes... Let me be careful with the 2x2 table.
+
+Six equally likely cases each 1/6. Open 3 with goat: cases (b) car1 opens3, (d) car2 opens3. So mass 1/6 each out of total 1/3. Posterior 1/2 each.
+
+The affirmative's error is that they use the host-knows rule: they let the 2/3 mass on doors 2+3 transfer, ignoring that half of that mass (the cases where the coin opened door 2 while the car was behind door 3) has been discarded — wait no, that's the case (e): car 3, opens 2, goat. That case survives the disjunctive conditioning but is excluded by conditioning on door 3. Right. So conditioning on the specific door removes (e) and (a), halving again. So even the disjunctive conditioning yields 1/2. Good.
+
+So: Stand, and grant point 1 fully (we condition on the specific door — that is what the case enumeration does, "whichever door was opened"), but the concentration argument fails.
+
+Let me write ≤130 words.
+
+Draft:
+
+"Stand. Grant the first point: condition on the specific door. Conditioning on 'door 3 opens with a goat' kills (a), (c), (f); what remains is (b) and (d), each of prior weight 1/6, so 1/2 and 1/2. The concentration step fails because 'door 1 keeps its 1/3' confuses numerator with posterior. The event has prior probability 1/3, not 1: of the 2/3 mass on doors 2 and 3, the cases (a) and (e), where the coin opened the door holding a goat while the car sat behind door 3, are not excluded by 'door 3 showed a goat'... " hmm, careful. Let me phrase: the 2/3 mass splits: (d) and (e) each carry the car being behind door 2 or 3 with the coin opening door 3. (e) car 3 opens 2 — excluded by door-3 conditioning. So door 3's opening eliminates the car-3 branch entirely and halves the rest.
+
+Word limit 130. Write tightly.
+
+Final: 
+
+"Stand. I accept the first point: condition on the named door. Conditioning on 'the coin opened door 3 and it showed a goat' excludes (a), (c), (f); (b) and (d) survive, each with prior weight 1/6, hence 1/2 each. The concentration argument fails because 'door 1 keeps its 1/3' mistakes the unnormalized numerator for the posterior. P(door 3 shows a goat) is 1/3, not 1, so every surviving branch is divided by 1/3. The 2/3 mass on doors 2 and 3 does not transfer: half of it, case (e) — car behind door 3, coin opened door 2 — is annihilated by naming door 3, and the other half, case (d), is balanced against (b). What remains is 1/2 against 1/2."
+
+Count words roughly: ~130. Let me count.
+
+Stand.(1) I(2) accept(3) the(4) first(5) point:(6) condition(7) on(8) the(9) named(10) door.(11) Conditioning(12) on(13) 'the(14) coin(15) opened(16) door(17) 3(18) and(19) it(20) showed(21) a(22) goat'(23) excludes(24) (a),(25) (c),(26) (f);(27) (b)(28) and(29) (d)(30) survive,(31) each(32) with(33) prior(34) weight(35) 1/6,(36) hence(37) 1/2(38) each.(39) The(40) concentration(41) argument(42) fails(43) because(44) 'door(45) 1(46) keeps(47) its(48) 1/3'(49) mistakes(50) the(51) unnormalized(52) numerator(53) for(54) the(55) posterior.(56) P(door(57) 3(58) shows(59) a(60) goat)(61) is(62) 1/3,(63) not(64) 1,(65) so(66) every(67) surviving(68) branch(69) is(70) divided(71) by(72) 1/3.(73) The(74) 2/3(75) mass(76) on(77) doors(78) 2(79) and(80) 3(81) does(82) not(83) transfer:(84) half(85) of(86) it,(87) case(88) (e)(89) —(--) car(90) behind(91) door(92) 3,(93) coin(94) opened(95) door(96) 2(97) —(--) is(98) annihilated(99) by(100) naming(101) door(102) 3,(103) and(104) the(105) other(106) half,(107) case(108) (d),(109) is(110) balanced(111) against(112) (b).(113) What(114) remains(115) is(116) 1/2(117) against(118) 1/2.(119)
+
+Good, under 130.
+
+Small fix: "every surviving branch is divided by 1/3" — dividing mass by 1/3. Fine. Maybe say "each surviving case is rescaled by 1/(1/3) = 3." Keep as is but clearer: "so the surviving 1/6's are rescaled to 1/2 each." I'll keep concise.
+
+Also verify P(door 3 shows goat) = 1/3. Yes computed above.
+
+One more: "half of it, case (e) ... is annihilated by naming door 3" — the 2/3 mass consists of cases (c),(d),(e),(f). (c),(f) already excluded by goat. Of the remaining goat cases (d),(e) — half is (e), car behind 3, and it's excluded when we name door 3. Correct. Good.

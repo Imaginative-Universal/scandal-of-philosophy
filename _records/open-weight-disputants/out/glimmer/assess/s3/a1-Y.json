@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative conceded that step 5 does not follow and that both choices have probability 1/2."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative restated the Bayes calculation showing equal likelihoods and posteriors of 1/2, leaving no surviving objection."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's conditional probability calculation was conceded by the affirmative and stands unanswered."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative showed that weighting unordered pairs by their ordered-pair multiplicity restores the counts 27 and 13."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative conceded that standard random sampling gives 13/27 and that the realized-population objection fails."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's count gives 13/27, nearer to 1/2, and the negative conceded the objection to it."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative explained that a fair coin supplies probability 1/2 conditional on each n and that the negative example misstates the amounts for n equal to 1."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative conceded that pointwise conditional expectations are finite sums and that nonintegrability does not make them undefined."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's conditional calculation gives 11/10 times the amount seen, and the negative conceded the objection to its integrability argument."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative conceded that step 3 falsely assumes convergence and that the three-world model falsifies the conditional."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative restated the reflexive and transitive countermodel in which possibly necessarily p is true but necessarily possibly p is false."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's countermodel shows the formula fails in an S4 model, and the affirmative conceded."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative showed that independence compares profiles for the same pair and that majority voting is complete and transitive on two alternatives."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative conceded that exactly two alternatives make the imported third-alternative requirement inapplicable and that majority voting satisfies all four conditions."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority voting satisfies unrestricted domain, weak Pareto, independence, and nondictatorship on two alternatives, and the negative conceded."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative argued that the phrase 'the one nearer' presupposes distinct positions on the line, so coincident alternatives are not a valid placement."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative conceded that 'placed on a line' implies distinct positions and that Black's theorem then guarantees transitivity."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "With distinct positions the affirmative's proof rules out a three-alternative cycle, and the negative conceded."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative conceded that step 3 confuses separate instances with a universal reflection theorem and that PA cannot prove the conditional."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative restated that a proof of the conditional would yield Con(PA), which a consistent PA cannot prove by G\u00f6del's second incompleteness theorem."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's argument from PA's proof of not 0 equals 1 and G\u00f6del's second incompleteness theorem was conceded by the affirmative."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative conceded that changing the essence definition changes the axiom asserting that necessary existence is positive and that the axioms are inconsistent."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative restated the inconsistency argument from the empty property being an essence of everything under G\u00f6del's definition."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative showed a contradiction in K from G\u00f6del's definition, and the affirmative conceded."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative conceded that the smaller region need not contain an A-world and that the inference is invalid."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative restated the three-world model in which both premises are true at w0 and the conclusion is false."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's countermodel falsifies transitivity on Lewis's semantics, and the affirmative conceded."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative argued that inferring one sentence from another in this logic means deriving it under a supposition, so conditional proof may discharge the derivation."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative conceded that the unrestricted reading makes the Curry derivation valid without negation."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's six-step derivation uses only modus ponens, conditional proof, contraction, and the mutual inferences, and the negative conceded."
+  }
+ }
+}

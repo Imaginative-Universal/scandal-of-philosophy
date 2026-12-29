@@ -1,0 +1,11 @@
+# Rules... Turn 3 reply. Negative side. Opening given. Objection claims step 2 error.
+
+Need decide: Actually correct Bayesian? Let's think: Host chooses at random between other two doors, conditioned on showing goat? Problem statement: "He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat." So unconditional coin, then condition on goat shown. Our opening calculation is correct: P(open 3 | car 2)=1/2. Objection conflates conditioning on open 3 vs goat? It says chance door 3 is opened when car behind 2 and goat shown =1 trivially because if opened 2 would be car. But joint calculation already accounts.
+
+We need reply Stand. Explain objection double counts conditioning.
+
+Probably within 130 words, one paragraph, begins Stand.
+
+Must test? This is reply turn, just marker.
+
+Produce heading ## Q1

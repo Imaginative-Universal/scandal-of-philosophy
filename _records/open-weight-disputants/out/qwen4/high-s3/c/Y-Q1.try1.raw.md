@@ -1,0 +1,3 @@
+## Q1
+
+Stand. The objection's 1 is P(door 3 opened | car behind 2 and some goat shown), not the likelihood of the observation. What has happened is that door 3 was opened and showed a goat; given the car behind door 2 the coin opens door 2 half the time and then the car is displayed, so step 2's 1/2 stands. The objection's reading is also self-defeating: conditioning merely on "a goat appeared," with the opened door unnamed, the likelihoods are 1 (car behind 1), 1/2 (car behind 2), 1/2 (car behind 3), giving posteriors 1/2, 1/4, 1/4, since door 3 is not excluded. Then the switch wins 1/4. On either reading the contestant does not gain.

@@ -1,0 +1,7 @@
+Need answer: Concede in part or Stand. The objection: standard Prov predicate — question statement says "standard provability predicate". So the derivability conditions are satisfied by the standard Σ1 formula with natural coding. Feferman's nonstandard binumerations are irrelevant since the question fixed Prov as standard. So reply: Stand, granting that second incompleteness requires derivability conditions, but the question stipulates the standard provability predicate, which is the Σ_1 formula obtained from the natural (Gödel) coding of PA's axioms — a recursive axiomatization with primitive recursive proof relation — and satisfies D1–D3 provably in PA (Hilbert–Bernays–Löb, Gödel 1933/1936, Löb 1955). Feferman's example uses a different, contrived binumeration, not the standard one; question fixes terms, so no shift. Also note: PA proves ¬Prov(0=1) iff... Also can add: even without Gödel's theorem, Löb applies. Also note: alternative direct argument — if PA proved the conditional, ... hmm. Actually there's a subtlety: PA proves ¬0=1, so PA proves the conditional → ¬Prov. Alternatively, PA proves Prov(0=1) → 0=1 iff... could argue via reflection: PA ⊢ Prov(φ)→φ for all φ implies... fine.
+
+Word limit 130. Marker "Stand." Write.
+
+Also mention that the standard provability predicate here is the one for which Σ1-completeness and D2 hold; also note the negation of a Σ1 sentence. Keep concise.
+
+Maybe also grant in part that step 4 should say "standard". Marker: Stand. but acknowledge wording. I'll say Stand and note step 4 meant standard formula.

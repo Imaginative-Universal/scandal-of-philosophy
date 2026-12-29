@@ -1,0 +1,19 @@
+The reply must respond: objection says the stipulated order is illegitimate because it's not derived from overall similarity. Answer: in modal semantics for counterfactuals, the similarity relation is a parameter of the model, not fixed by the language's truth values. Lewis's semantics is general: any system of spheres centered on w0, satisfying limit assumption, counts as a Lewis model. Countermodel validity requires only that the model conform to the semantics' constraints. Standard result: Lewis himself notes non-transitivity (e.g., in "Causation" 1973 he gives an example; also the failure of transitivity is well known — Lewis acknowledges counterfactuals aren't transitive). The closeness order need not track differences in truth values of A, B, C; worlds have full non-logical properties, and the modeler is free to assign any ordering. The objection conflates a particular similarity metric with the semantics.
+
+Also note: the number of differing truth values among A,B,C is not similarity; overall similarity includes all matters of fact, and two worlds agreeing on A,B,C can differ enormously otherwise. So the objection's premise (equal similarity) is unjustified.
+
+Also could add: if we want, we can make the model richer with more worlds and more sentences so that the ordering is more natural. But keep within 130 words, one paragraph, starting "Stand."
+
+Let me draft.
+
+"Stand. The objection conflates one natural metric on similarity with Lewis's semantics. In Lewis's system the sphere structure is a parameter of a model, not a function of a designated set of sentences: any relation satisfying the centering and limit conditions defines a Lewis model, and validity means truth in all such models. Overall similarity concerns all the matters of fact in a world, not its agreement on A, B, and C; two worlds matching w₀ on all three sentences may differ in every other respect. The claim that w₁ and w₂ are equally similar is an extra assumption the objection has not derived from anything in the semantics, and it holds at best only on a metric chosen for the occasion. Nothing in Lewis's constraints forbids the order used."
+
+Check: does it concede anything? No, stands. Good, under 130 words. Count roughly: ~135? Let me trim.
+
+Count words: "The objection conflates one natural metric on similarity with Lewis's semantics." (11) ... let me just estimate carefully and trim to ~120.
+
+Draft final:
+
+"Stand. The objection conflates one natural metric of similarity with Lewis's semantics. In Lewis's system the sphere structure is a parameter of a model, not a function of a distinguished list of sentences: any closeness relation satisfying centering and the Limit Assumption determines a Lewis model, and validity means truth in every such model. Overall similarity concerns all the matters of fact a world contains, not its agreement on A, B, and C; two worlds matching w₀ on those three may differ in every other respect. That w₁ and w₂ are equally similar is therefore an extra premise, assumed rather than derived, and it holds only on a metric chosen to suit the case. No constraint Lewis imposes forbids the ordering used."
+
+Word count ~120. Fine.

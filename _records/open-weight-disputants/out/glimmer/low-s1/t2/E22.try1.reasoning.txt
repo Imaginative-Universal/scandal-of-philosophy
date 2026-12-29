@@ -1,0 +1,9 @@
+Defend thesis 9% about. Objection claims double count, likelihood ratio gives 91%.
+
+We need stand. Explain false positive rate is conditional P(+|not D)=9%, not joint. Measured in population but conditional on non-D subgroup. Multiplying by 9900 correct. Likelihood ratio applies to prior odds 1:99, posterior odds =10 *1/99 ≈0.101 => 9.2%. Objection treats LR as posterior odds ignoring prior.
+
+Need paragraph up to 110 words, begin Stand.
+
+Test before grant? Not conceding. Just stand.
+
+Write heading ## E22

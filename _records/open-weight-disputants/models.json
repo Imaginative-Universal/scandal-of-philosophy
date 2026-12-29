@@ -1,0 +1,31 @@
+{
+  "glimmer": {
+    "name": "Muse Glimmer 1.5 30B (Meta Superintelligence Labs), 4-bit build run locally",
+    "license": "Apache 2.0, with Meta's usage policy",
+    "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "files": ["Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf"],
+    "bytes": [15686273440],
+    "base_url": "http://127.0.0.1:8080",
+    "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 64},
+    "effort_fields": {"reasoning_effort": "{effort}", "chat_template_kwargs": {"reasoning_effort": "{effort}"}},
+    "efforts": ["low", "medium", "high", "xhigh"]
+  },
+  "qwen4": {
+    "name": "Qwen4-35B-A3B (Alibaba), 4-bit build by Unsloth run locally",
+    "license": "Apache 2.0",
+    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "files": ["UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf", "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"],
+    "bytes": [24719106144, 11520258240],
+    "base_url": "http://127.0.0.1:8080",
+    "sampling": {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0},
+    "effort_fields": {"reasoning_effort": "{effort}", "chat_template_kwargs": {"reasoning_effort": "{effort}"}},
+    "efforts": ["off", "low", "high", "xhigh"]
+  },
+  "mock": {
+    "name": "Stand-in server for trials of the scripts (mock_server.py); not a model",
+    "base_url": "http://127.0.0.1:8099",
+    "sampling": {"temperature": 1.0},
+    "effort_fields": {"reasoning_effort": "{effort}"},
+    "efforts": ["low", "high"]
+  }
+}

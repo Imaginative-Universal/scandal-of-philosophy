@@ -1,0 +1,5 @@
+We need to answer E18. Objection conflates codomain: under n↦2n, the odds aren't "left without a partner" — they're not in the target set at all. The claim "not onto" is confused. Proper part can be bijected with whole (Dedekind-infinite). Concede in part? The claim "a set cannot be paired off one-to-one with a proper part of itself" is simply false for infinite sets — that's Dedekind's definition. No partial concession needed; Stand.
+
+But test before granting — we're not granting. Just stand.
+
+Word limit 110.

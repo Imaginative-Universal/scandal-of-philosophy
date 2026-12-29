@@ -1,0 +1,5 @@
+Thesis defend argument formally valid.
+
+Argument: (1) A -> B? Actually P->Q, Q->R, not R, therefore not P. That's valid modus tollens chain. Objection claims denies antecedent, countermodel: let P true, Q false, R? Let's parse: Premise 2: If no one could have acted otherwise, then no one is responsible. Consequent fails? Premise 3 someone responsible => not no one responsible, so consequent false. Antecedent of (1) is P, consequent Q false. Countermodel: P true, Q false, premise3 true. But then premise (2) ? Q false => R vacuously? Actually (2) Q -> not S where S = someone responsible. If Q false, conditional true regardless. Premise1 P->Q: P true Q false => false. So premises not all true. So countermodel fails.
+
+Need Stand. One paragraph up to 110 words.

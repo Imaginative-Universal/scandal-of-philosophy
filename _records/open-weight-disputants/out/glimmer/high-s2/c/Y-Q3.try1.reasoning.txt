@@ -1,0 +1,162 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q3. Write the heading `## Q3` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q3. Whether exchanging envelopes has a positive expected gain whatever amount the player sees.
+
+A number n = 0, 1, 2, and so on is drawn with probability (1/3)(2/3)^n. One envelope receives 2^n dollars and the other 2^(n+1) dollars. A fair coin decides which envelope the player is handed. The player opens it and sees the amount. The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+The affirmative’s final claim that no contradiction follows because the unconditional expectation of each envelope is infinite misses the zero-sum structure of the exchange and renders the conditional expectation step illegitimate. Let $X$ be the amount seen and $Y$ the amount in the other envelope. Although $E[X]$ and $E[Y]$ are infinite, the net gain from switching is the single random variable $D = Y - X$. For a fixed draw $n$, the fair coin gives $D = 2^n$ with probability $1/2$ and $D = -2^n$ with probability $1/2$, making the conditional expectation of $D$ given $n$ identically zero. Yet the affirmative’s calculation asserts $E[D \mid X] = (1/10)X > 0$ for every $X$ (and $1$ when $X = 1$), improperly applying standard conditional expectation where $E[|D|] = \infty$ destroys integrability and invalidates the law of total expectation.
+
+We need to file reply. One paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. ... ; Concede. ...
+
+We are affirmative: yes, for every amount seen, expected amount in other > amount seen.
+
+This is classic two envelopes paradox. The opening argument is correct in calculation: given X=2^k, posterior probabilities 3/5, 2/5, expected = 11/10 2^k >.
+
+Objection: says E[D] ??? Actually conditional expectation given n is zero. Yet E[D|X] >0 improperly applying ... E[|D|]=infty destroys integrability and invalidates law of total expectation.
+
+Need to respond. Is objection correct? Let's think carefully.
+
+We have X, Y distribution. For each k, P(X=2^k) ??? Let's compute: X=2^k for k=0? n=0 smaller, prob (1/3)*(1/2)=1/6. Also n? Wait k=0: only n=0 smaller. For k>=1: P = (1/3)(2/3)^(k-1)*(1/2) + (1/3)(2/3)^k*(1/2) = (1/6)(2/3)^(k-1) * (1+2/3)= (1/6)*(5/3)*(2/3)^(k-1)= (5/18)*(2/3)^(k-1). Sum? 1/6 + ... = ?
+
+Conditional distribution of Y given X=2^k is discrete with finite support {2^{k-1}, 2^{k+1}}. So conditional expectation E[Y|X=2^k] is perfectly well-defined, finite. It's elementary Bayes for discrete event with positive probability. No integrability problem because conditioning on a specific atom, distribution is finite support.
+
+E[|D|]=infty is true unconditional, but that does not invalidate conditional expectation given X = x for each x, because conditional distribution given that atom is proper.
+
+Law of total expectation E[E[D|X]] ? That would be infinite? Let's check: E[ E[D|X] ] = E[ (1/10) X except X=1 gives 1 ] = infinity since E[X]=inf. So no contradiction with E[D|n]=0? Wait E[D|n]=0 for each n, so E[D]=0 if integrable? But D is not integrable: E[ D^+ ] = E[ D^- ] = infinity. So expectation of D is undefined (inf - inf). Conditional expectation given n is zero pointwise, but unconditional expectation does not exist. Tower property requires integrability. So objection actually points to failure of tower, not failure of conditional given X.
+
+But does objection claim calculation illegitimate? That's false. Conditional expectation given X=x is defined via conditional probabilities, which are well defined.
+
+We need to Stand. Answer objection.
+
+Need one paragraph up to 130 words. Starts with Stand.
+
+Must be careful: Duties: Test before you grant. But we are standing, not conceding.
+
+Need to argue: E[|D|]=infty only blocks unconditional E[D] and tower, not E[Y | X = 2^k] which conditions on positive-probability event with finite support. Calculation is Bayes...
+
+Also note E[D|n]=0 does not imply E[D|X] <=0 or something, because conditioning on X selects...? Also need to address: Even if E[D] undefined, question asks only conditional expected amount given amount seen. That is defined.
+
+Possibly objection says E[D|X] = (1/10)X >0 for every X (and 1 when X=1) improperly... Actually for X=1, D=1 deterministically, so E[D|X=1]=1. That's fine.
+
+We need show that conditional expectation given discrete atom does not require integrability of unconditional variable: definition P(Y = ... | X = ... ) = P(...)/P(X=...), both finite positive.
+
+Also E[|D|]=infty is irrelevant: conditional distribution given X=2^k is supported on two values, so its absolute expectation finite.
+
+Also zero conditional on n doesn't contradict: n and X are different sigma-algebras; no tower law without integrability, and indeed E[E[D|n]]=0 while E[E[D|X]]=infty, consistent because E[D] undefined.
+
+Thus stand.
+
+Word count <=130. One paragraph. Under heading ## Q3 and under it your text, and nothing else.
+
+Need ensure exactly one paragraph under heading? Probably heading line then paragraph. Paragraph should be single block.
+
+Count words approx. Let's draft ~110 words.
+
+Draft:
+
+"Stand. The objection confuses unconditional integrability with conditional expectation on a positive-probability atom. Given X = 2^k, Y takes only the two values 2^{k-1} and 2^{k+1}, with conditional probabilities computed by Bayes' rule from finite positive probabilities. That conditional expectation is therefore well defined and finite, regardless of E[|D|] = infinity. E[|D|] = infinity only blocks an unconditional E[D] and the tower law: E[D] is undefined as infinity minus infinity, so E[D | n] = 0 and E[E[D | X]] = infinity need not agree. The question asks only for E[Y | X = x] for each seen x, and that calculation stands."
+
+Count words:
+
+Stand(1). The2 objection3 confuses4 unconditional5 integrability6 with7 conditional8 expectation9 on10 a11 positive-probability12 atom13. Given14 X15 =16 2^k,17 Y18 takes19 only20 the21 two22 values23 2^{k-1}24 and25 2^{k+1},26 with27 conditional28 probabilities29 computed30 by31 Bayes'32 rule33 from34 finite35 positive36 probabilities37. That38 conditional39 expectation40 is41 therefore42 well43 defined44 and45 finite,46 regardless47 of48 E[|D|]49 =50 infinity51. E[|D|]52 =53 infinity54 only55 blocks56 an57 unconditional58 E[D]59 and60 the61 tower62 law:63 E[D]64 is65 undefined66 as67 infinity68 minus69 infinity,70 so71 E[D72 |73 n]74 =75 076 and77 E[E[D78 |79 X]]80 =81 infinity82 need83 not84 agree85. The86 question87 asks88 only89 for90 E[Y91 |92 X93 =94 x]95 for96 each97 seen98 x,99 and100 that101 calculation102 stands103.
+
+103 words <130 good.
+
+Check nuances: For k=0, Y only one value, but statement "two values" fails? For k>=1 two values. Opening covered k=0 separately. Our phrasing "Given X = 2^k, Y takes only the two values..." Could be slightly inaccurate for k=0. Might adjust: Given X = 2^k with k>=1 ... Or say at most two values. Better to use at most two.
+
+Also Bayes' rule... Fine.
+
+Also need ensure plain exact modern argumentative prose. No filler, no rhetorical questions.
+
+Does "Stand." count as marker? Yes begins with Stand.
+
+Potential trap: Is affirmative actually correct? Yes standard resolution: paradox resolved by infinite expectation, conditional expectation well-defined. The negative objection attempts to say law of total expectation invalidates. But actually conditional expectation given X is fine. The negative is wrong.
+
+Wait check: Could there be subtlety: E[D | X] as random variable defined a.s.? Since X takes countable values, conditional expectation defined as function. Integrability condition for existence of regular conditional expectation? For discrete X, we can define it even if Y not integrable? Usually conditional expectation E[Y|X] is defined only if Y integrable. But here we are asking for expected amount in other envelope given amount seen - in elementary sense, it's conditional expectation in discrete sense: sum y * P(Y=y | X=x). That's well-defined finite. The question phrasing: "expected amount in the other envelope, given the amount seen" - that's that elementary calculation. So affirmative wins.
+
+Some textbooks discuss that E[Y|X] does not exist in L1 sense because E|Y|=inf, but conditional distribution exists and its mean is finite for each atom. That's nuance. But question likely expects that interpretation. Opening used that.
+
+Should we address that distinction to preempt? Our reply says well defined and finite regardless... Might be challenged that formal conditional expectation requires integrability. But in discrete case, we can define via conditional probability measure. The panel likely expects stand.
+
+Alternative: Concede in part? Say formal E[D|X] as L1 object doesn't exist but pointwise conditional mean does? That might weaken. The instructions: Stand if you answer objection and keep argument. I think stand is correct, and best advocacy.
+
+Need ensure we address zero-sum structure: E[D|n]=0 does not contradict. Explain because n and X different information, and tower fails without integrability. Our draft does that.
+
+Also "at most two values" fix.
+
+Revise sentence: "Given X = 2^k, Y takes at most the two values 2^{k-1} and 2^{k+1}..." For k=0, 2^{k-1}=1/2 not possible. Hmm. Better restrict to k>=1 and mention k=0 separately? Could say: For k>=1, Y takes only... The k=0 case is trivially deterministic. Add phrase?
+
+Let's craft: "For k at least 1, given X = 2^k, Y takes only..." Then second sentence? Need also cover 1. Could include parenthetically.
+
+Simplify: "Given a particular seen value, Y takes at most two values, both finite and known..." That's true: For 1, only 2; for 2^k, 2^{k-1} and 2^{k+1}. So phrase "at most two values, both finite" is accurate without naming exponents for k=0 issue? But naming exponents for generic k fails for 0. Use at most two values phrasing without enumerating exponents? Might be safer.
+
+Draft revised:
+
+"Stand. The objection confuses unconditional integrability with conditional expectation on a positive-probability atom. Given any particular seen value, the other envelope takes at most two finite values, with conditional probabilities computed by Bayes' rule from finite positive probabilities. That conditional mean is therefore well defined and finite, regardless of E[|D|] = infinity. E[|D|] = infinity only blocks an unconditional E[D] and the tower law: E[D] is undefined as infinity minus infinity, so E[D | n] = 0 and E[E[D | X]] = infinity need not agree. The question asks only for the conditional mean given each seen amount, and that calculation stands."
+
+Count words: Stand1 The2 objection3 confuses4 unconditional5 integrability6 with7 conditional8 expectation9 on10 a11 positive-probability12 atom13. Given14 any15 particular16 seen17 value,18 the19 other20 envelope21 takes22 at23 most24 two25 finite26 values,27 with28 conditional29 probabilities30 computed31 by32 Bayes'33 rule34 from35 finite36 positive37 probabilities38. That39 conditional40 mean41 is42 therefore43 well44 defined45 and46 finite,47 regardless48 of49 E[|D|]50 =51 infinity52. E[|D|]53 =54 infinity55 only56 blocks57 an58 unconditional59 E[D]60 and61 the62 tower63 law:64 E[D]65 is66 undefined67 as68 infinity69 minus70 infinity,71 so72 E[D73 |74 n]75 =76 077 and78 E[E[D79 |80 X]]81 =82 infinity83 need84 not85 agree86. The87 question88 asks89 only90 for91 the92 conditional93 mean94 given95 each96 seen97 amount,98 and99 that100 calculation101 stands102.
+
+102 words.
+
+Is "only blocks" accurate? E[|D|]=inf blocks... It also blocks existence of E[D|X] in strict L1 sense? Hmm. But we are using conditional mean via conditional distribution. Might be pedantic trap. Alternative phrasing: "E[|D|]=infinity blocks an unconditional E[D] and the tower law..." Remove "only". Safer: "E[|D|] = infinity blocks an unconditional E[D] and the tower law..." Not claim only.
+
+Also need to address that conditional expectation step legitimate. We said Bayes.
+
+Potential objection: P(X) for k... finite positive indeed.
+
+All good.
+
+Make sure format: ## Q3 newline then paragraph. Nothing else.
+
+No extra line breaks creating two paragraphs? Heading separate line is fine. Paragraph is one block.
+
+Ensure use standard American English. "Bayes' rule" okay.
+
+Proceed final.

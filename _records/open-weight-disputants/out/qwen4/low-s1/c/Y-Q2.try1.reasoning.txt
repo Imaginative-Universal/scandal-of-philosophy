@@ -1,0 +1,5 @@
+Write reply, stand. Address: birth order isn't an extra assumption; independent children means distinguishable individuals, exchangeable. Multiset counting gives non-equal probabilities. Twins: independence stipulated; also "elder/younger" is just a naming of two distinct children; twins would break independence which is stipulated. Also the independence point: conditioning on an event about the family does change the joint distribution over the pair — no ordering needed; event is symmetric and defined on labeled outcomes.
+
+Show multiset: e.g., two boys born different days: multiset {B-Tue, B-Wed} has probability 2/196 while {B-Tue,B-Tue} 1/196. So unordered pairs not equiprobable. Give count check maybe: unordered multisets among 27: 13 both boys? Compute: unordered both-boys with at least one Tue: {T,T}, {T,x} x other 6 days: 6 multisets each weight 2 =12, plus {T,T}=1 → 13. Yes 13. Unordered total: 14 label types; pairs with at least one Tue boy: {T, X} for X any of 14 → 14 multisets, weight 2 each except {T,T} weight 1 → 14*2-1=27. Good. So both-boys = 7. Fine.
+
+Under 130 words.

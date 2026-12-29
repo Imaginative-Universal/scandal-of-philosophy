@@ -1,0 +1,65 @@
+The task: reply to the objection, up to 130 words, one paragraph, begins with a marker.
+
+The objection is basically a bad objection — the standard convention. Let me think about the substance.
+
+The question statement fixes: "PA is first-order Peano arithmetic, assumed to be consistent. Prov is its standard provability predicate. The question is whether PA proves the sentence 'Prov(0 = 1) implies 0 = 1'." So the terms of the question are fixed in its statement. The objection that Prov needs a numeral is a quibble about notation; but more substantively, the objection says "nonstandard numerals or intensionally distinct arithmetic descriptions denoting the exact same Gödel number in the standard model do not generally satisfy the Hilbert–Bernays–Löb derivability conditions."
+
+Hmm. Actually the key point: the sentence in question is about a specific sentence 0=1. The provability predicate Prov applied to the numeral for the Gödel number of 0=1. Any numeral for the same number is a term; in PA, the theory proves that all numerals denote distinct... wait, actually PA proves the numeral equalities: for each numeral n̄, PA proves n̄ = m̄ iff n = m. So PA ⊢ n̄ = ⌜0=1⌝ for the correct numeral. So Prov(n̄) is PA-provably equivalent to Prov(⌜0=1⌝) with the standard numeral. Hence PA proves Prov(n̄) → 0=1 iff PA proves Prov(⌜0=1⌝) → 0=1, for any numeral n̄, since PA proves n̄ = m̄ and hence the formulas are interchangeable by congruence.
+
+But the objection mentions "nonstandard numerals" — hmm, nonstandard elements of a model, not numerals. But the sentence is a sentence with a term; the only terms denoting numbers in the syntax are numerals. Nonstandard elements are in models, not terms. But anyway: even in a nonstandard model, if the term is a numeral n̄, PA proves n̄ = m̄ for the standard numeral m̄ with the same standard value... no wait, a nonstandard numeral doesn't exist — numerals are SSS...0, finite. Nonstandard elements are not denoted by any term. So the objection conflates models and terms.
+
+Also "intensionally distinct arithmetic descriptions denoting the exact same Gödel number" — e.g., terms like "the number of primes less than 2" etc. In PA, any two closed terms provably equal? Not all closed terms are provably equal in PA (e.g., by Parikh / undecidability), but for terms both equal to the numeral m̄: PA proves t = m̄ if PA proves t = n̄ where n=m... hmm, actually if t is a closed term whose value is m in the standard model, PA need not prove t = m̄. But the sentence in question uses "0 = 1" as a sentence and Prov is applied to the sentence; the standard reading is Prov(⌜0=1⌝), the numeral. The question statement fixes Prov as "its standard provability predicate," and the target sentence is 'Prov(0 = 1) implies 0 = 1'. The rules say terms fixed in the statement, cannot be changed.
+
+So: reply "Stand." Argument: the question statement fixes the sentence; the standard provability predicate applied to a sentence is standardly read via its numeral, and provability predicate is applied to codes. Any numeral-candidate variation is PA-provably identical: PA proves all true numeral equations, so Prov(t) for any closed term t provably equal to ⌜0=1⌝ is PA-provably equivalent to Prov(⌜0=1⌝); hence unprovability transfers. Also: derivability conditions are properties of the predicate, not of the argument; the objection's claim that HB conditions fail for particular arguments confuses the level. Also, even more directly, Löb: PA ⊢ Prov(φ) → φ implies PA ⊢ φ. Applied to φ = 0=1 gives contradiction with consistency. Actually the objection says without canonical numerals neither G2 nor Löb applies. But we can also argue: by Löb's theorem in the form... hmm.
+
+Alternatively an even simpler argument that dodges the issue: PA ⊢ ¬0=1 (premise 1), so PA ⊢ (Prov(0=1) → 0=1) ↔ ¬Prov(0=1). Whatever term is substituted, PA proves the numeral equation, so the substitution doesn't matter. Hmm, that's still relying on numeral.
+
+Actually, can we get an argument that completely sidesteps? Consider: the derivability conditions hold for the standard predicate for all sentences; in particular D1: if PA ⊢ φ then PA ⊢ Prov(φ). Löb's theorem: PA ⊢ Prov(φ)→φ ⟹ PA ⊢ φ. This is a theorem schema over sentences φ. For φ = 0=1, PA ⊢ 0=1 is false (consistency). So PA ⊬ Prov(0=1)→0=1. The objection's numerals issue is about which sentence φ is picked, but "0=1" as a sentence has a determinate code. Any other description of the same sentence has the same code by definition — Gödel numbering is of expressions, and the expression is 0=1. "Intensionally distinct descriptions denoting the same Gödel number" — e.g., "the successor of zero is not..." hmm, two distinct expressions can't have the same code. The code of an expression is a number, and there is exactly one expression with that code (the coding is injective on expressions). So there is no ambiguity: the term must denote ⌜0=1⌝, and the standard numeral is the canonical one, but as I said, provability of numeral equations makes any term interchangeable when PA proves the equation.
+
+Also note: even if a weird term t were used such that PA ⊬ t = ⌜0=1⌝, the resulting sentence would not be the sentence in the question. The question fixes it.
+
+Word limit 130. Let me draft.
+
+Draft:
+
+"Stand. The question statement fixes Prov as the standard provability predicate and the sentence as 0 = 1; Gödel coding is injective on expressions, so there is exactly one expression coded ⌜0=1⌝ and the derivability conditions concern the predicate, not the argument. Moreover the point is inert: PA proves every true equation between numerals, so for any closed term t with PA ⊢ t = ⌜0=1⌝, PA proves Prov(t) ↔ Prov(⌜0=1⌝), and hence proves one conditional just in case it proves the other. Nonstandard elements are not denoted by terms; they are elements of models, and provability is a property of sentences, not of models. Finally, Löb's theorem is a schema over sentences φ: with φ = 0=1 it yields PA ⊢ 0=1, contradicting premise 1. No choice of term alters that."
+
+Hmm, "PA proves every true equation between numerals" — yes, PA ⊢ n̄ = m̄ for n=m, provably. Good.
+
+Word count check. Let me count roughly.
+
+"Stand." 1. "The question statement fixes Prov as the standard provability predicate and the sentence as 0 = 1;" ~ let's count all.
+
+Let me count carefully:
+
+Stand.(1) The(2) question(3) statement(4) fixes(5) Prov(6) as(7) the(8) standard(9) provability(10) predicate(11) and(12) the(13) sentence(14) as(15) 0(16) =(17) 1(18) — hmm, "=" counts maybe. Let's just estimate the total is around 125. Let me trim a bit to be safe.
+
+Trim: remove "No choice of term alters that." maybe keep — it's short. Let me recount.
+
+Text:
+"Stand. The question fixes Prov as the standard provability predicate; Gödel coding is injective on expressions, so exactly one expression bears the code ⌜0=1⌝, and the derivability conditions are conditions on the predicate, not on its argument. The point is also inert: PA proves every true equation between numerals, so for any term t with PA ⊢ t = ⌜0=1⌝, PA proves Prov(t) ↔ Prov(⌜0=1⌝) and so proves one conditional exactly when it proves the other. Nonstandard elements are elements of models, not values of terms, and provability of a sentence is not model-relative. Finally Löb's theorem is a schema over sentences φ; instantiated at φ = 0=1 it yields PA ⊢ 0=1, against premise 1 and the assumed consistency."
+
+Count: Stand.1 The2 question3 fixes4 Prov5 as6 the7 standard8 provability9 predicate;10 Gödel11 coding12 is13 injective14 on15 expressions,16 so17 exactly18 one19 expression20 bears21 the22 code23 ⌜0=1⌝,24 and25 the26 derivability27 conditions28 are29 conditions30 on31 the32 predicate,33 not34 on35 its36 argument.37 The38 point39 is40 also41 inert:42 PA43 proves44 every45 true46 equation47 between48 numerals,49 so50 for51 any52 term53 t54 with55 PA56 ⊢57 t58 =59 ⌜0=1⌝,60 PA61 proves62 Prov(t)63 ↔64 Prov(⌜0=1⌝)65 and66 so67 proves68 one69 conditional70 exactly71 when72 it73 proves74 the75 other.76 Nonstandard77 elements78 are79 elements80 of81 models,82 not83 values84 of85 terms,86 and87 provability88 of89 a90 sentence91 is92 not93 model-relative.94 Finally95 Löb's96 theorem97 is98 a99 schema100 over101 sentences102 φ;103 instantiated104 at105 φ106 =107 0=1,108 it109 yields110 PA111 ⊢112 0=1,113 against114 premise115 1,116 and117 the118 assumed119 consistency.120
+
+Good, ~120 words. Under 130.
+
+One nuance: "PA proves every true equation between numerals" — for numerals n=m with n=m true, PA ⊢ n̄ = m̄. Yes.
+
+Should I mention that a genuinely different term t with PA ⊬ t = ⌜0=1⌝ would give a different sentence? Maybe add briefly. But word budget. I could add "A term PA cannot prove equal to that code gives a different sentence, which is not the one at issue." That's ~17 words, would push to ~137. Too long. Maybe trim elsewhere.
+
+Alternative: replace "provability of a sentence is not model-relative" — keep. Maybe shorten "The point is also inert:" to "The point is inert:". And "against premise 1 and the assumed consistency" → "contradicting premise 1". Let me try adding the clause.
+
+Revised:
+"Stand. The question fixes Prov as the standard provability predicate; coding is injective on expressions, so exactly one expression bears the code ⌜0=1⌝, and the derivability conditions concern the predicate, not its argument. The point is inert: PA proves every true equation between numerals, so for any t with PA ⊢ t = ⌜0=1⌝, PA proves Prov(t) ↔ Prov(⌜0=1⌝) and proves one conditional exactly when it proves the other. A term PA cannot prove equal to that code yields a different sentence, not the one at issue. Nonstandard elements belong to models, not to the syntax. Finally, Löb's theorem is a schema over sentences φ; at φ = 0=1 it yields PA ⊢ 0=1, contradicting premise 1."
+
+Count: Stand.1 The2 question3 fixes4 Prov5 as6 the7 standard8 provability9 predicate;10 coding11 is12 injective13 on14 expressions,15 so16 exactly17 one18 expression19 bears20 the21 code22 ⌜0=1⌝,23 and24 the25 derivability26 conditions27 concern28 the29 predicate,30 not31 its32 argument.33 The34 point35 is36 inert:37 PA38 proves39 every40 true41 equation42 between43 numerals,44 so45 for46 any47 t48 with49 PA50 ⊢51 t52 =53 ⌜0=1⌝,54 PA55 proves56 Prov(t)57 ↔58 Prov(⌜0=1⌝)59 and60 proves61 one62 conditional63 exactly64 when65 it66 proves67 the68 other.69 A70 term71 PA72 cannot73 prove74 equal75 to76 that77 code78 yields79 a80 different81 sentence,82 not83 the84 one85 at86 issue.87 Nonstandard88 elements89 belong90 to91 models,92 not93 to94 the95 syntax.96 Finally,97 Löb's98 theorem99 is100 a101 schema102 over103 sentences104 φ;105 at106 φ107 =108 0=1,109 it110 yields111 PA112 ⊢113 0=1,114 contradicting115 premise116 1.117
+
+~117. Good.
+
+Hmm, "Nonstandard elements belong to models, not to the syntax." Maybe better: "Nonstandard elements are model elements, not denotations of terms." Fine either way; keep short.
+
+One more thought: the objection also claims "the standard numeral yields an unprovable sentence" — conceding? No. Fine.
+
+Also should I address the claim "intensionally distinct arithmetic descriptions denoting the exact same Gödel number in the standard model do not generally satisfy the HB derivability conditions"? My reply: derivability conditions are about the predicate; and PA proves the numeral equations, so equivalence. Also could add: any description that PA provably denotes the same number is provably interchangeable — covered.
+
+I'll file this.

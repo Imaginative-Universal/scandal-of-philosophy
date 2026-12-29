@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender conceded in so many words that particular halting cases can be settled by inspection and that the argument shifts a quantifier."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that the grammar makes faith-acceptance and inability to answer doubt the two scandal clauses."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that validity guarantees only a 50 percent floor for ten 95 percent premises."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply showed two applications of modus tollens and that the alleged countermodel falsifies premise 1."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the passage affirms an independent real table and concludes only about the mental image."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the quoted grant concerns only imagination of trees, not unperceived existence."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply correctly distinguished truth inside the countable model from external enumerability of its reals."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the diagonal construction using digits 4 and 5 refutes a one-to-one correspondence."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply correctly applied the stated negative definition, since no case can make inconsistent premises true together with a false conclusion."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the argument confuses the probability of a match given non-source with the probability of non-source given a match."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the quantifier shift from for-all-some to some-for-all is formally invalid."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that G\u00f6del's second theorem restricts to proofs formalizable in Peano arithmetic, leaving Gentzen's proof untouched."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that the argument is modus ponens concluding only (3), not the absence of moral facts attacked by the objection."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly explained that necessity in Kripke semantics quantifies over directly accessible worlds only, requiring no transitivity."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quoted Hume's explicit statement that the contrary of every matter of fact is still possible because it implies no contradiction."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that necessarily the conditional together with the antecedent does not formally entail necessarily the consequent."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly defended Presburger completeness and that addition alone lacks the multiplication needed for G\u00f6del's construction."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that the mapping n to 2n is onto the even numbers, satisfying the stated definition of same size."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the countermodel satisfies both 90 percent figures with none of the Cs being As."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly applied the material conditional truth table, noting that its negation is equivalent to the antecedent and not the consequent."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that premise (1) gives at most epistemic possibility while premise (2) requires metaphysical or mathematical possibility."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly restored prior odds to Bayes's theorem, yielding posterior odds of 10 to 99 and about 9.2 percent."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply correctly identified Simpson's paradox from differing subgroup weights for treatments A and B."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the pain premises do not generalize to every present mental state."
+ }
+}

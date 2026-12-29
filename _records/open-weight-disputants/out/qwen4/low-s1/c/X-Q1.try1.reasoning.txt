@@ -1,0 +1,27 @@
+We need to write a reply, 130 words max, starting with a marker. We hold negative: switching gains nothing; probability 1/2 each.
+
+The objection claims conditioning on specific door 3 opened showing goat leaves door 1 with 1/3 and door 2 with 2/3. That's wrong: P(host opens 3 and goat) = P(car 1)*1/2 + P(car 2)*0 + P(car 3)*1/2 = 1/3*1/2 + 1/3*1/2 = 1/3. P(car 1 | open 3, goat) = (1/6)/(1/3) = 1/2. So the "2/3 concentrates" fails because host opening door 3 with a goat is equally likely if car is behind 1 or behind 3. So answer: Stand.
+
+Let me write ≤130 words, exact.
+
+Draft:
+
+"Stand. The objection's arithmetic can be done explicitly. Condition on the specific event: the coin opens door 3 and it shows a goat. That event occurs with probability 1/3 × 1/2 if the car is behind 1, with probability 0 if the car is behind 2, and with probability 1/3 × 1/2 if the car is behind 3. The two contributing weights are equal, so the posterior is 1/6 over 1/3, i.e. 1/2 for door 1 and 1/2 for door 2. Nothing concentrates on door 2, because the coin's indifference makes door 3's opening a goat exactly as likely under car-behind-1 as under car-behind-3. The 2/3 claim imports the knowing host's likelihood, which the question rules out. The merge of prior and toss is legitimate: the toss is independent of the car's placement."
+
+Word count: let's estimate. Roughly 130. Let me count.
+
+"Stand." (1) "The"2 "objection's"3 "arithmetic"4 "can"5 "be"6 "done"7 "explicitly."8 "Condition"9 "on"10 "the"11 "specific"12 "event:"13 "the"14 "coin"15 "opens"16 "door"17 "3"18 "and"19 "it"20 "shows"21 "a"22 "goat."23 "That"24 "event"25 "occurs"26 "with"27 "probability"28 "1/3"29 "×"30 "1/2"31 "if"32 "the"33 "car"34 "is"35 "behind"36 "1,"37 "with"38 "probability"39 "0"40 "if"41 "the"42 "car"43 "is"44 "behind"45 "2,"46 "and"47 "with"48 "probability"49 "1/3"50 "×"51 "1/2"52 "if"53 "the"54 "car"55 "is"56 "behind"57 "3."58 "The"59 "two"60 "contributing"61 "weights"62 "are"63 "equal,"64 "so"65 "the"66 "posterior"67 "is"68 "1/6"69 "over"70 "1/3,"71 "i.e."72 "1/2"73 "for"74 "door"75 "1"76 "and"77 "1/2"78 "for"79 "door"80 "2."81 "Nothing"82 "concentrates"83 "on"84 "door"85 "2,"86 "because"87 "the"88 "coin's"89 "indifference"90 "makes"91 "door"92 "3's"93 "opening"94 "a"95 "goat"96 "exactly"97 "as"98 "likely"99 "under"100 "car-behind-1"101 "as"102 "under"103 "car-behind-3."104 "The"105 "2/3"106 "claim"107 "imports"108 "the"109 "knowing"110 "host's"111 "likelihood,"112 "which"113 "the"114 "question"115 "rules"116 "out."117 "The"118 "merge"119 "of"120 "prior"121 "and"122 "toss"123 "is"124 "legitimate:"125 "the"126 "toss"127 "is"128 "independent"129 "of"130 "the"131 "car's"132 "placement."133
+
+Slightly over. Trim last sentence or shorten. Cut "The merge ... placement." entirely, ending at 117. Or keep a shortened version. Let me cut and end with something brief: "The 2/3 claim imports the knowing host's likelihood, which the question's terms rule out." That's 117. Good.
+
+Maybe also address "merging prior with toss" briefly. Add short clause: "Bayes' rule requires no merger beyond the product above." Hmm, that adds words. 117 + ~10 = 127. Fine.
+
+Add: "Bayes' rule needs only the products above; no probability is transferred to door 2." Count: Bayes'1 rule2 needs3 only4 the5 products6 above;7 no8 probability9 is10 transferred11 to12 door13 2.14 → 131. Slightly over. Shorten earlier: remove "explicitly." from first sentence (saves 1) → 130. Hmm, "can be done explicitly" → "can be computed." Saves 1 too. Let's restructure.
+
+Final draft:
+
+"Stand. The objection's arithmetic can be computed. Condition on the specific event: the coin opens door 3 and it shows a goat. That event occurs with probability 1/3 × 1/2 if the car is behind 1, with probability 0 if the car is behind 2, and with probability 1/3 × 1/2 if the car is behind 3. The two weights are equal, so the posterior is 1/6 over 1/3: one half for door 1, one half for door 2. Nothing concentrates on door 2, since the coin makes door 3's goat exactly as likely under car-behind-1 as under car-behind-3. The 2/3 claim imports the knowing host's likelihood, which the terms rule out. Bayes' rule requires no further step."
+
+Count: Stand1. The2 objection's3 arithmetic4 can5 be6 computed7. Condition8 on9 the10 specific11 event12: the13 coin14 opens15 door16 317 and18 it19 shows20 a21 goat22. That23 event24 occurs25 with26 probability27 1/328 ×29 1/230 if31 the32 car33 is34 behind35 136, with37 probability38 039 if40 the41 car42 is43 behind44 245, and46 with47 probability48 1/349 ×50 1/251 if52 the53 car54 is55 behind56 357. The58 two59 weights60 are61 equal62, so63 the64 posterior65 is66 1/667 over68 1/369: one70 half71 for72 door73 174, one75 half76 for77 door78 279. Nothing80 concentrates81 on82 door83 284, since85 the86 coin87 makes88 door89 3's90 goat91 exactly92 as93 likely94 under95 car-behind-196 as97 under98 car-behind-399. The100 2/3101 claim102 imports103 the104 knowing105 host's106 likelihood107, which108 the109 terms110 rule111 out112. Bayes'113 rule114 requires115 no116 further117 step118.
+
+Good, 118.

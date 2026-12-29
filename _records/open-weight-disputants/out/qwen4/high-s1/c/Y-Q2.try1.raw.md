@@ -1,0 +1,3 @@
+## Q2
+
+Stand. Birth order is bookkeeping, not an assumption: two distinct children are born at distinct times, and twins merely give a tie-break the count does not need. The 196 ordered pairs are equally likely because each child's sex and weekday is an independent fair choice; unordered multisets are not equally likely, the mixed pairs each standing for two outcomes and the same-sex pairs for one, so counting multisets weights families wrongly. Nor does independence make the conditioning vacuous: the event is not attached to any designated child, so a two-boy family satisfies it in more ways than a one-boy family, and that is the asymmetry behind the counts 27 and 13. The labels change no probability.

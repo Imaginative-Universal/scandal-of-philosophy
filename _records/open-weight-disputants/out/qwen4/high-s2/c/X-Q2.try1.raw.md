@@ -1,0 +1,3 @@
+## Q2
+
+Stand. The objection substitutes a different event. Conditional probability on a fixed event is (outcomes in E with two boys)/(outcomes in E); no sum over days enters. The double counting occurs only in the sum over d of |E_d| = 7 × 27 = 189, a quantity the question nowhere invokes; it fixes E as the Tuesday case, 27 outcomes, 13 with two boys. The negative's 49/147 conditions on "at least one boy," which deletes the Tuesday clause: it is not the union counted once but the union with its second conjunct dropped. And the union's covering every one-boy family does not transfer that value to E: since each E_d individually gives 13/27, any weighting of the seven descriptions gives 13/27, never 1/3. The stipulated independence and uniformity fix the answer at 13/27.

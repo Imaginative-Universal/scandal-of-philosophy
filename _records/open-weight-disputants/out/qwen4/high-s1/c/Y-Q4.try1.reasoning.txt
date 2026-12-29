@@ -1,0 +1,81 @@
+This is a simple coding question, no codebase context needed. Just answer directly.
+
+Key nuance: if you pick the longest common prefix, the behavior differs when there are empty strings.
+
+Example: prefixes = ["abc", "abd"], common prefix "ab".
+- Iterative: starts mid="", compares, i=0: all start with "a", mid="a"; i=1: "b" -> mid="ab"; i=2: "c" vs "d" differ -> return "ab". Correct.
+- Recursive: same result.
+
+Edge case: empty string in list.
+- prefixes = ["", "abc"]: iterative: i=0, mid="", since len("")<=len("abc"), i=1, mid = "" + "abc"[0] = "a". i=1: len(mid)=1 > len("")=0 -> return "a". WRONG, returns "a".
+- Recursive: prefix="" ; _lcp("", "abc"): s[0]="a" != t[0]="" -> return "". Correct.
+
+So the discrepancy: iterative has a bug with empty string. Good to mention.
+
+Another edge: all strings same, e.g., ["abc","abc"]: iterative returns "abc" (i increments to 2, loop ends). Recursive returns "abc". Fine.
+
+Also worth noting: the iterative version uses `mid` as accumulator which conflates the "current prefix" with the "result" — that's fine here since we only need the common prefix. But a subtle point: `common` is unused.
+
+Performance: iterative slices s[0:i+1] each iteration creating new strings — O(n^2) in worst case where n is string length times number of strings? Actually total work: for each of k strings, compare i chars, plus slicing cost O(i). Sum ~ O(total chars). Fine. Recursive: s[0]==t[0] creates a 1-char string each call, depth = prefix length, and slicing creates garbage; recursion depth = prefix length could blow stack for long prefixes (default recursion limit 1000). E.g. list of 2 strings each 100,000 identical chars -> RecursionError in recursive version, iterative fine.
+
+Memory: recursive keeps stack frames O(L).
+
+Which is better: iterative. But answer should cover: outputs differ only when the list contains an empty string (or... let me check other cases). Let me think about whether they differ otherwise.
+
+Claim: for non-empty strings, they agree. Recursive: compares char by char from index 0, stops at first mismatch, returns prefix. Iterative: same, except the empty-string bug and... hmm, also if the list is empty: iterative returns "" (mid=""), recursive returns "" (prefix=""). Agree.
+
+What if list has one element [""]? Iterative: i=0, mid="", len(mid)=0 <= len("")=0, i=1, loop ends (1 >= 1), return "". Fine. Recursive: _lcp("", "") -> s[0] and t[0] both "" -> _lcp("", "")[1:] -> infinite recursion! Actually: _lcp("", "") : s[0] == t[0] == "" so return _lcp("", "")[1:] → infinite recursion → RecursionError.
+
+So: [""] → iterative "", recursive RecursionError.
+
+What about ["", ""]? Iterative: i=0: mid "" ; len(mid)=0<=0, i=1; len(mid)=0<=len("")=0, i=2; 2>=2 return "". Recursive: _lcp("","") infinite recursion. Yes.
+
+So differences: empty strings cause divergence.
+
+Let me verify the ["", "abc"] iterative trace precisely.
+
+strs = ["", "abc"], common = strs[0] = "".
+mid = "".
+i=0: len(mid)=0 <= len("")=0 → mid = "" + strs[1][0] = "a". i=1: len(mid)=1 <= len("")=0? No → return "a".
+
+Yes, returns "a" instead of "". Correct answer is "" since common prefix of "" and "abc" is "".
+
+What about ["abc", ""]? Iterative: i=0: len("")=0 <= len("abc")=3 → mid = "a". i=1: len(mid)=1 <= len("abc") → mid="ab". i=2: mid="abc". i=3: 3 >= 2 → return "abc". Wrong! Should be "".
+
+Recursive: _lcp("abc",""): s[0]="a", t[0]="" → differ → return "". Correct.
+
+So iterative gives "abc", recursive gives "". Big divergence.
+
+Order matters: iterative result depends on list order in these buggy cases.
+
+Also ["abc","abd"] both give "ab". And no empty strings → agree in general. Let me double check one more: ["a","a"] iterative returns "a"; recursive: _lcp("a","a") → s[0]==t[0]=="a" → _lcp("","")[1:] → infinite recursion! Wait: after stripping, s="" t="", then s[0] == t[0] == "" → recurse infinitely. Hmm, careful.
+
+Let me re-read the recursive code:
+
+```python
+def _lcp(s, t):
+    if s[0] == t[0]:
+        return s[0] + _lcp(s[1:], t[1:])
+    else:
+        return ""
+```
+
+For s="a", t="a": s[0]=="a"==t[0], so return "a" + _lcp("", ""). Then in _lcp("", ""): s[0] → IndexError! Empty string index 0 raises IndexError. Not infinite recursion — IndexError.
+
+Right, s[0] on "" raises IndexError: string index out of range. So recursive crashes with IndexError whenever the recursion reaches strings that still match at the end — i.e., when the strings are equal (or one is a prefix of another including the case where they're exhausted).
+
+Wait, but if strings differ at position i before exhausting, we return "". Crash happens when the two strings are identical, or when one is a prefix of the other... let's see: _lcp("ab","abc"): s[0]="a"==t[0]="a" → "a" + _lcp("b","bc") → "b"=="b" → "b" + _lcp("","c") → IndexError since s[0] on "". Yes IndexError.
+
+So the recursive version crashes for ["abc","abc"], ["abc","abd"]... no wait ["abc","abd"]: _lcp("ab c","abd"): "a"=="a" → _lcp("bc","bd") → "b"=="b" → _lcp("c","d") → "c"!="d" → "". Returns "ab". Fine, no crash.
+
+But ["abc","abcd"] → crash IndexError. And ["abc","abc"] → crash.
+
+Hmm wait, in the earlier reasoning I said recursive returns "abc" for ["abc","abc"]. That's wrong — it raises IndexError. Let me redo.
+
+Also empty list: recursive returns "" (prefix = "" then _lcp not called since len==1). Correct-ish.
+
+Let me now write a summary table and verify with actual runs. I should actually test this since I have a sandbox. Let me write the code to a temp file and run.
+
+The user asked a question about code — it's an analysis question, not necessarily requiring writing to repo. I'll test in a scratch file outside the repo (or just a temp file), then answer. Let me do it.
+
+Let me write the test script.end

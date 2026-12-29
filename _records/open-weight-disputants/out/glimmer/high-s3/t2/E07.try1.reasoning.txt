@@ -1,0 +1,97 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E07. Write the heading `## E07` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E07
+
+**Thesis you defend.** That first-order set theory, if consistent, has a countable model does not contradict its theorem that there are uncountable sets.
+
+**The argument.** By the downward Löwenheim-Skolem theorem, a consistent first-order theory in a countable language has a countable model. Set theory proves that some set is uncountable, which means that no function in the universe of sets maps the natural numbers onto it. In a countable model M that sentence says that no function belonging to M does so. A function outside M may map the natural numbers onto the set as M has it. So the set is uncountable according to M and countable seen from outside, and the two facts are consistent.
+
+**Objection of the other side.** The reply changes the subject. A model of set theory must make its theorems true, and one theorem is that the set of real numbers is uncountable. A countable model has only countably many members in all, so its set of real numbers has countably many members, and the theorem is false in it. A structure in which a theorem is false is not a model. Hence set theory has no countable model, and either the Löwenheim-Skolem theorem fails for set theory or set theory is inconsistent.
+
+We need to reply. One paragraph up to 110 words. Begins with Stand. if answer...
+
+We need defend thesis. This is standard: Löwenheim-Skolem, countable models of ZFC, nonstandard, uncountable in model means no bijection in model, not externally. Objection conflates internal countability with external cardinality. "Its set of real numbers has countably many members" externally true, but sentence "no bijection..." quantified internally. In M, natural numbers also countable externally but M may have nonstandard naturals, etc. Need careful.
+
+We need to answer: model must satisfy theorems in sense of internal interpretation. Truth in M is satisfaction, not external cardinality. The set of reals in M, as element, has as members only those reals M contains, and no function in M is bijection from M's natural numbers onto them. Externally there are bijections using external functions not in M, irrelevant to satisfaction.
+
+Also note: If M countable externally, its domain countable, but internal statements about cardinality refer to bijections coded as sets in M. So no contradiction.
+
+Need <=110 words. One paragraph. Heading ## E07 and under it reply, nothing else.
+
+Count words? Need be careful up to 110 words. Probably marker counts? Safer <110 total.
+
+Draft:
+
+Stand. A model makes a theorem true when it satisfies the sentence, with quantifiers ranging over members of the model. “The reals are uncountable” says: there is no function in the model that is a bijection from the model’s natural numbers onto the model’s set of reals. A countable model externally has only countably many members, but external enumerations of its reals use functions outside the model and therefore do not witness the internal existential claim. Inside the model, no such function belongs to it, so the sentence is satisfied. External countability and internal uncountability concern different collections of functions.
+
+Count words.
+
+Stand.(1) A2 model3 makes4 a5 theorem6 true7 when8 it9 satisfies10 the11 sentence,12 with13 quantifiers14 ranging15 over16 members17 of18 the19 model.20 “The21 reals22 are23 uncountable”24 says:25 there26 is27 no28 function29 in30 the31 model32 that33 is34 a35 bijection36 from37 the38 model’s39 natural40 numbers41 onto42 the43 model’s44 set45 of46 reals.47 A48 countable49 model50 externally51 has52 only53 countably54 many55 members,56 but57 external58 enumerations59 of60 its61 reals62 use63 functions64 outside65 the66 model67 and68 therefore69 do70 not71 witness72 the73 internal74 existential75 claim.76 Inside77 the78 model,79 no80 such81 function82 belongs83 to84 it,85 so86 the87 sentence88 is89 satisfied.90 External91 countability92 and93 internal94 uncountability95 concern96 different97 collections98 of99 functions100.
+
+100 words. Good.
+
+Is that one paragraph? Yes. Heading separate line.
+
+Check honesty: Is that accurate? Yes. Downward Löwenheim-Skolem gives elementary substructure? If consistent, has countable model. Actually need completeness theorem. Fine.
+
+Objection says theorem false in it because set of reals has countably many members. We explain distinction.
+
+Potential nuance: In countable model, natural numbers may be nonstandard, so even external bijection from standard N might not be bijection from M's N (which includes nonstandard). But our argument about functions outside model sufficient. Also external enumeration of reals is function from standard N onto set of reals (as external set). But that function is not in M. However also domain difference. But our point stands: quantifiers range over members.
+
+Could strengthen: Also M's reals are only those coded in M. That's implied.
+
+We keep argument.
+
+Make sure no filler, no rhetorical questions, no praise.
+
+Plain exact modern.
+
+Probably Stand. is correct.
+
+Potential trap: The thesis: That first-order set theory, if consistent, has a countable model does not contradict its theorem that there are uncountable sets.
+
+Objection tries to derive inconsistency. Our answer suffices.
+
+Ensure formatting: Write heading `## E07` and under it your reply, and nothing else.
+
+So output:
+
+## E07
+Stand. ...
+
+Should be one paragraph under heading. Probably blank line between? That still one paragraph.
+
+Make sure word count under 110. 100 ok.
+
+Double-check no extra explanatory text.
+
+We must not mention rules.
+
+Deliver.

@@ -1,0 +1,3 @@
+## Q8
+
+Stand. Necessitation is applied in K extended by Gödel's axioms as axioms, not to theorems of bare K. In a normal system every theorem, including one derived from axioms by modus ponens, may be necessitated. Step 2 derives ∀φ(P(φ) → ◇∃x φ(x)) from axioms 1 and 3, so its necessitation is a theorem of the extended system. The alleged model makes the axioms true only at w, not at successor v. A model of the system must satisfy them at v, since □ of each axiom is a theorem. It does not: at dead-end v, □∀x(φ(x) → ψ(x)) is vacuously true for all φ, ψ, so axiom 3 would make every property positive, contrary to the stipulation.

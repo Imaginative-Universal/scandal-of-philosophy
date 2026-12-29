@@ -1,0 +1,64 @@
+## Q1
+
+I'm the negative: switching does not gain. The objection claims the 2/3 concentrates on door 2 when host opens door 3 showing a goat.
+
+Let me compute properly. Host opens door 3 at random. Given goat shown:
+
+- Car behind 1 (1/3): coin picks 2 or 3 with 1/2. Opened 3: probability 1/3 × 1/2 = 1/6.
+- Car behind 2 (1/3): coin picks 3 with 1/2 → opened 3, shows car. Not observed.
+- Car behind 3 (1/3): coin picks 3 → shows car. Not observed.
+
+So conditioned on opened door 3 showing a goat, car behind 1 with probability 1 (given it shows a goat, the only possible case is car behind 1)! Wait: cases where door 3 is opened and shows a goat: car behind 1, coin picks 3. That's it. Car behind 2, opened 3 → shows car. Car behind 3, opened 3 → shows car. So conditioning on "host opened door 3 and it showed a goat," the probability the car is behind door 1 is 1.
+
+Hmm, so conditioned on the specific door 3 opened showing a goat, switching loses with certainty! So P(keep) = 1, P(switch) = 0.
+
+So the objection is wrong in a strong way: conditioning on a specific door showing a goat gives door 1 probability 1, not 1/2. So the affirmative's claim that door 1 keeps 1/3 and 2/3 concentrates on door 2 is a flat error — it's importing the knowing host's rule that the opened door carries zero probability.
+
+So I should answer: Stand. And explain: the affirmative's move is exactly the Monty Hall assumption smuggled in. Under the ignorant host, an opened door showing a goat is evidence favoring the kept door, not neutral evidence.
+
+Let me verify the four-case computation is consistent: conditioned on some goat shown, P(keep) = 1/2, P(switch) = 1/2. By symmetry P(keep | door 2 opened goat) = P(keep | door 3 opened goat) = 1/2? Wait — but I just computed P(keep | door 3 opened, goat) = 1. That contradicts.
+
+Hmm. Let me redo. Careful: conditional on the event "host opened door 3 AND it shows a goat."
+
+Actually wait. The event "door 3 opened and shows a goat" — the prior probability: car behind 1, coin opens 3: 1/6. Car behind 2, coin opens 3: shows car. Car behind 3, coin opens 3: shows car. So yes, probability of that event is 1/6 and within it car behind 1 with probability 1.
+
+And event "door 2 opened and shows goat": car behind 1, coin opens 2: 1/6. Car behind 2, coin opens 2: shows car. So also probability 1, car behind 1.
+
+Then "some door opened shows goat" = union, probability 1/3, and within it car behind 1 with probability 1. But my opening said the four cases (a),(b),(d),(e) — case (d) is car behind 2, opens 3, goat. Wait: car behind 2, host opens 3 → shows the goat behind door 3? No — car is behind door 2, so door 3 has a goat! Opening door 3 shows a goat. Yes! I made an error above.
+
+Right: car behind 2, doors 1 and 3 have goats. Host opens door 3 → goat. Car behind 3, host opens 2 → goat.
+
+Let me redo the six cases:
+- Car 1: goat behind 2,3. Coin opens 2 → goat (a); opens 3 → goat (b).
+- Car 2: goat behind 1,3. Coin opens 2 → car (c); opens 3 → goat (d).
+- Car 3: goat behind 1,2. Coin opens 2 → goat (e); opens 3 → car (f).
+
+Good, matches the opening. Now condition on door 3 opened showing a goat: (b) car 1, prob 1/6; (d) car 2, prob 1/6. Total 1/3, each 1/2. So P(keep) = 1/2, P(switch) = 1/2. Good — my opening was right; my re-derivation was wrong because I forgot door 1 also has a goat.
+
+So conditioned on any specific door opened with a goat, keep and switch are each 1/2. So the objection's claim fails: conditioning on a specific door still yields 1/2, and the affirmative's "2/3 concentrates on door 2" is the Monty Hall conclusion which requires the host to be constrained to avoid the car.
+
+Now the reply: I answer Stand, correcting the affirmative. Key point: the affirmative's step assumes door 1's 1/3 is untouched and 2/3 redistributes onto door 2. But under an ignorant host, the observation is not independent of the location of the car in that way: P(host opens door 3 with goat | car behind 2) = 1/2 while P(host opens door 3 with goat | car behind 1) = 1/2, and P(open 3 with goat | car behind 3) = 0. So the likelihoods for doors 1 and 2 are equal (1/2 each), priors equal 1/3, so posterior odds 1:1 — 1/2 each. The 2/3 mass on {2,3} does not concentrate on door 2 because the observation is not guaranteed when the car is behind door 2's neighbor... let me phrase it precisely: door 2's chance of the observation is not raised relative to door 1's. Actually the reason: had the car been behind door 3, the coin would have shown a car half the time; the observation is evidence against door 3, not for door 2. Door 3 goes to 0, and the remaining 2/3 splits evenly.
+
+Also note the affirmative's own demand supports us: conditioning on the specific door, which they insist on, still gives 1/2. So their objection either way doesn't help.
+
+Let me write ~125 words.
+
+Draft:
+
+"Stand. The objection concedes the wrong point. Conditioning on the specific door does not yield 2/3 for door 2. Let E be 'the host opened door 3 and it showed a goat.' P(E | car 1) = 1/2, P(E | car 2) = 1/2 (door 3 holds a goat), P(E | car 3) = 0. With equal priors, the posteriors for doors 1 and 2 are equal, 1/2 each. The affirmative's step imports the knowing host's constraint: in Monty Hall, P(no goat from door 3 | car 2) = 0 forces the 2/3 onto door 2. Here no such constraint exists; E is equally likely if the car is behind door 1 or door 2. The 2/3 mass on doors 2 and 3 splits evenly between them, and door 1 stays at 1/2."
+
+Wait, careful phrasing: the mass splits so door 1 and door 2 each get 1/2. Let me say: door 3 is eliminated, and the remaining weight divides evenly between doors 1 and 2.
+
+Count words roughly. Fine.
+
+Also should mention: whichever door opened, same. Good.
+
+Let me finalize under 130 words.
+
+Count: "Stand.(1) The(2) objection(3) concedes(4) the(5) wrong(6) point.(7) Conditioning(8) on(9) the(10) specific(11) door(12) does(13) not(14) yield(15) 2/3(16) for(17) door(18) 2.(19) Let(20) E(21) be(22) 'the(23) host(24) opened(25) door(26) 3(27) and(28) it(29) showed(30) a(31) goat.'(32) P(E|car(33) 1)(34) =(35) 1/2,(36) P(E|car(37) 2)(38) =(39) 1/2,(40) since(41) door(42) 3(43) then(44) holds(45) a(46) goat,(47) and(48) P(E|car(49) 3)(50) =(51) 0.(52) With(53) equal(54) priors(55) the(56) posteriors(57) for(58) doors(59) 1(60) and(61) 2(62) are(63) equal,(64) 1/2(65) each.(66) The(67) objection's(68) step(69) imports(70) the(71) knowing(72) host's(73) constraint:(74) there,(75) P(shows(76) goat(77) from(78) door(79) 3(80) | car(81) 2)(82) = 1,(83) so(84) the(85) 2/3(86) lands(87) on(88) door(89) 2.(90) Here(91) no(92) such(93) constraint;(94) E(95) is(96) as(97) likely(98) if(99) the(100) car(101) is(102) behind(103) door(104) 1(105) as(106) if(107) it(108) is(109) behind(110) door(111) 2.(112) Door(113) 3(114) is(115) eliminated(116) and(117) the(118) remaining(119) weight(120) divides(121) evenly(122) between(123) doors(124) 1(125) and(126) 2.(127) Whatever(128) door(129) opened,(130) the(131) same.(132)
+
+Slightly over. Trim: drop "Whatever door opened, the same." That's fine — 127.
+
+Actually I could keep a short version. Let me trim elsewhere: "Let E be 'the host opened door 3 and it showed a goat.'" Fine.
+
+Final answer.

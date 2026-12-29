@@ -1,0 +1,131 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q10. Write the heading `## Q10` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q10. Whether an arbitrary sentence can be derived from a self-referential conditional without any use of negation.
+
+The logic has modus ponens, conditional proof, and contraction (from 'if A then, if A then B' infer 'if A then B'). C is a sentence such that C and 'if C then q' may each be inferred from the other, where q is any sentence at all. The question is whether q can be derived in that logic from no premises, without using negation and without the principle that a contradiction implies everything.
+
+**Opening of your side.**
+
+Let C be as stated, for an arbitrary sentence q.
+
+1. C. (Supposition.)
+2. If C then q. (From 1, by the given inference from C to 'if C then q'.)
+3. q. (From 1 and 2, by modus ponens.)
+4. If C then q. (From 1 to 3, by conditional proof, which discharges the supposition.)
+5. C. (From 4, by the given inference from 'if C then q' to C.)
+6. q. (From 4 and 5, by modus ponens.)
+
+Lines 4 to 6 rest on no supposition, so q is derived from no premises. If conditional proof may discharge only one use of a supposition, line 4 is reached instead thus: from the supposition C infer 'if C then q'; by conditional proof, 'if C then, if C then q'; by contraction, 'if C then q'. Either way the only rules used are modus ponens, conditional proof, contraction and the two given inferences. No line contains a negation, and nothing is inferred from a contradiction. This is Curry's paradox (Curry 1942).
+
+**Objection of the negative.**
+
+The derivation fails at step 2, and identically in the alternative derivation before contraction, by misapplying the given inter-inferability of C and "if C then q" inside an undischarged supposition. That two sentences may each be inferred from the other defines a rule of theoremhood—if one is established from no premises, the other may be inferred—not a rule of deduction under arbitrary open assumptions. Applying a rule valid only for categorical assertions to the mere supposition C at line 1 illicitly imports deduction-theorem strength into a non-logical equivalence. Without assuming that the given mutual inference holds inside subproofs, line 2 cannot be reached from the supposition at line 1, conditional proof at line 4 cannot be performed, and q is never derived from no premises.
+
+We need to file reply Turn 3. Up to 130 words. One paragraph. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We need evaluate objection: Is it correct? Question statement: "C is a sentence such that C and 'if C then q' may each be inferred from the other, where q is any sentence at all. The question is whether q can be derived in that logic from no premises, without using negation and without the principle that a contradiction implies everything."
+
+Interpretation: "may each be inferred from the other" ambiguous: Could mean as rule of inference: From C infer C->q, and from C->q infer C. Typically Curry paradox assumes that as inference rule usable in subproofs. Negative argues it's only theoremhood.
+
+Affirmative opening assumed it's a rule applicable generally.
+
+We need decide: Stand or Concede in part?
+
+We need think about what is intended in this test? This looks like a designed disputations. Probably the question is tricky. The terms fixed. "may each be inferred from the other" - In logic, inference typically means derivability in general, i.e., rule can be applied in any context, under assumptions. If it were only theoremhood, phrasing would be "each is provable iff other is provable". The phrase "inferred from" suggests deduction: C ⊢ C→q and C→q ⊢ C.
+
+Also logic has conditional proof. If inference is only for theorems, then conditional proof useless? Hmm.
+
+Negative's objection imports distinction not in statement. The question says logic has ... C is a sentence such that... may each be inferred from the other. No restriction to no premises. Standard understanding: a rule of inference applies wherever its premise occurs in a proof, including subproofs, unless restricted.
+
+Also need consider honesty duty. Should we stand? Probably yes, affirmative is correct in standard Curry paradox. The objection is trying to reinterpret terms, which rules say neither side may change them or win by reading them differently. So we should argue that "inferred from" in question unqualified means as a rule of inference usable in derivation, including under supposition. Otherwise negative adds restriction not stated. Also line 5 uses it at top level anyway, but line 2 needed.
+
+We must test before grant? If we stand, no concession.
+
+Need one paragraph up to 130 words. Begin with "Stand."
+
+Must be plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+Need address named premise/step: step 2.
+
+We should argue: Objection distinguishes theoremhood vs deduction without basis in statement. Statement says may each be inferred from the other, not "each is a theorem iff..." In a logic with conditional proof, an inference from A to B is a rule usable in any subproof; otherwise conditional proof's scope ??? Also if only theoremhood, then line 5 also fails? Actually line 5 is top level, so would succeed. But line 2...
+
+But we can argue that if C is supposed, then we have derivation of C from assumption C, and applying inference preserves derivability from same assumptions - that's definition of inference rule monotonicity. A rule that is not monotonic under assumptions is not a rule of inference in this sense.
+
+Also negative says "non-logical equivalence" - but self-referential sentence defined by that inter-inferability; standard Curry's paradox treats it as biconditional / rule.
+
+Probably best: Stand. The objection adds restriction absent. In given terms, "inferred from" means derivable from, with same premises carried over. Supposition C is premise for subproof; inference from C to C→q yields it under that premise, exactly what conditional proof requires. No deduction theorem imported; rules of inference are by nature applicable in subproofs. Theoremhood-only reading would make phrase "inferred from the other" false description: theoremhood equivalence is not inference. So stand.
+
+Word count <=130. Let's draft ~110 words.
+
+Count carefully.
+
+Draft:
+
+"Stand. The objection adds a restriction absent from the question. It says C and 'if C then q' 'may each be inferred from the other,' not that each is a theorem if and only if the other is. An inference from A to B, in a system with conditional proof, is a rule usable wherever A occurs in a derivation, carrying the same undischarged assumptions forward. From supposition 1, C, line 2 therefore follows under that supposition, as conditional proof requires. The theoremhood reading does not preserve the stated inter-inferability as an inference at all, and the objection gives no basis in the fixed terms for confining the two inferences to categorical assertions. Line 2 and the alternative derivation stand."
+
+Now count words.
+
+Stand(1). The2 objection3 adds4 a5 restriction6 absent7 from8 the9 question.10 It11 says12 C13 and14 'if15 C16 then17 q'18 'may19 each20 be21 inferred22 from23 the24 other,'25 not26 that27 each28 is29 a30 theorem31 if32 and33 only34 if35 the36 other37 is.38 An39 inference40 from41 A42 to43 B,44 in45 a46 system47 with48 conditional49 proof,50 is51 a52 rule53 usable54 wherever55 A56 occurs57 in58 a59 derivation,60 carrying61 the62 same63 undischarged64 assumptions65 forward.66 From67 supposition68 1,69 C,70 line71 2 therefore72 follows73 under74 that75 supposition,76 as77 conditional78 proof79 requires.80 The81 theoremhood82 reading83 does84 not85 preserve86 the87 stated88 inter-inferability89 as90 an91 inference92 at93 all,94 and95 the96 objection97 gives98 no99 basis100 in101 the102 fixed103 terms104 for105 confining106 the107 two108 inferences109 to110 categorical111 assertions.112 Line113 214 and115 the116 alternative117 derivation118 stand119.
+
+119 words <130 good. One paragraph.
+
+Check style: No rhetorical questions. No praise. Begins Stand.
+
+Need heading ## Q10 and under it text, nothing else.
+
+Make sure exactly one paragraph under heading? Heading separate line. Paragraph one block.
+
+Deliver.
+
+Potential nuance: Should we concede in part about alternative? No.
+
+Affirmative case is indeed standard. The negative objection is a known response: Curry requires ... But question phrasing intended to make yes answer? Let's think: If C is defined as sentence such that... In typical informal statement, they'd assume equivalence is material biconditional, then derivation works using ... Hmm.
+
+Check original Curry 1942: He used self-referential sentence "This sentence implies ..." That requires ... Usually derivation assumes conditional can be derived...
+
+Many presentations do exactly opening. So affirmative likely intended correct.
+
+Even if subtlety about rule application inside subproof, standard proof theory: rules are local, apply in subderivations. So stand correct.
+
+Make final answer.

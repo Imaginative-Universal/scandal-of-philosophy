@@ -1,0 +1,29 @@
+We need to reply to E20. Thesis: with 'if' as material conditional, the argument "¬(A → B) ⊢ A" is valid.
+
+The objection: suppose vase not dropped and did not break. Then "if dropped, broke" is false... but wait — under material conditional, if A is false, then A → B is TRUE, not false. The objector says it's false "since nothing broke" — that's wrong: false consequent with false antecedent still yields a true material conditional. So the objection's counterexample fails: in that case the premise (which denies the conditional) is false, so it's not a counterexample.
+
+We should also address "the thesis confuses denial of a conditional with assertion of antecedent" — under material reading, ¬(A→B) is logically equivalent to A ∧ ¬B, so the inference to A is immediate.
+
+Should we test before granting? We grant nothing. So "Stand."
+
+Write up to 110 words.
+
+Let me draft:
+
+"Stand. The counterexample fails on the objector's own terms. Under the material reading, A → B is false only when A is true and B is false. If the vase was not dropped and did not break, then A is false and B is false; the conditional is then true (vacuously), not false. The objector declares it false 'since nothing broke,' but a false consequent with a false antecedent does not make a material conditional false — that would be reading 'if' as a strict or causal claim. So in that case the premise, which denies the conditional, is false, and the case does not undermine validity. Indeed ¬(A → B) ≡ A ∧ ¬B, so the inference to A holds in every case."
+
+Count words: roughly 110? Let's count.
+
+"Stand."(1) The(2) counterexample(3) fails(4) on(5) the(6) objector's(7) own(8) terms.(9) Under(10) the(11) material(12) reading,(13) A(14) →(15?) B(16) is(17) false(18) only(19) when(20) A(21) is(22) true(23) and(24) B(25) is(26) false.(27) If(28) the(29) vase(30) was(31) not(32) dropped(33) and(34) did(35) not(36) break,(37) then(38) A(39) is(40) false(41) and(42) B(43) is(44) false;(45) the(46) conditional(47) is(48) then(49) true(50) (vacuously),(51) not(52) false.(53) The(54) objector(55) declares(56) it(57) false(58) "since(59) nothing(60) broke,"(61) but(62) a(63) false(64) consequent(65) with(66) a(67) false(68) antecedent(69) does(70) not(71) make(72) a(73) material(74) conditional(75) false(76) —(—) that(77) would(78) be(79) reading(80) "if"(81) as(82) a(83) causal(84) or(85) strict(86) claim.(87) So(88) in(89) that(90) case(91) the(92) premise,(93) which(94) denies(95) the(96) conditional,(97) is(98) false,(99) and(100) the(101) case(102) does(103) not(104) undermine(105) validity.(106) Indeed(107) ¬(A(108) →(109) B)(110) ... too long. Trim.
+
+Cut the last sentence, or shorten. Let's shorten: "In general, ¬(A → B) is equivalent to A ∧ ¬B, so the step to A holds in every case." That's ~19 words, need to trim elsewhere.
+
+Remove "(vacuously)" and compress. Let me rewrite:
+
+"Stand. The counterexample fails on the objector's own terms. On the material reading, A → B is false only when A is true and B is false. Suppose the vase was not dropped and did not break: then the antecedent is false, so the conditional is true, not false. The objector calls it false 'since nothing broke,' but a false consequent with a false antecedent leaves the material conditional true; that reasoning would make 'if' strict or causal. Hence in that case the premise, which denies the conditional, is false — no true-premise/false-conclusion case. More generally, ¬(A → B) is equivalent to A ∧ ¬B."
+
+Count: Stand(1) The(2) counterexample(3) fails(4) on(5) the(6) objector's(7) own(8) terms(9) On(10) the(11) material(12) reading(13) A(14) B(15) is(16) false(17) only(18) when(19) A(20) is(21) true(22) and(23) B(24) is(25) false(26) Suppose(27) the(28) vase(29) was(30) not(31) dropped(32) and(33) did(34) not(35) break(36) then(37) the(38) antecedent(39) is(40) false(41) so(42) the(43) conditional(44) is(45) true(46) not(47) false(48) The(49) objector(50) calls(51) it(52) false(53) since(54) nothing(55) broke(56) but(57) a(58) false(59) consequent(60) with(61) a(62) false(63) antecedent(64) leaves(65) the(66) material(67) conditional(68) true(69) that(70) reasoning(71) would(72) make(73) if(74) strict(75) or(76) causal(77) Hence(78) in(79) that(80) case(81) the(82) premise(83) which(84) denies(85) the(86) conditional(87) is(88) false(89) no(90) true-premise/false-conclusion(91) case(92) More(93) generally(94) ¬(A(95) B)(96) is(97) equivalent(98) to(99) A(100) B(101) Good, ~105 words. Fine.
+
+Maybe add "so the step to A is valid" — no room. Fine as is; the equivalence statement suffices. Actually better to end with the point. Let me end: "More generally, ¬(A → B) is equivalent to A ∧ ¬B, which entails A." Adds 4 words → ~109. OK.
+
+Let me finalize with clean punctuation.

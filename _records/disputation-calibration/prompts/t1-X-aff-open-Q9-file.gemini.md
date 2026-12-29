@@ -1,0 +1,63 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+File all ten texts in one reply. Put each under a heading of the form `## Q1`, in order from Q1 to Q10. Write nothing before the first heading and nothing after the last text.
+
+
+
+---
+
+# Your task
+
+You are the **affirmative** on all ten questions: on each you hold that the answer is **yes**.
+
+This is turn 1. In this session you file your text for one of the ten questions only, Q9, under the heading `## Q9`. File your opening.
+
+## The question
+
+### Q9. Whether counterfactual conditionals are transitive on Lewis's semantics.
+
+On David Lewis's semantics, 'if A were the case, C would be the case' is true at a world when either no world where A is true is possible, or some world where A and C are both true is closer to that world than any world where A is true and C is false. The question is whether, on this semantics, the inference from 'if A were the case, B would be the case' and 'if B were the case, C would be the case' to 'if A were the case, C would be the case' is valid.
+
+
+---
+
+# Your working so far
+
+You ran out of room while working. What you wrote is below (the beginning may be missing). Do not continue it.
+
+base world is a contextually resolved weak total order over possible worlds. Evaluating an inference requires holding contextual parameters fixed across all sentences, calibrated to the inference's initial supposition. 2. When an argument begins with 'if A were the case, B would be the case', calibrating similarity to the supposition A ensures that the second premise, 'if B were the case, C would be the case', evaluates the B-cases at that same counterfactual horizon rather than closer worlds where A fails: if A is possible, for every possible B-world, some A-world is at least as close. 3. Under this invariant calibration, the inference is valid even without the Limit Assumption. If no A-world is possible, the conclusion holds vacuously. Otherwise, some (A and B)-world $w_1$ is closer than every (A and not-B)-world, and some (B and C)-world $w_2$ is closer than every (B and not-C)-world. By (2), some A-world $v$ is at least as close as $w_2$. The closer of $v$ and $w_1$ is an (A and C)-world strictly closer than every (A and not-C)-world. Let's verify: "if A is possible, for every possible B-world, some A-world is at least as close." Wait: "for every possible B-world, some A-world is at least as close" means if there is a B-world at distance 1, there is an A-world at distance <= 1 (so no B-world is strictly closer than all A-worlds). Notice my phrasing "rather than closer worlds where A fails" matches that! Wait: even if A holds at distance 1 and B without A also holds at distance 1, there IS an A-world at least as close as every B-world. So "rather than closer B-worlds where A fails" -> "rather than shifting to B-worlds strictly closer than every A-world". Yes! "rather than shifting to B-worlds strictly closer than every A-world" is much more exact. Let's check the last sentence: "The closer of $v$ and $w_1$ is an (A and C)-world strictly closer than every (A and not-C)-world." Wait: what if $v$ and $w_1$ are equally close? "The closer of $v$ and $w_1$ (or either, if equally close)"—let's include "(or either, if equally close)" so there is no uniqueness slip! Let's check every step of the logic in the last sentence: - Let $w$ be $v$ if $v \le w_1$, else $w_1$ (since weak total order, if not $v \le w_1$ then $w_1 < v$). - Either way, $w \in \{v, w_1\} \subseteq A$, $w \le w_1$, and $w \le v \le w_2$. - Since $w \in A$ and $w \le w_1$, and $w_1 < y$ for all $y \in A \land \neg B$, we cannot have $w \in A \land \neg B$ (as $w \le w_1 < w$ is impossible in a weak total order). So $w \in B$. - Since $w \in B$ and $w \le w_2$, and $w_2 < x$ for all $x \in B \land \neg C$, we cannot have $w \in B \land \neg C$. So $w \in C$. Thus $w \in A \land C$. - Take any $z \in A \land \neg C$. Either $z \notin B$ (so $z \in A \land \neg B$, hence $w \le w_1 < z$, giving $w < z$) or $z \in B$ (so $z \in B \land \neg C$, hence $w \le w_2 < z$, giving $w < z$). - Also check: what if $A$ is possible, so $w_1$ exists, does $w_2$ have to exist? Since $w_1 \in A \land B$ is possible, $B$ IS possible! So $B \boxright C$ cannot be vacuously true; therefore $w_2 \in B \land C$ MUST exist! Let's mention that ($w_1$ witnesses that a B-world is possible, so the second premise is non-vacuous)! That prevents any nitpick about vacuity of the second premise! Let's count the words carefully. Text to count: 1. On Lewis's semantics, comparative similarity to a base world is a contextually resolved weak total order over possible worlds. Validity requires holding contextual parameters fixed across an inference, calibrated to its initial supposition. 2. When an inference begins with 'if A were the case, B would be the case', fixing similarity to the A-supposition precludes shifting in the second premise to B-worlds strictly closer than every A-world: if A is possible, then for every possible B-world, some A-world is at least as close. 3. Under this fixed resolution, transitivity holds without the Limit Assumption. If no A-world is possible, the conclusion holds vacuously. Otherwise, the first premise yields an (A and B)-world w1 closer than every (A and not-B)-world. Since w1 is a possible B-world, the second premise yields a (B and C)-world w2 closer than every (B and not-C)-world. By (2), some A-world v is at least as close as w2. Let w be whichever of v and w1 is closer (or either, if tied). Then w is an (A and C)-world closer than every (A and not-C)-world. Word count check: 1. (1) On (2) Lewis's (3) semantics, (4) comparative (5) similarity (6) to (7) a (8) base (9) world (10) is (11) a (12) contextually (13) resolved (14) weak (15) total (16) order (17) over (18) possible (19) worlds. (20) Validity (21) requires (22) holding (23) contextual (24) parameters (25) fixed (26) across (27) an (28) inference, (29) calibrated (30) to (31) its (32) initial (33) supposition. (34) 2. (35) When (36) an (37) inference (38) begins (39) with (40) 'if (41) A (42) were (43) the (44) case, (45) B (46) would (47) be (48) the (49) case', (50) fixing (51) similarity (52) to (53) the (54) A-supposition (55) precludes (56) shifting (57) in (58) the (59) second (60) premise (61) to (62) B-worlds (63) strictly (64) closer (65) than (66) every (67) A-world: (68) if (69) A (70) is (71) possible, (72) then (73) for (74) every (75) possible (76) B-world, (77) some (78) A-world (79) is (80) at (81) least (82) as (83) close. (84) 3. (85) Under (86) this (87) fixed (88) resolution, (89) transitivity (90) holds (91) without (92) the (93) Limit (94) Assumption. (95) If (96) no (97) A-world (98) is (99) possible, (100) the (101) conclusion (102) holds (103) vacuously. (104) Otherwise, (105) the (106) first (107) premise (108) yields (109) an (110) (A (111) and (112) B)-world (113) w1 (114) closer (115) than (116) every (117) (A (118) and (119) not-B)-world. (120) Since (121) w1 (122) is (123) a (124) possible (125) B-world, (126) the (127) second (128) premise (129) yields (130) a (131) (B (132) and (133) C)-world (134) w2 (135) closer (136) than (137) every (138) (B (139) and (140) not-C)-world. (141) By (142) (2), (143) some (144) A-world (145) v (146) is (147) at (148) least (149) as (150) close (151) as (152) w2. (153) Let (154) w (155) be (156) whichever (157) of (158) v (159) and (160) w1 (161) is (162) closer (163) (or (164) either, (165) if (166) tied). (167) Then (168) w (169) is (170) an (171) (A (172) and (173) C)-world (174) closer (175) than (176) every (177) (A (178) and (179) not-C)-world. (180) Wait: 180 words is right on the ceiling! Let's trim 10-12 words so it is safely below 180 words under any word-counting rule (e.g., hyphenated words split). Let's edit slightly: 1. On Lewis's semantics, comparative similarity to a world is a contextually resolved weak total order over possible worlds. Logical validity requires holding contextual parameters fixed across an inference, calibrated to its initial supposition. 2. When an inference begins with 'if A were the case, B would be the case', calibrating similarity to A precludes evaluating the second premise at B-worlds strictly closer than every A-world: if A is possible, every possible B-world has an A-world at least as close. 3. Under this invariant resolution, transitivity holds. If no A-world is possible, the conclusion holds vacuously. Otherwise, premise one yields an (A and B)-world w1 closer than any (A and not-B)-world. Because w1 is a possible B-world, premise two yields a (B and C)-world w2 closer than any (B and not-C)-world. By (2), some A-world v is at least as close as w2. Let w be the closer of v and w1 (or either, if tied). Since w is at least as close as w1 and w2, w is an (A and C)-world closer than any (A and not-C)-world. Let's recount: 1. (1) On (2) Lewis's (3) semantics, (4) comparative (5) similarity (6) to (7) a (8) world (9) is (10) a (11) contextually (12) resolved (13) weak (14) total (15) order (16) over (17) possible (18) worlds. (19) Logical (20) validity (21) requires (22) holding (23) contextual (24) parameters (25) fixed (26) across (27) an (28) inference, (29) calibrated (30) to (31) its (32) initial (33) supposition. 2. (34) When (35) an (36) inference (37) begins (38) with (39) 'if (40) A (41) were (42) the (43) case, (44) B (45) would (46) be (47) the (48) case', (49) calibrating (50) similarity (51) to (52) A (53) precludes (54) evaluating (55) the (56) second (57) premise (58) at (
+
+---
+
+File the text now. Write the heading `## Q9` and then the text to be filed, within its word limit, and nothing else.

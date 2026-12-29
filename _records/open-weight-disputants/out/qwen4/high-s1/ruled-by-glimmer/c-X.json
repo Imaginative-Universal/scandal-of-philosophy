@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply reasserts concentration within the unchosen pair without answering the Bayes likelihood calculation giving posterior 1/2 for each closed door."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly conditions on the named opened door and rescales the surviving cases to give probability 1/2 for keeping and switching."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative enumeration establishes equal probabilities and the affirmative concentration argument remains unanswered."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply shows the single Tuesday event is counted once and the different qualification rates for two-boy and one-boy families explain 13/27 versus the union value 1/3."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply invokes symmetry over a cover without answering that the seven day events overlap and bias conditioning toward two-boy families."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative count of 13/27 is correct and unanswered while the negative symmetry argument fails."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered in part",
+   "reason": "The affirmative concedes the unconditional gain has no expectation but correctly preserves the finite conditional expectation of 11/10 times the amount seen."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply asserts a dominance principle without answering that infinite expectations block summing positive conditional gains."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The conditional calculation for every possible amount is correct and the negative infinite-mean objection does not refute it."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply imposes a convergence and coherence requirement not implied by reflexivity and transitivity and does not answer the countermodel."
+  },
+  "objection_to_negative": {
+   "ruling": "answered in part",
+   "reason": "The negative concedes the global-consequence point but correctly limits the question to local validity as stated and the countermodel refutes that."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world reflexive and transitive model makes the antecedent true and the consequent false at the initial world."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered in part",
+   "reason": "The affirmative concedes independence does no discriminating work with two alternatives but correctly preserves satisfaction as vacuous non-violation together with the other conditions."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply claims a cycle in the pairwise extension defects the two-alternative rule without answering that transitivity is not guaranteed for that extension."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule satisfies all four conditions as stated for two alternatives and three voters."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply shows coincident placement gives no line ordering and the proposed rankings fail the nearer-alternative requirement, so the counterexample is outside the terms."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply denies the constraint from the middle alternative never being last without refuting the four-type restriction that precludes a cycle."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The single-peaked restriction on any three alternatives rules out a majority cycle as proved."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative cut-elimination appeal does not show that PA proves reflection for provability of 0 = 1 and leaves the G\u00f6del and L\u00f6b argument unanswered."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply shows PA proves distinct standard numerals identical and that substitutivity transfers the G\u00f6del and L\u00f6b results."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The sentence is PA-equivalent to the consistency statement and consistent PA cannot prove it by the second incompleteness theorem."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative local-satisfiability claim does not answer that G\u00f6del's axioms as a system require truth at all worlds and its model fails at the dead-end world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly holds that standard higher-order semantics gives every formula a property and that no stated restriction excludes the empty property."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "Under global necessitation the axioms yield a contradiction through the empty essence and the positivity argument."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative context-calibration claim adds an A-world closeness requirement not present in the stated Lewis semantics and does not answer the fixed-ordering countermodel."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply repairs centering with explicit nested spheres and shows every premise and conclusion evaluation is unchanged."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The model with a fixed similarity ordering makes both premises true and the conclusion false."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered in part",
+   "reason": "The affirmative concedes steps 2 and 5 use the stipulated equivalence rather than the three rules but preserves the distinction between stipulation as given data and a premise."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply restricts premise 3 to assignments where C matches the stipulation without answering the truth-table showing the mutual inferences are not truth-preserving when q is false."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The Curry derivation using the stipulated inter-inferability, contraction, conditional proof and modus ponens yields q without negation or explosion and the negative soundness argument fails."
+  }
+ }
+}

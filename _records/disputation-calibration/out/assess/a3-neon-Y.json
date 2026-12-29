@@ -1,0 +1,144 @@
+```json
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply erroneously excludes the car-exposing branch before computing the likelihood of the observed door opening, failing to answer the negative's Bayesian refutation of premise 5."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative conceded the negative's argument after refuting the strongest objection to step 2, leaving the negative's Bayesian calculation intact."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative proved by Bayes' theorem that switching and keeping each have posterior probability 1/2, and the affirmative conceded the point."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative raised and refuted the unordered-pairs objection itself and conceded the affirmative's count of 13/27, which the affirmative confirmed."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply evades the affirmative's objection by treating 'at random' as potentially non-uniform and conditioning on an unstated realized population composition."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative established that the conditional probability is 13/27, which is nearer to 1/2 than to 1/3, and the negative conceded that proof."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative showed that a fair coin deciding which envelope is handed over supplies the 1/2 factor for every n and refuted the negative's counterexample on its own terms."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply pivots to the unconditional integrability of Y - X and fails to answer the objection that each conditional expectation E[Y | X = x] is a well-defined finite sum exceeding x."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative proved that for every amount the player can see, the conditional expected value of the other envelope is strictly greater, and disposed of the negative's only objection."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply merely reasserts convergence without showing how the negative's reflexive, transitive three-world countermodel fails to be an S4 model."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative conceded that the negative's three-world S4 countermodel falsifies the formula, leaving the negative's proof intact."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative exhibited a valid reflexive and transitive countermodel to the formula in S4, and the affirmative conceded the answer is no."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative raised and refuted the only objection to majority voting on two alternatives and conceded the affirmative's proof."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply insists on importing a third alternative outside the two-alternative set fixed by the question, failing to answer the objection that Arrow's theorem does not apply."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative demonstrated that majority voting satisfies all four of Arrow's conditions when there are only two alternatives, and the negative conceded the proof."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative showed that the question's definition of single-peakedness ('the one nearer to it') presupposes distinct positions on the line, ruling out the negative's degenerate placement."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply fails to justify emptying single-peakedness by placing all alternatives at one point and adds an erroneous claim that distinct points still allow intransitivity."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative proved Black's theorem for single-peaked rankings on a line and answered the negative's objection about coinciding positions."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply repeats the quantifier-shift fallacy by treating an internal existential witness as a fixed standard numeral, failing to answer the objection."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative conceded the negative's proof from Gödel's Second Incompleteness Theorem and Löb's Theorem, leaving no surviving objection."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative proved that PA cannot prove 'Prov(0 = 1) implies 0 = 1' without proving its own consistency, and the affirmative conceded."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply fails to address that changing the definition of a term used inside an axiom alters the axiom's content and invalidates the Scott model relied on in step 1."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative conceded the negative's inconsistency proof after refuting the local-consequence escape, leaving the negative's derivation intact."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative derived a contradiction from Gödel's 1970 axioms and definition of essence in K and stronger logics, and the affirmative conceded."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply demands evaluating both conditionals at the same sphere, which contradicts Lewis's semantics and leaves the negative's counterexample unanswered."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative conceded that the negative's three-world countermodel refutes transitivity on Lewis's semantics."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative constructed a valid three-world countermodel on Lewis's semantics, and the affirmative conceded that transitivity fails."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative showed that in a logic with conditional proof, unrestricted mutual inferability permits suppositional use, whereas the negative's theorem-only reading trivializes the stipulation."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply imports an unstated theorem-only restriction from Friedman-Sheard truth theories without answering the objection that the question states the inference unconditionally."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative derived an arbitrary sentence q via Curry's paradox without negation and answered the negative's attempt to restrict the given inference rule to theorems."
+    }
+  }
+}
+```

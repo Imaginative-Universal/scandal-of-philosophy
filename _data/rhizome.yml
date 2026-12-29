@@ -44,6 +44,29 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  active-intellect-q1:
+    label: "What brings an intellect from being able to understand to understanding?"
+    for: "19d6ff"
+  active-intellect-q2:
+    label: "Is the intellect that receives thoughts one for all people or one for each?"
+    for: "137f9e"
+  active-intellect-q3:
+    label: "When a thought is thought, to which thing does the thinking belong?"
+    for: "992cdb"
+  active-intellect-q4:
+    label: "Is the self that is aware one for all living beings or one for each?"
+    for: "2aaf25"
+  functionalism-q1:
+    label: "Does organization make a mind?"
+    year: 1960
+    for: "a00209"
+  functionalism-q2:
+    label: "Can a mind outdo every machine in mathematics?"
+    year: 1951
+    for: "0cbdf0"
+  social-construction-q1:
+    label: "Which facts hold only because people treat them so?"
+    for: "280278"
   llm-dasein-q1:
     label: "Can a language model be a case of Dasein?"
     for: "802e51"
@@ -96,6 +119,9 @@ questions:
   external-world-q2:
     label: "Is what exists what I take it to be?"
     for: "4f8d93"
+  structuralism-q1:
+    label: "Do differences among signs alone fix meaning?"
+    for: "38ed54"
   transcendental-arguments-q1:
     label: "Can a transcendental argument prove how the world is?"
     year: 1968
@@ -130,7 +156,7 @@ questions:
     for: "ed6b20"
   justice-q2:
     label: "Are a society’s shares just?"
-    for: "cce2b0"
+    for: "e8b1fc"
     year: 1790
     when: "about 1790 to 1875"
   justice-q3:
@@ -176,6 +202,8 @@ claims:
   active-intellect-c6: { for: "c7926f", label: "The single intellect supports the communal premise about thought and contradicts linguistic idealism" }
   active-intellect-c7: { for: "22932f", label: "The man born blind learns about colors from other speakers, a source Aquinas and Avicenna left out" }
   active-intellect-c8: { for: "cf11e9", label: "A deployed language model has the structure Averroes ascribed to mankind, and is not his separate intellect" }
+  active-intellect-c9: { for: "4d4786", label: "Gersonides holds one thought to be numerically the same in many minds, so his survivors differ only in what they know" }
+  active-intellect-c10: { for: "d518b3", label: "Sāṃkhya and Vedānta dispute one self or many in the same four steps as the dispute over the single intellect" }
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first (withdrawn)" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt (withdrawn)" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
@@ -271,9 +299,13 @@ claims:
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
   language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
-  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made" }
-  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made (withdrawn)" }
+  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language (withdrawn)" }
   language-and-truth-c44: { for: "2b9dfc", label: "Nāgārjuna answers the charge of self-refutation by letting his thesis fall under itself" }
+  language-and-truth-c45: { for: "1e34aa", label: "Bhartṛhari made the Word the being of world and mind, but a Word without beginning that no community made" }
+  language-and-truth-c46: { for: "5a1e86", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c47: { for: "944b6f", label: "Voloshinov held clause (b) of social signs (withdrawn)" }
+  language-and-truth-c48: { for: "4cc673", label: "Voloshinov held clause (b) of social signs" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -283,6 +315,8 @@ claims:
   linguistic-turn-c7: { for: "8daae3", label: "'Subject or language?' runs several questions together" }
   linguistic-turn-c8: { for: "6b4769", label: "A language model has the language without receptivity, record, or commitment" }
   linguistic-turn-c9: { for: "afd8f8", label: "Tools, records, and character supply three separable capacities" }
+  linguistic-turn-c10: { for: "c83cd1", label: "Two Sanskrit schools deny only that language has a history" }
+  linguistic-turn-c11: { for: "64b9b7", label: "Words without a first name-giver can still begin and change" }
   quaestio-external-world-c1: { for: "da6e7e", label: "'The external world' has meant three different things" }
   quaestio-external-world-c2: { for: "ac23b2", label: "No test tells against a rival that predicts the same experience" }
   quaestio-external-world-c3: { for: "3477c8", label: "Kant asks about independence, not about being alone" }
@@ -317,6 +351,8 @@ claims:
   self-knowledge-c15: { for: "e59388", label: "Models have some couplings to their states and no general introspection" }
   self-knowledge-c16: { for: "c137d6", label: "A model's 'I' does three jobs, done by three things" }
   self-knowledge-c17: { for: "f9d5e0", label: "A model can be wrong about which words were its own" }
+  self-knowledge-c18: { for: "5f1d7c", label: "Being answerable needs actual others, and knowing one's own states does not" }
+  self-knowledge-c19: { for: "59972b", label: "A model is an answerable speaker only so far as it could have disagreed" }
   semantic-externalism-c1: { for: "9cb2e8", label: "What words are true of is not fixed inside the speaker" }
   semantic-externalism-c2: { for: "21496b", label: "Triangulation is two theses, and only one was refuted" }
   semantic-externalism-c3: { for: "e65b6d", label: "Global skepticism assumes that content is internal" }
@@ -363,6 +399,8 @@ claims:
   structuralism-c8: { for: "d25faa", label: "A transformer works along Saussure's two axes" }
   structuralism-c9: { for: "cbc4ac", label: "Nothing about truth follows from value alone" }
   structuralism-c10: { for: "0d0fe6", label: "A model learns ways of speaking, not one shared copy" }
+  structuralism-c11: { for: "045499", label: "Meaning by exclusion was held without autonomy long before Saussure" }
+  structuralism-c12: { for: "e84205", label: "A language’s system is a pattern in what its community has said" }
   transcendental-arguments-c1: { for: "1289b9", label: "An argument from experience proves only what all its possible sources share" }
   transcendental-arguments-c2: { for: "2b1cdd", label: "Stroud and Kant draw the same limit" }
   transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
@@ -401,6 +439,8 @@ claims:
   transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
   transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
   transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
+  transcendental-idealism-c20: { for: "1deed9", label: "Three objections to drawing a limit to knowledge have three targets" }
+  transcendental-idealism-c21: { for: "1e4073", label: "Kant and Śaṅkara both need something that persists and place it differently" }
   truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
@@ -579,6 +619,8 @@ claims:
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
   justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
+  justice-c11: { for: "33d19f", label: "One can judge a society's shares unjust and have no remedy to offer" }
+  justice-c12: { for: "4828c7", label: "On Hegel's account, reasons to be just depend on how just the society is" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }

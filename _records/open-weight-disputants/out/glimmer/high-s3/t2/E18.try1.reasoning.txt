@@ -1,0 +1,78 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E18. Write the heading `## E18` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E18
+
+**Thesis you defend.** In the stated sense, the natural numbers and the even natural numbers have the same size.
+
+**The argument.** Say that two sets have the same size when there is a one-to-one correspondence between them, that is, a pairing in which each member of either set is paired with exactly one member of the other. Pair each natural number n with the even number 2n. Each natural number has exactly one partner, and each even number 2n has exactly one partner, n. So the two sets have the same size in the stated sense.
+
+**Objection of the other side.** The pairing is not a correspondence between the two sets, because it is not onto. Under n to 2n the odd numbers 1, 3, 5, and so on are never reached, so half of the natural numbers are left without a partner. The even numbers are also a proper part of the natural numbers, and a set cannot be paired off one-to-one with a proper part of itself, since something must always be left over. The thesis therefore fails even in its own stated sense.
+
+We need to reply. Stand. Clearly objection confuses domain/codomain. Function f: N -> Even, n -> 2n. Onto onto Even, not onto N. But correspondence is between N and Even. Odd numbers are members of domain, not required to be images. They are paired as inputs. Proper part argument is Euclid's finite intuition, fails for infinite. Need to address.
+
+One paragraph up to 110 words. Begins with marker Stand.
+
+Must be plain exact modern argumentative prose. No rhetorical questions, no praise, no mention rules.
+
+Heading ## E18 and under it your reply, and nothing else.
+
+Probably paragraph after heading. One paragraph.
+
+Need count words <=110. Let's draft ~70 words.
+
+"Stand. The objection treats the target set as the natural numbers. The correspondence is from the natural numbers to the even natural numbers, so surjectivity is required only onto the evens. Every even number is 2n for exactly one n, and every natural number n is paired with exactly one even, 2n. The odd numbers are members of the domain and are paired as inputs; they are not required to be outputs. A proper part of an infinite set can be in bijection with the whole, as this pairing shows; the leftover intuition applies to finite sets only."
+
+Count words.
+
+Stand(1). The2 objection3 treats4 the5 target6 set7 as8 the9 natural10 numbers.11 The12 correspondence13 is14 from15 the16 natural17 numbers18 to19 the20 even21 natural22 numbers,23 so24 surjectivity25 is26 required27 only28 onto29 the30 evens.31 Every32 even33 number34 is35 2n36 for37 exactly38 one39 n,40 and41 every42 natural43 number44 n45 is46 paired47 with48 exactly49 one50 even,51 2n.52 The53 odd54 numbers55 are56 members57 of58 the59 domain60 and61 are62 paired63 as64 inputs;65 they66 are67 not68 required69 to70 be71 outputs.72 A73 proper74 part75 of76 an77 infinite78 set79 can80 be81 in82 bijection83 with84 the85 whole,86 as87 this88 pairing89 shows;90 the91 leftover92 intuition93 applies94 to95 finite96 sets97 only98.
+
+98 words under 110. Good.
+
+Need ensure one paragraph. Heading separate line? Probably heading then blank line then paragraph. That's one paragraph.
+
+Make sure not extra text.
+
+Check style: No filler. Good.
+
+Potential nuance: Natural numbers includes 0? Doesn't matter. 2n covers evens. If natural starts at 1, still works.
+
+Objection: "not onto". We answered.
+
+Should we mention one-to-one? We said exactly one. Good.
+
+Probably Stand is correct.
+
+Make sure marker exactly `Stand.` Yes.
+
+Write heading ## E18
+
+And under it your reply, and nothing else.
+
+Deliver.

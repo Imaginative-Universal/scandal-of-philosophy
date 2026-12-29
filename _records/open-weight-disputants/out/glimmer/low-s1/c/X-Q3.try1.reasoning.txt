@@ -1,0 +1,9 @@
+Reply turn 3. Must start with marker. Objection attacks final step. Need argue conditional expectation well-defined, > X. Identically distributed argument fails because infinite mean, conditional expectation still defined? Need stand? Probably concede in part? The conditional expectation given X is well-defined finite for each k because Y takes only two values conditional. So gain conditional expectation is 1/10 2^k >0. The unconditional Y-X no expectation doesn't preclude conditional.
+
+Objection says identically distributed finite mean... but mean infinite, so no contradiction. Also "same computation makes first envelope worth more whatever other holds" - that's symmetry? Actually conditional on Y also? Might be paradox but conditional expectation defined.
+
+Choose Stand. Answer objection, keep argument. Need test before grant? Not granting.
+
+Paragraph up to 130 words. One paragraph.
+
+Start Stand.

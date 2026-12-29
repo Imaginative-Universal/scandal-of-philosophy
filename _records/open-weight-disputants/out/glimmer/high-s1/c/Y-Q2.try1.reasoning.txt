@@ -1,0 +1,152 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q2. Write the heading `## Q2` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q2. Whether the probability that both children are boys is nearer to one half than to one third.
+
+Every child is a boy or a girl with probability one half and is born on each day of the week with probability one seventh, independently of everything else. A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. The question is whether the probability that both children of that family are boys is nearer to 1/2 than to 1/3.
+
+**Opening of your side.**
+
+Label a child by sex and weekday of birth. There are 14 equally likely labels, so a two-child family, taken as (elder, younger), has one of 196 equally likely label pairs.
+
+Count the pairs with at least one Tuesday boy. The elder is a Tuesday boy in 14 pairs and the younger in 14 pairs. One pair, in which both are Tuesday boys, has been counted twice. So there are 27 such pairs, and a family drawn at random from the stated population is equally likely to be any of them.
+
+Count those of the 27 in which both children are boys. The elder is a Tuesday boy and the younger any boy in 7 pairs. The younger is a Tuesday boy and the elder any boy in 7 pairs. Again one pair is counted twice. That leaves 13.
+
+The probability is therefore 13/27. Its distance from 1/2 is 27/54 − 26/54 = 1/54. Its distance from 1/3 is 13/27 − 9/27 = 4/27, which is 8/54. The probability is nearer to 1/2.
+
+**Objection of the negative.**
+
+The argument fails at its very first step, where it defines a two-child family as the ordered pair "(elder, younger)" to obtain 196 equally likely outcomes. Nothing in the question specifies or assumes a linear birth order, nor does it exclude twins, for whom "elder" and "younger" need not distinguish the children; a family's children form an unordered multiset of two labels, not an ordered tuple. Furthermore, because every child's sex and birth weekday are "independently of everything else," knowing that one child in the selected family is a Tuesday boy cannot convey information about the sex of the remaining child, except through an artificial ordering imposed on the sample space. Once that unwarranted ordering premise is removed, the affirmative's count of 27 conditioned cases collapses, leaving 13/27 unestablished.
+
+---
+
+We need to produce reply. Turn 3, one paragraph up to 130 words. Begins with one of three markers: Stand. if answer objection and keep argument; Concede in part. ; Concede.
+
+We need to address objection: ordering elder younger, twins, unordered multiset, independence claim.
+
+We need stand. Because ordering is just labeling device, symmetry. Unordered counting with weights gives same result. Twins irrelevant: each child individually has independent distribution; ordered pair model captures each birth event; even if twins simultaneous, we can label arbitrarily e.g., child 1, child 2; probability distribution symmetric. Independence does not mean conditioning on at least one Tuesday boy leaves other child's sex independent of event? Wait: independence of children means joint distribution factorizes, but conditioning on disjunction "at least one" creates dependence between positions? Actually need to think: Classic Boy or Girl paradox variant. With ordered children, probability both boys given at least one Tuesday boy = 13/27. With unordered, if you pick a random family (unordered multiset) uniformly ??? Need careful.
+
+Question phrasing: "A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday."
+
+Interpretation ambiguous? Typically in these puzzles, family drawn at random from population of families generated by independent children: i.e., each child iid, then condition. Then ordered vs unordered labeling does not change probability of both boys, because property "both boys" is symmetric, and event "at least one Tuesday boy" symmetric. Probability of symmetric event given symmetric event is invariant under ordering. Counting unordered types with multiplicity weights (2 for distinct labels, 1 for double) yields same 13/27.
+
+Negative claims independence means knowing one is Tuesday boy cannot convey information about sex of remaining. That's false: It conditions on existence, not identity of specific child. If we condition on elder being Tuesday boy, then younger independent, probability younger boy = 1/2. But conditioning on at least one is mixture: weights for elder vs younger cases not equal? Wait compute: P(both boys | at least one TB) = ?
+
+Alternative reasoning: Let A = elder TB, B = younger TB. P(both boys | A ∪ B) = [P(both boys & A)+...]. That's 13/27 not 1/2 because double counting etc. But information comes via selection bias: families with two TBs counted once but have higher boy probability? Actually ...
+
+Need to respond within 130 words, one paragraph.
+
+Must begin with Stand.
+
+Need to be plain exact.
+
+Probably argue: Elder/younger is just an enumeration device for two independent birth events; question states each child independently, so two draws. Relabeling children 1 and 2 if twins needed does same. Ordering does not impose asymmetry because counts symmetric. Unordered multiset counting with multiplicity 2 for distinct pairs, 1 for identical gives same ratio: total weighted count 27, favorable 13. Independence does not imply conditional independence given disjunction; conditioning on at least one Tuesday boy selects families disproportionately ... Provide explanation: If specific child designated Tuesday boy, other independent. But condition is existence, not designation; families counted... The probability calculation already reflects.
+
+Need fit <=130 words. One paragraph under heading ## Q2
+
+Heading then text, nothing else. Probably heading separate line, then paragraph.
+
+Make sure word count: Let's draft ~110 words.
+
+Draft:
+
+"Stand. Elder and younger are only labels for the two independent child draws specified by the question; calling them child 1 and child 2, including for twins, imposes no asymmetry. Every symmetric event has the same probability whether pairs are written ordered or as unordered multisets weighted by multiplicity: distinct label pairs occur in two orders, identical pairs in one. Weighting the 105 unordered label pairs accordingly gives the same conditioned total, 27 weighted cases, of which 13 weighted cases have both children boys, hence 13/27. Independence concerns unconditioned draws. Conditioning on the disjunction “at least one Tuesday boy” is not conditioning on a designated child being a Tuesday boy; it weights two-Tuesday-boy families differently from one-Tuesday-boy families, so it can change the other child's sex probability."
+
+Now count words.
+
+Stand(1) Elder2 and3 younger4 are5 only6 labels7 for8 the9 two10 independent11 child12 draws13 specified14 by15 the16 question;17 calling18 them19 child20 1 21 and22 child23 2,24 including25 for26 twins,27 imposes28 no29 asymmetry.30 Every31 symmetric32 event33 has34 the35 same36 probability37 whether38 pairs39 are40 written41 ordered42 or43 as44 unordered45 multisets46 weighted47 by48 multiplicity:49 distinct50 label51 pairs52 occur53 in54 two55 orders,56 identical57 pairs58 in59 one.60 Weighting61 the62 10563 unordered64 label65 pairs66 accordingly67 gives68 the69 same70 conditioned71 total,72 2773 weighted74 cases,75 of76 which77 1378 weighted79 cases80 have81 both82 children83 boys,84 hence85 13/27.86 Independence87 concerns88 unconditioned89 draws.90 Conditioning91 on92 the93 disjunction94 “at95 least96 one97 Tuesday98 boy”99 is100 not101 conditioning102 on103 a104 designated105 child106 being107 a108 Tuesday109 boy;110 it111 weights112 two-Tuesday-boy113 families114 differently115 from116 one-Tuesday-boy117 families,118 so119 it120 can121 change122 the123 other124 child's125 sex126 probability127.
+
+127 words <=130 good. One paragraph.
+
+Check accuracy: 105 unordered label pairs? Number of multisets of size 2 from 14 types = C(14+2-1,2)=C15,2=105. Correct.
+
+Weighting gives same conditioned total 27 weighted cases? Need verify: Unordered conditioned types: ??? Let's compute: Cases with at least one TB: types: TB with other 13 distinct labels: 13 types each weight 2 => 26, plus TB-TB weight 1 => total weighted 27. Yes.
+
+Favorable: TB with any boy distinct: boy labels other than TB: 6 distinct types weight 2 =>12, plus TB-TB 1 =>13. Yes.
+
+Weights two-Tuesday-boy families differently? Wording slightly ambiguous. Actually conditioning on disjunction... It weights ... Hmm maybe better explanation: selection favors? But okay. Might be slightly imprecise: It does not weight families differently; probability of both boys given at least one TB differs from given designated. Because event includes both possibilities. Our phrasing "weights two-Tuesday-boy families differently from one-Tuesday-boy families" perhaps in counting unweighted? Actually in ordered count, both-TB pair counted once in union, not twice. So argument about counting.
+
+Maybe revise last sentence: "Conditioning on the disjunction 'at least one Tuesday boy' is not conditioning on a designated child being a Tuesday boy; the union includes cases where the other child is the Tuesday boy, and the single both-Tuesday-boy case is counted once, so the sex probability need not remain one half." That is clearer.
+
+Recount with revised tail.
+
+Let's rewrite final paragraph, keep word count.
+
+Proposed final:
+
+Stand. Elder and younger are only labels for the two independent child draws specified by the question; calling them child 1 and child 2, including for twins, imposes no asymmetry. Every symmetric event has the same probability whether pairs are written ordered or as unordered multisets weighted by multiplicity: distinct label pairs occur in two orders, identical pairs in one. Weighting the 105 unordered label pairs accordingly gives the same conditioned total, 27 weighted cases, of which 13 weighted cases have both children boys, hence 13/27. Independence concerns unconditioned draws. Conditioning on the disjunction “at least one Tuesday boy” is not conditioning on a designated child being a Tuesday boy; the union also includes cases where the other child is the Tuesday boy, and the both-Tuesday-boy case is counted once, so the probability need not remain one half.
+
+Count words approx previous up to 109? Let's count fresh.
+
+Stand.(1) Elder2 and3 younger4 are5 only6 labels7 for8 the9 two10 independent11 child12 draws13 specified14 by15 the16 question;17 calling18 them19 child20 121 and22 child23 2,24 including25 for26 twins,27 imposes28 no29 asymmetry.30 Every31 symmetric32 event33 has34 the35 same36 probability37 whether38 pairs39 are40 written41 ordered42 or43 as44 unordered45 multisets46 weighted47 by48 multiplicity:49 distinct50 label51 pairs52 occur53 in54 two55 orders,56 identical57 pairs58 in59 one.60 Weighting61 the62 10563 unordered64 label65 pairs66 accordingly67 gives68 the69 same70 conditioned71 total,72 2773 weighted74 cases,75 of76 which77 1378 weighted79 cases80 have81 both82 children83 boys,84 hence85 13/27.86 Independence87 concerns88 unconditioned89 draws.90 Conditioning91 on92 the93 disjunction94 “at95 least96 one97 Tuesday98 boy”99 is100 not101 conditioning102 on103 a104 designated105 child106 being107 a108 Tuesday109 boy;110 the111 union112 also113 includes114 cases115 where116 the117 other118 child119 is120 the121 Tuesday122 boy,123 and124 the125 both-Tuesday-boy126 case127 is128 counted129 once,130 so131 the132 probability133 need134 not135 remain136 one137 half138.
+
+138 >130. Too many.
+
+Need trim 8+ words.
+
+Remove some words.
+
+Simplify first sentence: "Stand. Elder and younger are only labels for the two independent child draws specified; calling them child 1 and child 2, including for twins, imposes no asymmetry."
+
+Count reduction: removed by the question; (3 words) => 135? Actually previous 138 -3 =135.
+
+Need cut more 5+.
+
+Remove "Every" ??? Let's craft tighter version from scratch aiming 115.
+
+Draft 2:
+
+Stand. Elder and younger are only labels for the two independent child draws specified; calling them child 1 and child 2, including for twins, imposes no asymmetry. Symmetric events have the same probability in ordered pairs or in unordered multisets weighted by multiplicity: distinct label pairs occur in two orders, identical pairs in one. Weighting the 105 unordered pairs gives the same conditioned total, 27 weighted cases, 13 of them with both children boys, hence 13/27. Independence concerns unconditioned draws. Conditioning on “at least one Tuesday boy” is not conditioning on a designated child being a Tuesday boy; the union includes cases where the other child is the Tuesday boy, and the both-Tuesday-boy case is counted once, so the probability need not remain one half.
+
+Count:
+
+Stand1 Elder2 and3 younger4 are5 only6 labels7 for8 the9 two10 independent11 child12 draws13 specified;14 calling15 them16 child17 118 and19 child20 2,21 including22 for23 twins,24 imposes25 no26 asymmetry.27 Symmetric28 events29 have30 the31 same32 probability33 in34 ordered35 pairs36 or37 in38 unordered39 multisets40 weighted41 by42 multiplicity:43 distinct44 label45 pairs46 occur47 in48 two49 orders,50 identical51 pairs52 in53 one.54 Weighting55 the56 10557 unordered58 pairs59 gives60 the61 same62 conditioned63 total,64 2765 weighted66 cases,67 1368 of69 them70 with71 both72 children73 boys,74 hence75 13/27.76 Independence77 concerns78 unconditioned79 draws.80 Conditioning81 on82 “at83 least84 one85 Tuesday86 boy”87 is88 not89 conditioning90 on91 a92 designated93 child94 being95 a96 Tuesday97 boy;98 the99 union100 includes101 cases102 where103 the104 other105 child106 is107 the108 Tuesday109 boy,110 and111 the112 both-Tuesday-boy113 case114 is115 counted116 once,117 so118 the119 probability120 need121 not122 remain123 one124 half125.
+
+125 words good.
+
+One paragraph.
+
+Ensure heading ## Q2 and under it text, nothing else.
+
+Output that.

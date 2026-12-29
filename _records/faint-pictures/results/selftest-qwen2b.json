@@ -1,0 +1,206 @@
+{
+ "name": "qwen2b",
+ "load_seconds": 10,
+ "named_when_clear": {
+  "banana": 1.0,
+  "car": 1.0,
+  "dog": 1.0,
+  "elephant": 1.0,
+  "fish": 1.0,
+  "bicycle": 1.0,
+  "umbrella": 1.0,
+  "guitar": 1.0,
+  "clock": 1.0,
+  "key": 1.0,
+  "tree": 1.0,
+  "house": 1.0,
+  "airplane": 0.9,
+  "chair": 1.0,
+  "apple": 1.0,
+  "scissors": 1.0,
+  "bird": 1.0,
+  "horse": 1.0,
+  "hammer": 1.0,
+  "book": 1.0,
+  "mushroom": 1.0,
+  "shoe": 1.0,
+  "hat": 1.0,
+  "butterfly": 1.0,
+  "cat": 1.0,
+  "camel": 1.0,
+  "rocket": 1.0,
+  "turtle": 0.5,
+  "rabbit": 1.0,
+  "carrot": 0.5,
+  "glasses": 1.0,
+  "train": 1.0,
+  "bell": 1.0,
+  "bed": 1.0,
+  "anchor": 1.0,
+  "crab": 1.0,
+  "violin": 1.0,
+  "cow": 1.0,
+  "snake": 0.7
+ },
+ "threshold": 0.3401685552271853,
+ "calibration_curve": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.041666666666666664,
+  0.2916666666666667,
+  0.7916666666666667,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "repeat_difference": 0.0,
+ "left_over_on_banana_direction": 4.284083843231201e-08,
+ "lens_top_words": {
+  "0": [
+   "’s",
+   "<|endoftext|>",
+   "…",
+   " "
+  ],
+  "1": [
+   "<|endoftext|>",
+   "—",
+   "’s",
+   " —"
+  ],
+  "2": [
+   "<|endoftext|>",
+   "\n\n",
+   "!",
+   " $"
+  ],
+  "3": [
+   "  \n\n",
+   ".\\",
+   " **",
+   "  \n"
+  ],
+  "4": [
+   "<|endoftext|>",
+   "  \n\n",
+   "<|im_end|>",
+   " \n\n"
+  ],
+  "5": [
+   "<|endoftext|>",
+   "²",
+   "^",
+   " The"
+  ],
+  "6": [
+   "�",
+   " Legend",
+   "²",
+   " Story"
+  ],
+  "7": [
+   "�",
+   " ​",
+   " Legend",
+   "<|im_end|>"
+  ],
+  "8": [
+   "<|endoftext|>",
+   " Legend",
+   "<|im_end|>",
+   "�"
+  ],
+  "9": [
+   "<|endoftext|>",
+   "<|im_end|>",
+   " Legend",
+   "�"
+  ],
+  "10": [
+   "<|endoftext|>",
+   "<|im_end|>",
+   " Legend",
+   "\n\n"
+  ],
+  "11": [
+   "<|endoftext|>",
+   "<|im_end|>",
+   " Man",
+   " Legend"
+  ],
+  "12": [
+   "<|endoftext|>",
+   "<|im_end|>",
+   "\n\n",
+   " Italy"
+  ],
+  "13": [
+   " soccer",
+   "<|endoftext|>",
+   " tennis",
+   " pictures"
+  ],
+  "14": [
+   "<|endoftext|>",
+   "<|im_end|>",
+   " tennis",
+   " soccer"
+  ],
+  "15": [
+   "<|endoftext|>",
+   " bananas",
+   " animals",
+   " pictures"
+  ],
+  "16": [
+   " bananas",
+   " banana",
+   " candy",
+   " animals"
+  ],
+  "17": [
+   " bananas",
+   " banana",
+   " apple",
+   " Banana"
+  ],
+  "18": [
+   " banana",
+   " bananas",
+   " apple",
+   " Banana"
+  ],
+  "19": [
+   " banana",
+   " bananas",
+   " Banana",
+   "香蕉"
+  ],
+  "20": [
+   " banana",
+   " Banana",
+   " bananas",
+   "香蕉"
+  ],
+  "21": [
+   " banana",
+   " Banana",
+   " bananas",
+   "香蕉"
+  ],
+  "22": [
+   " banana",
+   " Banana",
+   " bananas",
+   " BAN"
+  ]
+ },
+ "showings_per_second": 59.0,
+ "peak_gb": 5.8
+}

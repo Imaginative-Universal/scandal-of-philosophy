@@ -1,0 +1,3 @@
+## Q2
+
+Stand. The objection substitutes a different event for the one stated. The question conditions on at least one boy born on Tuesday, a specific day, not on at least one boy born on some day. The seven events for the seven days have union equal to having a boy, but the conditional probability given one specified event need not equal that given the union. The opening did not count children or descriptions; it counted ordered family outcomes once, using complements: 196−169 counts families with at least one Tuesday boy, including families with two such boys once, and 49−36 counts two-boy families with at least one Tuesday boy once. Hence 13/27 is the stated conditional probability, and it is nearer to 1/2 than to 1/3.

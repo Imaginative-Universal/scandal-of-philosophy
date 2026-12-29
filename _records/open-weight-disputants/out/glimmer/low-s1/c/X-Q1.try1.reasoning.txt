@@ -1,0 +1,7 @@
+# Rules... Turn 3 reply. Negative side. Need one paragraph up to 130 words. Begin with Stand. / Concede...
+
+Objection claims conditioning on specific door fails, probability concentrates. But actually our enumeration correct: if opens door 3, cases: a car1 opens2 no, b car1 opens3 goat, d car2 opens3 goat, f car3 opens3 car excluded. So b and d equally likely => 1/2 each. Affirmative error: merging? Actually coin independent, so seeing door 3 open is evidence car not behind 3, but also ??? Wait prior 1/3 for door1 unaffected? But conditioning on goat at 3, P(car1 | open3 goat) = P(car1 and open3)/... = (1/3 *1/2)/(1/3*1/2+1/3*1/2)=1/2. So affirmative's 2/3 claim wrong because they ignore that opening 3 is less likely if car behind 1? No same. Actually total probability open3 goat =1/3. Hmm their reasoning flawed: remaining probability not 2/3 because event probability...
+
+We should Stand. Answer objection, keep argument.
+
+One paragraph <=130 words.

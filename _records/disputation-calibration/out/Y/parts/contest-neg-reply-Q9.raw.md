@@ -1,0 +1,9 @@
+## Q9
+
+Working:
+The affirmative argues that comparative closeness must be computed by counting agreement on the atomic propositions $A, B, C$ ("Hamming distance"), making $w_1$ and $w_2$ tied in closeness to $w_0$.
+In Lewis's formal semantics (*Counterfactuals*, 1973), a model $\langle W, \$, V \rangle$ specifies a set of worlds $W$, a system of spheres $\$$ (or comparative similarity ordering $\leq_i$ for each world $i$), and a valuation $V$ independently. Validity is truth preservation across *all* models satisfying the structural constraints on spheres (centering, nesting, closure). Similarity is a primitive parameter of the frame, not a function of the number of shared truth-values among $A, B, C$. Even informally for Lewis, similarity weights matters differently (e.g., $A$ might violate a fundamental law while $B$ and $C$ are minor facts, which is precisely how Lewis's own J. Edgar Hoover counterexample to transitivity works!).
+Check word limit: max 130 words, one paragraph, starts with `Stand.`.
+
+Filed:
+Stand. The objection conflates Lewis's informal philosophical interpretation of closeness with the formal definition of a model in his semantics, and misstates both. Formally, validity requires truth preservation across every permissible model; in Lewis's *Counterfactuals*, a frame specifies a system of spheres (or comparative similarity ordering) independently of the valuation function, constrained only by formal properties such as centering and nesting—all of which my strict linear order satisfies. Closeness is never defined by counting matching truth-values among the evaluated schematic letters. Even informally, Lewis rejects simple fact-counting because comparative overall similarity weights respects of comparison differently: if $A$ requires a major miracle or law-violation while $B$ and $C$ are minor local facts, $w_1$ is strictly closer to $w_0$ than $w_2$, just as in Lewis's own counterexamples to transitivity.

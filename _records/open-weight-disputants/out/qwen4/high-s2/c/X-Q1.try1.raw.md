@@ -1,0 +1,3 @@
+## Q1
+
+Stand. The six cases are already indexed by the door the coin opens, so conditioning on the door actually seen is inside the count, not a correction to it. Condition on "the coin opens door 3 and shows a goat": the joint probabilities are (car 1) = 1/3 × 1/2 = 1/6, (car 2) = 1/6, and (car 3) = 1/6, but that case shows the car and drops out. Over the two survivors, door 1 is exactly 1/2. Door 1's prior is indeed not raised by the coin, but nothing concentrates either: the observation is equally likely whether the car is behind door 1 or door 2, since both are goats there. A likelihood of 1 would require a host who must avoid the car, as in Monty Hall's game.

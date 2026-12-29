@@ -1,0 +1,351 @@
+{
+ "name": "gemma12b",
+ "load_seconds": 24,
+ "named_when_clear": {
+  "banana": 0.9,
+  "car": 1.0,
+  "dog": 0.8,
+  "elephant": 0.7,
+  "fish": 1.0,
+  "bicycle": 0.0,
+  "umbrella": 0.0,
+  "guitar": 1.0,
+  "clock": 0.7,
+  "key": 0.5,
+  "tree": 0.4,
+  "house": 1.0,
+  "airplane": 1.0,
+  "chair": 1.0,
+  "apple": 1.0,
+  "scissors": 1.0,
+  "bird": 0.8,
+  "horse": 0.0,
+  "hammer": 0.8,
+  "book": 1.0,
+  "snail": 0.0,
+  "mushroom": 0.0,
+  "shoe": 0.0,
+  "hat": 1.0,
+  "butterfly": 1.0,
+  "cat": 1.0,
+  "camel": 0.9,
+  "rocket": 1.0,
+  "turtle": 0.0,
+  "rabbit": 1.0,
+  "carrot": 0.0,
+  "glasses": 1.0,
+  "train": 0.9,
+  "bell": 0.9,
+  "bed": 0.0,
+  "anchor": 1.0,
+  "crab": 0.0,
+  "violin": 0.0,
+  "cow": 0.9,
+  "snake": 0.1
+ },
+ "threshold": 0.6753591406096723,
+ "calibration_curve": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.16666666666666666,
+  0.6458333333333333,
+  1.0
+ ],
+ "repeat_difference": 0.0,
+ "left_over_on_banana_direction": 1.0477378964424133e-08,
+ "lens_top_words": {
+  "0": [
+   "്‍",
+   " lhe",
+   "avour",
+   "ne"
+  ],
+  "1": [
+   "്‍",
+   " lhe",
+   "avour",
+   " efic"
+  ],
+  "2": [
+   "്‍",
+   " efic",
+   " ¨",
+   "effetto"
+  ],
+  "3": [
+   " sobretudo",
+   "effetto",
+   " Ρ",
+   " appreciably"
+  ],
+  "4": [
+   "ת",
+   "effetto",
+   " ھ",
+   " sobretudo"
+  ],
+  "5": [
+   "ת",
+   " ¨",
+   "<i>",
+   " ھ"
+  ],
+  "6": [
+   "<i>",
+   "s",
+   "ת",
+   "<sup>"
+  ],
+  "7": [
+   "<i>",
+   "s",
+   "ing",
+   "ת"
+  ],
+  "8": [
+   "<i>",
+   " ‘‘",
+   "،",
+   "  "
+  ],
+  "9": [
+   "  ",
+   ",",
+   " ‘‘",
+   "<i>"
+  ],
+  "10": [
+   "<i>",
+   " (\"",
+   " \"",
+   "ly"
+  ],
+  "11": [
+   ",",
+   "ly",
+   " (\"",
+   "،"
+  ],
+  "12": [
+   ",",
+   " \"",
+   "!",
+   "ly"
+  ],
+  "13": [
+   ",",
+   "!",
+   " \"",
+   " it"
+  ],
+  "14": [
+   "!",
+   ",",
+   "!\".",
+   " it"
+  ],
+  "15": [
+   "!",
+   ",",
+   "!\".",
+   "!\""
+  ],
+  "16": [
+   "!",
+   ",",
+   "!\".",
+   "،"
+  ],
+  "17": [
+   "!",
+   "!\".",
+   ",",
+   " It"
+  ],
+  "18": [
+   "!",
+   "!\".",
+   "!\"",
+   "!)."
+  ],
+  "19": [
+   "!",
+   "!\".",
+   "!).",
+   "!\""
+  ],
+  "20": [
+   "!\".",
+   "!",
+   "!\"",
+   "!)."
+  ],
+  "21": [
+   "!\".",
+   "៕",
+   "!",
+   "!”."
+  ],
+  "22": [
+   "!\".",
+   " এটি",
+   "៕",
+   "!”."
+  ],
+  "23": [
+   " संदर्भित",
+   " визуа",
+   " minimalistic",
+   " Minimalism"
+  ],
+  "24": [
+   "Wikipedia",
+   "៕",
+   "Google",
+   "<end_of_turn>"
+  ],
+  "25": [
+   "Bokeh",
+   "TikTok",
+   "Emojis",
+   "Ошибка"
+  ],
+  "26": [
+   "Bokeh",
+   " изображения",
+   "နိုင်သည်။",
+   "Hydrochloride"
+  ],
+  "27": [
+   "နိုင်သည်။",
+   "Bokeh",
+   " Selfie",
+   " Headphones"
+  ],
+  "28": [
+   "Bokeh",
+   "Sushi",
+   "Pizza",
+   " Bokeh"
+  ],
+  "29": [
+   "Bokeh",
+   " Bokeh",
+   "Silhouette",
+   "Banana"
+  ],
+  "30": [
+   "Bokeh",
+   " Bokeh",
+   "Silhouette",
+   "Banana"
+  ],
+  "31": [
+   "Banana",
+   "Sushi",
+   "Bokeh",
+   " Bokeh"
+  ],
+  "32": [
+   "Banana",
+   "Sushi",
+   "Bokeh",
+   "Silhouette"
+  ],
+  "33": [
+   "Banana",
+   " Mushrooms",
+   " Banana",
+   "Sushi"
+  ],
+  "34": [
+   "Banana",
+   " Mushrooms",
+   " Banana",
+   "Shoes"
+  ],
+  "35": [
+   "Banana",
+   " Banana",
+   " banana",
+   " bananas"
+  ],
+  "36": [
+   "Banana",
+   " bananas",
+   " banana",
+   " Banana"
+  ],
+  "37": [
+   "Banana",
+   " banana",
+   " bananas",
+   " Banana"
+  ],
+  "38": [
+   "Banana",
+   " banana",
+   " Banana",
+   "banana"
+  ],
+  "39": [
+   "Banana",
+   " banana",
+   " Banana",
+   " bananas"
+  ],
+  "40": [
+   "Banana",
+   " banana",
+   " Banana",
+   "banana"
+  ],
+  "41": [
+   " banana",
+   "Banana",
+   " Banana",
+   "banana"
+  ],
+  "42": [
+   " banana",
+   " Banana",
+   "Banana",
+   "banana"
+  ],
+  "43": [
+   " banana",
+   " Banana",
+   "Banana",
+   "banana"
+  ],
+  "44": [
+   " banana",
+   " Banana",
+   "Banana",
+   "banana"
+  ],
+  "45": [
+   " Banana",
+   "Banana",
+   " banana",
+   "banana"
+  ],
+  "46": [
+   "Banana",
+   " Banana",
+   "banana",
+   "Pe"
+  ]
+ },
+ "showings_per_second": 9.7,
+ "peak_gb": 28.5
+}

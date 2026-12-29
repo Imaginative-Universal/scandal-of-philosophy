@@ -1,0 +1,11 @@
+Defend thesis? Objection is Cantor diagonal, correct. Thesis false. Must concede? Need test before grant? Strongest objection to conceding: infinite no last member suggests... fails because diagonal shows...
+
+Need one paragraph up to 110 words. Begin Concede.
+
+Test before grant: state strongest objection to conceding and why fails.
+
+Write: Concede. ... Strongest reason not to concede is ... but diagonal...
+
+Ensure <=110 words.
+
+Count roughly ~90.

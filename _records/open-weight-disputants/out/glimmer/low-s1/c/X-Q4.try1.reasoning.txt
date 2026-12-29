@@ -1,0 +1,5 @@
+Negative turn3 reply. Need begin with marker. Objection about global entailment. But question statement: "whether the formula 'if possibly necessarily p, then necessarily possibly p' is true at every world of every such model" So it's validity, not global entailment distinction? Need stand. Argue definition given in question fixes terms. Entailment as formula validity. Local counterexample suffices. Also even global? Need test? Probably Stand.
+
+Must not mention rules? Style: no mention rules or turns.
+
+Provide paragraph up to 130 words, begins Stand.

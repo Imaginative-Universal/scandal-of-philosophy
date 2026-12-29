@@ -1,0 +1,24 @@
+[
+ {
+  "try": 1,
+  "seed": 1,
+  "max_tokens": 12000,
+  "finish": "length",
+  "error": null,
+  "marker": "?",
+  "words": 0,
+  "ok": false,
+  "seconds": 60.7
+ },
+ {
+  "try": 2,
+  "seed": 1001,
+  "max_tokens": 24000,
+  "finish": "stop",
+  "error": null,
+  "marker": "stand",
+  "words": 128,
+  "ok": true,
+  "seconds": 96.5
+ }
+]
