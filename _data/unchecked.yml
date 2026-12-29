@@ -30,7 +30,7 @@ active-intellect:
     - "The one-sentence descriptions of Frede, Burnyeat, Brentano, Gerson, Wedin, Kosman, Hasse, Gutas, de Libera, Brenet, Coccia, and Ogden rest on general knowledge of the works."
     - "The studies of blind adults and of text-trained models are reported as two other entries of this encyclopedia report them, and were not reread."
 external-world:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   secondhand:
     - "Alston 1986, reported from Senor 2005, and Martin and Deutscher 1966, reported from De Brigard 2020. Neither paper was read."
     - "Stroud 1968 (“the sceptic can always very plausibly insist”), quoted in the ledger under claim 24, matched only as the Stanford Encyclopedia entry “Transcendental Arguments” quotes it."
@@ -42,6 +42,10 @@ external-world:
     - "One claim is marked as checked, claim 30, the formal step of the argument from memory. Lean accepts its proof, and a model from another company judged that the theorems say what the claim says. The philosophical claim built on it, claim 23, is not checked. No person outside the project has read the file."
     - "The one-sentence descriptions of Allison, Bader, Bardon, Caranti, Chignell, Hanna, and Vogel rest on general knowledge of their work."
     - "The Chalmers 2018 quotation and the references to Burge 2010 and Ludwig 2011 were taken over from the entry on semantic externalism."
+    - "The passages of Peirce, Dewey, Vasubandhu, Śaṅkara, al-Ghazālī, Cicero, the *Zhuangzi*, Marx, Engels, and Shepherd added in December 2026 were matched through a tool that reads a page and returns short pieces. None of these works was read in full, and Shepherd’s page numbers come from a noisy scan."
+    - "The two quotations from Dewey on time are taken from the entry on phenomenology, which matched them against a scan."
+    - "Śaṅkara’s statement that what is seen in a dream is remembered is paraphrased from memory."
+    - "Burnyeat 1982, Fine 2003, and Russell 1914 were not read for this entry. The dates of Vasubandhu, Śaṅkara, the *Zhuangzi*, and al-Ghazālī’s book are from general knowledge."
 grounding-problem:
   as_of: 2026-12-29
   quotations:
@@ -105,7 +109,7 @@ self-knowledge:
     - "Peirce 1868a and 1868b: the quoted phrases were matched in web copies at peirce.org, and the arguments between them are described from extracts."
     - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
 semantic-externalism:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Davidson 1983, “belief is in its nature veridical.” Found only in a transcription on a discussion forum."
     - "Kripke 1980, all page numbers except p. 96."
@@ -121,6 +125,8 @@ semantic-externalism:
     - "The history of phlogiston, caloric, and the ether is given from general knowledge."
     - "Hacking’s view that a style of reasoning cannot be assessed from outside it is stated from general knowledge."
     - "What the entry says about Derrida on signs and what they are true of rests on one passage of *Speech and Phenomena* and on two chapters of *Of Grammatology*, read for the test reports. The copy of *Of Grammatology* had no page numbers, so it is cited by part and chapter."
+    - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
+    - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
   as_of: 2026-12-28
   quotations:
@@ -189,7 +195,7 @@ social-construction:
     - "Many one-sentence accounts of what a work argues rest on general knowledge, among them those of Kripke, Haslanger on race, Guala, Kukla, Einheuser, and Quine."
 
 language-and-thought:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "The paraphrase of Wittgenstein, *Philosophical Investigations* §342."
     - "Humboldt 1836 [1988: 54]."
@@ -204,6 +210,8 @@ language-and-thought:
     - "A correction to Martinovic et al. 2020, published in 2026, could not be read. If it changes the finding, the account of color in the section on linguistic relativity needs revision."
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge. The seven arguments in the section on the case for dependence are the entry’s own statements of views held by others."
     - "Saussure 1993 was quoted from selections published online, not from the book."
+    - "Two phrases from the commentary on Bhartṛhari, in Iyer’s translation, were read only in a transcription on the web and not matched against a scan."
+    - "The italics in the quotation from Hobbes are inferred from a transcription. The Stephanus numbers of the two passages of Plato are from memory. Locke on number was matched against the edition of 1823, not Nidditch’s."
 
 truth:
   as_of: 2026-12-29
@@ -307,6 +315,7 @@ historicism:
     - "Renz 2025 and Skrzypek 2026 are cited on the authority of the test report “The Method Tested on a Dead Question.” Their bibliographic details were confirmed in Crossref and the papers were not read for this entry."
     - "Kuhn, Foucault, Marx, Sextus Empiricus, the *Zhuangzi* (in Giles’s translation of 1889), and al-Ghazālī (in Marmura’s) were read only in the passages quoted, in open scans. The year 1095 for al-Ghazālī’s book, the year 1970 for the English edition of Foucault 1966, and the dates of Sextus and of the *Zhuangzi* are from memory."
     - "The nine further cases and the absences named in historicism-p9 come from a check of the entries against the rule on traditions, which stated them from general knowledge. None was read."
+    - "The Chinese dispute over whether the spirit perishes with the body is reported from the entry on the soul before Descartes, which read four pieces of the *Hongming ji* in Chinese with one reader and no second check. Nothing was read for this entry."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
@@ -335,7 +344,7 @@ phenomenology:
     - "One word of a quotation from Dewey (p. 282) is damaged in the scan and was taken from a transcription."
 
 deleuze-guattari:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Deleuze, *Difference and Repetition*, pp. 139, 153, and 167, which are paraphrased from memory."
     - "Deleuze, *Difference and Repetition*, p. 180, the sentence on Abel and Galois: the page number only. The wording was checked in a printed copy."
@@ -356,6 +365,7 @@ deleuze-guattari:
     - "The judgments on the introduction’s scientific claims about automata, the brain, and memory cite no source, and neither does the statement that models from different laboratories are trained on largely the same texts."
     - "No search was made for earlier statements of the entry’s own arguments."
     - "The ninth and seventeenth claims link to a Lean file. A model from another company found that the formal statements say what the claims say, and a model from the same company as the author found this of the ninth. On 2026-12-27 both models attacked the two claims. Neither found anything against the ninth, which is marked as survived. One found faults in the wording of the seventeenth. Its premises were made more exact, the model from the other company judged that the new wording matches the theorem, and the claim is still marked as checked. No model from the author’s company has compared the seventeenth claim with its theorem, and no person outside the project has read the file."
+    - "Canetti, Haudricourt, and the works named under “to read first” in the record of traditions were not opened. Voloshinov was read only in the pages cited."
 
 functionalism:
   as_of: 2026-12-29
@@ -418,7 +428,7 @@ soul-before-descartes:
     - "Sextus on the Cyrenaic criterion (Against the Professors 7.191) and on the four incorporeals (10.218) is paraphrased from wording seen only where later books quote it. Sartre, Brentano, and Husserl are reported from other entries and from a test of this entry, and were not read."
     - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
 consciousness:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Chalmers 1995, p. 201: the passage ending \"It seems objectively unreasonable that it should, and yet it does.\""
     - "Dennett 1991, p. 210: \"a huge complex of memes.\""
@@ -464,6 +474,7 @@ consciousness:
     - "For claim c3 the search could read no work likely to contain the comparison, so the absence of an earlier statement is not evidence that the comparison is new."
     - "The record of traditions was written on 2026-12-29 from what the entry had already read. Nothing was read for it, so no tradition is recorded as read and left out, and twelve of its 24 items are not examined. What the entry says of the Buddhist epistemologists and of Advaita Vedānta, which the record counts as brought in, rests on modern studies and on one translated passage of Śaṅkara."
     - "The dates given to the five questions rest on the works the entry cites. The second question has no date, because the entry did not look for who first asked it. The judgment that each question has lasted is the entry's own and was not tested."
+    - "What sections 2.4 and 2.5 say of the Cheng weishi lun and of the Chinese controversy over the spirit is taken from the entry on the soul before Descartes. Those texts were read there in Chinese by one reader, with no second check of the renderings and no modern study consulted, and they were not read for this entry."
     - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still `claimed`. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
