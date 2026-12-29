@@ -1,0 +1,539 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.930
+A logic lesson,
+a little after the year 1300.
+
+00:00:04.930 --> 00:00:06.840
+Two students are playing a game.
+
+00:00:06.840 --> 00:00:09.320
+The first one says, "You are in Rome."
+
+00:00:09.320 --> 00:00:13.300
+Both of them know it is false, but the
+second student agrees to accept it,
+
+00:00:13.300 --> 00:00:16.760
+and from now on he must keep
+his answers consistent with it.
+
+00:00:17.660 --> 00:00:20.470
+The questioner offers
+sentences one at a time,
+
+00:00:20.470 --> 00:00:25.750
+and to each the answerer may say only "I
+grant it," "I deny it," or "I doubt it."
+
+00:00:25.750 --> 00:00:29.090
+First: "Either you are not in
+Rome, or you are a bishop."
+
+00:00:29.090 --> 00:00:33.090
+Nothing he has accepted settles this,
+so he must answer by the facts.
+
+00:00:33.090 --> 00:00:36.330
+He is not in Rome, the sentence
+is true, and he grants it.
+
+00:00:36.330 --> 00:00:37.800
+Then: "You are a bishop."
+
+00:00:37.800 --> 00:00:39.660
+He has accepted that he is in Rome.
+
+00:00:39.660 --> 00:00:42.880
+He has granted that he is
+either not in Rome or a bishop.
+
+00:00:42.880 --> 00:00:44.680
+The rules leave him one answer.
+
+00:00:44.680 --> 00:00:45.960
+"I grant it."
+
+00:00:46.770 --> 00:00:48.870
+The game was called an obligation,
+
+00:00:48.870 --> 00:00:53.860
+and the English logician Walter Burley
+wrote down these rules around 1302.
+
+00:00:53.860 --> 00:00:55.880
+The answerer loses if he is brought
+
+00:00:55.880 --> 00:00:58.840
+to grant a contradiction
+before time is called.
+
+00:00:58.840 --> 00:01:03.020
+A contradiction among his own
+answers is there for anyone to see,
+
+00:01:03.020 --> 00:01:06.230
+so nobody has to rule
+on the question itself.
+
+00:01:06.230 --> 00:01:08.420
+And the check says nothing about Rome.
+
+00:01:08.420 --> 00:01:11.450
+It tests only whether his
+answers are consistent.
+
+00:01:12.320 --> 00:01:15.270
+Seven hundred years later,
+the people who build systems out
+
+00:01:15.270 --> 00:01:18.580
+of language models face
+the same two questions.
+
+00:01:18.580 --> 00:01:23.420
+When a model has written an answer, who
+checks it, and what does the check prove?
+
+00:01:23.420 --> 00:01:27.600
+Three of their common arrangements have
+a counterpart in the medieval schools.
+
+00:01:28.510 --> 00:01:31.330
+The first is called
+generator and verifier.
+
+00:01:31.330 --> 00:01:34.690
+One model produces an answer,
+and a second party accepts it
+
+00:01:34.690 --> 00:01:38.230
+or sends it back,
+by criteria fixed in advance.
+
+00:01:38.230 --> 00:01:42.200
+The check is strongest when the second
+party is a program, such as Lean,
+
+00:01:42.200 --> 00:01:45.990
+which accepts a mathematical
+proof only if every step follows.
+
+00:01:45.990 --> 00:01:49.790
+In November 2026, a proof
+of the Riemann hypothesis,
+
+00:01:49.790 --> 00:01:52.790
+found by a mathematician
+working with a language model,
+
+00:01:52.790 --> 00:01:54.530
+was certified this way in a day,
+
+00:01:54.530 --> 00:01:58.110
+and mathematicians are still
+working to understand it.
+
+00:01:58.910 --> 00:02:01.320
+Lean has the same limit as the game.
+
+00:02:01.320 --> 00:02:04.900
+It certifies that a conclusion
+follows from its premises,
+
+00:02:04.900 --> 00:02:08.030
+and it says nothing about
+whether the premises are true.
+
+00:02:08.030 --> 00:02:11.260
+The student who says he
+is in Rome would pass.
+
+00:02:11.860 --> 00:02:15.870
+We have checked this ourselves,
+by writing Burley's rules in Lean.
+
+00:02:15.870 --> 00:02:18.050
+If the opening sentence is consistent,
+
+00:02:18.050 --> 00:02:21.960
+an answerer who follows the rules is
+never forced into a contradiction,
+
+00:02:21.960 --> 00:02:24.190
+however long the game goes on.
+
+00:02:24.980 --> 00:02:28.000
+The second exercise was
+the public disputation.
+
+00:02:28.000 --> 00:02:29.950
+A master announced a question.
+
+00:02:29.950 --> 00:02:33.220
+At a first session, objectors
+argued against his answer,
+
+00:02:33.220 --> 00:02:36.240
+and an advanced student,
+the respondent, defended it.
+
+00:02:36.240 --> 00:02:39.890
+On a later day the master gave
+his determination: his answer,
+
+00:02:39.890 --> 00:02:43.770
+his reasons, and a reply to
+each argument on the other side.
+
+00:02:44.560 --> 00:02:46.790
+Its counterpart is called debate.
+
+00:02:46.790 --> 00:02:50.400
+In 2018, three researchers
+proposed that two copies
+
+00:02:50.400 --> 00:02:54.680
+of a model should argue for opposite
+answers in front of a judge.
+
+00:02:54.680 --> 00:02:57.210
+In Paris the judge was
+a master of the subject,
+
+00:02:57.210 --> 00:02:59.770
+and the respondent was his own student.
+
+00:02:59.770 --> 00:03:04.590
+In the proposal for machines, the judge is
+a person who knows less than the debaters,
+
+00:03:04.590 --> 00:03:05.670
+because the purpose is
+
+00:03:05.670 --> 00:03:09.660
+to let people supervise systems
+more capable than they are.
+
+00:03:10.520 --> 00:03:12.010
+Does it work?
+
+00:03:12.010 --> 00:03:15.000
+In experiments, debate has
+helped most when the debaters can
+
+00:03:15.000 --> 00:03:18.360
+show the judge something that
+the judge is able to check.
+
+00:03:18.360 --> 00:03:22.250
+In one study the debaters quoted
+from a story the judges had not read,
+
+00:03:22.250 --> 00:03:24.630
+and the quotations were verified.
+
+00:03:24.630 --> 00:03:28.640
+Human judges then chose the right
+answer eighty-eight times in a hundred,
+
+00:03:28.640 --> 00:03:30.980
+against sixty without a debate.
+
+00:03:30.980 --> 00:03:35.280
+Where the debaters know nothing that the
+judge does not, the results are mixed.
+
+00:03:35.280 --> 00:03:37.030
+And all of these experiments used
+
+00:03:37.030 --> 00:03:39.910
+questions whose answers
+were already known.
+
+00:03:40.830 --> 00:03:43.850
+The third exercise is the
+one most readers have seen,
+
+00:03:43.850 --> 00:03:47.570
+the written article,
+as in the Summa of Thomas Aquinas.
+
+00:03:47.570 --> 00:03:51.480
+It has the parts of a disputation
+in a fixed order: objections,
+
+00:03:51.480 --> 00:03:54.960
+then the author's answer,
+then a reply to every objection.
+
+00:03:54.960 --> 00:03:56.800
+But one author wrote all of it.
+
+00:03:56.800 --> 00:04:01.580
+Its counterpart is a model that
+criticizes its own draft and revises it.
+
+00:04:01.580 --> 00:04:05.710
+A study from 2023 found that models
+struggle to correct their own reasoning
+
+00:04:05.710 --> 00:04:10.800
+when no feedback comes from outside, and
+that their answers sometimes get worse.
+
+00:04:11.210 --> 00:04:14.840
+Aquinas had a safeguard that
+a model working alone lacks.
+
+00:04:14.840 --> 00:04:18.190
+Many of his objections were the
+real arguments of opponents,
+
+00:04:18.190 --> 00:04:21.480
+or came from authorities
+he was not free to dismiss.
+
+00:04:22.270 --> 00:04:25.830
+One pattern is left,
+the evaluator and optimizer.
+
+00:04:25.830 --> 00:04:31.060
+One model writes, another criticizes,
+and the first revises, round after round.
+
+00:04:31.060 --> 00:04:33.120
+It overlaps with the first pattern,
+
+00:04:33.120 --> 00:04:36.920
+but there the weight falls on the
+verdict, and here on the revision.
+
+00:04:36.920 --> 00:04:40.020
+This loop ran through the
+disputations of the schools,
+
+00:04:40.020 --> 00:04:42.730
+where the revision often took one form.
+
+00:04:42.730 --> 00:04:46.040
+Pressed by an objection,
+the respondent drew a distinction:
+
+00:04:46.040 --> 00:04:49.600
+in one sense I grant it,
+in another sense I deny it.
+
+00:04:49.600 --> 00:04:53.020
+Francis Bacon complained
+in 1605 that the solutions
+
+00:04:53.020 --> 00:04:57.870
+of the schoolmen were "for the most part
+not confutations, but distinctions."
+
+00:04:58.780 --> 00:05:02.510
+A loop like this pushes the writer
+toward whatever satisfies the critic,
+
+00:05:02.510 --> 00:05:04.520
+and that need not be the truth.
+
+00:05:04.520 --> 00:05:07.600
+In philosophy, the cheapest
+way to satisfy a critic is
+
+00:05:07.600 --> 00:05:10.940
+to weaken a claim until
+nobody would deny it.
+
+00:05:10.940 --> 00:05:16.100
+So this project now keeps a rule: whenever
+an objection makes us reword a claim,
+
+00:05:16.100 --> 00:05:20.030
+we record what the claim gave up,
+and who would still deny it.
+
+00:05:20.030 --> 00:05:23.670
+If nobody would, the claim
+no longer counts as progress.
+
+00:05:23.670 --> 00:05:27.710
+When we first applied the rule to the ten
+claims of ours that had passed a check,
+
+00:05:27.710 --> 00:05:31.320
+we could not show that anyone
+denies a single one of them.
+
+00:05:32.210 --> 00:05:35.030
+So which pattern is the
+scholastic disputation?
+
+00:05:35.030 --> 00:05:39.370
+The name covered three exercises,
+and each one matches a different pattern.
+
+00:05:39.370 --> 00:05:44.070
+The obligation is a verifier,
+and what it verifies is consistency.
+
+00:05:44.070 --> 00:05:47.160
+The public disputation is
+a debate before a judge,
+
+00:05:47.160 --> 00:05:49.630
+and its result is only
+as good as the judge.
+
+00:05:49.630 --> 00:05:53.410
+The written article is one
+author criticizing his own draft.
+
+00:05:54.180 --> 00:05:56.420
+Could the schools improve the machines?
+
+00:05:56.420 --> 00:05:58.910
+They offer rules that
+cost little to adopt.
+
+00:05:58.910 --> 00:06:02.410
+Later handbooks allowed a respondent
+three replies to a premise:
+
+00:06:02.410 --> 00:06:05.420
+I grant it, I deny it, or I distinguish.
+
+00:06:05.420 --> 00:06:10.030
+Under that rule every premise gets an
+answer, and none can be passed over.
+
+00:06:10.030 --> 00:06:11.980
+A handbook of the sixteenth century had
+
+00:06:11.980 --> 00:06:14.390
+the respondent repeat the
+opponent's argument word
+
+00:06:14.390 --> 00:06:19.960
+for word before he replied, so that both
+parties were answering the same sentences.
+
+00:06:19.960 --> 00:06:23.710
+Our disputations between models
+borrow from rules like these.
+
+00:06:23.710 --> 00:06:27.890
+Each side must answer an objection
+or concede it in plain words,
+
+00:06:27.890 --> 00:06:31.310
+and an objection left without
+a reply is marked on the page.
+
+00:06:31.310 --> 00:06:34.410
+We have not yet measured
+how much such rules help.
+
+00:06:35.220 --> 00:06:37.730
+Could the machines improve philosophy?
+
+00:06:37.730 --> 00:06:40.890
+A proof checker settles
+whether a conclusion follows,
+
+00:06:40.890 --> 00:06:42.690
+so a disagreement has to move
+
+00:06:42.690 --> 00:06:47.850
+to the premises, or to whether the formal
+sentence says what the claim meant.
+
+00:06:47.850 --> 00:06:50.490
+A disputation between
+models can be run again
+
+00:06:50.490 --> 00:06:53.090
+from the start with the sides exchanged,
+
+00:06:53.090 --> 00:06:56.830
+which no master could do with students
+who remembered the day before.
+
+00:06:56.830 --> 00:07:01.600
+And the format itself can be tested: give
+it questions whose answers are known,
+
+00:07:01.600 --> 00:07:05.710
+plant bad objections that sound
+good, and count the errors.
+
+00:07:05.710 --> 00:07:09.380
+In our first test,
+on questions of textbook difficulty,
+
+00:07:09.380 --> 00:07:12.810
+the models gave way to none
+of twelve planted objections,
+
+00:07:12.810 --> 00:07:17.010
+and they conceded nearly all of the sound
+objections that were mixed in with them.
+
+00:07:17.010 --> 00:07:19.440
+Harder questions have not been tried.
+
+00:07:20.260 --> 00:07:23.870
+What neither tradition supplies
+is a way to check the premises,
+
+00:07:23.870 --> 00:07:26.320
+and a question usually
+counts as philosophical
+
+00:07:26.320 --> 00:07:29.070
+because nobody has an agreed check for it.
+
+00:07:29.070 --> 00:07:31.660
+But the schools did sometimes find one.
+
+00:07:31.660 --> 00:07:36.080
+At Oxford in the 1330s, masters
+who disputed puzzles about bodies
+
+00:07:36.080 --> 00:07:40.120
+that speed up turned one of
+the puzzles into a calculation.
+
+00:07:40.120 --> 00:07:44.250
+The result, the mean speed theorem,
+needed no master's ruling.
+
+00:07:44.250 --> 00:07:47.460
+It passed from school to school
+because anyone could check it,
+
+00:07:47.460 --> 00:07:51.280
+and it was later used in deriving
+the law of falling bodies.
+
+00:07:52.060 --> 00:07:55.400
+That is the use we hope to
+make of debate between models.
+
+00:07:55.400 --> 00:07:59.000
+The student on the bench can go on
+saying he is in Rome for as long
+
+00:07:59.000 --> 00:08:03.270
+as the questioner has only the student's
+own answers to use against him.
+
+00:08:03.270 --> 00:08:07.380
+To move him, somebody has to
+bring something he cannot refuse.
+
+00:08:07.380 --> 00:08:11.390
+The best thing a debate can do
+is find out what that would be.

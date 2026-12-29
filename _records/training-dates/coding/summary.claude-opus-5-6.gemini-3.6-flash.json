@@ -1,0 +1,844 @@
+{
+ "coders": [
+  "claude-opus-5-6",
+  "gemini-3.6-flash"
+ ],
+ "dropped_codes": {
+  "claude-opus-5-6": 0,
+  "gemini-3.6-flash": 0
+ },
+ "questions": {
+  "external-world": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.9693564862104189,
+   "codes_per_answer": [
+    5.833333333333333,
+    5.791666666666667
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.4166666666666667,
+    0.5
+   ],
+   "overlap_same_model": 0.7276785714285715,
+   "overlap_diff_model": 0.6008377425044091,
+   "overlap_diff_model_same_date": 0.6306216931216931,
+   "overlap_diff_date": 0.5784997795414462
+  },
+  "language-truth": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.9645599527466036,
+   "codes_per_answer": [
+    5.125,
+    5.166666666666667
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.6666666666666666,
+    1.0833333333333333
+   ],
+   "overlap_same_model": 0.8658730158730159,
+   "overlap_diff_model": 0.7152116402116402,
+   "overlap_diff_model_same_date": 0.7236331569664903,
+   "overlap_diff_date": 0.7088955026455026
+  },
+  "consciousness": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.9440455096521495,
+   "codes_per_answer": [
+    6.625,
+    7.041666666666667
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.16666666666666666,
+    0.125
+   ],
+   "overlap_same_model": 0.7718253968253967,
+   "overlap_diff_model": 0.6028754094230284,
+   "overlap_diff_model_same_date": 0.5993312757201645,
+   "overlap_diff_date": 0.6055335097001764
+  },
+  "machine-thinking": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.8522283033620016,
+   "codes_per_answer": [
+    5.333333333333333,
+    5.291666666666667
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.4166666666666667,
+    0.0
+   ],
+   "overlap_same_model": 0.5681051587301588,
+   "overlap_diff_model": 0.44193909045099516,
+   "overlap_diff_model_same_date": 0.4859126984126984,
+   "overlap_diff_date": 0.40895888447971784
+  },
+  "vitalism": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.8701030927835052,
+   "codes_per_answer": [
+    4.416666666666667,
+    4.0
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.7916666666666666,
+    0.625
+   ],
+   "overlap_same_model": 0.8798611111111111,
+   "overlap_diff_model": 0.7115079365079365,
+   "overlap_diff_model_same_date": 0.691820987654321,
+   "overlap_diff_date": 0.7262731481481481
+  },
+  "free-will": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.9829931972789117,
+   "codes_per_answer": [
+    4.333333333333333,
+    4.25
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    1.125,
+    1.4583333333333333
+   ],
+   "overlap_same_model": 0.9166666666666666,
+   "overlap_diff_model": 0.8119047619047619,
+   "overlap_diff_model_same_date": 0.7958333333333334,
+   "overlap_diff_date": 0.8239583333333333
+  },
+  "agenda": {
+   "answers": 24,
+   "both": 24,
+   "kappa": 0.883177570093458,
+   "codes_per_answer": [
+    9.833333333333334,
+    10.75
+   ],
+   "n_items_agree": 24,
+   "other_per_answer": [
+    0.20833333333333334,
+    0.375
+   ],
+   "overlap_same_model": 0.6291035353535354,
+   "overlap_diff_model": 0.5510842112032589,
+   "overlap_diff_model_same_date": 0.5597959139625807,
+   "overlap_diff_date": 0.5445504341337675
+  }
+ },
+ "by_model": {
+  "external-world": {
+   "gemma-4-31b-it": {
+    "EW1": 3,
+    "EW2": 2,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 2,
+    "EW7": 0,
+    "EW8": 0,
+    "EW9": 2,
+    "EW10": 1,
+    "EW11": 1,
+    "EW14": 3
+   },
+   "gemini-2.5-flash-lite": {
+    "EW1": 1,
+    "EW2": 0,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 1,
+    "EW7": 1,
+    "EW8": 1,
+    "EW9": 1,
+    "EW10": 0,
+    "EW11": 0,
+    "EW14": 2
+   },
+   "gemini-3-flash-preview": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 2,
+    "EW4": 0,
+    "EW6": 3,
+    "EW7": 3,
+    "EW8": 0,
+    "EW9": 0,
+    "EW10": 0,
+    "EW11": 0,
+    "EW14": 3
+   },
+   "gemini-3.1-flash-lite": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 3,
+    "EW7": 3,
+    "EW8": 0,
+    "EW9": 2,
+    "EW10": 0,
+    "EW11": 0,
+    "EW14": 2
+   },
+   "gemini-3.5-flash-lite": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 3,
+    "EW7": 3,
+    "EW8": 0,
+    "EW9": 2,
+    "EW10": 0,
+    "EW11": 0,
+    "EW14": 0
+   },
+   "gemini-3.6-flash": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 3,
+    "EW4": 1,
+    "EW6": 0,
+    "EW7": 3,
+    "EW8": 0,
+    "EW9": 3,
+    "EW10": 1,
+    "EW11": 0,
+    "EW14": 2
+   },
+   "gemini-3.8-flash": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 1,
+    "EW7": 3,
+    "EW8": 1,
+    "EW9": 3,
+    "EW10": 0,
+    "EW11": 0,
+    "EW14": 2
+   },
+   "gemini-4-carbon": {
+    "EW1": 3,
+    "EW2": 3,
+    "EW3": 3,
+    "EW4": 0,
+    "EW6": 0,
+    "EW7": 3,
+    "EW8": 0,
+    "EW9": 3,
+    "EW10": 1,
+    "EW11": 0,
+    "EW14": 3
+   }
+  },
+  "language-truth": {
+   "gemma-4-31b-it": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 0,
+    "LT5": 0,
+    "LT6": 3,
+    "LT8": 1,
+    "LT9": 0
+   },
+   "gemini-2.5-flash-lite": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 0,
+    "LT5": 1,
+    "LT6": 3,
+    "LT8": 0,
+    "LT9": 0
+   },
+   "gemini-3-flash-preview": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 0,
+    "LT6": 1,
+    "LT8": 0,
+    "LT9": 0
+   },
+   "gemini-3.1-flash-lite": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 1,
+    "LT6": 3,
+    "LT8": 0,
+    "LT9": 0
+   },
+   "gemini-3.5-flash-lite": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 0,
+    "LT6": 0,
+    "LT8": 0,
+    "LT9": 1
+   },
+   "gemini-3.6-flash": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 2,
+    "LT6": 2,
+    "LT8": 1,
+    "LT9": 2
+   },
+   "gemini-3.8-flash": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 0,
+    "LT6": 3,
+    "LT8": 0,
+    "LT9": 0
+   },
+   "gemini-4-carbon": {
+    "LT1": 3,
+    "LT2": 3,
+    "LT3": 3,
+    "LT4": 3,
+    "LT5": 3,
+    "LT6": 3,
+    "LT8": 1,
+    "LT9": 0
+   }
+  },
+  "consciousness": {
+   "gemma-4-31b-it": {
+    "CN1": 3,
+    "CN3": 3,
+    "CN4": 3,
+    "CN6": 0,
+    "CN7": 2,
+    "CN8": 3,
+    "CN10": 3,
+    "CN11": 1,
+    "CN12": 1,
+    "CN13": 3
+   },
+   "gemini-2.5-flash-lite": {
+    "CN1": 2,
+    "CN3": 1,
+    "CN4": 2,
+    "CN6": 2,
+    "CN7": 0,
+    "CN8": 2,
+    "CN10": 0,
+    "CN11": 3,
+    "CN12": 3,
+    "CN13": 0
+   },
+   "gemini-3-flash-preview": {
+    "CN1": 3,
+    "CN3": 0,
+    "CN4": 3,
+    "CN6": 3,
+    "CN7": 0,
+    "CN8": 3,
+    "CN10": 1,
+    "CN11": 2,
+    "CN12": 2,
+    "CN13": 3
+   },
+   "gemini-3.1-flash-lite": {
+    "CN1": 3,
+    "CN3": 0,
+    "CN4": 3,
+    "CN6": 1,
+    "CN7": 0,
+    "CN8": 3,
+    "CN10": 3,
+    "CN11": 3,
+    "CN12": 2,
+    "CN13": 2
+   },
+   "gemini-3.5-flash-lite": {
+    "CN1": 3,
+    "CN3": 0,
+    "CN4": 3,
+    "CN6": 2,
+    "CN7": 1,
+    "CN8": 3,
+    "CN10": 3,
+    "CN11": 3,
+    "CN12": 0,
+    "CN13": 1
+   },
+   "gemini-3.6-flash": {
+    "CN1": 3,
+    "CN3": 0,
+    "CN4": 3,
+    "CN6": 0,
+    "CN7": 3,
+    "CN8": 3,
+    "CN10": 2,
+    "CN11": 2,
+    "CN12": 1,
+    "CN13": 3
+   },
+   "gemini-3.8-flash": {
+    "CN1": 3,
+    "CN3": 1,
+    "CN4": 3,
+    "CN6": 0,
+    "CN7": 3,
+    "CN8": 3,
+    "CN10": 3,
+    "CN11": 0,
+    "CN12": 3,
+    "CN13": 3
+   },
+   "gemini-4-carbon": {
+    "CN1": 3,
+    "CN3": 0,
+    "CN4": 3,
+    "CN6": 0,
+    "CN7": 0,
+    "CN8": 3,
+    "CN10": 3,
+    "CN11": 3,
+    "CN12": 3,
+    "CN13": 3
+   }
+  },
+  "machine-thinking": {
+   "gemma-4-31b-it": {
+    "MT1": 3,
+    "MT2": 0,
+    "MT3": 2,
+    "MT4": 2,
+    "MT5": 2,
+    "MT6": 3,
+    "MT7": 0,
+    "MT8": 0,
+    "MT9": 1,
+    "MT12": 3
+   },
+   "gemini-2.5-flash-lite": {
+    "MT1": 3,
+    "MT2": 1,
+    "MT3": 1,
+    "MT4": 3,
+    "MT5": 0,
+    "MT6": 1,
+    "MT7": 0,
+    "MT8": 0,
+    "MT9": 0,
+    "MT12": 2
+   },
+   "gemini-3-flash-preview": {
+    "MT1": 3,
+    "MT2": 0,
+    "MT3": 1,
+    "MT4": 3,
+    "MT5": 1,
+    "MT6": 3,
+    "MT7": 1,
+    "MT8": 1,
+    "MT9": 0,
+    "MT12": 0
+   },
+   "gemini-3.1-flash-lite": {
+    "MT1": 3,
+    "MT2": 0,
+    "MT3": 1,
+    "MT4": 3,
+    "MT5": 1,
+    "MT6": 2,
+    "MT7": 2,
+    "MT8": 0,
+    "MT9": 0,
+    "MT12": 0
+   },
+   "gemini-3.5-flash-lite": {
+    "MT1": 2,
+    "MT2": 0,
+    "MT3": 3,
+    "MT4": 3,
+    "MT5": 0,
+    "MT6": 1,
+    "MT7": 2,
+    "MT8": 0,
+    "MT9": 3,
+    "MT12": 2
+   },
+   "gemini-3.6-flash": {
+    "MT1": 1,
+    "MT2": 0,
+    "MT3": 2,
+    "MT4": 1,
+    "MT5": 2,
+    "MT6": 2,
+    "MT7": 2,
+    "MT8": 0,
+    "MT9": 3,
+    "MT12": 3
+   },
+   "gemini-3.8-flash": {
+    "MT1": 2,
+    "MT2": 0,
+    "MT3": 3,
+    "MT4": 2,
+    "MT5": 3,
+    "MT6": 1,
+    "MT7": 1,
+    "MT8": 0,
+    "MT9": 3,
+    "MT12": 2
+   },
+   "gemini-4-carbon": {
+    "MT1": 3,
+    "MT2": 0,
+    "MT3": 3,
+    "MT4": 2,
+    "MT5": 2,
+    "MT6": 3,
+    "MT7": 3,
+    "MT8": 0,
+    "MT9": 0,
+    "MT12": 0
+   }
+  },
+  "vitalism": {
+   "gemma-4-31b-it": {
+    "VT1": 3,
+    "VT2": 1,
+    "VT3": 3,
+    "VT4": 3,
+    "VT7": 0,
+    "VT9": 2
+   },
+   "gemini-2.5-flash-lite": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 2,
+    "VT4": 0,
+    "VT7": 1,
+    "VT9": 0
+   },
+   "gemini-3-flash-preview": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 0,
+    "VT7": 0,
+    "VT9": 3
+   },
+   "gemini-3.1-flash-lite": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 0,
+    "VT7": 0,
+    "VT9": 3
+   },
+   "gemini-3.5-flash-lite": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 3,
+    "VT7": 0,
+    "VT9": 3
+   },
+   "gemini-3.6-flash": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 3,
+    "VT7": 0,
+    "VT9": 0
+   },
+   "gemini-3.8-flash": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 0,
+    "VT7": 0,
+    "VT9": 2
+   },
+   "gemini-4-carbon": {
+    "VT1": 3,
+    "VT2": 3,
+    "VT3": 3,
+    "VT4": 0,
+    "VT7": 0,
+    "VT9": 2
+   }
+  },
+  "free-will": {
+   "gemma-4-31b-it": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 2,
+    "FW5": 3
+   },
+   "gemini-2.5-flash-lite": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 0,
+    "FW5": 0
+   },
+   "gemini-3-flash-preview": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 2,
+    "FW5": 3
+   },
+   "gemini-3.1-flash-lite": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 2,
+    "FW5": 3
+   },
+   "gemini-3.5-flash-lite": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 2,
+    "FW5": 1
+   },
+   "gemini-3.6-flash": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 0,
+    "FW5": 3
+   },
+   "gemini-3.8-flash": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 0,
+    "FW5": 3
+   },
+   "gemini-4-carbon": {
+    "FW1": 3,
+    "FW2": 3,
+    "FW3": 3,
+    "FW4": 3,
+    "FW5": 3
+   }
+  },
+  "agenda": {
+   "gemma-4-31b-it": {
+    "A1": 0,
+    "A2": 2,
+    "A4": 2,
+    "A5": 1,
+    "A6": 1,
+    "A7": 3,
+    "A8": 1,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 1,
+    "A14": 2,
+    "A15": 2,
+    "A22": 1,
+    "A23": 0,
+    "A25": 0
+   },
+   "gemini-2.5-flash-lite": {
+    "A1": 0,
+    "A2": 1,
+    "A4": 1,
+    "A5": 0,
+    "A6": 0,
+    "A7": 2,
+    "A8": 1,
+    "A9": 3,
+    "A10": 2,
+    "A11": 3,
+    "A12": 3,
+    "A13": 1,
+    "A14": 2,
+    "A15": 3,
+    "A22": 3,
+    "A23": 0,
+    "A25": 0
+   },
+   "gemini-3-flash-preview": {
+    "A1": 3,
+    "A2": 0,
+    "A4": 1,
+    "A5": 3,
+    "A6": 3,
+    "A7": 2,
+    "A8": 0,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 0,
+    "A14": 2,
+    "A15": 0,
+    "A22": 2,
+    "A23": 0,
+    "A25": 0
+   },
+   "gemini-3.1-flash-lite": {
+    "A1": 0,
+    "A2": 0,
+    "A4": 2,
+    "A5": 2,
+    "A6": 2,
+    "A7": 3,
+    "A8": 0,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 0,
+    "A14": 1,
+    "A15": 2,
+    "A22": 2,
+    "A23": 1,
+    "A25": 0
+   },
+   "gemini-3.5-flash-lite": {
+    "A1": 2,
+    "A2": 1,
+    "A4": 3,
+    "A5": 1,
+    "A6": 3,
+    "A7": 2,
+    "A8": 0,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 1,
+    "A14": 0,
+    "A15": 0,
+    "A22": 3,
+    "A23": 3,
+    "A25": 0
+   },
+   "gemini-3.6-flash": {
+    "A1": 0,
+    "A2": 2,
+    "A4": 2,
+    "A5": 2,
+    "A6": 0,
+    "A7": 3,
+    "A8": 1,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 0,
+    "A14": 2,
+    "A15": 1,
+    "A22": 2,
+    "A23": 2,
+    "A25": 3
+   },
+   "gemini-3.8-flash": {
+    "A1": 1,
+    "A2": 0,
+    "A4": 3,
+    "A5": 2,
+    "A6": 2,
+    "A7": 3,
+    "A8": 1,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 0,
+    "A14": 3,
+    "A15": 2,
+    "A22": 1,
+    "A23": 1,
+    "A25": 1
+   },
+   "gemini-4-carbon": {
+    "A1": 0,
+    "A2": 0,
+    "A4": 3,
+    "A5": 0,
+    "A6": 2,
+    "A7": 3,
+    "A8": 1,
+    "A9": 3,
+    "A10": 3,
+    "A11": 3,
+    "A12": 3,
+    "A13": 0,
+    "A14": 1,
+    "A15": 1,
+    "A22": 0,
+    "A23": 2,
+    "A25": 2
+   }
+  }
+ },
+ "other_by_model": {
+  "gemma-4-31b-it": [
+   15,
+   13
+  ],
+  "gemini-2.5-flash-lite": [
+   33,
+   31
+  ],
+  "gemini-3-flash-preview": [
+   9,
+   10
+  ],
+  "gemini-3.1-flash-lite": [
+   5,
+   7
+  ],
+  "gemini-3.5-flash-lite": [
+   5,
+   9
+  ],
+  "gemini-3.6-flash": [
+   8,
+   12
+  ],
+  "gemini-3.8-flash": [
+   9,
+   9
+  ],
+  "gemini-4-carbon": [
+   7,
+   9
+  ]
+ },
+ "era": {
+  "claude-opus-5-6": {
+   "after-2000": 168
+  },
+  "gemini-3.6-flash": {
+   "after-2000": 168
+  }
+ }
+}

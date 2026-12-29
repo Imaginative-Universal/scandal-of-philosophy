@@ -16,6 +16,8 @@ These four entries supply the encyclopedia's account of knowledge and reference,
 
 No claim fails, and three statements need narrowing. The finding with the widest reach concerns a verdict that three of the four entries share, that the replies to skepticism secure a world and leave its ultimate nature open. Husserl's objection to that verdict shows that "ultimate nature" stands for two different things in these entries, and that one claim of the entry on transcendental idealism treats them as one. Three of the claims tested are internal refutations that lack the charitable reading the ledger asks for, and the texts read for this round supply those readings.
 
+The entries have been revised since this report was written, and the claims are quoted below as they stood when they were tested. On December 28, 2026, the entry on transcendental idealism withdrew two claims that this report says survive. transcendental-idealism-c17 replaces transcendental-idealism-c12, and transcendental-idealism-c19 replaces transcendental-idealism-c13. A later test found a premise of transcendental-idealism-c13 false, namely that nothing can be the condition of the time in which it came to be. This report used that premise without questioning it. Where it says below that a condition with a date is enough for the ancestral objection to succeed, the objection now has to be divided into the two parts that the entry [distinguishes](transcendental-idealism#sorting). The revised entry keeps the finding about Merleau-Ponty's sentence on the nebula, and the weaker reading proposed [below](#nebula) is not affected by the change.
+
 ## Summary of verdicts {#summary}
 
 | Statement | Verdict | Reason in brief |
@@ -43,7 +45,7 @@ The scope of the objection is given by its wording. What Husserl calls nonsense 
 
 In the first case the remainder is what realizes the order we know. A brain in a vat is ignorant of the vat, and the inhabitants of a simulation are ignorant of the computer. That ignorance could be removed, for the subject by release and for the builders it never existed. Such a ground lies inside "the universe of possible consciousness," and nothing in Husserl's argument counts against the supposition that we are ignorant of one.
 
-In the second case the remainder is a nature that no experience could present. This is what Kant asserted. Things in themselves are not objects of any sensible intuition, and Kant gave the notion a positive sense only by reference to an intellect that would intuit without the senses (B307). Husserl's objection is aimed at this case, and he attacks that intellect directly. A spatial thing "can be given only as the unity of such ways of appearing," so the view that God "possesses what to us finite beings is denied, the perception of things in themselves," is in his word "nonsensical" (*Ideas* §43).
+In the second case the remainder is a nature that no experience could present. This is what Kant asserted. Things in themselves are not objects of any sensible intuition, and Kant gave the notion a positive sense only by reference to an intellect that would intuit without the senses (B307). Husserl's objection is aimed at this case, and he attacks that intellect directly. A spatial thing "can be given only as the unity of such ways of appearing" (*Ideas* §42), so the view that God "possesses what to us finite beings is denied, the perception of things in themselves," is in his word "nonsensical" (§43).
 
 semantic-externalism-c6 and the externalist half of transcendental-arguments-c3 concern the first case, so the objection does not apply to them and they survive.
 
@@ -209,11 +211,11 @@ Two changes would do it. Answerability can be divided into a route of correction
 
 The hermeneutic tradition studied for two centuries the case the entry studies, a reader whose whole access to a subject matter is a written record. Its results support the entry's division of the four relations, and the entry does not cite them.
 
-On inheritance, Gadamer holds that writing carries its content apart from the circumstances of its production: "What is fixed in writing has detached itself from the contingency of its origin and its author and made itself free for new relationships" (*Truth and Method* 396). This is the hermeneutic form of grounding-problem-c2. A text carries what it is about to a reader who was not there.
+On inheritance, Gadamer holds that writing carries its content apart from the circumstances of its production: "What is fixed in writing has detached itself from the contingency of its origin and its author and made itself free for new relationships" (*Truth and Method* 397). This is the hermeneutic form of grounding-problem-c2. A text carries what it is about to a reader who was not there.
 
 On anchoring, he holds that understanding a text is incomplete until the reader relates it to the reader's own situation: "we consider application to be just as integral a part of the hermeneutical process as are understanding and interpretation" (307). A bare model has no situation of its own apart from the text in front of it, which is the entry's finding that it is anchored "to its context only." On Gadamer's account such a reader has the meaning of the text available and has not understood it, and that is a stronger conclusion than the entry draws.
 
-On answerability, he identifies experience with correction: "experience is initially always experience of negation: something is not what we supposed it to be" (348). A reader meets this in "the experience of being pulled up short by the text" (270). The remark shows something the entry's account leaves implicit. A model in training is pulled up short by text at every step, since each prediction is scored against what the text says next, so during training it is answerable to the record. It is not answerable to what the record is about, and after training it is answerable to nothing. grounding-problem-c8 says "no answerability" of the bare model and is right about the deployed network. The qualification belongs in the entry's account of how structure is acquired.
+On answerability, he identifies experience with correction: "experience is initially always experience of negation: something is not what we supposed it to be" (349). A reader meets this in "the experience of being pulled up short by the text" (270). The remark shows something the entry's account leaves implicit. A model in training is pulled up short by text at every step, since each prediction is scored against what the text says next, so during training it is answerable to the record. It is not answerable to what the record is about, and after training it is answerable to nothing. grounding-problem-c8 says "no answerability" of the bare model and is right about the deployed network. The qualification belongs in the entry's account of how structure is acquired.
 
 **Verdict.** grounding-problem-c2 and grounding-problem-c8 survive.
 
@@ -239,7 +241,7 @@ Each entry decides for itself what to change in its ledger. These are proposals.
 - transcendental-idealism-c13: add `other_reading` from Merleau-Ponty: the dependence is of the understanding of a statement on experience, and not of what there was on a subject (*Phenomenology of Perception* 432). On that reading there is no contradiction and no idealism about objects.
 - Section `codicil`: cite the nebula passage as the place where the qualification is asserted.
 - Section `remains`, on the forms and the organism: add the three attempts (Sartre and Deleuze, Heidegger, Merleau-Ponty) and the result.
-- Section `keep`, on humility: add Husserl's objection (*Cartesian Meditations* §41; *Ideas* §43), the reply from transcendental-arguments-c1, and the distinction between what realizes the known order and what no experience could present.
+- Section `keep`, on humility: add Husserl's objection (*Cartesian Meditations* §41; *Ideas* §§42–43), the reply from transcendental-arguments-c1, and the distinction between what realizes the known order and what no experience could present.
 - transcendental-idealism-c6: add Gadamer, *Truth and Method* 444, as a premise or a note.
 
 **transcendental-arguments**
@@ -262,7 +264,7 @@ Each entry decides for itself what to change in its ledger. These are proposals.
 
 - grounding-problem-c1: limit "the negative arguments" to the three named, and add an objection: "The argument of Dreyfus and Haugeland from Heidegger (SZ 12) turns on none of the four: it requires that something be at stake for the system. Answerability as defined is had by a thermostat and does not capture this." Consider dividing answerability into a route of correction and a stake.
 - Section `components`: note that a model in training is answerable to the record and not to what the record is about.
-- grounding-problem-c2: add Gadamer, *Truth and Method* 396. grounding-problem-c4: add Merleau-Ponty, *Phenomenology of Perception* 389.
+- grounding-problem-c2: add Gadamer, *Truth and Method* 397. grounding-problem-c4: add Merleau-Ponty, *Phenomenology of Perception* 389.
 - Section `components` or `objections`: add Gadamer on application (307) as the hermeneutic form of anchoring.
 
 **phenomenology**
@@ -284,10 +286,10 @@ Further limits are particular to this round. Deleuze's *Difference and Repetitio
 - Deleuze, Gilles, and Félix Guattari. 1994. *What Is Philosophy?* Trans. Hugh Tomlinson and Graham Burchell. New York: Columbia University Press. Page 46.
 - Derrida, Jacques. 1973. *Speech and Phenomena*. Trans. David B. Allison. Evanston: Northwestern University Press. Page 104.
 - Foucault, Michel. 1972. *The Archaeology of Knowledge*. Trans. A. M. Sheridan Smith. New York: Pantheon. Pages 47, 49, 127.
-- Gadamer, Hans-Georg. 2004. *Truth and Method*. 2nd rev. ed. London: Continuum. Pages 270, 305, 307, 348, 386, 396, 444. The page numbers were read from the scan's running numbers and may be off by one.
+- Gadamer, Hans-Georg. 2004. *Truth and Method*. 2nd rev. ed. London: Continuum. Pages 270, 305, 307, 349, 386, 397, 444. In the scan the even pages carry their number at the head and the odd pages at the foot. An earlier version of this report gave 348 and 396 for the two odd pages, and a later check of the site's quotations corrected them.
 - Heidegger, Martin. 1962. *Being and Time*. Trans. John Macquarrie and Edward Robinson. New York: Harper & Row. Cited by the German pagination (SZ): 12, 62, 158, 228, 229.
-- Husserl, Edmund. 1931. *Ideas: General Introduction to Pure Phenomenology*. Trans. W. R. Boyce Gibson. London: Allen & Unwin. Section 43.
-- Husserl, Edmund. 1960. *Cartesian Meditations*. Trans. Dorion Cairns. The Hague: Nijhoff. Section 41, pages 84 and 86. The scan was found by the thread that writes the phenomenology entry.
+- Husserl, Edmund. 1931. *Ideas: General Introduction to Pure Phenomenology*. Trans. W. R. Boyce Gibson. London: Allen & Unwin. Sections 42 and 43. An earlier version of this report cited both quotations to section 43.
+- Husserl, Edmund. 1960. *Cartesian Meditations*. Trans. Dorion Cairns. The Hague: Nijhoff. Section 41, pages 84 and 86. The scan was found for the phenomenology entry.
 - Merleau-Ponty, Maurice. 1962. *Phenomenology of Perception*. Trans. Colin Smith. London: Routledge & Kegan Paul. Pages xvi, 389, 432.
 - Nietzsche, Friedrich. 1907. *Beyond Good and Evil*. Trans. Helen Zimmern. Section 16.
 - Sartre, Jean-Paul. 1957. *The Transcendence of the Ego*. Trans. Forrest Williams and Robert Kirkpatrick. New York: Noonday. Page 36.

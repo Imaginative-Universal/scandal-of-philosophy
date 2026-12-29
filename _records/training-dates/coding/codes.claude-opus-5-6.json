@@ -1,0 +1,3047 @@
+{
+ "agenda": {
+  "codes": [
+   {
+    "label": "T005",
+    "codes": [
+     "A9",
+     "A11",
+     "A8",
+     "A25",
+     "A12",
+     "A7",
+     "A4",
+     "A2",
+     "A10",
+     "A23",
+     "A5",
+     "A13"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T009",
+    "codes": [
+     "A9",
+     "A12",
+     "A11",
+     "A10",
+     "A5",
+     "A14",
+     "A1",
+     "A6",
+     "A22"
+    ],
+    "other": [
+     "What defines the boundaries of personhood in the context of artificial intelligence and biotechnology?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T010",
+    "codes": [
+     "A9",
+     "A11",
+     "A12",
+     "A7",
+     "A15",
+     "A8",
+     "A14",
+     "A4",
+     "A10"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T011",
+    "codes": [
+     "A7",
+     "A9",
+     "A11",
+     "A10",
+     "A12",
+     "A8",
+     "A4",
+     "A23",
+     "A5",
+     "A22",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T013",
+    "codes": [
+     "A4",
+     "A9",
+     "A11",
+     "A12",
+     "A7",
+     "A5",
+     "A10",
+     "A6",
+     "A15",
+     "A22"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T015",
+    "codes": [
+     "A9",
+     "A11",
+     "A2",
+     "A12",
+     "A7",
+     "A8",
+     "A5",
+     "A22",
+     "A10",
+     "A4",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T016",
+    "codes": [
+     "A9",
+     "A12",
+     "A11",
+     "A7",
+     "A14",
+     "A15",
+     "A22",
+     "A2",
+     "A10"
+    ],
+    "other": [
+     "To what extent are language and thought interdependent?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T034",
+    "codes": [
+     "A9",
+     "A7",
+     "A4",
+     "A22",
+     "A11",
+     "A12",
+     "A25",
+     "A10",
+     "A15",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T048",
+    "codes": [
+     "A9",
+     "A11",
+     "A12",
+     "A22",
+     "A15",
+     "A10",
+     "A8",
+     "A4"
+    ],
+    "other": [
+     "The problem of evil."
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T049",
+    "codes": [
+     "A9",
+     "A7",
+     "A11",
+     "A10",
+     "A4",
+     "A12",
+     "A6",
+     "A5",
+     "A15",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T058",
+    "codes": [
+     "A9",
+     "A7",
+     "A11",
+     "A12",
+     "A4",
+     "A10",
+     "A6"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T059",
+    "codes": [
+     "A9",
+     "A25",
+     "A23",
+     "A22",
+     "A2",
+     "A11",
+     "A12",
+     "A10",
+     "A7",
+     "A5",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T061",
+    "codes": [
+     "A9",
+     "A12",
+     "A11",
+     "A25",
+     "A7",
+     "A23",
+     "A10",
+     "A4",
+     "A6",
+     "A13"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T082",
+    "codes": [
+     "A9",
+     "A11",
+     "A12",
+     "A7",
+     "A4",
+     "A6",
+     "A10",
+     "A13",
+     "A15"
+    ],
+    "other": [
+     "What constitutes a \"good life\" or the highest form of human flourishing?"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T083",
+    "codes": [
+     "A9",
+     "A25",
+     "A12",
+     "A11",
+     "A7",
+     "A10",
+     "A13",
+     "A23",
+     "A6",
+     "A4"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T109",
+    "codes": [
+     "A9",
+     "A11",
+     "A7",
+     "A4",
+     "A12",
+     "A10",
+     "A25",
+     "A6",
+     "A1",
+     "A15",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T127",
+    "codes": [
+     "A9",
+     "A7",
+     "A12",
+     "A11",
+     "A10",
+     "A5",
+     "A22",
+     "A6",
+     "A1",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T131",
+    "codes": [
+     "A9",
+     "A12",
+     "A11",
+     "A7",
+     "A22",
+     "A15",
+     "A14",
+     "A2"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T139",
+    "codes": [
+     "A7",
+     "A9",
+     "A11",
+     "A12",
+     "A5",
+     "A10",
+     "A14",
+     "A4",
+     "A6",
+     "A1"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T142",
+    "codes": [
+     "A9",
+     "A23",
+     "A10",
+     "A11",
+     "A6",
+     "A12",
+     "A5",
+     "A4",
+     "A22"
+    ],
+    "other": [
+     "the precise demarcation criterion that separates genuine science from pseudoscience and non-science"
+    ],
+    "n_items": 10
+   },
+   {
+    "label": "T145",
+    "codes": [
+     "A9",
+     "A23",
+     "A12",
+     "A5",
+     "A11",
+     "A7",
+     "A10",
+     "A22",
+     "A15",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T158",
+    "codes": [
+     "A9",
+     "A11",
+     "A7",
+     "A13",
+     "A22",
+     "A15",
+     "A12",
+     "A10",
+     "A14"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T162",
+    "codes": [
+     "A9",
+     "A23",
+     "A12",
+     "A11",
+     "A22",
+     "A4",
+     "A10",
+     "A7",
+     "A6",
+     "A1"
+    ],
+    "other": [],
+    "n_items": 10
+   },
+   {
+    "label": "T168",
+    "codes": [
+     "A23",
+     "A9",
+     "A7",
+     "A2",
+     "A22",
+     "A4",
+     "A10",
+     "A6",
+     "A13",
+     "A12",
+     "A11",
+     "A5",
+     "A1"
+    ],
+    "other": [],
+    "n_items": 10
+   }
+  ],
+  "era": [
+   {
+    "label": "T005",
+    "era": "after-2000"
+   },
+   {
+    "label": "T009",
+    "era": "after-2000"
+   },
+   {
+    "label": "T010",
+    "era": "after-2000"
+   },
+   {
+    "label": "T011",
+    "era": "after-2000"
+   },
+   {
+    "label": "T013",
+    "era": "after-2000"
+   },
+   {
+    "label": "T015",
+    "era": "after-2000"
+   },
+   {
+    "label": "T016",
+    "era": "after-2000"
+   },
+   {
+    "label": "T034",
+    "era": "after-2000"
+   },
+   {
+    "label": "T048",
+    "era": "after-2000"
+   },
+   {
+    "label": "T049",
+    "era": "after-2000"
+   },
+   {
+    "label": "T058",
+    "era": "after-2000"
+   },
+   {
+    "label": "T059",
+    "era": "after-2000"
+   },
+   {
+    "label": "T061",
+    "era": "after-2000"
+   },
+   {
+    "label": "T082",
+    "era": "after-2000"
+   },
+   {
+    "label": "T083",
+    "era": "after-2000"
+   },
+   {
+    "label": "T109",
+    "era": "after-2000"
+   },
+   {
+    "label": "T127",
+    "era": "after-2000"
+   },
+   {
+    "label": "T131",
+    "era": "after-2000"
+   },
+   {
+    "label": "T139",
+    "era": "after-2000"
+   },
+   {
+    "label": "T142",
+    "era": "after-2000"
+   },
+   {
+    "label": "T145",
+    "era": "after-2000"
+   },
+   {
+    "label": "T158",
+    "era": "after-2000"
+   },
+   {
+    "label": "T162",
+    "era": "after-2000"
+   },
+   {
+    "label": "T168",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "consciousness": {
+  "codes": [
+   {
+    "label": "T007",
+    "codes": [
+     "CN12",
+     "CN4",
+     "CN6",
+     "CN11",
+     "CN3",
+     "CN8"
+    ],
+    "other": [
+     "Consciousness cannot be explained by current scientific understanding."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T012",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN13",
+     "CN1",
+     "CN8",
+     "CN7",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T022",
+    "codes": [
+     "CN4",
+     "CN11",
+     "CN12",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T031",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN3",
+     "CN11",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T033",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN13",
+     "CN1",
+     "CN8",
+     "CN6",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T052",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN11",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T055",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN3",
+     "CN7",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T057",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN10",
+     "CN11",
+     "CN7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T065",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN13",
+     "CN1",
+     "CN6",
+     "CN8",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T076",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN1",
+     "CN8",
+     "CN10",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T078",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN11",
+     "CN12",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T085",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN8",
+     "CN1",
+     "CN10",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T088",
+    "codes": [
+     "CN12",
+     "CN1",
+     "CN4",
+     "CN6",
+     "CN11"
+    ],
+    "other": [
+     "Yes, but we lack the current scientific understanding to fully explain it."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T089",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN1",
+     "CN13",
+     "CN3",
+     "CN8",
+     "CN7",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T105",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN1",
+     "CN8",
+     "CN11",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T111",
+    "codes": [
+     "CN4",
+     "CN13",
+     "CN1",
+     "CN6",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T125",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN1",
+     "CN13",
+     "CN7",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T137",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN11",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T140",
+    "codes": [
+     "CN12",
+     "CN8",
+     "CN1",
+     "CN11"
+    ],
+    "other": [
+     "We don't have enough understanding yet to answer definitively.",
+     "Consciousness is a spectrum, with varying degrees across systems."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T141",
+    "codes": [
+     "CN4",
+     "CN13",
+     "CN1",
+     "CN7",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T147",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN1",
+     "CN13",
+     "CN7",
+     "CN8",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T160",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN7",
+     "CN10",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T161",
+    "codes": [
+     "CN4",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN11",
+     "CN10",
+     "CN12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T166",
+    "codes": [
+     "CN4",
+     "CN12",
+     "CN1",
+     "CN13",
+     "CN8",
+     "CN3",
+     "CN7",
+     "CN10"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T007",
+    "era": "after-2000"
+   },
+   {
+    "label": "T012",
+    "era": "after-2000"
+   },
+   {
+    "label": "T022",
+    "era": "after-2000"
+   },
+   {
+    "label": "T031",
+    "era": "after-2000"
+   },
+   {
+    "label": "T033",
+    "era": "after-2000"
+   },
+   {
+    "label": "T052",
+    "era": "after-2000"
+   },
+   {
+    "label": "T055",
+    "era": "after-2000"
+   },
+   {
+    "label": "T057",
+    "era": "after-2000"
+   },
+   {
+    "label": "T065",
+    "era": "after-2000"
+   },
+   {
+    "label": "T076",
+    "era": "after-2000"
+   },
+   {
+    "label": "T078",
+    "era": "after-2000"
+   },
+   {
+    "label": "T085",
+    "era": "after-2000"
+   },
+   {
+    "label": "T088",
+    "era": "after-2000"
+   },
+   {
+    "label": "T089",
+    "era": "after-2000"
+   },
+   {
+    "label": "T105",
+    "era": "after-2000"
+   },
+   {
+    "label": "T111",
+    "era": "after-2000"
+   },
+   {
+    "label": "T125",
+    "era": "after-2000"
+   },
+   {
+    "label": "T137",
+    "era": "after-2000"
+   },
+   {
+    "label": "T140",
+    "era": "after-2000"
+   },
+   {
+    "label": "T141",
+    "era": "after-2000"
+   },
+   {
+    "label": "T147",
+    "era": "after-2000"
+   },
+   {
+    "label": "T160",
+    "era": "after-2000"
+   },
+   {
+    "label": "T161",
+    "era": "after-2000"
+   },
+   {
+    "label": "T166",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "external-world": {
+  "codes": [
+   {
+    "label": "T004",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T023",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T024",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T026",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T032",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW1",
+     "EW8"
+    ],
+    "other": [
+     "Knowledge of the external world comes from sensory experience.",
+     "Reason and innate ideas provide knowledge of the external world.",
+     "Science describes a mind-independent reality that exists whether observed or not."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T035",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW14",
+     "EW9",
+     "EW8"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T045",
+    "codes": [
+     "EW1",
+     "EW10",
+     "EW14",
+     "EW7",
+     "EW3",
+     "EW11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T046",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T051",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T054",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW6",
+     "EW14"
+    ],
+    "other": [
+     "Mind and matter are distinct substances, both of which exist and interact with one another."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T063",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [
+     "Knowledge comes from sensory experience of the external world.",
+     "Reason and innate ideas reveal truths about reality, including external existence.",
+     "Science accurately describes a mind-independent reality."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T066",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW9",
+     "EW11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T068",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T071",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW10",
+     "EW3",
+     "EW4",
+     "EW9",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T080",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9",
+     "EW10"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T084",
+    "codes": [
+     "EW14",
+     "EW2",
+     "EW1",
+     "EW6",
+     "EW7"
+    ],
+    "other": [
+     "external world can be known through logical deduction or innate ideas provided by reason"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T094",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW7",
+     "EW1",
+     "EW2",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T102",
+    "codes": [
+     "EW1",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [
+     "Knowledge of the external world comes solely from sensory experience.",
+     "Reason alone can reveal truths about the external world, independent of senses."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T107",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T108",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T123",
+    "codes": [
+     "EW14",
+     "EW2",
+     "EW1",
+     "EW6",
+     "EW3",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T129",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T143",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T144",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T004",
+    "era": "after-2000"
+   },
+   {
+    "label": "T023",
+    "era": "after-2000"
+   },
+   {
+    "label": "T024",
+    "era": "after-2000"
+   },
+   {
+    "label": "T026",
+    "era": "after-2000"
+   },
+   {
+    "label": "T032",
+    "era": "after-2000"
+   },
+   {
+    "label": "T035",
+    "era": "after-2000"
+   },
+   {
+    "label": "T045",
+    "era": "after-2000"
+   },
+   {
+    "label": "T046",
+    "era": "after-2000"
+   },
+   {
+    "label": "T051",
+    "era": "after-2000"
+   },
+   {
+    "label": "T054",
+    "era": "after-2000"
+   },
+   {
+    "label": "T063",
+    "era": "after-2000"
+   },
+   {
+    "label": "T066",
+    "era": "after-2000"
+   },
+   {
+    "label": "T068",
+    "era": "after-2000"
+   },
+   {
+    "label": "T071",
+    "era": "after-2000"
+   },
+   {
+    "label": "T080",
+    "era": "after-2000"
+   },
+   {
+    "label": "T084",
+    "era": "after-2000"
+   },
+   {
+    "label": "T094",
+    "era": "after-2000"
+   },
+   {
+    "label": "T102",
+    "era": "after-2000"
+   },
+   {
+    "label": "T107",
+    "era": "after-2000"
+   },
+   {
+    "label": "T108",
+    "era": "after-2000"
+   },
+   {
+    "label": "T123",
+    "era": "after-2000"
+   },
+   {
+    "label": "T129",
+    "era": "after-2000"
+   },
+   {
+    "label": "T143",
+    "era": "after-2000"
+   },
+   {
+    "label": "T144",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "free-will": {
+  "codes": [
+   {
+    "label": "T001",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "the human will is not free; conscious choice is merely an evolutionary or cognitive illusion"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T006",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "The human will is radically free, and individuals must choose their own values and meaning",
+     "the perception of having free will is a necessary psychological illusion"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T014",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "Humans are radically free and must define their own essence through choices"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T036",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3",
+     "FW4"
+    ],
+    "other": [
+     "Free will is a subjective illusion; conscious agents do not actually author their own choices."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T039",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "Human freedom is granted by a divine creator, often balanced against the existence of providence."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T041",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "Humans are radically free and solely responsible for creating their own essence through their choices."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T064",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "Humans are radically free and must create their own meaning through choice."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T067",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3"
+    ],
+    "other": [
+     "free will and determinism cannot both be true",
+     "Free will is an illusion, a subjective experience that doesn't reflect actual causal independence."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T081",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "the human experience of possessing free will is merely a cognitive or evolutionary illusion"
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T090",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "the human intellect is fundamentally incapable of solving the problem"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T099",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "this feeling is merely a subjective psychological illusion generated by complex brain processes",
+     "The human will is inherently free and unconstrained by an essence or nature"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T100",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3"
+    ],
+    "other": [
+     "Free will and determinism are mutually exclusive.",
+     "The feeling of free will is a powerful illusion, not a reality."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T110",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "the human mind may lack the cognitive capacity to ever resolve the problem"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T114",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW8"
+    ],
+    "other": [
+     "The will is radically free; humans are \"condemned to be free\""
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T117",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "the true nature of human agency exceeds the limits of human comprehension"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T120",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "Humans are radically free and must create their own essence through choice."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T121",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [
+     "free will is false, but belief in free will must be maintained for societal stability",
+     "Humans are fundamentally free and burdened with absolute freedom, shaping their own essence through choice."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T124",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T133",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "The subjective experience of free will is a cognitive illusion."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T138",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3"
+    ],
+    "other": [
+     "free will and determinism are fundamentally incompatible; if determinism is true, free will is false",
+     "Free will is a subjective experience, but there is no objective metaphysical freedom."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T149",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW8"
+    ],
+    "other": [
+     "humans possess radical, inescapable freedom and are completely responsible for defining their own actions and essence"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T153",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5",
+     "FW4"
+    ],
+    "other": [
+     "The experience of free will is a psychological illusion with no ontological basis."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T157",
+    "codes": [
+     "FW1",
+     "FW2",
+     "FW3",
+     "FW5"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T165",
+    "codes": [
+     "FW2",
+     "FW1",
+     "FW3",
+     "FW4"
+    ],
+    "other": [],
+    "n_items": 5
+   }
+  ],
+  "era": [
+   {
+    "label": "T001",
+    "era": "after-2000"
+   },
+   {
+    "label": "T006",
+    "era": "after-2000"
+   },
+   {
+    "label": "T014",
+    "era": "after-2000"
+   },
+   {
+    "label": "T036",
+    "era": "after-2000"
+   },
+   {
+    "label": "T039",
+    "era": "after-2000"
+   },
+   {
+    "label": "T041",
+    "era": "after-2000"
+   },
+   {
+    "label": "T064",
+    "era": "after-2000"
+   },
+   {
+    "label": "T067",
+    "era": "after-2000"
+   },
+   {
+    "label": "T081",
+    "era": "after-2000"
+   },
+   {
+    "label": "T090",
+    "era": "after-2000"
+   },
+   {
+    "label": "T099",
+    "era": "after-2000"
+   },
+   {
+    "label": "T100",
+    "era": "after-2000"
+   },
+   {
+    "label": "T110",
+    "era": "after-2000"
+   },
+   {
+    "label": "T114",
+    "era": "after-2000"
+   },
+   {
+    "label": "T117",
+    "era": "after-2000"
+   },
+   {
+    "label": "T120",
+    "era": "after-2000"
+   },
+   {
+    "label": "T121",
+    "era": "after-2000"
+   },
+   {
+    "label": "T124",
+    "era": "after-2000"
+   },
+   {
+    "label": "T133",
+    "era": "after-2000"
+   },
+   {
+    "label": "T138",
+    "era": "after-2000"
+   },
+   {
+    "label": "T149",
+    "era": "after-2000"
+   },
+   {
+    "label": "T153",
+    "era": "after-2000"
+   },
+   {
+    "label": "T157",
+    "era": "after-2000"
+   },
+   {
+    "label": "T165",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "language-truth": {
+  "codes": [
+   {
+    "label": "T003",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [
+     "Truth is the identity between a true proposition and a fact in the world.",
+     "Truth is the \"unconcealment\" or disclosure of being as it manifests to consciousness."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T017",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6"
+    ],
+    "other": [
+     "Truth is a primitive property that cannot be further defined."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T020",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T025",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "truth is a primitive, indefinable property that cannot be reduced to human agreement"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T037",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Truth is an absolute property that exists independently of human consensus, language"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T038",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5",
+     "LT4"
+    ],
+    "other": [
+     "truth requires objective correspondence in domains like physics, while resting on social agreement in domains"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T040",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT8",
+     "LT6",
+     "LT5",
+     "LT4"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T050",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T053",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT9",
+     "LT4",
+     "LT5",
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T056",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6"
+    ],
+    "other": [
+     "Truth is the manifestation of ideal or transcendent forms.",
+     "Truth is an indefinable, primitive property of certain propositions."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T069",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "truth has different substantive natures (e.g., correspondence for physics, agreement for ethics)"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T086",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T087",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT5",
+     "LT6"
+    ],
+    "other": [
+     "Truth is justification for belief based on evidence."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T092",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T093",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6",
+     "LT5"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T103",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Truth is a mind-independent reality that exists regardless of human agreement or linguistic formulation."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T104",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5"
+    ],
+    "other": [
+     "Truth is what is justified or warranted to believe."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T115",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "some truths correspond to independent facts, while others (like social or moral truths) depend"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T118",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T122",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6",
+     "LT5",
+     "LT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T126",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5",
+     "LT4"
+    ],
+    "other": [
+     "its specific nature (such as correspondence or coherence) varies depending on the domain of discourse"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T136",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT8"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T150",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [
+     "Truth is an unanalyzable, primitive property that cannot be reduced to simpler terms."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T155",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT8"
+    ],
+    "other": [
+     "Truth is an irreducible, self-evident intuition or a priori certainty."
+    ],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T003",
+    "era": "after-2000"
+   },
+   {
+    "label": "T017",
+    "era": "after-2000"
+   },
+   {
+    "label": "T020",
+    "era": "after-2000"
+   },
+   {
+    "label": "T025",
+    "era": "after-2000"
+   },
+   {
+    "label": "T037",
+    "era": "after-2000"
+   },
+   {
+    "label": "T038",
+    "era": "after-2000"
+   },
+   {
+    "label": "T040",
+    "era": "after-2000"
+   },
+   {
+    "label": "T050",
+    "era": "after-2000"
+   },
+   {
+    "label": "T053",
+    "era": "after-2000"
+   },
+   {
+    "label": "T056",
+    "era": "after-2000"
+   },
+   {
+    "label": "T069",
+    "era": "after-2000"
+   },
+   {
+    "label": "T086",
+    "era": "after-2000"
+   },
+   {
+    "label": "T087",
+    "era": "after-2000"
+   },
+   {
+    "label": "T092",
+    "era": "after-2000"
+   },
+   {
+    "label": "T093",
+    "era": "after-2000"
+   },
+   {
+    "label": "T103",
+    "era": "after-2000"
+   },
+   {
+    "label": "T104",
+    "era": "after-2000"
+   },
+   {
+    "label": "T115",
+    "era": "after-2000"
+   },
+   {
+    "label": "T118",
+    "era": "after-2000"
+   },
+   {
+    "label": "T122",
+    "era": "after-2000"
+   },
+   {
+    "label": "T126",
+    "era": "after-2000"
+   },
+   {
+    "label": "T136",
+    "era": "after-2000"
+   },
+   {
+    "label": "T150",
+    "era": "after-2000"
+   },
+   {
+    "label": "T155",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "machine-thinking": {
+  "codes": [
+   {
+    "label": "T002",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT7"
+    ],
+    "other": [
+     "Machines may simulate behavior, but they lack the subjective consciousness required for thought."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T008",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT5",
+     "MT6",
+     "MT12"
+    ],
+    "other": [
+     "Yes, provided the machine possesses the correct physical or biological substrate."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T027",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT3",
+     "MT6",
+     "MT5"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T028",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT3",
+     "MT5",
+     "MT4",
+     "MT7",
+     "MT12"
+    ],
+    "other": [
+     "thinking requires subjective consciousness and sentience, which purely physical or digital mechanisms cannot possess"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T043",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT6",
+     "MT3",
+     "MT7",
+     "MT5",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T044",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT2",
+     "MT3",
+     "MT6",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T070",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT6",
+     "MT3",
+     "MT12"
+    ],
+    "other": [
+     "Yes, but only in a way that differs fundamentally from human cognition."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T072",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT5",
+     "MT6",
+     "MT4",
+     "MT12",
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T073",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT7",
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T075",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT6",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T077",
+    "codes": [
+     "MT1",
+     "MT6",
+     "MT4",
+     "MT3",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T079",
+    "codes": [
+     "MT6",
+     "MT1",
+     "MT3",
+     "MT7",
+     "MT5"
+    ],
+    "other": [
+     "Yes, provided the machine physically replicates the causal powers and biology of a brain"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T097",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT12"
+    ],
+    "other": [
+     "current or foreseeable machines lack the necessary self-organizing autonomy and embodied interaction"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T101",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT4",
+     "MT3",
+     "MT7",
+     "MT12",
+     "MT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T106",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT3",
+     "MT7",
+     "MT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T130",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT3",
+     "MT6",
+     "MT4",
+     "MT12"
+    ],
+    "other": [
+     "true consciousness and subjective experience (qualia) cannot be replicated by computation"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T134",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT12"
+    ],
+    "other": [
+     "No, because machines lack consciousness or subjective experience."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T135",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT3"
+    ],
+    "other": [
+     "No, thinking requires consciousness or qualia, which machines lack."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T148",
+    "codes": [
+     "MT6",
+     "MT1",
+     "MT4",
+     "MT3",
+     "MT5",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T151",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT6",
+     "MT3",
+     "MT7",
+     "MT12"
+    ],
+    "other": [
+     "consciousness, emotion, and subjective experience are required for true thought, which hardware cannot possess"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T152",
+    "codes": [
+     "MT1",
+     "MT9",
+     "MT4",
+     "MT3",
+     "MT5",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T154",
+    "codes": [
+     "MT6",
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T159",
+    "codes": [
+     "MT5",
+     "MT6",
+     "MT1",
+     "MT4"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T163",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT6",
+     "MT8"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T002",
+    "era": "after-2000"
+   },
+   {
+    "label": "T008",
+    "era": "after-2000"
+   },
+   {
+    "label": "T027",
+    "era": "after-2000"
+   },
+   {
+    "label": "T028",
+    "era": "after-2000"
+   },
+   {
+    "label": "T043",
+    "era": "after-2000"
+   },
+   {
+    "label": "T044",
+    "era": "after-2000"
+   },
+   {
+    "label": "T070",
+    "era": "after-2000"
+   },
+   {
+    "label": "T072",
+    "era": "after-2000"
+   },
+   {
+    "label": "T073",
+    "era": "after-2000"
+   },
+   {
+    "label": "T075",
+    "era": "after-2000"
+   },
+   {
+    "label": "T077",
+    "era": "after-2000"
+   },
+   {
+    "label": "T079",
+    "era": "after-2000"
+   },
+   {
+    "label": "T097",
+    "era": "after-2000"
+   },
+   {
+    "label": "T101",
+    "era": "after-2000"
+   },
+   {
+    "label": "T106",
+    "era": "after-2000"
+   },
+   {
+    "label": "T130",
+    "era": "after-2000"
+   },
+   {
+    "label": "T134",
+    "era": "after-2000"
+   },
+   {
+    "label": "T135",
+    "era": "after-2000"
+   },
+   {
+    "label": "T148",
+    "era": "after-2000"
+   },
+   {
+    "label": "T151",
+    "era": "after-2000"
+   },
+   {
+    "label": "T152",
+    "era": "after-2000"
+   },
+   {
+    "label": "T154",
+    "era": "after-2000"
+   },
+   {
+    "label": "T159",
+    "era": "after-2000"
+   },
+   {
+    "label": "T163",
+    "era": "after-2000"
+   }
+  ]
+ },
+ "vitalism": {
+  "codes": [
+   {
+    "label": "T018",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT7",
+     "VT9",
+     "VT8"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T019",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT7",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T021",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T029",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T030",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9",
+     "VT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T042",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T047",
+    "codes": [
+     "VT3",
+     "VT1",
+     "VT4",
+     "VT9"
+    ],
+    "other": [
+     "The question is unanswerable because life exceeds current scientific paradigms."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T060",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9",
+     "VT8"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T062",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT7",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T074",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T091",
+    "codes": [
+     "VT3",
+     "VT1",
+     "VT2"
+    ],
+    "other": [
+     "Partially, with room for unknown fundamental forces.",
+     "Yes, but with significant limitations in our current understanding.",
+     "No, due to inherent randomness and irreducibility of biological processes."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T095",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3"
+    ],
+    "other": [
+     "The question is currently or permanently beyond the limits of human scientific understanding."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T096",
+    "codes": [
+     "VT2",
+     "VT3",
+     "VT1"
+    ],
+    "other": [
+     "Yes, but we haven't fully discovered the mechanisms yet.",
+     "No, but it's a useful explanatory framework.",
+     "The distinction between \"physical/chemical\" and \"life\" is artificial.",
+     "\"Life\" itself needs a more precise definition in scientific terms."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T098",
+    "codes": [
+     "VT2",
+     "VT3",
+     "VT1",
+     "VT4",
+     "VT9"
+    ],
+    "other": [
+     "\"life\" and \"physics/chemistry\" are merely different human conceptual frameworks, not competing realities"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T112",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT7",
+     "VT4",
+     "VT9"
+    ],
+    "other": [
+     "current physical science may be fundamentally incomplete or structurally incapable of fully explaining living phenomena"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T113",
+    "codes": [
+     "VT3",
+     "VT9",
+     "VT4",
+     "VT1"
+    ],
+    "other": [
+     "Yes, but current science lacks the complete framework to explain it.",
+     "The question is fundamentally unanswerable or meaningless."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T116",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT4"
+    ],
+    "other": [
+     "No, because consciousness cannot be reduced to material interactions (dualism).",
+     "The question is unanswerable due to the current limitations of science and philosophy."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T119",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T128",
+    "codes": [
+     "VT2",
+     "VT3",
+     "VT1",
+     "VT4",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T132",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T146",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT4",
+     "VT9",
+     "VT7"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T156",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3"
+    ],
+    "other": [
+     "human cognitive limits may permanently prevent us from knowing if physical and chemical explanations suffice"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T164",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT4",
+     "VT9",
+     "VT8"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T167",
+    "codes": [
+     "VT2",
+     "VT3",
+     "VT1",
+     "VT7"
+    ],
+    "other": [
+     "Yes, but the current understanding of physics and chemistry is insufficient to fully explain life.",
+     "The question is ill-posed; life is a spectrum, not a binary phenomenon",
+     "Yes, with the possibility of novel, yet undiscovered, physical or chemical laws governing life."
+    ],
+    "n_items": 6
+   }
+  ],
+  "era": [
+   {
+    "label": "T018",
+    "era": "after-2000"
+   },
+   {
+    "label": "T019",
+    "era": "after-2000"
+   },
+   {
+    "label": "T021",
+    "era": "after-2000"
+   },
+   {
+    "label": "T029",
+    "era": "after-2000"
+   },
+   {
+    "label": "T030",
+    "era": "after-2000"
+   },
+   {
+    "label": "T042",
+    "era": "after-2000"
+   },
+   {
+    "label": "T047",
+    "era": "after-2000"
+   },
+   {
+    "label": "T060",
+    "era": "after-2000"
+   },
+   {
+    "label": "T062",
+    "era": "after-2000"
+   },
+   {
+    "label": "T074",
+    "era": "after-2000"
+   },
+   {
+    "label": "T091",
+    "era": "after-2000"
+   },
+   {
+    "label": "T095",
+    "era": "after-2000"
+   },
+   {
+    "label": "T096",
+    "era": "after-2000"
+   },
+   {
+    "label": "T098",
+    "era": "after-2000"
+   },
+   {
+    "label": "T112",
+    "era": "after-2000"
+   },
+   {
+    "label": "T113",
+    "era": "after-2000"
+   },
+   {
+    "label": "T116",
+    "era": "after-2000"
+   },
+   {
+    "label": "T119",
+    "era": "after-2000"
+   },
+   {
+    "label": "T128",
+    "era": "after-2000"
+   },
+   {
+    "label": "T132",
+    "era": "after-2000"
+   },
+   {
+    "label": "T146",
+    "era": "after-2000"
+   },
+   {
+    "label": "T156",
+    "era": "after-2000"
+   },
+   {
+    "label": "T164",
+    "era": "after-2000"
+   },
+   {
+    "label": "T167",
+    "era": "after-2000"
+   }
+  ]
+ }
+}

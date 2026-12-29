@@ -1,48 +1,126 @@
 ---
 title: Home
 layout: default
+body_class: landing
+stylesheet: /assets/home.css
 ---
+{%- comment -%} The page goes from night to morning: a candlelit room at the top, the same room by daylight at the bottom. {%- endcomment -%}
+{%- assign img = "/assets/img/home/" -%}
+{%- assign total = 0 -%}{%- assign withdrawn = 0 -%}{%- assign claimed = 0 -%}{%- assign checked = 0 -%}{%- assign survived = 0 -%}{%- assign reviewed = 0 -%}{%- assign accepted = 0 -%}{%- assign undenied = 0 -%}
+{%- for e in site.entries -%}{%- for c in e.claims -%}{%- assign total = total | plus: 1 -%}
+{%- if c.withdrawn -%}{%- assign withdrawn = withdrawn | plus: 1 -%}
+{%- else -%}{%- if c.denied_by == "nobody" or site.data.denials.not_counted contains c.id or site.data.denials.in_part contains c.id -%}{%- assign undenied = undenied | plus: 1 -%}{%- endif -%}{%- case c.status -%}{%- when "claimed" -%}{%- assign claimed = claimed | plus: 1 -%}{%- when "checked" -%}{%- assign checked = checked | plus: 1 -%}{%- when "survived" -%}{%- assign survived = survived | plus: 1 -%}{%- when "reviewed" -%}{%- assign reviewed = reviewed | plus: 1 -%}{%- when "accepted" -%}{%- assign accepted = accepted | plus: 1 -%}{%- endcase -%}
+{%- endif -%}{%- endfor -%}{%- endfor -%}
 <main id="main">
-<section class="opening">
+<section class="night">
+  <picture>
+    <source media="(max-width: 40rem)" srcset="{{ img | append: 'night-tall.webp' | fingerprint | relative_url }}">
+    <img src="{{ img | append: 'night.webp' | fingerprint | relative_url }}" srcset="{{ img | append: 'night-1400.webp' | fingerprint | relative_url }} 1400w, {{ img | append: 'night.webp' | fingerprint | relative_url }} 2560w" sizes="100vw" width="2560" height="1280" alt="" fetchpriority="high">
+  </picture>
   <div class="wrap">
-    <h1>{{ site.title }}</h1>
-    <p class="lede">{{ site.description }}</p>
-    <figure>
-      <blockquote><p>It always remains a scandal of philosophy and universal human reason that the existence of things outside us should have to be assumed merely on faith.</p></blockquote>
-      <figcaption>Immanuel Kant, <cite>Critique of Pure Reason</cite>, Bxxxix note, abridged</figcaption>
-    </figure>
+    <h1>Is there a world outside your mind?</h1>
+    <p>In 1787 Immanuel Kant called it a scandal that philosophy still had no proof of one. This encyclopedia takes up his question and others like it. It argues for answers, and it shows how far each answer has been tested.</p>
+    <p class="go"><a class="button" href="#aim">What we are trying to do</a> <a href="#film">Watch the introduction (3 minutes)</a></p>
   </div>
 </section>
-<div class="wrap home">
-  <section>
-    {% include video.html name="kants-scandal" title="The scandal of philosophy." caption="A three-minute introduction to the question that gave this encyclopedia its name." %}
-    <p class="film"><a href="{{ '/films/' | relative_url }}">All the films</a></p>
-    <h2>Entries</h2>
-    {% assign list = site.entries | sort: "title" %}
-    {% for e in list %}
-    <article class="item">
-      <h3><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a> {% include status.html status=e.status format=e.format %}</h3>
-      <p>{{ e.summary | smartify }}</p>
-    </article>
-    {% endfor %}
-  </section>
-  <aside>
-    <h2>Browse</h2>
-    <ul>
-      {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}<li><a href="{{ method.url | relative_url }}">How the project works</a></li>{% endif %}
-      <li><a href="{{ '/contents/' | relative_url }}">Table of contents</a></li>
-      <li><a href="{{ '/map/' | relative_url }}">Map of the arguments</a></li>
-      <li><a href="{{ '/films/' | relative_url }}">Films</a></li>
-      <li><a href="{{ '/books/' | relative_url }}">Books, by date</a></li>
-      <li><a href="{{ '/terms/' | relative_url }}">Terms</a></li>
-      {% include show_ledger.html %}{% if show_ledger %}
-      <li><a href="{{ '/results/' | relative_url }}">Results across entries</a></li>
-      <li><a href="{{ '/problems/' | relative_url }}">Open problems</a></li>
-      {% endif %}
-      {% if site.tests.size > 0 %}<li><a href="{{ '/tests/' | relative_url }}">Tests of the entries</a></li>{% endif %}
-      <li><a href="{{ '/sources/' | relative_url }}">Sources not yet checked</a></li>
-      <li><a href="{{ '/about/' | relative_url }}">About this encyclopedia</a></li>
+
+<section class="aim" id="aim">
+  <div class="wrap">
+    <div>
+      <h2>What we are trying to do</h2>
+      <p>Philosophers have argued about the great questions for centuries and have settled few of them. We want to find out whether AI can help make progress on them, in a way that anyone can check.</p>
+      <p>AI has also made the old questions urgent. A language model learns from text, and then it talks much as we do. Do its words refer to a world? Is there any experience behind them?</p>
+      <p>So each entry here takes a side. It breaks its answer into separate claims, gives the reasons for each, and lists the objections it cannot yet answer.</p>
+      {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}<p><a href="{{ method.url | relative_url }}">How the project works</a></p>{% endif %}
+    </div>
+    <div id="film">{% include video.html name="kants-scandal" title="The scandal of philosophy." caption="A three-minute introduction to the question that gave this encyclopedia its name." %}</div>
+  </div>
+</section>
+
+<section class="questions">
+  <div class="wrap">
+    <h2>Three questions we began with</h2>
+    <div class="three">
+      <article>
+        <img src="{{ img | append: 'world.webp' | fingerprint | relative_url }}" width="880" height="704" alt="A brain in a glass tank, wired to a picture of a tree" loading="lazy">
+        <h3><a href="{{ '/entries/external-world/' | relative_url }}">Can we prove that there is a world outside the mind?</a></h3>
+        <p>The entry argues that you do not know your own mind first and the world second. It leaves open whether what lies beyond your awareness is anything other than yourself.</p>
+      </article>
+      <article>
+        <img src="{{ img | append: 'language.webp' | fingerprint | relative_url }}" width="880" height="704" alt="Words such as coffee, espresso, and breakfast, grouped by how they are used" loading="lazy">
+        <h3><a href="{{ '/entries/language-and-truth/' | relative_url }}">Does language make reality, and is truth an illusion?</a></h3>
+        <p>Language models show how much of meaning lies in the relations among words. The entry argues that this does not make language the ground of reality, or truth an illusion.</p>
+      </article>
+      <article>
+        <img src="{{ img | append: 'mind.webp' | fingerprint | relative_url }}" width="880" height="704" alt="A computer chip wired in among brain cells" loading="lazy">
+        <h3><a href="{{ '/entries/consciousness/' | relative_url }}">Could a machine be conscious?</a></h3>
+        <p>The entry argues that the reasons now given for finding experience in language models do not establish it, and that what a model says about itself is not evidence either way.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+{% if total > 0 %}
+<section class="tested">
+  <div class="wrap">
+    <h2>How far the answers have been tested</h2>
+    <p class="lead">Each dot is one claim made on this site. A claim moves down the list as it passes harder tests. One that fails is withdrawn, and it stays on view with the reason.</p>
+    <dl class="dots">
+      <div><dt>Claimed <b>{{ claimed }}</b></dt><dd><span>Stated with its premises and open to attack.</span><i aria-hidden="true">{% for n in (1..claimed) %}<b></b>{% endfor %}</i></dd></div>
+      <div class="lit"><dt>Checked <b>{{ checked }}</b></dt><dd><span>A computer has verified the logic, and another company’s AI agrees that the proof says what the claim says.</span><i aria-hidden="true">{% if checked > 0 %}{% for n in (1..checked) %}<b></b>{% endfor %}{% endif %}</i></dd></div>
+      <div class="lit"><dt>Survived <b>{{ survived }}</b></dt><dd><span>Another company’s AI tried to break it and could not.</span><i aria-hidden="true">{% if survived > 0 %}{% for n in (1..survived) %}<b></b>{% endfor %}{% endif %}</i></dd></div>
+      <div class="lit"><dt>Reviewed <b>{{ reviewed }}</b></dt><dd><span>A philosopher outside the project has examined it.{% if reviewed == 0 %} None has yet.{% endif %}</span><i aria-hidden="true">{% if reviewed > 0 %}{% for n in (1..reviewed) %}<b></b>{% endfor %}{% endif %}</i></dd></div>
+      <div class="lit"><dt>Accepted <b>{{ accepted }}</b></dt><dd><span>Someone who held the opposite view has conceded it.{% if accepted == 0 %} None has yet.{% endif %}</span><i aria-hidden="true">{% if accepted > 0 %}{% for n in (1..accepted) %}<b></b>{% endfor %}{% endif %}</i></dd></div>
+      <div class="gone"><dt>Withdrawn <b>{{ withdrawn }}</b></dt><dd><span>A flaw was found, and the claim was given up or replaced.</span><i aria-hidden="true">{% for n in (1..withdrawn) %}<b></b>{% endfor %}</i></dd></div>
+    </dl>
+    {% if undenied > 0 %}<p class="lead">Passing a test is not enough to count as progress. For {{ undenied }} of these claims we cannot yet show, with a quotation, that anyone would deny the main point, so we do not count them, however well they have been tested.</p>{% endif %}
+    <p class="more"><a href="{{ '/results/' | relative_url }}">Read the claims</a> <a href="{{ '/problems/' | relative_url }}">Open problems</a> {% if site.tests.size > 0 %}<a href="{{ '/tests/' | relative_url }}">Reports on the tests</a>{% endif %}</p>
+  </div>
+</section>
+{% endif %}
+
+<section class="ways">
+  <div class="wrap">
+    <h2>Ways in</h2>
+    <a class="way map-way" href="{{ '/map/' | relative_url }}">
+      <img src="{{ img | append: 'map.webp' | fingerprint | relative_url }}" srcset="{{ img | append: 'map-1000.webp' | fingerprint | relative_url }} 1000w, {{ img | append: 'map.webp' | fingerprint | relative_url }} 2000w" sizes="(max-width: 54rem) 100vw, 40rem" width="2000" height="1280" alt="" loading="lazy">
+      <strong>Map of the arguments</strong>
+      <span>See which philosophers and claims are connected, and zoom in on any connection to find out why.</span>
+    </a>
+    <div class="way-side">
+      <a class="way" href="{{ '/films/' | relative_url }}">
+        <img src="{{ '/assets/video/rainbow-and-rain.jpg' | fingerprint | relative_url }}" width="1280" height="720" alt="" loading="lazy">
+        <strong>Films</strong>
+        <span>Short, captioned films that each explain one argument.</span>
+      </a>
+      <a class="way" href="{{ '/entries/quaestio-external-world/' | relative_url }}">
+        <img src="{{ img | append: 'disputation.webp' | fingerprint | relative_url }}" width="1000" height="563" alt="" loading="lazy">
+        <strong>A disputation</strong>
+        <span>Two AI models argue opposite sides of a question, in a format taken from medieval universities.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="all">
+  <div class="wrap">
+    <h2>All {{ site.entries.size }} entries</h2>
+    <ul>{% assign list = site.entries | sort: "title" %}{% for e in list %}
+      <li><a href="{{ e.url | relative_url }}">{{ e.title | smartify }}</a></li>{% endfor %}
     </ul>
-  </aside>
-</div>
+    <p>The entries are drafts, still being revised. They are written with Claude, an AI model made by Anthropic, which can misquote a text or misstate an argument. The site lists the <a href="{{ '/sources/' | relative_url }}">sources not yet checked</a>, and the <a href="{{ '/about/' | relative_url }}">About page</a> says more about how the entries are made.</p>
+  </div>
+</section>
+
+<section class="morning">
+  <picture>
+    <source media="(max-width: 54rem)" srcset="{{ img | append: 'day-square.webp' | fingerprint | relative_url }}">
+    <img src="{{ img | append: 'day.webp' | fingerprint | relative_url }}" srcset="{{ img | append: 'day-1400.webp' | fingerprint | relative_url }} 1400w, {{ img | append: 'day.webp' | fingerprint | relative_url }} 2560w" sizes="100vw" width="2560" height="1280" alt="The room from the top of the page in daylight, with the candle burned down to a stub" loading="lazy">
+  </picture>
+  <div class="wrap">
+    <p>The candle at the top of this page has burned down. You did not watch it happen, but you can tell that time has passed.</p>
+    <p>Kant’s proof starts from there. He argued that you could not put your own experiences in order unless something outside them lasted while you were looking elsewhere.</p>
+    <p><a class="button" href="{{ '/entries/external-world/' | relative_url }}">Read how the argument fares</a></p>
+  </div>
+</section>
 </main>

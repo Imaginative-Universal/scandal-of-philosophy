@@ -1,0 +1,146 @@
+[
+ {
+  "n": 1,
+  "conditions": [
+   "Living things differ in kind from non-living things in their growth, self-maintenance, development and reproduction (held by Aristotelians, by the vitalists of the eighteenth to early twentieth centuries, and in a weaker form by most biologists now).",
+   "The physical and chemical forces found in non-living matter are not sufficient to produce those activities, so something further must be sought (held by Stahl, Barthez, Bichat, Driesch and Bergson; now by nearly no one)."
+  ],
+  "held": "rejected",
+  "asked": "no",
+  "outcome": "dissolved",
+  "evidence": "Biochemistry, molecular genetics and evolutionary theory explain the activities vitalists cited without a further force, and current philosophy of biology treats vitalism as a historical position, debating organisation and emergence instead."
+ },
+ {
+  "n": 2,
+  "conditions": [
+   "A material substance is composed of matter and a substantial form that makes it the kind of thing it is (held by the scholastics after Aristotle; now by neo-Thomists and some neo-Aristotelian hylomorphists).",
+   "The human soul is the substantial form of the body (held by Aquinas, Scotus, Ockham and their schools; now by Thomists and some other Catholic philosophers).",
+   "A human being has several levels of perfection, bodily, living, sensing and rational, and the body seems to remain after death, so that one form may not account for everything (held by both the unitarians and the pluralists of the thirteenth and fourteenth centuries; now by their scholastic successors)."
+  ],
+  "held": "minority",
+  "asked": "by a school",
+  "outcome": "open",
+  "evidence": "Hylomorphism with substantial forms is defended today by a recognisable group, including Oderberg, Feser, Brower and Stump, while most metaphysicians work without substantial forms."
+ },
+ {
+  "n": 3,
+  "conditions": [
+   "There is conscious experience, something it is like to be in certain states (held by nearly all philosophers of mind; denied by illusionists such as Frankish and Dennett).",
+   "Experience depends on or regularly accompanies physical processes in the brain (held by nearly all philosophers of mind and neuroscientists).",
+   "An account of the structure and function of those processes leaves it unexplained why experience accompanies them (held by Chalmers, Levine, Nagel and many others, including some physicalists; denied by illusionists, many functionalists and some other physicalists)."
+  ],
+  "held": "disputed",
+  "asked": "widely",
+  "outcome": "open",
+  "evidence": "In the 2020 PhilPapers survey, as I recall it, roughly six in ten respondents said there is a hard problem of consciousness and about three in ten said there is not."
+ },
+ {
+  "n": 4,
+  "conditions": [
+   "Qualities such as heat are real accidental forms inhering in a subject (held by the scholastics of the thirteenth to sixteenth centuries; now by nearly no one in the case of heat).",
+   "Such a quality itself has degrees, and its gaining a degree is a real change in the form or in the subject's possession of it (held by Aquinas, Scotus, Godfrey of Fontaines, Walter Burley and the Oxford Calculators).",
+   "The change must occur either by adding part to part within the form or by one form succeeding another (held by the parties to the dispute between the addition and succession theories)."
+  ],
+  "held": "rejected",
+  "asked": "no",
+  "outcome": "abandoned",
+  "evidence": "Heat is now understood through thermodynamics and molecular motion, and recent work on the intension and remission of forms is history of medieval philosophy and science, not argument for either theory."
+ },
+ {
+  "n": 5,
+  "conditions": [
+   "The heavens consist of real spheres that carry the stars and planets around the earth (held by Aristotle, by Arabic and Latin Aristotelians, and by most astronomers until the late sixteenth century; now by no one).",
+   "The spheres' continuing circular motion needs a mover or an inner principle to sustain it (held by Aristotle, Avicenna, Averroes, Aquinas and their successors).",
+   "There are, or may be, separate intelligences able to move bodies (held by Avicenna, Averroes, Aquinas and most scholastics)."
+  ],
+  "held": "rejected",
+  "asked": "no",
+  "outcome": "dissolved",
+  "evidence": "The observations of comets, the work of Kepler and Newtonian mechanics showed that there are no such spheres and that inertia and gravitation account for the motions, and no current philosopher or astronomer holds otherwise."
+ },
+ {
+  "n": 6,
+  "conditions": [
+   "People are, or at least are ordinarily taken to be, morally responsible for some of what they do (held by nearly all philosophers and in common practice; responsibility sceptics such as Pereboom and Galen Strawson accept only the second part).",
+   "Moral responsibility requires some kind of freedom or control over what one does (held by nearly all parties, compatibilist, libertarian and sceptical).",
+   "What people do has causes that reach back before they were born, or else depends in part on chance, and either seems to threaten that control (the causal claim is held by nearly all; that the threat is at least apparent is granted by nearly all, though compatibilists hold that it is not real)."
+  ],
+  "held": "accepted",
+  "asked": "widely",
+  "outcome": "classified",
+  "evidence": "Compatibilists, libertarians and sceptics argue from these shared starting points, and in the 2020 PhilPapers survey, as I recall it, about nine in ten respondents took one of these three positions."
+ },
+ {
+  "n": 7,
+  "conditions": [
+   "There is, or is supposed to be, a world that exists independently of our minds (held by nearly all philosophers now; denied by idealists).",
+   "Our experience could be just as it is although no such world existed, so experience alone does not settle the matter (held by Descartes, Hume and many internalists; denied by disjunctivists such as McDowell and by some externalists).",
+   "A belief in the external world needs, or could be given, support from premises that do not already presuppose that world (held by Descartes, by Kant in his own way, and by some internalists now; denied by Mooreans, hinge epistemologists and many externalists)."
+  ],
+  "held": "disputed",
+  "asked": "widely",
+  "outcome": "open",
+  "evidence": "Most epistemologists accept an external world, but the literature on Moore's proof, dogmatism, disjunctivism and externalism shows them divided over whether experience is neutral and whether independent support is needed."
+ },
+ {
+  "n": 8,
+  "conditions": [
+   "Moral judgements are the sort of thing that can be true or false (held by cognitivists, a majority of ethicists; denied by traditional expressivists).",
+   "There is a difference between something's being right or wrong and its being thought so, at least as an intelligible possibility (held by realists and error theorists, and by many constructivists; denied by simple subjectivists and some relativists).",
+   "Moral judgements vary among people and societies and are tied to feeling and motivation, so that their independence of opinion needs defence (held by nearly all parties)."
+  ],
+  "held": "disputed",
+  "asked": "widely",
+  "outcome": "open",
+  "evidence": "In the 2020 PhilPapers survey, as I recall it, about two thirds of respondents favoured cognitivism and about six in ten moral realism, leaving large minorities who reject one of the conditions."
+ },
+ {
+  "n": 9,
+  "conditions": [
+   "Relations are real features of the world, not merely ways of thinking about it (held by Russell, Moore and most metaphysicians now; denied by Bradley in the end and by some nominalists).",
+   "Things have natures that settle what they are, and a relation must be grounded in or make a difference to the nature of its terms (held by Bradley, Joachim, Blanshard and other idealists; now by some monists and structuralists).",
+   "Things belong to a whole in which nothing can be fully understood apart from the rest (held by the British and American idealists; now by a few monists)."
+  ],
+  "held": "minority",
+  "asked": "by a school",
+  "outcome": "open",
+  "evidence": "Since Moore and Russell most metaphysicians have accepted that many relations, such as spatial ones, are external to their terms, while a few, such as Schaffer in his work on monism, have defended the internal relatedness of all things."
+ },
+ {
+  "n": 10,
+  "conditions": [
+   "Mathematical statements such as 'there is a prime between 8 and 12' are true (held by platonists, structuralists and many others; denied by fictionalists such as Field).",
+   "Such statements are to be taken at face value, as referring to and quantifying over numbers (held by Frege, Quine and platonists, and also by fictionalists; denied by many paraphrasing nominalists).",
+   "If numbers exist they are abstract, outside space, time and causation, so that their existence and our knowledge of them need explaining (held by most platonists and nominalists; denied by some naturalists and Aristotelian realists).",
+   "The question whether something exists has a substantive answer (held by most metaphysicians; denied by Carnap and by deflationists such as Thomasson)."
+  ],
+  "held": "disputed",
+  "asked": "widely",
+  "outcome": "open",
+  "evidence": "Philosophers of mathematics and metaphysicians remain divided among platonists, fictionalists, paraphrasing nominalists and deflationists, each of the last three denying one of these conditions, and the PhilPapers surveys show a near even split over abstract objects."
+ },
+ {
+  "n": 11,
+  "conditions": [
+   "Understanding is the reception of universal forms by an intellect that is immaterial and separate from matter (held by Averroes, Siger of Brabant, Aquinas and most scholastics; now by a small number of Thomists).",
+   "Matter is what multiplies individuals within one species, so that an immaterial intellect seems unable to be many in number (held by Averroists and, with qualifications, by Aquinas; now by a few Thomists).",
+   "Individual human beings nevertheless think, and the act of thinking must be ascribed to each of them (held by Aquinas and his followers against Averroes, and by the Averroists, who explained it by the conjunction of the one intellect with individual images)."
+  ],
+  "held": "rejected",
+  "asked": "no",
+  "outcome": "abandoned",
+  "evidence": "Philosophers of mind now treat thinking as a capacity of individual persons or brains, and recent work on the unity of the intellect is almost wholly historical study of Averroes, Siger and Aquinas."
+ },
+ {
+  "n": 12,
+  "conditions": [
+   "There are persons, and they persist through change (held by nearly all metaphysicians; denied by eliminativists such as Unger in his early work and by Buddhist reductionists in the strict sense).",
+   "A person at one time and a person at another are the same in virtue of something that can be stated, such as psychological continuity, bodily or animal continuity, or a soul (held by Locke, Parfit, Shoemaker, Olson and most writers on the subject; denied by those, such as Merricks, who hold that there are no criteria of identity over time).",
+   "The continuities of mind, body and organism that ordinarily go together can come apart, at least in thought, so that one must be chosen (held by nearly all parties since Locke)."
+  ],
+  "held": "accepted",
+  "asked": "widely",
+  "outcome": "open",
+  "evidence": "The main parties, psychological theorists, animalists and dualists, all assume persisting persons and offer accounts of their persistence, while eliminativists and those who deny any criterion are small groups."
+ }
+]

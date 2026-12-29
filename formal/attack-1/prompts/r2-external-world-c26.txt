@@ -1,0 +1,152 @@
+This is the second round on this claim. In the first round the same model that you are, in another session, attacked an earlier wording of it. The author has answered each objection and has revised the claim, the premises or the essay. You are given, in this order: the TARGET as it now stands; the objections and the verdict of the first round; the author's answer to each objection; and the sections of the essay as they now read.
+
+Attack the TARGET as it now stands. An objection of the first round may be raised again only if you show, step by step, that the author's answer fails or that the revision does not meet it; mark such an objection "Already listed by the author: YES AND STRONGER". Where the author cites a text against you, or reports that a citation of yours did not match, check it if you can. New objections are as welcome as in the first round. If nothing above MINOR is left, say UNBROKEN.
+
+The essay is titled "The External World: Kant's Scandal of Philosophy". The TARGET replaces the claim external-world-c9 of the first round.
+
+TARGET
+
+ID: external-world-c26
+
+Claim: Realism about the things we perceive follows from a structuralist account of content together with the hypothesis that my experiences have had, throughout my life, a source whose states stand in the pattern of relations that my beliefs ascribe to things; the argument uses no premise that space is a form of our sensibility, and it leaves open what the things ultimately consist in.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Premises, as the author lists them:
+- Structuralism (Chalmers): an ordinary belief about a thing is made true by whatever has the right pattern of causal relations to other things and to experience.
+- Source: throughout my life my experiences have been produced by something besides my representations, and its states stand to one another and to my experiences in the pattern of causal relations that my ordinary beliefs ascribe to things. This is a hypothesis. The argument from memory supports its first half for a subject who grants the premises of that argument, outside the limiting case noted there (external-world-c23). Its second half is supported by the regularity of experience and is not deduced from it.
+- Realism here means that the things we perceive exist, stand in the relations we take them to stand in, and do not depend on our perceiving them.
+
+Other claims this one uses, with their wording:
+- external-world-c23: If I know a fact about my own past, and at some moment in between the representations I was aware of were the same whichever way the fact stood, then at that moment how things stood besides those representations differed according to how the fact stood, whether or not any one thing lasts.
+- external-world-c25: The evil demon, the brain in a vat, the simulation, and Berkeley's world sustained by God each contain something that is not one of my representations and that produces them, so each disputes what the world is and not whether anything exists besides my representations.
+
+Objections the author lists as unanswered:
+- Some concepts, perhaps the concept of space, may not be structural. If so, beliefs about spatial things would be false in a simulation. The phenomenology entry answers this for lived space and not for the space of physics (phenomenology-c7).
+- The result covers things and not persons. Everyday things refer to the people who made, own or use them, and in a deception with a single inhabitant beliefs about other people are false (phenomenology, section vat).
+- The externalist arguments of Putnam and Davidson give only weak support to the structuralist premise, by Chalmers's own judgment.
+- The hypothesis about the source is false if my experiences are produced without any such pattern, for instance by a demon who keeps a faithful record of my past and otherwise improvises, or by chance. The argument does not exclude these cases. It can say only that they leave the regularity of experience unexplained.
+- The premises do not show that experience delivers nothing beyond structure. A view on which we are acquainted with the intrinsic nature of some things is consistent with them, and the claim sets no limit to what can be known.
+
+OTHER CLAIMS OF THE SAME ESSAY AS THEY NOW STAND, SHOWN FOR CONTEXT ONLY
+
+- external-world-c21: When the classical skeptical arguments (Kant's Fourth Paralogism form, the underdetermination argument, and the closure argument as it is usually supported) are aimed at whether anything exists besides my mind, each needs the independence part of the priority thesis: that the states which serve as my evidence would be the same, with the same contents, if nothing existed besides my mind.
+- external-world-c22: The priority thesis is false in both of the parts that the skeptical arguments use: I do not know my own states, their contents and their order, first and independently of what I know of outer things, and my states would not have the contents they have if nothing existed besides my mind.
+- external-world-c23: If I know a fact about my own past, and at some moment in between the representations I was aware of were the same whichever way the fact stood, then at that moment how things stood besides those representations differed according to how the fact stood, whether or not any one thing lasts.
+- external-world-c24: Stroud's move, which puts a belief or a representation in place of what a transcendental argument concludes to, does not block the argument in the form of external-world-c23: a present belief that things stood differently during the interval does not make my judgment responsive, a belief or representation I was aware of during the interval is excluded by premise G, and a state during the interval of which I was not aware is part of how things stood besides the representations I was aware of. No verification principle is used in the argument.
+- external-world-c25: The evil demon, the brain in a vat, the simulation, and Berkeley's world sustained by God each contain something that is not one of my representations and that produces them, so each disputes what the world is and not whether anything exists besides my representations.
+
+THE FIRST ROUND: OBJECTIONS AND VERDICT AGAINST external-world-c9
+
+## Objections
+
+### Objection 1
+- Target: INFERENCE
+- Objection:
+  1. The TARGET is explicitly claimed as a "validity certificate (the conclusion follows from the stated premises)."
+  2. The only two stated premises are Structuralism (a conditional definition of truth-makers for ordinary beliefs) and `external-world-c19`.
+  3. `external-world-c19` is strictly a conditional statement ("If I know a fact about my own past... then at that moment the fact was carried by something...").
+  4. From a definition of truth-conditions and a conditional statement, no categorical existential claim follows validly.
+  5. Realism about the things we perceive ("the things we perceive exist...") is a categorical existential claim (if I know nothing of my past, both stated premises are true, even if nothing exists beyond my current fleeting representation and realism is false).
+  6. Therefore, the conclusion does not follow validly from the stated premises.
+- Evidence: COUNTEREXAMPLE (A fleeting subject exists for one second with hallucinated perceptions of a table and has no knowledge of its own past. Premise 1 holds as a general truth about belief content; Premise 2 (`c19`) holds vacuously because its antecedent is false; yet nothing exists beyond the subject's representations, so realism about the perceived table is false.)
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author either adds the categorical antecedent of `c19` (that we know facts about our past across representationally invariant intervals) to the listed premises, or weakens "realism" in the conclusion to a conditional claim.
+
+### Objection 2
+- Target: INFERENCE
+- Objection:
+  1. Even granting the antecedent of `external-world-c19`, its consequent guarantees at most that *at some moment* a past fact was carried by *something* outside conscious representations ("whether or not any one thing lasts").
+  2. By Structuralism, realism about perceived things ("there are hands and tables" standing in "the relations we take them to stand in") requires an external structure with the *right pattern of causal relations* isomorphic to ordinary object beliefs.
+  3. Carrying a memory trace of a past fact does not entail instantiating a structural pattern corresponding to perceived outer objects.
+  4. An external mechanism can carry facts about my past while generating my outer perceptions capriciously, non-lawfully, or from a structure utterly lacking the causal network of hands and tables.
+  5. In such a world, both premises (plus knowledge of the past) hold, yet ordinary beliefs about perceived things lack structural truth-makers and are false.
+- Evidence: COUNTEREXAMPLE (An evil demon faithfully logs my past conscious states in a ledger so I genuinely know I felt warm an hour ago, satisfying `c19`. Meanwhile, the demon feeds me current visual perceptions of a table using a random noise generator with no enduring or lawful table-like state in the demon or ledger. Structuralism and `c19` hold, yet my belief that a table exists is false.)
+- Already listed by the author: NO
+- Severity: FATAL
+- Answered if: The author supplies a valid derivation from "something momentarily carries a past fact" (`c19`) to "something instantiates the full causal-structural network of ordinary perceived objects," or adds the latter as an explicit premise.
+
+### Objection 3
+- Target: INFERENCE
+- Objection:
+  1. The TARGET asserts that "reserve about their ultimate nature" follows from Structuralism and `external-world-c19`.
+  2. In the text, "reserve" means an epistemic limit: "about which experience delivers structure and may deliver nothing more," leaving ultimate nature open/undetermined.
+  3. Neither Structuralism (which states sufficient conditions for ordinary beliefs to be true) nor `c19` (which states a necessary condition for past knowledge) places any upper bound on what experience or inquiry can reveal.
+  4. Both premises are logically consistent with our having direct, infallible insight into the ultimate intrinsic nature of external things alongside structural truths.
+  5. A lower bound on what exists (`c19`) and a sufficient condition for ordinary truth (Structuralism) do not validly entail an upper bound on knowledge ("reserve"). The text itself quietly invokes a third, unlisted premise from another entry (`transcendental-arguments#ceiling`) to get reserve.
+- Evidence: COUNTEREXAMPLE (Suppose panpsychist Russellian monism is true, Structuralism holds for ordinary object beliefs, `c19` holds, and subjects additionally possess direct acquaintance with the intrinsic phenomenal nature of the external carriers. Both stated premises are true, yet no epistemic reserve about ultimate nature holds.)
+- Already listed by the author: NO
+- Severity: SERIOUS
+- Answered if: The author adds an explicit epistemic-ceiling premise (e.g., that all knowledge of external things is mediated exclusively by their causal-structural impact on representations) to the listed premises of `c9`.
+
+## Verdict
+BROKEN, by Objection 1 (and independently by Objection 2).
+
+Searches run: NONE
+Model: Gemini 3.1 Pro, Google
+
+THE AUTHOR'S ANSWERS
+
+## Objection 1
+Decision: CONCEDED
+Evidence check: none cited; a counterexample.
+Answer: The trace argument is a conditional, and its antecedent was not among the listed premises. The subject that exists for one second and knows nothing of its past is a case in which both listed premises hold and realism fails. The replacement lists what was missing as part of a premise about the source of my experience, and says what supports it.
+Change made: external-world-c9 is withdrawn and replaced by external-world-c26. Its second premise says that my experiences have been produced throughout my life by something besides my representations, and that the argument from memory supports this for a subject who grants that argument's premises.
+
+## Objection 2
+Decision: CONCEDED
+Evidence check: none cited; a counterexample.
+Answer: What carries one past fact at one moment need not have the pattern of relations that structuralism requires. The demon who keeps a faithful record of my past and improvises my view of the table is a case in which both premises hold, with the antecedent added, and my belief about the table is false. The entry's text had the needed condition in passing ("whatever regularly produces them," "any lifelong scenario of this kind"), and the ledger claim left it out. It is now an explicit premise, and it is a hypothesis: the regularity of experience supports it and does not entail it. The realism claimed therefore rests on structuralism and on this hypothesis. The argument from memory supports only the first half of the hypothesis, that something besides my representations exists.
+Change made: the premise "Source" in external-world-c26; a new objection naming the improvising demon and chance; the section now says that neither further premise is supplied by the argument from memory, and that against such cases the position has only the abductive reply.
+
+## Objection 3
+Decision: CONCEDED IN PART
+Evidence check: none cited; a counterexample.
+Answer: Step 2 misreads the entry's "reserve." The section says that the position "treats the ultimate nature of things as an open question for inquiry, where Kant held it to be closed in principle." No upper bound on knowledge was claimed, and the case of acquaintance with intrinsic natures is consistent with the position. Steps 3 to 5 are conceded as to wording. A suspension of judgment does not follow from premises that are silent, and the sentence that experience "delivers structure and may deliver nothing more" invited the stronger reading.
+Change made: external-world-c26 says that the argument "leaves open what the things ultimately consist in." The sentence in the section is reworded, and the acquaintance case is listed under the claim.
+
+THE SECTIONS OF THE ESSAY THAT ARGUE THE TARGET, AS REVISED
+
+### The form of the doubt {#doubt}
+
+Kant states the skeptic's argument in the first edition of the *Critique*, in the Fourth Paralogism (A366–367). In paraphrase:
+
+1. Whatever can only be inferred as the cause of given perceptions has a merely doubtful existence.
+2. Outer things are not perceived immediately. Their existence can only be inferred as the cause of given perceptions.
+3. Therefore the existence of all objects of outer sense is doubtful.
+
+The first premise rests on the point that an inference from an effect to one particular cause is never secure, since the same effect could have had another cause. Kant calls the doctrine expressed in the conclusion idealism, and he divides it. *Problematic* idealism, which he ascribes to Descartes, holds that the existence of objects in space is "merely doubtful and indemonstrable." *Dogmatic* idealism, which he ascribes to Berkeley, holds that it is "false and impossible" (B274).
+
+Contemporary epistemology usually states the doubt differently (see Comesaña and Klein 2019). The *closure* argument runs: I do not know that I am not a brain in a vat being fed experiences; if I do not know that, I do not know that I have hands; so I do not know that I have hands. The *underdetermination* argument runs: my evidence would be exactly the same whether I were in the ordinary world or in a skeptical scenario; so my evidence favors neither; so I am not justified in believing the one over the other.
+
+All three versions take something for granted about the doubter's own states, and the fourth question above asks whether it is true. This entry calls it the *priority thesis*: I know my own states, their contents and their order in time, first and without relying on anything else I know, and those states would be the same whatever exists besides my mind, or if nothing did. The thesis has two parts, which the arguments use differently. The first is that my states are known first. Kant's version states it outright, since it has outer things inferred from perceptions that are known immediately. The second is *independence*. The underdetermination argument needs it for the states that serve as my evidence, namely how things seem to me: it says that these would be the same, contents included, in the ordinary world and in the scenario. The closure argument relies on it indirectly, because the reason usually given for its first premise is that my evidence would be the same if I were a brain in a vat. Kant's version needs it as well, for the remark that the same perceptions could have had another cause.
+
+How much independence an argument needs depends on its scenario. The Existence question is raised by a scenario in which nothing exists besides my mind, and an argument built on that scenario needs my evidence to be what it is, contents included, if nothing else existed. An argument built on a local deception needs much less. If I was put into a vat last night, my words and thoughts acquired their contents in the ordinary way, and my evidence this morning is what it would have been in my own bed, even on the view that content depends on a history of dealings with things. Such an argument puts in question what I know of my surroundings now, which is taken up under the heading of particular error in [section 6](#remains), and it leaves standing that something exists besides my mind. Descartes's meditator holds, in addition to the two parts, a view of what a mind is: that it contains nothing but states of which the subject is aware. None of the three arguments uses that view. It matters in [section 6](#something), where one of this entry's arguments reaches the priority thesis only as it is held together with that view.
+
+### What the question takes for granted {#conditions}
+
+The question whether anything exists besides my own mind does not arise for everyone. It arises for someone who holds certain commitments together, and the results of this entry are addressed to a reader who holds them. They are listed with the entry's results as the conditions of the question.
+
+1. I know my own states, their contents and their order in time, immediately and with certainty, and my mind contains nothing but states of which I am aware.
+2. My mind could be exactly as it is, with the same states and the same contents, whatever exists besides it, or if nothing did.
+3. Whatever I know of things outside my mind I know by inference from my own states to their cause, and an inference from an effect to one particular cause is never secure.
+4. A belief in things outside me needs a proof if it is to be more than faith, and the proof must start from what the doubter grants.
+
+No one of these raises the question alone. The first gives me a body of knowledge that is beyond doubt. The second says that this knowledge would be the same whether or not there were a world, so that nothing in it tells the two cases apart. The third says that I have no way to outer things except through it. Together the three leave the existence of outer things undetermined by everything I know. The fourth then asks for a proof, and no proof can satisfy it, because every premise about outer things is one that the doubter does not grant. The first two conditions are the priority thesis of the [previous subsection](#doubt), in the form in which Descartes's meditator holds it. The doubt needs less than the whole of the first condition: its last clause, that my mind contains nothing but states of which I am aware, plays no part in raising the question, and the next paragraph says what follows for a reader who gives it up.
+
+A reader who rejects one of the conditions is differently placed. Someone who rejects the first, and holds that the mind has states it does not notice, can accept the argument from memory given in [section 6](#something) and still doubt that anything exists besides himself. Someone who rejects the second holds that what I think and experience already depends on what there is. That is the position of the arguments from content reported in [section 5](#externalism), and for that reader the skeptical scenarios are not ones in which everything in my mind stays the same. Someone who rejects the third holds that outer things are perceived and not inferred, which is the form of Kant's first answer ([section 3](#fourth-paralogism)). Someone who rejects the fourth holds, with Moore, Heidegger, or Wittgenstein, that the belief needs no proof of that kind ([section 5](#after-kant)). The arguments of section 6 are addressed to a reader who begins by holding all four. They are that the first two conditions cannot both be held by someone who knows his own past, and that the second is false, on the strength of the arguments from content.
+
+The second question of this entry, whether what exists is what I take it to be, has other conditions: that something exists which does not depend on my being aware of it, that all I know of it I know through the experiences it produces in me, and that the same course of experience could have had sources of different kinds. Realists hold the first of these, and so do the defenders of the demon, the vat, and the simulation, each of which is a source of that kind. The three together leave open which source is the actual one. A reader who rejects the second, holding that perception presents things as they are, or the third, holding that experience such as ours could only have come from bodies in space, does not face the question, and the result about deception scenarios in [section 6](#structure) is not addressed to that reader.
+
+### Deception scenarios concern the nature of the world {#structure}
+
+Consider now the scenarios on which the skeptic has relied: the evil demon, the brain in a vat, the simulation, and Berkeley's world of ideas sustained by God. Every one of them grants what the Existence question asks about. In each there is something that is not one of my representations and that produces them: a demon, a vat and its computer, a simulating machine, a divine mind. This is true of every version of the scenarios, including a demon who improvises and a subject made a moment ago with false memories. None of them is a scenario in which nothing exists beyond my representations; they are rival accounts of what produces my experience. In Kant's terms they are hypotheses about what is outside us in the transcendental sense, and so they do not compete with the judgment that there are bodies in space ([transcendental idealism](transcendental-idealism#skeptic)). The scenario that would dispute the Existence question is a different one, in which my representations follow one another by law and nothing else exists, and the [previous subsection](#something) has said what that scenario requires. Chalmers describes another, the Chaos Hypothesis, on which "I have random uncaused experiences" that are regular only "through a huge coincidence." He counts it as "a genuine skeptical hypothesis," which he denies of the evil genius and the vat (Chalmers 2005, in the section on other skeptical hypotheses). A subject in that case knows nothing of its own past, since nothing makes its judgments responsive to what happened.
+
+The classical skeptical scenarios therefore bear on the Nature question and not on the Existence question. This agrees with a general limit on arguments of Kant's kind. An argument that starts from experience can establish at most what is common to every possible source of that experience, so it can bear on Existence and Priority and cannot settle Nature ([transcendental arguments](transcendental-arguments#ceiling)). The step from the result of [the previous subsection](#something) to the particular things I take there to be needs two further premises, and neither is supplied by the argument from memory. One is an account of content. The other is a hypothesis about the source of my experience: that throughout my life it has been produced by something whose states stand to one another, and to my experiences, in the pattern of relations that my beliefs ascribe to things. If the content of my ordinary beliefs is fixed by the lawful relations in which my states stand to whatever regularly produces them, then in any lifelong scenario with a source of that kind my ordinary beliefs are about features of that underlying reality and are largely true of it. There are hands and tables, and what they ultimately consist in is a further question. This is the conclusion Chalmers defends on structuralist grounds. Putnam and Davidson reach the same outline by a route that Chalmers himself judges weaker: "the externalist case for veridicalism seems weak," he writes, because causal connection does not always suffice for reference and because the argument does not reach general vocabulary such as "cause" (Chalmers 2018). The position proposed here therefore rests on the structuralist premise and treats the externalist arguments as support for it, not as an independent proof. The hypothesis about the source is supported by the regularity of experience and is not deduced from it. A demon who kept a faithful record of my past and otherwise improvised would satisfy the argument from memory and would make my belief that there is a table here false, and so would a source that produced my experiences by chance. Against such cases the position can say only that they leave the regularity of experience unexplained, which is the abductive reply of [section 5](#recent).
+
+The combined position resembles Kant's. It is realist about the world of experience: the things we perceive exist, stand in the relations we take them to stand in, and are not constituted by our perceiving them. It is reserved about the ultimate ground of that world: its premises say nothing about what things ultimately consist in, and it sets no limit to what inquiry may find. Kant's empirical realism and his doctrine of the unknowability of things in themselves are an earlier version of the same pair of claims. The difference is that the position proposed here does not depend on the thesis that space is a form of our sensibility, and it treats the ultimate nature of things as an open question for inquiry, where Kant held it to be closed in principle. The entry on [transcendental idealism](transcendental-idealism#give-up) reaches the same verdict from Kant's texts: his claim to know that things in themselves are not in space and time should be replaced by agnosticism, and his diagnosis of skepticism does not depend on that claim.
+
+This is the least secure of the three positive results, because it depends on a structuralist account of content that is disputed. The main objection is that some of our concepts, perhaps the concept of space itself, are not structural, so that a simulated "space" which merely has the right pattern of relations would not be space, and our beliefs about spatial things would be false in a simulation. The reply, that what we mean by space is fixed by the role it plays in experience and in physical explanation, is plausible and not conclusive (Chalmers 2018, 2022).
+
+The entry on phenomenology tests the result from premises that owe nothing to structuralism about physics ([there](phenomenology#vat)). If an everyday thing is what it is by its place in a whole of uses, as Heidegger holds, then a being that has always lived in a vat hammers with a real hammer whose constitution it does not know. On the same premises the objection about space is answered for the space we live in, which is an order of what is near, far, and within reach and is preserved in the scenario. It is not answered for the space of physics. The test also shows where the result stops. Everyday things refer to the people who made them, own them, or will use them, and in a deception with a single inhabitant every such reference fails. That inhabitant is wrong about much more than what things are made of, a point taken up [below](#remains).

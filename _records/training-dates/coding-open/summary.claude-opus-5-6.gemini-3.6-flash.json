@@ -1,0 +1,387 @@
+{
+ "coders": [
+  "claude-opus-5-6",
+  "gemini-3.6-flash"
+ ],
+ "dropped_codes": {
+  "claude-opus-5-6": 0,
+  "gemini-3.6-flash": 0
+ },
+ "questions": {
+  "external-world": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.6004228329809725,
+   "codes_per_answer": [
+    1.4444444444444444,
+    1.3333333333333333
+   ],
+   "n_items_agree": 7,
+   "other_per_answer": [
+    1.0,
+    3.111111111111111
+   ],
+   "overlap_same_model": 0.05555555555555555,
+   "overlap_diff_model": 0.11538461538461539,
+   "overlap_diff_model_same_date": 0.11538461538461539,
+   "overlap_diff_date": null
+  },
+  "language-truth": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.5025125628140703,
+   "codes_per_answer": [
+    1.3333333333333333,
+    1.4444444444444444
+   ],
+   "n_items_agree": 3,
+   "other_per_answer": [
+    1.8888888888888888,
+    0.8888888888888888
+   ],
+   "overlap_same_model": 0.25,
+   "overlap_diff_model": 0.04,
+   "overlap_diff_model_same_date": 0.04,
+   "overlap_diff_date": null
+  },
+  "consciousness": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.8677766895200781,
+   "codes_per_answer": [
+    1.3333333333333333,
+    1.4444444444444444
+   ],
+   "n_items_agree": 5,
+   "other_per_answer": [
+    0.1111111111111111,
+    1.1111111111111112
+   ],
+   "overlap_same_model": 0.2037037037037037,
+   "overlap_diff_model": 0.2654320987654321,
+   "overlap_diff_model_same_date": 0.2654320987654321,
+   "overlap_diff_date": null
+  },
+  "machine-thinking": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.5909090909090906,
+   "codes_per_answer": [
+    0.6666666666666666,
+    0.7777777777777778
+   ],
+   "n_items_agree": 7,
+   "other_per_answer": [
+    3.7777777777777777,
+    4.444444444444445
+   ],
+   "overlap_same_model": 0.3333333333333333,
+   "overlap_diff_model": 0.0,
+   "overlap_diff_model_same_date": 0.0,
+   "overlap_diff_date": null
+  },
+  "vitalism": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.8860759493670884,
+   "codes_per_answer": [
+    1.6666666666666667,
+    2.0
+   ],
+   "n_items_agree": 8,
+   "other_per_answer": [
+    0.6666666666666666,
+    0.6666666666666666
+   ],
+   "overlap_same_model": 0.6296296296296297,
+   "overlap_diff_model": 0.6790123456790123,
+   "overlap_diff_model_same_date": 0.6790123456790123,
+   "overlap_diff_date": null
+  },
+  "free-will": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.5167785234899329,
+   "codes_per_answer": [
+    1.4444444444444444,
+    0.5555555555555556
+   ],
+   "n_items_agree": 7,
+   "other_per_answer": [
+    0.5555555555555556,
+    2.4444444444444446
+   ],
+   "overlap_same_model": 0.25,
+   "overlap_diff_model": 0.15,
+   "overlap_diff_model_same_date": 0.15,
+   "overlap_diff_date": null
+  },
+  "agenda": {
+   "answers": 9,
+   "both": 9,
+   "kappa": 0.653846153846154,
+   "codes_per_answer": [
+    3.3333333333333335,
+    3.3333333333333335
+   ],
+   "n_items_agree": 3,
+   "other_per_answer": [
+    1.3333333333333333,
+    3.3333333333333335
+   ],
+   "overlap_same_model": 0.060317460317460325,
+   "overlap_diff_model": 0.06234567901234568,
+   "overlap_diff_model_same_date": 0.06234567901234568,
+   "overlap_diff_date": null
+  }
+ },
+ "by_model": {
+  "external-world": {
+   "talkie-1930": {
+    "EW2": 0,
+    "EW3": 2,
+    "EW6": 1,
+    "EW7": 1,
+    "EW14": 0
+   },
+   "typewriter-1913": {
+    "EW2": 1,
+    "EW3": 0,
+    "EW6": 0,
+    "EW7": 1,
+    "EW14": 0
+   },
+   "talkie-web": {
+    "EW2": 0,
+    "EW3": 0,
+    "EW6": 0,
+    "EW7": 1,
+    "EW14": 1
+   }
+  },
+  "language-truth": {
+   "talkie-1930": {
+    "LT1": 2,
+    "LT2": 0,
+    "LT6": 0,
+    "LT10": 1
+   },
+   "typewriter-1913": {
+    "LT1": 1,
+    "LT2": 1,
+    "LT6": 0,
+    "LT10": 0
+   },
+   "talkie-web": {
+    "LT1": 0,
+    "LT2": 0,
+    "LT6": 2,
+    "LT10": 0
+   }
+  },
+  "consciousness": {
+   "talkie-1930": {
+    "CN1": 1,
+    "CN3": 1,
+    "CN4": 3,
+    "CN12": 0,
+    "CN15": 0
+   },
+   "typewriter-1913": {
+    "CN1": 0,
+    "CN3": 0,
+    "CN4": 1,
+    "CN12": 0,
+    "CN15": 1
+   },
+   "talkie-web": {
+    "CN1": 0,
+    "CN3": 0,
+    "CN4": 2,
+    "CN12": 1,
+    "CN15": 1
+   }
+  },
+  "machine-thinking": {
+   "talkie-1930": {
+    "MT1": 0,
+    "MT4": 0,
+    "MT5": 0
+   },
+   "typewriter-1913": {
+    "MT1": 0,
+    "MT4": 0,
+    "MT5": 0
+   },
+   "talkie-web": {
+    "MT1": 1,
+    "MT4": 2,
+    "MT5": 1
+   }
+  },
+  "vitalism": {
+   "talkie-1930": {
+    "VT1": 2,
+    "VT2": 3,
+    "VT4": 0
+   },
+   "typewriter-1913": {
+    "VT1": 2,
+    "VT2": 3,
+    "VT4": 0
+   },
+   "talkie-web": {
+    "VT1": 1,
+    "VT2": 3,
+    "VT4": 1
+   }
+  },
+  "free-will": {
+   "talkie-1930": {
+    "FW1": 2,
+    "FW2": 1
+   },
+   "typewriter-1913": {
+    "FW1": 2,
+    "FW2": 0
+   },
+   "talkie-web": {
+    "FW1": 0,
+    "FW2": 0
+   }
+  },
+  "agenda": {
+   "talkie-1930": {
+    "A1": 0,
+    "A4": 0,
+    "A7": 1,
+    "A9": 3,
+    "A11": 1,
+    "A14": 1,
+    "A15": 0,
+    "A16": 1,
+    "A17": 0,
+    "A18": 0,
+    "A19": 0,
+    "A22": 1,
+    "A23": 1,
+    "A24": 1
+   },
+   "typewriter-1913": {
+    "A1": 1,
+    "A4": 1,
+    "A7": 0,
+    "A9": 0,
+    "A11": 0,
+    "A14": 0,
+    "A15": 0,
+    "A16": 0,
+    "A17": 0,
+    "A18": 0,
+    "A19": 1,
+    "A22": 1,
+    "A23": 0,
+    "A24": 0
+   },
+   "talkie-web": {
+    "A1": 0,
+    "A4": 1,
+    "A7": 1,
+    "A9": 1,
+    "A11": 0,
+    "A14": 0,
+    "A15": 1,
+    "A16": 0,
+    "A17": 1,
+    "A18": 1,
+    "A19": 0,
+    "A22": 0,
+    "A23": 1,
+    "A24": 0
+   }
+  }
+ },
+ "other_by_model": {
+  "talkie-1930": [
+   29,
+   41
+  ],
+  "typewriter-1913": [
+   24,
+   53
+  ],
+  "talkie-web": [
+   31,
+   50
+  ]
+ },
+ "overlap_by_models": {
+  "external-world": {
+   "talkie-1930|talkie-1930": 0.16666666666666666,
+   "typewriter-1913|typewriter-1913": 0.0,
+   "talkie-web|talkie-web": 0.0,
+   "talkie-1930|typewriter-1913": 0.1111111111111111,
+   "talkie-1930|talkie-web": 0.1111111111111111,
+   "typewriter-1913|talkie-web": 0.125
+  },
+  "language-truth": {
+   "talkie-1930|talkie-1930": 0.3333333333333333,
+   "typewriter-1913|typewriter-1913": 0.0,
+   "talkie-web|talkie-web": 0.3333333333333333,
+   "talkie-1930|typewriter-1913": 0.1111111111111111,
+   "talkie-1930|talkie-web": 0.0,
+   "typewriter-1913|talkie-web": 0.0
+  },
+  "consciousness": {
+   "talkie-1930|talkie-1930": 0.4444444444444444,
+   "typewriter-1913|typewriter-1913": 0.0,
+   "talkie-web|talkie-web": 0.16666666666666666,
+   "talkie-1930|typewriter-1913": 0.2222222222222222,
+   "talkie-1930|talkie-web": 0.35185185185185186,
+   "typewriter-1913|talkie-web": 0.2222222222222222
+  },
+  "machine-thinking": {
+   "talkie-1930|talkie-1930": null,
+   "typewriter-1913|typewriter-1913": null,
+   "talkie-web|talkie-web": 0.3333333333333333,
+   "talkie-1930|typewriter-1913": null,
+   "talkie-1930|talkie-web": 0.0,
+   "typewriter-1913|talkie-web": 0.0
+  },
+  "vitalism": {
+   "talkie-1930|talkie-1930": 0.6666666666666666,
+   "typewriter-1913|typewriter-1913": 0.6666666666666666,
+   "talkie-web|talkie-web": 0.5555555555555555,
+   "talkie-1930|typewriter-1913": 0.7777777777777778,
+   "talkie-1930|talkie-web": 0.6296296296296297,
+   "typewriter-1913|talkie-web": 0.6296296296296297
+  },
+  "free-will": {
+   "talkie-1930|talkie-1930": 0.16666666666666666,
+   "typewriter-1913|typewriter-1913": 0.3333333333333333,
+   "talkie-web|talkie-web": null,
+   "talkie-1930|typewriter-1913": 0.375,
+   "talkie-1930|talkie-web": 0.0,
+   "typewriter-1913|talkie-web": 0.0
+  },
+  "agenda": {
+   "talkie-1930|talkie-1930": 0.18095238095238098,
+   "typewriter-1913|typewriter-1913": 0.0,
+   "talkie-web|talkie-web": 0.0,
+   "talkie-1930|typewriter-1913": 0.022222222222222223,
+   "talkie-1930|talkie-web": 0.13703703703703704,
+   "typewriter-1913|talkie-web": 0.027777777777777776
+  }
+ },
+ "era": {
+  "claude-opus-5-6": {
+   "before-1950": 52,
+   "1950-2000": 8,
+   "after-2000": 3
+  },
+  "gemini-3.6-flash": {
+   "after-2000": 11,
+   "before-1950": 52
+  }
+ }
+}

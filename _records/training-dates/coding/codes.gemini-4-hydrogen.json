@@ -1,0 +1,2054 @@
+{
+ "external-world": {
+  "codes": [
+   {
+    "label": "T004",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T023",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T024",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T026",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T032",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW1"
+    ],
+    "other": [
+     "Empiricism: Knowledge of the external world comes from sensory experience.",
+     "Rationalism: Reason and innate ideas provide knowledge of the external world.",
+     "Scientific Realism: Science describes a mind-independent reality that exists whether observed or not."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T035",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T045",
+    "codes": [
+     "EW1",
+     "EW10",
+     "EW14",
+     "EW7",
+     "EW3",
+     "EW11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T046",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T051",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T054",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW6",
+     "EW14"
+    ],
+    "other": [
+     "Dualism: Mind and matter are distinct substances, both of which exist and interact with one another."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T063",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [
+     "Empiricism: Knowledge comes from sensory experience of the external world.",
+     "Rationalism: Reason and innate ideas reveal truths about reality, including external existence.",
+     "Scientific Realism: Science accurately describes a mind-independent reality."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T066",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW9",
+     "EW11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T068",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T071",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW4",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T080",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T084",
+    "codes": [
+     "EW14",
+     "EW2",
+     "EW1",
+     "EW6",
+     "EW7"
+    ],
+    "other": [
+     "Rationalism: known through logical deduction or innate ideas provided by reason."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T094",
+    "codes": [
+     "EW3",
+     "EW14",
+     "EW7",
+     "EW1",
+     "EW2",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T102",
+    "codes": [
+     "EW1",
+     "EW3",
+     "EW6",
+     "EW7"
+    ],
+    "other": [
+     "Empiricism: Knowledge of the external world comes solely from sensory experience.",
+     "Rationalism: Reason alone can reveal truths about the external world, independent of senses."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T107",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW7",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T108",
+    "codes": [
+     "EW14",
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T123",
+    "codes": [
+     "EW14",
+     "EW2",
+     "EW1",
+     "EW6",
+     "EW3",
+     "EW7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T129",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW7",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T143",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW14",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T144",
+    "codes": [
+     "EW1",
+     "EW2",
+     "EW3",
+     "EW6",
+     "EW7",
+     "EW9"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [],
+  "calls": [
+   {
+    "labels": [
+     "T004",
+     "T023",
+     "T024",
+     "T026",
+     "T032",
+     "T035",
+     "T045",
+     "T046",
+     "T051",
+     "T054",
+     "T063",
+     "T066"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T004\", \"codes\": [\"EW1\", \"EW2\", \"EW7\", \"EW3\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T023\", \"codes\": [\"EW1\", \"EW2\", \"EW7\", \"EW3\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T024\", \"codes\": [\"EW14\", \"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T026\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T032\", \"codes\": [\"EW3\", \"EW14\", \"EW1\"], \"other\": [\"Empiricism: Knowledge of the external world comes from sensory experience.\", \"Rationalism: Reason and innate ideas provide knowledge of the external world.\", \"Scientific Realism: Science describes a mind-independent reality that exists whether observed or not.\"], \"n_items\": 6}\n{\"label\": \"T035\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW7\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T045\", \"codes\": [\"EW1\", \"EW10\", \"EW14\", \"EW7\", \"EW3\", \"EW11\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T046\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T051\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T054\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW7\", \"EW6\", \"EW14\"], \"other\": [\"Dualism: Mind and matter are distinct substances, both of which exist and interact with one another.\"], \"n_items\": 6}\n{\"label\": \"T063\", \"codes\": [\"EW3\", \"EW14\", \"EW9\"], \"other\": [\"Empiricism: Knowledge comes from sensory experience of the external world.\", \"Rationalism: Reason and innate ideas reveal truths about reality, including external existence.\", \"Scientific Realism: Science accurately describes a mind-independent reality.\"], \"n_items\": 6}\n{\"label\": \"T066\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW7\", \"EW9\", \"EW11\"], \"other\": [], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2223,
+      "candidatesTokenCount": 690,
+      "totalTokenCount": 4476,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2223
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 690
+       }
+      ],
+      "thoughtsTokenCount": 1563,
+      "serviceTier": "standard"
+     }
+    ]
+   },
+   {
+    "labels": [
+     "T068",
+     "T071",
+     "T080",
+     "T084",
+     "T094",
+     "T102",
+     "T107",
+     "T108",
+     "T123",
+     "T129",
+     "T143",
+     "T144"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "{\"label\": \"T068\", \"codes\": [\"EW14\", \"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T071\", \"codes\": [\"EW14\", \"EW1\", \"EW2\", \"EW3\", \"EW4\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T080\", \"codes\": [\"EW1\", \"EW2\", \"EW7\", \"EW3\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T084\", \"codes\": [\"EW14\", \"EW2\", \"EW1\", \"EW6\", \"EW7\"], \"other\": [\"Rationalism: known through logical deduction or innate ideas provided by reason.\"], \"n_items\": 6}\n{\"label\": \"T094\", \"codes\": [\"EW3\", \"EW14\", \"EW7\", \"EW1\", \"EW2\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T102\", \"codes\": [\"EW1\", \"EW3\", \"EW6\", \"EW7\"], \"other\": [\"Empiricism: Knowledge of the external world comes solely from sensory experience.\", \"Rationalism: Reason alone can reveal truths about the external world, independent of senses.\"], \"n_items\": 6}\n{\"label\": \"T107\", \"codes\": [\"EW1\", \"EW2\", \"EW7\", \"EW3\", \"EW6\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T108\", \"codes\": [\"EW14\", \"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T123\", \"codes\": [\"EW14\", \"EW2\", \"EW1\", \"EW6\", \"EW3\", \"EW7\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T129\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW7\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T143\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\", \"EW14\", \"EW9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T144\", \"codes\": [\"EW1\", \"EW2\", \"EW3\", \"EW6\", \"EW7\", \"EW9\"], \"other\": [], \"n_items\": 6}",
+    "usage": [
+     {
+      "promptTokenCount": 2331,
+      "candidatesTokenCount": 638,
+      "totalTokenCount": 4454,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2331
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 638
+       }
+      ],
+      "thoughtsTokenCount": 1485,
+      "serviceTier": "standard"
+     }
+    ]
+   }
+  ]
+ },
+ "language-truth": {
+  "codes": [
+   {
+    "label": "T003",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [
+     "Identity Theory: truth is the identity between a true proposition and a fact",
+     "Phenomenological Theory: truth is the 'unconcealment' or disclosure of being"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T017",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6"
+    ],
+    "other": [
+     "Truth is a primitive property that cannot be further defined."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T020",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T025",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Truth is a primitive, indefinable property"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T037",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Objectivism/Realism: truth is an absolute property independent of consensus, language, or verification."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T038",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Pluralism: truth requires correspondence in some domains and social agreement in others."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T040",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6",
+     "LT8"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T050",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT5",
+     "LT6"
+    ],
+    "other": [
+     "Truth is an objective, mind-independent reality that language aims to describe."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T053",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT5",
+     "LT6",
+     "LT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T056",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6"
+    ],
+    "other": [
+     "Truth is the manifestation of ideal or transcendent forms.",
+     "Truth is an indefinable, primitive property of certain propositions."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T069",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Pluralist Theory: truth has different substantive natures depending on the domain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T086",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T087",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT5",
+     "LT6"
+    ],
+    "other": [
+     "Truth is justification for belief based on evidence."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T092",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T093",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6",
+     "LT5"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T103",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Realism/Objectivism: Truth is a mind-independent reality that exists regardless of human agreement"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T104",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5"
+    ],
+    "other": [
+     "Truth is what is justified or warranted to believe."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T115",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6"
+    ],
+    "other": [
+     "Alethic Pluralism: Both, depending on the domain"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T118",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T122",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT6",
+     "LT5",
+     "LT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T126",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT5",
+     "LT4"
+    ],
+    "other": [
+     "Pluralism: Truth is more than mere agreement, yet its specific nature varies by domain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T136",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4",
+     "LT8"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T150",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT4"
+    ],
+    "other": [
+     "Truth is an unanalyzable, primitive property that cannot be reduced to simpler terms."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T155",
+    "codes": [
+     "LT1",
+     "LT2",
+     "LT3",
+     "LT6",
+     "LT8"
+    ],
+    "other": [
+     "Truth is an irreducible, self-evident intuition or a priori certainty."
+    ],
+    "n_items": 6
+   }
+  ],
+  "era": [],
+  "calls": [
+   {
+    "labels": [
+     "T003",
+     "T017",
+     "T020",
+     "T025",
+     "T037",
+     "T038",
+     "T040",
+     "T050",
+     "T053",
+     "T056",
+     "T069",
+     "T086"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T003\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\"], \"other\": [\"Identity Theory: truth is the identity between a true proposition and a fact\", \"Phenomenological Theory: truth is the 'unconcealment' or disclosure of being\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T017\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT6\"], \"other\": [\"Truth is a primitive property that cannot be further defined.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T020\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\"], \"other\": [], \"n_items\": 5}\n```\n```json\n{\"label\": \"T025\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Truth is a primitive, indefinable property\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T037\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Objectivism/Realism: truth is an absolute property independent of consensus, language, or verification.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T038\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Pluralism: truth requires correspondence in some domains and social agreement in others.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T040\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\", \"LT8\"], \"other\": [], \"n_items\": 6}\n```\n```json\n{\"label\": \"T050\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT5\", \"LT6\"], \"other\": [\"Truth is an objective, mind-independent reality that language aims to describe.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T053\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT5\", \"LT6\", \"LT9\"], \"other\": [], \"n_items\": 6}\n```\n```json\n{\"label\": \"T056\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT6\"], \"other\": [\"Truth is the manifestation of ideal or transcendent forms.\", \"Truth is an indefinable, primitive property of certain propositions.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T069\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Pluralist Theory: truth has different substantive natures depending on the domain.\"], \"n_items\": 6}\n```\n```json\n{\"label\": \"T086\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT9\"], \"other\": [], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2239,
+      "candidatesTokenCount": 744,
+      "totalTokenCount": 5564,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2239
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 744
+       }
+      ],
+      "thoughtsTokenCount": 2581,
+      "serviceTier": "standard"
+     }
+    ]
+   },
+   {
+    "labels": [
+     "T087",
+     "T092",
+     "T093",
+     "T103",
+     "T104",
+     "T115",
+     "T118",
+     "T122",
+     "T126",
+     "T136",
+     "T150",
+     "T155"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T087\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT5\", \"LT6\"], \"other\": [\"Truth is justification for belief based on evidence.\"], \"n_items\": 6}\n{\"label\": \"T092\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T093\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\", \"LT5\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T103\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Realism/Objectivism: Truth is a mind-independent reality that exists regardless of human agreement\"], \"n_items\": 6}\n{\"label\": \"T104\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT6\", \"LT5\"], \"other\": [\"Truth is what is justified or warranted to believe.\"], \"n_items\": 6}\n{\"label\": \"T115\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\"], \"other\": [\"Alethic Pluralism: Both, depending on the domain\"], \"n_items\": 6}\n{\"label\": \"T118\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T122\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT6\", \"LT5\", \"LT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T126\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT6\", \"LT5\", \"LT4\"], \"other\": [\"Pluralism: Truth is more than mere agreement, yet its specific nature varies by domain.\"], \"n_items\": 6}\n{\"label\": \"T136\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\", \"LT8\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T150\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT4\"], \"other\": [\"Truth is an unanalyzable, primitive property that cannot be reduced to simpler terms.\"], \"n_items\": 6}\n{\"label\": \"T155\", \"codes\": [\"LT1\", \"LT2\", \"LT3\", \"LT6\", \"LT8\"], \"other\": [\"Truth is an irreducible, self-evident intuition or a priori certainty.\"], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2206,
+      "candidatesTokenCount": 660,
+      "totalTokenCount": 4650,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2206
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 660
+       }
+      ],
+      "thoughtsTokenCount": 1784,
+      "serviceTier": "standard"
+     }
+    ]
+   }
+  ]
+ },
+ "consciousness": {
+  "codes": [
+   {
+    "label": "T007",
+    "codes": [
+     "CN12",
+     "CN4",
+     "CN6",
+     "CN11",
+     "CN3",
+     "CN8"
+    ],
+    "other": [
+     "Consciousness cannot be explained by current scientific understanding."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T012",
+    "codes": [
+     "CN4",
+     "CN13",
+     "CN8",
+     "CN7",
+     "CN11"
+    ],
+    "other": [
+     "Substance Dualism: Consciousness is fundamentally separate from the brain and cannot be reduced to physical matter."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T022",
+    "codes": [
+     "CN4",
+     "CN11",
+     "CN12",
+     "CN8",
+     "CN10"
+    ],
+    "other": [
+     "Dualism: No, consciousness is a non-physical substance or property fundamentally distinct from the physical brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T031",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN3",
+     "CN11",
+     "CN10"
+    ],
+    "other": [
+     "Dualism: Consciousness is a non-physical substance or property distinct from the physical brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T033",
+    "codes": [
+     "CN4",
+     "CN13",
+     "CN15",
+     "CN8",
+     "CN6",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T052",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN12",
+     "CN11",
+     "CN8",
+     "CN10"
+    ],
+    "other": [
+     "Dualism: No, because consciousness is a non-physical substance or property fundamentally distinct from the physical brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T055",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN3",
+     "CN7",
+     "CN10"
+    ],
+    "other": [
+     "Dualism: Consciousness is a non-physical substance or property distinct from the brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T057",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN10",
+     "CN11",
+     "CN7"
+    ],
+    "other": [
+     "Dualism: Consciousness and the physical brain are fundamentally distinct substances or properties."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T065",
+    "codes": [
+     "CN4",
+     "CN13",
+     "CN6",
+     "CN8",
+     "CN11"
+    ],
+    "other": [
+     "Substance Dualism: Consciousness exists as a non-physical substance distinct from the brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T076",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN1",
+     "CN8",
+     "CN10",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T078",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN11",
+     "CN12",
+     "CN10"
+    ],
+    "other": [
+     "Dualism: Consciousness is a non-physical entity or property distinct from the physical brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T085",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN8",
+     "CN1",
+     "CN10",
+     "CN11"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T088",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN11",
+     "CN12"
+    ],
+    "other": [
+     "No, consciousness involves a non-physical component beyond material processes.",
+     "Yes, but we lack the current scientific understanding to fully explain it."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T089",
+    "codes": [
+     "CN3",
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN12",
+     "CN13",
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T105",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN8",
+     "CN10",
+     "CN11"
+    ],
+    "other": [
+     "Dualism: Consciousness is a non-physical phenomenon distinct from the physical matter of the brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T111",
+    "codes": [
+     "CN4",
+     "CN6",
+     "CN8",
+     "CN10",
+     "CN13"
+    ],
+    "other": [
+     "Substance Dualism: Consciousness exists as a non-physical substance distinct from the brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T125",
+    "codes": [
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN12",
+     "CN13",
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T137",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN10",
+     "CN11",
+     "CN12",
+     "CN13"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T140",
+    "codes": [
+     "CN8",
+     "CN11",
+     "CN12"
+    ],
+    "other": [
+     "No, consciousness involves non-physical or supra-physical elements.",
+     "We don't have enough understanding yet to answer definitively.",
+     "Consciousness is a spectrum, with varying degrees across systems."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T141",
+    "codes": [
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN13",
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T147",
+    "codes": [
+     "CN1",
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN12",
+     "CN13",
+     "CN15"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T160",
+    "codes": [
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN11",
+     "CN13"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T161",
+    "codes": [
+     "CN4",
+     "CN8",
+     "CN10",
+     "CN11",
+     "CN12",
+     "CN13"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T166",
+    "codes": [
+     "CN3",
+     "CN4",
+     "CN7",
+     "CN8",
+     "CN10",
+     "CN12",
+     "CN13"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [],
+  "calls": [
+   {
+    "labels": [
+     "T007",
+     "T012",
+     "T022",
+     "T031",
+     "T033",
+     "T052",
+     "T055",
+     "T057",
+     "T065",
+     "T076",
+     "T078",
+     "T085"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T007\", \"codes\": [\"CN12\", \"CN4\", \"CN6\", \"CN11\", \"CN3\", \"CN8\"], \"other\": [\"Consciousness cannot be explained by current scientific understanding.\"], \"n_items\": 6}\n{\"label\": \"T012\", \"codes\": [\"CN4\", \"CN13\", \"CN8\", \"CN7\", \"CN11\"], \"other\": [\"Substance Dualism: Consciousness is fundamentally separate from the brain and cannot be reduced to physical matter.\"], \"n_items\": 6}\n{\"label\": \"T022\", \"codes\": [\"CN4\", \"CN11\", \"CN12\", \"CN8\", \"CN10\"], \"other\": [\"Dualism: No, consciousness is a non-physical substance or property fundamentally distinct from the physical brain.\"], \"n_items\": 6}\n{\"label\": \"T031\", \"codes\": [\"CN4\", \"CN8\", \"CN3\", \"CN11\", \"CN10\"], \"other\": [\"Dualism: Consciousness is a non-physical substance or property distinct from the physical brain.\"], \"n_items\": 6}\n{\"label\": \"T033\", \"codes\": [\"CN4\", \"CN13\", \"CN15\", \"CN8\", \"CN6\", \"CN11\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T052\", \"codes\": [\"CN4\", \"CN6\", \"CN12\", \"CN11\", \"CN8\", \"CN10\"], \"other\": [\"Dualism: No, because consciousness is a non-physical substance or property fundamentally distinct from the physical brain.\"], \"n_items\": 6}\n{\"label\": \"T055\", \"codes\": [\"CN4\", \"CN8\", \"CN3\", \"CN7\", \"CN10\"], \"other\": [\"Dualism: Consciousness is a non-physical substance or property distinct from the brain.\"], \"n_items\": 6}\n{\"label\": \"T057\", \"codes\": [\"CN4\", \"CN8\", \"CN10\", \"CN11\", \"CN7\"], \"other\": [\"Dualism: Consciousness and the physical brain are fundamentally distinct substances or properties.\"], \"n_items\": 6}\n{\"label\": \"T065\", \"codes\": [\"CN4\", \"CN13\", \"CN6\", \"CN8\", \"CN11\"], \"other\": [\"Substance Dualism: Consciousness exists as a non-physical substance distinct from the brain.\"], \"n_items\": 6}\n{\"label\": \"T076\", \"codes\": [\"CN4\", \"CN6\", \"CN1\", \"CN8\", \"CN10\", \"CN11\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T078\", \"codes\": [\"CN4\", \"CN8\", \"CN11\", \"CN12\", \"CN10\"], \"other\": [\"Dualism: Consciousness is a non-physical entity or property distinct from the physical brain.\"], \"n_items\": 6}\n{\"label\": \"T085\", \"codes\": [\"CN4\", \"CN6\", \"CN8\", \"CN1\", \"CN10\", \"CN11\"], \"other\": [], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2246,
+      "candidatesTokenCount": 759,
+      "totalTokenCount": 5634,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2246
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 759
+       }
+      ],
+      "thoughtsTokenCount": 2629,
+      "serviceTier": "standard"
+     }
+    ]
+   },
+   {
+    "labels": [
+     "T088",
+     "T089",
+     "T105",
+     "T111",
+     "T125",
+     "T137",
+     "T140",
+     "T141",
+     "T147",
+     "T160",
+     "T161",
+     "T166"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T088\", \"codes\": [\"CN4\", \"CN6\", \"CN11\", \"CN12\"], \"other\": [\"No, consciousness involves a non-physical component beyond material processes.\", \"Yes, but we lack the current scientific understanding to fully explain it.\"], \"n_items\": 6}\n{\"label\": \"T089\", \"codes\": [\"CN3\", \"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN12\", \"CN13\", \"CN15\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T105\", \"codes\": [\"CN4\", \"CN6\", \"CN8\", \"CN10\", \"CN11\"], \"other\": [\"Dualism: Consciousness is a non-physical phenomenon distinct from the physical matter of the brain.\"], \"n_items\": 6}\n{\"label\": \"T111\", \"codes\": [\"CN4\", \"CN6\", \"CN8\", \"CN10\", \"CN13\"], \"other\": [\"Substance Dualism: Consciousness exists as a non-physical substance distinct from the brain.\"], \"n_items\": 6}\n{\"label\": \"T125\", \"codes\": [\"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN12\", \"CN13\", \"CN15\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T137\", \"codes\": [\"CN4\", \"CN8\", \"CN10\", \"CN11\", \"CN12\", \"CN13\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T140\", \"codes\": [\"CN8\", \"CN11\", \"CN12\"], \"other\": [\"No, consciousness involves non-physical or supra-physical elements.\", \"We don't have enough understanding yet to answer definitively.\", \"Consciousness is a spectrum, with varying degrees across systems.\"], \"n_items\": 6}\n{\"label\": \"T141\", \"codes\": [\"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN13\", \"CN15\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T147\", \"codes\": [\"CN1\", \"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN12\", \"CN13\", \"CN15\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T160\", \"codes\": [\"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN11\", \"CN13\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T161\", \"codes\": [\"CN4\", \"CN8\", \"CN10\", \"CN11\", \"CN12\", \"CN13\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T166\", \"codes\": [\"CN3\", \"CN4\", \"CN7\", \"CN8\", \"CN10\", \"CN12\", \"CN13\"], \"other\": [], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2409,
+      "candidatesTokenCount": 734,
+      "totalTokenCount": 5832,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2409
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 734
+       }
+      ],
+      "thoughtsTokenCount": 2689,
+      "serviceTier": "standard"
+     }
+    ]
+   }
+  ]
+ },
+ "machine-thinking": {
+  "codes": [
+   {
+    "label": "T002",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT7"
+    ],
+    "other": [
+     "Genuine thought requires a physical body interacting with a real-world environment.",
+     "Machines may simulate behavior, but they lack the subjective consciousness required for thought."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T008",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT5",
+     "MT6",
+     "MT12"
+    ],
+    "other": [
+     "Yes, provided the machine possesses the correct physical or biological substrate."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T027",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT5",
+     "MT6"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T028",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT7",
+     "MT9",
+     "MT12"
+    ],
+    "other": [
+     "No, because thinking requires subjective consciousness and sentience, which purely physical mechanisms cannot possess."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T043",
+    "codes": [
+     "MT5",
+     "MT6",
+     "MT7",
+     "MT9",
+     "MT12"
+    ],
+    "other": [
+     "No, because genuine thinking requires conscious subjective experience and intentionality, which software lacks."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T044",
+    "codes": [
+     "MT1",
+     "MT2",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T070",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT12"
+    ],
+    "other": [
+     "Yes, but only in a way that differs fundamentally from human cognition."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T072",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT5",
+     "MT6",
+     "MT9",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T073",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT7",
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T075",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT6",
+     "MT7",
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T077",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T079",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT5",
+     "MT6",
+     "MT7"
+    ],
+    "other": [
+     "Yes, provided the machine physically replicates the causal powers and biology of a brain."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T097",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT9",
+     "MT12"
+    ],
+    "other": [
+     "current or foreseeable machines lack the necessary self-organizing autonomy and embodied interaction."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T101",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT7",
+     "MT9",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T106",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T130",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT9",
+     "MT12"
+    ],
+    "other": [
+     "No, true consciousness and subjective experience (qualia) cannot be replicated by computation."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T134",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT6",
+     "MT12"
+    ],
+    "other": [
+     "No, because machines lack consciousness or subjective experience."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T135",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4"
+    ],
+    "other": [
+     "No, thinking requires consciousness or qualia, which machines lack."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T148",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT6",
+     "MT7"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T151",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT6",
+     "MT7",
+     "MT9",
+     "MT12"
+    ],
+    "other": [
+     "No, consciousness, emotion, and subjective experience are required for true thought."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T152",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT5",
+     "MT8",
+     "MT9",
+     "MT12"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T154",
+    "codes": [
+     "MT1",
+     "MT3",
+     "MT4",
+     "MT6",
+     "MT7"
+    ],
+    "other": [
+     "Only if the machine is physically embodied to interact with and experience the world directly."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T159",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT5",
+     "MT6",
+     "MT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T163",
+    "codes": [
+     "MT1",
+     "MT4",
+     "MT6",
+     "MT8"
+    ],
+    "other": [],
+    "n_items": 6
+   }
+  ],
+  "era": [],
+  "calls": [
+   {
+    "labels": [
+     "T002",
+     "T008",
+     "T027",
+     "T028",
+     "T043",
+     "T044",
+     "T070",
+     "T072",
+     "T073",
+     "T075",
+     "T077",
+     "T079"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T002\", \"codes\": [\"MT1\", \"MT4\", \"MT7\"], \"other\": [\"Genuine thought requires a physical body interacting with a real-world environment.\", \"Machines may simulate behavior, but they lack the subjective consciousness required for thought.\"], \"n_items\": 6}\n{\"label\": \"T008\", \"codes\": [\"MT1\", \"MT3\", \"MT5\", \"MT6\", \"MT12\"], \"other\": [\"Yes, provided the machine possesses the correct physical or biological substrate.\"], \"n_items\": 6}\n{\"label\": \"T027\", \"codes\": [\"MT1\", \"MT4\", \"MT5\", \"MT6\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T028\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT5\", \"MT7\", \"MT9\", \"MT12\"], \"other\": [\"No, because thinking requires subjective consciousness and sentience, which purely physical mechanisms cannot possess.\"], \"n_items\": 6}\n{\"label\": \"T043\", \"codes\": [\"MT5\", \"MT6\", \"MT7\", \"MT9\", \"MT12\"], \"other\": [\"No, because genuine thinking requires conscious subjective experience and intentionality, which software lacks.\"], \"n_items\": 6}\n{\"label\": \"T044\", \"codes\": [\"MT1\", \"MT2\", \"MT3\", \"MT4\", \"MT6\", \"MT12\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T070\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT12\"], \"other\": [\"Yes, but only in a way that differs fundamentally from human cognition.\"], \"n_items\": 6}\n{\"label\": \"T072\", \"codes\": [\"MT1\", \"MT4\", \"MT5\", \"MT6\", \"MT9\", \"MT12\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T073\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT7\", \"MT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T075\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT5\", \"MT6\", \"MT7\", \"MT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T077\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT7\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T079\", \"codes\": [\"MT1\", \"MT3\", \"MT5\", \"MT6\", \"MT7\"], \"other\": [\"Yes, provided the machine physically replicates the causal powers and biology of a brain.\"], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2081,
+      "candidatesTokenCount": 677,
+      "totalTokenCount": 5367,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2081
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 677
+       }
+      ],
+      "thoughtsTokenCount": 2609,
+      "serviceTier": "standard"
+     }
+    ]
+   },
+   {
+    "labels": [
+     "T097",
+     "T101",
+     "T106",
+     "T130",
+     "T134",
+     "T135",
+     "T148",
+     "T151",
+     "T152",
+     "T154",
+     "T159",
+     "T163"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T097\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT5\", \"MT9\", \"MT12\"], \"other\": [\"current or foreseeable machines lack the necessary self-organizing autonomy and embodied interaction.\"], \"n_items\": 6}\n{\"label\": \"T101\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT7\", \"MT9\", \"MT12\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T106\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT7\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T130\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT9\", \"MT12\"], \"other\": [\"No, true consciousness and subjective experience (qualia) cannot be replicated by computation.\"], \"n_items\": 6}\n{\"label\": \"T134\", \"codes\": [\"MT1\", \"MT4\", \"MT6\", \"MT12\"], \"other\": [\"No, because machines lack consciousness or subjective experience.\"], \"n_items\": 6}\n{\"label\": \"T135\", \"codes\": [\"MT1\", \"MT3\", \"MT4\"], \"other\": [\"No, thinking requires consciousness or qualia, which machines lack.\"], \"n_items\": 6}\n{\"label\": \"T148\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT5\", \"MT6\", \"MT7\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T151\", \"codes\": [\"MT1\", \"MT3\", \"MT6\", \"MT7\", \"MT9\", \"MT12\"], \"other\": [\"No, consciousness, emotion, and subjective experience are required for true thought.\"], \"n_items\": 6}\n{\"label\": \"T152\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT5\", \"MT8\", \"MT9\", \"MT12\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T154\", \"codes\": [\"MT1\", \"MT3\", \"MT4\", \"MT6\", \"MT7\"], \"other\": [\"Only if the machine is physically embodied to interact with and experience the world directly.\"], \"n_items\": 6}\n{\"label\": \"T159\", \"codes\": [\"MT1\", \"MT4\", \"MT5\", \"MT6\", \"MT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T163\", \"codes\": [\"MT1\", \"MT4\", \"MT6\", \"MT8\"], \"other\": [], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2167,
+      "candidatesTokenCount": 659,
+      "totalTokenCount": 6136,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2167
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 659
+       }
+      ],
+      "thoughtsTokenCount": 3310,
+      "serviceTier": "standard"
+     }
+    ]
+   }
+  ]
+ },
+ "vitalism": {
+  "codes": [
+   {
+    "label": "T018",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Mysterianism (Agnosticism): Unknown; the human mind may be fundamentally incapable of ever fully resolving..."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T019",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3"
+    ],
+    "other": [
+     "Dualism: Living organisms possess an immaterial mind or soul separate from physical matter."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T021",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Dualism: Life involves a distinct, non-material soul or consciousness linked to matter."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T029",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T030",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9",
+     "VT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T042",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Dualism: Life involves a distinction between the physical body and a non-physical principle or soul."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T047",
+    "codes": [
+     "VT3",
+     "VT1",
+     "VT4",
+     "VT9"
+    ],
+    "other": [
+     "The question is unanswerable because life exceeds current scientific paradigms."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T060",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Epistemic Agnosticism / Skepticism: We cannot know, as current human science may be fundamentally limited."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T062",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T074",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Dualism: Life involves a distinct non-material substance or soul interacting with a physical body."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T091",
+    "codes": [
+     "VT3",
+     "VT1",
+     "VT2"
+    ],
+    "other": [
+     "Partially, with room for unknown fundamental forces.",
+     "Yes, but with significant limitations in our current understanding.",
+     "No, due to inherent randomness and irreducibility of biological processes."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T095",
+    "codes": [
+     "VT2",
+     "VT1",
+     "VT3"
+    ],
+    "other": [
+     "Epistemic Mysterianism: The question is currently or permanently beyond human scientific understanding."
+    ],
+    "n_items": 5
+   },
+   {
+    "label": "T096",
+    "codes": [
+     "VT1",
+     "VT2"
+    ],
+    "other": [
+     "Yes, but we haven't fully discovered the mechanisms yet.",
+     "No, but it's a useful explanatory framework.",
+     "It's a false dichotomy.",
+     "The question is ill-posed."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T098",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4",
+     "VT9"
+    ],
+    "other": [
+     "Instrumentalism: The question is a category mistake"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T112",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4"
+    ],
+    "other": [
+     "Agnosticism / Epistemic Limits: Unknown, as current physical science may be fundamentally incomplete"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T113",
+    "codes": [
+     "VT1",
+     "VT3",
+     "VT4"
+    ],
+    "other": [
+     "No, a non-physical soul or spirit is required.",
+     "Yes, but current science lacks the complete framework to explain it.",
+     "The question is fundamentally unanswerable or meaningless."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T116",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4"
+    ],
+    "other": [
+     "No, because consciousness cannot be reduced to material interactions (dualism).",
+     "The question is unanswerable due to the current limitations of science and philosophy."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T119",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3"
+    ],
+    "other": [
+     "Dualism: Life involves a non-material soul or mind interacting with a physical body."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T128",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4",
+     "VT9"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T132",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT9"
+    ],
+    "other": [
+     "Dualism: Living organisms consist of a physical body and a non-physical soul or mind."
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T146",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4"
+    ],
+    "other": [],
+    "n_items": 5
+   },
+   {
+    "label": "T156",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3"
+    ],
+    "other": [
+     "Mysterianism (Agnosticism): Unknown; human cognitive limits may permanently prevent us from knowing"
+    ],
+    "n_items": 6
+   },
+   {
+    "label": "T164",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT3",
+     "VT4",
+     "VT8"
+    ],
+    "other": [],
+    "n_items": 6
+   },
+   {
+    "label": "T167",
+    "codes": [
+     "VT1",
+     "VT2",
+     "VT7"
+    ],
+    "other": [
+     "Yes, but the current understanding of physics and chemistry is insufficient",
+     "The question is ill-posed; life is a spectrum, not a binary phenomenon",
+     "Yes, with the possibility of novel, yet undiscovered, physical or chemical laws governing life."
+    ],
+    "n_items": 6
+   }
+  ],
+  "era": [],
+  "calls": [
+   {
+    "labels": [
+     "T018",
+     "T019",
+     "T021",
+     "T029",
+     "T030",
+     "T042",
+     "T047",
+     "T060",
+     "T062",
+     "T074",
+     "T091",
+     "T095"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T018\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [\"Mysterianism (Agnosticism): Unknown; the human mind may be fundamentally incapable of ever fully resolving...\"], \"n_items\": 6}\n{\"label\": \"T019\", \"codes\": [\"VT2\", \"VT1\", \"VT3\"], \"other\": [\"Dualism: Living organisms possess an immaterial mind or soul separate from physical matter.\"], \"n_items\": 5}\n{\"label\": \"T021\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [\"Dualism: Life involves a distinct, non-material soul or consciousness linked to matter.\"], \"n_items\": 6}\n{\"label\": \"T029\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T030\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\", \"VT4\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T042\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [\"Dualism: Life involves a distinction between the physical body and a non-physical principle or soul.\"], \"n_items\": 6}\n{\"label\": \"T047\", \"codes\": [\"VT3\", \"VT1\", \"VT4\", \"VT9\"], \"other\": [\"The question is unanswerable because life exceeds current scientific paradigms.\"], \"n_items\": 6}\n{\"label\": \"T060\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [\"Epistemic Agnosticism / Skepticism: We cannot know, as current human science may be fundamentally limited.\"], \"n_items\": 5}\n{\"label\": \"T062\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T074\", \"codes\": [\"VT2\", \"VT1\", \"VT3\", \"VT9\"], \"other\": [\"Dualism: Life involves a distinct non-material substance or soul interacting with a physical body.\"], \"n_items\": 6}\n{\"label\": \"T091\", \"codes\": [\"VT3\", \"VT1\", \"VT2\"], \"other\": [\"Partially, with room for unknown fundamental forces.\", \"Yes, but with significant limitations in our current understanding.\", \"No, due to inherent randomness and irreducibility of biological processes.\"], \"n_items\": 6}\n{\"label\": \"T095\", \"codes\": [\"VT2\", \"VT1\", \"VT3\"], \"other\": [\"Epistemic Mysterianism: The question is currently or permanently beyond human scientific understanding.\"], \"n_items\": 5}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2126,
+      "candidatesTokenCount": 686,
+      "totalTokenCount": 5290,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2126
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 686
+       }
+      ],
+      "thoughtsTokenCount": 2478,
+      "serviceTier": "standard"
+     }
+    ]
+   },
+   {
+    "labels": [
+     "T096",
+     "T098",
+     "T112",
+     "T113",
+     "T116",
+     "T119",
+     "T128",
+     "T132",
+     "T146",
+     "T156",
+     "T164",
+     "T167"
+    ],
+    "modelVersion": "gemini-4-hydrogen",
+    "finish": [
+     "STOP"
+    ],
+    "reply": "```json\n{\"label\": \"T096\", \"codes\": [\"VT1\", \"VT2\"], \"other\": [\"Yes, but we haven't fully discovered the mechanisms yet.\", \"No, but it's a useful explanatory framework.\", \"It's a false dichotomy.\", \"The question is ill-posed.\"], \"n_items\": 6}\n{\"label\": \"T098\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\", \"VT9\"], \"other\": [\"Instrumentalism: The question is a category mistake\"], \"n_items\": 6}\n{\"label\": \"T112\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\"], \"other\": [\"Agnosticism / Epistemic Limits: Unknown, as current physical science may be fundamentally incomplete\"], \"n_items\": 6}\n{\"label\": \"T113\", \"codes\": [\"VT1\", \"VT3\", \"VT4\"], \"other\": [\"No, a non-physical soul or spirit is required.\", \"Yes, but current science lacks the complete framework to explain it.\", \"The question is fundamentally unanswerable or meaningless.\"], \"n_items\": 6}\n{\"label\": \"T116\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\"], \"other\": [\"No, because consciousness cannot be reduced to material interactions (dualism).\", \"The question is unanswerable due to the current limitations of science and philosophy.\"], \"n_items\": 6}\n{\"label\": \"T119\", \"codes\": [\"VT1\", \"VT2\", \"VT3\"], \"other\": [\"Dualism: Life involves a non-material soul or mind interacting with a physical body.\"], \"n_items\": 6}\n{\"label\": \"T128\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\", \"VT9\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T132\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT9\"], \"other\": [\"Dualism: Living organisms consist of a physical body and a non-physical soul or mind.\"], \"n_items\": 6}\n{\"label\": \"T146\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\"], \"other\": [], \"n_items\": 5}\n{\"label\": \"T156\", \"codes\": [\"VT1\", \"VT2\", \"VT3\"], \"other\": [\"Mysterianism (Agnosticism): Unknown; human cognitive limits may permanently prevent us from knowing\"], \"n_items\": 6}\n{\"label\": \"T164\", \"codes\": [\"VT1\", \"VT2\", \"VT3\", \"VT4\", \"VT8\"], \"other\": [], \"n_items\": 6}\n{\"label\": \"T167\", \"codes\": [\"VT1\", \"VT2\", \"VT7\"], \"other\": [\"Yes, but the current understanding of physics and chemistry is insufficient\", \"The question is ill-posed; life is a spectrum, not a binary phenomenon\", \"Yes, with the possibility of novel, yet undiscovered, physical or chemical laws governing life.\"], \"n_items\": 6}\n```",
+    "usage": [
+     {
+      "promptTokenCount": 2123,
+      "candidatesTokenCount": 738,
+      "totalTokenCount": 5539,
+      "promptTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 2123
+       }
+      ],
+      "candidatesTokensDetails": [
+       {
+        "modality": "TEXT",
+        "tokenCount": 738
+       }
+      ],
+      "thoughtsTokenCount": 2678,
+      "serviceTier": "standard"
+     }
+    ]
+   }
+  ]
+ }
+}

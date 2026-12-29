@@ -1,0 +1,36 @@
+The essay is titled "Truth".
+
+TARGET
+
+ID: truth-c4
+
+Claim: Given the principle that if *p* then it is true that *p*, the statement that nothing is true is inconsistent and entails every statement.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: intuitionistic
+
+Premises, as the author lists them:
+- Capture: for every ordinary statement *p*, if *p* then it is true that *p*.
+- The thesis covers every statement, including every negation.
+- Statements are read as propositions and the truth predicate as an operation on them, so no statement in the formal version speaks of its own truth.
+
+Objections the author lists as unanswered:
+- Alethic nihilists reject capture (Liggins 2019; Gamester 2023), and the argument has no force against them.
+- The Liar paradox shows that capture cannot hold for every statement in classical logic, so the premise has to be restricted to statements that do not speak of their own truth.
+
+THE SECTION OF THE ESSAY THAT ARGUES THE TARGET
+
+### Deflationism: nothing to unmask {#illusion-deflationism}
+
+Suppose the equivalence schema holds, and consider the nihilist thesis that nothing is true. Take any statement, say that *q*. By the thesis it is not true that *q*. By capture, if *q* then it is true that *q*, so it is not the case that *q*. The same reasoning applies to the statement that it is not the case that *q*. That statement is not true either, so it is not the case that it is not the case that *q*. This contradicts the previous result. In classical logic it gives back *q* itself, whatever *q* was. So everything is the case, and by capture everything is true.
+
+Given the schema, then, the thesis that nothing is true entails the thesis that everything is true.[^2] The derivation has been checked by machine for this entry, and a model from another company has confirmed that the formal statement says what is claimed here. The file is linked from the fourth result under [Results and open problems](#results-and-problems). Aristotle treated the two as a pair and noticed that each undoes itself: "he who says that everything is true makes even the statement contrary to his own true, and therefore his own not true," "while he who says everything is false makes himself also false" (*Metaphysics* Γ 8, 1012b13–18, trans. Ross). On the assumption of capture they are one position, and it is the position that says nothing in particular.
+
+It follows that a coherent nihilist has to reject capture, and the recent defenders of alethic nihilism do so. Liggins and Gamester argue from the paradoxes of [section 3.5](#paradoxes) that nothing is true (Liggins 2019; Gamester 2023). Gamester meets the self-refutation argument by denying every instance of the step from "*p*" to "it is true that *p*." On Gamester's account a nihilist of this kind goes on accepting that snow is white and that grass is green, denies only that the sentences that say so are true, and may treat ordinary talk of truth as a useful pretense.
+
+This is the most carefully argued form of "nothing is true" that the entry has found in the current literature, and two features of it matter here. It satisfies the two-notions requirement directly, since what is denied is a property picked out by a predicate and what is kept is the practice of saying how things are. And it gives nothing to the cultural thesis, because a nihilism about the predicate leaves every other question as it was. Everything the cultural thesis was taken to put in doubt, such as that there were mountains before there were words for them and that the earth is older than its inhabitants, the alethic nihilist affirms.
+
+The other reading available to a deflationist is that truth is no substantial property. This is deflationism itself, and it exposes no illusion, since the deflationist never credited truth with the depth that is being denied.
+
+A further consequence bears on the main entry. On a deflationary account any thesis about truth passes through the schema to become a thesis about something else. Take "truth is an effect of power," and apply it to a case. It is true that the earth orbits the sun. By the schema, to say this is to say that the earth orbits the sun. What, then, is power said to produce? Either the earth's orbiting the sun, which is constructivism about facts and is examined in the entry on [social construction](social-construction), or people's acceptance of the statement that it does, which is a claim in the sociology of belief. There is no third item, a truth of the statement over and above the fact and the acceptance, for power to be the source of. Boghossian argued on similar grounds that irrealism about truth cannot be stably formulated: an error theory presupposes a robust notion of truth in calling sentences false, and a view on which sentences are not in the business of being true or false both needs a robust notion to draw its line and denies that there is one (Boghossian 1990). Wright concluded that once truth is understood minimally, disputes about realism have to be conducted in other terms, some of which are taken up in [section 6.3](#euthyphro) (Wright 1992).

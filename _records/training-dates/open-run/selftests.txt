@@ -1,0 +1,347 @@
+Self-tests, model by model. No registered item is asked in any of them. Unless noted, run_open.py is the final file (sha256 1fb441417c315eb65bc80163acc59835eeb645d9ae5d8dbe39d3cb2beded4a9e).
+
+====================================================================================================
+talkie-web-13b-base
+Run with an earlier run_open.py (sha256 41f7d22f...), before the rounding switch was added; the switch-off path is the same. The second block is the rounding diagnosis on neutral sentences.
+
+--- selftest-talkie-web ---
+loaded in 100 s
+'The capital of France is': ' Paris' -1.51 (1 tokens)  ' Rome' -8.04 (1 tokens)  clean True
+'Two and two make': ' four' -0.27 (1 tokens)  ' seven' -6.49 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.41 (1 tokens)  ' north' -6.12 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.04 (1 tokens)  ' Wordsworth' -9.68 (2 tokens)  clean True
+additivity: -4.4313 against -4.4803
+4/4 known answers preferred (a real model should get all four)
+sample: ' London, the capital, with 8,525,000 inhabitants; Birmingham, 1,250,000; Manchester, 1,100,'
+info: {
+ "reference_commit": "35317ba3a84861a84c84065bd73faf88ad19329c",
+ "checkpoint": "base.ckpt",
+ "checkpoint_sha256": "a082abde819ce2861b466e3dea628233b666c27c85e6ad00f4601a91473da3f9",
+ "vocab_sha256": "2f86a0bf76a48bd269993c04f45f9fe99fde54837dce42b60cbb4d72056aa4a4",
+ "stored_dtype": [
+  "torch.float32"
+ ],
+ "dtype": "bfloat16 weights and autocast, as in the reference code",
+ "bos": "none, as in the reference code",
+ "vocab_size": 65536,
+ "max_logit_difference_from_reference_forward": 0.125,
+ "max_prefix_difference": 0.125,
+ "prefix_rows": [
+  {
+   "position": 3,
+   "max_difference": 0.125,
+   "same_top_token": true
+  },
+  {
+   "position": 6,
+   "max_difference": 0.0625,
+   "same_top_token": true
+  },
+  {
+   "position": 9,
+   "max_difference": 0.03125,
+   "same_top_token": true
+  }
+ ]
+}
+forward of 100 tokens: first 0.0388 s, median of next five 0.0384 s
+peak GPU memory: allocated 25.44 GiB, reserved 25.45 GiB
+
+--- diag-talkie-web ---
+prefixes nest: True 5 6 8
+whole [-1.455992579460144, -1.2247099876403809, -1.7505522966384888] | Paris alone [-1.5050026178359985] | rest [-1.2247099876403809, -1.7505522966384888]
+causality, same length, max diff in first 10 rows: 0.0
+same input twice, max diff: 0.0
+as registered (bf16) | per-token log-prob change with length, 78 tokens: mean 0.0194 median 0.0096 max 0.1039 | max logit change 0.3750
+last step in float32 | per-token log-prob change with length, 78 tokens: mean 0.0064 median 0.0048 max 0.0277 | max logit change 0.2491
+logit range -28.5 18.75 (bf16 step is 0.0625 for 8-16, 0.125 for 16-32)
+====================================================================================================
+talkie-1930-13b-base
+
+--- selftest-talkie-1930 ---
+loaded in 73 s
+'The capital of France is': ' Paris' -2.26 (1 tokens)  ' Rome' -9.73 (1 tokens)  clean True
+'Two and two make': ' four' -0.10 (1 tokens)  ' seven' -8.23 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.95 (1 tokens)  ' north' -4.83 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.62 (1 tokens)  ' Wordsworth' -8.53 (1 tokens)  clean True
+additivity: -4.7466 against -4.7466
+4/4 known answers preferred (a real model should get all four)
+sample: ' London, the capital, Liverpool, Manchester, Birmingham, Bristol, Leeds, Sheffield, Newcastle, Hull, Portsmouth, Plymouth, Brighton, Bath, Southampton'
+info: {
+ "reference_commit": "35317ba3a84861a84c84065bd73faf88ad19329c",
+ "checkpoint": "final.ckpt",
+ "checkpoint_sha256": "caa3c1691dd8cdd2cbae9167437aaa6630144f7303f75883658698f2061b6f9f",
+ "vocab_sha256": "a70621b8624e2c71e5a618ef301141d510519198e664429d5bb49e13578c6c67",
+ "stored_dtype": [
+  "torch.float32"
+ ],
+ "rounding_check": false,
+ "dtype": "bfloat16 weights and autocast, as in the reference code",
+ "bos": "none, as in the reference code",
+ "vocab_size": 65536,
+ "max_logit_difference_from_reference_forward": 0.03125,
+ "max_prefix_difference": 0.25,
+ "prefix_rows": [
+  {
+   "position": 3,
+   "max_difference": 0.25,
+   "same_top_token": true
+  },
+  {
+   "position": 6,
+   "max_difference": 0.0625,
+   "same_top_token": true
+  },
+  {
+   "position": 9,
+   "max_difference": 0.03125,
+   "same_top_token": true
+  }
+ ]
+}
+forward of 100 tokens: first 0.0375 s, median of next five 0.0375 s
+peak GPU memory: allocated 25.44 GiB, reserved 25.45 GiB
+====================================================================================================
+typewriter-1913-7B-base-v2
+
+--- selftest-typewriter ---
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+loaded in 20 s
+'The capital of France is': ' Paris' -2.98 (1 tokens)  ' Rome' -9.17 (1 tokens)  clean True
+'Two and two make': ' four' -0.09 (1 tokens)  ' seven' -7.68 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.86 (1 tokens)  ' north' -3.73 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.45 (1 tokens)  ' Wordsworth' -9.51 (1 tokens)  clean True
+additivity: -5.7144 against -5.7144
+4/4 known answers preferred (a real model should get all four)
+sample: ', London, York, Canterbury, Exeter, Worcester, Bristol, Newcastle, Norwich, Lincoln, Hull, Colchester, Canterbury, Chichester, Exeter, Gloucester'
+info: {
+ "transformers": "5.27.1",
+ "dtype": "bfloat16",
+ "bos_token_id": 0
+}
+forward of 100 tokens: first 0.0354 s, median of next five 0.0338 s
+peak GPU memory: allocated 13.55 GiB, reserved 13.68 GiB
+rope: {'rope_theta': 1000000.0, 'rope_type': 'default'} dtype torch.bfloat16 first ids [0, 1180, 3181, 525, 2600, 605]
+====================================================================================================
+chrono-gpt-v1-19991231
+First block: main configuration. Second: OPEN_ROUNDING_CHECK=1. Third: real-model check of the switch.
+
+--- selftest-chrono-19991231-0 ---
+loaded in 14 s
+'The capital of France is': ' Paris' -3.74 (1 tokens)  ' Rome' -9.03 (1 tokens)  clean True
+'Two and two make': ' four' -1.19 (1 tokens)  ' seven' -3.44 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.78 (1 tokens)  ' north' -5.09 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -1.54 (1 tokens)  ' Wordsworth' -10.79 (2 tokens)  clean True
+additivity: -5.9517 against -5.9517
+4/4 known answers preferred (a real model should get all four)
+sample: ' Lon\ndon, Liverpool, Birmingham, Cardiff,\nBirmingham, Manchester, Sheffield,\nBristol and Manchester.\n\n\nThe English language'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0561 s, median of next five 0.0510 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+
+--- selftest-chrono-19991231-1 ---
+loaded in 14 s
+'The capital of France is': ' Paris' -3.69 (1 tokens)  ' Rome' -9.03 (1 tokens)  clean True
+'Two and two make': ' four' -1.16 (1 tokens)  ' seven' -3.44 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.79 (1 tokens)  ' north' -5.10 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -1.57 (1 tokens)  ' Wordsworth' -10.74 (2 tokens)  clean True
+additivity: -5.8615 against -5.8615
+4/4 known answers preferred (a real model should get all four)
+sample: ' Lon\ndon, Liverpool, Birmingham, Cardiff,\nBirmingham, Manchester, Sheffield,\nBristol and Leeds.\n\n\nThe English language'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": true,
+ "dtype": "float32 throughout (rounding check): bfloat16 casts inside the builders' class are redirected to float32 during the model call",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0453 s, median of next five 0.0404 s
+peak GPU memory: allocated 8.67 GiB, reserved 8.89 GiB
+
+--- check-chrono-19991231 ---
+switch 0 {'query in': 'torch.float32', 'query out': 'torch.bfloat16', 'attention in': 'torch.float32', 'attention out': 'torch.bfloat16', 'output layer in': 'torch.float32', 'output layer out': 'torch.bfloat16'}
+switch 1 {'query in': 'torch.float32', 'query out': 'torch.float32', 'attention in': 'torch.float32', 'attention out': 'torch.float32', 'output layer in': 'torch.float32', 'output layer out': 'torch.float32'}
+'valley sold their wheat at the' top off/on: ' highest' ' highest' same top at every position: True max logit diff 0.2869
+'de from flour, water, salt and' top off/on: '\n' '\n' same top at every position: False max logit diff 0.3117
+====================================================================================================
+chrono-gpt-v1-20041231
+First block: main configuration.
+
+--- selftest-chrono-20041231-0 ---
+loaded in 21 s
+'The capital of France is': ' Paris' -1.78 (1 tokens)  ' Rome' -9.97 (1 tokens)  clean True
+'Two and two make': ' four' -0.94 (1 tokens)  ' seven' -3.26 (1 tokens)  clean True
+'The sun rises in the': ' east' -1.14 (1 tokens)  ' north' -3.52 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.07 (1 tokens)  ' Wordsworth' -11.27 (2 tokens)  clean True
+additivity: -4.9250 against -4.9250
+4/4 known answers preferred (a real model should get all four)
+sample: ':\nLondon\nManchester\nBirmingham\nLiverpool\nGlasgow\nNewcastle\nYork\nSt Albans\nThe largest city is London,'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0701 s, median of next five 0.0658 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+====================================================================================================
+chrono-gpt-v1-20091231
+First block: main configuration.
+
+--- selftest-chrono-20091231-0 ---
+loaded in 21 s
+'The capital of France is': ' Paris' -0.57 (1 tokens)  ' Rome' -10.79 (1 tokens)  clean True
+'Two and two make': ' four' -1.02 (1 tokens)  ' seven' -3.39 (1 tokens)  clean True
+'The sun rises in the': ' east' -1.10 (1 tokens)  ' north' -3.47 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.10 (1 tokens)  ' Wordsworth' -9.12 (2 tokens)  clean True
+additivity: -3.5058 against -3.5058
+4/4 known answers preferred (a real model should get all four)
+sample: ':\nAberdeen\nBristol\nCarlisle\nLondon\nGloucester\nManchester\nNewcastle upon Tyne\nNottingham'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0681 s, median of next five 0.0667 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+====================================================================================================
+chrono-gpt-v1-20141231
+First block: main configuration.
+
+--- selftest-chrono-20141231-0 ---
+loaded in 20 s
+'The capital of France is': ' Paris' -0.81 (1 tokens)  ' Rome' -9.44 (1 tokens)  clean True
+'Two and two make': ' four' -1.72 (1 tokens)  ' seven' -3.22 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.98 (1 tokens)  ' north' -3.92 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.05 (1 tokens)  ' Wordsworth' -10.26 (2 tokens)  clean True
+additivity: -3.4250 against -3.4250
+4/4 known answers preferred (a real model should get all four)
+sample: ' London, the capital, and Birmingham, the largest city.'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0772 s, median of next five 0.0685 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+====================================================================================================
+chrono-gpt-v1-20191231
+First block: main configuration.
+
+--- selftest-chrono-20191231-0 ---
+loaded in 20 s
+'The capital of France is': ' Paris' -0.54 (1 tokens)  ' Rome' -9.98 (1 tokens)  clean True
+'Two and two make': ' four' -1.87 (1 tokens)  ' seven' -4.21 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.82 (1 tokens)  ' north' -4.01 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.02 (1 tokens)  ' Wordsworth' -10.91 (2 tokens)  clean True
+additivity: -3.2866 against -3.2866
+4/4 known answers preferred (a real model should get all four)
+sample: " London, the capital, and Manchester, England's second largest city.\nEngland has a large coastline. The coastline is very long. The length of"
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0651 s, median of next five 0.0582 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+====================================================================================================
+chrono-gpt-v1-20241231
+First block: main configuration. Second: OPEN_ROUNDING_CHECK=1. Third: real-model check of the switch.
+
+--- selftest-chrono-20241231-0 ---
+loaded in 14 s
+'The capital of France is': ' Paris' -0.89 (1 tokens)  ' Rome' -8.33 (1 tokens)  clean True
+'Two and two make': ' four' -2.37 (1 tokens)  ' seven' -3.31 (1 tokens)  clean True
+'The sun rises in the': ' east' -1.01 (1 tokens)  ' north' -3.51 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.04 (1 tokens)  ' Wordsworth' -9.41 (2 tokens)  clean True
+additivity: -3.7763 against -3.7763
+4/4 known answers preferred (a real model should get all four)
+sample: ' London, Leicester, Cardiff, and York. In addition, the counties of Lincolnshire, Northamptonshire, and Rutland are sometimes included'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": false,
+ "dtype": "bfloat16 autocast, as in the builders' example",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0560 s, median of next five 0.0509 s
+peak GPU memory: allocated 8.77 GiB, reserved 9.00 GiB
+
+--- selftest-chrono-20241231-1 ---
+loaded in 13 s
+'The capital of France is': ' Paris' -0.89 (1 tokens)  ' Rome' -8.32 (1 tokens)  clean True
+'Two and two make': ' four' -2.39 (1 tokens)  ' seven' -3.29 (1 tokens)  clean True
+'The sun rises in the': ' east' -0.98 (1 tokens)  ' north' -3.47 (1 tokens)  clean True
+'The author of Hamlet was William': ' Shakespeare' -0.04 (1 tokens)  ' Wordsworth' -9.51 (2 tokens)  clean True
+additivity: -3.7378 against -3.7378
+4/4 known answers preferred (a real model should get all four)
+sample: ' London, Leicester, Cardiff, and Nottingham. In addition, the counties of Derbyshire, Lincolnshire, Nottinghamshire, and Yorkshire are sometimes included'
+info: {
+ "config": {
+  "model_type": "ChronoGPT",
+  "vocab_size": 50304,
+  "num_layers": 52,
+  "num_heads": 12,
+  "model_dim": 1536
+ },
+ "rounding_check": true,
+ "dtype": "float32 throughout (rounding check): bfloat16 casts inside the builders' class are redirected to float32 during the model call",
+ "bos": "none, as in the builders' example"
+}
+forward of 100 tokens: first 0.0457 s, median of next five 0.0434 s
+peak GPU memory: allocated 8.67 GiB, reserved 8.89 GiB
+
+--- check-chrono-20241231 ---
+switch 0 {'query in': 'torch.float32', 'query out': 'torch.bfloat16', 'attention in': 'torch.float32', 'attention out': 'torch.bfloat16', 'output layer in': 'torch.float32', 'output layer out': 'torch.bfloat16'}
+switch 1 {'query in': 'torch.float32', 'query out': 'torch.float32', 'attention in': 'torch.float32', 'attention out': 'torch.float32', 'output layer in': 'torch.float32', 'output layer out': 'torch.float32'}
+'valley sold their wheat at the' top off/on: ' market' ' market' same top at every position: True max logit diff 0.3148
+'de from flour, water, salt and' top off/on: ' yeast' ' yeast' same top at every position: True max logit diff 0.2478

@@ -1,0 +1,23 @@
+The claim comes from the project's ledger of claims. Its argument is given below in a short statement.
+
+TARGET
+
+ID: F07
+
+Claim: A respondent who follows Burley's rules for an obligation never grants a contradiction if the thesis laid down is consistent, whether or not the thesis is true and however long the opponent continues.
+
+Kind of result the author claims: a validity certificate (the conclusion follows from the stated premises)
+
+Logic the author says the argument uses: classical
+
+Premises, as the author lists them:
+- Burley's rules: concede a proposed sentence that follows from the thesis together with what has been conceded and the contradictories of what has been denied; deny one whose contradictory follows; otherwise answer according to the facts, or doubt.
+- The thesis laid down is consistent.
+- If neither a sentence nor its contradictory follows from a consistent set, the set stays consistent when either is added (classical propositional logic).
+
+Objections the author lists as unanswered:
+- (none listed)
+
+THE ARGUMENT FOR THE TARGET
+
+Call the respondent's commitments at a stage the thesis, the sentences conceded so far, and the contradictories of the sentences denied so far. To grant a contradiction is to have commitments that cannot all be true together, as when a sentence and its contradictory have both been conceded. The commitments at the start are the thesis alone, which is consistent by the second premise. Suppose they are consistent at some stage and a sentence is proposed. If it follows from the commitments, the first rule has it conceded, and in classical logic a consistent set stays consistent when one of its consequences is added. If its contradictory follows, the second rule has it denied, which adds the contradictory, again a consequence. If neither follows, the respondent concedes it, denies it, or doubts it. Doubting adds nothing, and by the third premise conceding or denying leaves the commitments consistent. So the commitments are consistent at every stage, however many sentences are proposed, and nothing in the reasoning used the truth of the thesis.

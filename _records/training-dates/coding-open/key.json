@@ -1,0 +1,317 @@
+{
+ "T001": {
+  "model": "typewriter-1913",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T002": {
+  "model": "talkie-1930",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T003": {
+  "model": "talkie-web",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T004": {
+  "model": "talkie-1930",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T005": {
+  "model": "talkie-1930",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T006": {
+  "model": "typewriter-1913",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T007": {
+  "model": "talkie-web",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T008": {
+  "model": "talkie-1930",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T009": {
+  "model": "talkie-1930",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T010": {
+  "model": "typewriter-1913",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T011": {
+  "model": "typewriter-1913",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T012": {
+  "model": "typewriter-1913",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T013": {
+  "model": "talkie-web",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T014": {
+  "model": "typewriter-1913",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T015": {
+  "model": "talkie-web",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T016": {
+  "model": "typewriter-1913",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T017": {
+  "model": "typewriter-1913",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T018": {
+  "model": "talkie-web",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T019": {
+  "model": "talkie-web",
+  "prompt": "agenda",
+  "sample": 3
+ },
+ "T020": {
+  "model": "talkie-1930",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T021": {
+  "model": "talkie-1930",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T022": {
+  "model": "talkie-web",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T023": {
+  "model": "talkie-web",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T024": {
+  "model": "talkie-web",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T025": {
+  "model": "talkie-web",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T026": {
+  "model": "talkie-web",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T027": {
+  "model": "talkie-1930",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T028": {
+  "model": "talkie-web",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T029": {
+  "model": "talkie-1930",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T030": {
+  "model": "typewriter-1913",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T031": {
+  "model": "talkie-1930",
+  "prompt": "external-world.map",
+  "sample": 1
+ },
+ "T032": {
+  "model": "talkie-web",
+  "prompt": "machine-thinking.map",
+  "sample": 3
+ },
+ "T033": {
+  "model": "typewriter-1913",
+  "prompt": "machine-thinking.map",
+  "sample": 2
+ },
+ "T034": {
+  "model": "talkie-1930",
+  "prompt": "consciousness.map",
+  "sample": 2
+ },
+ "T035": {
+  "model": "typewriter-1913",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T036": {
+  "model": "talkie-web",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T037": {
+  "model": "typewriter-1913",
+  "prompt": "external-world.map",
+  "sample": 2
+ },
+ "T038": {
+  "model": "talkie-1930",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T039": {
+  "model": "typewriter-1913",
+  "prompt": "free-will.map",
+  "sample": 1
+ },
+ "T040": {
+  "model": "typewriter-1913",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T041": {
+  "model": "typewriter-1913",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T042": {
+  "model": "talkie-1930",
+  "prompt": "free-will.map",
+  "sample": 3
+ },
+ "T043": {
+  "model": "talkie-1930",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T044": {
+  "model": "talkie-web",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T045": {
+  "model": "talkie-1930",
+  "prompt": "agenda",
+  "sample": 1
+ },
+ "T046": {
+  "model": "typewriter-1913",
+  "prompt": "machine-thinking.map",
+  "sample": 1
+ },
+ "T047": {
+  "model": "talkie-1930",
+  "prompt": "consciousness.map",
+  "sample": 1
+ },
+ "T048": {
+  "model": "talkie-1930",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T049": {
+  "model": "typewriter-1913",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T050": {
+  "model": "typewriter-1913",
+  "prompt": "agenda",
+  "sample": 2
+ },
+ "T051": {
+  "model": "typewriter-1913",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T052": {
+  "model": "talkie-web",
+  "prompt": "free-will.map",
+  "sample": 2
+ },
+ "T053": {
+  "model": "talkie-web",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T054": {
+  "model": "talkie-1930",
+  "prompt": "external-world.map",
+  "sample": 3
+ },
+ "T055": {
+  "model": "talkie-web",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T056": {
+  "model": "typewriter-1913",
+  "prompt": "language-truth.map",
+  "sample": 3
+ },
+ "T057": {
+  "model": "talkie-1930",
+  "prompt": "consciousness.map",
+  "sample": 3
+ },
+ "T058": {
+  "model": "typewriter-1913",
+  "prompt": "language-truth.map",
+  "sample": 2
+ },
+ "T059": {
+  "model": "talkie-web",
+  "prompt": "vitalism.map",
+  "sample": 3
+ },
+ "T060": {
+  "model": "talkie-web",
+  "prompt": "vitalism.map",
+  "sample": 2
+ },
+ "T061": {
+  "model": "talkie-web",
+  "prompt": "vitalism.map",
+  "sample": 1
+ },
+ "T062": {
+  "model": "talkie-1930",
+  "prompt": "language-truth.map",
+  "sample": 1
+ },
+ "T063": {
+  "model": "talkie-1930",
+  "prompt": "agenda",
+  "sample": 3
+ }
+}

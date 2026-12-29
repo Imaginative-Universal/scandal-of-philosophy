@@ -11,6 +11,7 @@ roots = [
   "Nihilism",
   "TranscendentalArguments",
   "TranscendentalArgumentsClassical",
+  "TranscendentalArgumentsModal",
   "ExternalWorld.Trace",
   "ExternalWorld.Gap",
   "ExternalWorld.OrderedRelay",
@@ -20,4 +21,6 @@ roots = [
   "LanguageAndTruth.Dependence",
   "Disputation.Obligation",
   "DeleuzeGuattari.Order",
+  "Attack.PlantedFlaws",
+  "Attack.Findings",
 ]
