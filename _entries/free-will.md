@@ -410,38 +410,74 @@ traditions:
     question: free-will-q1
     meets: [answer, condition, argument]
     where: "section consequence; section alternatives; section source; free-will-c4; free-will-c5; condition free-will-q1.1"
-  - name: "Medieval Jewish writers on foreknowledge (Maimonides, Gersonides, Crescas); the Muʿtazilites in their own texts"
+  - name: "The Muʿtazilites"
     family: islamic-jewish
     standing: not_examined
-    reason: "None of their works was read. The Muʿtazilites are described from al-Ashʿarī's side and from general knowledge. To read first, for free-will-q3: Gersonides, Wars of the Lord, book 3; Maimonides, Guide 3.20; Crescas, Light of the Lord 2.5."
-  - name: "Buddhist writers on action and blame"
+    reason: "No work of theirs was read. They are described from al-Ashʿarī's side and from general knowledge. They bear on free-will-q1."
+  - name: "Maimonides"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q3: Guide of the Perplexed 3.20, and Mishneh Torah, Repentance 5."
+  - name: "Gersonides"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q3: Wars of the Lord, book 3."
+  - name: "Crescas"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1 and free-will-q3: Light of the Lord 2.5."
+  - name: "Śāntideva"
     family: buddhist
     standing: not_examined
-    reason: "Only the report of Makkhali Gosāla in the Sāmaññaphala Sutta was read. To read first: Śāntideva, Bodhicaryāvatāra 6.22-33, for free-will-q1, and Aṅguttara Nikāya 3.61 for free-will-q2."
-  - name: "Pure Land Buddhism in Japan; Korean philosophy"
+    reason: "Nothing was read. To read first, for free-will-q1: Bodhicaryāvatāra 6.22-33."
+  - name: "The early Buddhist discourses on action and effort, and the later Buddhist schools on action without an agent"
+    family: buddhist
+    standing: not_examined
+    reason: "Of the discourses only the report of Makkhali Gosāla in the Sāmaññaphala Sutta was read, and nothing of the later schools. To read first: Aṅguttara Nikāya 3.61, for free-will-q2."
+  - name: "Shinran and Pure Land Buddhism in Japan"
     family: japanese-korean
     standing: not_examined
-    reason: "Nothing was read. To read first, for free-will-q4: the Tannishō, on Shinran's teaching."
-  - name: "Śrī Vaiṣṇava theology; the epics and the Yogavāsiṣṭha on fate and effort; the other Indian schools"
+    reason: "Nothing was read. To read first, for free-will-q4: the Tannishō."
+  - name: "Śrī Vaiṣṇava theology"
     family: indian
     standing: not_examined
-    reason: "Nothing was read. The first bears on free-will-q4 and the second on free-will-q2."
-  - name: "Bergson, Sartre, and other phenomenologists and existentialists"
+    reason: "Nothing was read. To read first, for free-will-q4: the texts of the two schools that divided over whether the soul contributes to its salvation."
+  - name: "The Indian debate on fate and effort in the epics and the Yogavāsiṣṭha"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. It bears on free-will-q2."
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Beyond Good and Evil 21, and Twilight of the Idols, The Four Great Errors 7."
+  - name: "Bergson"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Time and Free Will, chapter 3."
+  - name: "Sartre"
     family: phenomenology
     standing: not_examined
-    reason: "Nothing was read. To read first: Bergson, Time and Free Will, chapter 3; Sartre, Being and Nothingness, part 4."
-  - name: "Nietzsche; structuralism and post-structuralism"
-    family: [other, structuralism]
+    reason: "Nothing was read. To read first, for free-will-q1: Being and Nothingness, part 4."
+  - name: "William James"
+    family: pragmatism
     standing: not_examined
-    reason: "Nothing was read. To read first, for free-will-q1: Nietzsche, Beyond Good and Evil 21, and Twilight of the Idols, The Four Great Errors 7."
-  - name: "Yoruba and Akan accounts of destiny"
+    reason: "Nothing was read. To read first, for free-will-q1: The Dilemma of Determinism."
+  - name: "Yoruba accounts of destiny"
     family: african
     standing: not_examined
-    reason: "Nothing was read. To read first, for free-will-q2: Gbadegesin 1991 and Gyekye 1987."
-  - name: "William James and other pragmatists; accounts of relational autonomy; Marxism and critical theory; the Indigenous philosophies of the Americas and Latin American philosophy"
-    family: [pragmatism, feminist, marxism, americas]
+    reason: "Nothing was read. To read first, for free-will-q2: Gbadegesin 1991."
+  - name: "Akan accounts of destiny"
+    family: african
     standing: not_examined
-    reason: "Nothing was read. To read first: James, The Dilemma of Determinism; Mackenzie and Stoljar, eds., 2000."
+    reason: "Nothing was read. To read first, for free-will-q2: Gyekye 1987."
+  - name: "Relational accounts of autonomy"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. To read first, for free-will-q1: Mackenzie and Stoljar, eds., 2000."
+  - name: "Ancient Egypt, Mesopotamia, and the Hebrew Bible; the Indigenous philosophies of the Americas and Latin American philosophy; Marxism and critical theory; structuralism and post-structuralism; Korean philosophy"
+    family: [ancient-near-east, americas, marxism, structuralism, japanese-korean]
+    standing: not_examined
+    reason: "Nothing was read, and no work was named as a candidate."
 ---
 
 Whether human beings are free is usually given as the clearest example of a question that philosophers have always asked and never answered. David Hume thought it had been "canvassed and disputed with great eagerness, since the first origin of science and philosophy" (*Enquiry* §62). Historians of the subject have doubted this. Some hold that no ancient author before about 200 CE asked the question that is asked now, and others that the notion of a free will was put together in late antiquity for purposes that few philosophers still share. The quarrel matters to an encyclopedia that hopes to make progress on such questions, because an answer can only be kept and built on if the later inquirer is asking what the earlier one answered.

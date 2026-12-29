@@ -52,13 +52,19 @@ questions:
     for: "1ea3c9"
   cause-q1:
     label: "What does causing consist in?"
-    for: "9de1c4"
+    for: "64a5aa"
   cause-q2:
     label: "When can effects be calculated without acting?"
     for: "f78fe0"
   cause-q3:
     label: "Is a necessary condition for that reason a cause?"
     for: "f2e812"
+  cause-q4:
+    for: "9cb73c"
+    label: "Is the effect already in its cause?"
+  cause-q5:
+    for: "7ce680"
+    label: "Does anything besides God act?"
   consciousness-q1:
     label: "How could a physical description explain experience?"
     for: "81e4bf"
@@ -504,6 +510,7 @@ claims:
   cause-c4: { for: "4aa030", label: "The theorem on interventions leaves the nature of causing open" }
   cause-c5: { for: "c360a1", label: "Two situations can agree in all that is observed and differ in what intervening would do" }
   cause-c6: { for: "b0e371", label: "Hume and Kant changed the question by accepting part of the earlier answer" }
+  cause-c7: { for: "739b8e", label: "Mohists and Nyaya writers also dispute whether an indispensable condition is a cause" }
   soul-and-mind-c1: { for: "e6ca78", label: "The question asks by what we do X, and what stands for X has changed eight times" }
   soul-and-mind-c2: { for: "15d1a5", label: "Six of eight changes make or give up an identification, such as what lives with what thinks" }
   soul-and-mind-c3: { for: "06e7e5", label: "Whether Aristotle's answer settles the hard problem depends on whether his physics comes with it" }

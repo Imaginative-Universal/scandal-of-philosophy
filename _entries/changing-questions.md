@@ -13,6 +13,16 @@ related:
   - free-will
   - historicism
 positions:
+  - author: Zhuangzi
+    work: Zhuangzi
+    year: -300
+    stance: "When two people dispute, neither winning the argument nor calling in a judge shows who is right."
+    section: undecided
+  - author: Sextus Empiricus
+    work: Outlines of Pyrrhonism
+    year: 200
+    stance: "Where a dispute has not been decided, judgment should be suspended and the search should go on."
+    section: undecided
   - author: Collingwood
     work: An Essay on Metaphysics
     year: 1940
@@ -55,7 +65,7 @@ claims:
     denied_by: "Collingwood 1940, p. 72: a comparison honestly made will convince the metaphysician 'that there are no \"eternal\" or \"crucial\" or \"central\" problems in metaphysics.' He denies that any narrower question persists. He would accept the rest."
     objections:
       - "The four cases were chosen because their questions were thought to have changed, and the form in which they were recorded asked what does not change. Both choices favor a mixed result."
-      - "Where the later authors had read the earlier ones, recurrence may show influence and not a lasting problem."
+      - "Where the later authors had read the earlier ones, recurrence may show influence and not a lasting problem. The cases from China and India answer this only in part, since they were read in modern translations."
       - "That one name covers a series of problems is Collingwood's point, and that some problems last though none is eternal is Lamb's (2009). What is added is the finding that both hold within each of the four."
     section: names
   - id: changing-questions-c2
@@ -177,6 +187,67 @@ problems:
     test: "Ask several models each of the fifteen questions in its bare form, and have readers who do not know the purpose record whether the reply names the version it answers, and whether a claim that belongs to one version is offered as an answer to another. The justice entry's third problem proposes a related test with contexts."
     bears_on: [changing-questions-c2]
     status: open
+traditions:
+  - name: "Collingwood"
+    family: nineteenth-century
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section names; changing-questions-c1"
+  - name: "Strauss"
+    family: other
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section names; changing-questions-c1"
+  - name: "Blumenberg"
+    family: phenomenology
+    standing: included
+    question: historicism-q1
+    meets: [answer]
+    where: "section arrivals"
+  - name: "Nussbaum, Chalmers, and Stoljar"
+    family: analytic
+    standing: included
+    question: historicism-q1
+    meets: [answer, argument]
+    where: "section described-cases; section nearest; section excuse"
+  - name: "The Pyrrhonists (Sextus Empiricus)"
+    family: greek-hellenistic
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section undecided"
+  - name: "Zhuangzi"
+    family: chinese
+    standing: included
+    question: historicism-q1
+    meets: [argument]
+    where: "section undecided"
+  - name: "MacIntyre on rival traditions of inquiry"
+    family: phenomenology
+    standing: not_examined
+    reason: "Only an encyclopedia article about MacIntyre was read, because no open copy of the books was found. Read first: Whose Justice? Which Rationality? (1988) and Three Rival Versions of Moral Enquiry (1990)."
+  - name: "Wiredu and other African philosophers on questions that depend on a language"
+    family: african
+    standing: not_examined
+    reason: "Only a review that quotes Wiredu was read. Read first: Cultural Universals and Particulars (1996)."
+  - name: "The Jain doctrine of many-sidedness"
+    family: indian
+    standing: not_examined
+    reason: "Nothing of it was read for this entry. It is the first thing to read among the Indian schools, since it is about lasting disputes between schools."
+  - name: "The Buddhist schools; philosophy in the Islamic world and medieval Jewish philosophy; Japanese and Korean philosophy; the philosophies of the Americas"
+    family: [buddhist, islamic-jewish, japanese-korean, americas]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry on whether questions last. Some of them appear in the four case entries, which keep their own records."
+  - name: "Medieval Latin, early modern, and German idealist philosophy; Marxism; structuralism; pragmatism; feminist philosophy; the ancient Near East"
+    family: [ancient-near-east, medieval-latin, early-modern, german-idealism, marxism, structuralism, pragmatism, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry on whether questions last."
+  - name: "Hegel on the history of philosophy as one development"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing of it was read for this entry. Read first: the introduction to the Lectures on the History of Philosophy."
 ---
 
 This project hopes to solve some of the great questions of philosophy. A question can be solved only if it stays the same long enough for an answer to be an answer to it. The project's entries on [justice](justice), [the soul or mind](soul-and-mind), [cause](cause), and [free will](free-will) examine four questions that are usually called perennial, and each entry finds that the words have stayed while what was asked has changed, in most of the cases eight or nine times. This entry asks what follows for the project.
@@ -202,13 +273,13 @@ The four entries are first drafts. Outside reviewers have not read them, and the
 
 Two philosophers of the last century gave the opposed answers that still frame the subject. R. G. Collingwood wrote that a comparison of the assumptions made in different periods "will convince the metaphysician, if it is honestly done, that there are no 'eternal' or 'crucial' or 'central' problems in metaphysics" (1940: 72). In his *Autobiography* he had said that a so-called permanent problem is a number of passing problems, joined by a historical process, which the historian's shortsightedness runs together. Leo Strauss wrote that "the fundamental problems, such as the problems of justice, persist or retain their identity in all historical change, however much they may be obscured by the temporary denial of their relevance" (1953: 32).
 
-**In each of the four cases both are right about something. The name covers several questions, and at least one narrower question under it has been asked in the same sense for more than two thousand years. The line between questions that last and questions that belong to a period therefore runs inside each name. It does not separate one name from another.** Collingwood is right about "What is justice?" and wrong about Glaucon's challenge, which occurs in both of the books that he chose to illustrate his thesis. Strauss is right that a problem of justice persists, but not every problem of justice does. How God can be just and forgive the unjust is a question [only for those who hold certain doctrines](justice#god). The social question, about the shares of a whole society, is a harder case. The justice entry first dated the beliefs behind it to recent centuries and has since found two of the three, that rulers can change what people have and that they answer for the result, [in the *Mencius*](justice#social-dated). At most the third is recent, the belief that people have a claim to a share as members of the society. The correction is a warning about dates that rest on European texts alone.
+**In each of the four cases both are right about something. The name covers several questions, and at least one narrower question under it has been asked in the same sense for more than two thousand years. The line between questions that last and questions that belong to a period therefore runs inside each name. It does not separate one name from another.** Collingwood is right about "What is justice?" and wrong about Glaucon's challenge, which occurs in both of the books that he chose to illustrate his thesis. Strauss is right that a problem of justice persists, but not every problem of justice does. How God can be just and forgive the unjust is a question [only for those who hold certain doctrines](justice#god), though the doctrines need not be Christian, since Muslim theologians disputed whether God could justly punish [acts that he had made](free-will#creation). The social question, about the shares of a whole society, is a harder case. The justice entry first dated the beliefs behind it to recent centuries and has since found two of the three, that rulers can change what people have and that they answer for the result, [in the *Mencius*](justice#social-dated). At most the third is recent, the belief that people have a claim to a share as members of the society. The correction is a warning about dates that rest on European texts alone.
 
 This differs from a natural way of dividing the subject, which would put some great questions on one side as perennial and others on the other as creatures of their age. If the four cases are typical, that sorting cannot be done with the names. Someone who asks whether justice is a perennial question has not yet asked anything definite enough to have an answer.
 
 Robert Lamb (2009) has argued that whether there are perennial problems is an empirical matter, and that it is not decided by showing that no problem is eternal. The four cases are evidence of the kind he asks for. There is not much of it, and the way it was gathered may have shaped it. The questions were picked because they seemed to have changed, and the researchers were asked to record both what had changed and what had not. A [test on other questions](#results-and-problems) is needed before the result is applied to the rest of the project's list.
 
-There is also the objection that recurrence proves little where the later author had read the earlier one, as Hobbes and Hume had read Plato. Influence can explain why a question was taken up again, but it cannot by itself explain why it was still a question for the person who took it up. Hume took over few of the questions that he found in ancient authors, so the ones that he did take over need a further explanation, and the likeliest is that he held the commitments from which they arise. What influence does weaken is the inference that the question would have arisen anywhere. For that, cases outside the European line are needed, and the entries on [justice](justice#elsewhere) and [free will](free-will#fatalists) report a few.
+There is also the objection that recurrence proves little where the later author had read the earlier one, as Hobbes and Hume had read Plato. Influence can explain why a question was taken up again, but it cannot by itself explain why it was still a question for the person who took it up. Hume took over few of the questions that he found in ancient authors, so the ones that he did take over need a further explanation, and the likeliest is that he held the commitments from which they arise. What influence does weaken is the inference that the question would have arisen anywhere. For that, cases outside the European line are needed. The four entries report a few: the wrongdoer whom nobody sees [in the *Mozi*](justice#elsewhere), fatalists in [India and China](free-will#fatalists) who thought effort useless, and [Fan Zhen's argument](soul-and-mind#china) against survival, written about 507. The question about indispensable conditions was discussed [in China and in India](cause#shipwreck) as well. The later Mohists called such a condition a minor cause, and the Nyāya school denied that every one is a cause, on the ground that the potter's father is needed for the pot and does not cause it. The entry on cause found no sign that either had the question from Greece, and it warns that the modern translators knew Hume and Mill.
 
 ## Questions put by a case {#described-cases}
 
@@ -259,6 +330,14 @@ The four cases bear this out for the dated versions. How foreknowledge leaves us
 This is probably the most serious thing that the four cases do to the project, and it comes from the questions that have *not* changed. The project cannot take credit for having found persisting questions and also explain past failure by saying that the questions kept moving. For each question it takes up, it has to say which of the two it is dealing with.
 
 What can be said on the other side is limited. The record was made by people without the project's means, and some of the conditions of these questions were first stated exactly in recent times. Whether that makes a difference is what the project is meant to find out, and it cannot be assumed in advance. One can add that the persisting questions are small enough to be worked on. "Why should someone be just who will never be found out?" has [four conditions](justice#results-and-problems), at least two of which have been denied, and a determined effort could be made against any one of them. Nobody could say what a determined effort against "What is justice?" would consist in.
+
+### Undecided disputes {#undecided}
+
+Two ancient writers made the fact of lasting disagreement into an argument, and at first sight both conclude more than has been claimed here. Sextus Empiricus reports a list of five ways of bringing about suspension of judgment, of which the first starts from contradiction: on the matter under investigation "a position has been developed which is impossible to be judged," and since we can neither accept nor reject anything, we suspend judgment (*Outlines of Pyrrhonism* 1.165, trans. Patrick). In the second chapter of the *Zhuangzi* a speaker asks what it would show if one of two disputants won. "If you beat me, and not I you, are you necessarily right and I wrong?" A judge would not help. One who takes your view will side with you, one who takes mine will side with me, and one who differs from us both, or agrees with us both, "will be equally unable to decide between us" (trans. Giles 1889: 30–31).
+
+The change of questions is a partial answer to Sextus. His argument needs a dispute, and two philosophers who answered different questions have not disputed with each other. Where the question has lasted that answer is not available, and the argument applies. Even there it does not show that no solution is possible. Sextus is careful about this. He separates those who declare the truth impossible to find from the Skeptics, who "still seek it" (1.3), and an undecided dispute is a reason for going on with the search as well as a reason for not yet being confident. The claim made above is of the same modest kind. The record lowers the hope of a solution and does not remove it.
+
+Zhuangzi's point bears on the project's method, since a checker is a kind of judge. The reply to it is that the judge he describes is brought in after the dispute and has opinions about its subject. A proof checker is agreed on beforehand and has none. But it can say only whether a conclusion follows from premises, and in the persisting questions the dispute is mostly about the premises, for which his difficulty stands.
 
 ## Where new versions come from {#arrivals}
 
@@ -319,6 +398,8 @@ The other result concerns the few questions that have kept their meaning. They a
 
 ### Primary literature
 
+- Sextus Empiricus, *Outlines of Pyrrhonism*, book 1, translated as "Pyrrhonic Sketches" in Mary Mills Patrick, *Sextus Empiricus and Greek Scepticism*, Cambridge: Deighton Bell, 1899.
+- Zhuangzi, *Chuang Tzŭ: Mystic, Moralist, and Social Reformer*, trans. Herbert A. Giles, London: Bernard Quaritch, 1889.
 - Aristotle, *Physics*, cited by Bekker number, as quoted in the entry on [cause](cause).
 - Cicero, *On Fate* (*De fato*), as quoted in the entry on [free will](free-will).
 - Plato, *Phaedo* and *Republic*, cited by Stephanus number, as quoted in the entries on [the soul](soul-and-mind) and [justice](justice).

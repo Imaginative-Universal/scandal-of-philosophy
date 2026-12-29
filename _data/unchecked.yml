@@ -493,7 +493,7 @@ quaestio-language-model-consciousness:
     - "The texts printed under \"Objections put to the companion essays\" were filed without lists of checks."
 
 cause:
-  as_of: 2026-12-27
+  as_of: 2026-12-29
   quotations:
     - "Anscombe 1971: the verbs \"scrape,\" \"push,\" and \"carry\" and the example of a disease caught by contact, known through a journal article on Anscombe and not matched against the lecture."
     - "Mill, *System of Logic* III.v: matched in the Routledge reprint of 1905. Which of Mill's editions it follows was not established."
@@ -503,24 +503,29 @@ cause:
     - "Lewis 1973, pp. 556–557; Hall 2004, p. 226; Frede 1980; Psillos 2008: read as short extracts of copies online."
     - "Kant, *Prolegomena*: \"first interrupted my dogmatic slumber,\" as quoted by Guyer and Wood."
     - "Cartwright 1989: \"no causes in, no causes out,\" as cited by Bareinboim and others 2022."
+    - "Mohist Canon A1 in Fraser's translation, Aquinas, *Summa contra Gentiles* 3.69–70, and Nicholas of Autrecourt's second letter: short extracts through a web reader."
+    - "The Nyaya clause on superfluous antecedents and the example of the potter's father: from Dasgupta 1922 and Ganeri 2023, not from a Sanskrit text. Annambhatta was read in one English translation."
   works: "Hocutt 1974; MacIntyre 1977; Wright 1921 (pages); Frede 1980 (first publication); the volume number of Marmodoro 2007."
   notes:
     - "Page numbers were read from the running heads of scans and may be off by one."
     - "The accounts of Woodward 2003, of Lewis's later theory, and of the law on omissions rest on articles in the Stanford Encyclopedia."
     - "Whether the entry's claims are already in print was searched for only briefly."
+    - "The dates given for Annambhatta, Ishvarakrishna, Averroes, and Aquinas are approximate and come from general knowledge or from surveys."
+    - "That Lewis makes causation run along chains of dependence rests on the Stanford article on counterfactual theories and on general knowledge."
 soul-and-mind:
-  as_of: 2026-12-28
+  as_of: 2026-12-29
   quotations:
     - "James, Principles of Psychology, vol. 1, ch. 10: matched in a scan, but the page numbers were not confirmed, so only the chapter is given."
     - "Nagel 1974, Turing 1950, Brentano 1874, and Fan Zhen: quoted phrases were matched on web copies through a tool that returns short passages, and the works were not read whole."
     - "The Stanford articles by Lorenz and Mariscal, the Poṭṭhapāda Sutta, and the Pew figures were read the same way."
+    - "Yü 1987 and Wiredu's article on personhood were read in web extracts. The volume and pages of Wiredu's article were not found."
   secondhand:
     - "Aquinas, \"anima mea non est ego\" (commentary on 1 Corinthians 15), known only as Hewitt 2022 quotes it."
     - "Plato, Republic 353d, as reported by Lorenz."
     - "The 2020 PhilPapers figures, as reported on the survey's web pages."
   works: "Described from abstracts, reviews, or general knowledge: Burnet 1916 (the thesis was read in a scan, and the dispute about its novelty comes from Lorenz); Makari 2015; Martin and Barresi 2006; Rorty 1979; Ryle 1949 (one phrase matched); Place 1956; Smart 1959; Putnam 1967; Stoljar 2017 (known through his papers); Slezak 2018 (extracts); Swinburne 2019, Martin and Augustine 2015, Parfit 1984, and Olson 1997 (cited for their theses only)."
   notes:
-    - "No Greek, Latin, Pali, or Chinese text was read in the original."
+    - "No Greek, Latin, Pali, Sanskrit, or Chinese text was read in the original."
     - "The translator of the English version of Fan Zhen is not named in the copy used."
     - "The date of the Milindapañha and the account of the Stoics rest on general knowledge and on Lorenz."
     - "The search for earlier statements of the entry's claims took one evening and covered only works readable without a subscription."
