@@ -377,7 +377,7 @@ questions:
       - "Only another claim, standard, or judge can do the showing (assumed by Agrippa's modes and by the Zhuangzi's argument about the judge; rejected by those who appeal to practice, among them Hume, Peirce, and Marx)."
     held: disputed
     outcome: open
-    topic: [method, truth]
+    topic: [knowledge, method]
     dated: "Zhuangzi, chapter 2 (about 300 BCE), and Aristotle, Posterior Analytics 1.3 (fourth century BCE), are the earliest statements read here. Sextus, Outlines 1.164–177 and 2.18–20, and Nāgārjuna, Vigrahavyāvartanī 31–51 (both about 200 CE), give it in full."
     persisted: lasting
     kind: theoretical
@@ -390,7 +390,7 @@ questions:
       - "The taking that action requires is the same attitude as judging how things really are (held by Hume and Burnyeat; rejected by Sextus, Outlines 1.230, by Clitomachus in Cicero, Academica 2.104, and by those who separate acceptance from belief)."
     held: disputed
     outcome: open
-    topic: [other]
+    topic: [knowledge]
     dated: "The exchange between the Stoics and the Academy in the third and second centuries BCE, as reported by Cicero (Academica 2) and Sextus; the charge is stated in Diogenes Laertius 9.104."
     persisted: lasting
     kind: theoretical
@@ -403,7 +403,7 @@ questions:
       - "The one who doubts wants it to end (Sextus on the first skeptics, al-Ghazālī, Peirce; the Chan practitioner is told to intensify it first)."
     held: disputed
     outcome: open
-    topic: [other]
+    topic: [knowledge]
     dated: "al-Ghazālī, Deliverance from Error (about 1108), is the earliest narrative read here of a total doubt and its end. Wumen describes the Chan practice in 1228, and Descartes's Meditations are of 1641."
     persisted: disputed
     kind: theoretical
@@ -754,7 +754,7 @@ The third argument concerns general claims and the future. Sextus states it in a
 
 Around 800 CE the Indian philosopher Jayarāśi gave a version aimed at the standard Indian example of inference, from smoke on a hill to fire. To infer fire one must know that smoke never occurs without it. Perception shows this fire with this smoke, and "there are innumerable cases of particular fires and particular smokes." Perception cannot establish a relation among all of them "on account of the remoteness of time, place, and the essence" of things, and "A relation subsisting between one pair of terms cannot serve as the ground of inference for another [pair], for that would be an undue extension" (*Tattvopaplavasiṃha*, ch. 7, trans. Shastri and Saksena). Hume's statement of 1748 separates two propositions, "*I have found that such an object has always been attended with such an effect*" and "*I foresee, that other objects, which are, in appearance, similar, will be attended with similar effects*," and asks anyone who thinks the second is inferred from the first by reasoning "to produce that reasoning" (*Enquiry* 4).
 
-The three passages make one point: a finite set of observed cases does not contain the unobserved ones, and any principle that would carry us across is itself a claim about unobserved cases. Jayarāśi's and Hume's versions were written in ignorance of each other and more than nine centuries apart. Induction is one of the fifteen topics under which this project files its questions, and no entry yet treats it.
+The three passages make one point: a finite set of observed cases does not contain the unobserved ones, and any principle that would carry us across is itself a claim about unobserved cases. Jayarāśi's and Hume's versions were written in ignorance of each other and more than nine centuries apart. Induction is one of the topics under which this project files its questions, and no entry yet treats it.
 
 ### Where a belief came from {#debunking}
 
@@ -1084,7 +1084,7 @@ The dispute about [belief](#belief-dispute) has a new test case. A model that st
 
 ## Versions of the question {#versions}
 
-"What can be known?" is not among the fifteen topics under which the project files its questions, and the entry does not propose to add it. The arguments reviewed above fall under several topics: the outer world, induction, other minds, moral facts, and method. The entry contributes three versions of its own. It files the first under method and truth and leaves the other two unfiled.
+The project files its questions under topics, and since December 30, 2026, one of them is knowledge: what can be known, and by what standard. The arguments reviewed above fall under that topic and under several others: the outer world, induction, other minds, moral facts, and method. The entry contributes three versions of its own. It files all three under knowledge, and the first under method as well.
 
 The first is the problem of the standard (skepticism-q1): whether any standard for settling disputed claims can be shown to be correct without relying on itself or on another standard that needs the same showing. It arises for someone who holds three things together. People who give reasons disagree. Whatever is used to settle a disagreement must first be shown to be reliable. And only another claim, standard, or judge can do the showing. Each party to the dispute rejects one of the three. The Nyāya school, Aristotle, and Wittgenstein reject the second for certain starting points, and Hume, Peirce, and Marx reject the third. The question was put in China around 300 BCE and in Greece in the same century, and it has been asked in recognizably the same sense ever since: by Sextus and Nāgārjuna around 200 CE, by Montaigne in 1580, by Hegel in 1807, and by the authors of current reference works. The project works on it because its own method is an answer to it, as the [last section](#academic) said.
 
