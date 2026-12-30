@@ -4,7 +4,7 @@ slug: disputation
 summary: "The disputation was the method of teaching, examining, and arguing in the universities of Latin Europe for about six centuries, and its written form, the quaestio, is the form in which this encyclopedia publishes disputations between language models. The entry describes three practices that went under the name, how questions in the schools were in fact closed, what the critics charged, and how long the custom lasted. It argues that a disputation shows which premises an answer depends on and does not settle the question, and that the disputations on this site are nearer to a school exercise called the obligation than to an article of the Summa."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-29
+last_revised: 2026-12-30
 authors: []
 related:
   - quaestio-external-world
@@ -417,10 +417,12 @@ traditions:
     question: disputation-q1
     meets: [answer, argument]
     where: "section groups; section machines; section demonstrability; disputation-c10; disputation-c9"
-  - name: "The Later Mohists on disputation (the Canons)"
+  - name: "The Later Mohists on disputation (Canon B35)"
     family: chinese
-    standing: not_examined
-    reason: "No Mohist text was read. The two translations of the Canons found on archive.org (Graham 1978; Johnston 2010) can only be borrowed. The chapter of the Zhuangzi quoted in section judge-objection names the Mohists as a party to the quarrels it discusses. To read first, for disputation-q1: Canon B35."
+    standing: included
+    question: disputation-q1
+    meets: [answer]
+    where: "section judge-objection, in the reading and translation of the entry on skepticism (skepticism#criterion-replies), where the canon was read in Chinese. It was not read for this entry."
   - name: "Court debates in Han China (the Discourses on Salt and Iron; the discussions in the White Tiger Hall)"
     family: chinese
     standing: not_examined
@@ -428,11 +430,15 @@ traditions:
   - name: "Academic skepticism (Arcesilaus, Carneades, Cicero); Plato on contentious argument"
     family: greek-hellenistic
     standing: not_examined
-    reason: "Of the Academics only one sentence of Sextus was read (Outlines 1.3), and no dialogue of Plato was read for this entry. To read first: Cicero's Academica, book 2, on arguing both sides of a question, and Plato's Euthydemus."
+    reason: "Of the Academics only one sentence of Sextus was read for this entry (Outlines 1.3), and no dialogue of Plato was read. The entry on skepticism reads Cicero's Academica and Sextus on Carneades for its own question (skepticism#academic). To read first, for disputation-q1: Cicero's Academica, book 2, on arguing both sides of a question, and Plato's Euthydemus."
   - name: "The Kathāvatthu; the Milindapañha on how scholars and how kings discuss; Dharmakīrti on the occasions for rebuke"
     family: buddhist
     standing: not_examined
     reason: "Nothing was read. Matilal 1998, which section india cites for Dharmakīrti, was not opened. To read first: Ganeri's article on the Kathāvatthu as a dialogue, for comparison with the obligation (disputation-c2)."
+  - name: "Madhyamaka (Nāgārjuna, Vigrahavyāvartanī, on the means of knowledge)"
+    family: buddhist
+    standing: not_examined
+    reason: "Not read for this entry. The entry on skepticism reads verses 28 to 51 in Bhattacharya's translation (skepticism#criterion-texts), and section judge-objection points there without using the text."
   - name: "Tibetan monastic debate"
     family: buddhist
     standing: not_examined
@@ -884,7 +890,7 @@ The four cases are meant to cover every judge there could be. A judge who shares
 
 The second argument is Greek. Sextus Empiricus, who wrote in the second or third century CE, describes skepticism as a practice of setting arguments against one another. Its principle is "to oppose every argument by one of equal weight." When the opposed reasons are balanced, so that "one should not excel another in trustworthiness," judgment is suspended, and tranquility follows (*Outlines of Pyrrhonism* 1.8–12, in Patrick 1899: 104–106). On this account the proper end of a contest of arguments is that neither side prevails. Sextus does not count this as giving up. He sorts philosophers into those who think they have found the truth, those who declare that it cannot be found, and a third kind: "Those who still seek it are the Sceptics" (1.3, in Patrick 1899: 103).
 
-Skeptics whom Sextus calls "the later Sceptics" gave the argument against judges a general form in five *modes*. A standard offered for deciding a disagreement needs a proof, and the proof needs another, without end. Or the standard and the thing it judges are each used to support the other. Or the standard is something that its users "simply take for granted without proof," and to this Sextus replies: "if the one who makes the hypothesis is worthy of confidence, we should in every case be no less worthy of confidence in making a contrary hypothesis" (1.164–173, in Patrick 1899: 141–142).
+Skeptics whom Sextus calls "the later Sceptics" gave the argument against judges a general form in five *modes*. A standard offered for deciding a disagreement needs a proof, and the proof needs another, without end. Or the standard and the thing it judges are each used to support the other. Or the standard is something that its users "simply take for granted without proof," and to this Sextus replies: "if the one who makes the hypothesis is worthy of confidence, we should in every case be no less worthy of confidence in making a contrary hypothesis" (1.164–173, in Patrick 1899: 141–142). He makes the same point about persons, in words close to those of the *Zhuangzi*. The dogmatists cannot be preferred to other people as judges, "for they themselves form a part of the disagreement," and a philosopher who offers to decide a matter on which philosophers differ "is a part of the disagreement, and is himself to be judged, but is not a judge" (1.90, 1.98, in Patrick 1899: 125–126).
 
 Both arguments reach the claim of the last subsection. A standard that both sides accepted beforehand is, in Sextus's terms, a hypothesis: it is taken for granted and has not been proved. The question of the *Zhuangzi* can also be asked again about the standard, since the parties who chose it have no judge of whether they chose well. The schools supply an example. Theologians on both sides of a question were bound to accept the same authorities ([section 12.5](#distinctions)), and a point settled by citing one of them was settled correctly only if the authority was right.
 
@@ -892,9 +898,11 @@ This entry grants the point. It has withdrawn the claim as first worded and put 
 
 Two things are not granted. The four cases of the *Zhuangzi* sort judges by their opinion on the disputed point. A judge who looks up whether a quoted sentence stands in a text, or works a sum again, needs no opinion on the point, and the result may go against the side he favors. So the argument does not show that a check of this kind is one more voice in the dispute. The reply that a contrary hypothesis is equally worthy of confidence has force against a party who claims that the standard is proved. It has none against two parties who say only that they both accept the standard, since neither of them makes the contrary hypothesis. What is left of both arguments is the case in which the standard is itself what the parties dispute, and that is the usual case in philosophy. For that case this entry agrees with both ancient arguments: the verdict shows only which side the judge found more persuasive.
 
+A reply of another kind was made in China by the Mohists, whom the chapter of the *Zhuangzi* names as a party to the quarrels of its day. Their Canons reject the saying that in disputation no one wins. One party says of a thing that it is so and the other that it is not, the two cannot both fit, and "the one who fits the fact wins" (Canon B35, in the translation of this site's entry on [skepticism](skepticism#criterion-replies)). The reply is sound, and it shows that "wins" has two senses. In the Mohist sense the winner is whoever is right. The outcome then shows the true answer by definition, and nobody present at the disputation can say what the outcome was. In the ordinary sense the winner is whoever prevailed in the argument. The audience can see that, and its connection with the truth is what this section asks about. The entry on skepticism reads the canon in the same way, as separating being right from being shown to be right. It also sets the Chinese and Greek arguments beside a third, Nāgārjuna's argument about the means of knowledge, and lists the replies that were made to all three ([skepticism](skepticism#criterion-texts)).
+
 The skeptics' practice has a counterpart on this site. The second disputation published here ended with a finding that neither side had made out its case, which is the outcome that Sextus describes. The two differ in aim. The skeptic's art is to find, for every argument, another of equal weight, and the suspension that follows is welcome to him. The project's method treats a balance of arguments as a statement of which premise is missing, and it looks for a way to test that premise.
 
-Both texts were read in nineteenth-century translations and only in the passages cited. The entry did not read the Later Mohists, whose account of disputation the chapter is often taken to answer, or the Academic skeptics. Its record of traditions lists these with the other practices it has not examined.
+The *Zhuangzi* and Sextus were read in nineteenth-century translations and only in the passages cited. The Mohist canon was not read for this entry. It is quoted from the entry on skepticism, where it was read in Chinese. The Academic skeptics were not read either, and the record of traditions lists them with the other practices this entry has not examined.
 
 ### Why disputations end in distinctions {#distinctions}
 

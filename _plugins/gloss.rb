@@ -107,13 +107,16 @@ module Gloss
     seen = {}
     # "408b" alone is Aristotle's where the same page also cites 408b18.
     bekker = body.scan(/(?<![\w.])\d{3,4}[ab](?=\d)/).uniq
+    # "B71" alone is a Mohist canon where the same page also cites "Canon B71" or "Canons A74, B35, and B71".
+    canons = body.scan(/\bCanons?((?:(?:,| and|, and)? [AB]\d\d\b)+)/).flat_map { |list| list[0].scan(/[AB]\d\d/) }.uniq
     body = body.gsub(/<[^>]*>|\u0000\d+\u0000|[^<\u0000]+/) do |piece|
       seen = {} if piece.start_with?("\u0000") && held[piece[1..].to_i].start_with?('<h2')
       next piece if piece.start_with?('<', "\u0000")
       KINDS.each_with_object([]) do |(kind, pattern), found|
         piece.scan(pattern) { found << [$~.begin(0), $~.end(0), kind, $~] }
       end.each { |f| f[2] = :taisho if f[2] == :plato && f[3].pre_match =~ TAISHO }
-        .reject { |f| f[2] == :plato && bekker.include?(f[3][0]) }.sort_by(&:first).reverse.tap do |found|
+        .reject { |f| f[2] == :plato && bekker.include?(f[3][0]) }
+        .reject { |f| f[2] == :kant && canons.include?(f[3][0]) }.sort_by(&:first).reverse.tap do |found|
         firsts = found.reverse.uniq { |f| f[2] }.reject { |f| seen[f[2]] }
         firsts.each { |f| seen[f[2]] = true }
         found.each do |f|
