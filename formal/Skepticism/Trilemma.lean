@@ -1,13 +1,16 @@
 /-!
 # The three ways out of a demand for support
 
-Entry: `skepticism`. Claim `skepticism-c3`. Problem `skepticism-p1`.
-Core Lean 4, no libraries.
+Entry: `skepticism`. Claim `skepticism-c11`, which replaced `skepticism-c3`
+on December 30, 2026. Problem `skepticism-p1`. Core Lean 4, no libraries.
 
-The entry claims that if every member of a collection of claims is
-supported by some member of the collection, then the collection is infinite
-or contains a circle of support, so that a finite collection without a
-circle contains a claim that no member supports. This is the part of
+The entry claims that if every member of a collection of claims that has
+at least one member is supported by some member of the collection, then
+the collection is infinite or contains a circle of support, so that a
+finite collection that has at least one member and no circle contains a
+claim that no member supports. The earlier claim, `skepticism-c3`, did not
+say that the collection has a member, and `empty_collection` below is why
+it was withdrawn. This is the part of
 Agrippa's trilemma that can be proved. The file proves it and shows that it
 fails for a collection with no members and for an infinite one.
 
@@ -117,7 +120,7 @@ theorem circle_of_all_supported (R : α → α → Prop) (fin : Listed α)
         cases sup m with
         | intro b hb => exact hm.2 b (hl b) (Chain.one hb)
 
-/-- The second half of `skepticism-c3`. A finite collection that has a
+/-- The second half of `skepticism-c11`. A finite collection that has a
 member and contains no circle of support contains a claim that no member
 supports. -/
 theorem unsupported_of_no_circle (R : α → α → Prop) (fin : Listed α)
@@ -131,7 +134,7 @@ theorem unsupported_of_no_circle (R : α → α → Prop) (fin : Listed α)
   intro hna
   exact hno ⟨a, fun b hb => hna ⟨b, hb⟩⟩
 
-/-- The first half of `skepticism-c3`, for a collection that has a member:
+/-- The first half of `skepticism-c11`. For a collection that has a member:
 if every member is supported by some member, the collection is not finite
 or it contains a circle. -/
 theorem infinite_or_circle (R : α → α → Prop) (ne : Nonempty α)
