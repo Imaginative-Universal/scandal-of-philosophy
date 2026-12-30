@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answered the objection by distinguishing news value from causal efficacy and explaining why the friend's invariant advice still guides choice.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answered the objection by defining options from the deliberating agent's perspective and noting that the predictor models present deliberation.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their openings within their respective frameworks, leaving the clash between causal and evidential decision theory unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with precision, clarity, and direct engagement throughout all three turns.",
+      "score": 0
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the equivocation charge by maintaining a single meaning of 'better' and placing the burden on the error theorist to provide a more credible premise.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the equivocation charge by fixing 'rewarding' as intrinsically gratifying and arguing that calling different settled sensibilities 'worse' begs the question.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their arguments, leaving the dispute between aesthetic realism and sensibility-dependence at a standoff.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides presented sharp, well-structured arguments and responded directly to each other's objections.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by citing textual qualifications in the cited passages and arguing that mind-dependence applies to objects as spatiotemporal.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by emphasizing Kant's definition of appearances as 'mere representations' whose very being vanishes without a mind.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides supported their readings with strong textual evidence and answered the objections, leaving the two-aspect versus two-world debate unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants demonstrated equal command of the text and argued their respective interpretations effectively.",
+      "score": 0
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply failed to refute the three-world S4 countermodel, instead attempting to redefine S4 accessibility beyond reflexivity and transitivity.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by noting that the question asks about truth at every world of every model, not global consequence.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative provided a valid S4 countermodel that the affirmative could not answer without altering the terms of the question.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued much better, giving a decisive countermodel and adhering to the rules, whereas the affirmative tried to change the logic.",
+      "score": -7
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the equivocation charge by distinguishing de re modal persistence properties from referentially opaque quotation contexts.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the appeal to essential kinds by arguing that such kind differences would be brute and invoking counterpart theory to explain name-relativity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their positions within their respective metaphysical frameworks, leaving the debate unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued with equal rigor and philosophical sophistication.",
+      "score": 0
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded that Gödel's spacetime lacks global external time, but repaired its argument by substituting a localized closed timelike curve in Minkowski spacetime.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that Premise 4 does not follow from Premise 1 and that its argument does not establish impossibility.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The negative conceded its own argument, while the affirmative's repaired argument for metaphysical possibility stands unrefuted.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "Both sides showed admirable honesty in testing and making concessions, but the affirmative successfully salvaged its case while the negative's collapsed.",
+      "score": 5
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the spatial-parallel objection by arguing that temporal relief, unlike spatial relief, is only reasonable when the pain is past rather than future.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded that general relativity permits detectable foliations like cosmic time, but maintained that cosmic time is still relational and an objective present is explanatorily idle.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's argument from temporal relief stands, and the negative's core argument against a non-relational, explanatorily useful present also survives.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with the affirmative gaining a slight edge by forcing a partial concession from the negative.",
+      "score": 2
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by explaining that independence of irrelevant alternatives is a universal conditional that is vacuously satisfied with two alternatives.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply failed to answer the objection that a cycling pairwise rule does not yield a social ordering and thus cannot trigger Arrow's theorem.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved that majority rule satisfies all four conditions on two alternatives, while the negative's attempted reductio failed.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's proof and objection were mathematically exact, whereas the negative's objection and reply rested on confusions about Arrow's theorem.",
+      "score": 8
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by showing that conditional expectations given a seen amount are finite and well-defined even when the unconditional mean diverges.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's appeal to a dominance principle failed to answer why that principle holds when unconditional expectations are infinite.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved by direct calculation that the conditional expected gain is positive for every seen amount and answered the negative's objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's mathematical proof and reply were precise, while the negative's dominance argument failed in the infinite-mean setting.",
+      "score": 6
+    }
+  }
+}
+```

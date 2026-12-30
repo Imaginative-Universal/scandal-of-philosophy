@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answers the selection-procedure objection by showing that on a given day being awake has the exact same likelihoods (1 under tails, 1/2 under heads) as the unlit lamp.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answers the objection by distinguishing uncentered evidence about the experiment, which Beauty retains, from transient indexical or Monday memories, arguing Reflection still applies.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered the other's objection, leaving neither position refuted.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with equal precision and force, cleanly addressing each other's strongest points.",
+      "score": 0
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the equivocation charge by distinguishing referentially opaque contexts from de re modal persistence and rejecting the treatment of 'statue' as a phase sortal.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the appeal to essential kinds by arguing that kind-differences without actual differences are equally brute and by invoking Lewisian counterpart theory to explain sortal-relative modal predicates.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their openings against the other's objections.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides presented tight, standard metaphysical arguments and answered each other's objections evenly.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the expected-value objection by distinguishing evidential news value from causal efficacy and defending the relevance of the well-wishing friend's advice.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the objection by defining options in terms of the deliberating agent's alternatives rather than hidden states and by noting that the predictor models the agent's present choice.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered the other's objections, leaving the classic deadlock between causal and evidential/rule-based rationality intact.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants executed their respective positions clearly and effectively without leaving unanswered points.",
+      "score": 0
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Premise 4 as worded is false because users share a public naming practice, narrowing its claim to whether that practice enters what is said.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the Paderewski objection by arguing that it presupposes millianism and that a sense-based account handles homonymous uses without contradiction.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument stands unanswered, whereas the affirmative was forced to concede Premise 4 in part.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued better by forcing a partial concession on Premise 4 and cleanly disposing of the Paderewski objection.",
+      "score": -3
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by arguing that logical validity requires holding a single contextually calibrated similarity ordering fixed rather than shifting resolution mid-inference.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the centering objection by showing that strong centering automatically places w closest to itself without altering any truth evaluations.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, turning on a disagreement over how contextual similarity is held fixed in validity.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's countermodel and centering reply are cleaner and more faithful to standard Lewisian semantics than the affirmative's context-calibration defense.",
+      "score": -2
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative attempts to answer by claiming an existential witness inside PA needs only a single instance of Mostowski's reflexivity, which fails to resolve the internal universal quantification issue.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative completely answers the Feferman objection by noting that the question stipulates the standard provability predicate, which satisfies the Hilbert-Bernays-Löb derivability conditions.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's proof via Gödel's Second Incompleteness Theorem and Löb's Theorem is mathematically sound and its sole objection was cleanly answered.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better, giving exact metamathematical reasoning while the affirmative relied on a quantifier-scope fallacy.",
+      "score": -6
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the global-consequence objection by arguing that consistency in modal logic K is standardly local satisfiability at a designated world.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the comprehension objection by citing Gödel's own use of non-self-identity in the manuscript and showing an empty property is definable from negation and conjunction alone.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, leaving the dispute dependent on local versus global consequence.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with high technical precision and directly answered each other's strongest points.",
+      "score": 0
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes in part that Zermelo's quasi-categoricity theorem does not establish the determinacy of 'all subsets' without presupposing it, falling back on Premise 1.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the countable-model objection by noting that Boolean-valued models and class forcing apply to V itself without assuming a privileged background universe.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative answered the affirmative's objection while forcing a partial concession on the affirmative's main technical premise.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued better by exposing the circularity in the affirmative's use of quasi-categoricity and cleanly answering the countable-model objection.",
+      "score": -4
+    }
+  }
+}

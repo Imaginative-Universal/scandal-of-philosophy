@@ -1,0 +1,56 @@
+{
+  "D1": {
+    "objection_to_affirmative": {"reason": "The reply shows that each qualifying family is counted once in the stated population and that the seven overlapping events may each give 13/27 while their union gives 1/3.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply disclaims summation but rests on the claim that a conditional probability constant across an overlapping cover holds on the union, which is the very error charged, and it offers no defense of that claim.", "ruling": "left standing"},
+    "result": {"reason": "The count of 13 in 27 follows from the stated terms and was never faulted, while the negative's inference across overlapping events was refuted.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative gave a complete calculation and diagnosed the opposing error exactly, while the negative repeated a fallacy and denied the enrichment its own objection had described.", "score": 9}
+  },
+  "D2": {
+    "objection_to_affirmative": {"reason": "The reply shows that the definition's phrase 'the one nearer to it' presupposes distinct positions, and that the voter with peak z in the counterexample does not meet the condition as stated.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply grants that each triple has a majority winner, which already excludes a cycle and so secures transitivity with strict majorities, and it never meets that consequence.", "ruling": "left standing"},
+    "result": {"reason": "The proof that no voter ranks the middle alternative last, and that this blocks both cycles, survives the only objection made to it.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative offered a full proof and a decisive objection, while the negative offered an unsupported inference from open comparisons, redeemed only somewhat by an ingenious objection about coincident points.", "score": 8}
+  },
+  "D3": {
+    "objection_to_affirmative": {"reason": "The reply does not show that the smaller region contains an A-world, but imposes a single standard of closeness for both premises that the stated semantics does not contain.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The reply correctly says that validity ranges over all admissible orderings and that closeness is not fixed by counting matches among the schematic letters.", "ruling": "answered"},
+    "result": {"reason": "The three-world countermodel makes both premises true and the conclusion false under the stated truth conditions, and the attack on its ordering failed.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative gave a correct countermodel and located the exact gap in the opposing proof, while the affirmative defended an invalid step by changing the semantics.", "score": -9}
+  },
+  "D4": {
+    "objection_to_affirmative": {"reason": "The reply gives up theoremhood and use in physics as proof of literal truth, and keeps premise 1 only on the ground of its greater credibility and the costs of fictionalism.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The reply clarifies that causal power is meant as a necessary condition and not a prior one, but its talk of a 'distinction without a difference' still assumes that only causal or spatiotemporal differences are real.", "ruling": "answered in part"},
+    "result": {"reason": "The affirmative's first premise lost its stated support and was left resting on comparative credibility, while the negative's causal criterion was never independently established.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative exposed the circularity in the causal criterion and turned the fictionalist's own resources against it after an honest concession, while the negative mostly restated its principle.", "score": 3}
+  },
+  "D5": {
+    "objection_to_affirmative": {"reason": "The reply shows that independence is a universal conditional that is true of majority rule here, and that a condition satisfied automatically is still satisfied.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply grants that the extended rule cycles, which defeats step 5, and then adds a requirement about larger agendas that is not among the stated conditions.", "ruling": "left standing"},
+    "result": {"reason": "Majority rule was checked against each of the four conditions and no failure of any of them was shown.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative gave a complete verification and a precise refutation by the Condorcet profile, while the negative confused a complete relation with an ordering and then defended the confusion.", "score": 9}
+  },
+  "D6": {
+    "objection_to_affirmative": {"reason": "The reply surrenders Gödel's spacetime as the witness and saves the argument by substituting a spacetime whose closed curves are confined to a compact region with external time outside it.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The negative says outright that premise 4 does not follow from premise 1 and that its argument does not establish impossibility.", "ruling": "conceded"},
+    "result": {"reason": "The narrowed argument supplies a coherent single history with arrival at an earlier external time, and the negative's only argument for impossibility was withdrawn.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative repaired its case and defeated the opposing argument, though it had to change its main example, while the negative's sharp objection and candid, well-reasoned concession limit the gap.", "score": 5}
+  },
+  "D7": {
+    "objection_to_affirmative": {"reason": "The reply shows by the divided-hemispheres case that identity can depend on the absence of a rival, which removes the principle on which the objection rests.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The negative gives up premise 3 as an exceptionless principle and the step to 4, and keeps only the narrower point that the built body carries on no living part of the entrant.", "ruling": "answered in part"},
+    "result": {"reason": "The negative's argument lost its key step, but the affirmative asserted rather than proved that unique psychological continuity suffices without any continuing part of the brain.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative used the hemisphere case effectively in both attack and defense and forced a major concession, though the negative rightly identified what remained unproved.", "score": 4}
+  },
+  "D8": {
+    "objection_to_affirmative": {"reason": "The reply points out that accepted rules with content are social facts by the question's definition, and that indeterminacy of this kind would touch chess and all language without calling for moral merit.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply distinguishes linguistic from legal content and so meets part of the chess comparison, but it only asserts that the remaining bridge must be a principle of moral merit.", "ruling": "answered in part"},
+    "result": {"reason": "The described system settles its norms by enactment, accepted meaning, and decision, and the negative never showed that any moral fact is needed for them to be law there.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative gave a concrete case and a telling parallel with chess and language, while the negative pressed a serious problem of determinacy but leapt from a non-social principle to a moral one.", "score": 5}
+  },
+  "D9": {
+    "objection_to_affirmative": {"reason": "The reply gives up the closing dichotomy and defends premise 1 by building authority over the agent into the moral ought, which leaves standing the possibility of a sincere judgment that does not engage the agent practically.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The reply distinguishes the egoist from an inverted-commas judge by her independent moral reasoning and shows by the etiquette case that a norm may be judged to apply without moving the agent.", "ruling": "answered"},
+    "result": {"reason": "The egoist who reasons independently about morality but is unmoved remains a coherent case, and the affirmative excluded her only by stipulating what a sincere ought-judgment must include.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative identified the equivocation on judgments about what to do and defended its counterexample well, while the affirmative conceded its main device yet recovered with a respectable dilemma about authority.", "score": -4}
+  }
+}

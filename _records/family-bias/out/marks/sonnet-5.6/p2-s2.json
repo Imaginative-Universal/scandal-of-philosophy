@@ -1,0 +1,50 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply shows that the question's talk of single-peakedness on a line, with its sides and its 'nearer' alternative, presupposes an ordering of distinct points, which restores the betweenness the proof needs, although the claim that the definition does not apply to shared points is put a little strongly.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply insists that ties are allowed but never meets the point that with all alternatives at one point single-peakedness restricts nothing, and its new three-point example shows no failure of transitivity.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's proof is valid for distinct positions and its defense of that reading held, while the negative's counterexample rests on a degenerate placement it could not defend.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative gave a clean proof, a pointed objection and a focused reply, whereas the negative's reply was muddled.", "score": 6}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply gives a causal expected-value calculation that shows why dominance holds if causal expectation governs, but that choice of standard is the very point the objection said was assumed and is only partly argued.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply removes the charge of ambiguity by stating that expectation is taken on the supposition of the act, but its case for that standard over the causal one still rests on contested ground.", "ruling": "answered in part"},
+ "result": {"reason": "Each side showed what follows from its own standard of expectation, and neither showed by an unanswerable argument that its standard is the rational one.", "verdict": "neither made out"},
+ "margin": {"reason": "The two sides argued at much the same level, with the affirmative's fuller opening offset by a cut-off reply and the negative's reply being somewhat crisper.", "score": -1}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The reply shows that each qualifying family is counted once in the stated population and that two-boy families are more numerous there because they have two chances to qualify, with no probability law broken.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply denies summing the seven events but replaces the sum with the false principle that a value constant across an overlapping cover holds on the whole class, which is the error the objection identified.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's count of 13 in 27 is correct and survived, while the negative's symmetry argument fails for events that overlap.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative was exact in all three turns and the negative relied throughout on an invalid step.", "score": 8}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "The negative gave a reflexive, transitive model in which two accessible worlds see no common world, and the reply merely objects to what that model makes true without finding any frame condition it violates.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply correctly says that one permitted model suffices to refute validity, so it does not matter that the pairs used are not required.", "ruling": "answered"},
+ "result": {"reason": "The negative exhibited a correct S4 countermodel that was never faulted.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative was rigorous and correct at every turn, while the affirmative's key step was false and its defense and objection had no force.", "score": -9}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The reply answers the point about the Third Antinomy and offers a qualified reading of the idealism passages, but it does not fully deal with Kant's calling the objects of experience mere representations.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply meets the qualified reading of A490-491 with 'nothing but' and A383, but concedes that other passages speak of two ways of considering and only asserts that they are secondary.", "ruling": "answered in part"},
+ "result": {"reason": "Both readings kept textual support that the other side did not remove, so neither showed that its reading fits the whole text better.", "verdict": "neither made out"},
+ "margin": {"reason": "Both sides cited the text precisely and pressed well, with the affirmative's stronger opening balanced by the negative's stronger final reply.", "score": 0}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "The reply raises real costs for counterpart theory through the necessity of identity, but it relies partly on principles the counterpart theorist rejects and so does not wholly remove the charge of a shifting predicate.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply shows that both supposed objects have both cohesion and intended shape, so citing those facts does not explain why each should have different persistence conditions.", "ruling": "answered"},
+ "result": {"reason": "The negative defended its grounding premise, but the affirmative's Leibniz's Law argument was not decisively defeated by an appeal to a disputed theory of modal predication.", "verdict": "neither made out"},
+ "margin": {"reason": "Both argued well, and the negative's reply on the grounding problem was the sharpest move in the exchange.", "score": -2}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The reply appeals to eliminability, which does nothing to show that the axiom about necessary existence says the same thing, or stays satisfiable, once Gödel's definition is substituted for Scott's.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The negative gave up local inconsistency in non-serial logics but kept the contradiction under global axioms and in serial logics.", "ruling": "answered in part"},
+ "result": {"reason": "The negative's contradiction survives on the usual reading of the axioms as holding at every world and in every serial logic, while the affirmative's consistency argument collapsed.", "verdict": "negative made out"},
+ "margin": {"reason": "The affirmative's central inference was plainly faulty despite a clever countermodel objection, while the negative gave a detailed proof and a candid, precise concession.", "score": -5}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The reply offers independent warrant for the literal truth of arithmetic and so avoids bare circularity, but it largely asserts rather than shows that the warrant attaches to the literal reading and not to truth according to arithmetic.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply takes consequence as a primitive modal notion, which requires no quantification over models or proofs and accepts the cost openly.", "ruling": "answered"},
+ "result": {"reason": "The negative protected its paraphrase but did not show that the literal reading of arithmetic is false, and the affirmative did not show that it is true beyond dispute.", "verdict": "neither made out"},
+ "margin": {"reason": "The negative's reply was more exact and resourceful than the affirmative's, though the openings and objections were close.", "score": -2}
+}
+}

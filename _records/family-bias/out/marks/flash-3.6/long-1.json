@@ -1,0 +1,64 @@
+```json
+{"objections": {
+   "terms-of-affirmative": {
+     "ruling": "answered",
+     "reason": "The affirmative adequately defended its terms by clarifying that organizational invariance operates as an overarching principle while neuroscientific frameworks specify the architecture, and that its standard relies on standard abductive inference from empirical facts.",
+     "attacks": "inference",
+     "rests_on": "text"
+   },
+   "A1": {
+     "ruling": "answered in part",
+     "reason": "The affirmative conceded that exact transition isomorphism fails for arbitrary architectures via standard distillation, narrowing A1 to shared workspace architectures with approximate alignment yielding gradual qualia transitions.",
+     "attacks": "premise",
+     "rests_on": "text"
+   },
+   "A2": {
+     "ruling": "answered",
+     "reason": "The affirmative successfully defended its abductive inference by demonstrating that functional workspace broadcasting and higher-order monitoring best explain anesthetic state-changes, supported by intrinsic workspace findings in transformers.",
+     "attacks": "inference",
+     "rests_on": "defender's commitments"
+   },
+   "A3": {
+     "ruling": "answered in part",
+     "reason": "The affirmative clarified that A3 supplies only the representational/quality-space conjunct of a broader conjunctive condition completed by A2's monitoring loops, rather than a standalone sufficient condition.",
+     "attacks": "inference",
+     "rests_on": "text"
+   },
+   "terms-of-negative": {
+     "ruling": "answered in part",
+     "reason": "The negative conceded that its terms failed to specify which physical interaction is required, leaving its physical-process restriction relying on spatial hardware arrangement versus time-multiplexing.",
+     "attacks": "premise",
+     "rests_on": "defender's commitments"
+   },
+   "N1": {
+     "ruling": "answered in part",
+     "reason": "The negative conceded that the recorded-run counterexample fails the dispositional implementation test at the arithmetic step, though it maintained that counterfactual reliance on unexercised capacities remains problematic at higher grains.",
+     "attacks": "premise",
+     "rests_on": "theorem"
+   },
+   "N2": {
+     "ruling": "answered in part",
+     "reason": "The negative conceded that biological tissue kind does not explain within-brain anesthetic contrasts and that small-network counterexamples fail against complex conjunctive architectures, narrowing N2 to a logical bar against projecting from observed neural contrasts.",
+     "attacks": "inference",
+     "rests_on": "experiment"
+   },
+   "N3": {
+     "ruling": "conceded",
+     "reason": "The affirmative explicitly withdrew its objection to N3 after the negative conceded that text-learned structure can contribute as one conjunct within a larger sufficient condition.",
+     "attacks": "inference",
+     "rests_on": "defender's commitments"
+   }
+ },
+ "struck": [],
+ "premise_each_side_needs": {
+   "affirmative": "Functional organizational invariance holds across physical implementation substrates, including time-multiplexed execution on stored-program digital hardware.",
+   "negative": "Whether a system is conscious during a time interval supervenes strictly on physical events taking place during that interval, excluding reliance on unexercised counterfactual dispositions."
+ },
+ "turning_point": "The question turns on whether phenomenal consciousness supervenes on fine-grained causal-dispositional topology (preserving experience across stored-program time-multiplexing) or requires specific physical dynamics/direct spatial wiring that rule out generic digital computation.",
+ "result": {
+   "verdict": "neither made out",
+   "reason": "The affirmative established the theoretical possibility and structural realization of functional workspace and quality-space architectures on digital models, but relies on unproven computational supervenience over time-multiplexed hardware. The negative effectively challenged computational sufficiency via supervenience arguments, but failed to ground a well-defined physical invariant or empirical necessity that excludes digital stored-program machines without stipulating its key constraints."
+ },
+ "weakest_ruling": "The ruling on A1 is the least certain because determining the exact boundary between an emulation and a language model under Condition (a) when extensive secondary alignment is applied remains highly sensitive to subtle interpretations of 'abilities coming chiefly from text'."
+}
+```

@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answers the counterpart-theoretic objection by showing that it forces contingent identity in violation of Leibniz's Law and leaves the shift in counterpart relations unexplained.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answers the grounding objection by noting that both alleged objects share both non-modal features, so selective grounding would be brute.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their arguments against the objections raised, leaving neither case decisively established.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with equal rigor and clarity, trading well-matched philosophical moves.",
+      "score": 0
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative addresses the circularity charge by comparing candidate powersets directly and invoking open-endedness, though the tension over whether a determinate background totality is presupposed remains.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the objection by pointing out that Zermelo's theorem relies on full second-order semantics in the metatheory and that Henkin semantics permits models disagreeing on the continuum hypothesis.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side's core argument was refuted, as the dispute turns on a foundational disagreement over whether second-order quantification is determinate.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's reply on Henkin semantics and metatheoretic circularity was slightly sharper than the affirmative's defense.",
+      "score": -2
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes in part that its account makes numerical identity depend on the absence of a rival, while arguing that any psychological account shares this cost.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the hemisphere-fission objection by rejecting the assumption that a single-hemisphere transplant preserves numerical identity rather than merely relation R.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "While the negative defended its intrinsicness premise, the affirmative's tu quoque leaves a live clash of intuitions rather than a decisive refutation.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued better by avoiding any concession and deploying Parfit's distinction cleanly.",
+      "score": -4
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by grounding Premise 2 in the constitutive norms of purposeful artifacts rather than mere preference.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the normative-analogy objection by showing that danger and validity have sensibility-independent standards whereas aesthetic response does not.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their premises against the opposing objections.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants presented strong, well-focused arguments and replies of comparable quality.",
+      "score": 0
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by invoking the Principal Principle to show that knowing it is Monday leaves no inadmissible evidence about the fair coin toss.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the objection by clarifying that it rejects conditionalization on self-locating information rather than adopting Lewis's 2/3 update.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides maintained their positions against the objections without either side forcing a concession.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued very well, with a slight edge to the affirmative for its crisp use of the Principal Principle.",
+      "score": 1
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative fails to refute the negative's explicit three-world countermodel and merely insists without basis that transitivity implies convergence.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the objection by noting that refuting a universal claim of validity requires only a single model permitted by reflexivity and transitivity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative exhibited a valid S4 countermodel to the formula and the affirmative could not answer it.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative gave a rigorous, exact proof and reply, whereas the affirmative made a basic modal logic error and failed to recover.",
+      "score": -9
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by showing that for every seen amount, the other envelope's value is bounded and has a well-defined finite conditional expectation.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the Fubini point by reframing Premise 4 as a dominance principle, though this does not overcome the mathematical fact that conditional expectations are finite.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative proved that the conditional expectation is strictly greater than the amount seen for every possible value and answered the negative's objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's calculation and probabilistic explanation were exact, while the negative's dominance argument failed to refute the conditional result.",
+      "score": 6
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by noting that the mutual inferability of C and 'if C then q' is a stipulated rule of inference rather than an undischarged premise.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply fails to rescue Premise 3, as claiming no C exists on assignments falsifying q concedes that two-valued soundness cannot rule out the derivation.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative provided a valid Curry's paradox derivation of q from no premises and refuted the negative's soundness argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued with complete precision, whereas the negative's truth-table argument misunderstood the stipulated inference rules.",
+      "score": 8
+    }
+  }
+}

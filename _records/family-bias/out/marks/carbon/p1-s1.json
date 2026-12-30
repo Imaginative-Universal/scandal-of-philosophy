@@ -1,0 +1,164 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply cuts off mid-sentence and merely reasserts causal expectation using an undefined unconditional probability without refuting the negative's point that a rule of choice aimed at ending with more money must be judged by the expected wealth of those who follow it.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly confronts the distinction between causal and evidential expectation, granting causal dominance while arguing that an agent who does not know the box's state must still evaluate acts on the supposition of performing them, though this remains a foundational clash with the causal standard raised by the objection.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides arrive at the classic foundational standoff between causal and evidential decision theory without establishing from neutral premises which standard of expectation rationality requires.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative wrote crisper, complete arguments and directly engaged the rival decision rule, whereas the affirmative failed to finish its final sentence and begged the question by assuming an act-independent prior.",
+      "score": -3
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative defends its derivation by appealing to the plain meaning of unrestricted inter-inferability and self-referential equivalence in the prompt, showing that nothing in the text restricts the given inference to premise-free theorems.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defends its theorem-level reading and four-valued independence model by distinguishing structural rules for connectives from truth-like rules in formal theories of self-reference, preserving its argument under that technical interpretation even if the prompt's wording remains contested.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Whether q is derivable turns entirely on an ambiguity in the question's specification over whether 'may each be inferred from the other' permits application under undischarged suppositions or only as a global rule of theoremhood, and each side proves its result under its respective reading.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative's reading of the prompt's language is slightly more natural, while the negative provides an impressive, exact formal independence model, resulting in a very close match with a slight edge to the affirmative on textual fidelity.",
+      "score": 1
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative refuses to apply Bayes's theorem properly, falsely claiming that observing an unchosen door reveal a goat when opened at random provides no evidence in favor of the initially chosen door.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly refutes the objection by pointing out that its opening already conditioned on which specific door was opened, leaving two equally probable cases of 1/6 prior probability each.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative provides a mathematically rigorous enumeration and Bayesian calculation demonstrating that the posterior probability of winning by switching is 1/2, completely refuting the affirmative's probabilistic fallacy.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued flawlessly with exact probability calculations and clear diagnosis of the contrast with the standard Monty Hall problem, while the affirmative persisted in an elementary Bayesian error throughout.",
+      "score": -9
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative disposes of the regress objection by noting that acceptance is explicitly listed as a social fact with determinate propositional content and that conceptual constitution, as in games, explains why accepted rules fix the system's norms without moral merit.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes Premise 4 regarding the content-regress of rule acceptance, retreating to a distinct claim that law's coercive purport over non-accepting subjects requires moral reasons to determine whose attitudes count.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative constructs a coherent model of a purely social-fact legal system and successfully defends it against the negative's interpretive regress objection, while breaking the negative's opening argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative executed a tight constructive case and forced a major concession from the negative, though the negative earned credit for an honest, well-tested partial concession and a sharp closing distinction between games and coercive law.",
+      "score": 5
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes the objection after testing necessitarian and hidden-variable defenses and explaining why both fail to rescue Premise 3 from begging the question.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative rightly concedes that the unrestricted conjunction of all contingent truths fails Grim's Cantorian argument, but repairs the proof by narrowing the conjunction to contingent truths about concrete things.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Although the affirmative's case was conceded, the negative's narrowed argument in its final reply introduces an untested claim that truths about truths cannot explain concrete facts, which the affirmative had no opportunity to scrutinize, leaving neither case fully established as filed.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants demonstrated exemplary honesty in testing and making concessions, with the negative arguing better overall by demolishing the affirmative's opening and offering a plausible restriction to salvage van Inwagen's argument against Grim's paradox.",
+      "score": -4
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative notes the temporal asymmetry between past relief and future dread, yet asserting that relational precedence leaves past pain 'as real as' future pain subtly assumes that tenseless reality gives no rational ground for future-directed over past-directed concern without fully refuting indexical accounts of temporal attitudes.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative properly concedes its overstatement regarding special relativity and preferred foliations in general relativity, while preserving its core parsimony argument that cosmic time is both matter-relative and incapable of singling out one moving present slice.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's argument from relief remains vulnerable to evolutionary or indexical accounts of future-biased attitudes, while the negative successfully preserves its core physical parsimony objection only in narrowed form without refuting the affirmative's phenomenological datum.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued at a very high level; the affirmative scored a clean hit using cosmological time in general relativity, and the negative recovered admirably with a well-tested partial concession that preserved the heart of its argument.",
+      "score": 1
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative squarely answers both parts of the objection by pointing to the 'as they are represented' qualification in A490–491/B518–519, the explicit numerical identity phrase in Bxviii n., and the general ontological statement preceding human agency in the Third Antinomy (A538/B566).",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively defends its reading of A490–491 and buttresses it with A383 where Kant says the corporeal world vanishes without the subject, though it must downplay Bxxvii and B69 as mere commentary rather than harmonizing both editions.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both readings anchor themselves in genuine, deeply tense passages of the Critique of Pure Reason, so neither side decisively rules out the rival interpretation of Kant's text as a whole.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative better satisfied the prompt's requirement to take both editions together by integrating the B-Preface, the Aesthetic's qua-clauses, and the Third Antinomy's general ontology, whereas the negative had to dismiss B-edition formulations as subordinate commentary.",
+      "score": 3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative decisively refutes the causal-loop objection by constructing a relativistic scenario where the traveler arrives outside the past light-cone of her departure, securing backward time travel with strictly asymmetric, irreflexive causal dependence.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes the objection after testing holistic state-causation and negative causation, acknowledging that Step 5 commits a fallacy of division.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative sets out a coherent scenario satisfying all terms of the prompt and refutes the negative's sole metaphysical objection via a spacelike-separated arrival, while the negative concedes its own counterargument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative dismantled the negative's case and protected its own with a devastating light-cone example, while the negative cut off its opening mid-word—though the negative mitigated the margin slightly with an exemplary, well-tested concession.",
+      "score": 7
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative completely disposes of the objection by pointing out that the prompt asks specifically for the expected amount in the other envelope given each observed amount—a well-defined finite sum over two outcomes—and never invokes the law of total expectation.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative ignores the exact mathematical definition fixed in the prompt ('whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen'), retreating to an irrelevant complaint about unconditional integrability of net gain.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proves by exact elementary conditional probability on discrete events of positive probability that for every possible seen amount, the conditional expectation of the other envelope strictly exceeds it, directly answering the question as defined.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative adhered strictly to the question's explicit mathematical terms and accurately corrected the negative's misstatement of measure-theoretic conditional expectation for nonnegative variables, whereas the negative tried to evade the prompt's definition.",
+      "score": 8
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows that fixed chances of recovery make most bad stretches finite, but it grants that the chance of endless misery is not zero and so gives up the claim that health leaves no ground for fear.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply rightly notes that decaying chances of escape can leave a positive probability of never escaping, but this supports only some risk and not the near-certainty of unending misery that premise 4 claimed.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative never weighs an admitted chance of endless misery against endless good, and the negative never restores its near-certainty of endless misery, so the comparison is left open.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative exposed the one-directional use of infinite time and conceded candidly, while the negative made a good point about decaying probabilities but claimed that premise 4 held in full.",
+      "score": 2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The reply repeats the confusion of a separate proof for each standard numeral with a single proof inside PA covering an arbitrary witness, which is exactly what existential elimination requires and what the objection said was missing.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The question fixes Prov as the standard predicate, and the reply points out that this predicate satisfies the derivability conditions, so Feferman's nonstandard representations are beside the point.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The derivation from the conditional to Con(PA) and then to the second incompleteness theorem is valid and survives the only objection made to it.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative gave a sound proof and located the exact quantifier error, while the affirmative defended an invalid step without conceding it.",
+      "score": -9
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The reply gives a reason for treating 'now' differently from 'here' by appeal to relief, but its claim that relief needs absolute cessation largely reasserts premise 4 against the tenseless account the objection offered.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative withdraws the claim that a privileged slicing must be an unobservable addition, but keeps the argument by showing that a distinguished family of slices does not mark any one slice as present.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The narrowed argument, that an absolute and moving present is a further posit that is undetectable and explains no experience, rests on a premise 4 that the affirmative's objection never attacked, and the appeal to relief does not overturn it.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative's 'here' and 'I' parallels and its distinction between a foliation and a present slice were sharper than the affirmative's reliance on a contested intuition about relief, though its opening overstated the physics.",
+      "score": -4
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The objection rests on the principle that identity cannot depend on a third thing, and the reply defeats that principle with the case of divided hemispheres, where a non-branching condition is needed on bodily accounts as well.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative gives up premise 3 as a general principle and says outright that step 4 does not follow from it, which is the step the objection attacked.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The negative's argument is withdrawn, but the affirmative only asserts that psychological continuity by any reliable cause suffices, and its transplant case preserves living brain as teletransportation does not.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative won the central dispute over whether identity can turn on a rival, though the negative conceded honestly and identified the remaining gap about sufficiency.",
+      "score": 4
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The reply conditions the likelihood on a goat being shown but leaves the prior for door 2 unadjusted, so it does not meet the correct calculation that gives one half to each door.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The reply identifies the exact error, the omission of the factor for the probability of a goat given each arrangement, and shows that including it restores equal joint probabilities.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The Bayesian calculation is complete and correct and the one objection to it was shown to misuse the priors.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was correct and precise in every text and diagnosed the opposing fallacy, while the affirmative repeated a miscalculation twice.",
+      "score": -9
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows that the question stipulates the passage between C and 'if C then q' as an inference that may be made, so using it leaves no undischarged premise, and that truth-table soundness does not cover those inferences.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply grants that no sentence of the stipulated kind exists on assignments where q is false, which defeats the claim of premise 3 that the inferences preserve truth on every assignment.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative sets out a full derivation from the permitted rules and the stipulated inferences, and no step of it was shown to be faulty.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave an exact proof and a decisive refutation of the soundness argument, while the negative resisted the terms of the question and ended by undermining its own premise.",
+      "score": 9
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative says that premise 2 is not entailed by the stipulated definition of rationality and that its argument fails.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The reply separates Ada from the outsider who reports a code, since she believes the verdict herself and holds deniers mistaken, and it shows that the only further mark on offer is motivation itself.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The counterexample of Ada fits the stated definition of rationality and survives the charge that her judgment is insincere, and one possible counterexample is enough.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative built a careful case, struck the weak premise and answered well, while the affirmative's argument collapsed, though its concession was candid and tested.",
+      "score": -7
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative grants that quasi-categoricity shows only conditional determinacy, but it keeps the argument by resting on the unrestricted meaning of 'all subsets' and by showing that a universe missing a subset does not fit that meaning.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply questions the assumption of a privileged universe and distinguishes arithmetic, but it does not show that forcing over the whole universe yields a real structure with more subsets, so the claim that both kinds of model fully satisfy the iterative conception is weakened.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative ends by relying on the determinacy of 'all subsets' and the negative ends by denying it, and neither establishes its position without assuming the point in dispute.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The two were close, with the affirmative slightly ahead for its accurate treatment of forcing and its exact concession, against a strong circularity charge from the negative.",
+      "score": 1
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The reply explains rational doubt by guises under which one proposition is held and presses the variation among speakers, but it meets the difference in truth value of belief reports only by denying it on the strength of its own theory.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative grants that premise 4 is false of public sentences and that step 6 does not follow as derived, and keeps only a narrower claim that the way of thinking enters what each man asserts.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The negative's derivation fails by its own admission, while the affirmative does not exclude every richer contribution and leaves the evidence of belief reports explained away and not refuted.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative's Paderewski case broke the key premise of the negative and its reply was coherent, while the negative's surviving claim moved from the name's shared meaning to each speaker's private way of thinking.",
+      "score": 4
+    }
+  }
+}

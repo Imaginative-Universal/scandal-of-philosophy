@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply narrows 'placed on a line' to mean distinct positions by appealing to the question's phrase 'the one nearer to it,' which leaves the negative's literal reading of colocation as a live alternative.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply defends its reading of 'placed on a line' as a mapping that allows ties, though it adds a mistaken claim that equidistant distinct points on opposite sides of a peak also break transitivity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Each side relies on a defensible reading of whether 'placed on a line' requires distinct positions, and neither side refuted the other's reading.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with a slight edge to the affirmative because the negative's reply contained a mathematical error about equidistant points on opposite sides of a peak.",
+      "score": 2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply clarifies that causal expected return uses the fixed unconditional probability of the box's contents, but it does not refute the evidentialist premise that rational choice should maximize conditional expectation.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply clarifies its evidentialist reading of expectation on the supposition that one performs the act, without refuting the causalist distinction between causing an outcome and diagnosing it.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The dispute ends in a stalemate between causal and evidential decision theory, with neither side refuting the other's core principle.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides presented crisp, well-structured arguments for their respective decision theories, with neither outperforming the other overall.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply clearly explains that the sampling domain is the subpopulation of families with a Tuesday boy, so no family is double-counted and the seven day-events are not disjoint.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply merely repeats the fallacy that a constant conditional probability across a non-disjoint cover must equal the conditional probability on the union.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's exact calculation of 13/27 survived the negative's objection, whereas the negative's symmetry argument failed to answer the overlap objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued much better, giving a clean combinatorial proof and accurately diagnosing the negative's fallacy.",
+      "score": 7
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply denies that a reflexive, transitive relation can lack convergence without addressing the explicit three-world countermodel that satisfies both properties and falsifies the formula.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply cleanly disposes of the question-begging charge by noting that exhibiting a single valid counterexample suffices to refute a universal claim.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative exhibited and defended a valid S4 countermodel, while the affirmative's proof relied on a false lemma and failed to answer the counterexample.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better, providing a textbook countermodel and precise replies, whereas the affirmative failed to engage with the counterexample.",
+      "score": -8
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply directly cites Bxviii n. and A538/B566 to show that Kant applies the two-standpoint identity to 'the very same objects' generally, not just to agents.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply defends its reading against the qua-qualification by citing A490–491/B518–519 and A383, though the affirmative's two-standpoint reading of Bxxvii and B69 remains viable.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides marshaled strong textual evidence from the Critique of Pure Reason, and neither decisively refuted the other's interpretation.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued skillfully, with a slight edge to the affirmative for directly rebutting the negative's 'special case' objection with A538/B566.",
+      "score": 1
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply invokes the necessity of identity to resist counterpart theory, which defends its own framework without refuting the counterpart theorist's semantic diagnosis.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply gives a sharp answer by arguing that selective grounding of one coincident object in cohesion and the other in intended shape remains brute.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The exchange ends in a standard metaphysical standoff between Leibniz's Law constitutionalism and monistic grounding.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued at a high philosophical level with equally effective openings, objections, and replies.",
+      "score": 0
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply misses the point that changing the definition of 'essence' alters the primitive content of the axiom P(NE), leaving Scott's model unable to witness consistency for Gödel's axioms.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes local consistency in K while maintaining global inconsistency from K upward and local inconsistency in serial logics.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's own opening was refuted, while the negative conceded local consistency in K, leaving the question unresolved between local and global consequence.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better overall, delivering a rigorous inconsistency proof, a decisive objection, and an honest, well-tested partial concession.",
+      "score": -2
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply defends the independent epistemic warrant of elementary arithmetic, though it does not fully answer the nominalist's claim that mathematical practice only requires truth-according-to-arithmetic.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply cleanly disposes of the objection by adopting a primitive modal account of logical consequence that requires no quantification over abstract objects.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The disputation ends in a classic stalemate between Moorean mathematical platonism and modal nominalism.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with a slight edge to the negative for its crisp use of primitive modality to answer the logical-consequence objection.",
+      "score": -1
+    }
+  }
+}

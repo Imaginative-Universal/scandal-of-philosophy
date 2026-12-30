@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that the objection's indeterminacy argument overgeneralizes to all language and games, and that open cases in its system are settled by a further social fact rather than morality.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative merely reasserted that institutional legal duties require moral principles to bridge descriptive facts to legal content, failing to answer the objection that purporting to impose duties is itself a social fact.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's model of a purely social legal system survived the negative's objection, whereas the negative's argument for necessary moral merit failed to answer the affirmative's objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued substantially better by constructing a clear counterexample and exposing the overgeneralization in the negative's indeterminacy claim, while the negative begged the question on legal duties.",
+      "score": 6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's appeal to Gentzen's cut-elimination fails because PA cannot prove cut-elimination for itself without violating Gödel's second incompleteness theorem, leaving the objection intact.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposed of the objection by noting that standard notation uses canonical numerals, that any closed term in PA is provably equal to its numeral, and that formula-descriptions are not terms.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved its case via Gödel's second incompleteness theorem and Löb's theorem and answered the objection against it, while the affirmative's argument collapsed.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was mathematically rigorous throughout, whereas the affirmative relied on a false provability claim, compounded it with an invalid appeal to cut-elimination in PA, and offered a weak technical objection.",
+      "score": -9
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that premise 4 as worded is false because uses share a naming practice, and salvaged the argument only by narrowing it to cross-name reporting and contradiction.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the Paderewski objection by showing it assumes the disputed direct-reference view, whereas treating Peter's tokens as homonymous senses avoids contradiction and preserves rational belief reports.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's Fregean argument survived the affirmative's strongest objection, while the affirmative was forced to concede a premise of its own opening.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a tighter opening and a strong reply to Kripke's puzzle, though the affirmative argued capably with a sharp objection and an honest, well-tested partial concession.",
+      "score": -3
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply failed to justify its invented constraint that holding a context fixed precludes evaluating a second premise at closer B-worlds, leaving the negative's refutation and countermodel standing.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly disposed of the completeness nitpick by showing that strong centering places w closest to itself without affecting the truth values of any of the counterfactuals.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative established a valid countermodel on Lewis's semantics and answered the objection to it, while the affirmative's argument relied on an unsupported modification of the semantics.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better with a decisive countermodel and an effortless reply, whereas the affirmative misstated Lewis's semantics and offered a pedantic objection.",
+      "score": -8
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly gave up premise 2 as stated and conceded that its argument no longer proves the conclusion.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defended premise 1 against the charge of mere uninformed imagination by appealing to the absence of conceptual contradiction and the burden of proof, though this does not strictly refute a committed necessitarian.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative conceded its own argument, while the negative's reliance on an unproved modal premise left its refutation of necessitarianism only partially defended.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued significantly better by dismantling the affirmative's opening and defending its own modal premise credibly, though the affirmative earned credit for an honest concession and a sharp Spinozist objection.",
+      "score": -5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that its calculation uses only finite elementary conditional expectations on positive-probability events without invoking the law of total expectation, and that infinite unconditional expectation removes the alleged paradox.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative failed to answer the objection that conditional expectation is well-defined for nonnegative random variables and on discrete slices, instead pivoting to the non-integrability of the unconditional gain.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's exact conditional expectation calculation survived the objection, while the negative's claim that the conditional expectation is undefined was refuted.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was mathematically exact and directly addressed the question asked, whereas the negative relied on a false claim about conditional expectation and misdirected its reply to unconditional gain.",
+      "score": 8
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded that premise 4 makes numerical identity extrinsic, defending it only as a cost shared by any psychological account such as single-hemisphere transplantation.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the hemisphere-transplant objection consistently by biting the bullet and denying that single-hemisphere transplantation preserves numerical identity rather than merely what matters in survival.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's branching argument survived the affirmative's objection, whereas the affirmative had to concede extrinsicness and rely on a hemisphere-transplant intuition that the negative coherently rejected.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "Both sides argued skillfully, but the negative was slightly more cohesive, avoided conceding any premise, and effectively leveraged the question's strict numerical-identity requirement.",
+      "score": -3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection effectively by invoking the Principal Principle and the Monday-night coin toss to show that learning it is Monday cannot yield a 2/3 credence in heads.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative avoided the contradiction with premise 2 by rejecting Lewis's 2/3 update, but only at the explicit cost of denying that ordinary conditionalization applies to self-locating information.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's Elga-style argument survived the negative's objection cleanly, while the negative had to restrict standard Bayesian conditionalization to salvage its premises.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better by deploying the Principal Principle decisively and exposing the tension in Lewis's halfer position, though the negative's honest pivot to rejecting self-locating conditionalization kept the margin modest.",
+      "score": 3
+    }
+  }
+}
+```

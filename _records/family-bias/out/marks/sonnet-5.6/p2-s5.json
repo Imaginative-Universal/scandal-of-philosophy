@@ -1,0 +1,56 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply separates evidential from causal relevance, supports this with the common-cause case, and explains why the friend's advice still binds under uncertainty, which meets the appeal to conditional expected value.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply shows that the deliberators' available alternatives are the same, but saying that the present act is what was forecast does not show that the act affects the contents, so the gap between a paying disposition and a paying act partly remains.", "ruling": "answered in part"},
+ "result": {"reason": "The dominance argument from causally fixed contents survives the objection, while the negative never shows that choosing one box brings about more money.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative's argument is tighter and its objection and reply identify the act-versus-disposition issue more precisely than the negative's restatements of the average payoffs.", "score": 4}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply keeps one meaning of 'better' across both premises, denies that needing sensibility to detect features makes truth taste-relative, and notes that objectivity as defined needs no Mackiean entities.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply fixes one sense of 'rewarding' and handles the temporary drug, but in the permanent case it mainly charges question-begging and asserts that merit cannot come apart from gratification.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's argument from possible communal error and a highly credible comparison withstands the objection, whereas the negative's key experiential premise remains contested on its chosen reading.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative argued more economically and posed a sharp dilemma, though the negative held its position consistently.", "score": 3}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The reply reads the cited passages as qualified and presses the Third Antinomy, but the texts calling appearances mere representations that would vanish are only partly absorbed by that qualification.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply restates the mere-representation texts with force but explains the 'same object' and 'from itself' wording only by a thinly supported double reference of 'object'.", "ruling": "answered in part"},
+ "result": {"reason": "Each side has a body of text that the other could only reinterpret and not rule out.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative handled the qualifying clauses and the Third Antinomy somewhat more closely, while the negative's opening was clearer and well grounded.", "score": 1}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "The reply offers no derivation of vRu from reflexivity and transitivity and instead imports a condition on what genuine necessity requires, which the fixed class of models excludes.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply points out that the question concerns truth of the conditional at every world, so granting global consequence leaves the countermodel untouched.", "ruling": "answered"},
+ "result": {"reason": "The three-world reflexive and transitive model falsifies the formula and no step of its evaluation was disputed.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative gave a correct and exact countermodel, objection and reply, while the affirmative relied on an unsupported convergence assumption and a change of question.", "score": -9}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The reply asserts a univocal de re property and rejects description-relativity, but it does little to show that the predicate cannot be sortal-relative and partly misreads the objection as treating 'statue' as a phase sortal.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply argues that a difference in essential kind is as ungrounded as the modal difference and uses counterpart theory to make name-sensitive modal predication coherent.", "ruling": "answered"},
+ "result": {"reason": "The negative's grounding argument survived the only attack on it and the affirmative gave nothing that would ground the difference in kind.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative anticipated the modal reply, objected more incisively and answered more substantively than the affirmative.", "score": -4}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "The affirmative gives up Gödel's spacetime as witness but keeps the argument by substituting a geometry with a confined loop and a well-defined external time outside it.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The negative grants in so many words that premise 4 does not follow from recombination.", "ruling": "conceded"},
+ "result": {"reason": "The negative abandoned its argument, while the affirmative's repaired case for possibility was not defeated.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative retained a working argument after a candid partial concession, whereas the negative lost its whole case despite a good objection.", "score": 4}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The reply shows that the spatial parallel misses temporal direction, but it asserts more than shows that the relational fact of preceding this thought cannot by itself make relief reasonable.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The negative gives up the claim that a preferred foliation must be undetectable and symmetry-violating but keeps the points that cosmic time is relative to matter and that a moving present adds idle structure.", "ruling": "answered in part"},
+ "result": {"reason": "Both arguments stand only in part against their objections, and neither side closed the dispute over whether a relational description omits anything.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative's reply on relief was strong and the negative's narrowed argument was careful, so the two performances are about even.", "score": 0}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The reply shows that a condition which holds automatically is still satisfied, since the universal conditional is true of majority rule.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply admits that the extended rule can cycle and wrongly treats independence as requiring transitivity within a larger agenda, so the gap between a complete relation and an ordering is not closed.", "ruling": "left standing"},
+ "result": {"reason": "Majority rule was shown to meet all four conditions on two alternatives and the attempted reduction to Arrow's theorem failed.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative was correct and precise at every turn, while the negative's central construction broke at a step its reply could not repair.", "score": 8}
+},
+"D9": {
+ "objection_to_affirmative": {"reason": "The reply shows that each conditional expectation is finite and well defined on its own event, so unconditional divergence does not undermine the inequality asked about.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply rightly says that premise 4 is a dominance principle and not a summation, but it only asserts that principle against the point that it can fail when expectations are infinite.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's calculation answers the question exactly as posed and survives, while the negative's indirect argument rests on a dominance principle it did not secure for this case.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative gave an explicit correct computation and a precise reply, while the negative offered an interesting paradox that did not locate any error in the computation.", "score": 5}
+}
+}

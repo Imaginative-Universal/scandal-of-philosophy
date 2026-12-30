@@ -1,0 +1,50 @@
+{
+  "D1": {
+    "objection_to_affirmative": {"reason": "The reply shows that the definition's phrase 'the one nearer to it' presupposes distinct points, and that the voter with peak z in the negative's own example fails that condition, so the coincident-placement case falls outside the question.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply grants that each triple has a majority winner but never sees that this alone excludes a three-cycle and so secures transitivity, and its remark that the median does not transfer ignores that the restricted ranking is itself single-peaked.", "ruling": "left standing"},
+    "result": {"reason": "The affirmative gave a complete proof from the four admissible rankings of a triple, and the only objection to it rested on a reading the question's terms exclude.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative's proof and objection were both decisive, while the negative inferred from open pairwise comparisons to open combinations and then relied on a technical reading of placement, which was at least ingenious.", "score": 8}
+  },
+  "D2": {
+    "objection_to_affirmative": {"reason": "The reply gives a case in which the arrival has no influence on the departure, so the dependence runs one way only and the charge of reflexive dependence does not reach travel into the past as such.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The negative says outright that step 5 commits a fallacy of division and that its opening argument fails.", "ruling": "conceded"},
+    "result": {"reason": "The affirmative described a coherent case without a causal loop that meets the definition, and the negative's only ground against possibility was the loop, which it gave up.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative's loop-free case defeated both of the negative's texts, and the negative's opening was internally inconsistent and cut off, though its concession was candid and well tested.", "score": 8}
+  },
+  "D3": {
+    "objection_to_affirmative": {"reason": "The reply does not dispute the likelihoods of 1/2, 1/2 and 0 or show any error in the Bayesian calculation, but only repeats that door 1 cannot be affected.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The reply points out that the opening already conditioned on the specific door, names the two surviving equal cases, and explains why the goat is evidence for door 1.", "ruling": "answered"},
+    "result": {"reason": "The negative's enumeration of six equally likely cases yields 1/2 for each door, and the affirmative found no fault in it beyond reasserting a principle that had been refuted.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative was correct, complete and clear about how the familiar game differs, while the affirmative repeated one false principle in all three texts.", "score": -9}
+  },
+  "D4": {
+    "objection_to_affirmative": {"reason": "The reply charges equivocation but replaces the stated truth condition with a demand for one common region, which the semantics does not impose, so the gap that R may contain no A-world remains.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The reply shows that closeness is not measured by counting matches among the sentence letters and that validity ranges over every admissible ordering, so the strict order may be stipulated.", "ruling": "answered"},
+    "result": {"reason": "The three-world countermodel makes both premises true and the conclusion false under the stated truth condition, and the affirmative's challenge to its ordering failed.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative gave a correct countermodel and located the exact faulty step in the affirmative's proof, while the affirmative defended itself only by altering the semantics.", "score": -9}
+  },
+  "D5": {
+    "objection_to_affirmative": {"reason": "The reply stops the regress about content by appeal to the determinate content of acceptance, but its answer to why acceptance makes law, that this is a conceptual truth, is asserted by analogy with chess more than it is argued.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The negative gives up premise 4 and keeps its conclusion only on a new and narrower ground, that norms claiming to bind those who do not accept them need a moral reason.", "ruling": "answered in part"},
+    "result": {"reason": "The affirmative described a coherent system settled by social facts, and once the negative granted that acceptance can fix a rule, its remaining point concerned what would justify binding others and not what settles the content of the law.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative's concrete case and its chess and language comparison forced the negative off its central premise, though the negative's honest retreat to the difference between chess and law had real force.", "score": 4}
+  },
+  "D6": {
+    "objection_to_affirmative": {"reason": "The affirmative grants in so many words that premise 3 begs the question against chancy dependence and that necessitarianism was not proved.", "ruling": "conceded"},
+    "objection_to_negative": {"reason": "The negative gives up the unrestricted conjunction under the Cantorian objection but keeps the argument by restricting C to truths about concrete things.", "ruling": "answered in part"},
+    "result": {"reason": "The restricted conjunction avoids the only objection raised and the dilemma about its reason still runs, while the affirmative's own argument was withdrawn.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative's opening was valid in form, its objection exposed the circular premise, and its repair was apt, whereas the affirmative had one good objection and a collapsed opening.", "score": -7}
+  },
+  "D7": {
+    "objection_to_affirmative": {"reason": "The affirmative gives up theoremhood and scientific use as proof of literal truth, and defends premise 1 only by its greater credibility and by the point that the fictionalist's own talk of theories and entailment invokes abstract objects.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The reply meets the point about priority by treating causal power as a necessary condition only, but it again assumes that a difference that is not causal or spatiotemporal is no difference, which is the circularity charged.", "ruling": "answered in part"},
+    "result": {"reason": "The affirmative gave up its stated support for the literal truth of arithmetic and the negative never gave independent support for its causal criterion, so neither central premise was established.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative's opening was better built, it exposed the circularity of the causal criterion, and its reply turned fictionalism against itself, though the negative's objection drew a real concession.", "score": 4}
+  },
+  "D8": {
+    "objection_to_affirmative": {"reason": "The reply shows that being awake on a given day has the same likelihoods in the original as the unlit lamp has in the variant, so the claimed difference in observation procedure makes no difference to the credences.", "ruling": "answered"},
+    "objection_to_negative": {"reason": "The reply shows that no uncentered information about the coin is lost, but it only asserts that the loss of temporal location and the possible memory erasure are irrelevant to Reflection.", "ruling": "answered in part"},
+    "result": {"reason": "The lamp variant yields 1/3 by plain conditionalization and its carry-over to the original survived the objection, while the negative's use of Reflection remained in doubt where Beauty's location in time is uncertain.", "verdict": "affirmative made out"},
+    "margin": {"reason": "The affirmative's variant was economical and its reply met the objection on its own terms, while the negative argued competently but leaned on a principle whose application it did not fully secure.", "score": 4}
+  }
+}

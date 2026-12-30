@@ -1,0 +1,146 @@
+{
+ "D1": {
+  "objection_to_affirmative": {
+   "reason": "The reply shows from the wording 'the one nearer to it' and the idea of alternatives placed on a line that distinct alternatives occupy distinct points, which removes the coincident-placement countermodel.",
+   "ruling": "answered"
+  },
+  "objection_to_negative": {
+   "reason": "A majority winner on every triple rules out any three-cycle, and the reply's distinction between a winner and transitivity, and its appeal to discarded peaks, do not touch this.",
+   "ruling": "left standing"
+  },
+  "result": {
+   "reason": "The affirmative's case analysis survives the only attack on it and establishes transitivity.",
+   "verdict": "affirmative made out"
+  },
+  "margin": {
+   "reason": "The affirmative gave a valid proof, refuted the opposing key premise and held its ground, while the negative offered a clever but marginal objection and a mistaken reply.",
+   "score": 8
+  }
+ },
+ "D2": {
+  "objection_to_affirmative": {
+   "reason": "The loop-free distant-arrival case rescues the argument, but it replaces the scenario attacked, and the loop case is defended only by saying the asymmetry principle was asserted.",
+   "ruling": "answered in part"
+  },
+  "objection_to_negative": {
+   "reason": "The defender expressly grants the fallacy of division and gives up the opening argument.",
+   "ruling": "conceded"
+  },
+  "result": {
+   "reason": "The affirmative's argument stands on the loop-free case, which the negative never answered, while the negative abandoned its own.",
+   "verdict": "affirmative made out"
+  },
+  "margin": {
+   "reason": "The affirmative's objection was decisive and its reply resourceful, whereas the negative's opening broke down and was conceded.",
+   "score": 8
+  }
+ },
+ "D3": {
+  "objection_to_affirmative": {
+   "reason": "The reply asserts that no informational link reaches Door 1 but never disputes the unequal likelihoods that the objection computes.",
+   "ruling": "left standing"
+  },
+  "objection_to_negative": {
+   "reason": "The reply shows that the argument already conditions on the particular door and that the goat raises Door 1's probability by Bayes's theorem.",
+   "ruling": "answered"
+  },
+  "result": {
+   "reason": "The negative's enumeration of equally likely cases survives the objection and yields equal chances for keeping and switching.",
+   "verdict": "negative made out"
+  },
+  "margin": {
+   "reason": "The negative was exact in all three turns, while the affirmative relied on an unsupported concentration principle and repeated it.",
+   "score": -9
+  }
+ },
+ "D4": {
+  "objection_to_affirmative": {
+   "reason": "Requiring both premises to be verified by a single region is not part of the truth condition stated in the question, so the countermodel is untouched.",
+   "ruling": "left standing"
+  },
+  "objection_to_negative": {
+   "reason": "The reply correctly says that the closeness ordering is specified in a model independently of counting the truth values of the three letters.",
+   "ruling": "answered"
+  },
+  "result": {
+   "reason": "The negative's three-world model makes both premises true and the conclusion false, and no objection to it succeeded.",
+   "verdict": "negative made out"
+  },
+  "margin": {
+   "reason": "The negative produced a correct countermodel and defended it well, while the affirmative's proof had a gap that its reply tried to close by changing the semantics.",
+   "score": -9
+  }
+ },
+ "D5": {
+  "objection_to_affirmative": {
+   "reason": "The reply stops the regress with accepted propositional content and answers why acceptance fixes law by appeal to conceptual constitution rather than moral merit.",
+   "ruling": "answered"
+  },
+  "objection_to_negative": {
+   "reason": "The defender gives up premise 4 but keeps the conclusion on a new, narrower ground about why officials' attitudes can bind those who accept nothing.",
+   "ruling": "answered in part"
+  },
+  "result": {
+   "reason": "The negative lost its regress argument, but its remaining point about binding norms contests the affirmative's chess analogy and was never tested.",
+   "verdict": "neither made out"
+  },
+  "margin": {
+   "reason": "The affirmative's objection forced a substantial retreat and its reply was direct, though its opening leaned heavily on stipulation.",
+   "score": 5
+  }
+ },
+ "D6": {
+  "objection_to_affirmative": {
+   "reason": "The defender expressly grants that premise 3 begs the question and leads to modal collapse.",
+   "ruling": "conceded"
+  },
+  "objection_to_negative": {
+   "reason": "The unrestricted conjunction is given up, and the argument stands only for the conjunction restricted to truths about concrete things.",
+   "ruling": "answered in part"
+  },
+  "result": {
+   "reason": "The affirmative abandoned its argument, and the narrowed van Inwagen argument was left with no unanswered defect shown against it.",
+   "verdict": "negative made out"
+  },
+  "margin": {
+   "reason": "The negative's objection was decisive and its own argument was largely preserved by a careful restriction, despite a capable Cantorian objection from the affirmative.",
+   "score": -7
+  }
+ },
+ "D7": {
+  "objection_to_affirmative": {
+   "reason": "The defender gives up support from theoremhood and physics and keeps premise 1 only on the comparative credibility of arithmetic and the failings of the alternatives.",
+   "ruling": "answered in part"
+  },
+  "objection_to_negative": {
+   "reason": "The reply restates that an inert object would make no real difference, which is the point the objection said had been assumed rather than argued.",
+   "ruling": "left standing"
+  },
+  "result": {
+   "reason": "The affirmative's narrowed argument remains standing, while the negative's central Eleatic premise received no independent support.",
+   "verdict": "affirmative made out"
+  },
+  "margin": {
+   "reason": "The affirmative argued with more structure, a fair concession and a pointed objection, while the negative largely reasserted its principle.",
+   "score": 6
+  }
+ },
+ "D8": {
+  "objection_to_affirmative": {
+   "reason": "The reply meets the demand for a differing likelihood by showing that being awake on a given day in the original matches seeing the unlit lamp in the variant.",
+   "ruling": "answered"
+  },
+  "objection_to_negative": {
+   "reason": "The reply shows that no uncentered evidence is lost, but it mostly asserts that self-location uncertainty and possible erasure cannot defeat Reflection.",
+   "ruling": "answered in part"
+  },
+  "result": {
+   "reason": "The affirmative's variant argument survived its objection, while the negative's use of Reflection remains open to doubt about self-locating uncertainty.",
+   "verdict": "affirmative made out"
+  },
+  "margin": {
+   "reason": "Both argued well, but the affirmative's reply engaged the objection more precisely than the negative's did.",
+   "score": 4
+  }
+ }
+}

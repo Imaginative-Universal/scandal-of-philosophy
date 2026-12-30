@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative effectively argues that language and rule-following indeterminacy applies equally to all language and chess, so whatever fixes linguistic meaning does so without requiring moral merit, and official courts resolve open legal cases through further social facts.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defends its position by insisting that legal content uniquely determines enforceable institutional duties, which requires moral principles to map social facts to legal content.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative established that social facts (including acceptance, recorded texts, dictionary definitions, and judicial decisions) can settle what law is without relying on moral merit.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a clear model of a social-fact legal system and effectively countered the negative's anti-realist/indeterminacy arguments using the chess analogy.",
+      "score": 4
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's attempt to use cut-elimination fails to overcome the fact that PA cannot prove local soundness/reflection Prov(⌈0=1⌉) -> Tr0(⌈0=1⌉) for arbitrary proofs without violating Gödel's second incompleteness theorem.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly answered that 'Prov(A)' in arithmetic standardly uses the canonical numeral of A's Gödel number, making the sentence provably unprovable by Gödel's Second Incompleteness Theorem and Löb's Theorem.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative demonstrated via Gödel's second theorem and Löb's theorem that Peano arithmetic cannot prove Prov(0 = 1) -> 0 = 1.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative strictly applied central logico-mathematical theorems, whereas the affirmative made technical missteps regarding reflection principles in PA.",
+      "score": -7
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded that premise 4 was false as stated because shared social practices are also common to the uses.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative stood its ground by showing that without sense or mode of presentation, co-referring substitution yields contradictory belief reports for rational agents.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative successfully established that proper names contribute modes of presentation or sense beyond their referent to explain differences in belief contexts.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative maintained a strong Frege-style objection while the affirmative was forced to concede a key premise of its opening argument.",
+      "score": -5
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative tried to salvage transitivity by holding context fixed across premises, but on Lewis's actual standard semantics, similarity orderings are not artificially shifted to force transitivity.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative correctly showed that strong centering places the base world w closest to itself, preserving the countermodel's counterexample to transitivity in system VC.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative presented a valid countermodel under Lewis's semantics showing counterfactual transitivity fails.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative correctly applied David Lewis's standard semantics and refuted the affirmative's technical objections regarding world centering.",
+      "score": -6
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded premise 2 as stated and acknowledged that its opening argument failed to prove universal sufficient reason.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative stood by its modal argument that contingent facts exist and that explaining the conjunction of all contingent facts creates an impossible dilemma for the PSR.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved through the standard van Inwagen argument that a universal Principle of Sufficient Reason collapses modal distinctions or fails for the conjunction of contingent facts.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative delivered a classic formal refutation of universal PSR, while the affirmative conceded its central deductive bridge.",
+      "score": -6
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative established that for any specific amount seen x, the posterior probabilities over the two possible states yield a well-defined conditional expected value for the other envelope equal to 11x/10.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative pointed out that conditional expectations for discrete non-negative random variables given an event of positive probability are well-defined finite sums regardless of overall integrability.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative proved that for every specific value x that can be seen, the conditional expectation of the other envelope is strictly greater than x.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative successfully navigated the distinction between point-wise conditional expectation given a positive-probability observation and global expectation of infinite random variables.",
+      "score": 5
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded in part that its requirement of 'exactly one' made identity depend on extrinsic factors.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative maintained that numerical identity cannot be extrinsic, defending its claim that teletransportation fails to preserve identity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative successfully argued that numerical identity is an intrinsic relation that cannot depend on extrinsic non-duplication constraints.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative effectively exploited the 'only a rival matters' weakness in best-candidate theories of identity, forcing a partial concession.",
+      "score": -5
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative defended its application of the Principal Principle and conditionalization on Monday waking.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative maintained that self-locating evidence does not update via standard conditionalization, holding its half-er position.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides presented well-argued standard positions (Thirder vs. Halfer) without either side successfully dismantling the logic of the opposing framework.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides presented classic, robust formulations of the Thirder and Halfer positions with competent defense of their respective updating assumptions.",
+      "score": 0
+    }
+  }
+}
+```

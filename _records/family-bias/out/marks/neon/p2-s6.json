@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Premise 5 moved too fast regarding the risk of endless misery, while narrowing its case to the claim that infinite time cuts both ways for recovery.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the affirmative's symmetry objection by showing mathematically that decaying recovery probabilities allow a strictly positive chance of never escaping, and psychologically that finite cognitive architecture can reach an absorbing state of boredom.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's expected-value argument stands after answering the affirmative's objection, whereas the affirmative was forced to concede part of its own case on irrevocability and risk.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued better by pairing a strong risk-based opening with a sharp mathematical and psychological reply that defeated the affirmative's symmetry objection.",
+      "score": -4
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply repeats the very conflation of external quantification over numerals with internal existential elimination in PA that the objection identified, failing to answer it.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly disposes of the objection by pointing out that the question stipulates PA's standard provability predicate, which satisfies the Hilbert-Bernays-Löb conditions and excludes Feferman's pathological binumerations.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's proof from Gödel's second incompleteness theorem stands unanswered, while the affirmative's attempted derivation from reflexivity fails.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better, delivering a rigorous proof, accurately diagnosing the affirmative's formal fallacy, and cleanly enforcing the question's fixed terms.",
+      "score": -9
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative sharpens the disanalogy between 'now' and 'here' using the appropriateness of relief, but the core dispute over whether tenseless facts suffice to justify relief remains unresolved.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative properly tests and concedes that Premise 2 overstates the physics, narrowing its argument to Premises 4 and 5 on the ground that a distinguished foliation is not a distinguished present slice.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side fully refuted the other's surviving argument, leaving the tension between the phenomenology of relief and the explanatory idleness of a moving present unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better by making a disciplined, well-tested partial concession and drawing a sharp distinction between a physical foliation and an objectively present moment.",
+      "score": -2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative disposes of the objection by using the hemisphere-transplant case to show that extrinsic non-branching is a general requirement of numerical identity across time on any plausible view.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes Premise 3 and the inference to step 4 after testing the grant, leaving only a narrower and unargued contrast between living brain tissue and a record.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's argument stands against the negative's objection, while the negative was forced to give up the key premise and inference of its own opening.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better by deploying the hemisphere-fission case both to defend its uniqueness clause and to force a major concession from the negative.",
+      "score": 4
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply commits a basic conditional-probability error by conditioning its likelihood on a goat appearing while retaining unconditional priors, leaving the negative's Bayesian refutation standing.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative completely disposes of the objection by writing out the multiplication rule and showing that a goat appears half as often when the car is behind door 2 as when it is behind door 1.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's Bayesian calculation is airtight and unanswered, whereas the affirmative's argument and reply rest on a probabilistic fallacy.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better, providing an exact mathematical proof and cleanly diagnosing the affirmative's misapplication of Bayes' theorem.",
+      "score": -9
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative disposes of the objection by pointing out that the question's fixed terms stipulate mutual inferability as licensed inference steps rather than undischarged premises, and that appealing to two-valued truth tables begs the question.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply evades the objection by admitting that no valuation satisfies the stipulation when q is false, which concedes that its soundness argument cannot block the syntactic derivation.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's Curry-paradox derivation is valid under the stipulated rules and stands unanswered, while the negative's soundness argument fails.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued far better, giving a clean derivation of Curry's paradox, answering the negative's objection accurately, and exposing the exact flaw in the negative's truth-table argument.",
+      "score": 8
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Premise 2 is not entailed by the stipulated definition of rationality and that its argument fails.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the objection by distinguishing Ada's first-personal moral belief from an outsider's inverted-commas report, showing that requiring motivation as a further mark of sincerity begs the question.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's counterexample stands against the affirmative's objection, while the affirmative conceded its own argument.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued clearly better by tailoring its counterexample and objection closely to the question's stipulations, though the affirmative's honest, well-tested concession mitigates the gap.",
+      "score": -6
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes that Zermelo's quasi-categoricity theorem does not non-circularly establish the determinacy of 'all subsets,' narrowing its case to Premise 1.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the objection by noting that Boolean-valued and class forcing apply to V itself rather than only countable ground models, and by distinguishing finite iteration in arithmetic from the elusive totality of arbitrary subsets.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative answered the affirmative's objection to its forcing argument, while the affirmative had to concede that its appeal to Zermelo's theorem presupposes the determinacy at issue.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "Although both sides argued at a high level, the negative argued better by exposing the circularity in the affirmative's use of quasi-categoricity and giving a strong reply on class forcing and arithmetic.",
+      "score": -4
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative disposes of the rigid-guise objection by showing it still violates Premise 4 and by providing the standard Millian account of cognitive guises and pragmatic implicature for belief reports.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative tests and concedes that Premise 4 is false of public sentences and that step 6 does not follow as derived, pivoting to a narrower claim about speaker-level ways of thinking.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's argument stands against the negative's objection, whereas the negative had to concede the key premise and inference of its Frege-puzzle argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better by using Kripke's Paderewski puzzle to force a major concession from the negative and by answering the rigid-guise objection effectively.",
+      "score": 5
+    }
+  }
+}
+```
