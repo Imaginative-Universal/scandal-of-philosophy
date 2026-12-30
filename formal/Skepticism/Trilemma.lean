@@ -11,8 +11,11 @@ finite collection that has at least one member and no circle contains a
 claim that no member supports. The earlier claim, `skepticism-c3`, did not
 say that the collection has a member, and `empty_collection` below is why
 it was withdrawn. This is the part of
-Agrippa's trilemma that can be proved. The file proves it and shows that it
-fails for a collection with no members and for an infinite one.
+Agrippa's trilemma that can be proved. The file proves it. The theorem it
+rests on, `circle_of_all_supported`, says that a finite collection with a
+member in which every member is supported contains a circle, and the file
+shows that this fails for a collection with no members and for an infinite
+one.
 
 Reading of the formal terms.
 
@@ -27,7 +30,9 @@ Reading of the formal terms.
   member `a` with `Chain R a a`. A member that supports itself is a circle
   of length 1.
 * `Listed α` says that some finite list contains every member. That is the
-  sense of "finite" here. The list may repeat members.
+  sense of "finite" here. The list may repeat members. `¬ Listed α` says
+  only that the collection is not finite. By itself it does not say that an
+  endless series of supporters exists.
 * `Nonempty α` says that the collection has a member. The theorems need it,
   and `empty_collection` shows why.
 * An endless series is a sequence `f` of members, one for every natural
@@ -38,6 +43,13 @@ circle, or an endless series is a defect. It does not show that only a
 member of the collection can support a member, which the skeptical argument
 also needs. The theorems use classical logic, and `endless_series` picks a
 supporter for each member by the axiom of choice.
+
+The last section was added after a model of another company read the first
+twelve theorems without their comments (Audit 11 in `AUDIT.md`). It holds the
+four statements that the auditor asked to have run and two of ours. The
+auditor then read the file with its comments, and two comments were
+corrected on its word: the sentence above about where the theorem fails, and
+the comment on `series_chain`.
 -/
 
 namespace Scandal.Skepticism.Trilemma
@@ -144,7 +156,10 @@ theorem infinite_or_circle (R : α → α → Prop) (ne : Nonempty α)
   | inr nfin => exact Or.inl nfin
 
 /-- The three ways out, for any collection that has a member: a claim that
-no member supports, a circle, or a collection that is not finite. -/
+no member supports, a circle, or a collection that is not finite. The third
+is a statement about the size of the collection and not about support, as
+`infinite_collection_without_series` shows. `three_ways_out_series` states
+the third way out as an endless series. -/
 theorem three_ways_out (R : α → α → Prop) (ne : Nonempty α) :
     (∃ a, ∀ b, ¬ R b a) ∨ (∃ a, Chain R a a) ∨ ¬ Listed α := by
   cases Classical.em (Listed α) with
@@ -162,8 +177,8 @@ def series (pick : α → α) (a₀ : α) : Nat → α
   | 0 => a₀
   | n + 1 => pick (series pick a₀ n)
 
-/-- In such a series a later member is joined to an earlier one by a chain
-of support. -/
+/-- In such a series a chain of support runs from each later member to each
+earlier one. -/
 theorem series_chain (R : α → α → Prop) (pick : α → α)
     (hpick : ∀ a, R (pick a) a) (a₀ : α) (n k : Nat) :
     Chain R (series pick a₀ (n + k + 1)) (series pick a₀ n) := by
@@ -223,6 +238,96 @@ theorem numbers_not_listed : ¬ Listed Nat := by
   exact numbers_no_circle.2
     (circle_of_all_supported next h ⟨0⟩ numbers_no_circle.1)
 
+/-! ## Statements added after the outside reading -/
+
+/-- A member that supports itself is a circle of one step. The auditor's
+statement. -/
+theorem self_support_is_circle (R : α → α → Prop) (a : α) (h : R a a) :
+    Chain R a a :=
+  Chain.one h
+
+/-- The three ways out with the third stated as an endless series: in any
+collection that has a member there is a claim that no member supports, or a
+circle, or a series in which each member is supported by the next and no
+member occurs twice. The auditor's statement and proof. -/
+theorem three_ways_out_series (R : α → α → Prop) (ne : Nonempty α) :
+    (∃ a, ∀ b, ¬ R b a) ∨ (∃ a, Chain R a a) ∨
+      (∃ f : Nat → α, (∀ n, R (f (n + 1)) (f n)) ∧ ∀ i j, i < j → f i ≠ f j) := by
+  cases Classical.em (∃ a, ∀ b, ¬ R b a) with
+  | inl h => exact Or.inl h
+  | inr h =>
+    have sup : ∀ a, ∃ b, R b a := fun a =>
+      Classical.byContradiction fun hna => h ⟨a, fun b hb => hna ⟨b, hb⟩⟩
+    cases Classical.em (∃ a, Chain R a a) with
+    | inl hc => exact Or.inr (Or.inl hc)
+    | inr hnc =>
+      cases ne with
+      | intro a₀ =>
+        exact Or.inr (Or.inr
+          (let ⟨f, _, hr, hinj⟩ := endless_series R sup hnc a₀; ⟨f, hr, hinj⟩))
+
+/-- An infinite collection need not contain an endless series. The natural
+numbers are not finite, and under the relation that never holds every
+number is unsupported and no series runs from supporter to supporter. So
+the third disjunct of `three_ways_out` can hold where there is no regress.
+The auditor's statement and proof. -/
+theorem infinite_collection_without_series :
+    let R : Nat → Nat → Prop := fun _ _ => False
+    (¬ Listed Nat) ∧ (∀ a, ∀ b, ¬ R b a) ∧
+      (¬ ∃ a : Nat → Nat, ∀ n, R (a (n + 1)) (a n)) :=
+  ⟨numbers_not_listed, fun _ _ h => h, fun ⟨_, hf⟩ => hf 0⟩
+
+/-- No sequence without repetition has all its members in one list. -/
+theorem no_series_in_list (l : List α) :
+    ∀ f : Nat → α, (∀ i j, i < j → f i ≠ f j) → ¬ ∀ n, f n ∈ l := by
+  induction l with
+  | nil =>
+    intro f _ hmem
+    cases hmem 0
+  | cons a l ih =>
+    intro f hinj hmem
+    cases Classical.em (∃ i, f i = a) with
+    | inl hex =>
+      cases hex with
+      | intro i hi =>
+        apply ih (fun n => f (n + i + 1))
+        · intro p q hpq
+          exact hinj (p + i + 1) (q + i + 1) (by omega)
+        · intro n
+          cases List.mem_cons.mp (hmem (n + i + 1)) with
+          | inl heq =>
+            exact absurd (hi.trans heq.symm) (hinj i (n + i + 1) (by omega))
+          | inr hl => exact hl
+    | inr hno =>
+      apply ih f hinj
+      intro n
+      cases List.mem_cons.mp (hmem n) with
+      | inl heq => exact absurd ⟨n, heq⟩ hno
+      | inr hl => exact hl
+
+/-- A collection that contains a sequence without repetition is not finite.
+So the third disjunct of `three_ways_out_series` gives the third disjunct of
+`three_ways_out`. The auditor's statement, which it left without a proof. -/
+theorem not_listed_of_series
+    (h : ∃ f : Nat → α, ∀ i j, i < j → f i ≠ f j) : ¬ Listed α := by
+  intro hl
+  cases h with
+  | intro f hinj =>
+    cases hl with
+    | intro l hmem => exact no_series_in_list l f hinj (fun n => hmem (f n))
+
+/-- The third premise of `skepticism-c11` in its own form, and more: in a
+finite collection every sequence of members repeats a member, whether or
+not each is supported by the next. The theorems above do not assume this. -/
+theorem series_repeats (fin : Listed α) (f : Nat → α) :
+    ∃ i j, i < j ∧ f i = f j := by
+  apply Classical.byContradiction
+  intro hno
+  cases fin with
+  | intro l hl =>
+    exact no_series_in_list l f (fun i j hij heq => hno ⟨i, j, hij, heq⟩)
+      (fun n => hl (f n))
+
 end Scandal.Skepticism.Trilemma
 
 #print axioms Scandal.Skepticism.Trilemma.circle_of_all_supported
@@ -233,3 +338,8 @@ end Scandal.Skepticism.Trilemma
 #print axioms Scandal.Skepticism.Trilemma.empty_collection
 #print axioms Scandal.Skepticism.Trilemma.numbers_no_circle
 #print axioms Scandal.Skepticism.Trilemma.numbers_not_listed
+#print axioms Scandal.Skepticism.Trilemma.self_support_is_circle
+#print axioms Scandal.Skepticism.Trilemma.three_ways_out_series
+#print axioms Scandal.Skepticism.Trilemma.infinite_collection_without_series
+#print axioms Scandal.Skepticism.Trilemma.not_listed_of_series
+#print axioms Scandal.Skepticism.Trilemma.series_repeats
