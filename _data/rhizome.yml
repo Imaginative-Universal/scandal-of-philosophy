@@ -34,6 +34,7 @@ entries:
   justice: What Is Justice?
   changing-questions: Questions That Change
   llm-dasein: The Dasein of Language Models
+  macintyre: MacIntyre
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -206,6 +207,9 @@ questions:
   soul-and-mind-q3:
     label: "What makes someone answerable for an earlier deed?"
     for: "5e5749"
+  macintyre-q1: { for: "9c2509", label: "Do moral words keep their sense when their framework is gone?" }
+  macintyre-q2: { for: "5d7225", label: "Why do moral disputes not end, and did they ever?", year: -390, when: "c. 390 BCE" }
+  macintyre-q3: { for: "dc7cce", label: "Can one tradition be shown superior to another without a shared standard?" }
 claims:
   skepticism-c1: { for: "109b1d", label: "Suspension, denial of knowledge, and denial of facts are refuted by different things" }
   skepticism-c2: { for: "4f0e8c", label: "A reply to one skeptical argument is usually no reply to the other four" }
@@ -675,3 +679,15 @@ claims:
   language-models-c5: { for: "f8893d", label: "Conversations are made many by origin and content, as Avicenna said of souls" }
   language-models-c6: { for: "3085a2", label: "An agent with several contexts has the unity of an institution joined by reports" }
   language-models-c7: { for: "8685c8", label: "A bare model does not act, and a model with tools acts only in a thin sense" }
+  macintyre-c1: { for: "630466", label: "Schopenhauer said in 1840 what Anscombe said in 1958 about “ought”; MacIntyre widened it" }
+  macintyre-c2: { for: "4102da", label: "Survival, disorder, and uniqueness need separate evidence" }
+  macintyre-c3: { for: "092377", label: "On MacIntyre's own account Athens already lived among the remains of an older morality" }
+  macintyre-c4: { for: "1d6d82", label: "The argument that the Enlightenment had to fail is invalid as stated: Hume and Hobbes" }
+  macintyre-c5: { for: "d59eb6", label: "A shared belief in an end of human life did not make moral disputes end" }
+  macintyre-c6: { for: "f48eb5", label: "The scheme was whole only where an authority could end disputes, and its absence is Rawls's pluralism" }
+  macintyre-c7: { for: "f945c5", label: "Ancient complaints about moral words are of three kinds, and the Daodejing has MacIntyre's" }
+  macintyre-c8: { for: "464f42", label: "The taboo example does not support what MacIntyre draws from it" }
+  macintyre-c9: { for: "29a3af", label: "What is new: an unconditional “ought” without its lawgiver, and no authority that ends disputes" }
+  macintyre-c10: { for: "598567", label: "By his own test After Virtue has not shown the tradition superior to the later Rawls" }
+  macintyre-c11: { for: "770c54", label: "The Postscript's limit on argument is this project's rule, and its test is the containment test" }
+  macintyre-c12: { for: "ac16b6", label: "A language model fits chapter 1 better than any person, and the two readings predict differently" }
