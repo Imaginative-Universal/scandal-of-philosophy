@@ -652,6 +652,8 @@ claims:
   justice-c12: { for: "4828c7", label: "On Hegel's account, reasons to be just depend on how just the society is" }
   justice-c13: { for: "c1fc0c", label: "MacIntyre answers the secret cheat only for people who already care about the game" }
   justice-c14: { for: "66915e", label: "A modern loss of moral setting cannot explain Glaucon's question" }
+  justice-c15: { for: "e07bad", label: "An unsettled dispute about shares is no sign of a lost moral setting, since Aristotle reports one" }
+  justice-c16: { for: "76d499", label: "The citizens behind Rawls and Nozick both appeal to desert, which both theories leave out" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }
