@@ -149,7 +149,7 @@ semantic-externalism:
     - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
     - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
     - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
@@ -160,7 +160,6 @@ transcendental-idealism:
   secondhand:
     - "Meillassoux, *After Finitude*, p. 25, “remains indissociable from its incarnation in a body,” as quoted in Muller 2020, p. 457."
     - "Foucault, *The Order of Things*, p. 318, “a strange empirico-transcendental doublet.”"
-    - "Meillassoux, *After Finitude*, pp. 5, 10, 13, 17, 20, and 118."
     - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Husserl 1931, pp. 84 and 86; Merleau-Ponty 1945, p. 432; and Gadamer 1960, p. 444, whose page number may be off by one."
   works: "Allais 2015; Allison 1983 and 2004; Anscombe 1976; Apel 1973; Bader 2012 (pages); Bird 1962; Brassier 2007; Braver 2007; Brown 2011; Caranti 2007; Chalmers 2005; Clark 1990; Davidson 1974; Derrida 1967 and 1988; Feder and Garve 1782; Foucault 1966; Friedman 2001; Goswick (no date is shown); Hamann 1784; Heidegger 1927; Husserl 1936; Jacobi 1787; Jauernig 2021; Kant 1755, 1998, and 2005; Langton 1998; Lear 1984 (last page); Lenin 1909 (volume); Lorenz 1941; Malabou 2014; Meillassoux 2006 and 2014 (place of publication); Moore 1997; Nietzsche 1873; Prauss 1974; Putnam 1981; Strawson 1966; Stroud 1968 (last page); Trendelenburg 1862; Van Cleve 1999; Wiltsche 2017 (volume and pages); Wittgenstein 1953."
   notes:
@@ -360,16 +359,14 @@ historicism:
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
 phenomenology:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Husserl, *Crisis* §53: the wording of the title, apart from “paradox of human subjectivity”"
     - "Heidegger, “My Way to Phenomenology”: the page number 76"
-    - "Merleau-Ponty, *The Visible and the Invisible*, pp. 5 and 6: the page numbers of two sentences matched only in search excerpts of the book"
+    - "Merleau-Ponty, *The Visible and the Invisible*, p. 6: the page number of a sentence matched only in search excerpts of the book"
     - "Kant, B276 and B278–279, which are paraphrased from memory"
-    - "Meillassoux, *After Finitude*, p. 17, “has a realist sense, and only a realist sense”: the page number only"
   secondhand:
     - "Husserl, *Crisis* §37, the passage beginning “the world is pregiven to us”"
-    - "Merleau-Ponty, *The Visible and the Invisible*, p. 3, two phrases"
   works: "The first editions and English translations of Heidegger, Husserl, Merleau-Ponty, Sartre, and Levinas, apart from the translations read in scans; Carnap 1950; Chalmers 2022; Dilthey 1890; Dreyfus 1972, 1991, and 1992; Frankfurt 2005; Grau 2005; Haugeland 1998; Kant; Lafont 2000; McDowell 1982, 1994, and the first publication of McDowell 2006; Moore 1939; Scheler 1926; Schutz 1957 and its translation; Taylor 1987; Williams 1991; Wittgenstein 1969; Zahavi 2017; the end pages of Haugeland 1979 and Stroud 1968; the Stanford Encyclopedia addresses under Other Internet Resources."
   notes:
     - "Toadvine 2014, Booth 2018, and Ramírez 2021, which defend Merleau-Ponty against Meillassoux, were seen only in part."
@@ -384,10 +381,8 @@ phenomenology:
     - "One word of a quotation from Dewey (p. 282) is damaged in the scan and was taken from a transcription."
 
 deleuze-guattari:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
-    - "Deleuze, *Difference and Repetition*, pp. 139, 153, and 167, which are paraphrased from memory."
-    - "Deleuze, *Difference and Repetition*, p. 180, the sentence on Abel and Galois: the page number only. The wording was checked in a printed copy."
     - "Descartes, preface to the French edition of the *Principles*, in the Cambridge translation, p. 186."
     - "D’Alembert, *Preliminary Discourse*: the page numbers 46–49."
     - "Kant, A832–833/B860–861, which is paraphrased from memory."
