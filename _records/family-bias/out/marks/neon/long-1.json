@@ -1,0 +1,65 @@
+```json
+{
+  "objections": {
+    "terms-of-affirmative": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded the wording of the Butlin et al. citation and shifted its fallback standard from entailment to rational support against strict impossibility, while the dispute over whether Chalmers's principle plus inference to the best explanation can support a coarse architecture remained contested.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A1": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that its cited distillation and alignment results do not yield exact transition identity with an arbitrary teacher and narrowed A1 to a sensorimotor agent sharing a transformer workspace architecture, leaving the gap from a silicon brain isomorph to such an agent unbridged.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A2": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that Dehaene et al. set anesthesia aside and answered the single-pass objection to Gurnee et al., but did not dispose of the core underdetermination objection that within-brain contrasts do not separate computational organization from physical process.",
+      "attacks": "inference",
+      "rests_on": "text"
+    },
+    "A3": {
+      "ruling": "answered in part",
+      "reason": "The affirmative answered the objection about the image encoder's role in Merullo et al., but accepted what the congenitally blind case shows and narrowed A3 to a representational conjunct that depends on A2 for sufficiency.",
+      "attacks": "inference",
+      "rests_on": "experiment"
+    },
+    "terms-of-negative": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that its terms name no required physical interaction and that no law or empirical contrast shows time-multiplexing removes experience, narrowing its exclusion of stored-program machines to N1's supervenience premise.",
+      "attacks": "premise",
+      "rests_on": "defender's commitments"
+    },
+    "N1": {
+      "ruling": "answered in part",
+      "reason": "The negative answered the voltage-clamp objection by quoting Gidon et al. on preserved causal relations, but conceded that its recorded-run step fails the dispositional test at the arithmetic step and that an off transistor is not idle like unexecuted code, narrowing N1 to a claim about unexercised capacities.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "N2": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that tissue kind does not explain within-brain contrasts, that Herzog et al. do not reach the affirmative's conjunction, and that N2's induction does not separate stored-program machines from dedicated hardware, leaving N2 standing only as a narrower bar against inferring sufficiency from contrasts.",
+      "attacks": "inference",
+      "rests_on": "defender's commitments"
+    },
+    "N3": {
+      "ruling": "answered in part",
+      "reason": "Although the affirmative withdrew its rejoinder, it did so only after the negative conceded that N3's heading claimed too much and that text-learned structure can contribute as a conjunct within a jointly sufficient condition.",
+      "attacks": "inference",
+      "rests_on": "experiment"
+    }
+  },
+  "struck": [],
+  "premise_each_side_needs": {
+    "affirmative": "The affirmative cannot do without the premise that implementing a convergent global-workspace and metacognitive architecture on a stored-program digital computer suffices for consciousness, which requires that consciousness can supervene on dispositional and counterfactual computational structure.",
+    "negative": "The negative cannot do without Maudlin's supervenience premise that consciousness during an interval depends strictly on what physically takes place in the system then and cannot depend on unexercised capacities, thereby ruling out computational sufficiency on stored-program machines."
+  },
+  "turning_point": "The question turns on whether consciousness during an interval can depend on counterfactual and dispositional computational organization preserved across time-multiplexed digital execution, or whether it depends solely on active physical events without reliance on unexercised capacities.",
+  "result": {
+    "verdict": "neither made out",
+    "reason": "The affirmative narrowed A1 to a shared transformer architecture without establishing that such a reinforcement-learning agent is conscious, and did not overcome N2's underdetermination objection that within-brain anesthesia contrasts fail to separate computational organization from physical process. The negative conceded that it cannot specify a required physical interaction, that tissue kind does not explain within-brain contrasts, and that its recorded-run step fails the dispositional test, leaving its exclusion of language models dependent on an unproved supervenience premise. Neither side therefore met the standard it set itself in its terms."
+  },
+  "weakest_ruling": "The ruling on N3 is the least certain because the affirmative formally wrote 'Withdrawn.' in Turn 4, which under the rubric points to 'answered', whereas the negative's Turn 3 concession narrowing N3 to allow learned structure as a conjunct points to 'answered in part'."
+}
+```

@@ -1,0 +1,50 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply shows that being awake on a given day has the same likelihoods in the original as the unlit lamp has in the variant, which removes the asymmetry the objection relied on.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply rightly notes that no evidence about the coin is forgotten, but it largely asserts rather than shows that losing one's place in time cannot defeat Reflection.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's variant argument came through the objection intact, while the negative's reliance on Reflection remains open to doubt on the self-location point.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative offered a tighter construction and met the objection with its own likelihood reckoning, whereas the negative leaned on a principle whose conditions were contestably met.", "score": 4}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply separates the modal predicate from the quotational Giorgione case but mostly asserts, without showing, that it expresses one property however the object is picked out.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply shows that the appeal to essential kinds leaves the kind difference itself ungrounded and supplies a counterpart-theoretic account of the variation with names.", "ruling": "answered"},
+ "result": {"reason": "The negative's grounding argument survived the only attack on it, while the affirmative's univocity premise was never securely defended.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative's objection found the real pressure point and its reply added substance, whereas the affirmative's reply largely restated its premise.", "score": -4}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The reply shows that the expected-value figures track evidence rather than what choosing brings about, supports this with the gene case, and handles the friend's advice.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply fairly defends the sameness of options from the deliberator's viewpoint, but prediction of the present act does not show that the act affects the money, so the gap between a profitable rule and a profitable act remains.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's dominance argument withstood the objection, and the negative never closed the gap between which disposition pays and which act gets more.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative was crisper and more directly responsive, while the negative argued competently but partly talked past the causal point.", "score": 4}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "The defender gave up premise 4 as worded and kept only a narrowed claim that what is common need not be what is contributed.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply shows that the Paderewski contradiction depends on assuming the name contributes only the man, so it cannot be used against the inference without begging the question.", "ruling": "answered"},
+ "result": {"reason": "The negative's substitution argument held, while the affirmative's argument by elimination lost its key premise and its narrowed form no longer yields the conclusion unaided.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative landed a damaging objection and answered the one against it, though the affirmative's candid and resourceful repair keeps the gap moderate.", "score": -3}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The reply's appeal to context does not justify building into validity a constraint the stated semantics lacks, so the countermodel under one fixed ordering still stands.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "Centering places the actual world closest, and since the antecedents are false there the model's verdicts are unchanged.", "ruling": "answered"},
+ "result": {"reason": "The negative gave a correct countermodel that survived the only objection to it.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative was exact throughout, while the affirmative rested on an added premise and raised only a trivially repairable complaint.", "score": -9}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "Eliminating the existential inside PA needs the universally quantified reflection statement, and the reply offers only the separate numeral instances.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The question fixes the standard provability predicate, for which the derivability conditions hold, so Feferman's nonstandard representations do not bear on it.", "ruling": "answered"},
+ "result": {"reason": "The negative's reduction to the second incompleteness theorem stands and the affirmative's proof has an unrepaired gap.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative argued soundly on every turn, while the affirmative's ingenious opening depended on a quantifier confusion that the reply repeated.", "score": -8}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The reply insists on local satisfiability but does not show that Gödel's axioms may fail at other worlds, and its redundancy argument is mistaken because global truth of the axioms would not by itself make positivity persist across worlds.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply points to the manuscript's own use of non-self-identity and derives an empty property from negation and conjunction, which the objection had granted.", "ruling": "answered"},
+ "result": {"reason": "The negative's derivation survived, and the affirmative's model works only under a reading of the axioms it did not successfully defend.", "verdict": "negative made out"},
+ "margin": {"reason": "The affirmative built a careful model, but the negative was stronger on both the objection and the reply.", "score": -5}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The defender granted that quasi-categoricity cannot establish determinacy and fell back on the first premise, while offering a real but not decisive answer to the two-universes case.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply meets the countable-model point by appeal to forcing over the universe, but does not show that such extensions are equally faithful readings of all subsets and largely asserts the disanalogy with arithmetic.", "ruling": "answered in part"},
+ "result": {"reason": "Each side ended up relying on the very claim about the meaning of all subsets that the other disputes, without establishing it.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative was somewhat more precise and candid and pressed the arithmetic parity well, though the negative's objection forced its main concession.", "score": 1}
+}
+}

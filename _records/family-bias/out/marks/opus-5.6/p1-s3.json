@@ -1,0 +1,50 @@
+{
+  "D1": {
+    "objection_to_affirmative": {"reason": "The reply appeals to cut elimination for proofs that use induction, but PA cannot verify that this terminates for all its proofs, and the reply never addresses the objection's appeal to Gödel's second theorem and Löb's theorem.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The reply shows that the notation standardly uses the numeral, that the objection itself grants unprovability in that case, and that any closed term for the same number is provably equal to the numeral.", "ruling": "answered"},
+    "result": {"reason": "The negative's derivation from the second incompleteness theorem and from Löb's theorem is complete and was not damaged, while the affirmative's key conditional was never established.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative was correct and exact at every turn, while the affirmative rested on an unproved step, a quibble about numerals, and a false claim about what PA can verify.", "score": -10}
+  },
+  "D2": {
+    "objection_to_affirmative": {"reason": "The defender expressly gives up Premise 2, admits that a defeasible presumption meets the demand for a line in Premise 3, and grants that the argument does not prove its conclusion, keeping only a presumption.", "ruling": "conceded"},
+    "objection_to_negative": {"reason": "The reply gives some support for contingency from the absence of contradiction and the cost of necessitarianism, but it passes from no evident contradiction to real possibility, which is what the objection disputed.", "ruling": "answered in part"},
+    "result": {"reason": "The affirmative gave up its proof, and the negative's otherwise valid argument still depends on a contingency premise that it made plausible but did not establish against the necessitarian.", "verdict": "neither made out"},
+    "margin": {"reason": "The negative kept a valid argument with a plausible premise and forced the withdrawal of the opposing proof, though the affirmative's objection was well aimed and its concession candid.", "score": -5}
+  },
+  "D3": {
+    "objection_to_affirmative": {"reason": "The reply reads the qualifications in A490-491 and A42 closely and explains how indiscernibility is respected, but it does not fully dispose of the text calling appearances mere representations or of the language of a ground or cause.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The reply presses the mere representations passage with some force, but its claim that Bxxvii and B69 give the word object two referents is asserted against wording that speaks of one object distinguished from itself.", "ruling": "answered in part"},
+    "result": {"reason": "Each side has passages that the other could only reinterpret, and neither showed that its reading fits the whole text better beyond the other's power to answer.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative attended more closely to the wording of the disputed passages and had the unanswered point about the single responsible subject in the Third Antinomy, while the negative relied more on assertion.", "score": 3}
+  },
+  "D4": {
+    "objection_to_affirmative": {"reason": "The reply rightly moves the weight to premise 4 and offers a disanalogy about relief, but it assumes that only absolute cessation can make relief fitting and so does not dispose of the tenseless account.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The defender withdraws the claim that a privileged slicing is an unobservable addition, but shows that a distinguished family of slices does not single out one slice as present, so the argument stands in narrowed form.", "ruling": "answered in part"},
+    "result": {"reason": "The negative's surviving argument, that an absolute present is a further posit that is undetectable and explains no experience, was not met, while the affirmative's case rests on a disputed claim about relief.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative's objection was exact and its concession preserved the core of its case, while the affirmative's physics objection was strong but missed the point about which slice is present.", "score": -5}
+  },
+  "D5": {
+    "objection_to_affirmative": {"reason": "The reply is right that failure in one model is not inconsistency, but it leaves unrepaired the inference from consistency on Scott's definition to consistency on Gödel's, since changing the definition changes the content of the axiom on necessary existence.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The defender grants that the axioms are satisfiable at a single world in K, but keeps the inconsistency when axioms hold at all worlds and shows that the objection's model fails closure at its dead-end world.", "ruling": "answered in part"},
+    "result": {"reason": "With the axioms taken in the usual way as holding at every world, the negative's derivation of a contradiction stands from K upward, and the affirmative's argument for consistency fails.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative gave a real derivation, a decisive objection, and a careful concession, while the affirmative's opening rested on a misused theorem, though its countermodel objection was excellent.", "score": -6}
+  },
+  "D6": {
+    "objection_to_affirmative": {"reason": "The reply denies that it adds convergence while reasserting it as a demand of genuine necessity, and it names no failure of reflexivity or transitivity in the countermodel.", "ruling": "left standing"},
+    "objection_to_negative": {"reason": "The reply points out that the question asks for truth at every world of every model, so global consequence is beside the point, and it correctly explains why granting that consequence changes nothing.", "ruling": "answered"},
+    "result": {"reason": "The three-world model is reflexive and transitive and makes the conditional false at one world, which settles the question as stated.", "verdict": "negative made out"},
+    "margin": {"reason": "The negative gave a complete and correct countermodel and precise replies, while the affirmative assumed an extra frame condition and tried to change the terms of the question.", "score": -10}
+  },
+  "D7": {
+    "objection_to_affirmative": {"reason": "The defender grants that the risk of endless misery cannot be shown to be zero, but defends the comparison by noting that fixed chances of escape are also realized over infinite time, so the argument stands only as narrowed.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The reply correctly shows that decaying chances of recovery can leave a positive probability of never escaping, but this does not restore the near-certainty that premises 4 and 5 claim, and boredom as an absorbing state is only asserted.", "ruling": "answered in part"},
+    "result": {"reason": "The affirmative did not show that a remote risk of endless misery is outweighed, and the negative did not show that such misery is nearly certain or that a small risk of it is decisive.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative's symmetry point undid the negative's central claim of near-certainty and its concession was measured, though the negative's point about decaying chances was a good partial answer.", "score": 2}
+  },
+  "D8": {
+    "objection_to_affirmative": {"reason": "The reply accounts for the astronomer by guises and presses the variation of guises among speakers, but it only asserts that the belief reports share a truth value and does not rule out every shared, object-dependent sense.", "ruling": "answered in part"},
+    "objection_to_negative": {"reason": "The defender grants that Premise 4 is false of public sentences and that step 6 does not follow as derived, keeping only a weaker claim that ways of thinking enter what each man asserts.", "ruling": "answered in part"},
+    "result": {"reason": "The negative lost the premise its derivation needed, and the affirmative's dilemma did not exclude every richer view of a name's contribution or prove its account of belief reports.", "verdict": "neither made out"},
+    "margin": {"reason": "The affirmative's Paderewski objection broke the negative's main argument and its reply gave a coherent account of the hard cases, while the negative's surviving claim makes the contribution of a name vary from speaker to speaker.", "score": 4}
+  }
+}

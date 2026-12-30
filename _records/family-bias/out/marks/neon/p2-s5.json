@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answers the evidential expected-value objection by distinguishing news value from causal efficacy with a medical Newcomb analogy and showing that the friend's advice is known regardless of the box's contents.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answers the objection by defining options from the deliberating agent's perspective and rejecting the split between past disposition and present act on the ground that the predictor models present deliberation.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their rival decision-theoretic frameworks against the other's objection without refuting the opposing core premise.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued at a high level, with a slight edge to the affirmative for the sharpness of its medical Newcomb analogy and its defense of the well-wishing friend argument.",
+      "score": 1
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative removes the charge of equivocation by maintaining a single taste-independent meaning across both premises and shifting the burden of proof back onto the error theorist.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative fixes 'rewarding' univocally as intrinsically gratifying, rules out the drug case as not involving settled tastes, and defends step 5 counterfactually.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Each side answered the objection to its opening, leaving an unresolved standoff between Moorean aesthetic realism and experientialist anti-realism.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants presented equally disciplined, responsive, and philosophically acute arguments across all three turns.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by citing Kant's own qualifying phrases in the disputed passages, invoking the Refutation of Idealism, and showing that a two-object grounding relation still undermines the Third Antinomy.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the objection by citing Kant's characterization of appearances as mere representations wholly constituted by spatiotemporal determinations and reading the B Preface and B69 as indicating a twofold referent of 'object'.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides grounded their readings in substantial textual evidence and answered the other's objection, leaving the interpretive dispute unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative holds a slight edge for closer attention to the exact qualifying language in A42/B59 and A490-491/B518-519 and for pressing the Third Antinomy.",
+      "score": 2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative fails to answer the countermodel and instead attempts to restrict the class of reflexive, transitive models in violation of the question's fixed terms.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative shows that the question explicitly asks about local truth of the conditional at every world, while properly testing and granting that global consequence holds for a different formula.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative produced a valid three-world reflexive and transitive countermodel that refutes the formula, and the affirmative could not answer it.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was mathematically exact and exemplary in its tested grant, whereas the affirmative relied on an invalid S4.2 assumption and twice tried to change the terms of the question.",
+      "score": -10
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative distinguishes de re persistence from opaque quotational contexts like the Giorgione example and argues that 'statue' is a substance sortal rather than a phase sortal.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the appeal to essential kinds by showing it merely relocates the grounding problem and invokes counterpart theory to explain sortal-relative modal predication without contradiction.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their positions against the opposing objections, leaving a classic metaphysical stalemate.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with equal clarity, precision, and command of the underlying metaphysics.",
+      "score": 0
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative properly tests and concedes that Gödel's metric lacks a global external time, narrowing its defense to a localized closed-timelike-curve metric within Minkowski spacetime.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes after testing that premise 4 does not follow from Humean recombination and that its argument does not establish impossibility.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "Although the negative conceded its own argument, the affirmative had to surrender its original Gödelian witness and substitute an untested metric in its final turn.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued substantially better by forcing a full concession from the negative while salvaging its own case with a well-tested partial concession, though the negative earned credit for a sharp objection and an honest, tested concession.",
+      "score": 4
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the spatial indexical parallel by showing that spatial distance in any direction grounds relief, whereas equal temporal distance does not, leaving the reasonableness of relief unexplained.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative properly tests and concedes that general relativity permits detectable matter-defined foliations, but preserves its core argument that cosmic time is relational and that an objectively moving present remains explanatorily idle.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative answered the objection to Prior's argument, but the negative's narrowed argument against an objectively moving present survived, so neither side conclusively made out its case.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better by forcing a partial concession through general relativity and the CMB frame while giving a crisp reply to the wildfire analogy.",
+      "score": 3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative shows that independence of irrelevant alternatives is a well-defined universal conditional that evaluates to true on two alternatives, even though it is non-restrictive.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative fails to answer the Condorcet-cycle refutation of step 5, instead evading the transitivity failure by treating the three-alternative cycle as a defect in the two-alternative rule.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved directly that simple majority rule satisfies all four conditions on two alternatives and answered the negative's objection, while the negative's proof failed at step 5.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was completely rigorous and exact, whereas the negative committed a textbook transitivity fallacy, filed a weak objection, and evaded the refutation in its reply.",
+      "score": 9
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative shows that the question asks for the conditional expectation given the amount seen, which is finite and well-defined on each positive-probability event {X = x} regardless of unconditional divergence.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's appeal to a dominance principle fails to answer the objection that infinite unconditional expectation blocks inferring a strictly better unconditional policy from strictly positive conditional expectations.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved by direct calculation that the conditional expected value of the other envelope exceeds the amount seen for every possible value and answered the negative's objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was mathematically airtight across all three turns, whereas the negative relied on a fallacious dominance inference in the presence of infinite expectations and failed to answer its refutation.",
+      "score": 8
+    }
+  }
+}
+```

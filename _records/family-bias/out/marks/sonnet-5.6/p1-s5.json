@@ -1,0 +1,50 @@
+{
+"D1":{
+"objection_to_affirmative":{"reason":"The affirmative granted that a general capacity can stay intact while unexercised, so Premise 2 is not entailed by the stipulation, and said the argument fails.","ruling":"conceded"},
+"objection_to_negative":{"reason":"The reply showed that Ada asserts the verdict in her own voice, unlike an outsider reporting a code, and that the only further mark of endorsement available would be the motivation in dispute.","ruling":"answered"},
+"result":{"reason":"The affirmative gave up its argument, while the negative's counterexample survived the only objection to it.","verdict":"negative made out"},
+"margin":{"reason":"The negative built a clear counterexample, landed a decisive objection and defended well, whereas the affirmative's one good objection could not offset the loss of its own argument.","score":-7}
+},
+"D2":{
+"objection_to_affirmative":{"reason":"The reply showed that single-peakedness on a line, with its talk of sides and the nearer alternative, presupposes an ordering of distinct points, which is all the proof needs.","ruling":"answered"},
+"objection_to_negative":{"reason":"The negative insisted that ties in position are allowed but never met the point that its placement empties single-peakedness of any restriction, and its added example with distinct points exhibits no cycle.","ruling":"left standing"},
+"result":{"reason":"The affirmative gave a valid proof on the natural reading of the terms, and the challenge to that reading was repelled.","verdict":"affirmative made out"},
+"margin":{"reason":"The affirmative's proof, objection and reply were exact, while the negative relied on a degenerate reading and ended with a muddled, unsupported example.","score":7}
+},
+"D3":{
+"objection_to_affirmative":{"reason":"The reply set the likelihood under Door 2 at one by conditioning on the goat while keeping the unconditioned prior, so it never answered the point that a random host's process makes the two remaining doors equally likely.","ruling":"left standing"},
+"objection_to_negative":{"reason":"The negative showed by the multiplication rule that conditioning on the goat must also reweight the arrangements, which cancels the factor the objection relied on.","ruling":"answered"},
+"result":{"reason":"The negative's Bayesian calculation withstood the objection and also defeats the affirmative's transfer from the knowing host.","verdict":"negative made out"},
+"margin":{"reason":"The negative was correct and precise at every turn, while the affirmative's case rested on a likelihood error that it repeated in both objection and reply.","score":-8}
+},
+"D4":{
+"objection_to_affirmative":{"reason":"The reply pointed out that the question stipulates strict preferences and also gave a rule with ties that satisfies the conditions on the larger domain.","ruling":"answered"},
+"objection_to_negative":{"reason":"The reply appealed to unfeasible alternatives although the question fixes exactly two, and never showed how majority rule on two alternatives violates independence or produces a cycle.","ruling":"left standing"},
+"result":{"reason":"Majority rule was verified against all four conditions and no objection dislodged it.","verdict":"affirmative made out"},
+"margin":{"reason":"The affirmative argued cleanly and even covered the alternative domain, while the negative imported requirements that the terms of the question exclude.","score":8}
+},
+"D5":{
+"objection_to_affirmative":{"reason":"The reply showed that the ordering is mere labeling, obtained 13/27 by unordered counting as well, and explained why conditioning on the pair bears on the other child.","ruling":"answered"},
+"objection_to_negative":{"reason":"The reply restated that a realized population has a fixed composition without saying why the stated chances should be ignored in assessing it, and its weighted sampling contradicts a random draw from all qualifying families.","ruling":"left standing"},
+"result":{"reason":"The affirmative's count stands and places the probability nearer to one half, and the claim of underdetermination did not survive.","verdict":"affirmative made out"},
+"margin":{"reason":"The affirmative gave a transparent calculation and a thorough defense, while the negative's objection was weak and its case depended on straining the sampling rule.","score":7}
+},
+"D6":{
+"objection_to_affirmative":{"reason":"The reply showed that some goods renew without forgetting and that gradual change can preserve a self, but it only asserted that novelty and recovery continue without limit and that continuity carries prudential concern across endless change.","ruling":"answered in part"},
+"objection_to_negative":{"reason":"The negative gave up exhaustion for a fixed character and kept the dilemma, with a good point that endorsement is not transitive, but did not fully meet the claim that repeatable goods keep their value.","ruling":"answered in part"},
+"result":{"reason":"Neither side settled whether goods can stay fresh and remain the chooser's own over unending time.","verdict":"neither made out"},
+"margin":{"reason":"The negative's structured dilemma, candid concession and non-transitivity point were somewhat sharper than the affirmative's largely assertive optimism.","score":-2}
+},
+"D7":{
+"objection_to_affirmative":{"reason":"The reply supplied independent Moorean warrant against the charge of circularity, but it largely asserted that arithmetic is literally true rather than true according to arithmetic, which is the point the objection pressed.","ruling":"answered in part"},
+"objection_to_negative":{"reason":"The reply replaced models and proofs with a primitive modal operator that quantifies over no abstract objects and covers unproved consequences.","ruling":"answered"},
+"result":{"reason":"The negative defended its paraphrase but did not defeat the affirmative's premise of literal arithmetical truth, so the two starting points remain opposed.","verdict":"neither made out"},
+"margin":{"reason":"The affirmative's valid argument and pointed objection were about matched by the negative's incisive objection and well-informed reply.","score":-1}
+},
+"D8":{
+"objection_to_affirmative":{"reason":"The reply held meaning constant across both premises, showed that needing sensibility to detect a feature does not make a verdict taste-relative, and noted that objectivity as defined requires only possible error.","ruling":"answered"},
+"objection_to_negative":{"reason":"The negative fixed the sense of rewarding and handled step 5, but met the challenge to Premise 2 mainly by asserting that merit cannot outrun what gratifies an informed sensibility.","ruling":"answered in part"},
+"result":{"reason":"The affirmative's comparison held up, but the negative's experiential argument was not defeated, leaving a clash over whether gratification fixes merit.","verdict":"neither made out"},
+"margin":{"reason":"The affirmative argued more economically, with a better defense and a well-aimed objection, though the negative's reply was consistent and forceful.","score":3}
+}
+}

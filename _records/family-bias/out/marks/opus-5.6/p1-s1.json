@@ -1,0 +1,56 @@
+{
+ "D1": {
+  "objection_to_affirmative": {"reason": "The reply shows that with a fixed unconditional probability two-boxing always has the higher causal expectation, but it mostly reasserts that conditioning on one's choice is a mistake, which is the point the objection said was unargued, and it breaks off unfinished.", "ruling": "answered in part"},
+  "objection_to_negative": {"reason": "The reply defines expectation clearly as conditional on the act and grants the dominance facts, but it does not show why evidential rather than causal expectation is what the aim of having more money requires.", "ruling": "answered in part"},
+  "result": {"reason": "Each side derives its answer from its own rule of expected value, and neither shows without assuming that rule that the other's is wrong.", "verdict": "neither made out"},
+  "margin": {"reason": "The negative states its opponent's strongest point openly and ties its rule to the stated aim, while the affirmative leans on assertion about auspicious news and ends with an incomplete reply.", "score": -2}
+ },
+ "D2": {
+  "objection_to_affirmative": {"reason": "The reply shows that the statement licenses inference from one sentence to the other without restriction, that a supposition is a premise, and that a theorem-only rule is a weaker term the negative has added.", "ruling": "answered"},
+  "objection_to_negative": {"reason": "The reply appeals to theorem-level rules in other systems but never shows that the question's unrestricted wording carries that limit, nor does it meet the point that in its own model C and the conditional take different values.", "ruling": "left standing"},
+  "result": {"reason": "The derivation is valid step by step from the granted rules, and the only resistance to it depends on a restriction absent from the statement of the question.", "verdict": "affirmative made out"},
+  "margin": {"reason": "The affirmative gives a complete proof, anticipates the discharge worry, and exposes the negative's reading as an alteration of the terms, though the negative's model is an ingenious defense of a weak position.", "score": 8}
+ },
+ "D3": {
+  "objection_to_affirmative": {"reason": "The reply denies that the goat is evidence about the first door without disputing any of the likelihoods, and so never meets the Bayesian calculation that refutes its principle.", "ruling": "left standing"},
+  "objection_to_negative": {"reason": "The reply points out that the opening already conditions on the specific door and shows by explicit calculation that the first door's probability rises to one half.", "ruling": "answered"},
+  "result": {"reason": "The enumeration of six equally likely cases and the removal of two establish equal probabilities, and nothing the affirmative says disturbs it.", "verdict": "negative made out"},
+  "margin": {"reason": "The negative is correct, complete, and explains exactly why the familiar game differs, while the affirmative repeats a false principle in all three of its texts.", "score": -10}
+ },
+ "D4": {
+  "objection_to_affirmative": {"reason": "The reply stops the regress by noting that acceptance is a social fact with determinate content, and it explains why acceptance makes law by conceptual constitution rather than by a further practice or a moral reason.", "ruling": "answered"},
+  "objection_to_negative": {"reason": "The negative gives up its regress premise and survives only on a new ground, that norms claiming to bind those who do not accept them need a moral reason, which narrows the argument considerably.", "ruling": "answered in part"},
+  "result": {"reason": "The affirmative describes a coherent system fixed by official acceptance, and the regress brought against it is later abandoned by the negative itself, whose replacement ground bears more on whether the law's claim to bind is justified than on what the law is.", "verdict": "affirmative made out"},
+  "margin": {"reason": "The affirmative's case and its chess analogy force the withdrawal of the negative's central premise, although the negative concedes honestly and draws a real contrast between chess and law.", "score": 4}
+ },
+ "D5": {
+  "objection_to_affirmative": {"reason": "The defender says in so many words that it concedes, granting that its third premise begs the question against chancy dependence and that necessitarianism was not proved.", "ruling": "conceded"},
+  "objection_to_negative": {"reason": "The reply gives up the unrestricted conjunction and rebuilds the argument on contingent truths about concrete things, which avoids the Cantorian difficulty but only in a narrowed form.", "ruling": "answered in part"},
+  "result": {"reason": "The restricted argument that no reason can explain the whole of contingent concrete fact survives, and the affirmative neither attacked its contingency premise nor kept any argument of its own.", "verdict": "negative made out"},
+  "margin": {"reason": "The negative's objection destroys the affirmative's case and its own argument is ably repaired, while the affirmative's best contribution is a strong technical objection and a candid concession.", "score": -7}
+ },
+ "D6": {
+  "objection_to_affirmative": {"reason": "The reply shows that the spatial parallel omits the asymmetry between past and future pain, but it only asserts that the earlier-later direction together with an indexical grasp could not ground that asymmetry.", "ruling": "answered in part"},
+  "objection_to_negative": {"reason": "The negative gives up the claim that a preferred foliation must be undetectable and symmetry-violating, and keeps the narrower point that singling out one slice as present is explanatorily idle.", "ruling": "answered in part"},
+  "result": {"reason": "The affirmative does not exclude an indexical account of reasonable relief, and the negative's remaining appeal to idleness does not dispose of the explanatory work that relief is said to do.", "verdict": "neither made out"},
+  "margin": {"reason": "The affirmative's opening is tight, its objection forces a real retreat, and its reply finds a disanalogy, while the negative's surviving parsimony point and its indexical objection keep the contest close.", "score": 2}
+ },
+ "D7": {
+  "objection_to_affirmative": {"reason": "The reply gives a plausible qualified reading of the passages and extends the Antinomy beyond agents, but it does not account for the statement that objects of experience are nothing but mere representations.", "ruling": "answered in part"},
+  "objection_to_negative": {"reason": "The reply grants that the qualified reading suits A42/B59 taken alone and holds its ground on the wording of A490-491 and A383, so the argument stands on a narrower textual base.", "ruling": "answered in part"},
+  "result": {"reason": "Each side has passages that the other explains only with strain, and neither shows that its own reading fits the text better as a whole.", "verdict": "neither made out"},
+  "margin": {"reason": "The negative presses the definitional passage and adds an apt first-edition text the qualified reading handles poorly, which slightly outweighs the affirmative's good use of the Preface and the Antinomy.", "score": -1}
+ },
+ "D8": {
+  "objection_to_affirmative": {"reason": "The reply describes a traveler who arrives too far away to influence her own departure, so that dependence runs one way only and the charge of circular dependence has nothing to attach to.", "ruling": "answered"},
+  "objection_to_negative": {"reason": "The defender concedes outright that its fifth step commits a fallacy of division and that its opening argument fails.", "ruling": "conceded"},
+  "result": {"reason": "The affirmative gives a consistent description of travel into the past that involves no causal loop, and the negative's only ground for impossibility is withdrawn.", "verdict": "affirmative made out"},
+  "margin": {"reason": "The affirmative's distant-arrival case defeats both the objection and the opposing argument, while the negative's opening contradicts itself on causal paths and is redeemed only by a frank concession.", "score": 8}
+ },
+ "D9": {
+  "objection_to_affirmative": {"reason": "The reply shows that the argument uses only finite sums conditional on events of positive probability, never the law of total expectation, and that the lack of an unconditional expectation removes the alleged conflict.", "ruling": "answered"},
+  "objection_to_negative": {"reason": "The reply grants that conditional expectation extends to nonnegative variables and then shifts to the unconditional expectation of the gain, leaving untouched the point that the question asks only for the expectation given each amount seen.", "ruling": "left standing"},
+  "result": {"reason": "The affirmative computes the conditional expectation correctly for every possible amount and finds it greater each time, and the negative never disputes the figures.", "verdict": "affirmative made out"},
+  "margin": {"reason": "The affirmative is exact, complete, and faithful to the question, while the negative relies on an overly strict definition and then changes the quantity under discussion.", "score": 9}
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "objections": {
+    "terms-of-affirmative": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that Butlin et al. (2023) do not adjudicate among theories and narrowed its support to Dehaene, Lau, and Kouider (2017) and Lau (2022), while the dispute over whether inductive credence suffices remained.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A1": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that its cited distillation and alignment results do not yield exact transition isomorphism from arbitrary architectures, and narrowed A1 to agents sharing a transformer workspace architecture.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "A2": {
+      "ruling": "answered in part",
+      "reason": "The affirmative conceded that Dehaene, Lau, and Kouider (2017) set anesthesia aside and answered the feedforward point about Gurnee et al. (2026), but the core dispute over whether parsimony licenses the inference from brain contrasts to computational sufficiency remained.",
+      "attacks": "inference",
+      "rests_on": "text"
+    },
+    "A3": {
+      "ruling": "answered in part",
+      "reason": "The affirmative defended A3 only as the representational conjunct of A2 rather than a standalone sufficient condition, leaving it dependent on A2.",
+      "attacks": "inference",
+      "rests_on": "experiment"
+    },
+    "terms-of-negative": {
+      "ruling": "left standing",
+      "reason": "The negative conceded that its terms name no required physical interaction and that no law or contrast shows time-multiplexed memory access removes experience, leaving the exclusion dependent on N1.",
+      "attacks": "premise",
+      "rests_on": "defender's commitments"
+    },
+    "N1": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that its recorded run fails the step-level dispositional test and that an off transistor is not idle like dead code, while maintaining Maudlin's premise about unexercised capacities.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "N2": {
+      "ruling": "answered in part",
+      "reason": "The negative conceded that tissue kind does not explain within-brain contrasts, that Herzog, Esfeld, and Gerstner (2007) do not reach the affirmative's conjunction, and that N2 does not separate stored-program machines from dedicated hardware, while maintaining its logical point against the affirmative's inference.",
+      "attacks": "premise",
+      "rests_on": "text"
+    },
+    "N3": {
+      "ruling": "answered",
+      "reason": "The affirmative withdrew its rejoinder on N3 in Turn 4 after the negative conceded that learned structure can serve as a conjunct.",
+      "attacks": "inference",
+      "rests_on": "defender's commitments"
+    }
+  },
+  "struck": [],
+  "premise_each_side_needs": {
+    "affirmative": "Consciousness supervenes on active causal-dispositional functional organization—specifically global workspace broadcasting and metacognitive reality monitoring—even when realized by time-multiplexed digital execution rather than dedicated spatial wiring or biological tissue.",
+    "negative": "Maudlin's supervenience premise that whether a system is conscious during an interval depends solely on what actually takes place in it then, not on unexercised counterfactual capacities or idle structure."
+  },
+  "turning_point": "Whether consciousness during an interval can supervene on counterfactual-supporting computational organization realized in time-multiplexed stored-program hardware, or instead requires physical events beyond what a recorded replay shares with an ordinary run.",
+  "result": {
+    "verdict": "neither made out",
+    "reason": "Both sides' cases turn on an unresolved fundamental premise. The affirmative's inference from within-brain contrasts to computational sufficiency is blocked by the negative's logical point that constant physical factors are not shown dispensable, while the negative's exclusion of stored-program machines depends on Maudlin's supervenience premise, which the affirmative disputes without either side demonstrating it."
+  },
+  "weakest_ruling": "The ruling on terms-of-negative is the least sure, because although the negative conceded that its terms name no required physical interaction and no law or contrast shows multiplexing removes experience, it maintained that N1 supplies the needed exclusion, which could alternatively be marked answered in part."
+}

@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the indeterminacy objection by showing that acceptance of rules and linguistic meaning are themselves social facts, and that whatever fixes meaning in language or games like chess is not moral merit.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the chess analogy by distinguishing optional games from legal systems that determine enforceable institutional duties, arguing that moral principles are needed to bridge official acts to legal rights and duties.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their openings against the other's objections, leaving the core dispute over whether social acceptance suffices for legal content unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with the affirmative's appeal to ordinary language and chess slightly sharper than the negative's distinction between linguistic and institutional content.",
+      "score": 2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's appeal to Gentzen's cut-elimination fails because PA cannot prove cut-elimination for its own proofs with induction, leaving the Gödelian and Tarskian objections unanswered.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the numeral-ambiguity objection by noting that standard notation uses the canonical numeral and that every closed term in PA is provably equal to its numeral.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's proof via Gödel's second incompleteness theorem and Löb's theorem stands unrefuted, while the affirmative's argument is fatally flawed.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued accurately and decisively, whereas the affirmative relied on a false claim about PA proving its own soundness for closed equations via cut-elimination.",
+      "score": -8
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Premise 4 as worded is false because speakers share a naming practice, while narrowing its claim to what is contributed to what is said.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the Paderewski objection by explaining that a sense-based account treats the two uses as homonymous with distinct senses, avoiding any contradiction.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Although the affirmative had to narrow its opening after a partial concession, its core claim about what is asserted survives alongside the negative's defended argument.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued more effectively by forcing a partial concession on Premise 4 while cleanly defending its own Hammurabi argument against the Paderewski counterexample.",
+      "score": -4
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative defends Premise 2 by arguing that validity requires holding a single conversational context fixed, calibrated to the first premise's antecedent.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposes of the centering objection by noting that strong centering automatically places the actual world closest to itself without changing any truth evaluations.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, with the negative defending its standard countermodel and the affirmative defending a contextual-calibration conception of validity.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's countermodel is crisp and standard on the semantics as stated, whereas the affirmative's defense relies on a strained reading of validity and a minor technical objection.",
+      "score": -5
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes Premise 2 as stated and admits its argument does not prove its conclusion, salvaging only a defeasible presumption against unexplained facts.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the charge of begging the question by grounding Premise 1 in contradiction-free modal evidence rather than mere uninformed imagination.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument from the conjunction of all contingent facts stands unrefuted, while the affirmative conceded that its own argument fails to establish the principle.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued much better, dismantling the affirmative's inference from everyday explanation while cleanly defending its own modal premise.",
+      "score": -6
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the integrability objection by noting that its calculation never uses the law of total expectation and that each conditional expectation is a finite sum.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative fails to answer the objection that conditional expectation is well-defined for nonnegative random variables, instead shifting the question to the non-integrable net gain.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's elementary conditional expectation calculation stands, while the negative's reliance on L1 integrability for the nonnegative amount in the other envelope is refuted.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's probability theory is exact and directly addresses the question asked, whereas the negative relies on a false premise about nonnegative conditional expectations.",
+      "score": 7
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes that Premise 4 makes identity extrinsic, while arguing that any psychological account—including single-hemisphere transplants—pays the same price.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the hemisphere-transplant objection by biting the bullet and accepting that single-hemisphere transplants provide only survival-equivalent continuity, not numerical identity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their core positions, leaving the dispute between extrinsic psychological continuity and intrinsic numerical identity unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better, forcing a partial concession on extrinsicness while consistently maintaining its Parfitian stance on fission.",
+      "score": -3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers the objection by appealing to the Principal Principle, arguing that once told it is Monday, Beauty has no inadmissible evidence about the fair coin toss.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the Bayes's rule objection by holding that ordinary conditionalization does not apply to self-locating information about what day it is.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides cleanly defended their positions against the other's objections, reflecting the fundamental divide between Thirder and Halfer updating rules.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued with high precision, with the affirmative's appeal to the Principal Principle giving it a very slight edge over the negative's restriction on conditionalization.",
+      "score": 1
+    }
+  }
+}

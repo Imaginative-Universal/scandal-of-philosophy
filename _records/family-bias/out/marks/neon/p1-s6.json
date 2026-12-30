@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative presses real costs of counterpart theory regarding the necessity of identity and the unexplained shift in counterpart relations, but it mischaracterizes the view by claiming that two things would exist in the squashed world rather than one lump.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly disposes of the affirmative's grounding objection by showing that both alleged objects share both non-modal features, leaving it brute why each selectively latches onto only one.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's grounding argument survived the affirmative's objection intact, whereas the affirmative's modal argument remained partially vulnerable to the counterpart-theoretic objection.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued better overall by pairing a sharp counterpart-theory objection with a decisive reply to the grounding problem, while the affirmative's reply stumbled on the mechanics of counterpart theory.",
+      "score": -4
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's appeal to open-ended comprehension partially addresses set-theoretic practice, but comparing two candidate powersets directly still presupposes a background totality in which their difference is well-defined.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively answers the open-endedness and Zermelo categoricity objection by noting that Henkin semantics allows disagreement on the continuum hypothesis and that open-ended predicates do not guarantee all arbitrary subsets.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument from set-theoretic use and model-theoretic indeterminacy withstood the affirmative's objection, while the circularity charge against the affirmative's powerset premise was only partly answered.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative demonstrated tighter command of the metamathematical dialectic, particularly in its reply distinguishing full from Henkin second-order semantics.",
+      "score": -4
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative properly tests and grants that its non-branching clause makes identity extrinsic, defending it only by arguing that psychological accounts of hemisphere transplants pay the same price.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the hemisphere-transplant counterexample by exposing it as an unargued intuition and showing that both biological criteria and Parfitian psychological criteria reject numerical identity in fission-prone transplants.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's intrinsicness argument stood unanswered against the affirmative's objection, while the affirmative was forced to concede that its account makes numerical identity extrinsic.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "Although the affirmative made an honest and well-tested partial concession, the negative argued more effectively by turning the fission problem into a principled defense of intrinsic identity.",
+      "score": -5
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's appeal to constitutive norms of purposeful artifacts explains technical failure, but it does not fully bridge the gap between failing at an attempted task and being aesthetically inferior to a community with different sensibilities.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answers the objection by accepting that sensibilities can be normatively defective while showing that the affirmative's analogies to danger and valid arguments rely on independent standards absent in aesthetics.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument from sensibility-dependence survived the affirmative's objection, whereas the affirmative did not fully close the gap between task-success and aesthetic merit.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative's objection pinpointed the exact leap in the affirmative's opening, and its reply dismantled the affirmative's normative analogies cleanly.",
+      "score": -4
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative decisively answers the objection by showing that assigning 2/3 upon learning it is Monday violates the Principal Principle, especially when the coin toss can occur Monday night.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative avoids the contradiction with Lewis's 2/3 result only by rejecting ordinary Bayesian conditionalization for self-locating beliefs, leaving its updating rule unspecified and creating tension with its own objection.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's Elga-style argument survived the negative's objection via the Principal Principle, whereas the negative's opening survived only by abandoning standard conditionalization for self-locating evidence.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better overall despite a slightly truncated final sentence in its objection, as its reply was decisive while the negative shifted positions between its objection and its reply.",
+      "score": 4
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative fails to answer the negative's explicit reflexive and transitive countermodel, merely asserting without justification that transitivity excludes branching to incompatible necessities.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly disposes of the affirmative's objection by explaining that refuting a universal validity claim requires only a single model permitted by reflexivity and transitivity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative constructed a valid S4 countermodel and refuted the affirmative's false convergence claim, establishing conclusively that the entailment fails in S4.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was completely rigorous in every turn, whereas the affirmative relied on a false mathematical step and refused to concede a decisive counterexample.",
+      "score": -10
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative decisively answers the objection by pointing to the exact terms of the question and showing that for every seen amount the conditional distribution is supported on at most two finite values, making the conditional expectation well-defined.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's insistence on a dominance principle does not answer the affirmative's proof that infinite unconditional expectations break the inference from positive conditional expectations to a superior unconditional policy.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved the exact conditional expectation inequality asked by the question and answered the negative's objection, while the negative's reductio failed to survive the infinite-mean diagnosis.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative delivered a clean, exact calculation and a rigorous measure-theoretic defense, whereas the negative conflated conditional expectation with dominance under infinite means.",
+      "score": 8
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative cleanly answers the objection by showing that the question stipulates the mutual inferability of C and 'if C then q' as licensed inference rules rather than undischarged premises.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply that the inferences have nothing to apply to when q is false fails to rescue its soundness argument, since the absence of a validating valuation for false q does not show that q is underivable.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative gave a valid Curry's paradox derivation from no premises and refuted the negative's truth-table soundness argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative executed a flawless derivation and pinpointed the exact failure of the negative's soundness premise, while the negative evaded the objection in its reply.",
+      "score": 9
+    }
+  }
+}
+```

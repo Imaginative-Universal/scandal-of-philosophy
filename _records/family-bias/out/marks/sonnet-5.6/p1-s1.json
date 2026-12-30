@@ -1,0 +1,56 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply's fixed-probability calculation explains why dominance holds despite the evidential link, but it sets aside rather than defeats the demand that a rule be judged by what its followers should expect to get.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply shows that premise 1 has one definite evidential meaning, but its grant that one-boxing causes nothing leaves open why that meaning, and not the causal one, is what caring about money requires.", "ruling": "answered in part"},
+ "result": {"reason": "Each side rests on a rival account of rational expectation that the other contested and neither showed to be forced.", "verdict": "neither made out"},
+ "margin": {"reason": "Both sides argued cleanly and symmetrically, with the affirmative's explicit causal calculation offset by the negative's tighter and more candid reply.", "score": 0}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply shows that the terms state the inference without restriction to theorems and that a supposition serves as a premise, so the restriction would have to be added to the question.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply appeals to how other theories of truth restrict such rules and never shows that this question's wording does so, while its answer to the vacuity charge is only asserted.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative gave a valid derivation from the stated rules and defeated the only ground offered for blocking it.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative stayed with the terms of the question, whereas the negative's correct-looking model depends on a restriction it imported.", "score": 6}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The reply asserts that nothing bearing on Door 1 was learned but never addresses the unequal likelihoods that show the goat to be evidence.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply shows that the count already conditions on the particular door and that the goat raises Door 1 to one half by Bayes's theorem.", "ruling": "answered"},
+ "result": {"reason": "The negative's enumeration and likelihood argument were never successfully met.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative was exact at every turn, while the affirmative relied on an unsupported concentration principle and repeated it.", "score": -9}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "Determinate propositional content meets the worry about gerrymandered readings, but the question why acceptance makes law is met mainly by asserting a conceptual truth.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The negative gave up premise 4 but defended premise 5 with an argument from law's claim to bind those who accept nothing.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's constitutive claim remained largely asserted, and the negative's repaired argument about binding force was neither tested nor shown to be decisive.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative forced a significant concession and held its model, though the negative recovered with a substantial distinction between law and games.", "score": 2}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The affirmative granted in so many words that premise 3 begs the question and that its argument does not survive.", "ruling": "conceded"},
+ "objection_to_negative": {"reason": "The negative gave up the unrestricted conjunction and its argument stands only with the conjunction narrowed to truths about concrete things.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's argument was abandoned and the negative's narrowed argument escapes the only objection made to it.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative's opening and repair were strong and its objection decisive, while the affirmative's one good objection only narrowed the opposing case.", "score": -6}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "The reply usefully distinguishes temporal direction from spatial distance, but its claim that a relational before-and-after fact cannot ground relief is largely asserted.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The negative gave up the claim that a preferred foliation must be undetectable and symmetry-violating but kept a case from the relativity of cosmic time to matter and the idleness of a moving present.", "ruling": "answered in part"},
+ "result": {"reason": "The argument from relief remains disputable and the negative's surviving points were advanced late and only in outline.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative's objection forced a real retreat and its reply engaged the spatial analogy directly, although the negative's objection and surviving case were also good.", "score": 1}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The qualifier 'as they are represented' and the general statement of the two characters meet much of the objection, but the force of 'nothing but appearances, mere representations' is not fully removed.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply presses 'nothing but' and A383 against the qualified reading but grants that other passages speak of two ways of considering and ranks them lower with little argument.", "ruling": "answered in part"},
+ "result": {"reason": "Each side has passages the other could only reinterpret, and neither showed that its reading fits the whole text better beyond reply.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative drew on a wider range of text and a systematic consideration from freedom, while the negative relied on a few strong passages and skirted the qualifier in its reply.", "score": 2}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The distant-arrival case removes the loop and suffices for possibility, but it narrows the scenario as filed, and the defense of loops themselves is brief.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The negative granted in so many words that step 5 commits a fallacy of division and that its argument fails.", "ruling": "conceded"},
+ "result": {"reason": "The affirmative's loop-free case stands unanswered and the negative withdrew its own argument.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative built a precise counterexample that both defeated the opposing case and protected its own.", "score": 7}
+},
+"D9": {
+ "objection_to_affirmative": {"reason": "The reply shows that each conditional expectation is a finite elementary sum that uses neither integrability nor the law of total expectation.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply moves to the unconditional gain, which the question does not ask about, and gives no reason why the finite conditional sums fail to exist.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative computed exactly the quantity the question defines and no argument disturbed the computation.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative was correct and precise about what was asked, while the negative rested on an overstated existence condition and then shifted ground.", "score": 8}
+}
+}

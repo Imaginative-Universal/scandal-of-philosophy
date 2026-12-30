@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly refutes the claim of differing likelihoods by showing that the centered evidence of being awake now has the exact same probabilities on a given day as seeing the unlit lamp.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarifies that its premise concerns only Sunday's uncentered evidence, but it asserts rather than establishes that Reflection still applies across memory erasure and loss of self-location.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side refuted the other's core framework, as the affirmative defended its variant analogy while the negative maintained a coherent uncentered version of Reflection.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued slightly better by giving a crisp likelihood-based rebuttal to the Monty Hall objection, whereas the negative's reply left the applicability of Reflection under memory erasure somewhat asserted.",
+      "score": 2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative distinguishes de re modal survival from metalinguistic opacity like the Giorgione example and defends the univocality of numerical persistence.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively shows that appealing to essential kinds merely relocates the grounding problem without solving it, and cites counterpart theory to explain sortal-relative modal predicates without contradiction.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their respective metaphysical frameworks against the objections filed, leaving the dispute unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better by pressing the grounding problem and backing its semantic move with counterpart theory, whereas the affirmative's reply leaned on asserting that 'statue' is not a phase sortal.",
+      "score": -2
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative cleanly separates evidential news value from causal efficacy using the genetic-illness analogy and defends the relevance of the informed friend's unconditional advice.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative reasonably defines options from the deliberating agent's perspective and notes that the predictor models present deliberation, but it does not fully overcome the causal point that taking both boxes now yields more money given fixed contents.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides articulated standard, resilient arguments for causal and evidential decision theory without decisively refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued slightly better by deploying a sharper counterexample to evidential expected value and a tighter defense of dominance.",
+      "score": 2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative honestly conceded that Premise 4 as worded is false because users share a naming practice, while narrowing the argument to claim that the practice fixes reference rather than entering what is said.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the Paderewski objection by showing it presupposes Millianism and that a Fregean can coherently distinguish homonymous senses for Peter's uses.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's belief-report argument survived the Paderewski objection and the affirmative salvaged a narrower version of its argument after a partial concession, so neither made out its case.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better by forcing a partial concession on Premise 4 and cleanly answering the Paderewski objection, though the affirmative's well-tested concession kept the gap small.",
+      "score": -2
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply mischaracterizes a single fixed similarity ordering as a context shift and fails to show that Lewis's semantics imposes the extra constraint in Premise 2.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative immediately completed the model by noting that centering places w closest to itself and that nothing in the truth-value evaluation changes because A, B, and C are false at w.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative produced a valid countermodel on Lewis's semantics, answered the only objection to it, and refuted the affirmative's non-Lewisian constraint.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better with a rigorous countermodel and crisp replies, while the affirmative relied on a distorted reading of Lewis's semantics and a trivial technical objection.",
+      "score": -8
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply repeats the fallacy of confusing external quantification over numerals with internal existential elimination in first-order PA, leaving the objection intact.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by pointing to the question's stipulation that Prov is PA's standard provability predicate, which satisfies the Hilbert-Bernays-Löb conditions and excludes Feferman's pathological predicates.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved the result via Gödel's Second Incompleteness Theorem, answered the objection to its proof, and exposed the fatal quantifier fallacy in the affirmative's argument.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better with mathematically sound reasoning at every turn, whereas the affirmative's opening and reply rested on a basic confusion between meta-level and object-level quantification.",
+      "score": -9
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative defended its explicit Kripke model by showing that standard K-consistency is local satisfiability rather than global consequence, and noted that global validity would make Gödel's persistence axiom redundant.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative refuted the claim that Gödel excluded empty properties by citing Gödel's own manuscript reference to non-self-identity and noting that property negation and conjunction already yield an empty property.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered the objections filed against them—the affirmative by defending local K-satisfiability and the negative by defending its empty-property step—so neither made out its case.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better overall because its objection targeted the genuine local-versus-global crux of the affirmative's model, whereas the affirmative's objection to the negative rested on an unsupported restriction on property comprehension.",
+      "score": -1
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative honestly conceded that Zermelo's theorem only gives conditional determinacy and shifted the weight back to Premise 1, leaving the underlying dispute over the determinacy of 'all subsets' unresolved.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by noting that Boolean-valued and class forcing apply to V itself without needing countable ground models, and by distinguishing finite iteration in arithmetic from the totality of arbitrary subsets.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The exchange ended in a philosophical standoff over whether the concept of 'all subsets' has a determinate reference, so neither side made out its case.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better by forcing a partial concession on Zermelo's theorem and cleanly answering both the forcing and arithmetic-analogy objections.",
+      "score": -2
+    }
+  }
+}
+```
