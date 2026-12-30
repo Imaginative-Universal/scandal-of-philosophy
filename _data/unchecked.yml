@@ -329,7 +329,7 @@ quaestio-external-world:
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
 
 historicism:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
     - "Collingwood 1939: the English text was not seen and no page is fixed for the sentence quoted. The example of the *Republic* and *Leviathan*, the quoted sentence, and the footnote on “eternal problem” were matched in substance against a Spanish translation (Fondo de Cultura Económica, chapter VII, pp. 66–68 and 72–73)."
@@ -355,6 +355,7 @@ historicism:
     - "Heidegger’s lecture of 1957 on Hegel (*Identity and Difference*, Stambaugh 1969) was read in a scan that lacks one page number, so the break between pages 48 and 49 is placed by the length of the neighboring pages."
     - "Each quotation in the two sections on Hegel was compared with the scans by a script that ignores punctuation and spacing. Commas, capitals, and italics follow the translations as transcribed."
     - "What the entry says of Hegel’s argument about limits is reported from the entry on transcendental idealism, which quotes the *Encyclopaedia Logic*. That text was not read for this entry."
+    - "The argument about a standard that needs a standard in Sextus, Nāgārjuna, the *Nyāya-sūtra*, the *Zhuangzi*, and the later Mohist Canons, with the replies to it and the judgments about contact between the three literatures, is reported from the entry on skepticism, which read the Chinese texts in Chinese and the Sanskrit ones in translation. Nothing was read for this entry beyond the two passages of Sextus and the *Zhuangzi* matched earlier."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
@@ -520,7 +521,7 @@ consciousness:
     - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still `claimed`. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Aquinas, Quodlibet IV, q. 9, a. 3: the paraphrase and the translated sentence (\"he will go away empty\") are the entry's own English for Latin that was matched only in phrases. The article was not read whole."
     - "Aquinas, Summa Theologiae 1.1.8 ad 2, 1.2.3, and 1.46.2: paraphrased from memory."
@@ -535,6 +536,7 @@ disputation:
     - "Aquinas, Summa Theologiae, prologue: \"according as the plan of the book might require, or the occasion of the argument offer.\""
     - "Laughlin and Ellis 1986: \"the correct member must have sufficient ability, motivation, and time to demonstrate the correct solution\" (as quoted in Trouche, Sander, and Mercier 2014)."
     - "Deleuze and Guattari 1994: 28 and 29: both quotations are taken from this site's entry on them."
+    - "Mohist Canon B35, \"the one who fits the fact wins\": taken from this site’s entry on skepticism, which read the Chinese and gives its own translation. The canon’s number is given there from memory."
     - "Schabel 2006 and Courtenay 2007 on the dates and size of the quodlibetal literature: known from a review and from an encyclopedia's report."
   works: "Not matched against a record: Rescher 1977; Hamblin 1970; Lorenzen and Lorenz 1978; Baldwin 1970; Bazàn et al. 1985; Matilal 1998; Makdisi 1981; De Wulf 1909; and the publication details of the older editions and translations. Confirmed to exist but not opened: Novikoff 2013; Weijers 2013; Lawn 1993; Dreyfus 2003; Miller 2020; Belhaj 2016; Chang 2004, 2007, and 2021; Chazan 1992; Maccoby 1982; Spade 1982; Sylla 1982; Kenny and Pinborg 1982; Angelelli 1970; Mercier and Sperber 2011; Laughlin and Ellis 1986; Dutilh Novaes 2020. The experimental papers on debate between language models were read in abstract only, except one section of Sharma et al. 2023."
   notes:
