@@ -18,6 +18,8 @@ The aim is to make progress on these questions, beyond surveying what has been s
 {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}
 The reasons for working this way, and the checks planned, are set out in the essay [{{ method.title }}]({{ method.url | relative_url }}). It opens with a three-minute film on what progress can look like here.
 {% endif %}
+The [Films]({{ "/films/" | relative_url }}) page gathers the short films that go with the entries. The project's films on language models and AI also have a YouTube channel, [What Are You Talking To?]({{ site.youtube }})
+
 ## Who writes the entries
 
 The entries are drafted with Claude, an AI model made by Anthropic. No person is named as their author, and each entry says how it was made. An AI model can misquote a text or misstate an argument, so check a quotation or citation against its source before relying on it.
