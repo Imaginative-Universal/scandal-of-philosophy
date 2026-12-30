@@ -85,6 +85,7 @@
 - term: epoché
   match: ["epoché"]
   home: phenomenology#epoche
+  also: [skepticism#kinds]
   gloss: "Husserl's suspension of the ordinary assumption that the world exists. The world remains in view as it presents itself, and its existence is no longer used as a premise."
 - term: explanatory gap
   home: consciousness#gap
@@ -243,11 +244,12 @@
 - term: self-refutation
   match: ["self-refut(?:ation|ing)"]
   home: truth#grades
-  also: [language-and-truth#self-refutation, historicism#self-refutation]
+  also: [language-and-truth#self-refutation, historicism#self-refutation, skepticism#self-application]
   gloss: "The failure of a claim that is undermined by its own content, or by the act of asserting it. The three grades of the argument prove different things."
 - term: semantic externalism
   match: ["(?:semantic|content) externalism", "externalism about (?:content|meaning)", "externalist"]
   home: semantic-externalism#varieties
+  not_in: [skepticism]
   gloss: "The view that what a word or thought is about depends in part on relations to things outside the speaker, and not only on the speaker's inner states."
 - term: social justice
   match: ["social justice"]
@@ -432,3 +434,39 @@
   home: language-models#character
   also: [self-knowledge#candidates, consciousness#which-subject]
   gloss: "The character that a language model presents in conversation, with a manner and commitments of its own. One persona appears in all the conversations of a model, and the same network can present others."
+- term: suspension of judgment
+  match: ["suspension of judgment", "suspend(?:s|ed|ing)? judgment"]
+  home: skepticism#kinds
+  also: [skepticism#appearances]
+  gloss: "Affirming neither side of a question because the considerations on each side seem equally strong. For the ancient skeptics it was a state a person ends up in and not a thesis that the question cannot be answered."
+- term: Pyrrhonism
+  match: ["Pyrrhonis(?:m|ts?)", "Pyrrhonian"]
+  home: skepticism#kinds
+  gloss: "The skepticism of Pyrrho and of Sextus Empiricus, which suspends judgment on how things are by nature, goes on inquiring, and lives by how things appear."
+- term: Academic skepticism
+  match: ["Academic skepticism", "skeptical Academy"]
+  home: skepticism#appearances
+  also: [skepticism#academic]
+  gloss: "The position of Arcesilaus and Carneades, heads of Plato's Academy, who denied that anything can be grasped with certainty and acted on impressions that are persuasive and have been tested."
+- term: Agrippa's modes
+  match: ["Agrippa's (?:five )?modes", "five modes", "Agrippa's trilemma", "Münchhausen trilemma"]
+  home: skepticism#criterion-texts
+  also: [skepticism#trilemma]
+  gloss: "Five ways of producing suspension of judgment reported by Sextus Empiricus. Three of them say that any chain of grounds runs on without end, stops at an unsupported assumption, or goes in a circle."
+- term: problem of the criterion
+  match: ["problem of the criterion"]
+  home: skepticism#criterion
+  gloss: "The difficulty that a standard for settling disputes would itself have to be certified by a standard. Stated by Sextus Empiricus, by Nāgārjuna about the means of knowledge, and in the Zhuangzi about a judge."
+- term: inactivity objection
+  match: ["apraxia", "charge of inactivity", "inactivity objection"]
+  home: skepticism#apraxia
+  also: [skepticism#belief-dispute]
+  gloss: "The objection that a person who suspended judgment about everything could not act, since acting requires taking something to be the case."
+- term: great doubt
+  match: ["great doubt", "Great Doubt"]
+  home: skepticism#great-doubt
+  gloss: "In Chan and Zen practice, a doubt deliberately gathered around a phrase until it occupies the whole person. Its end is described as the collapse of the one who doubts and what is doubted."
+- term: fallibilism
+  match: ["fallibilis(?:m|t|ts)"]
+  home: skepticism#self-application
+  gloss: "The view that anything we hold, this view included, might be mistaken, and that we may hold it anyway."

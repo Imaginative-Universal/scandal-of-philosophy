@@ -5,6 +5,7 @@
 # rewords a claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
+  skepticism: Skepticism
   active-intellect: The Active Intellect
   external-world: The External World
   grounding-problem: The Grounding Problem
@@ -44,6 +45,9 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  skepticism-q1: { for: "22fb7e", label: "Can a standard be certified without a standard?", year: -300, when: "c. 300 BCE" }
+  skepticism-q2: { for: "e611e0", label: "Can one live while withholding judgment?", year: -250, when: "3rd c. BCE" }
+  skepticism-q3: { for: "cd0fb2", label: "What ends a doubt that spares nothing?", year: 1108, when: "c. 1108" }
   active-intellect-q1:
     label: "What brings an intellect from being able to understand to understanding?"
     for: "19d6ff"
@@ -203,6 +207,16 @@ questions:
     label: "What makes someone answerable for an earlier deed?"
     for: "5e5749"
 claims:
+  skepticism-c1: { for: "109b1d", label: "Suspension, denial of knowledge, and denial of facts are refuted by different things" }
+  skepticism-c2: { for: "4f0e8c", label: "A reply to one skeptical argument is usually no reply to the other four" }
+  skepticism-c3: { for: "a80d91", label: "Support among finitely many claims must stop somewhere or go in a circle" }
+  skepticism-c4: { for: "2d498a", label: "Sextus, Nāgārjuna, and the Zhuangzi state one argument about the standard, with the same replies" }
+  skepticism-c5: { for: "78ee8f", label: "Self-refutation leaves two skepticisms standing: one that asserts nothing and one held only as persuasive" }
+  skepticism-c6: { for: "303035", label: "Whether a skeptic can live by skepticism turns on what counts as belief" }
+  skepticism-c7: { for: "67add6", label: "Peirce's objection to paper doubt reaches Descartes and reaches neither Sextus nor Chan" }
+  skepticism-c8: { for: "1e9c66", label: "African and American sources have the arguments and several stances, and no suspension for tranquility" }
+  skepticism-c9: { for: "7d70f8", label: "Kant names two scandals, and the project is named for one and organized against the other" }
+  skepticism-c10: { for: "6f55f2", label: "The project's method is Carneades's and does not answer the Pyrrhonist" }
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
   active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
