@@ -222,6 +222,18 @@ connections:
   why: "Two uses of Peirce's papers of 1868: one on how a child comes to think of itself, the other on his statement that we are in thought and thoughts are not in us."
 - between: [active-intellect#two-disputes, soul-and-mind#india]
   why: "Two places where the Indian schools are set beside the European dispute about the soul, one on what shows that there is a self and the other on how many selves there are."
+- between: [skepticism#criterion-texts, disputation#judge-objection]
+  why: "The objection that a dispute needs a judge who is not a party to it, read in one place in the texts of Sextus, Nāgārjuna, and the Zhuangzi, and in the other as a limit on what a disputation can settle."
+- between: [skepticism#independent, historicism#independent]
+  why: "The same argument about a judge found in Greek and in Chinese, used in one place to ask whether the kinds of skepticism are one and in the other to ask what recurrence shows about philosophical problems."
+- between: [skepticism#self-application, truth#self-refutation]
+  why: "The charge that a universal doubt, or a relativism about truth, undoes itself. The skeptic's replies show which positions the charge reaches."
+- between: [skepticism#criterion-replies, transcendental-arguments#ancestors]
+  why: "The Nyāya reply that denying all means of knowledge cannot be established, read in one place as a reply to the regress of standards and in the other as an early argument from what the doubter presupposes."
+- between: [skepticism#induction, cause#hume]
+  why: "Hume's question how observed cases license a claim about unobserved ones, set beside Sextus and Jayarāśi in one place and beside the history of the idea of cause in the other."
+- between: [skepticism#disagreement, changing-questions#undecided]
+  why: "Lasting disagreement as an argument for suspending judgment, and the reply that philosophers who answered different questions have not disagreed."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
