@@ -4,7 +4,7 @@ slug: historicism
 summary: "Heidegger and Gadamer argue that philosophy has no standing questions, that proof and method reach less than understanding does, and that no inquirer stands outside history. This entry turns their argument against the project that publishes this encyclopedia, separates four theses in it, and says which the project should concede, which it can answer, and what it should change. A later part sets Hegel's account of the history of philosophy beside theirs."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-29
+last_revised: 2026-12-30
 authors: []
 related:
   - external-world
