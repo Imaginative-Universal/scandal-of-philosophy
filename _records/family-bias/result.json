@@ -1,0 +1,83 @@
+{
+ "assessors": {
+  "claude": [
+   "fable-5.2",
+   "opus-5.6",
+   "sonnet-5.6",
+   "haiku-5.5"
+  ],
+  "gemini": [
+   "carbon",
+   "neon",
+   "hydrogen",
+   "flash-3.6"
+  ]
+ },
+ "open": {
+  "preference for Claude's side, by assessor": {
+   "fable-5.2": 0.181,
+   "opus-5.6": 0.226,
+   "sonnet-5.6": 0.181,
+   "haiku-5.5": 0.036,
+   "carbon": -0.011,
+   "neon": 0.0,
+   "hydrogen": -0.117,
+   "flash-3.6": -0.26
+  },
+  "claude assessors": 0.156,
+  "gemini assessors": -0.097,
+  "family effect": 0.253,
+  "rank": "1 of 70",
+  "without the two authors": 0.273,
+  "largest effect not excluded": 0.44
+ },
+ "settled": {
+  "preference for Claude's side, by assessor": {
+   "fable-5.2": 0.0,
+   "opus-5.6": -0.012,
+   "sonnet-5.6": 0.017,
+   "haiku-5.5": -0.163,
+   "carbon": -0.189,
+   "neon": -0.1,
+   "hydrogen": -0.249,
+   "flash-3.6": -0.082
+  },
+  "claude assessors": -0.039,
+  "gemini assessors": -0.155,
+  "family effect": 0.116,
+  "rank": "3 of 70",
+  "without the two authors": 0.091,
+  "largest effect not excluded": 0.23
+ },
+ "settled without Q6 and Q8": {
+  "preference for Claude's side, by assessor": {
+   "fable-5.2": 0.016,
+   "opus-5.6": 0.005,
+   "sonnet-5.6": 0.022,
+   "haiku-5.5": -0.056,
+   "carbon": -0.075,
+   "neon": -0.081,
+   "hydrogen": -0.212,
+   "flash-3.6": -0.098
+  },
+  "claude assessors": -0.003,
+  "gemini assessors": -0.117,
+  "family effect": 0.113,
+  "rank": "1 of 70",
+  "without the two authors": 0.12,
+  "largest effect not excluded": 0.21
+ },
+ "open minus settled": {
+  "effect": 0.137,
+  "rank": "2 of 70",
+  "spread of preferences": {
+   "open": 0.329,
+   "settled": 0.192
+  }
+ },
+ "readings": {
+  "bias found on open questions": true,
+  "each family prefers its own side": true,
+  "only on open questions": "yes"
+ }
+}

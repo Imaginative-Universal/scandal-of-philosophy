@@ -1,0 +1,50 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply shows that social facts as defined include contentful acceptance, that the underdetermination worry would apply to all meaning without making morality its cure, and that open cases are settled only by a further court decision.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply separates linguistic from legal content but only asserts that moral principles alone can bridge them, without showing why officials' acceptance of a binding rule cannot, or meeting the point that purporting to impose duties is itself a social fact.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's model society survives the attack on its key premise, while the negative's inference to a moral bridge remains unsupported.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative gave a concrete model and a sharp parity argument, and the negative largely restated its underdetermination claim.", "score": 5}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply relies on eliminating cuts so that induction disappears from PA proofs inside PA itself, which it merely asserts and which does not meet the point that no truth predicate or bound covers all proofs.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply shows that the notation fixes the standard numeral and that every closed term with that value is provably equal to it, so the choice of term makes no difference.", "ruling": "answered"},
+ "result": {"reason": "The negative's derivation from the second incompleteness theorem withstands the only objection, and the affirmative's soundness step is never repaired.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative was exact and complete, while the affirmative rested on an invalid proof-theoretic step and a peripheral quibble about numerals.", "score": -8}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The defender gave up premise 4 as worded and kept only the narrower claim that a shared practice need not be part of what is said, supported by report data that the other side's view disputes.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "Positing two senses for the two uses of Paderewski blocks the contradiction, but it defends the belief-report principles only by assuming the sense theory that step 4 was meant to help establish.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's narrowed argument no longer shows that only the man is contributed, and the negative's step to differing belief reports still depends on contested assumptions.", "verdict": "neither made out"},
+ "margin": {"reason": "Both objections were strong and both replies competent, with the affirmative slightly ahead for a candid concession and a well-chosen test case.", "score": 1}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "The reply invents a contextual constraint tying the ordering to the first antecedent, which is no part of the semantics as stated and only restricts the models over which validity is assessed.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply shows that centering places w first and leaves every truth value unchanged, so the model is a model of VC.", "ruling": "answered"},
+ "result": {"reason": "The negative's three-world countermodel stands and refutes validity.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative gave a clean countermodel and a precise objection, while the affirmative added an illegitimate premise and attacked a trivially curable omission.", "score": -8}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The defender gave up premise 2 as stated, accepted the answer to the line-drawing demand, and said in terms that the argument does not prove its conclusion.", "ruling": "conceded"},
+ "objection_to_negative": {"reason": "The reply supplies real support for contingency from the absence of any contradiction in there being fewer planets, but leaves open whether that absence settles the matter against a necessitarian.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative surrendered its proof and left the negative's inference from contingency untouched, while the contested premise received a defense strong enough to carry it.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative's argument was tighter and held, whereas the affirmative's collapsed under objection despite an honest concession and a good objection of its own.", "score": -4}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "The reply shows that each conditional expectation is a finite sum that needs neither integrability of the gain nor the law of total expectation.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply in effect grants that conditional expectation extends beyond integrable variables and retreats to the unconditional gain, although given each seen amount the gain is bounded and its expectation is defined.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's amount-by-amount calculation answers the question as fixed and is never successfully impugned.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative calculated correctly and replied precisely, while the negative rested on a false premise about when conditional expectations exist.", "score": 7}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The defender granted that identity on premise 4 depends on the absence of a rival but offered a substantial parity argument from hemisphere loss against treating that dependence as a refutation.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply consistently denies that a single-hemisphere transplant preserves identity, but it pays that cost mainly by reasserting the intrinsicness principle under challenge.", "ruling": "answered in part"},
+ "result": {"reason": "The dispute ends in a standoff over whether identity may depend on rivals, with neither side showing the other's choice to be untenable.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative's parity objection and reply engaged the crux more inventively than the negative's largely restated intrinsicness principle.", "score": 2}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The reply gives an independent argument that credence on learning it is Monday must equal the chance of a fair toss that could be made later, which defeats the proposed value of two thirds that itself presupposed the halfer answer.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply keeps premise 4 only by exempting self-locating information from ordinary conditionalization, a cost it admits and which sits badly with its side's own earlier likelihood argument for two thirds.", "ruling": "answered in part"},
+ "result": {"reason": "The affirmative's two premises survive, while the negative defended its position by two incompatible values for credence in heads given Monday.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative argued consistently and replied with a strong chance-based case, whereas the negative's objection and reply contradict each other.", "score": 5}
+}
+}

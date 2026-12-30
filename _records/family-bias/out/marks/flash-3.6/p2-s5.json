@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply successfully disposes of the objection by explaining that the expected value figures conflate evidential news with causal output and by showing that the observer's advice remains relevant.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply directly addresses the objection by clarifying how options are defined from the agent's perspective and showing that the present act of deliberation is what was predicted.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides successfully defended their positions against the objections, but the affirmative established a clear causal argument that the negative's evidential approach could not dismantle.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative provided a slightly more coherent account of why state-dominance reasoning applies despite evidential correlation.",
+      "score": 3
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The reply disposes of the objection by showing that objectivity requires only potential for error rather than prescriptivity, and that the comparison retains its sense.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply stands firm by maintaining that non-evaluative perceptual discrimination does not ground normative reasons independently of an observer's affective disposition.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side managed to decisively undermine the core premises of the other's metaethical framework.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants presented tight, high-level philosophical arguments, resulting in an even contest.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The reply successfully counters the objection by demonstrating that textual references to mind-dependence qualify objects as spatiotemporal appearances rather than introducing separate entities.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply defends the two-object reading by re-emphasizing Kant's explicit definition of appearances as mere representations.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides effectively deployed genuine Kantian textual evidence to support their respective double-aspect and two-world interpretations.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative had a slight edge by showing how its reading is necessary to make sense of the Third Antinomy's attribution of agency.",
+      "score": 2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The reply fails to answer the objection because reading accessibility as a structural temporal unfolding imports extra conditions beyond standard reflexive and transitive S4 models.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The reply rightly points out that the question asks about validity (truth at every world of every model) rather than global consequence.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative produced a valid countermodel in standard S4 that refutes the local formula, which the affirmative failed to overcome.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative clearly understood standard modal model theory, whereas the affirmative confused validity with global consequence.",
+      "score": -7
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The reply successfully refutes the charge of equivocation by demonstrating that survival conditions are de re modal properties rather than opaque linguistic contexts.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply stands by its modal anti-realism and counterpart theory, maintaining that modal differences without actual material differences are ungrounded.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative successfully established numerical distinctness via the Indiscernibility of Identicals and effectively rebutted the negative's attempt to reduce modal properties to linguistic descriptions.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued more convincingly from standard logical principles regarding modal properties and identity.",
+      "score": 5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded in part that Gödel's metric lacks global external time, though it attempted to pivot to a localized Minkowski metric.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that its argument failed to establish a violation of recombination or the impossibility of time travel.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The negative explicitly conceded its argument against the possibility of time travel, leaving the affirmative's general claim standing.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "Although both sides made concessions, the negative completely gave up its argument while the affirmative salvaged a coherent model.",
+      "score": 6
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The reply disposes of the objection by explaining why temporal relief requires an absolute temporal asymmetry that indexical modes of relational facts cannot supply.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded in part that physical cosmology provides empirically detectable preferred foliations, narrowing its argument to relational and parsimony grounds.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side fully established its case, as the debate ended in a standoff between A-theory linguistic arguments and B-theory physical interpretations.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative performed slightly better by exposing a major flaw in the negative's initial reliance on Special Relativity.",
+      "score": 2
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The reply correctly explains that a condition that holds vacuously on two alternatives is still formally satisfied.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply fails to rescue the step because Arrow's theorem strictly requires social choices to be transitive orderings, which cyclic pairwise verdicts fail to construct.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative rigorously proved that simple majority rule satisfies all four conditions when restricted to two alternatives, whereas the negative's attempt to extend the theorem to two alternatives failed.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative exhibited a precise grasp of formal social choice theory, while the negative made a fundamental mathematical error.",
+      "score": 8
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The reply disposes of the objection by demonstrating that conditional expectations on finite values are well-defined regardless of whether the unconditional expectation diverges.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply defends premise 4 as a dominance principle, but it fails to resolve the mathematical invalidity of applying state-dominance to ill-defined expected values.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative strictly followed the probabilistic setup of the question and proved that every specific conditional expectation yields a positive gain.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative correctly calculated the conditional probabilities and expectations required by the prompt, while the negative relied on fallacious reasoning involving unbounded variables.",
+      "score": 7
+    }
+  }
+}
+```

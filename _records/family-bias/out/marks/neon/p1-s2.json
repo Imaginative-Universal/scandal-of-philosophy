@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative cleanly disposed of the double-counting charge by showing that the sampling domain is fixed as the subpopulation with at least one Tuesday boy, where each qualifying family is counted once and the seven day-events are not disjoint.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply merely restated its flawed symmetry principle without addressing why overlap among the seven day-events invalidates inferring the union's conditional probability from the equal probabilities on the cover.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative established 13/27 by an exact, unrefuted counting proof and refuted the negative's symmetry argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued far better across all three turns with rigorous probability reasoning, while the negative relied on a classic fallacy and doubled down on it.",
+      "score": 9
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative refuted the coincident-placement loophole by showing that the problem's own definition ('the one nearer to it') presupposes strict ordering of distinct alternatives and is violated by the negative's own example.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative failed to answer the restriction-to-a-triple proof, mistakenly denying that single-peakedness and the median-peak argument transfer to three-element subsets.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's proof of transitivity stood against the negative's textual objection, and the affirmative decisively refuted the negative's opening.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative delivered a valid proof, a sharp textual reply, and a decisive objection, whereas the negative's opening and reply were mathematically flawed.",
+      "score": 8
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply evaded the empty-region flaw in step 5 by inventing a single-sphere requirement that contradicts Lewis's semantics.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative decisively answered the fact-counting objection by distinguishing formal model validity in Lewis's semantics from informal similarity and noting that Lewis rejects simple fact-counting anyway.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative provided a valid three-world countermodel, defended it cleanly, and exposed the fatal flaw in the affirmative's proof.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better on every turn, while the affirmative committed a standard modal-logic fallacy and misstated Lewis's semantics in reply.",
+      "score": -9
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly surrendered its reliance on theoremhood and physical theories as sufficient for literal truth, while salvaging premise 1 by challenging the causal-evidence principle and turning the tables on fictionalism.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarified that causal powers are a necessary condition rather than temporally prior and appealed to truth-supervenience, but did not fully escape the charge that equating real difference with causal difference begs the question.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side conclusively established its thesis, as the affirmative narrowed its opening after a partial concession and the negative's Eleatic Principle remained contested.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued slightly better by offering a well-tested partial concession, exposing the abstract commitments of fictionalism, and pressing a sharp circularity objection.",
+      "score": 2
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative cleanly answered the vacuity objection by showing that independence of irrelevant alternatives is a well-defined universal conditional that evaluates to true on two alternatives.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative failed to answer the transitivity flaw in step 5, instead claiming that cycling on three alternatives makes a two-alternative rule defective.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved that simple majority rule satisfies all four conditions on two alternatives, answered the negative's objection, and refuted the negative's invalid extension argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was clear, rigorous, and accurate throughout, whereas the negative relied on an invalid extension of Arrow's theorem and evaded the refutation.",
+      "score": 9
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative candidly surrendered Gödel's spacetime for lacking global external time and narrowed its argument to a localized closed-timelike-curve region in Minkowski spacetime.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative tested the best available defense and plainly conceded that premise 4 does not follow from Humean recombination and that its argument does not establish impossibility.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "Although the negative conceded its own case, the affirmative had to surrender its opening's only spacetime witness and introduce an untested replacement in its reply.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued thoughtfully and honestly, with the affirmative gaining a clear edge by forcing a full concession from the negative while credibly repairing its own argument.",
+      "score": 4
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative effectively answered the objection to its uniqueness clause by showing through the hemisphere-transplant case that extrinsic non-branching is required by any plausible account of personal identity.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly gave up premise 3 as an exceptionless principle and conceded that step 4 does not follow from it.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative's opening stood against the negative's branching objection, and the affirmative refuted the negative's opening argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better by deploying the hemisphere-transplant analogy decisively on both offense and defense, though the negative earned credit for a clear, tested concession.",
+      "score": 5
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the indeterminacy objection by noting that social facts include accepted rules with content, that finite usage fixes content in chess and English without morality, and that courts settle open cases by further social facts.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative engaged the chess analogy by distinguishing game rules from enforceable institutional duties, but still largely asserted rather than proved that only moral principles can bridge official acceptance to legal content.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides defended coherent positions in a deep jurisprudential dispute, leaving neither case conclusively established over the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued noticeably better, offering a concrete counterexample and exposing the overreach of the negative's indeterminacy argument.",
+      "score": 4
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded its closing inverted-commas dichotomy while narrowing premise 1 to the claim that moral judgments assert authority over the agent regardless of her desires.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the inverted-commas objection by pointing to the egoist's independent first-order moral reasoning and reinforcing the analogy with unmotivating etiquette judgments.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side decisively overcame the other's core premise about whether sincere moral judgment requires accepting practical authority.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better across the exchange, forcing a partial concession from the affirmative while answering the affirmative's objection cleanly.",
+      "score": -3
+    }
+  }
+}
+```

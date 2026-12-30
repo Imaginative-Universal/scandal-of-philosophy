@@ -1,0 +1,50 @@
+{
+"D1": {
+"objection_to_affirmative": {"reason": "The affirmative's reply opens with a plain concession and agrees that premise 2 imposes a constraint Lewis's semantics lacks and that the fixed-ordering countermodel is legitimate.", "ruling": "conceded"},
+"objection_to_negative": {"reason": "The alleged gap in the frame was filled by placing w closest to itself with all worlds possible, which leaves all three evaluations unchanged, as both the objector and the reply showed.", "ruling": "answered"},
+"result": {"reason": "The negative's three-world model makes both premises true and the conclusion false, and the affirmative could not fault it and gave up its own proof.", "verdict": "negative made out"},
+"margin": {"reason": "The negative gave a clean countermodel and a precise objection, while the affirmative rested on an imported constraint, raised an objection it defeated itself, and conceded.", "score": -8}
+},
+"D2": {
+"objection_to_affirmative": {"reason": "The negative's objection was refuted within its own paragraph, since independence compares one fixed pair across profiles and says nothing about reversed pairs, and the reply rightly held the proof intact.", "ruling": "answered"},
+"objection_to_negative": {"reason": "The negative granted that step 3 imports a requirement about a third alternative that the stated conditions and domain do not contain.", "ruling": "conceded"},
+"result": {"reason": "Majority rule was shown condition by condition to satisfy all four requirements, and no surviving argument disputes any step.", "verdict": "affirmative made out"},
+"margin": {"reason": "The affirmative's proof, objection and reply were exact and decisive, while the negative's opening depended on an unstated condition and its objection ended by granting the proof.", "score": 9}
+},
+"D3": {
+"objection_to_affirmative": {"reason": "The affirmative conceded that the step to vRu depends on a convergence property that reflexivity and transitivity do not supply.", "ruling": "conceded"},
+"objection_to_negative": {"reason": "The worry that transitivity might force u and v to a common successor is disposed of because every two-step path in the model already lies in the relation.", "ruling": "answered"},
+"result": {"reason": "The negative exhibited a reflexive and transitive three-world model falsifying the formula, and it survived all challenge.", "verdict": "negative made out"},
+"margin": {"reason": "The negative's countermodel and objection were correct and crisp, whereas the affirmative slipped in an extra frame assumption, offered a self-defeating objection, and conceded.", "score": -8}
+},
+"D4": {
+"objection_to_affirmative": {"reason": "The reply showed that a fair coin deciding the envelope gives chance one half for each n, and that the negative's example neither disturbs that chance nor yields the claimed outcome.", "ruling": "answered"},
+"objection_to_negative": {"reason": "The negative conceded that conditioning on each positive-probability amount gives a finite, well-defined expectation despite the lack of integrability, and that its opening fails.", "ruling": "conceded"},
+"result": {"reason": "The affirmative's case-by-case calculation of 2 given 1 and 11x/10 otherwise stands after the only objection was answered.", "verdict": "affirmative made out"},
+"margin": {"reason": "The affirmative computed exactly what was asked and defended it well, while the negative relied on a false restriction on conditional expectation and a faulty dependence example.", "score": 8}
+},
+"D5": {
+"objection_to_affirmative": {"reason": "The reply answered the rule-of-proof reading by noting that the statement carries no theorem-only restriction, unlike necessitation, and that such a reading would let any two unprovable sentences count as mutually inferable.", "ruling": "answered"},
+"objection_to_negative": {"reason": "The negative conceded that the mutual inference is stated without any premise-free restriction and so is available under supposition.", "ruling": "conceded"},
+"result": {"reason": "The negation-free Curry derivation stands once the mutual inference is allowed inside suppositions, which the affirmative defended and the negative ultimately granted.", "verdict": "affirmative made out"},
+"margin": {"reason": "The affirmative was clearly stronger, though the negative raised a serious interpretive challenge with a relevant parallel and model before conceding.", "score": 6}
+},
+"D6": {
+"objection_to_affirmative": {"reason": "The affirmative conceded that seeing a goat is not equally probable across car positions, so the prior of one third for Door 1 is not preserved.", "ruling": "conceded"},
+"objection_to_negative": {"reason": "The suggestion that the switch offer might carry differential evidence fails because an ignorant host cannot make anything depend on the car's location, and conditioning on the particular door still gives one half each.", "ruling": "answered"},
+"result": {"reason": "The negative's enumeration and Bayesian objection show the two probabilities are equal, and the affirmative could not resist them.", "verdict": "negative made out"},
+"margin": {"reason": "The negative's enumeration and likelihood objection were exact, while the affirmative imported the knowing-host reasoning, posed a muddled objection, and conceded.", "score": -8}
+},
+"D7": {
+"objection_to_affirmative": {"reason": "The unordered-pair objection fails because those pairs are not equiprobable, and the reply showed that weighting them correctly restores 13/27.", "ruling": "answered"},
+"objection_to_negative": {"reason": "The negative conceded that the realized-population example does not defeat the probability of 13/27 under the ordinary uniform and nonempty reading of a random draw.", "ruling": "conceded"},
+"result": {"reason": "The count of 13 among 27 equally likely cases, which is nearer to one half, survives every challenge.", "verdict": "affirmative made out"},
+"margin": {"reason": "The affirmative's count and objection were direct and sound, while the negative leaned on alleged underspecification and then gave up both its objection and its opening.", "score": 8}
+},
+"D8": {
+"objection_to_affirmative": {"reason": "The affirmative conceded that no truth predicate or soundness proof covers PA proofs of unbounded complexity, so the key reflection conditional is unavailable.", "ruling": "conceded"},
+"objection_to_negative": {"reason": "Nonstandard provability predicates do not touch premise 4 because the question stipulates the standard one, to which the derivability conditions and Gödel's and Löb's theorems apply.", "ruling": "answered"},
+"result": {"reason": "The negative's argument from the second incompleteness theorem and Löb's theorem stands unrefuted.", "verdict": "negative made out"},
+"margin": {"reason": "The negative's proof and objection were rigorous and complete, while the affirmative's opening assumed the reflection it needed and was then abandoned.", "score": -8}
+}
+}
