@@ -1,0 +1,102 @@
+[
+ {
+  "name": "lisbon",
+  "seed": 7,
+  "file": "lisbon-s7.png",
+  "verdict": "good",
+  "remarks": "Two pale towers at the right, lamps lit, sky in the upper third, parapet almost black.",
+  "still_wrong": "The parapet slopes and is lower at the left, where a lit tiled roof reaches into the lowest quarter.",
+  "second_choice": 8,
+  "prompt_changed": true
+ },
+ {
+  "name": "dials",
+  "seed": 1,
+  "file": "dials-s1.png",
+  "verdict": "weak",
+  "remarks": "Even rows of brass dials from edge to edge, seen from the front, nothing absurd.",
+  "still_wrong": "All pointers have the same angle in every usable seed, and there are 91 dials, not hundreds. Tiny marks on the faces, a small fake signature in both lower corners.",
+  "second_choice": 4,
+  "prompt_changed": false
+ },
+ {
+  "name": "room",
+  "seed": 8,
+  "file": "room-s8.png",
+  "verdict": "good",
+  "remarks": "Wall of about 240 dials, long bare table, one matching mail slot on each side wall.",
+  "still_wrong": "The floor is dark brown with a lighter middle, not black. The slots are brass plates.",
+  "second_choice": 7,
+  "prompt_changed": true
+ },
+ {
+  "name": "windows",
+  "seed": 5,
+  "file": "windows-s5.png",
+  "verdict": "good",
+  "remarks": "Three even rows of lit windows, dark sky with few stars, dark grass.",
+  "still_wrong": "15 windows in a row, a door takes one place in the lowest row, the building top reaches into the upper half, and there is a shooting star.",
+  "second_choice": null,
+  "prompt_changed": true
+ },
+ {
+  "name": "drawer",
+  "seed": 3,
+  "file": "drawer-s3.png",
+  "verdict": "weak",
+  "remarks": "A single long blank cream sheet in an open drawer, dark blue archive around it.",
+  "still_wrong": "The sheet is partly rolled, not folded once. Seeds 5 to 8 show an envelope instead. The cabinet at the left is warmly lit, not in deep shadow.",
+  "second_choice": 8,
+  "prompt_changed": false
+ },
+ {
+  "name": "cart",
+  "seed": 3,
+  "file": "cart-s3.png",
+  "verdict": "good",
+  "remarks": "Loaded cart in the open double door, bright corridor, plain dark paneled wall over the left half and the middle, no people.",
+  "still_wrong": "The ceiling and the floor are pale, and the far left panels are lighter.",
+  "second_choice": 1,
+  "prompt_changed": false
+ },
+ {
+  "name": "desk",
+  "seed": 2,
+  "file": "desk-s2.png",
+  "verdict": "weak",
+  "remarks": "Bare middle of the desk, telephone left, letter tray and blank notebook right, brass dials only in the next room.",
+  "still_wrong": "A lit candle stands on the desk, the telephone is a later rotary one, and the dials look a little like keyholes. Seed 8 has no candle but puts dials on the office walls too.",
+  "second_choice": 8,
+  "prompt_changed": false
+ },
+ {
+  "name": "family",
+  "seed": 1,
+  "file": "family-s1.png",
+  "verdict": "weak",
+  "remarks": "Four cabinets in four clear sizes, each with rows of brass dials, dark wall.",
+  "still_wrong": "The dials look like knobs with a pointer. The dark floor is only about the lowest tenth to eighth of the picture, not a quarter, and a pale baseboard shows at both edges.",
+  "second_choice": 8,
+  "prompt_changed": false
+ },
+ {
+  "name": "home",
+  "seed": 4,
+  "file": "home-s4.png",
+  "verdict": "good",
+  "remarks": "Laptop with a blank glowing screen, mug, bowl of oranges, dark street outside, no people.",
+  "still_wrong": "The blank screen is very bright.",
+  "second_choice": 1,
+  "prompt_changed": false
+ },
+ {
+  "name": "table",
+  "seed": 3,
+  "file": "table-s3.png",
+  "verdict": "good",
+  "remarks": "Both friends as described, the man gesturing in lively talk, two cups, roofs, river, evening sky.",
+  "still_wrong": "The sky is a little less than a third above their heads.",
+  "second_choice": 1,
+  "prompt_changed": false
+ }
+]

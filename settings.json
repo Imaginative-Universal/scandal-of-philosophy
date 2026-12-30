@@ -1,0 +1,1390 @@
+{
+ "recipe": "image_from_text",
+ "note": "The recipe's own default is CFG 2.5; it was overridden to 1.0 for every picture here. Values were read from the workflow stored in each PNG.",
+ "date": "2026-12-30",
+ "pictures": {
+  "lisbon-s1": {
+   "name": "lisbon",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, a church with two pale towers at the right, and the first lamps being lit. The sky fills the upper third. The lowest quarter of the picture is a stone parapet in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s1_00001_.png"
+  },
+  "lisbon-s2": {
+   "name": "lisbon",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, a church with two pale towers at the right, and the first lamps being lit. The sky fills the upper third. The lowest quarter of the picture is a stone parapet in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s2_00001_.png"
+  },
+  "lisbon-s3": {
+   "name": "lisbon",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, a church with two pale towers at the right, and the first lamps being lit. The sky fills the upper third. The lowest quarter of the picture is a stone parapet in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s3_00001_.png"
+  },
+  "lisbon-s4": {
+   "name": "lisbon",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, a church with two pale towers at the right, and the first lamps being lit. The sky fills the upper third. The lowest quarter of the picture is a stone parapet in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s4_00001_.png"
+  },
+  "lisbon-s5": {
+   "name": "lisbon",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, and at the right a white church whose front has two identical pale bell towers, one on each side, and the first lamps being lit. The sky fills the upper third. Across the whole bottom of the picture, from the left edge to the right edge, runs a straight horizontal stone parapet in deep shadow, almost black, a quarter of the picture high.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s5_00001_.png"
+  },
+  "lisbon-s6": {
+   "name": "lisbon",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, and at the right a white church whose front has two identical pale bell towers, one on each side, and the first lamps being lit. The sky fills the upper third. Across the whole bottom of the picture, from the left edge to the right edge, runs a straight horizontal stone parapet in deep shadow, almost black, a quarter of the picture high.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s6_00001_.png"
+  },
+  "lisbon-s7": {
+   "name": "lisbon",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, with white and yellow houses stepping down the hill. At the right stands a pale stone cathedral with twin square bell towers, two equal towers side by side. The first lamps are being lit in the streets. The sky fills the upper third. In the foreground, seen straight from the front, a level black stone parapet in deep shadow fills the whole lowest quarter of the picture like a flat dark band, its top edge exactly horizontal.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s7_00001_.png"
+  },
+  "lisbon-s8": {
+   "name": "lisbon",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, with white and yellow houses stepping down the hill. At the right stands a pale stone cathedral with twin square bell towers, two equal towers side by side. The first lamps are being lit in the streets. The sky fills the upper third. In the foreground, seen straight from the front, a level black stone parapet in deep shadow fills the whole lowest quarter of the picture like a flat dark band, its top edge exactly horizontal.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/lisbon-s8_00001_.png"
+  },
+  "dials-s1": {
+   "name": "dials",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of small identical round brass dials in even rows and columns, each dial with one thin black pointer turned to a different angle and no numbers, seen straight from the front. The wall fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s1_00001_.png"
+  },
+  "dials-s2": {
+   "name": "dials",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of small identical round brass dials in even rows and columns, each dial with one thin black pointer turned to a different angle and no numbers, seen straight from the front. The wall fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s2_00001_.png"
+  },
+  "dials-s3": {
+   "name": "dials",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of small identical round brass dials in even rows and columns, each dial with one thin black pointer turned to a different angle and no numbers, seen straight from the front. The wall fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s3_00001_.png"
+  },
+  "dials-s4": {
+   "name": "dials",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of small identical round brass dials in even rows and columns, each dial with one thin black pointer turned to a different angle and no numbers, seen straight from the front. The wall fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s4_00001_.png"
+  },
+  "dials-s5": {
+   "name": "dials",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of very small round brass dials in even rows and columns, twenty-four columns and fourteen rows, seen straight from the front. Every dial has a plain blank face and one thin black pointer, and the pointers all point in different random directions: some up, some down, some left, some right, some diagonal, no two neighbors alike. The wall of dials fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s5_00001_.png"
+  },
+  "dials-s6": {
+   "name": "dials",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of very small round brass dials in even rows and columns, twenty-four columns and fourteen rows, seen straight from the front. Every dial has a plain blank face and one thin black pointer, and the pointers all point in different random directions: some up, some down, some left, some right, some diagonal, no two neighbors alike. The wall of dials fills the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s6_00001_.png"
+  },
+  "dials-s7": {
+   "name": "dials",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A huge wall seen straight from the front from far away, completely covered with hundreds of tiny round brass dials, packed closely in even rows and columns like coins on a tray. Each dial has a plain face without numbers and a single thin black hand. The hands are scattered at random like compass needles gone wild: one hand points straight up, the next points left, the next points straight down, the next points right, the next lies level, the next slants. The dials fill the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s7_00001_.png"
+  },
+  "dials-s8": {
+   "name": "dials",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A huge wall seen straight from the front from far away, completely covered with hundreds of tiny round brass dials, packed closely in even rows and columns like coins on a tray. Each dial has a plain face without numbers and a single thin black hand. The hands are scattered at random like compass needles gone wild: one hand points straight up, the next points left, the next points straight down, the next points right, the next lies level, the next slants. The dials fill the whole picture from edge to edge.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/dials-s8_00001_.png"
+  },
+  "room-s1": {
+   "name": "room",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house. The whole far wall is covered with hundreds of small round brass dials in even rows, seen straight from the front. In front of the wall stands one long bare wooden table. A narrow slot like a letter box is in the left wall and another in the right wall. The lowest third of the picture is a dark wooden floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s1_00001_.png"
+  },
+  "room-s2": {
+   "name": "room",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house. The whole far wall is covered with hundreds of small round brass dials in even rows, seen straight from the front. In front of the wall stands one long bare wooden table. A narrow slot like a letter box is in the left wall and another in the right wall. The lowest third of the picture is a dark wooden floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s2_00001_.png"
+  },
+  "room-s3": {
+   "name": "room",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house. The whole far wall is covered with hundreds of small round brass dials in even rows, seen straight from the front. In front of the wall stands one long bare wooden table. A narrow slot like a letter box is in the left wall and another in the right wall. The lowest third of the picture is a dark wooden floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s3_00001_.png"
+  },
+  "room-s4": {
+   "name": "room",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house. The whole far wall is covered with hundreds of small round brass dials in even rows, seen straight from the front. In front of the wall stands one long bare wooden table. A narrow slot like a letter box is in the left wall and another in the right wall. The lowest third of the picture is a dark wooden floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s4_00001_.png"
+  },
+  "room-s5": {
+   "name": "room",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty windowless room in an old engine house, symmetrical, seen straight from the front. The whole far wall is covered with hundreds of small round brass dials in even rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s5_00001_.png"
+  },
+  "room-s6": {
+   "name": "room",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty windowless room in an old engine house, symmetrical, seen straight from the front. The whole far wall is covered with hundreds of small round brass dials in even rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s6_00001_.png"
+  },
+  "room-s7": {
+   "name": "room",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house at night, symmetrical, seen straight from the front. The whole far wall, from the ceiling down and from corner to corner, is covered with hundreds of small round brass dials in even unbroken rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s7_00001_.png"
+  },
+  "room-s8": {
+   "name": "room",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house at night, symmetrical, seen straight from the front. The whole far wall, from the ceiling down and from corner to corner, is covered with hundreds of small round brass dials in even unbroken rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/room-s8_00001_.png"
+  },
+  "windows-s1": {
+   "name": "windows",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain industrial building at night on a flat plain, seen from the front at a distance, with three rows of many identical lit windows, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s1_00001_.png"
+  },
+  "windows-s2": {
+   "name": "windows",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain industrial building at night on a flat plain, seen from the front at a distance, with three rows of many identical lit windows, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s2_00001_.png"
+  },
+  "windows-s3": {
+   "name": "windows",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain industrial building at night on a flat plain, seen from the front at a distance, with three rows of many identical lit windows, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s3_00001_.png"
+  },
+  "windows-s4": {
+   "name": "windows",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain industrial building at night on a flat plain, seen from the front at a distance, with three rows of many identical lit windows, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s4_00001_.png"
+  },
+  "windows-s5": {
+   "name": "windows",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain three-story industrial building at night on a flat plain, seen from the front at a distance, reaching almost from the left edge to the right edge. It has three floors, and each floor has a row of thirty small identical lit windows, so there are three long rows of windows one above the other, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s5_00001_.png"
+  },
+  "windows-s6": {
+   "name": "windows",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain three-story industrial building at night on a flat plain, seen from the front at a distance, reaching almost from the left edge to the right edge. It has three floors, and each floor has a row of thirty small identical lit windows, so there are three long rows of windows one above the other, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/windows-s6_00001_.png"
+  },
+  "drawer-s1": {
+   "name": "drawer",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. A wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single long sheet of cream paper, folded once. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s1_00001_.png"
+  },
+  "drawer-s2": {
+   "name": "drawer",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. A wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single long sheet of cream paper, folded once. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s2_00001_.png"
+  },
+  "drawer-s3": {
+   "name": "drawer",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. A wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single long sheet of cream paper, folded once. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s3_00001_.png"
+  },
+  "drawer-s4": {
+   "name": "drawer",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. A wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single long sheet of cream paper, folded once. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s4_00001_.png"
+  },
+  "drawer-s5": {
+   "name": "drawer",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single flat sheet of cream letter paper with one sharp straight crease across its middle, folded once in half like a letter and half opened again, lying flat, blank. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s5_00001_.png"
+  },
+  "drawer-s6": {
+   "name": "drawer",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single flat sheet of cream letter paper with one sharp straight crease across its middle, folded once in half like a letter and half opened again, lying flat, blank. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s6_00001_.png"
+  },
+  "drawer-s7": {
+   "name": "drawer",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies one long rectangular page of blank cream paper, folded once in half like a greeting card, the upper half lifting slightly from the lower half so that the single fold is clearly visible. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s7_00001_.png"
+  },
+  "drawer-s8": {
+   "name": "drawer",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies one long rectangular page of blank cream paper, folded once in half like a greeting card, the upper half lifting slightly from the lower half so that the single fold is clearly visible. Everything else is in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/drawer-s8_00001_.png"
+  },
+  "cart-s1": {
+   "name": "cart",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, muted brown and gray colors, pale daylight. An empty wood-paneled room. At the right an open double door leads to a bright corridor, and a large wooden library cart piled high with hundreds of old books is standing in the doorway, on its way out. The left half and the middle of the picture are a plain dark paneled wall. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/cart-s1_00001_.png"
+  },
+  "cart-s2": {
+   "name": "cart",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, muted brown and gray colors, pale daylight. An empty wood-paneled room. At the right an open double door leads to a bright corridor, and a large wooden library cart piled high with hundreds of old books is standing in the doorway, on its way out. The left half and the middle of the picture are a plain dark paneled wall. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/cart-s2_00001_.png"
+  },
+  "cart-s3": {
+   "name": "cart",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, muted brown and gray colors, pale daylight. An empty wood-paneled room. At the right an open double door leads to a bright corridor, and a large wooden library cart piled high with hundreds of old books is standing in the doorway, on its way out. The left half and the middle of the picture are a plain dark paneled wall. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/cart-s3_00001_.png"
+  },
+  "cart-s4": {
+   "name": "cart",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, muted brown and gray colors, pale daylight. An empty wood-paneled room. At the right an open double door leads to a bright corridor, and a large wooden library cart piled high with hundreds of old books is standing in the doorway, on its way out. The left half and the middle of the picture are a plain dark paneled wall. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/cart-s4_00001_.png"
+  },
+  "desk-s1": {
+   "name": "desk",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle, with a black candlestick telephone at the left end, a small brass letter tray full of envelopes at the right end, and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows part of a wall covered with small round brass dials glowing in the next room.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s1_00001_.png"
+  },
+  "desk-s2": {
+   "name": "desk",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle, with a black candlestick telephone at the left end, a small brass letter tray full of envelopes at the right end, and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows part of a wall covered with small round brass dials glowing in the next room.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s2_00001_.png"
+  },
+  "desk-s3": {
+   "name": "desk",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle, with a black candlestick telephone at the left end, a small brass letter tray full of envelopes at the right end, and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows part of a wall covered with small round brass dials glowing in the next room.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s3_00001_.png"
+  },
+  "desk-s4": {
+   "name": "desk",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle, with a black candlestick telephone at the left end, a small brass letter tray full of envelopes at the right end, and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows part of a wall covered with small round brass dials glowing in the next room.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s4_00001_.png"
+  },
+  "desk-s5": {
+   "name": "desk",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, warm electric lamplight, deep brown shadows. An old office of the 1920s seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands an antique black upright telephone of the 1920s, a tall thin stand with a round mouthpiece on top and a separate earpiece hanging on a hook at its side. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows the next room, where a wall is covered with many small round brass pressure gauges with thin black pointers, glowing in warm light.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s5_00001_.png"
+  },
+  "desk-s6": {
+   "name": "desk",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, warm electric lamplight, deep brown shadows. An old office of the 1920s seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands an antique black upright telephone of the 1920s, a tall thin stand with a round mouthpiece on top and a separate earpiece hanging on a hook at its side. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows the next room, where a wall is covered with many small round brass pressure gauges with thin black pointers, glowing in warm light.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s6_00001_.png"
+  },
+  "desk-s7": {
+   "name": "desk",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, warm light from the ceiling, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands one old black telephone. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. There is nothing else on the desk, and its middle is bare. Behind the desk an open doorway shows the far wall of the next room, completely covered with hundreds of small round brass dials in even rows, each with one thin black pointer, glowing in warm light.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s7_00001_.png"
+  },
+  "desk-s8": {
+   "name": "desk",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, warm light from the ceiling, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands one old black telephone. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. There is nothing else on the desk, and its middle is bare. Behind the desk an open doorway shows the far wall of the next room, completely covered with hundreds of small round brass dials in even rows, each with one thin black pointer, glowing in warm light.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/desk-s8_00001_.png"
+  },
+  "family-s1": {
+   "name": "family",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each cabinet is covered with rows of small round brass dials. The lowest quarter of the picture is a dark floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s1_00001_.png"
+  },
+  "family-s2": {
+   "name": "family",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each cabinet is covered with rows of small round brass dials. The lowest quarter of the picture is a dark floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s2_00001_.png"
+  },
+  "family-s3": {
+   "name": "family",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each cabinet is covered with rows of small round brass dials. The lowest quarter of the picture is a dark floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s3_00001_.png"
+  },
+  "family-s4": {
+   "name": "family",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each cabinet is covered with rows of small round brass dials. The lowest quarter of the picture is a dark floor.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s4_00001_.png"
+  },
+  "family-s5": {
+   "name": "family",
+   "seed": 5,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each of the four cabinets, also the smallest one, is covered with even rows of small round brass gauges with thin black pointers. The cabinets stand in the upper three quarters of the picture. The whole lowest quarter of the picture is a broad empty floor in deep shadow, almost black.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s5_00001_.png"
+  },
+  "family-s6": {
+   "name": "family",
+   "seed": 6,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each of the four cabinets, also the smallest one, is covered with even rows of small round brass gauges with thin black pointers. The cabinets stand in the upper three quarters of the picture. The whole lowest quarter of the picture is a broad empty floor in deep shadow, almost black.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s6_00001_.png"
+  },
+  "family-s7": {
+   "name": "family",
+   "seed": 7,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A row of four instrument cabinets of dark wood, of clearly different sizes, standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. All four are covered all over with rows of small round brass dials: the smallest has a few dials, the next has more, the third has many, the largest has more than a hundred. Below them, the whole lowest quarter of the picture is an empty dark floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s7_00001_.png"
+  },
+  "family-s8": {
+   "name": "family",
+   "seed": 8,
+   "prompt": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A row of four instrument cabinets of dark wood, of clearly different sizes, standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. All four are covered all over with rows of small round brass dials: the smallest has a few dials, the next has more, the third has many, the largest has more than a hundred. Below them, the whole lowest quarter of the picture is an empty dark floor in deep shadow.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/family-s8_00001_.png"
+  },
+  "home-s1": {
+   "name": "home",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep blue night outside the window. A small kitchen at home at night. On a wooden table stands an open laptop computer with a softly glowing blank screen, beside a mug and a bowl of oranges. A window behind shows a dark street. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/home-s1_00001_.png"
+  },
+  "home-s2": {
+   "name": "home",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep blue night outside the window. A small kitchen at home at night. On a wooden table stands an open laptop computer with a softly glowing blank screen, beside a mug and a bowl of oranges. A window behind shows a dark street. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/home-s2_00001_.png"
+  },
+  "home-s3": {
+   "name": "home",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep blue night outside the window. A small kitchen at home at night. On a wooden table stands an open laptop computer with a softly glowing blank screen, beside a mug and a bowl of oranges. A window behind shows a dark street. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/home-s3_00001_.png"
+  },
+  "home-s4": {
+   "name": "home",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, warm lamplight, deep blue night outside the window. A small kitchen at home at night. On a wooden table stands an open laptop computer with a softly glowing blank screen, beside a mug and a bowl of oranges. A window behind shows a dark street. No people.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/home-s4_00001_.png"
+  },
+  "table-s1": {
+   "name": "table",
+   "seed": 1,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. Two friends, a woman in a green coat and a man in a gray jacket, sit facing each other across a small round cafe table on a terrace in Lisbon at dusk, in lively conversation, seen from the side. Two coffee cups stand on the table. Behind them are tiled roofs and the river. The upper third of the picture is evening sky.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/table-s1_00001_.png"
+  },
+  "table-s2": {
+   "name": "table",
+   "seed": 2,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. Two friends, a woman in a green coat and a man in a gray jacket, sit facing each other across a small round cafe table on a terrace in Lisbon at dusk, in lively conversation, seen from the side. Two coffee cups stand on the table. Behind them are tiled roofs and the river. The upper third of the picture is evening sky.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/table-s2_00001_.png"
+  },
+  "table-s3": {
+   "name": "table",
+   "seed": 3,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. Two friends, a woman in a green coat and a man in a gray jacket, sit facing each other across a small round cafe table on a terrace in Lisbon at dusk, in lively conversation, seen from the side. Two coffee cups stand on the table. Behind them are tiled roofs and the river. The upper third of the picture is evening sky.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/table-s3_00001_.png"
+  },
+  "table-s4": {
+   "name": "table",
+   "seed": 4,
+   "prompt": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. Two friends, a woman in a green coat and a man in a gray jacket, sit facing each other across a small round cafe table on a terrace in Lisbon at dusk, in lively conversation, seen from the side. Two coffee cups stand on the table. Behind them are tiled roofs and the river. The upper third of the picture is evening sky.",
+   "negative_prompt": "",
+   "model": "qwen_image_fp8_e4m3fn.safetensors",
+   "lora": "Qwen\\Qwen-Image-Lightning-8steps-V1.0.safetensors",
+   "lora_strength": 1.0,
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0,
+   "shift": 3.1000000000000005,
+   "size": [
+    1664,
+    928
+   ],
+   "comfyui_output": "film-talking/table-s4_00001_.png"
+  }
+ },
+ "prompt_changes": {
+  "lisbon": {
+   "what_changed": "5-6: church with two identical towers, straight almost black parapet. 7-8: cathedral with twin square towers, level black parapet as a flat dark band.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, and at the right a white church whose front has two identical pale bell towers, one on each side, and the first lamps being lit. The sky fills the upper third. Across the whole bottom of the picture, from the left edge to the right edge, runs a straight horizontal stone parapet in deep shadow, almost black, a quarter of the picture high.",
+    "6": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, seen from a high terrace, with white and yellow houses stepping down the hill, and at the right a white church whose front has two identical pale bell towers, one on each side, and the first lamps being lit. The sky fills the upper third. Across the whole bottom of the picture, from the left edge to the right edge, runs a straight horizontal stone parapet in deep shadow, almost black, a quarter of the picture high.",
+    "7": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, with white and yellow houses stepping down the hill. At the right stands a pale stone cathedral with twin square bell towers, two equal towers side by side. The first lamps are being lit in the streets. The sky fills the upper third. In the foreground, seen straight from the front, a level black stone parapet in deep shadow fills the whole lowest quarter of the picture like a flat dark band, its top edge exactly horizontal.",
+    "8": "Oil painting with visible brushwork, warm evening light, amber, terracotta and deep blue colors. A wide view over the tiled roofs of the Alfama district of Lisbon toward the river Tagus at dusk, with white and yellow houses stepping down the hill. At the right stands a pale stone cathedral with twin square bell towers, two equal towers side by side. The first lamps are being lit in the streets. The sky fills the upper third. In the foreground, seen straight from the front, a level black stone parapet in deep shadow fills the whole lowest quarter of the picture like a flat dark band, its top edge exactly horizontal."
+   }
+  },
+  "dials": {
+   "what_changed": "5-6: very small dials, 24 columns by 14 rows, blank faces, pointers in random directions. 7-8: tiny dials packed 'like coins on a tray', hands scattered like compass needles (this put real coins and giant hands in the picture).",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of very small round brass dials in even rows and columns, twenty-four columns and fourteen rows, seen straight from the front. Every dial has a plain blank face and one thin black pointer, and the pointers all point in different random directions: some up, some down, some left, some right, some diagonal, no two neighbors alike. The wall of dials fills the whole picture from edge to edge.",
+    "6": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A wall completely covered with hundreds of very small round brass dials in even rows and columns, twenty-four columns and fourteen rows, seen straight from the front. Every dial has a plain blank face and one thin black pointer, and the pointers all point in different random directions: some up, some down, some left, some right, some diagonal, no two neighbors alike. The wall of dials fills the whole picture from edge to edge.",
+    "7": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A huge wall seen straight from the front from far away, completely covered with hundreds of tiny round brass dials, packed closely in even rows and columns like coins on a tray. Each dial has a plain face without numbers and a single thin black hand. The hands are scattered at random like compass needles gone wild: one hand points straight up, the next points left, the next points straight down, the next points right, the next lies level, the next slants. The dials fill the whole picture from edge to edge.",
+    "8": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A huge wall seen straight from the front from far away, completely covered with hundreds of tiny round brass dials, packed closely in even rows and columns like coins on a tray. Each dial has a plain face without numbers and a single thin black hand. The hands are scattered at random like compass needles gone wild: one hand points straight up, the next points left, the next points straight down, the next points right, the next lies level, the next slants. The dials fill the whole picture from edge to edge."
+   }
+  },
+  "room": {
+   "what_changed": "5-6: windowless symmetrical room, dark brick side walls, one matching brass mail slot on each, very dark floor. 7-8: 'windowless' dropped because it painted a window; night; dials from the ceiling down in unbroken rows.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty windowless room in an old engine house, symmetrical, seen straight from the front. The whole far wall is covered with hundreds of small round brass dials in even rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+    "6": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty windowless room in an old engine house, symmetrical, seen straight from the front. The whole far wall is covered with hundreds of small round brass dials in even rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+    "7": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house at night, symmetrical, seen straight from the front. The whole far wall, from the ceiling down and from corner to corner, is covered with hundreds of small round brass dials in even unbroken rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow.",
+    "8": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A high empty room in an old engine house at night, symmetrical, seen straight from the front. The whole far wall, from the ceiling down and from corner to corner, is covered with hundreds of small round brass dials in even unbroken rows. In front of the wall stands one long bare wooden table. The left wall and the right wall are plain dark brick, and each has one narrow horizontal brass mail slot at the same height, one slot on the left wall and one matching slot on the right wall. The lowest third of the picture is an empty, very dark wooden floor in deep shadow."
+   }
+  },
+  "windows": {
+   "what_changed": "5-6: three-story building, three floors with a row of thirty small windows each.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain three-story industrial building at night on a flat plain, seen from the front at a distance, reaching almost from the left edge to the right edge. It has three floors, and each floor has a row of thirty small identical lit windows, so there are three long rows of windows one above the other, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass.",
+    "6": "Oil painting with visible brushwork, dark blue and black colors with small points of amber light. A very long plain three-story industrial building at night on a flat plain, seen from the front at a distance, reaching almost from the left edge to the right edge. It has three floors, and each floor has a row of thirty small identical lit windows, so there are three long rows of windows one above the other, and through every window the same warm glow of brass. The night sky with a few stars fills the upper half of the picture. The lowest fifth is dark grass."
+   }
+  },
+  "drawer": {
+   "what_changed": "5-6: flat letter paper with one straight crease. 7-8: page folded in half like a greeting card, upper half lifting. All four became envelopes.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single flat sheet of cream letter paper with one sharp straight crease across its middle, folded once in half like a letter and half opened again, lying flat, blank. Everything else is in deep shadow.",
+    "6": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies a single flat sheet of cream letter paper with one sharp straight crease across its middle, folded once in half like a letter and half opened again, lying flat, blank. Everything else is in deep shadow.",
+    "7": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies one long rectangular page of blank cream paper, folded once in half like a greeting card, the upper half lifting slightly from the lower half so that the single fold is clearly visible. Everything else is in deep shadow.",
+    "8": "Oil painting with visible brushwork, deep brown and blue shadows, faint moonlight. An old wooden filing cabinet in a dark archive room, seen close from slightly above, with one drawer pulled open. In the drawer lies one long rectangular page of blank cream paper, folded once in half like a greeting card, the upper half lifting slightly from the lower half so that the single fold is clearly visible. Everything else is in deep shadow."
+   }
+  },
+  "desk": {
+   "what_changed": "5-6: word 'candlestick' replaced by a description of a 1920s upright telephone, gauges with pointers in the next room. 7-8: one old black telephone, nothing else on the desk, light from the ceiling.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, warm electric lamplight, deep brown shadows. An old office of the 1920s seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands an antique black upright telephone of the 1920s, a tall thin stand with a round mouthpiece on top and a separate earpiece hanging on a hook at its side. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows the next room, where a wall is covered with many small round brass pressure gauges with thin black pointers, glowing in warm light.",
+    "6": "Oil painting with visible brushwork, warm electric lamplight, deep brown shadows. An old office of the 1920s seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands an antique black upright telephone of the 1920s, a tall thin stand with a round mouthpiece on top and a separate earpiece hanging on a hook at its side. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. The middle of the desk is bare. Behind the desk an open doorway shows the next room, where a wall is covered with many small round brass pressure gauges with thin black pointers, glowing in warm light.",
+    "7": "Oil painting with visible brushwork, warm light from the ceiling, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands one old black telephone. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. There is nothing else on the desk, and its middle is bare. Behind the desk an open doorway shows the far wall of the next room, completely covered with hundreds of small round brass dials in even rows, each with one thin black pointer, glowing in warm light.",
+    "8": "Oil painting with visible brushwork, warm light from the ceiling, deep brown shadows. An old office seen from the front at night. A broad wooden desk stands in the middle. At the left end of the desk stands one old black telephone. At the right end stand a small brass letter tray full of envelopes and an open notebook with blank pages beside a pen. There is nothing else on the desk, and its middle is bare. Behind the desk an open doorway shows the far wall of the next room, completely covered with hundreds of small round brass dials in even rows, each with one thin black pointer, glowing in warm light."
+   }
+  },
+  "family": {
+   "what_changed": "5-6: gauges on all four cabinets, broad almost black floor in the lowest quarter. 7-8: instrument cabinets, more dials on each larger one, empty dark floor in the lowest quarter.",
+   "prompts_by_seed": {
+    "5": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each of the four cabinets, also the smallest one, is covered with even rows of small round brass gauges with thin black pointers. The cabinets stand in the upper three quarters of the picture. The whole lowest quarter of the picture is a broad empty floor in deep shadow, almost black.",
+    "6": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. Four wooden cabinets of clearly different sizes standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. The front of each of the four cabinets, also the smallest one, is covered with even rows of small round brass gauges with thin black pointers. The cabinets stand in the upper three quarters of the picture. The whole lowest quarter of the picture is a broad empty floor in deep shadow, almost black.",
+    "7": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A row of four instrument cabinets of dark wood, of clearly different sizes, standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. All four are covered all over with rows of small round brass dials: the smallest has a few dials, the next has more, the third has many, the largest has more than a hundred. Below them, the whole lowest quarter of the picture is an empty dark floor in deep shadow.",
+    "8": "Oil painting with visible brushwork, deep brown shadows, warm lamplight on brass. A row of four instrument cabinets of dark wood, of clearly different sizes, standing side by side against a dark wall, from a small one at the left to a very tall and wide one at the right, seen straight from the front. All four are covered all over with rows of small round brass dials: the smallest has a few dials, the next has more, the third has many, the largest has more than a hundred. Below them, the whole lowest quarter of the picture is an empty dark floor in deep shadow."
+   }
+  }
+ }
+}
