@@ -198,6 +198,7 @@ claims:
       - "The statement assumes that what supports a claim is another claim. The replies from the lamp, from reliable connection, and from practice deny that, and the theorem is silent about them."
       - "It does not show that an unsupported claim, a circle, or an endless series is a defect."
     denied_by: nobody
+    withdrawn: true
   - id: skepticism-c4
     claim: "The dispute about the criterion in Sextus Empiricus, the dispute between Nāgārjuna and the Nyāya school about the means of knowledge, and the dispute between the Zhuangzi and the Mohist Canons about a judge are one dispute, with the same demand, the same exhaustive division of the ways out, and replies from the same short list; the Chinese version is independent of the other two as far as is known."
     level: 5
@@ -293,12 +294,49 @@ claims:
     objections:
       - "A machine-checked proof from premises that every party accepts is the first of the project's two kinds of solution, and it may be said that such a proof answers anyone who argues at all. The Pyrrhonist of this entry accepts no premise."
     denied_by: nobody
+    withdrawn: true
+  - id: skepticism-c11
+    replaces: skepticism-c3
+    claim: "If every member of a collection of claims that has at least one member is supported by some member of the collection, then the collection is infinite or contains a circle of support; so a finite collection that has at least one member and no circle contains a claim that no member supports."
+    gave_up: "That the statement holds of a collection with no members. It is false of one: all of its members are supported, since it has none, it is finite, and it contains neither a circle nor an unsupported claim. The formal check found the case (theorem empty_collection in formal/Skepticism/Trilemma.lean, pull request 24), and section trilemma reports it."
+    denied_by: nobody
+    level: 1
+    status: claimed
+    premises:
+      - "Support is a relation between claims of the collection."
+      - "The collection has at least one member."
+      - "In a finite collection, a sequence in which each claim is followed by one that supports it must repeat a claim."
+    logic: classical
+    section: trilemma
+    answers: skepticism-q1
+    objections:
+      - "The statement assumes that what supports a claim is another claim. The replies from the lamp, from reliable connection, and from practice deny that, and the theorem is silent about them."
+      - "It does not show that an unsupported claim, a circle, or an endless series is a defect."
+  - id: skepticism-c12
+    replaces: skepticism-c10
+    claim: "The project's rule that a question is solved only under stated conditions is Agrippa's mode of hypothesis accepted as a format, and its statuses grade claims as Carneades graded impressions; the project therefore follows the practice of the skeptical Academy without asserting the Academy's thesis that nothing can be known, and it contains no answer to a skeptic who suspends judgment and asserts nothing."
+    gave_up: "That the project is a form of Academic skepticism. By this entry's own division (skepticism-c1) an Academic holds the thesis that nothing can be known, and the project holds no such thesis, since it asserts its conditional results outright under a stated logic. The claim now says only that the project shares the Academy's practice. The objection was made when the claim was reviewed for the method essay, and section academic reports it."
+    denied_by: nobody
+    level: 5
+    status: claimed
+    premises:
+      - "The method essay: a question is called solved only under its conditions, and a result holds for whoever accepts them."
+      - "Sextus, Outlines 1.168 and 1.173 (the mode of hypothesis) and 1.227–229 (Carneades's three grades)."
+      - "A proof checker certifies consequence from premises and rules; an auditor of a formal statement is a party in the sense of the Zhuangzi's four cases."
+      - "The Academics, as Sextus (Outlines 1.226) and Cicero (Academica 1.45) report them, held that nothing can be known. The method essay asserts no such thesis."
+    section: academic
+    depends_on: [skepticism-c5]
+    answers: skepticism-q1
+    objections:
+      - "A machine-checked proof from premises that every party accepts is the first of the project's two kinds of solution, and it may be said that such a proof answers anyone who argues at all. The Pyrrhonist of this entry accepts no premise."
+      - "The project asserts its conditional results outright, and a defender of the method may say that a machine-checked conditional has a better standing than Carneades's tested impression. The entry holds that it does not, because the premises and the rules are granted and not certified, and it does not argue the point further."
 problems:
   - id: skepticism-p1
     question: "Can the exhaustiveness of Agrippa's three ways out, as stated in skepticism-c3, be proved in Lean?"
     kind: theorem
     test: "A Lean proof that for any relation on a finite nonempty type in which every element is related to by some element there is a cycle, with an audit that the formal statement says what skepticism-c3 says."
-    bears_on: [skepticism-c3]
+    bears_on: [skepticism-c11]
+    findings: "As of December 30, 2026; reported in the section on what is a theorem here. A Lean file proves the statement for a collection that has a member, and proves that the wording of skepticism-c3 fails for a collection with no members (theorems circle_of_all_supported, infinite_or_circle, and empty_collection in formal/Skepticism/Trilemma.lean, pull request 24 of the site's repository). For that reason skepticism-c11 replaced skepticism-c3. The file is not yet merged, and no audit has compared its statements with the prose, so the test is not met. The audit is now owed against the wording of skepticism-c11."
     status: open
   - id: skepticism-p2
     question: "Is the rope mistaken for a snake attested in an Indian text earlier than Carneades, and is there evidence that the example traveled in either direction?"
@@ -383,7 +421,7 @@ traditions:
     standing: included
     question: [skepticism-q1, skepticism-q2]
     meets: [answer, condition]
-    where: "section self-application; section appearances; section academic; skepticism-c5; skepticism-c10; condition skepticism-q2.3"
+    where: "section self-application; section appearances; section academic; skepticism-c5; skepticism-c12; condition skepticism-q2.3"
     read: "Cicero, Academica 1.45, 2.28–29, 2.78, and 2.99–104, in Yonge's translation (1853); Sextus, Outlines 1.220–235, in Patrick's."
   - name: "Aristotle on first principles; the Stoic theory of the impression that guarantees itself; Epicurean replies to the skeptic"
     family: greek-hellenistic
@@ -613,7 +651,7 @@ traditions:
 
 Skepticism is the name for a family of practices and arguments in which someone withholds a claim to know, or argues that others should. The family is old, and it has members in several literatures that had little or no contact. A chapter of the *Zhuangzi*, written in China around 300 BCE, asks who could decide a dispute between two people when every available judge already agrees with one of them, with both, or with neither. Sextus Empiricus, writing in Greek around 200 CE, says that a dispute about the standard of truth could be decided only by a standard that had already been agreed on. Nāgārjuna, writing in Sanskrit at about the same time, asks an opponent who proves things by accredited means of knowledge how those means are themselves established. In 1667 the Ethiopian philosopher Zera Yacob, faced with Orthodox, Catholic, Muslim, and Jewish teachers who each said that the others believed falsehoods, asked who would be the judge of such an argument. The entry sets these texts beside the modern European and American discussion that usually carries the name, and asks how the kinds of skepticism are related.
 
-**The entry argues for five claims. First, three different things go by the one name: a practice of suspending judgment, a thesis that some kind of knowledge cannot be had, and a thesis that in some domain there is nothing to be known. The two stock objections, that skepticism refutes itself and that nobody could live by it, each reach only one of the three. Second, the arguments that produce doubt are few. The entry counts five, and a reply to one of them is usually no reply to the others. Third, the strongest of the five, that any standard used to settle a dispute would itself need to be certified by a standard, appears in Greek, Sanskrit, and Chinese texts and drew the same handful of replies in each. Fourth, the charge that a skeptic cannot live by skepticism has been argued separately in at least six literatures, and in all of them it turns on one question: whether being guided by how things appear, by custom, or by training is a kind of belief. Fifth, this project's rule that a question counts as solved only under stated conditions is a form of the mitigated skepticism of Carneades, and nothing in the project answers the skeptic who suspends judgment and asserts nothing.**
+**The entry argues for five claims. First, three different things go by the one name: a practice of suspending judgment, a thesis that some kind of knowledge cannot be had, and a thesis that in some domain there is nothing to be known. The two stock objections, that skepticism refutes itself and that nobody could live by it, each reach only one of the three. Second, the arguments that produce doubt are few. The entry counts five, and a reply to one of them is usually no reply to the others. Third, the strongest of the five, that any standard used to settle a dispute would itself need to be certified by a standard, appears in Greek, Sanskrit, and Chinese texts and drew the same handful of replies in each. Fourth, the charge that a skeptic cannot live by skepticism has been argued separately in at least six literatures, and in all of them it turns on one question: whether being guided by how things appear, by custom, or by training is a kind of belief. Fifth, this project's rule that a question counts as solved only under stated conditions follows the practice of Carneades's Academy, though the project does not hold the Academy's thesis that nothing can be known, and nothing in the project answers the skeptic who suspends judgment and asserts nothing.**
 
 The claims that are the entry's own are marked as such where they are made and are listed in the ledger at the end. A good deal of comparative work precedes this entry, above all on the Greek and Indian material, and it is credited in the section on [whether the arguments were found independently](#independent).
 
@@ -788,7 +826,7 @@ One pair deserves a comment, because the entry has not seen it discussed in the 
 
 One part of the argument can be proved. Take any collection of claims and any relation of support among them.
 
-*Claim of this entry (skepticism-c3).* If every claim in a collection is supported by some claim in the collection, then either the collection is infinite or it contains a circle of support. The proof is short. Start with any claim, pass to one that supports it, and continue. If the collection is finite, some claim must come up a second time, and the steps between its two appearances form a circle. It follows that a finite body of claims with no circle contains at least one claim that no other member supports. Agrippa's three exits are therefore exhaustive for anyone who agrees that support comes from other claims. The entry lists this as a small theorem to be checked by machine (problem skepticism-p1).
+*Claim of this entry (skepticism-c11).* If every claim in a collection that has at least one member is supported by some claim in the collection, then either the collection is infinite or it contains a circle of support. The proof is short. Start with any claim, pass to one that supports it, and continue. If the collection is finite, some claim must come up a second time, and the steps between its two appearances form a circle. It follows that a finite body of claims with at least one member and no circle contains a claim that no member supports. Agrippa's three exits are therefore exhaustive for anyone who agrees that support comes from other claims. The entry listed this as a small theorem to be checked by machine (problem skepticism-p1), and a first formal proof has been written, which is not yet merged or audited. Writing it exposed an error in the claim as first worded (skepticism-c3), which left out the condition that the collection has a member. Of a collection with no members it is true that every member is supported, and such a collection is finite and has neither a circle nor an unsupported claim.
 
 The theorem is about the shape of any system of support, and it implies nothing skeptical by itself. The skeptical conclusion needs three further premises, each of which a reply in the table denies: that an unsupported claim is arbitrary, that a circle supports nothing, and that an endless series supports nothing. It also needs the assumption built into the theorem, that what supports a claim is always another claim. The lamp, the reliable connection, and the appeal to practice all deny that assumption, each in its own way. This is where the philosophical disagreement lies, and the theorem does not touch it.
 
@@ -911,7 +949,7 @@ The most instructive comparison is with Descartes, and Nishitani Keiji made it i
 
 Hegel's *Phenomenology of Spirit* presents itself as a skepticism carried further than the skeptics carried theirs. The path of ordinary consciousness toward knowledge "can be looked on as the path of doubt, or more properly a highway of despair," and he calls the procedure "this thoroughgoing scepticism" (Introduction, trans. Baillie). Each form of knowing is tested by its own standard and fails by that standard, which is the argument about the criterion applied from inside. Hegel's objection to the skeptics is that they misdescribe what such a failure leaves behind. Ordinary skepticism "always sees in the result only pure nothingness, and abstracts from the fact that this nothing is determinate, is the nothing of that out of which it comes as a result." It therefore has to "wait and see whether there is possibly anything new offered," in order to throw that too into "the same abysmal void." If the result is understood as a "determinate negation," then a new form of knowing has arisen with the failure of the old one, and the series of failures leads somewhere.
 
-A Pyrrhonist could reply that the claim that each failure has one determinate successor is a claim like any other and can be met with the modes. This entry does not pursue the question, which belongs with the treatment of Hegel in the entry on [historicism](historicism). What matters here is the kind of position Hegel occupies. He grants the skeptic's arguments their full force against each standpoint taken alone, and he holds that they establish something positive when the standpoints are taken in order.
+A Pyrrhonist could reply that the claim that each failure has one determinate successor is a claim like any other and can be met with the modes. This entry does not pursue the question, which belongs with the treatment of Hegel in the entry on [historicism](historicism#hegel-assessed). What matters here is the kind of position Hegel occupies. He grants the skeptic's arguments their full force against each standpoint taken alone, and he holds that they establish something positive when the standpoints are taken in order.
 
 Husserl's phenomenological suspension is the mildest member of the family. He borrowed the skeptics' word and took care to say that he was borrowing nothing else.
 
@@ -1022,13 +1060,13 @@ The project takes its name from Kant's remark that it "still remains a scandal t
 
 *Claim of this entry (skepticism-c9).* The two scandals correspond to two of the [five arguments](#engines). The scandal of the note is the argument from indistinguishability applied to outer things, and Kant answers it with a proof. The scandal of the controversies is the argument from disagreement, and Kant answers it with a critique that says which questions reason can settle. The project is named for the first and is organized against the second. Its ledger of claims, its statement of each question with its conditions, its attacks by a model from another laboratory, and its machine-checked proofs are all devices for getting past the bare fact that philosophers disagree.
 
-### The project as Academic skepticism {#academic}
+### The project and the skeptical Academy {#academic}
 
 The method essay defines success as follows: the project "states each question together with its conditions, and it calls a question solved only under them. A result of that kind holds for whoever accepts the conditions." In Agrippa's terms this is the mode of hypothesis. A starting point is taken as granted, and the skeptic's observation that the contrary could be granted with equal right is accepted in advance, since the essay adds that to a reader who rejects a condition the result "reports what follows for those who do not." The project does not claim that the conditions are true, and it records who holds each of them.
 
 Its statuses are a second point of contact. A claim in the ledger is first "claimed." It becomes "checked" when its formal steps have been verified and its quotations matched, and "survived" when a model from another laboratory has attacked it without breaking it. Carneades's grades were the persuasive, the persuasive and undisputed, and the persuasive, undisputed, and tested (*PH* 1.227–229). In both schemes a claim is graded by how much examination it has withstood, and in neither does the highest grade mean that the claim is true.
 
-*Claim of this entry (skepticism-c10).* The project's rule is a form of Academic skepticism, and it does not answer the Pyrrhonist. Each of its checks can be met with the modes. A proof checker certifies that a conclusion follows from premises by rules, and the premises and the rules are hypotheses. An audit of whether a formal statement says what the prose says is a judgment, and the auditor is a party in the sense of the *Zhuangzi*'s four cases: a second model either agrees with the first, or differs from it, and in neither case stands outside the dispute. The entry on [disputation](disputation) reaches the matching conclusion about disputations, that they put a question in order without settling it.
+*Claim of this entry (skepticism-c12).* The project follows the practice of the skeptical Academy without holding its thesis, and it does not answer the Pyrrhonist. An earlier wording of the claim (skepticism-c10) called the project a form of Academic skepticism, and a review of the claim for the method essay objected that this says too much. The Academics, as Sextus and Cicero report them, [held that nothing can be known](#kinds), and the project holds no such thesis, since it asserts its conditional results outright under a stated logic. What it shares with them is the practice of proceeding from what is granted and grading claims by the examination they have withstood. Each of the project's checks can be met with the modes. A proof checker certifies that a conclusion follows from premises by rules, and the premises and the rules are hypotheses. An audit of whether a formal statement says what the prose says is a judgment, and the auditor is a party in the sense of the *Zhuangzi*'s four cases: a second model either agrees with the first, or differs from it, and in neither case stands outside the dispute. The entry on [disputation](disputation) reaches the matching conclusion about disputations, that they put a question in order without settling it.
 
 Nothing follows against the project. The same is true of every inquiry, and Sextus's own description of the skeptics as "Those who still seek" fits a project of this kind well enough. What follows is a limit on how its results should be described. A result at the top of the project's ladder has the standing of Carneades's tested impression, which is a good standing and the best on offer. It also follows that there is no further step, to be taken once enough claims are checked, at which the Pyrrhonist is refuted.
 
@@ -1060,11 +1098,11 @@ The entry set out to connect the kinds of skepticism, and its results can be sta
 
 The name covers a practice and two kinds of thesis. Suspension of judgment, denial of knowledge, and denial of facts are refuted, if at all, by different things, and a great deal of argument has been spent on showing that one of them fails by a test that applies only to another (skepticism-c1). The arguments that produce doubt are five, and they are connected through the argument about the standard, so that answering one of the others leaves the doubt able to return by a different route (skepticism-c2).
 
-The argument about the standard has a provable core, which says that support among a finite set of claims must stop somewhere or go in a circle, and a philosophical remainder, which is whether stopping, circling, or going on forever is a defect (skepticism-c3). The argument and the replies to it are found in Greek, Sanskrit, and Chinese, and the Chinese version, at least, owes nothing to the others (skepticism-c4).
+The argument about the standard has a provable core, which says that support among a finite set of claims must stop somewhere or go in a circle, and a philosophical remainder, which is whether stopping, circling, or going on forever is a defect (skepticism-c11). The argument and the replies to it are found in Greek, Sanskrit, and Chinese, and the Chinese version, at least, owes nothing to the others (skepticism-c4).
 
 An unrestricted skepticism survives the charge of self-refutation in two forms only, as a suspension that asserts nothing and as a denial of knowledge that claims only to be persuasive (skepticism-c5). The second is now the ordinary view of most inquirers. The first is not refuted by anything in this entry. The charge that it cannot be lived fails as usually made, and what remains of it is an open question about what belief is (skepticism-c6). Doubt used as a method is a different undertaking, and the standard objection to it does not reach suspension or the Chan practice of great doubt (skepticism-c7).
 
-For Africa and the Americas the entry found the arguments and several of the stances, and it found too little to say more (skepticism-c8). For this project it found that the name comes from one of Kant's scandals and the method from the other (skepticism-c9), and that the method is Carneades's and leaves the Pyrrhonist where he was (skepticism-c10).
+For Africa and the Americas the entry found the arguments and several of the stances, and it found too little to say more (skepticism-c8). For this project it found that the name comes from one of Kant's scandals and the method from the other (skepticism-c9), and that the method follows Carneades's practice without the Academy's thesis and leaves the Pyrrhonist where he was (skepticism-c12).
 
 Much was not read. The entry did not read the Indian commentators on the *Nyāya-sūtra*, Śrīharṣa's own text, Wang Chong, the Korean and Japanese writers before Hakuin, Maimonides and Saadia, the medieval Latin debates about certainty, the books of Kripke, Mackie, Cavell, Levinas, and Nishitani beyond the sentences quoted, Burkhart's and Wiredu's essays, or any feminist epistemology. The record of traditions at the end says so item by item, and the source notes say how each quotation was checked.
 

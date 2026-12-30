@@ -200,14 +200,16 @@ questions:
 claims:
   skepticism-c1: { for: "109b1d", label: "Suspension, denial of knowledge, and denial of facts are refuted by different things" }
   skepticism-c2: { for: "4f0e8c", label: "A reply to one skeptical argument is usually no reply to the other four" }
-  skepticism-c3: { for: "a80d91", label: "Support among finitely many claims must stop somewhere or go in a circle" }
+  skepticism-c3: { for: "a80d91", label: "Support among finitely many claims must stop somewhere or go in a circle (withdrawn)" }
   skepticism-c4: { for: "2d498a", label: "Sextus, Nāgārjuna, and the Zhuangzi state one argument about the standard, with the same replies" }
   skepticism-c5: { for: "78ee8f", label: "Self-refutation leaves two skepticisms standing: one that asserts nothing and one held only as persuasive" }
   skepticism-c6: { for: "303035", label: "Whether a skeptic can live by skepticism turns on what counts as belief" }
   skepticism-c7: { for: "67add6", label: "Peirce's objection to paper doubt reaches Descartes and reaches neither Sextus nor Chan" }
   skepticism-c8: { for: "1e9c66", label: "African and American sources have the arguments and several stances, and no suspension for tranquility" }
   skepticism-c9: { for: "7d70f8", label: "Kant names two scandals, and the project is named for one and organized against the other" }
-  skepticism-c10: { for: "6f55f2", label: "The project's method is Carneades's and does not answer the Pyrrhonist" }
+  skepticism-c10: { for: "6f55f2", label: "The project's method is Carneades's and does not answer the Pyrrhonist (withdrawn)" }
+  skepticism-c11: { for: "71c60c", label: "Support among finitely many claims, at least one, must stop somewhere or go in a circle" }
+  skepticism-c12: { for: "194d54", label: "The project follows the Academy's practice without its thesis and does not answer the Pyrrhonist" }
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
   active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
