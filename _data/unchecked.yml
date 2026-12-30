@@ -180,7 +180,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "Of the nine audits reported in the section on the pilot, six were carried out by an Anthropic model and three by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
+    - "Of the eleven audits the essay reports, six were carried out by an Anthropic model and five by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -711,5 +711,6 @@ skepticism:
   notes:
     - "Not read, and reported in the entry from reference works or from general knowledge: Burnyeat, Frede, Barnes, and Fine on Pyrrhonism; the comparative literature (Matilal, Garfield, McEvilley, Kuzminski, Beckwith, Raphals, Kjellberg and Ivanhoe, Mills, Hansen); Udayana; the Tibetan dispute about theses; recent analytic epistemology; Hegel’s essay of 1802; Horkheimer 1938; Burkhart 2004; Wiredu 1980; Hallen and Sodipo 1986."
     - "Dates of ancient and medieval authors and texts are approximate and from general knowledge."
+    - "The eleventh claim, on support among finitely many claims, links to a Lean file. A model from another company read the file and judged that the formal statement says what the claim says. No person has compared the two."
     - "No search was made for whether the entry’s claims are already in print beyond what the entry says. The reading of Mohist Canon B35 and the three-way table of replies are offered as the entry’s own on that basis only (problem skepticism-p6)."
     - "The article on skepticism in the Stanford Encyclopedia is cited under Comesaña and Klein from memory; the reading tool showed only Klein’s name."
