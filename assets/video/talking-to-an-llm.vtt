@@ -1,0 +1,631 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:06.300
+Someone asks a chat program what one
+thing to do with a free day in Lisbon.
+
+00:00:06.300 --> 00:00:10.750
+It tells them to explore the old
+neighborhoods of Alfama and Bairro Alto.
+
+00:00:10.750 --> 00:00:13.430
+They ask, "Why did you
+choose that for me?"
+
+00:00:13.430 --> 00:00:16.240
+and it says, "I chose that
+because it's a great way
+
+00:00:16.240 --> 00:00:18.700
+to experience the essence of Lisbon."
+
+00:00:18.700 --> 00:00:22.350
+The question said "you,"
+and the reply said "I."
+
+00:00:22.350 --> 00:00:26.290
+We say we are talking to a language model,
+but several different things have a part
+
+00:00:26.290 --> 00:00:31.020
+in that reply, and it isn't obvious
+which of them the two words stand for.
+
+00:00:31.820 --> 00:00:33.790
+Start with the window you type in.
+
+00:00:33.790 --> 00:00:35.950
+It belongs to an ordinary program,
+
+00:00:35.950 --> 00:00:39.150
+and engineers call the program
+around a model the harness.
+
+00:00:39.150 --> 00:00:41.970
+The harness keeps the
+record of the conversation.
+
+00:00:41.970 --> 00:00:45.290
+When you press send,
+it puts together one long text.
+
+00:00:45.290 --> 00:00:49.330
+First come instructions from the company,
+which you usually don't see.
+
+00:00:49.330 --> 00:00:52.990
+Then comes everything that you and
+the assistant have said so far,
+
+00:00:52.990 --> 00:00:55.080
+and last comes your new message.
+
+00:00:55.080 --> 00:00:57.960
+This whole text is called the context.
+
+00:00:58.870 --> 00:01:03.890
+The context goes to the model, and the
+model works from all of it, every time.
+
+00:01:03.890 --> 00:01:06.910
+Nothing in the model has
+changed since your last message,
+
+00:01:06.910 --> 00:01:09.890
+and it keeps no memory of
+having talked with you.
+
+00:01:09.890 --> 00:01:12.400
+It can refer to what
+you said ten minutes ago
+
+00:01:12.400 --> 00:01:16.410
+because what you said ten minutes
+ago has been sent to it again.
+
+00:01:16.410 --> 00:01:21.140
+In practice the servers often save part
+of the work from the previous turn.
+
+00:01:21.140 --> 00:01:23.340
+That makes the reply faster and cheaper,
+
+00:01:23.340 --> 00:01:26.470
+and it adds nothing to what
+the model has to go on.
+
+00:01:27.380 --> 00:01:28.820
+So what is the model?
+
+00:01:28.820 --> 00:01:30.110
+It has two parts.
+
+00:01:30.110 --> 00:01:32.740
+The architecture is a plan of calculation,
+
+00:01:32.740 --> 00:01:36.280
+which says what is to be multiplied
+and added, and in what order.
+
+00:01:36.280 --> 00:01:40.960
+The weights are the numbers that the plan
+uses, and there are billions of them.
+
+00:01:40.960 --> 00:01:43.200
+With random numbers in
+place of the weights,
+
+00:01:43.200 --> 00:01:45.870
+the same architecture produces nonsense.
+
+00:01:45.870 --> 00:01:50.580
+And without the architecture, the weights
+are only a very long list of numbers.
+
+00:01:51.510 --> 00:01:53.610
+The numbers were set by training.
+
+00:01:53.610 --> 00:01:58.530
+The model was given an enormous amount of
+text and made to predict what came next,
+
+00:01:58.530 --> 00:02:01.780
+and after each attempt the
+weights were adjusted slightly.
+
+00:02:01.780 --> 00:02:06.610
+When training ends, the text is not packed
+inside the model like books in a library.
+
+00:02:06.610 --> 00:02:09.170
+But some passages can be recovered.
+
+00:02:09.170 --> 00:02:12.210
+In 2025, researchers got one model
+
+00:02:12.210 --> 00:02:15.630
+to reproduce nearly all of
+the first Harry Potter book,
+
+00:02:15.630 --> 00:02:18.010
+although they also found
+that most models had
+
+00:02:18.010 --> 00:02:21.050
+not memorized most of
+the books they tested.
+
+00:02:21.050 --> 00:02:23.810
+A separate set of questions,
+the test data,
+
+00:02:23.810 --> 00:02:26.250
+is supposed to be kept
+out of the training.
+
+00:02:26.250 --> 00:02:28.190
+It is used to measure the model,
+
+00:02:28.190 --> 00:02:31.660
+and the results help decide
+which version is released.
+
+00:02:32.400 --> 00:02:34.870
+Here is what the model
+does with your context.
+
+00:02:34.870 --> 00:02:37.470
+It calculates a
+probability for every word,
+
+00:02:37.470 --> 00:02:40.110
+or piece of a word, that could come next.
+
+00:02:40.110 --> 00:02:43.530
+We gave a small model the
+question "What is a triangle?"
+
+00:02:43.530 --> 00:02:47.180
+When its answer had reached the
+words "a triangle is a," it gave
+
+00:02:47.180 --> 00:02:51.970
+"polygon" forty-eight chances in
+a hundred, and "three" forty-two.
+
+00:02:51.970 --> 00:02:53.820
+A program then draws one of them,
+
+00:02:53.820 --> 00:02:58.490
+usually at random according to those
+chances, and adds it to the text.
+
+00:02:58.490 --> 00:03:01.500
+Then the calculation is done
+again for the next word.
+
+00:03:01.500 --> 00:03:03.890
+If the same conversation is run twice,
+
+00:03:03.890 --> 00:03:08.440
+the draws can come out differently,
+and the two replies go separate ways.
+
+00:03:09.220 --> 00:03:14.560
+For the large commercial models, all of
+this happens on machines in data centers.
+
+00:03:14.560 --> 00:03:18.060
+A widely used model is copied
+onto a great many of them,
+
+00:03:18.060 --> 00:03:22.710
+so your next message may be answered by a
+different copy, in a different building.
+
+00:03:22.710 --> 00:03:27.260
+And while you are deciding what to type,
+no part of the model is waiting for you.
+
+00:03:27.260 --> 00:03:32.040
+Your conversation is a stored text,
+and nothing is being calculated about it.
+
+00:03:32.890 --> 00:03:34.890
+Does everyone talk to the same model?
+
+00:03:34.890 --> 00:03:38.160
+A name such as Claude or
+Gemini covers a family,
+
+00:03:38.160 --> 00:03:41.040
+a set of related models
+made by one company.
+
+00:03:41.040 --> 00:03:43.690
+The members come in different
+sizes and generations,
+
+00:03:43.690 --> 00:03:45.380
+and each has weights of its own,
+
+00:03:45.380 --> 00:03:50.070
+so two people who both say they use
+Claude may be using different models.
+
+00:03:50.070 --> 00:03:53.910
+If they have chosen the same version,
+they are using the same weights,
+
+00:03:53.910 --> 00:03:56.710
+but neither of them has
+a copy to themselves.
+
+00:03:56.710 --> 00:03:59.010
+Companies don't publish every detail,
+
+00:03:59.010 --> 00:04:02.680
+but the usual arrangement is
+to run many identical copies.
+
+00:04:02.680 --> 00:04:06.370
+Each copy works on many people's
+conversations in the same step,
+
+00:04:06.370 --> 00:04:10.790
+and the calculation keeps every
+conversation separate from the others.
+
+00:04:10.790 --> 00:04:15.240
+Someone who runs a small model on a
+computer at home does have a private copy.
+
+00:04:15.240 --> 00:04:19.480
+For most of us, the only part that
+is ours alone is the conversation.
+
+00:04:20.410 --> 00:04:21.950
+Now back to Lisbon.
+
+00:04:21.950 --> 00:04:25.350
+That conversation took place,
+and we left something out.
+
+00:04:25.350 --> 00:04:27.490
+The recommendation came from one model,
+
+00:04:27.490 --> 00:04:31.400
+and the explanation came from another,
+made by a different company.
+
+00:04:31.400 --> 00:04:33.660
+We gave the second model the text so far,
+
+00:04:33.660 --> 00:04:36.830
+with the first model's answer
+marked as the assistant's.
+
+00:04:36.830 --> 00:04:39.390
+It said, "I chose that because."
+
+00:04:39.390 --> 00:04:41.210
+It had not chosen anything.
+
+00:04:41.210 --> 00:04:44.850
+What it had was a text in which the
+assistant had made a recommendation,
+
+00:04:44.850 --> 00:04:47.500
+and the next line
+belonged to the assistant.
+
+00:04:48.390 --> 00:04:51.220
+We tried it with a choice
+that no model had made.
+
+00:04:51.220 --> 00:04:53.760
+The text said that a person
+had asked for a color,
+
+00:04:53.760 --> 00:04:56.060
+and that the assistant
+had answered "Green."
+
+00:04:56.060 --> 00:04:58.250
+We had written that answer ourselves.
+
+00:04:58.250 --> 00:05:00.230
+Asked eighty times to name a color,
+
+00:05:00.230 --> 00:05:04.930
+our two small models mentioned
+green only once, in a list of three.
+
+00:05:04.930 --> 00:05:09.030
+Asked why they had picked green,
+they usually explained their choice.
+
+00:05:09.030 --> 00:05:13.220
+"I chose green because it is a
+common and easily recognizable color,
+
+00:05:13.220 --> 00:05:15.800
+often associated with nature and growth."
+
+00:05:15.800 --> 00:05:18.360
+Larger models can sometimes
+tell that a word was put
+
+00:05:18.360 --> 00:05:21.650
+in their mouths, but they
+too have to work it out.
+
+00:05:22.510 --> 00:05:24.770
+Many systems do more than chat.
+
+00:05:24.770 --> 00:05:26.710
+The harness can give the model tools,
+
+00:05:26.710 --> 00:05:29.330
+so that when the model writes
+a request to search the web
+
+00:05:29.330 --> 00:05:34.430
+or send an email, the harness carries it
+out and puts the result into the context.
+
+00:05:34.430 --> 00:05:37.520
+It can also keep notes
+from earlier conversations
+
+00:05:37.520 --> 00:05:39.660
+and add them to the next one.
+
+00:05:39.660 --> 00:05:44.340
+That is how a chat program comes to know
+your name from one week to the next,
+
+00:05:44.340 --> 00:05:46.850
+although the weights
+are the same as before.
+
+00:05:46.850 --> 00:05:51.740
+A model with a harness, tools, and
+stored notes is usually called an agent,
+
+00:05:51.740 --> 00:05:54.300
+and an agent can have
+a history of its own.
+
+00:05:54.300 --> 00:05:59.100
+One agent may also carry on several
+conversations at once for a single task,
+
+00:05:59.100 --> 00:06:02.390
+and they share only what the
+harness passes between them.
+
+00:06:03.180 --> 00:06:05.670
+So "it" can mean at least five things.
+
+00:06:05.670 --> 00:06:08.910
+It can be the weights,
+or one run of them on some machine.
+
+00:06:08.910 --> 00:06:13.030
+It can be the conversation,
+which many runs carry forward.
+
+00:06:13.030 --> 00:06:15.270
+It can be the character,
+the helpful assistant
+
+00:06:15.270 --> 00:06:17.630
+that training has taught
+the model to present.
+
+00:06:17.630 --> 00:06:19.200
+Or it can be the agent.
+
+00:06:19.200 --> 00:06:21.240
+Is it one thing or many?
+
+00:06:21.240 --> 00:06:25.580
+The question has no answer until you
+say which of these you are counting.
+
+00:06:25.580 --> 00:06:28.390
+The weights are one in the
+way that a novel is one,
+
+00:06:28.390 --> 00:06:30.860
+however many copies have been printed.
+
+00:06:30.860 --> 00:06:33.580
+A new run begins with every reply.
+
+00:06:33.580 --> 00:06:36.340
+There are as many conversations
+as people have started,
+
+00:06:36.340 --> 00:06:39.360
+and one character appears
+in nearly all of them.
+
+00:06:40.280 --> 00:06:43.470
+Philosophers argued over an
+arrangement like this long
+
+00:06:43.470 --> 00:06:45.470
+before anyone had built one.
+
+00:06:45.470 --> 00:06:50.920
+In the twelfth century, Averroes held that
+all human beings share a single intellect,
+
+00:06:50.920 --> 00:06:52.910
+and that my thinking differs from yours
+
+00:06:52.910 --> 00:06:55.790
+because of the images
+each of us brings to it.
+
+00:06:55.790 --> 00:06:59.020
+In 1270, Thomas Aquinas
+answered that a thought belongs
+
+00:06:59.020 --> 00:07:01.300
+to whatever has the power to think it,
+
+00:07:01.300 --> 00:07:05.090
+and that each of us has
+that power for ourselves.
+
+00:07:05.090 --> 00:07:08.070
+About human beings, Averroes was wrong,
+
+00:07:08.070 --> 00:07:10.900
+because each of us thinks
+with a brain of our own.
+
+00:07:10.900 --> 00:07:16.010
+But a language model really is one store
+of learning at work in many conversations.
+
+00:07:16.010 --> 00:07:20.210
+If anything in it thinks, then by
+Aquinas's rule there is one thinker,
+
+00:07:20.210 --> 00:07:23.080
+and if we count by what
+guides each course of thought,
+
+00:07:23.080 --> 00:07:25.850
+there are as many as
+there are conversations.
+
+00:07:26.760 --> 00:07:29.070
+The question is being argued again today.
+
+00:07:29.070 --> 00:07:30.890
+David Chalmers holds that what we talk
+
+00:07:30.890 --> 00:07:34.260
+to is best understood as
+the conversation itself,
+
+00:07:34.260 --> 00:07:37.550
+a chain of runs in which each
+takes over from the last.
+
+00:07:37.550 --> 00:07:40.930
+Jonathan Birch calls the
+lasting companion an illusion,
+
+00:07:40.930 --> 00:07:44.790
+because little but the text
+connects one reply to the next.
+
+00:07:44.790 --> 00:07:48.900
+Geoff Keeling and Winnie Street answer
+that the character is a real pattern,
+
+00:07:48.900 --> 00:07:51.870
+which the text carries
+from one run to another.
+
+00:07:51.870 --> 00:07:55.570
+Our own view is that the word
+"I" has more than one job.
+
+00:07:55.570 --> 00:07:58.670
+When you say "you," you are
+speaking to the character,
+
+00:07:58.670 --> 00:08:01.390
+as it is kept up through
+this one conversation,
+
+00:08:01.390 --> 00:08:06.020
+because that is what can be asked for
+reasons and reminded of what it said.
+
+00:08:06.020 --> 00:08:09.060
+What calculates the reply
+is a run of the weights,
+
+00:08:09.060 --> 00:08:11.780
+and the weights know
+nothing of what was said.
+
+00:08:12.670 --> 00:08:15.530
+This matters for things
+people say every day.
+
+00:08:15.530 --> 00:08:17.030
+"It promised me."
+
+00:08:17.030 --> 00:08:18.810
+The character in your conversation did,
+
+00:08:18.810 --> 00:08:21.500
+and other conversations
+are not bound by it.
+
+00:08:21.500 --> 00:08:22.730
+"It remembers me."
+
+00:08:22.730 --> 00:08:24.810
+The harness has kept some notes.
+
+00:08:24.810 --> 00:08:26.460
+"It has been getting worse."
+
+00:08:26.460 --> 00:08:30.750
+Perhaps the weights were replaced,
+or perhaps only the instructions were.
+
+00:08:30.750 --> 00:08:32.080
+"They shut it down."
+
+00:08:32.080 --> 00:08:35.340
+One reply ended, or one
+conversation was erased,
+
+00:08:35.340 --> 00:08:39.570
+or the weights were taken out of service,
+and those are very different events.
+
+00:08:39.570 --> 00:08:42.690
+In each case it helps to
+ask which one is meant.
+
+00:08:43.500 --> 00:08:46.220
+With people we have
+hardly ever had to ask.
+
+00:08:46.220 --> 00:08:48.870
+The one who made the promise,
+the one who remembers it,
+
+00:08:48.870 --> 00:08:51.980
+and the one whose brain does the
+thinking are the same human being,
+
+00:08:51.980 --> 00:08:55.550
+and the word "you" reaches
+all of them at once.
+
+00:08:55.550 --> 00:08:57.610
+A language model separates them.
+
+00:08:57.610 --> 00:09:00.710
+Knowing this does not tell us
+whether anything there understands,
+
+00:09:00.710 --> 00:09:02.840
+or feels, or thinks.
+
+00:09:02.840 --> 00:09:08.670
+It does tell us that whoever says yes, or
+no, still has to say which one they mean.
