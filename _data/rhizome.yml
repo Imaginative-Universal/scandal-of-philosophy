@@ -77,6 +77,15 @@ questions:
   llm-dasein-q2:
     label: "What would concern a language model, if anything did?"
     for: "1ea3c9"
+  language-models-q1:
+    label: "What is it that knows, speaks, or acts in a language model?"
+    for: "bfc42b"
+  language-models-q2:
+    label: "Is a language model one thing or many?"
+    for: "986902"
+  language-models-q3:
+    label: "Does a language model act?"
+    for: "8c2dae"
   cause-q1:
     label: "What does causing consist in?"
     for: "64a5aa"
@@ -655,3 +664,10 @@ claims:
   llm-dasein-c4: { for: "011539", label: "On Haugeland's reading a model is a part of Dasein and not a case of it" }
   llm-dasein-c5: { for: "a43d99", label: "What would concern a model divides by whether it depends on what the model is" }
   llm-dasein-c6: { for: "17d780", label: "Fear of shutdown is not a concern that a model's situation gives it" }
+  language-models-c1: { for: "dc6dbc", label: "Training text is a model's origin and no part of it, and test data act only by selection" }
+  language-models-c2: { for: "3cd9d0", label: "Each property found in models has its own bearer among the things called the model" }
+  language-models-c3: { for: "1ea4eb", label: "AI, AGI, and superintelligence name abilities and are silent on what has them" }
+  language-models-c4: { for: "95907d", label: "Acts are counted by conversations, and powers by models" }
+  language-models-c5: { for: "f8893d", label: "Conversations are made many by origin and content, as Avicenna said of souls" }
+  language-models-c6: { for: "3085a2", label: "An agent with several contexts has the unity of an institution joined by reports" }
+  language-models-c7: { for: "8685c8", label: "A bare model does not act, and a model with tools acts only in a thin sense" }

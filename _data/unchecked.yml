@@ -671,6 +671,25 @@ llm-dasein:
     - "Being and Time was read in translation only."
     - "What the entry says about models in general is taken from other entries, which are drafts that nobody outside the project has reviewed."
     - "No Sanskrit, Japanese, or French original was consulted, except that the verses of Śāntideva were compared with Finot's French translation. That scholars dispute Śāntideva's argument rests on general knowledge."
+language-models:
+  as_of: 2026-12-30
+  quotations:
+    - "Anthropic 2025a, the two pages of Anthropic's documentation, Cooper and others 2025, Morris and others 2023, Binder and others 2024, Perrier and Bennett 2025, Yu and others 2022, and Li and others 2024: read through a tool that reports a page and confirms whether a phrase is on it, not matched character by character."
+    - "Aquinas: Summa Theologiae 1.76.2 and 1.79.4 were confirmed in the same way in the online copy at New Advent. On the Unity of the Intellect was looked at in an online English version whose translator the page does not name, and the sentence quoted from section 62 is taken from the entry on the active intellect, which cites Zedler's translation."
+    - "McCarthy and others 1955: the first words of the sentence were confirmed on a page that reprints it, and the rest by a search for the exact phrase. The charter of OpenAI: the phrase was confirmed by a search for it, and the page was not opened."
+    - "Bostrom's definition of superintelligence is quoted from the Wikipedia article on the subject, which cites chapter 2 of his book. The book was not opened."
+  secondhand:
+    - "Mollo and Millière 2026 on a model with identical parameters and no history: known only through a page by another author that reports it."
+    - "Getty Images v Stability AI: paragraph 7 was read on the published judgment, and paragraph 600 through a law firm's summary. GEMA v OpenAI: known only through a law firm's summary in English. The German judgment was not read."
+    - "Averroes, Birch 2025, Marks and others 2026, Hu and others 2026, and Deleuze and Guattari are quoted as the entries on the active intellect, self-knowledge, the Dasein of language models, and Deleuze and Guattari quote them. Their own lists say how each was matched."
+  works: "Described from abstracts, bibliographic records, other entries, or general knowledge: Chalmers 2026 (not opened), Barandiaran, Di Paolo, and Rohde 2009, Dung 2025, List 2021, Irmak 2012, Register 2025, Beckmann and Butlin 2026, Keeling and Street 2026, Kong 2026, Goldstein and Lederman 2025, Hao and Ho 2026, Lindsey 2025, Lu and others 2026, Carlini and others 2021, Bengio and others 2003, Devlin and others 2019 (record confirmed), Good 1965 (record confirmed), Frege 1884, Davidson 1963 and 1987, Hobbes 1651, Locke 1690, Kant, Parfit 1984, Shannon 1948, Vaswani and others 2017."
+  notes:
+    - "Section 5 reports what other entries concluded. Those entries are drafts that nobody outside the project has reviewed, and a change in one of them can make the report here out of date."
+    - "The account of how models are served describes the usual arrangement as the engineering literature gives it. Providers do not publish every detail, and the statement that conversations computed together do not affect one another is an open problem in the entry on the active intellect."
+    - "Chalmers 2026, the paper that gave the question of section 1 its present form, could not be opened. What the entry says of it comes from the entry on self-knowledge and from two summaries by other writers."
+    - "The history of the term AGI is taken from Wikipedia. Bostrom's collective form of superintelligence, Frege's examples, Locke's criterion, and Hobbes's distinction of actor and author are given from memory."
+    - "The search for earlier statements of the entry's own claims was short. The point about origin in claim 1 was found in print during the drafting, and others may be."
+    - "No Arabic, Latin, Sanskrit, or German original was consulted."
 skepticism:
   as_of: 2026-12-30
   quotations:

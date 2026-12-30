@@ -409,6 +409,31 @@
   home: active-intellect#gersonides
   also: [active-intellect#maimonides, active-intellect#crescas]
   gloss: "The intellect a person comes to have by understanding things. Maimonides and Gersonides held that it alone survives death, and Crescas answered that its survival would not be the person's."
+- term: transformer
+  match: ["transformers?(?: architectures?| language models?| models?)?"]
+  home: language-models#architecture
+  also: [structuralism#embeddings]
+  gloss: "A kind of neural network architecture, introduced in 2017, in which the numbers computed for each position in a text are revised many times according to those at earlier positions. Nearly all present language models are transformers, and so are many classifiers."
+- term: weights
+  match: ["(?:trained |model |fixed |static )?weights"]
+  home: language-models#weights
+  also: [active-intellect#one-and-many, llm-dasein#which]
+  gloss: "The adjustable numbers of a neural network, set by training and then saved as a file. With an architecture they fix a function from a text to a probability for each possible next token, which is a language model in the strict sense."
+- term: context window
+  match: ["context windows?"]
+  home: language-models#context
+  also: [self-knowledge#three-jobs]
+  gloss: "Everything given to a language model for one step of computation: instructions, the conversation so far, and whatever tools or notes have added. It has a maximum length, and it is all that the model has of the present occasion."
+- term: harness
+  match: ["harness(?:es)?"]
+  home: language-models#harness
+  also: [grounding-problem#components, linguistic-turn#language-models]
+  gloss: "The program around a language model that assembles its context, runs it step by step, carries out its requests to tools, and keeps its notes. A model in a harness with tools and a memory, set to a task, is called an agent."
+- term: persona
+  match: ["personas?"]
+  home: language-models#character
+  also: [self-knowledge#candidates, consciousness#which-subject]
+  gloss: "The character that a language model presents in conversation, with a manner and commitments of its own. One persona appears in all the conversations of a model, and the same network can present others."
 - term: suspension of judgment
   match: ["suspension of judgment", "suspend(?:s|ed|ing)? judgment"]
   home: skepticism#kinds
