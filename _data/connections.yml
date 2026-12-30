@@ -223,5 +223,22 @@ connections:
 - between: [active-intellect#two-disputes, soul-and-mind#india]
   why: "Two places where the Indian schools are set beside the European dispute about the soul, one on what shows that there is a self and the other on how many selves there are."
 
+- between: [language-models#character, self-knowledge#candidates]
+  why: "The character as one of the things a model's name covers, and as one of the candidates for what its \"I\" stands for."
+- between: [language-models#answer-one-many, self-knowledge#three-jobs]
+  why: "One entry counts speakers by conversations and powers by models. The other divides the first person into three jobs that a model gives to three different things."
+- between: [language-models#whose-action, llm-dasein#cases]
+  why: "Whether an agent built on a model is a unit that can be held to account, asked through Hobbes's actor and author and through Haugeland's reading of Heidegger."
+- between: [language-models#harness, linguistic-turn#language-models]
+  why: "What a harness adds to a model, described as engineering and as the three capacities that possession of a language does not supply."
+- between: [language-models#classifier, structuralism#two-axes]
+  why: "The loop of predicting a token and feeding it back, described as what separates a language model from a classifier and as Saussure's two kinds of relation among signs."
+- between: [language-models#change, llm-dasein#change]
+  why: "Two lists of the changes in design that would alter a verdict about present models."
+- between: [language-models#findings-experience, llm-dasein#experience]
+  why: "What the entries found about experience in a model, gathered in one place and weighed in the other as a matter that would concern it."
+- between: [language-models#counting, soul-and-mind#same-person]
+  why: "Counting persons and counting the things called a model both need a criterion, and Locke's and Parfit's cases bear on each."
+
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
