@@ -4,7 +4,7 @@ slug: justice
 summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares became common only in modern times although two of the three beliefs behind it were held together in ancient China, and that Rawls's version excludes some answers without calling them false."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-29
+last_revised: 2026-12-30
 authors: []
 related:
   - cause
@@ -82,6 +82,11 @@ positions:
     stance: "To call the outcome of a market unjust is a kind of nonsense, because only conduct can be just or unjust."
     reply: Denies a condition of the social question
     section: hayek
+  - author: MacIntyre
+    work: After Virtue
+    year: 1981
+    stance: "Moral words survive from a setting that gave them their sense. Within a shared practice, someone who cheats unseen still loses the goods that the practice exists for."
+    section: macintyre
   - author: Rawls
     work: Political Liberalism
     year: 1993
@@ -251,6 +256,31 @@ claims:
       - "He would say that someone who asks for a reason from outside all institutions has already mistaken what a person's good is."
     section: hegel-poverty
     answers: justice-q1
+  - id: justice-c13
+    claim: "MacIntyre's account of practices gives an answer to Glaucon that does not depend on being found out, since a cheat loses the goods internal to a practice whether or not anyone sees. The answer reaches only a person who already cares for those goods more than for what cheating would bring. For anyone else Glaucon's question is left open, and so the answer has the same limit as the one Rawls gives."
+    level: 5
+    status: claimed
+    premises:
+      - "MacIntyre, After Virtue, ch. 14: a child who plays chess for candy has every reason to cheat, and one who has come to value the game's own goods would by cheating defeat himself."
+      - "MacIntyre, the same chapter: the vicious can excel in a practice, relying on the virtues of others."
+      - "Rawls 1999, pp. 497-498: the argument that justice is good for a person concerns only those with a certain psychology."
+    objections:
+      - "MacIntyre does not rest the virtues on practices alone. He adds the unity of a life and a tradition, which this entry does not examine."
+      - "He might say that a person who cares for none of these goods has not been given a reason because that person cannot yet see one, and that this is a matter for education."
+    section: macintyre
+    answers: justice-q1
+  - id: justice-c14
+    claim: "Glaucon's question cannot be explained by the loss of the setting in which moral words had their sense, if that loss is a modern one. It was asked in Athens, and with the same conditions as later. If the loss MacIntyre describes also took place in Athens, then it is something that recurs, and does not divide moderns from ancients."
+    level: 5
+    status: claimed
+    denied_by: "nobody"
+    premises:
+      - "Plato, Republic 358b-367e, and justice-c3: the question recurs in Hobbes with the same conditions."
+      - "MacIntyre, A Short History of Ethics, ch. 5: Glaucon and Adeimantus had in mind the man who in fact threatens the prestige of justice, and the Republic leaves the justification of justice without a clear answer."
+    objections:
+      - "MacIntyre does not say that the ancients had no such question. The claim limits what his thesis can explain, and does not refute it."
+    section: macintyre
+    answers: [historicism-q1]
 problems:
   - id: justice-p1
     question: "Did any author before 1700 hold together the three conditions of the social question?"
@@ -483,10 +513,20 @@ traditions:
     family: americas
     standing: not_examined
     reason: "Not read for this entry. They bear on who can be owed justice."
-  - name: "Michael Sandel, Michael Walzer, and Alasdair MacIntyre"
+  - name: "Alasdair MacIntyre, After Virtue"
+    family: analytic
+    standing: included
+    question: justice-q1
+    meets: [answer]
+    where: "section macintyre; justice-c13; justice-c14"
+  - name: "MacIntyre, Whose Justice? Which Rationality?"
     family: analytic
     standing: not_examined
-    reason: "Not read for this entry. Walzer bears on the question about equal shares, and MacIntyre on the whole subject of this entry."
+    reason: "Not read for this entry. It bears on the whole subject, since it argues that conceptions of justice belong to rival traditions of inquiry. The chapter of After Virtue on Rawls and Nozick has also still to be read."
+  - name: "Michael Sandel and Michael Walzer"
+    family: analytic
+    standing: not_examined
+    reason: "Not read for this entry. Walzer bears on the question about equal shares, and Sandel on the conditions of Rawls's."
   - name: "Levinas"
     family: phenomenology
     standing: not_examined
@@ -674,6 +714,7 @@ The table takes the best-known answer to each version, supposes that it is true 
 | Hobbes, and the reply to the fool | Glaucon's | left open where detection is excluded ([below](#recurs)) |
 | Hegel: duties and rights belong together in a rational state | Glaucon's | left open for the wrongdoer who is never found out ([above](#hegel-poverty)) |
 | Hegel: poverty in society is a wrong that society cannot end | The social question | settled as a verdict, and left open as to what should be done |
+| MacIntyre: cheating forfeits the goods internal to a practice | Glaucon's | answered for those who care for such goods, and left open for others ([below](#macintyre)) |
 | Hayek: only conduct is just or unjust | The social question | narrowed to a question about rules |
 | Rawls: the two principles | Glaucon's | left open, as Rawls says, except for citizens of a well-ordered society |
 | Rawls: the two principles | The social question | settled |
@@ -720,6 +761,16 @@ The likeness to the just man on the rack is plain, and so are the differences. *
 
 The sharper form, with secrecy, is approached in a Chinese text that owes nothing to Plato. The book of Mozi has a chapter arguing that ghosts and spirits exist, and its reason for caring is moral. Robbers attack travelers on the roads, it says, because people have come to doubt that spirits can "reward virtue and punish vice." If the belief returned, the robbery would end, since "even in solitary caves, big ponds, woods and valleys, the ghosts and spirits are watching," and neither wealth nor strength is a defense against them (ch. 31, trans. Mei). Mozi thus considers wrongdoing that no human being sees, and takes it that those who think it will go unpunished will commit it. He does not ask what reason would be left if the spirits were not there. He denies the second of Glaucon's conditions, as Hesiod does when he says that the eye of Zeus sees everything. This shows that the thought which gives rise to Glaucon's question occurred outside Greece. It does not show that the question itself was asked there, and the entry still has no case of that which is certainly independent of Plato.
 
+### Fragments of a lost setting {#macintyre}
+
+Alasdair MacIntyre offers another account of how questions about justice are related to history. *After Virtue* (1981) begins with the suggestion that "the language of morality is in the same state of grave disorder" as the language of science would be if science had been destroyed and people went on using its words without the theories that gave them sense (p. 2). He had stated a form of the idea in 1966. The word *good*, when it is used only to express approval, "is unintelligible except as a survival from a period when criteria of an impersonal, unchosen kind governed its use" (*A Short History of Ethics*, ch. 8). On this view the words last and the setting that made sense of them does not. That differs from Strauss, for whom the problems last, and from Collingwood, for whom each period has problems of its own.
+
+It is tempting to infer that justice is a problem for modern people in a way that it was not for the ancients. Glaucon's question does not fit that inference. It was asked in Athens, with the [conditions](#glaucon) that it has in Hobbes and Hume, and MacIntyre himself did not treat it as idle. He wrote in 1966 that the person who threatens justice is seldom a tyrant. More often it is someone moderate in everything, vice included, who "praises virtue for what he can get out of it," and this is "the man whom Glaucon and Adeimantus had in mind." He concluded that in the *Republic* "the question of the justification of justice is still left without a clear answer" (ch. 5). It can be said in defense of the thesis that Athens too had lost an older setting, the one in which a man's worth was fixed by his role. MacIntyre describes what follows when "traditional roles and the corresponding traditional evaluation of behavior have broken down or disappeared" (ch. 8). But then the disorder has happened more than once. **If the loss is modern, it does not explain Glaucon's question, and if it occurred in Athens as well, it does not divide moderns from ancients.** The thesis may still explain something else, namely why modern disputes about the answer do not end. This entry does not decide that.
+
+MacIntyre also has a reply to Glaucon, though he gives it without naming him. He imagines a child who is paid in candy to play chess. As long as only the candy matters, "the child has no reason not to cheat and every reason to cheat, provided he or she can do so successfully." That is Glaucon's case on a small scale. Suppose that the child comes to care for what chess itself offers, a certain kind of skill, imagination, and competition. Then a child who cheats is "defeating not me, but himself" (p. 188). Chess is an example of what MacIntyre calls a practice, a shared activity with goods that can be had only by taking part in it, and justice is one of the virtues without which such goods are lost.
+
+This does better than Hobbes at the point where Hobbes was weakest. The cheat loses the good of the game whether or not anyone notices, so the reply does not depend on the chance of being found out. It has limits of two other kinds. MacIntyre says that it is "no part of my thesis that great violinists cannot be vicious or great chess-players mean-spirited." Such people "rely on the virtues of others for the practices in which they engage to flourish," and he adds that they "deny themselves the experience of achieving those internal goods" (p. 193). Someone could accept this and answer that a single theft, in a matter that has nothing to do with chess, costs very little of that kind. Gyges' ancestor took a kingdom. He was not cheating at something he loved. The other limit is that the reply speaks to a person who already cares for such goods. The child who wants only candy has been given no reason. **So the reply meets Glaucon's demand that detection be set aside, and it leaves out the person he was most worried about, who does not care for the goods that injustice forfeits.** Rawls, who begins from a different place, set the same limit when he said that his argument concerned "only those with a certain psychology" (1999: 498). MacIntyre had seen the difficulty in 1966. Justifications in matters of conduct, he wrote, "are always justifications to somebody," and hold for someone who shares the standard or the end (*A Short History*, ch. 5). In *After Virtue* he goes on from practices to the unity of a human life and to the traditions in which people find their ends, and whether that would reach the remaining person is not examined here.
+
 ### Each his due {#due}
 
 The formula that justice gives to each what is due to him occurs in nearly every author discussed. In the *Republic* a version of it is attributed to the poet Simonides (331e). Aristotle's proportion, Ulpian's definition, Augustine's, Aquinas's "perpetual and constant will to render to each one his right" (II-II 58.1), Hobbes, and Mill all repeat it or adapt it. That looks like the common subject that Strauss wanted.
@@ -755,7 +806,7 @@ The project counts a question as solved when an answer is proved, or when one of
 
 Cephalus's definition is refuted. The mad friend is a counterexample that its proposer accepts at once, and nobody has since defended the rule that justice consists simply in returning what one has borrowed. Aristotle's restriction of justice to free men who share a constitution is no longer defended either. That is a change in what almost everyone accepts, and there are good arguments for it, but it came about through long political struggle as much as through argument, and the project does not record general agreement as a solution. The claim that the social question is nonsense was answered above, and what was shown there is that one objection to a condition of the question fails.
 
-Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or connect it, as Hegel does, with membership in institutions that a secret wrongdoer can go on enjoying, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
+Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or connect it, as Hegel does, with membership in institutions that a secret wrongdoer can go on enjoying, or show with MacIntyre what a cheat loses if he already cares for it, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
 
 The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do and what people may claim. The first of these were held in China long before they were common in Europe, and all of them together became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
 
@@ -791,7 +842,7 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 "What is justice?" has been asked in at least eight ways, and an answer to one of them seldom carries over to the others. At least two of them were already present in the *Republic*, so the common picture of one ancient sense and one modern sense is too simple, both because there are more and because the first change was made by Plato in the course of his own argument.
 
-Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. The question whether the shares of a whole society are just depends on three beliefs that became common together in modern times, though Mencius already joined two of them. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Hegel gives a reason to think that the two are connected in another way as well, since on his account what a person owes to others depends in part on what the society gives that person. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
+Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. MacIntyre's thesis that moral words have outlived their setting does not account for this, since the question was already asked in Athens. The question whether the shares of a whole society are just depends on three beliefs that became common together in modern times, though Mencius already joined two of them. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Hegel gives a reason to think that the two are connected in another way as well, since on his account what a person owes to others depends in part on what the society gives that person. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
 
 For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Van Duffel, Yap, and Chan for the case against that date, to Plant, Whitt, and Buchwalter for the reading of Hegel on poverty, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
 
@@ -820,6 +871,8 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Hume, David, 1751, *An Enquiry concerning the Principles of Morals*.
 - Luther, Martin, 1545, "Preface to the Complete Edition of Luther's Latin Works," trans. A. Thornton.
 - *The Mahabharata*, Vana Parva, trans. K. M. Ganguli, Calcutta: P. C. Roy, 1884.
+- MacIntyre, Alasdair, 1966, *A Short History of Ethics*. Cited by chapter.
+- MacIntyre, Alasdair, 1981, *After Virtue: A Study in Moral Theory*, Notre Dame: University of Notre Dame Press. 3rd ed., 2007. Quoted from excerpts and later authors.
 - Marx, Karl, 1875, *Critique of the Gotha Programme*, English trans., 1933.
 - *Mencius*, in *The Life and Works of Mencius*, trans. J. Legge, Philadelphia: J. B. Lippincott, 1875.
 - Mill, John Stuart, 1861, *Utilitarianism*.
