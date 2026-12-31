@@ -74,7 +74,7 @@ Taken alone, the Claude judges' preference for Claude's side is clear, while the
 
 ## What did not hold up
 
-**Most of the central claims had to be rewritten.** Gemini attacked the twenty claims on which the three main entries most depend. The entries conceded something on every one and replaced eighteen. After a second attack thirteen were replaced again, and the newest versions have not been attacked. In the process many became safer: on December 27, the project could show nobody who denies twelve of the twenty. Across the whole site, 67 of the 480 claims recorded so far have been withdrawn, most of them in favor of a revised version.
+**Most of the central claims had to be rewritten.** Gemini attacked the twenty claims on which the three main entries most depend. The entries conceded something on every one and replaced eighteen. After a second attack thirteen were replaced again, and the newest versions have not been attacked. In the process many became safer: on December 27, the project could show nobody who denies twelve of the twenty. Across the whole site, 67 of the 482 claims recorded so far have been withdrawn, most of them in favor of a revised version.
 
 **Some arguments turned out to be in print already.** The entries now credit the earlier authors.
 
