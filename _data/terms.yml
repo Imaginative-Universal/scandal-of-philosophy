@@ -470,3 +470,16 @@
   match: ["fallibilis(?:m|t|ts)"]
   home: skepticism#self-application
   gloss: "The view that anything we hold, this view included, might be mistaken, and that we may hold it anyway."
+- term: emotivism
+  match: ["emotivis(?:m|t|ts)"]
+  home: macintyre#emotivism
+  gloss: "The theory that moral judgments express preference or feeling and state nothing true or false. MacIntyre holds that it is false as an account of what moral words mean and roughly true as an account of how they are now used."
+- term: Enlightenment project
+  match: ["Enlightenment project", "Enlightenment's (?:attempts|justifications)"]
+  home: macintyre#had-to-fail
+  also: [macintyre#critics-history, macintyre#critics-argument]
+  gloss: "MacIntyre's name for the attempts of the seventeenth and eighteenth centuries to justify morality from human nature or from reason alone. Historians object that the period had many projects and that the single one is a construction of its critics."
+- term: morality system
+  match: ["morality system"]
+  home: macintyre#loss-gain
+  gloss: "Bernard Williams's name for a particular development of ethical thought in which obligation cannot be escaped, every ethical consideration is turned into an obligation, and blame is the typical response to failure."
