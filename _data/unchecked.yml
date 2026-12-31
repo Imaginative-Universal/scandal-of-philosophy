@@ -200,7 +200,7 @@ transcendental-arguments:
     - "The logical steps mentioned in note 4 were checked in Lean. The files, which are in the public repository, have been audited three times by models from Anthropic and once by a model from another company. Claims 6, 7, and 19 are marked as checked. On 2026-12-27 the model from the other company attacked claims 6 and 7. It found no error in a proof and found faults in the wording. The wordings were corrected, claim 19 was added, and the same model judged that all three match their theorems. No person outside the project has reviewed the files."
 
 social-construction:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Anscombe 1981 [1976: 116], the English wording of the question. It is from memory and agrees with French translations of it."
     - "Page numbers from memory: Rorty 1998, p. 72; Geach 1969, pp. 71–72; Austin 1962, p. 15; Hacking’s list on p. 1 of *The Social Construction of What?*"
@@ -219,6 +219,7 @@ social-construction:
     - "The older and non-European texts added in December 2026 were read only in the passages that the record of traditions names. Their words were matched in the recognized text of scans, so italics and diacritics were not checked."
     - "Wright 1992 was not consulted, and its two marks are described from memory. That Oyěwùmí’s ethnography has been disputed, and that *Bodies That Matter* holds Butler’s reply to the charge about words and bodies, are also from memory."
     - "The words of Siderits and Katsura 2013 are taken from the entry on language and truth. The dates given for Xunzi, the Pali discourse, Nāgārjuna, Asaṅga, and Vasubandhu are round figures from general knowledge."
+    - "The quotations from Vico’s *New Science* are the entry’s own translations from the recognized text of a scan of Nicolini’s edition of 1928. The scan lost the numbers of the paragraphs used, and they were fixed by counting from the numbers around them. The date 1656 for Hobbes’s *Six Lessons* is from general knowledge."
 
 language-and-thought:
   as_of: 2026-12-31
