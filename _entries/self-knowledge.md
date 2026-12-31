@@ -4,7 +4,7 @@ slug: self-knowledge
 summary: "A long tradition holds that we know our own minds first and best, and the world only by inference from them. The entry tests that claim against Kant, Hegel, Wittgenstein's private language argument, Sellars, the experiments on confabulation, and the evidence on introspection in language models, and argues that it is false."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-29
+last_revised: 2026-12-30
 authors: []
 related: [external-world, language-and-truth, transcendental-arguments, transcendental-idealism, semantic-externalism, grounding-problem, language-and-thought, truth, soul-before-descartes]
 positions:
@@ -581,9 +581,9 @@ Wittgenstein then shows what *would* give "S" a use. Suppose I find that wheneve
 
 ### Rule-following and the community {#rule-following}
 
-The argument about the diarist applies a more general discussion of what it is to follow a rule (§§138–242). Any rule can be interpreted in more than one way, and an interpretation is only another rule, so it seems that nothing could determine which continuation is correct (§201). Wittgenstein's response is that "there is a way of grasping a rule which is not an interpretation" (§201), shown in what we call following the rule and going against it in actual cases. Following a rule is a practice: to follow a rule, make a report, or give an order "are customs (uses, institutions)" (§199). Then:
+The argument about the diarist applies a more general discussion of what it is to follow a rule (§§138–242). Any rule can be interpreted in more than one way, and an interpretation is only another rule, so it seems that nothing could determine which continuation is correct (§201). Wittgenstein's response is that "there is a way of grasping a rule which is *not* an *interpretation*" (§201), shown in what we call following the rule and going against it in actual cases. Following a rule is a practice: to follow a rule, make a report, or give an order "are *customs* (uses, institutions)" (§199). Then:
 
-> And hence also 'obeying a rule' is a practice. And to think one is obeying a rule is not to obey a rule. Hence it is not possible to obey a rule 'privately': otherwise thinking one was obeying a rule would be the same thing as obeying it. (§202)
+> And hence also 'obeying a rule' is a practice. And to *think* one is obeying a rule is not to obey a rule. Hence it is not possible to obey a rule 'privately': otherwise thinking one was obeying a rule would be the same thing as obeying it. (§202)
 
 Kripke (1982) took this passage to contain the real private language argument, with §§243–315 as a corollary. On his reading Wittgenstein poses a skeptical paradox: there is no fact about me, whether in my past use, my dispositions, or my experiences, that makes it the case that I meant addition by "plus" rather than some function that agrees with addition on every case I have met. He then gives a skeptical solution. There are no such facts, but there are conditions under which we are entitled to say that someone means addition, and these involve agreement with a community. If a person is "considered in isolation," the notion of a rule as guiding them has no content (Kripke 1982: 89).
 

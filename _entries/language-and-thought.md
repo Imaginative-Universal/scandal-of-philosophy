@@ -4,7 +4,7 @@ slug: language-and-thought
 summary: "Does thinking, or being conscious, depend on having a language? This entry sets out the evidence from aphasia, infancy, animals, brain imaging, cross-linguistic experiments, and inner speech. It argues that a public language is needed to acquire exact number, and probably the explicit understanding of belief, and supplies most of what people think about, but is neither the medium of thought nor a condition of consciousness."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-29
+last_revised: 2026-12-31
 authors: []
 related:
   - language-and-truth
@@ -892,7 +892,7 @@ Color vocabularies vary, but they vary within narrow limits, and the limits have
 
 ### Theories that make consciousness depend on language {#consciousness-theories}
 
-Several philosophers and scientists have held that there is no conscious experience, or no experience of the human kind, without language. Dennett (1991) argued that human consciousness is the working of a "virtual machine" that culture installs in the brain, largely through the habit of talking to oneself, and that the self is a "center of narrative gravity," a character in the stories a speaker tells. Macphail (1998) concluded that neither animals nor infants feel anything, pain included, because feeling requires a concept of self that only language provides. Theories on which a mental state is conscious only if its subject has a thought about that state have a similar consequence if such thoughts need concepts that come with language, and on some versions consciousness does not arrive until well after the first birthday (see Bayne et al. 2023 for a survey of such "late-onset" views).
+Several philosophers and scientists have held that there is no conscious experience, or no experience of the human kind, without language. Dennett argued that human consciousness is the working of a "virtual machine" (1991: 210) that culture installs in the brain, largely through the habit of talking to oneself, and that the self is a "center of narrative gravity," an abstraction: the single agent whom a person's stories are about and from whom an audience takes them to come (1991: 418). Macphail (1998) concluded that neither animals nor infants feel anything, pain included, because feeling requires a concept of self that only language provides. Theories on which a mental state is conscious only if its subject has a thought about that state have a similar consequence if such thoughts need concepts that come with language, and on some versions consciousness does not arrive until well after the first birthday (see Bayne et al. 2023 for a survey of such "late-onset" views).
 
 Nietzsche had advanced a thesis of this kind a century before Dennett, and it is narrower than it is usually taken to be. He wrote that "the development of language and the development of consciousness (not of reason but merely of the way reason enters consciousness) go hand in hand" (1887 [1974]: §354). The parenthesis matters, because in the same section he holds that a person could think, feel, will, and remember without any of it entering consciousness. By "consciousness" he means a person's awareness of their own states in a form that can be communicated, and he does not say that feeling waits on words. The entry on [consciousness](consciousness#language) discusses the passage.
 

@@ -502,6 +502,8 @@ claims:
   historicism-c14: { for: "3a9de3", label: "Hegel: the positions are connected, but not in a single line" }
   historicism-c15: { for: "81577b", label: "Heidegger keeps Hegel's end of history without his ground for it" }
   historicism-c16: { for: "5607bf", label: "Testing a position by its own standard leaves several exits" }
+  historicism-c17: { for: "15722c", label: "Recurrence shows shared commitments, not their truth" }
+  historicism-c18: { for: "15ecbb", label: "Hegel, Vico, or conditions: what recurrence can test" }
   phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
   phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
   phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
