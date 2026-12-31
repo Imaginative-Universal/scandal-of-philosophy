@@ -108,14 +108,13 @@ language-and-truth:
     - "Voloshinov was read only in the pages cited, through the recognized text of a scan."
     - "Hegel, Feuerbach, Dilthey, and Forster were read in English and only in the parts that claim 49 names, through the recognized text of scans. No German was read. What the French writers of the 1960s refused in Hegel is stated from general knowledge."
 self-knowledge:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Wittgenstein, *Zettel* §§429–431."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
     - "Wittgenstein, *Zettel* §541."
-    - "Evans 1982, p. 225."
     - "Matched against a scan for the test report (continental-tests-2#sources) and not again for this entry: Foucault 1976, Heidegger 1927, Husserl 1913, Merleau-Ponty 1945, Nietzsche 1886, and Sartre 1936 and 1943."
   works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
@@ -130,14 +129,13 @@ self-knowledge:
     - "The view ascribed to Pippin 2011, and the consequence drawn from Brandom’s account of norms, are from general knowledge. The phrases quoted from Brandom 1994 were matched in a web copy of its first chapter."
     - "Turner and Eisikovits 2026, Magee 2026, and part of Fanous et al. 2025 are described from the reports of a tool that reads a page. The search for earlier uses of Hegel’s account of recognition for language models was short."
 semantic-externalism:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Davidson 1983, “belief is in its nature veridical.” Found only in a transcription on a discussion forum."
-    - "Kripke 1980, all page numbers except p. 96."
     - "Nagel 1986, the middle clause of the sentence on being unable to think the truth about oneself, and its page number."
     - "Page numbers only, with the wording checked: Burge 1979, p. 77; Davidson 1983 [2001: 141 and 146]; Davidson 1986, p. 446."
   secondhand:
-    - "Several quotations from Davidson, Kripke, Nagel, McDowell, and Wittgenstein."
+    - "Several quotations from Davidson, Nagel, McDowell, and Wittgenstein."
     - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962. The Gadamer page numbers may be off by one."
   works: "Burge 2007 and 2010; Chalmers 2002 and 2005 (pages); Davidson 1984, 1986, and 2001; Davies 2000 (pages); Devitt and Sterelny 1999; Dretske 1981; Hacking 1982; Jackson 1998; Kripke 1972, 1980, and 1982; Lewis 1969; McDowell 1994; Millikan 1984; Nagel 1986; Putnam 1981; Saussure 1916; Segal 2000; Skyrms 2010; Stroud 1999 (pages); Williams 1991; Wittgenstein 1953; the last pages of several articles. The details of Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962 were not compared with a library record, and neither were those of Derrida 1997."
   notes:
@@ -149,10 +147,9 @@ semantic-externalism:
     - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
     - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
-  as_of: 2026-12-30
+  as_of: 2026-12-31
   quotations:
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
-    - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
     - "Meillassoux, *After Finitude*, p. 25, the step from a point of view to a body. Pages 22 to 24 and 26 were read in page images of the book, and page 25 could not be read."
     - "The two published translations compared in note 4, reported from Lovat 2018."
     - "Page numbers only, with the wording checked: the A and B pages of the *Critique of Pure Reason*, the Academy pages of the *Prolegomena* and the *Critique of Judgment*, and Heidegger, *Being and Time*, p. 269."
@@ -223,11 +220,9 @@ social-construction:
     - "The words of Siderits and Katsura 2013 are taken from the entry on language and truth. The dates given for Xunzi, the Pali discourse, Nāgārjuna, Asaṅga, and Vasubandhu are round figures from general knowledge."
 
 language-and-thought:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "The paraphrase of Wittgenstein, *Philosophical Investigations* §342."
     - "Humboldt 1836 [1988: 54]."
-    - "Dennett 1991, “virtual machine” and “center of narrative gravity.”"
     - "Derrida 1967 [1976: 9], paraphrased from memory. One of the entry’s main claims relies on this passage."
   secondhand:
     - "Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
@@ -244,9 +239,9 @@ language-and-thought:
     - "Of the commentary on Bhartṛhari in Iyer’s translation, the statement that the trace of words has no beginning was read only in a transcription on the web and not matched against a scan."
 
 truth:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "Wittgenstein, *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
+    - "The section numbers in Wittgenstein, *On Certainty*, are from memory."
     - "Nietzsche, all but the first sentence of the “true world” passage in *Twilight of the Idols*."
     - "Davidson 1986, pp. 310 and 314; Ramsey 1927, p. 157."
     - "Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false.”"
@@ -274,9 +269,9 @@ truth:
     - "Most works that the record of traditions names as the first to read were listed from general knowledge, and their details were not looked up."
 
 linguistic-turn:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "The paraphrases of Wittgenstein, *Tractatus* 6.54, and of *Philosophical Investigations* §§198, 202, 242, and 265."
+    - "The paraphrases of Wittgenstein, *Philosophical Investigations* §§198, 202, 242, and 265."
     - "Paraphrases of Frege, *Foundations* §62, of Dummett on when the linguistic turn began, and of the first two “purifications” in Hamann’s essay."
     - "Page and section numbers only, with the wording checked: Kant, *Anthropology* 7:192; Humboldt §§8 and 9; Rorty 2007, p. 160."
   secondhand:
@@ -329,7 +324,7 @@ quaestio-external-world:
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
 
 historicism:
-  as_of: 2026-12-30
+  as_of: 2026-12-31
   quotations:
     - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
     - "Collingwood 1939: the English text was not seen and no page is fixed for the sentence quoted. The example of the *Republic* and *Leviathan*, the quoted sentence, and the footnote on “eternal problem” were matched in substance against a Spanish translation (Fondo de Cultura Económica, chapter VII, pp. 66–68 and 72–73)."
@@ -338,7 +333,7 @@ historicism:
     - "Sextus Empiricus: the section numbers 1.3, 1.26, and 1.98 are the standard ones, given from memory. Patrick’s translation, in which the passages were matched, has chapters only."
     - "Marx 1859: the sentence on social being and consciousness is paraphrased, because the scan is garbled at that line."
   secondhand:
-    - "Heidegger 1957a, pp. 35–36, quoted in Gregory’s translation of 1998; Skinner 1969, p. 50; Rorty 1979, p. 3; Habermas 1985 [1987: 140]; Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss); Kant, A vii, up to “it is not.”"
+    - "Heidegger 1957a, pp. 35–36, quoted in Gregory’s translation of 1998; Skinner 1969, p. 50; Habermas 1985 [1987: 140]; Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss); Kant, A vii, up to “it is not.”"
   works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957a and its 1983 translation; the first publication of Miller’s translation of Hegel’s *Phenomenology* (1977) and the German first editions of the three works of Hegel; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
@@ -360,14 +355,11 @@ historicism:
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
 phenomenology:
-  as_of: 2026-12-30
+  as_of: 2026-12-31
   quotations:
-    - "Husserl, *Crisis* §53: the wording of the title, apart from “paradox of human subjectivity”"
     - "Heidegger, “My Way to Phenomenology”: the page number 76"
     - "Merleau-Ponty, *The Visible and the Invisible*, p. 6: the page number of a sentence matched only in search excerpts of the book"
     - "Kant, B276 and B278–279, which are paraphrased from memory"
-  secondhand:
-    - "Husserl, *Crisis* §37, the passage beginning “the world is pregiven to us”"
   works: "The first editions and English translations of Heidegger, Husserl, Merleau-Ponty, Sartre, and Levinas, apart from the translations read in scans; Carnap 1950; Chalmers 2022; Dilthey 1890; Dreyfus 1972, 1991, and 1992; Frankfurt 2005; Grau 2005; Haugeland 1998; Kant; Lafont 2000; McDowell 1982, 1994, and the first publication of McDowell 2006; Moore 1939; Scheler 1926; Schutz 1957 and its translation; Taylor 1987; Williams 1991; Wittgenstein 1969; Zahavi 2017; the end pages of Haugeland 1979 and Stroud 1968; the Stanford Encyclopedia addresses under Other Internet Resources."
   notes:
     - "Toadvine 2014, Booth 2018, and Ramírez 2021, which defend Merleau-Ponty against Meillassoux, were seen only in part."
@@ -435,7 +427,7 @@ functionalism:
     - "Feser 2013, Ilyenkov 1977, Aristotle’s *De Anima* 2.1, and the passages of Hobbes were read through a tool that reads a page and returns short pieces. La Mettrie and the *Sāṃkhyakārikā* were matched in short extracts from scans."
     - "The Bekker page of Aristotle and the imprints of the older editions of Aristotle, Descartes, Hobbes, and La Mettrie are from memory. So is the statement of what Turing’s universal machine does."
 soul-before-descartes:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "The commentary ascribed to Philoponus, In De Anima 464–465: \"more recent interpreters,\" \"I perceived,\" \"I reasoned,\" \"I desired.\""
     - "Cicero, Academica 2.20 and 2.76: the \"inner touch,\" and the section numbers."
@@ -446,7 +438,6 @@ soul-before-descartes:
     - "The entry's own translations from Chinese (Xunzi 9; Huiyuan, Zong Bing, Zheng Xianzhi, Fan Zhen and Xiao Chen in the Hongming ji; two sayings in Zhuzi yulei 5; Cheng weishi lun 2) were made by one reader from the Chinese and were not checked by a second reader or against a published translation."
   secondhand:
     - "Burnyeat 1992: 22 and 26: \"the effect on the organ is the awareness, no more and no less\"; \"To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation\"; \"junk it.\""
-    - "Rorty 1979: 50: \"The novelty was the notion of a single inner space.\""
     - "Galileo 1623 [1957: 274]: \"all these qualities would be wiped away and annihilated.\""
     - "Avicenna, Taʿlīqāt: \"Self-awareness is essential to the soul, it is not acquired from outside\" (as translated in Black 2008)."
     - "Avicenna, the flying man: the four quoted phrases (as translated in Alwishah 2013)."
@@ -467,10 +458,9 @@ soul-before-descartes:
     - "Sextus on the Cyrenaic criterion (Against the Professors 7.191) and on the four incorporeals (10.218) is paraphrased from wording seen only where later books quote it. Sartre, Brentano, and Husserl are reported from other entries and from a test of this entry, and were not read."
     - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
 consciousness:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Chalmers 1995, p. 201: the passage ending \"It seems objectively unreasonable that it should, and yet it does.\""
-    - "Dennett 1991, p. 210: \"a huge complex of memes.\""
     - "Block 1995, p. 227: \"Phenomenal consciousness is experience.\""
     - "Augustine, City of God 11.26: \"if I am mistaken, I am.\""
     - "Leibniz, Monadology §17: the first sentence of the passage as quoted."
