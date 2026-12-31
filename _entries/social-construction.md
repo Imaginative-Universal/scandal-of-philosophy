@@ -698,7 +698,7 @@ traditions:
     standing: included
     meets: [answer, argument]
     question: social-construction-q1
-    read: "The New Science, paragraphs 331 to 333, 348 and 349, in Italian in Nicolini's edition (Bari: Laterza, 1928, volume 1, pp. 117–118 and 128–129), an open scan. The translations in the entry are its own. During the project's check of sources, paragraphs 119–130, 330–334, 348–354 and 400–412 were also read in page images of an English translation. That translation will be named when its title page has been seen, and the entry does not quote it."
+    read: "The New Science, paragraphs 331 to 333, 348 and 349, in Italian in Nicolini's edition (Bari: Laterza, 1928, volume 1, pp. 117–118 and 128–129), an open scan. The translations in the entry are its own. During the project's check of sources, paragraphs 119–130, 138–150, 161–163, 330–334, 348–354 and 400–412 were also read in page images of the English translation by Thomas Goddard Bergin and Max Harold Fisch (The New Science of Giambattista Vico, Ithaca: Cornell University Press, revised edition of 1968 in the paperback of 1984). The entry does not quote that translation."
     where: "section four-tests; social-construction-c2"
   - name: "The rest of Vico's New Science"
     family: early-modern

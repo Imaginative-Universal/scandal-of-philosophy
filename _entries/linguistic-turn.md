@@ -489,7 +489,7 @@ traditions:
     meets: [argument]
     question: language-and-truth-q2
     where: "section beginningless"
-    read: "La scienza nuova in Fausto Nicolini's edition of the text of 1744 (1928), volume 1, in Italian: paragraphs 119 to 130, the opening of the axioms and the first five of them, and paragraph 430, where Vico applies two of them to opinions about the origin of languages and letters. Paragraphs 119 to 130 were read in page images of an English translation whose title page has not been seen, and 122 to 130 again in the Italian"
+    read: "La scienza nuova in Fausto Nicolini's edition of the text of 1744 (1928), volume 1, in Italian: paragraphs 119 to 130, the opening of the axioms and the first five of them, and paragraph 430, where Vico applies two of them to opinions about the origin of languages and letters. Paragraphs 119 to 130 were read in the translation of Thomas Goddard Bergin and Max Harold Fisch (Cornell University Press, 1968, printing of 1991), and 122 to 130 again in the Italian"
   - name: "Mīmāṃsā: the aphorisms of Jaimini with Śabara's commentary"
     family: indian
     standing: included
@@ -520,7 +520,7 @@ traditions:
     family: early-modern
     standing: left_out
     question: language-and-truth-q1
-    read: "The same edition, in Italian: paragraphs 141 to 146 and 161 to 162 of the axioms, and 428 to 455, the chapter on the origin of languages and letters. In the page images of the English translation: paragraphs 330 to 334 and 348 to 353, on the principles and the method, and 400 to 412, the chapters on poetic logic and on the tropes, of which the paragraphs the entry cites were compared with the Italian"
+    read: "The same edition, in Italian: paragraphs 141 to 146 and 161 to 162 of the axioms, and 428 to 455, the chapter on the origin of languages and letters. In Bergin and Fisch's translation: paragraphs 330 to 334 and 348 to 353, on the principles and the method, and 400 to 412, the chapters on poetic logic and on the tropes, of which the paragraphs the entry cites were compared with the Italian"
     reason: "Vico holds that the first nations thought in the figures in which they spoke, that those figures were necessary and not chosen, and that they became figures of speech once the mind could abstract. That the forms of thought are historical and come with a way of speaking is the answer the entry has from Herder. He explains the differences between languages by the different sides from which peoples looked at the same needs of human life, and he posits a mental language common to all nations (paragraphs 161 and 445). That is mediation, which the entry accepts, and not constitution. He credits the world of the first peoples to imagination working where understanding is lacking, says that a mind which understands takes things in, and confines what men have made to the civil world as against nature (paragraphs 331, 349, and 405). The entry found in these parts none of the functions of Kant's subject given to language, no further answer, no rejection of any of the five conditions, and no argument on this question that it lacks. Apel's study of 1963, which was not read, may show otherwise. Vico's argument that words signify by nature and not by convention (paragraph 444) belongs to the question of the entry on structuralism. He is cited at the head of the section on the metacritique, because his answer is forty years older than Hamann's essay."
   - name: "Xunzi on names"
     family: chinese
@@ -1062,7 +1062,7 @@ A model is not a language. It is an artifact trained on a sample of what people 
 - Stenius, E., 1960, *Wittgenstein's Tractatus: A Critical Exposition of Its Main Lines of Thought*, Oxford: Blackwell.
 - Street, T., 2013, "Arabic and Islamic Philosophy of Language and Logic," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), substantive revision of November 11, 2013, <https://plato.stanford.edu/entries/arabic-islamic-language/>.
 - Stroud, B., 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
-- Vico, G., 1928, *La scienza nuova, giusta l'edizione del 1744*, ed. F. Nicolini, vol. 1, Bari: Laterza. Cited as the *New Science* by paragraph number. Third edition first published at Naples in 1744. Paraphrased from the Italian, and the phrases quoted are in this entry's translation.
+- Vico, G., 1928, *La scienza nuova, giusta l'edizione del 1744*, ed. F. Nicolini, vol. 1, Bari: Laterza. Cited as the *New Science* by paragraph number. Third edition first published at Naples in 1744. Paraphrased from the Italian, and the phrases quoted are in this entry's translation. Some paragraphs were read in *The New Science of Giambattista Vico*, trans. T. G. Bergin and M. H. Fisch, Ithaca: Cornell University Press, 1968 (printing of 1991), from which nothing is quoted.
 - Voloshinov, V. N., 1986, *Marxism and the Philosophy of Language*, trans. L. Matejka and I. R. Titunik, Cambridge, MA: Harvard University Press. First published in this translation in New York by Seminar Press, 1973; Russian original 1929. The title page spells the name Vološinov.
 - Williams, B., 1974, "Wittgenstein and Idealism," in G. Vesey (ed.), *Understanding Wittgenstein*, Royal Institute of Philosophy Lectures, vol. 7, London: Macmillan, 76–95.
 - Williamson, T., 2007, *The Philosophy of Philosophy*, Oxford: Blackwell.

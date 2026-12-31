@@ -4,7 +4,7 @@ slug: structuralism
 summary: "Saussure held that a sign is what it is through its differences from other signs, in a system that exists only in a community. This entry sets out the doctrine, argues that he excluded things from the sign without denying them, and follows the line from structural linguistics to the word vectors of language models."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-29
+last_revised: 2026-12-31
 authors: []
 related:
   - language-and-truth
@@ -53,6 +53,11 @@ positions:
     work: An Essay Concerning Human Understanding
     year: 1690
     stance: "Words are signs of ideas by voluntary imposition, since a natural connection would have given all men one language."
+    section: sign
+  - author: Vico
+    work: The New Science
+    year: 1744
+    stance: "Words signify by nature and not by convention, and languages differ because peoples have regarded the same things from different points of view."
     section: sign
   - author: Peirce
     work: On the Algebra of Logic
@@ -236,7 +241,7 @@ questions:
     conditions:
       - "A language can be described as a system at one time, apart from the acts of speaking in which it is used (held by Saussure 1959 [1916]: 80, by Hjelmslev, and by the structural linguists; rejected by Voloshinov 1986 [1929]: 66, 94)."
       - "What a sign signifies is identified by the sign's differences from other signs, and not by a thing or an idea that could be picked out without them (held by Saussure 1959 [1916]: 115–117 and by Hjelmslev, and of general words by the Buddhist school as Śāntarakṣita states it; rejected by Aristotle, On Interpretation 16a3–8, by Locke, Essay 3.2.1, and by Kumārila 1907: 311)."
-      - "The pairing of a sound with what it signifies is conventional (held by Hermogenes in Plato's Cratylus 384d, by Aristotle, On Interpretation 16a19, by Xunzi, by Locke, by the Buddhist school, and by Saussure 1959 [1916]: 67; rejected by the Cratylus of the dialogue)."
+      - "The pairing of a sound with what it signifies is conventional (held by Hermogenes in Plato's Cratylus 384d, by Aristotle, On Interpretation 16a19, by Xunzi, by Locke, by the Buddhist school, and by Saussure 1959 [1916]: 67; rejected by the Cratylus of the dialogue and by Vico, New Science §444)."
     held: disputed
     outcome: open
     topic: [meaning]
@@ -534,6 +539,12 @@ traditions:
     question: structuralism-q1
     meets: [condition]
     where: "section sign; condition structuralism-q1.2, which he rejects"
+  - name: "Vico on the natural origin of words"
+    family: early-modern
+    standing: included
+    question: structuralism-q1
+    meets: [condition, argument]
+    where: "section sign; condition structuralism-q1.3, which he rejects"
   - name: "Peirce on signs that indicate"
     family: pragmatism
     standing: included
@@ -641,6 +652,10 @@ The Stoics analyzed the sign differently, in terms that Saussure's *signifiant* 
 Saussure's own definition follows: "The linguistic sign unites, not a thing and a name, but a concept and a sound-image" (66). Both sides are, in his word, psychological. The sound-image is the impression that a sound makes on a hearer, as distinct from the physical sound, and the concept is what that impression calls up. He names the two sides the *signifier* and the *signified*, and keeps *sign* for the whole (67).
 
 Two principles govern the sign. The first is that the bond between signifier and signified is arbitrary, by which Saussure means unmotivated: nothing in the idea of a sister calls for the sounds of French *sœur*, as the existence of other languages with other words shows (67–69). Arbitrary does not mean that a speaker may choose. The second principle is that the signifier is linear, since its elements follow one another in time (70). The first principle supports both the doctrine of value and the account of language as social. The second makes possible the relations among successive elements that are described in the next subsection.
+
+The argument from the plurality of languages, which Locke had used and Saussure repeats, had been answered before Saussure's time. Giambattista Vico held in 1744 that words signify by nature: "The philologians have all accepted with an excess of good faith the view that in the vulgar languages meanings were fixed by convention. On the contrary, because of their natural origins, they must have had natural significations" (*New Science* §444, Bergin and Fisch's translation). On his account articulate words began in onomatopoeia and in interjections (§§447–448), and the great body of every language was then formed by metaphor from natural objects (§444). To the difficulty that there are as many languages as peoples he answers that peoples "have regarded the same utilities or necessities of human life from different points of view," so that one thing has received many natural names (§445). He also proposed a "Mental Dictionary" that would reduce the words of all languages "to certain unities of ideas in substance, which, considered from various points of view, have come to be expressed by different words in each" (§445).
+
+Vico's two origins are the two objections to the first principle that the *Course* considers and rejects, on the grounds that onomatopoeic words are few and change in sound as other words do, and that interjections differ from one language to the next (69–70). A word given to one thing by metaphor from another is motivated by the word it was taken from, and Saussure allows for signs that are "relatively motivated" by other signs, though his examples are compounds and derived words (131). Vico's answer to the difficulty also grants what the principle needs, since if a thing can be named from many points of view, nothing in the thing settles which sound it receives. His reply therefore leaves the argument from the plurality of languages standing. His mental dictionary supposes that the ideas which words mark are the same for all peoples, which is the picture Saussure rejects, and whether any such common stock exists is the question taken up [below](#arbitrary-systems).
 
 ### Value {#value}
 
@@ -914,7 +929,7 @@ The preceding sections reported the texts, the history, and the evidence, with t
 
 The question on which these verdicts bear is whether what a sign contributes to what is said is fixed by its differences from the other signs of its language alone, so that nothing outside the language contributes to it. The question arises for someone who accepts three things. The first is that a language can be described as a system at one time, apart from the acts of speaking in which it is used. The second is that what a sign signifies is identified by the sign's differences from other signs, and not by a thing or an idea that could be picked out without them. The third is that the pairing of a sound with what it signifies is conventional. Together the three say that the signs of a language form a system of differences and that nothing natural ties a sound to what it signifies, and they leave open what makes the system of differences the one it is. Saussure inferred from the third that nothing outside the language does ([above](#arbitrary-systems)). The verdicts in the table are addressed to a reader who accepts all three.
 
-Each of the three has been rejected by someone named in this entry, and a reader who rejects one stands differently toward the question. Voloshinov rejects the first, and for him there is no system whose values could be self-contained. Aristotle and Locke reject the second, as does Kumārila, who appears [below](#apoha). For them what a word signifies is supplied from outside the language from the start, and the answer is no without further argument. The Cratylus of Plato's dialogue rejects the third. The entry's record marks the three as disputed among those who now write on the meaning of words. Devitt and Sterelny (1999) reject the second, as causal theories of reference do, while Sahlgren (2008), Gastaldi (2021), and Weatherby (2025) hold that language models bear the structuralist account out. Whether the question has lasted is marked as disputed too. Linguists stopped asking it in Saussure's terms when generative grammar replaced structural description ([above](#chomsky-shannon)), and since about 2020 it has been asked again, in a different vocabulary, of systems trained on the form of a language alone, in the dispute that the entry on [the grounding problem](grounding-problem#octopus) reviews. Whether that is the same question is part of what is disputed. The project works on the question because language models have made it one on which there is evidence.
+Each of the three has been rejected by someone named in this entry, and a reader who rejects one stands differently toward the question. Voloshinov rejects the first, and for him there is no system whose values could be self-contained. Aristotle and Locke reject the second, as does Kumārila, who appears [below](#apoha). For them what a word signifies is supplied from outside the language from the start, and the answer is no without further argument. The Cratylus of Plato's dialogue rejects the third, and so does Vico. The entry's record marks the three as disputed among those who now write on the meaning of words. Devitt and Sterelny (1999) reject the second, as causal theories of reference do, while Sahlgren (2008), Gastaldi (2021), and Weatherby (2025) hold that language models bear the structuralist account out. Whether the question has lasted is marked as disputed too. Linguists stopped asking it in Saussure's terms when generative grammar replaced structural description ([above](#chomsky-shannon)), and since about 2020 it has been asked again, in a different vocabulary, of systems trained on the form of a language alone, in the dispute that the entry on [the grounding problem](grounding-problem#octopus) reviews. Whether that is the same question is part of what is disputed. The project works on the question because language models have made it one on which there is evidence.
 
 ### Relational but not autonomous {#autonomy}
 
@@ -1087,6 +1102,7 @@ Finally, Saussure contributes less to the strong thesis of that entry than the h
 - Trubetzkoy, N. S., 1969 [1939], *Principles of Phonology*, Christiane A. M. Baltaxe (trans.), Berkeley: University of California Press.
 - Underwood, Ted, 2023, "The Empirical Triumph of Theory," *Critical Inquiry: In the Moment* (blog), June 29, 2023.
 - Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin, 2017, "Attention Is All You Need," in *Advances in Neural Information Processing Systems 30*, pp. 5998–6008. arXiv:1706.03762
+- Vico, Giambattista, 1948 [1744], *The New Science of Giambattista Vico*, Thomas Goddard Bergin and Max Harold Fisch (trans.), Ithaca, NY: Cornell University Press. Translated from the third edition and cited by paragraph.
 - Voloshinov, V. N., 1986 [1929], *Marxism and the Philosophy of Language*, Ladislav Matejka and I. R. Titunik (trans.), Cambridge, MA: Harvard University Press. The translation was first published in New York by Seminar Press in 1973.
 - Weatherby, Leif, 2025, *Language Machines: Cultural AI and the End of Remainder Humanism*, Minneapolis: University of Minnesota Press.
 - Weinreich, Uriel, William Labov, and Marvin I. Herzog, 1968, "Empirical Foundations for a Theory of Language Change," in Winfred P. Lehmann and Yakov Malkiel (eds.), *Directions for Historical Linguistics: A Symposium*, Austin: University of Texas Press, pp. 95–188.
