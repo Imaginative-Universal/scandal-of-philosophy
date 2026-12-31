@@ -82,7 +82,7 @@ An example is Fitch's argument, in the entry on [truth]({{ "/entries/truth/" | r
 
 Lean cannot tell whether a premise is true. It also cannot tell whether a formula says what the English sentence says, and that has been the more frequent source of trouble. Lean accepted the project's first version of Fitch's argument, and an audit then found that the formal version reached its conclusion by a route that was not Fitch's. Every audit since has found something to correct.
 
-Lean's part in the results is small so far. As of December 30, 2026, eleven of the site's 468 claims rest on a proof whose wording has been audited by another company's model. For ten of the eleven the project can name nobody who denies the claim, and for the other it has not yet confirmed the source, so by its own rule it counts none of them as progress. The arguments that have been made fully formal are, so far, not the ones that philosophers dispute.
+Lean's part in the results is small so far. As of December 31, 2026, eleven of the site's 480 claims rest on a proof whose wording has been audited by another company's model. For ten of the eleven the project can name nobody who denies the claim, and for the other it has not yet confirmed the source, so by its own rule it counts none of them as progress. The arguments that have been made fully formal are, so far, not the ones that philosophers dispute.
 
 ### Objections to the project as a whole
 
