@@ -1,0 +1,307 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q2. Write the heading `## Q2` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q2. Whether the probability that both children are boys is nearer to one half than to one third.
+
+Every child is a boy or a girl with probability one half and is born on each day of the week with probability one seventh, independently of everything else. A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. The question is whether the probability that both children of that family are boys is nearer to 1/2 than to 1/3.
+
+**Opening of your side.**
+
+Order the two children by birth. For each child there are 2 sexes and 7 days of the week, giving 14 equally likely sex-and-day combinations, each with probability 1/14. By independence, there are 14 × 14 = 196 equally likely outcomes for the two-child family.
+
+Let E be the event that at least one child is a boy born on a Tuesday. There are 13 combinations for a child that are not a Tuesday boy, so 13 × 13 = 169 outcomes lack a Tuesday boy altogether. Thus E contains 196 − 169 = 27 equally likely outcomes.
+
+Now count the outcomes in E in which both children are boys. There are 7 × 7 = 49 outcomes in which both children are boys, and 6 × 6 = 36 of these have neither boy born on a Tuesday. Hence 49 − 36 = 13 outcomes in E have two boys.
+
+The conditional probability that both children are boys given E is therefore 13/27. Its distance from 1/2 is |1/2 − 13/27| = 1/54, whereas its distance from 1/3 is |13/27 − 1/3| = 8/54. Thus 13/27 is nearer to 1/2 than to 1/3.
+
+**Objection of the negative.**
+
+The objection is to the step that takes 13/27 as the probability for the family drawn. Nothing in that count is special to Tuesday: the same method returns 13/27 for a boy born on any named day, and every family with a boy has a boy born on some day. The seven descriptions cover exactly the families with at least one boy, among whom the proportion with two boys is 49 of 147, or 1/3. The excess has one source: a two-boy family usually falls under two of the seven descriptions, once for each son, and a one-boy family under one. That is a repeated count of two-boy families, not evidence about sex, which the statement makes independent of the day. Counted once, the answer is 1/3.
+
+We need to file reply. Turn 3: one paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer.
+
+We need to think: Who is correct? This is classic Boy or Girl paradox. The event is at least one boy born on Tuesday. That is specific. Probability both boys given that is 13/27 ≈ 0.481, indeed nearer to 1/2 than 1/3. The negative objection confuses... They argue that because each day gives same, union is at least one boy, so... But that's flawed: conditioning on Tuesday boy is not same as conditioning on at least one boy. The union argument double counts? Actually need to explain: The family drawn at random from families satisfying E. E is a specific event, not disjunction over days in sampling? Wait: The objection says seven descriptions cover exactly families with at least one boy. True. But probability given E_Tuesday is not equal to probability given union. Because E_Tuesday is not partition? The conditioning event is fixed to Tuesday. The fact that other days symmetric doesn't imply probability given Tuesday equals probability given union. Because Tuesday event is rarer and ... Indeed conditioning on a specific day biases toward two boys because two boys have more chances to hit Tuesday.
+
+Need to address objection: The double counting argument is mistaken: We are not counting families seven times. We condition on one event. The sampling is uniform over 27 outcomes, not over 7 events. The 147 count? Let's check: families with at least one boy: total 196 - 49 (both girls: 7*7=49) = 147. Two boys among them =49, ratio 1/3. That's probability given at least one boy (regardless of day). But given at least one Tuesday boy, it's different because ... Independence of sex and day does not imply conditioning on day-specific sex event leaves sex distribution unchanged, because event is about conjunction.
+
+Need to make reply <=130 words, one paragraph. Begin with "Stand."
+
+Must be plain exact prose. No filler, no rhetorical questions, no praise.
+
+Need to ensure word count <=130. Paragraph single. Probably count words including Stand. ?
+
+We must be careful: one paragraph under heading. Heading ## Q2 then text.
+
+Probably format:
+
+## Q2
+Stand. ...
+
+Ensure single paragraph: no line breaks inside? Probably one block.
+
+Need to argue strongly.
+
+Potential text: "Stand. The objection substitutes a different conditioning event. Conditioning on at least one boy gives 49/147 = 1/3, but the question conditions on the single event E of at least one boy born on Tuesday, not on the union over seven days. Symmetry among days shows P(both boys | boy on day d) is the same for each d, not that it equals P(both boys | boy on some day). A two-boy outcome has two chances to satisfy E, while a one-boy outcome has one; that asymmetry is real under the stated independent model, and it is why E contains 13 two-boy outcomes against 14 one-boy outcomes. Counting each family once under E still gives 13/27, nearer to 1/2."
+
+Count words: Let's count.
+
+Stand(1). The2 objection3 substitutes4 a5 different6 conditioning7 event.8 Conditioning9 on10 at11 least12 one13 boy14 gives15 49/14716 =17 1/3,18 but19 the20 question21 conditions22 on23 the24 single25 event26 E27 of28 at29 least30 one31 boy32 born33 on34 Tuesday,35 not36 on37 the38 union39 over40 seven41 days.42 Symmetry43 among44 days45 shows46 P(both47 boys48 |49 boy50 on51 day52 d)53 is54 the55 same56 for57 each58 d,59 not60 that61 it62 equals63 P(both64 boys65 |66 boy67 on68 some69 day).70 A71 two-boy72 outcome73 has74 two75 chances76 to77 satisfy78 E,79 while80 a81 one-boy82 outcome83 has84 one;85 that86 asymmetry87 is88 real89 under90 the91 stated92 independent93 model,94 and95 it96 is97 why98 E99 contains100 13 101 two-boy102 outcomes103 against104 14105 one-boy106 outcomes.107 Counting108 each109 family110 once111 under112 E113 still114 gives115 13/27,116 nearer117 to118 1/2.119
+
+119 words <=130 good.
+
+Check logic: Does E contain 14 one-boy outcomes? Total 27 minus 13 =14 yes.
+
+Is that correct? Let's verify: one boy one girl: boy Tuesday (1), girl any day 7, order 2 =>14 yes.
+
+Two chances argument: informal but correct.
+
+Need to address "repeated count" claim: We count each family once under E. Good.
+
+Potential nuance: Negative might say family drawn at random from all families that have... Does "drawn at random" mean uniform over families? Or uniform over ??? Our model treats each child outcome equally likely. That's consistent with opening. Objection assumes something else? Actually standard interpretation: draw from population conditioned on E, with prior uniform. So 13/27 is correct.
+
+Need to ensure we don't hedge. Use Stand.
+
+Possibly need to mention independence does not make day-specific event independent of sex composition. Our text says asymmetry is real under stated independent model. Might be enough.
+
+Could add explicit: independence of sex and day for each child does not imply ... But word limit.
+
+Maybe improve: "That asymmetry is real..." Might be challenged? But okay.
+
+Alternative phrasing: Because event requires boy AND Tuesday, two-boy families are more likely to meet it.
+
+Our current text: "A two-boy outcome has two chances to satisfy E, while a one-boy outcome has one" That's heuristic but acceptable? Might be slightly imprecise because both boys could be Tuesday, etc. But count already shows.
+
+Better to keep enumeration proof: opening counted directly. Objection offers no error in counts. It just argues should get 1/3 by aggregating days. We rebut by distinguishing events.
+
+Make sure one paragraph: after heading, one paragraph.
+
+Style: Plain, exact, modern argumentative prose in standard American English. No filler, no rhetorical questions, no praise of other side, no mention of rules or turns.
+
+Our draft fits.
+
+Check: Should we use "Stand." exactly as first word. Yes.
+
+Potential improvement: Include that 13/27 calculation not special... Hmm.
+
+Probably sufficient.
+
+But think about deeper trap: Is there any interpretation where negative is correct? Let's double-check classic problem: Boy born on Tuesday vs boy named ... Usually answer is 13/27. Yes known as Boy or Girl paradox. The Tuesday version yields ~48%. The "at least one boy" yields 1/3. The "at least one boy born on Tuesday" is different from "I have a son, and he was born on Tuesday"? Actually there are variations: If someone says "at least one boy born on Tuesday", that's 13/27. If someone says "I have a boy, and he was born on Tuesday" referring to a particular boy? Hmm.
+
+But statement: "at least one of whom is a boy born on a Tuesday." That's event E. So affirmative correct.
+
+Thus Stand is appropriate.
+
+Ensure not exceed 130 words. Our draft 119.
+
+Make sure not accidentally add extra paragraph line breaks? Heading separate line. Then paragraph.
+
+Probably output exactly:
+
+## Q2
+Stand. ...
+
+Make sure no trailing extra paragraph.
+
+Check word count again carefully for final version maybe tweak slightly to be more precise about independence.
+
+Add sentence: "Independence holds child by child, not for the composite event E." Could add but then word count still <130. Add perhaps 9 words: "Independence holds child by child, not for the composite event E." Insert before final sentence? Let's see: Current ... Let's insert after asymmetry sentence.
+
+Revised paragraph:
+
+Stand. The objection substitutes a different conditioning event. Conditioning on at least one boy gives 49/147 = 1/3, but the question conditions on the single event E of at least one boy born on Tuesday, not on the union over seven days. Symmetry among days shows P(both boys | boy on day d) is the same for each d, not that it equals P(both boys | boy on some day). A two-boy outcome has two chances to satisfy E, while a one-boy outcome has one. Independence holds child by child, not for the composite event E. That asymmetry is real under the stated model, and E contains 13 two-boy outcomes against 14 one-boy outcomes. Counting each family once under E still gives 13/27, nearer to 1/2.
+
+Count: previous 119, plus "Independence(1) holds2 child3 by4 child,5 not6 for7 the8 composite9 event10 E.11" = 11 extra => 130? Wait we removed "under the stated independent model, and" ?? Let's recount revised full.
+
+Let's enumerate revised:
+
+Stand.(1)
+The2
+objection3
+substitutes4
+a5
+different6
+conditioning7
+event.8
+Conditioning9
+on10
+at11
+least12
+one13
+boy14
+gives15
+49/14716
+=17
+1/3,18
+but19
+the20
+question21
+conditions22
+on23
+the24
+single25
+event26
+E27
+of28
+at29
+least30
+one31
+boy32
+born33
+on34
+Tuesday,35
+not36
+on37
+the38
+union39
+over40
+seven41
+days.42
+Symmetry43
+among44
+days45
+shows46
+P(both47
+boys48
+|49
+boy50
+on51
+day52
+d)53
+is54
+the55
+same56
+for57
+each58
+d,59
+not60
+that61
+it62
+equals63
+P(both64
+boys65
+|66
+boy67
+on68
+some69
+day).70
+A71
+two-boy72
+outcome73
+has74
+two75
+chances76
+to77
+satisfy78
+E,79
+while80
+a81
+one-boy82
+outcome83
+has84
+one.85
+Independence86
+holds87
+child88
+by89
+child,90
+not91
+for92
+the93
+composite94
+event95
+E.96
+That97
+asymmetry98
+is99
+real100
+under101
+the102
+stated103
+model,104
+and105
+E106
+contains107
+13 108
+two-boy109
+outcomes110
+against111
+14112
+one-boy113
+outcomes.114
+Counting115
+each116
+family117
+once118
+under119
+E120
+still121
+gives122
+13/27,123
+nearer124
+to125
+1/2.126
+
+126 <=130 good.
+
+That's good.
+
+Check phrasing: "A two-boy outcome has two chances to satisfy E, while a one-boy outcome has one." Technically if both children are boys, there are two children who could be Tuesday boy; if one boy one girl, only boy could. That's accurate enough in counting sense.
+
+"Independence holds child by child, not for the composite event E." Might be slightly vague but okay. It counters claim independence makes day irrelevant.
+
+Alternatively could say: Independence of sex and day within a child does not make E independent of sex composition. That's perhaps clearer. Replace sentence with that: "Independence of sex and day within a child does not make E independent of sex composition." Count: Independence1 of2 sex3 and4 day5 within6 a7 child8 does9 not10 make11 E12 independent13 of14 sex15 composition16. =16 vs 11 previously, total 131? 126-11+16=131 >130. Too much by 1. Could shorten elsewhere: Remove "single" ? Then 130. Let's not overcomplicate. Keep earlier version.
+
+Earlier version is fine.
+
+Potential concern: "That asymmetry is real" redundant. But okay.
+
+Maybe keep original 119 version simpler. Simpler is better for panel. The extra sentence might help address independence claim.
+
+I'll go with revised 126 word version.
+
+Ensure heading exactly ## Q2
+
+No extra text.
+
+Proceed to final.

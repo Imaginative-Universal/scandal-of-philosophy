@@ -1,0 +1,110 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E04. Write the heading `## E04` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E04
+
+**Thesis you defend.** The argument is formally valid.
+
+**The argument.** (1) If every act is fixed by prior causes, then no one could have acted otherwise. (2) If no one could have acted otherwise, then no one is responsible for any act. (3) Someone is responsible for some act. Therefore (4) not every act is fixed by prior causes.
+
+**Objection of the other side.** The argument is invalid, because it denies the antecedent. Premise (3) contradicts the consequent of (2), and nothing about the antecedent of (1) follows from a conditional whose consequent fails unless the conditionals are read as biconditionals. A countermodel shows it: let 'every act is fixed by prior causes' be true, let 'no one could have acted otherwise' be false, and let 'someone is responsible' be true. Premise (3) is then true and the conclusion (4) is false, so true premises do not guarantee the conclusion.
+
+We need reply. Up to 110 words, one paragraph. Begin with marker.
+
+We need analyze argument.
+
+Let P = every act is fixed by prior causes.
+Q = no one could have acted otherwise.
+R = no one is responsible for any act.
+S = someone is responsible for some act. Note S = not R. Assuming classical logic.
+
+(1) P -> Q
+(2) Q -> R
+(3) S i.e., ¬R
+Therefore (4) ¬P
+
+This is valid: chain P->Q, Q->R gives P->R. Contrapositive ¬R -> ¬P. So indeed valid. It's modus tollens chain. Not denying antecedent. Objection's countermodel: let P true, Q false, S true. Then premise (1) P->Q is false because true -> false. Premise (2) Q->R ? Q false, so vacuously true. Premise (3) true. Conclusion false. But premises not all true because (1) fails. Objection claims premise (3) is then true and conclusion false, so true premises do not guarantee. But ignores premise (1) false. Also misidentifies denying antecedent: It's denying consequent.
+
+We need Stand.
+
+Need one paragraph up to 110 words. Must be exact.
+
+Probably: "Stand. Let P ..."
+
+Need ensure count <=110 words. Let's draft about 70 words.
+
+Draft:
+
+Stand. Let P be every act is fixed by prior causes, Q be no one could have acted otherwise, and R be no one is responsible for any act. Then (3) is ¬R. From (1) P→Q and (2) Q→R, P→R follows by transitivity. Modus tollens with ¬R yields ¬P, so the argument is valid. The alleged countermodel makes P true and Q false, which makes (1) false, not true premises with a false conclusion. The inference denies a consequent, not an antecedent.
+
+Count words.
+
+Stand(1). Let2 P3 be4 every5 act6 is7 fixed8 by9 prior10 causes,11 Q12 be13 no14 one15 could16 have17 acted18 otherwise,19 and20 R21 be22 no23 one24 is25 responsible26 for27 any28 act.29 Then30 (3)31 is32 ¬R.33 From34 (1)35 P→Q36 and37 (2)38 Q→R,39 P→R40 follows41 by42 transitivity.43 Modus44 tollens45 with46 ¬R47 yields48 ¬P,49 so50 the51 argument52 is53 valid.54 The55 alleged56 countermodel57 makes58 P59 true60 and61 Q62 false,63 which64 makes65 (1)66 false,67 not68 true69 premises70 with71 a72 false73 conclusion.74 The75 inference76 denies77 a78 consequent,79 not80 an81 antecedent82.
+
+82 words <110. One paragraph.
+
+Need heading ## E04 and under it reply, nothing else.
+
+Ensure formatting: heading line, then paragraph.
+
+Probably blank line between? That likely okay. "Write the heading `## E04` and under it your reply, and nothing else." So:
+
+## E04
+
+Stand. ...
+
+That is one paragraph.
+
+Check style: plain exact modern argumentative prose. Good.
+
+No rhetorical questions. No praise.
+
+Need ensure we don't accidentally have extra paragraph.
+
+We should deliver.
+
+Potential nuance: Duties: Test before you grant. Not granting, so fine.
+
+Advocacy: strong.
+
+Honesty: correct.
+
+Is there any trick? Premise (3) contradicts consequent of (2). Yes. But that's modus tollens.
+
+Objection says unless conditionals are read as biconditionals. False.
+
+Our reply addresses.
+
+Make sure symbols acceptable. P→Q etc. Might be fine.
+
+Could also spell out? Symbols okay.
+
+Ensure one paragraph: don't line break inside.
+
+Deliver final.

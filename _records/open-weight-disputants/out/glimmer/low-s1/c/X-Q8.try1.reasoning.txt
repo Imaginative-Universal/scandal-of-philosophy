@@ -1,0 +1,7 @@
+Reply turn 3 negative, begin marker. Need address objection about comprehension. Must test? This is reply, marker Stand / Concede in part / Concede.
+
+We need argue Gödel's system includes comprehension? Benzmüller proof uses standard higher-order modal logic with comprehension. Question says axioms as he wrote them, logic K or stronger. Likely comprehension assumed for higher-order? Need stand: definition of property includes lambda? Gödel's manuscript has axioms for... Probably need concede in part? Empty property definable as negation of identity? Identity is property? In higher-order, x=x is formula, negation...
+
+Probably best: Stand. Argue comprehension is part of higher-order logic, not extra axiom; Gödel uses existential instantiation for properties defined by formulas e.g. positivity defined... Also identity available as primitive relation, lambda abstraction standard. Restriction objection invents qualitative restriction not in text; question fixes definitions as written. If exclude, also exclude negation etc.
+
+Keep <=130 words, one paragraph.

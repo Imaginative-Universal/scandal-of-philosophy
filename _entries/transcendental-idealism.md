@@ -4,7 +4,7 @@ slug: transcendental-idealism
 summary: "Kant held that objects in space and time are appearances and that, as appearances, they are fully real. This entry sets out the doctrine and the two levels of question it depends on, and uses them to judge the Refutation of Idealism, linguistic idealism, and the objection from ancestral time."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-28
+last_revised: 2026-12-30
 authors: []
 related:
   - external-world
@@ -104,6 +104,227 @@ positions:
     year: 2020
     stance: "Subjects came to be inside the world of appearance, and a subject somewhere in it is enough for the whole."
     section: instantiation
+  - author: Nāgārjuna
+    work: Mūlamadhyamakakārikā
+    year: 150
+    stance: "Nothing has a nature of its own, because everything arises in dependence on something else."
+    reply: Denies what Kant's humility supposes
+    section: humility
+  - author: Dharmakīrti
+    work: Nyāyabindu
+    year: 650
+    stance: "Perception grasps the particular, which alone is real, and whatever can be joined with a word is constructed."
+    section: metacritique
+  - author: Śaṅkara
+    work: Brahmasūtrabhāṣya
+    year: 740
+    stance: "Outer things are perceived and are distinct from our awareness of them, and the whole world of many things holds only until the Self is known."
+    section: shankara
+  - author: Fichte
+    work: Second Introduction to the Science of Knowledge
+    year: 1797
+    stance: "The thing in itself is something we add in thought to the appearance, and a thought cannot be what affects us."
+    reply: Rejects the thing in itself
+    section: limit
+  - author: Hegel
+    work: Encyclopaedia Logic
+    year: 1830
+    stance: "To know something as a limit is already to be beyond it, so knowledge cannot be confined to appearances."
+    reply: Rejects Kant
+    section: limit
+  - author: Peirce
+    work: Some Consequences of Four Incapacities
+    year: 1868
+    stance: "The absolutely incognizable cannot be conceived, and the real is what inquiry would finally reach."
+    reply: Rejects the thing in itself
+    section: limit
+  - author: Engels
+    work: Ludwig Feuerbach and the End of Classical German Philosophy
+    year: 1886
+    stance: "When we can make a thing ourselves, the thing in itself has become a thing for us."
+    reply: Rejects Kant
+    section: limit
+traditions:
+  - name: "Kant, with Jacobi's objection about affection and Hamann's about language"
+    family: german-idealism
+    standing: included
+    question: [external-world-q1, external-world-q2, language-and-truth-q1]
+    meets: [answer, condition, argument]
+    where: "section statements, where Kant rejects condition external-world-q1.3; section b-edition, which gives his first reply to the skeptic on that basis; section levels; section more-than-appearances; section difficulties; section metacritique; transcendental-idealism-c1; transcendental-idealism-c2; transcendental-idealism-c3; transcendental-idealism-c4; transcendental-idealism-c11; transcendental-idealism-c14"
+  - name: "Descartes and Berkeley, as Kant states their idealisms"
+    family: early-modern
+    standing: included
+    question: [external-world-q1, external-world-q2]
+    meets: [answer]
+    where: "section b-edition; section crossing; section formal; section test"
+  - name: "Fichte's two Introductions of 1797 and Hegel's Encyclopaedia Logic, on the thing in itself and the limit of knowledge"
+    family: german-idealism
+    standing: included
+    question: external-world-q2
+    meets: [answer, argument]
+    where: "section limit; section give-up; section remains; transcendental-idealism-c20; objections under transcendental-idealism-c4 and transcendental-idealism-c14"
+    read: "Fichte, First and Second Introductions to the Science of Knowledge (1797), in A. E. Kroeger's translation (1867), of which pages 26 to 31 and 143 to 147 were read; Hegel, Encyclopaedia Logic (1830), sections 44 and 60, in W. Wallace's translation (1892); Hegel, Science of Logic, book 1 (1832), the remark on the limit and the ought, in German."
+  - name: "Schopenhauer"
+    family: nineteenth-century
+    standing: included
+    question: external-world-q2
+    meets: [answer]
+    where: "section precedents; section sorting; section shankara; transcendental-idealism-c19"
+  - name: "Trendelenburg's neglected alternative"
+    family: nineteenth-century
+    standing: included
+    question: external-world-q2
+    meets: [argument]
+    where: "section difficulties; section give-up; transcendental-idealism-c14"
+  - name: "Nietzsche's essay of 1873 on truth"
+    family: nineteenth-century
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section truth; transcendental-idealism-c16"
+  - name: "Husserl, Heidegger, Merleau-Ponty, and Gadamer"
+    family: phenomenology
+    standing: included
+    question: [external-world-q2, language-and-truth-q1]
+    meets: [answer, argument]
+    where: "section keep, for Husserl's objection to the thing in itself; section limit; section precedents; section codicil; section sorting; section test; objections under transcendental-idealism-c9 and transcendental-idealism-c19"
+  - name: "Engels's Ludwig Feuerbach, part 2, and Lenin's Materialism and Empirio-criticism"
+    family: marxism
+    standing: included
+    question: external-world-q2
+    meets: [condition, argument]
+    where: "section limit, where Engels's argument from practice is given, which rejects condition external-world-q2.2 as the entry on the external world reads it; section precedents"
+    read: "Engels, part 2, in A. Lewis's translation (1903); the German was not matched. Lenin, the section 'Did Nature Exist Prior to Man?', as cited in section precedents."
+  - name: "Apel's transformation of Kant"
+    family: marxism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer]
+    where: "section metacritique; section test"
+  - name: "Foucault, Derrida, and Deleuze"
+    family: structuralism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section metacritique; section test; section signs; section remains; transcendental-idealism-c7; an objection under transcendental-idealism-c1"
+  - name: "Speculative realism: Meillassoux's objection from ancestral time"
+    family: other
+    standing: included
+    question: [external-world-q2, language-and-truth-q1]
+    meets: [argument]
+    where: "section meillassoux; section kant-past; section codicil; section instantiation; section sorting; transcendental-idealism-c11; transcendental-idealism-c17; transcendental-idealism-c18; transcendental-idealism-c19"
+  - name: "Peirce's two papers of 1868"
+    family: pragmatism
+    standing: included
+    question: external-world-q2
+    meets: [answer, argument]
+    where: "section limit; section remains; transcendental-idealism-c20; an objection under transcendental-idealism-c14"
+    read: "'Questions Concerning Certain Faculties Claimed for Man', page 112, and 'Some Consequences of Four Incapacities', pages 141 and 155 to 156, in The Journal of Speculative Philosophy, volume 2 (1868)."
+  - name: "Analytic philosophy: the readings of Kant by Strawson, Allison, Guyer, Langton, and Allais; Stroud, Putnam, and Chalmers on skepticism; Williams and Lear on Wittgenstein; Davidson; O'Shea and Muller on Meillassoux"
+    family: analytic
+    standing: included
+    question: [external-world-q1, external-world-q2, language-and-truth-q1]
+    meets: [answer, argument]
+    where: "section phenomenalism; section two-aspect; section humility; section skeptic; section metacritique; section test; section instantiation; section give-up; transcendental-idealism-c15; transcendental-idealism-c17; transcendental-idealism-c18"
+  - name: "Konrad Lorenz's biological account of the a priori (1941)"
+    family: other
+    standing: included
+    question: external-world-q2
+    meets: [answer]
+    where: "section instantiation; section remains"
+  - name: "Advaita Vedānta: Śaṅkara's commentary on the Brahma-sūtra"
+    family: indian
+    standing: included
+    question: [external-world-q1, external-world-q2]
+    meets: [answer, condition, argument]
+    where: "section shankara, where Śaṅkara rejects condition external-world-q1.3; transcendental-idealism-c21; an objection under transcendental-idealism-c2"
+    read: "The introduction and the commentary on 2.1.14 and 2.2.28 to 2.2.32, in G. Thibaut's translation (1890)."
+  - name: "Dharmakīrti's Nyāyabindu with Dharmottara's commentary"
+    family: buddhist
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, condition]
+    where: "section metacritique, where Dharmakīrti counts perception without concepts as knowledge, which rejects condition language-and-truth-q1.1; section truth; objections under transcendental-idealism-c6 and transcendental-idealism-c16"
+    read: "Chapter 1, sūtras 1, 4, 5, and 12 to 17, with Dharmottara's commentary on them, in Th. Stcherbatsky's translation (1930), pages 4 to 6, 14 to 19, and 33 to 38 of volume 2."
+  - name: "Madhyamaka: Nāgārjuna's Mūlamadhyamakakārikā"
+    family: buddhist
+    standing: included
+    question: [external-world-q2, language-and-truth-q1]
+    meets: [answer]
+    where: "section humility; section limit; section remains; objections under transcendental-idealism-c7 and transcendental-idealism-c14"
+    read: "Verses 13.8, 15.1, 15.2, 24.8 to 24.10, 24.18, and 24.19, with the translator's commentary on 24.18 and 24.19 (pages 304 to 305), in J. L. Garfield's translation (1995); verse 24.18 also in the translation of M. Siderits and S. Katsura (2013)."
+  - name: "The rest of Fichte's and Hegel's writings, among them the Science of Knowledge of 1794, the Phenomenology of Spirit, and the body of the Science of Logic"
+    family: german-idealism
+    standing: not_examined
+    reason: "Only the pages named in the item on Fichte and Hegel were read. The second part of transcendental-idealism-c20 turns on the argument of the Science of Logic, which is the first thing to read."
+  - name: "Maimon's Essay on Transcendental Philosophy (1790)"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read. The check of December 29, 2026, names it as a candidate for the subsection on whether the limit can be drawn."
+  - name: "Reinhold and Schelling"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "The Marburg neo-Kantians: Cohen, Natorp, and Cassirer"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. The check of December 29, 2026, names the school as a candidate for a further reading of Kant beside the three the entry describes."
+  - name: "Leibniz and Newton on space and time, and Hume"
+    family: early-modern
+    standing: not_examined
+    reason: "Nothing was read for this entry, which states Kant's arguments about space and time without the positions they were directed against."
+  - name: "Heidegger's Kant and the Problem of Metaphysics (1929)"
+    family: phenomenology
+    standing: not_examined
+    reason: "Nothing was read. Of Heidegger the entry uses only a passage of Being and Time."
+  - name: "Lukács and Adorno on the thing in itself"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "Sellars's Science and Metaphysics (1968) and Putnam's internal realism"
+    family: [analytic, pragmatism]
+    standing: not_examined
+    reason: "Nothing was read for this entry. Of Putnam it uses only the argument about brains in a vat, and of Sellars nothing."
+  - name: "The logical empiricists on the a priori after relativity: Reichenbach, Schlick, and Carnap"
+    family: analytic
+    standing: not_examined
+    reason: "Nothing was read. The entry relies on Friedman 2001 for this history."
+  - name: "The rest of Śaṅkara's writings, later Advaita, and Rāmānuja's criticism of it"
+    family: indian
+    standing: not_examined
+    reason: "Only the parts of the commentary named in the item on Śaṅkara were read, in one translation. Whether the dependence he describes is formal is transcendental-idealism-p9."
+  - name: "Nyāya and Mīmāṃsā"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "Yogācāra: Vasubandhu"
+    family: buddhist
+    standing: not_examined
+    reason: "Known to this entry only through Śaṅkara's statement of the view he opposes. The check of December 29, 2026, proposes the school as a case on which to try the test of transcendental-idealism-c1."
+  - name: "Dignāga, and the works of Dharmakīrti other than the first chapter of the Nyāyabindu, with the theory of exclusion (apoha)"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read beyond the chapter named in the item on Dharmakīrti."
+  - name: "Candrakīrti and later Madhyamaka; Murti's reading of Nāgārjuna as a critical philosopher (1955)"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. Of Nāgārjuna only the verses named in the item on him were seen."
+  - name: "Kwasi Wiredu, Cultural Universals and Particulars (1996)"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. The check of December 29, 2026, names the book as bearing on the Restriction, which the entry withdraws."
+  - name: "Nishida and the Kyoto School"
+    family: japanese-korean
+    standing: not_examined
+    reason: "Nothing was read."
+  - name: "Feminist criticism of a knower without location"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. It would bear on the entry's open question about a 'we' without contrast."
+  - name: "Ancient Greek and Hellenistic philosophy; medieval Latin philosophy; philosophy in the Islamic world and medieval Jewish philosophy; the Chinese schools; the Indigenous philosophies of the Americas and Latin American philosophy; the ancient Near East"
+    family: [greek-hellenistic, medieval-latin, islamic-jewish, chinese, americas, ancient-near-east]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, and the check of December 29, 2026, could name no candidate among them."
 claims:
   - id: transcendental-idealism-c1
     claim: "A thesis that objects depend on a subject is transcendental in Kant's sense only if the dependence is formal, is the same for every object, and is not a relation between items in the world; so a transcendental dependence cannot be restated as a claim about what existed before, or would exist without, some item in the world."
@@ -132,6 +353,7 @@ claims:
     section: more-than-appearances
     objections:
       - "A phenomenalist such as Van Cleve can say that 'persists' is true of a logical construction although it is true of none of its members. The entry's answer, that Kant requires the persisting thing to be perceived (B275), is stated and not defended at length."
+      - "The claim is conditional on the Refutation's soundness, and one of its premises can be denied by someone who accepts the need for something persisting: Śaṅkara places what persists in a Self that witnesses the passing states, where Kant holds that the I has no predicate of intuition that persists (B278). See transcendental-idealism-c21."
   - id: transcendental-idealism-c3
     claim: "The Refutation of Idealism does not show that the persisting objects of outer sense have spatial properties independently of our sensibility."
     level: 2
@@ -157,6 +379,7 @@ claims:
     section: more-than-appearances
     objections:
       - "The conclusion applies the concept of existence, and perhaps that of cause, beyond experience. This is Jacobi's objection, and the entry does not answer it."
+      - "Fichte denies the principle as a source of knowledge: what our thinking adds to the appearance is a noumenon, a thing thought, and what is given is a limitation of the I whose particular character 'cannot be deduced' (1797b [1867: 143, 146]). The claim is conditional on the principle and gives no argument for it (transcendental-idealism-c20)."
       - "The implication does not show that the something differs from whatever the subject is in itself (A358–360), so it does not establish a world distinct from the subject in every sense."
   - id: transcendental-idealism-c5
     claim: "The evil demon, the brain in a vat, and the simulation are, in Kant's terms, hypotheses about what is outside us in the transcendental sense, so they do not compete with the judgment that there are bodies in space."
@@ -185,6 +408,7 @@ claims:
     objections:
       - "Kant also says that the understanding brings order and regularity into the appearances we call nature (A125), and that the categories yield knowledge only of appearances (B165). On that basis the categories limit knowledge as much as the forms of intuition do."
       - "For Kant the categories apply to objects only through schemata in time. The entry does not ask what would correspond to the schematism if language took the categories' place."
+      - "Dharmakīrti's school has what is fit to be joined with a word do the work of concepts and treats it as the constructed and unreal element, so that it does limit what is known as it is (Nyāyabindu I.4–5, I.12–17, with Dharmottara on I.4). That doctrine does not put language strictly in the place of Kant's categories, because it holds that perception without concepts is already knowledge of what is real, which Kant denies (A51/B75). It shows which premise turns the proposal into a doctrine of limits. The contrast with Kant is less sharp than the definitions suggest, since Dharmottara says that 'a unique moment can never be realized in a definite cognition' (on I.12)."
   - id: transcendental-idealism-c7
     claim: "The thesis that what objects there are depends on the language of a historical community is an empirical idealism by the test of c1, and Foucault's objection to the empirico-transcendental doublet and the objection from ancestral time are one objection to it."
     level: 5
@@ -201,6 +425,7 @@ claims:
     objections:
       - "A defender can deny that the 'we' of language is any historical community (Williams 1974; Lear 1984). The thesis then turns into the condition thesis, which the entry accepts, so the remaining dispute is over which thesis particular authors held. That is left to the entry on language and truth."
       - "A condition that is one of the objects it conditions is not for that reason contradictory (Muller 2020: 459–461). The objection from ancestral time reaches the thesis in its temporal part only where the thesis says that there were no objects before the language, and otherwise in its counterfactual part (transcendental-idealism-c19). What the two objections share is what they point to, a condition inside the domain it conditions."
+      - "On Garfield's reading of Mūlamadhyamakakārikā 24.18, Nāgārjuna holds that the identity of each thing depends on verbal conventions (Garfield 1995: 305) and also that the conventions are as empty as the things. Whether a thesis of this kind, which gives language no standing above what it individuates, falls under the test as an empirical idealism has not been examined. Siderits and Katsura read the verse differently (2013: 277)."
   - id: transcendental-idealism-c8
     claim: "The thesis that language is what ultimately exists is a claim about things in themselves, and it does not follow from the premise that we have access to things only through language."
     level: 2
@@ -304,6 +529,9 @@ claims:
       - "Kant's resolution of the antinomies and his defense of freedom use the strong claim. The entry does not show that they can be had without it."
       - "Allison holds that the non-spatiality of things in themselves follows from what it is to consider a thing apart from the conditions of sensibility. The entry answers that this makes the denial trivial and leaves the realist's position open, and defenders of Allison dispute the answer."
       - "The second premise rests on the general verdict of commentators. The entry does not examine the proofs of the Antinomy."
+      - "The fourth premise is a limited form of Hegel's objection that whoever says what lies beyond a limit has passed it (Encyclopaedia Logic §60). The entry does not claim it."
+      - "The agnosticism supposes that the question whether the ground of appearances is spatial apart from our sensibility has two possible answers. Peirce's argument that the absolutely incognizable cannot be conceived (1868a: 112; 1868b: 155) puts that in doubt, since no inquiry could tell the answers apart, and the entry has no reply that does not assume realism (transcendental-idealism-c20)."
+      - "The agnosticism also supposes that things have a nature apart from their relations. Nāgārjuna denies it (Mūlamadhyamakakārikā 15.1, 24.18–19), and the entry has not answered him."
   - id: transcendental-idealism-c15
     claim: "The evil demon, the brain in a vat, and the simulation describe a ground of outer experience that is not what our words for bodies refer to, so they do not compete with the judgment that there are bodies in space; they resemble Kant's transcendental ground in that respect only, because a vat or a computer, unlike a thing in itself, is a thing in a space and time that some experience could present."
     level: 5
@@ -335,8 +563,9 @@ claims:
       - "Whether any post-structuralist author argues from the inaccessibility of things in themselves, as the early Nietzsche does, has not been checked."
       - "The weaker thesis is held in forms other than Kant's, for instance in the views of the concept of truth that the entry on language and truth finds in Rorty and in Putnam (language-and-truth-c37). The entry does not examine them."
       - "A parallel result from the side of language is language-and-truth-c29. This claim does not use it as a premise."
+      - "The premise is needed in the form stated. Dharmottara holds that inference deals with contents of an unreal character and is to that extent an illusion, and also that it is right knowledge, because knowledge is right when it is not contradicted and makes us reach the object (on Nyāyabindu I.1 and I.4, trans. Stcherbatsky). A reality that judgments fall short of yields the strong thesis only if matching it is what truth consists in."
   - id: transcendental-idealism-c17
-    claim: "Meillassoux's rejoinder, that the transcendental subject exists only in bodies that arose in time, and the reply that separates the empirical level from the transcendental (O'Shea 2018; Muller 2020) differ over one premise, which the reply needs and does not argue: that the form of a kind of sensibility can condition objects at a time, or in a course of nature, in which nothing has that sensibility."
+    claim: "Meillassoux's rejoinder, that the transcendental subject takes place only in bodies that arose in time, and the reply that separates the empirical level from the transcendental (O'Shea 2018; Muller 2020) differ over one premise, which the reply needs and does not argue: that the form of a kind of sensibility can condition objects at a time, or in a course of nature, in which nothing has that sensibility."
     level: 5
     status: claimed
     replaces: transcendental-idealism-c12
@@ -344,6 +573,7 @@ claims:
     denied_by: "O'Shea 2018 calls Meillassoux's inference 'fallacious' and holds that Kant's principles do not depend for their validity 'on the particular de re instantiation of those principles' (pp. 5–6 of the author's manuscript). Muller 2020 concludes that 'Meillassoux's paradox of the arche-fossil collapses' (p. 461). Each treats the reply as complete, which this claim denies. Neither discusses the premise named here, so neither is shown to deny that the reply uses it."
     answers: external-world-q2
     premises:
+      - "Meillassoux: 'there can only be a transcendental subject on condition that such a subject *takes place*' (*After Finitude*, p. 24), and transcendental subjects 'went from not-taking-place to taking-place' (p. 26)."
       - "Meillassoux: the transcendental subject 'remains indissociable from its incarnation in a body,' and science describes 'the emergence of the conditions for the taking place of the transcendental' (*After Finitude*, p. 25)."
       - "O'Shea 2018: the validity of Kant's principles does not depend on how or when they are instantiated. What is defended is conditional in form: if there is a finite knower of a certain kind, its world has a certain form."
       - "Muller 2020, pp. 460–463: the world of appearance exists if and only if some region of it contains a subject (his W5), and at the transcendental level there is neither time nor coming-into-being of subjects."
@@ -351,7 +581,9 @@ claims:
       - "Kant: we can speak of space only from the standpoint of a human being (A26/B42), and no ground can be given for our having the forms we have (B145–146). So the forms do not hold in the way a rule of arithmetic does."
     section: instantiation
     objections:
-      - "The quotation from *After Finitude*, p. 25, on incarnation in a body is matched only where Muller quotes it (2020: 457). Whether Meillassoux argues for the premise it states is the open problem transcendental-idealism-p3."
+      - "The sentences from *After Finitude*, pp. 24 and 26, were read in page images of the printed book on December 30, 2026. Page 25, which holds the step from a point of view to a body, could not be read. Of its two phrases in the premises, the one on the emergence of the conditions was confirmed in a printed copy by the project's editor on December 27, 2026, and the one on incarnation in a body is matched only where Muller quotes it (2020: 457). The problem transcendental-idealism-p3 stays open for that page."
+      - "The claim's wording was corrected in one phrase on December 30, 2026: 'exists only in bodies' became 'takes place only in bodies', because Meillassoux grants that the transcendental subject does not exist as objects do (p. 24). What the claim says the two sides differ over is unchanged."
+      - "Meillassoux argues for his premise, from the finitude of the knower (p. 24), and the reply does not argue for the contrary. A reader may judge that this decides the matter for him until the reply's premise is argued. The entry's own course is to grant that knowers take place only in bodies and to deny that his conclusion follows (transcendental-idealism-c18)."
       - "A reader of O'Shea can reply that the premise needs no argument, because the validity of a principle never depends on its instances. The entry answers that the idealism asserts more than the validity of a conditional, since it says that the form of actual objects, the earliest included, depends on a form of sensibility."
       - "Whether anyone has named this premise in print was not searched beyond the works cited. Rutten 2024 supplies a bearer for the forms and Malabou 2014 examines their genesis, which suggests that the gap has been noticed."
   - id: transcendental-idealism-c18
@@ -386,7 +618,7 @@ claims:
       - "Muller 2020, pp. 459–461: the thesis that there are subjects at every time (his W4) conflicts with the dating of events before life, and the thesis that there is a subject in some region (his W5) does not."
       - "Schopenhauer: the world 'was not before' the first eye, and the past out of which the first present arises 'is just as truly conditioned by this first present, as conversely the present is by the past' (*The World as Will and Representation*, vol. 1, §7)."
       - "A doctrine that rests the whole world in time on the condition's obtaining at some time implies that there would be no such world if the condition never obtained."
-      - "Meillassoux: 'givenness could just as well never have emerged if life had not arisen' (*After Finitude*, p. 22)."
+      - "Meillassoux: 'givenness could just as well *never* have emerged if life had not arisen' (*After Finitude*, p. 22)."
     section: sorting
     objections:
       - "Both parts are in print. Muller separates W4 from W5, Goswick's survey of constructivism separates whether a constructed thing existed before us from whether it would have existed without us, and Meillassoux states the counterfactual case. What the claim adds is the sorting of Schopenhauer, the readings of Kant, and the thesis about language under the two parts. It should not be counted as a new result until a wider search has been made."
@@ -394,6 +626,49 @@ claims:
       - "Against phenomenalism in the form that uses counterfactuals about experience, the entry still relies on Meillassoux's own argument and adds none."
       - "The entry does not examine in detail whether Schopenhauer's appeal to the ideality of time is consistent with the rest of his account of the first eye."
       - "The entry on phenomenology finds a further candidate holder of a doctrine that passes the temporal part, in Merleau-Ponty's chapter on temporality (phenomenology-c24). This entry has not read the defenses of Merleau-Ponty against Meillassoux that are named there."
+  - id: transcendental-idealism-c20
+    claim: "The objection that a limit to knowledge cannot be drawn from within has three forms, and they have different targets. Fichte's, that the thing in itself is something thought, shows that its existence rests on the principle that an appearance requires something that appears, and it does not show that the thing is a thought. Hegel's, that to know a limit is to be beyond it, is granted by Kant for the thought of what lies beyond a bound; it refutes any determinate claim about what lies there made by someone who denies knowledge of it, Kant's Restriction included, and it does not refute agnosticism. Peirce's, that the absolutely incognizable cannot be conceived, does not reach a nature that inquiry could bring to light, and against a nature that no inquiry could reach it needs the premise that being and cognizability are the same."
+    level: 5
+    status: claimed
+    answers: external-world-q2
+    denied_by: "Hegel denies the second part. For him there can be knowledge of a limit only 'when the unlimited is on this side in consciousness' (Encyclopaedia Logic §60, trans. Wallace), so the thought of what lies beyond a limit is not to be had without knowledge of it. Peirce denies that anything is missing from the third part, since he holds that 'cognizability (in its widest sense) and being are not merely metaphysically the same, but are synonymous terms' (1868a: 112). Fichte denies the first part, since for him 'The Thing in itself is a mere invention, and has no reality at all' (1797a [1867: 26]), although he also writes that 'Neither of these two systems can directly refute the other' (1797a [1867: 27]). So each part is denied by the author of the objection it answers, and none of the replies is new."
+    premises:
+      - "Fichte: a noumenon is 'a something, which our thinking ... adds to the appearance', and the Kantians' 'thing in itself, which is a mere thought, they say affects the Ego' (1797b [1867: 143])."
+      - "Fichte: the empirical I 'explains this feeling to itself by the law, \"No limitation without a limiting\"' (1797b [1867: 147])."
+      - "Something reached only by thinking need not be a thought, as a planet located by calculation is not."
+      - "Hegel: 'No one knows, or even feels, that anything is a limit or defect, until he is at the same time above and beyond it' (Encyclopaedia Logic §60, trans. Wallace)."
+      - "Kant: bounds 'always presuppose a space existing outside a certain definite place', and to know a bound is to know 'the relation between that which lies without it, and that which is contained within it' (Prolegomena §57, §59, trans. Carus)."
+      - "Kant: to think an object is not to know it (Bxxvi n.)."
+      - "Peirce: 'since the meaning of a word is the conception it conveys, the absolutely incognizable has no meaning' (1868b: 155), and the real is what 'information and reasoning would finally result in' (1868b: 155)."
+      - "Kant: observation and analysis of appearances penetrate into the interior of nature, and one cannot know how far this will go (A278/B334)."
+    section: limit
+    objections:
+      - "Nothing in the claim is new. The reply to Hegel is Kant's own, the reply to Peirce is the one commonly made to verificationism, and the literature on Hegel's criticism of Kant is large. Deligiorgi 2002 and Kreines 2007 were seen only in their abstracts. The claim should not be counted as progress."
+      - "Hegel's Logic is his argument that thought gives itself content. If it succeeds, to think what lies beyond a bound is to know it, and the second part fails. The entry has not examined that argument."
+      - "According to its abstract, Kreines 2007 holds that Hegel's case against Kant's limits begins from our knowledge of natural kinds and laws. If so, the second part answers the best-known form of Hegel's objection and not his strongest."
+      - "The planet was later seen, and the thing in itself never is. Fichte can reply that the example assumes what is in question, namely that 'reached by thinking' and 'a thought' come apart where nothing but thinking reaches the thing."
+      - "Fichte has a second argument, which the claim does not answer: that the action of things can produce only being and never a representation, so that a philosophy which starts from things 'is totally incapable of explaining what it should explain' (1797a [1867: 30]). The entry sets it aside as directed at a derivation of the mind from things. A reader who holds that whoever posits something that appears owes an account of how it appears will not accept that."
+      - "The third part leaves the entry unable to show that a nature no inquiry could reach is a supposition with content (section limit; section remains)."
+      - "Maimon and the Marburg neo-Kantians, who are reported to keep the thing in itself as the name of a limit that knowledge approaches, were not read."
+  - id: transcendental-idealism-c21
+    claim: "Kant's Refutation of Idealism and Śaṅkara's argument against the Buddhist idealists share the premise that a succession of momentary states cannot be ordered or remembered without something that persists, and they divide on where it is found. Kant argues that nothing persisting is given in inner sense and concludes to a persisting thing in space. Śaṅkara finds it in a Self that witnesses the states, and he reaches outer things by a separate argument from what perception presents. So the Refutation can be resisted by someone who grants its premise about persistence, and its force depends on Kant's claim that the I has no predicate of intuition that persists (B278)."
+    level: 5
+    status: claimed
+    answers: [external-world-q1, external-world-q2]
+    denied_by: nobody
+    premises:
+      - "Śaṅkara: 'unless there exists one continuous principle equally connected with the past, the present, and the future, or an absolutely unchangeable (Self) which cognises everything, we are unable to account for remembrance, recognition, and so on' (on Brahma-sūtra 2.2.31, trans. Thibaut)."
+      - "Śaṅkara: 'The existence of the witnessing Self is self-proved and cannot therefore be denied' (on 2.2.28)."
+      - "Śaṅkara: 'Nobody when perceiving a post or a wall is conscious of his perception only, but all men are conscious of posts and walls and the like as objects of their perceptions' (on 2.2.28)."
+      - "Kant: determining my existence in time requires something persisting in perception, and it cannot be an intuition in me (B275; Bxxxix n.)."
+      - "Kant: the I 'has not the least predicate of intuition which, as persisting, could serve as the correlate of time-determination in inner sense' (B278)."
+    section: shankara
+    objections:
+      - "That the persisting thing might be the subject is a standard objection to the Refutation, and B278 is Kant's standard answer. The comparison with Śaṅkara may also be in print, and the entry has not searched for it. The claim is not offered as new."
+      - "The claim concerns the argument from persistence at 2.2.31. Śaṅkara's other argument, that nothing could appear 'like something external' to someone who knew of nothing external (on 2.2.28), is treated in the entry on the external world, which credits it under external-world-c28."
+      - "Śaṅkara was read in Thibaut's translation of 1890 only, for the introduction and the commentary on 2.1.14 and 2.2.28–32. 'Self', 'idea', and 'phenomenal' are the translator's words."
+      - "Kant can grant that a lasting subject is thought and deny that it is intuited. Whether a Self that is not an object of any sense could serve to fix the order of states in time, which on Kant's account needs something perceived, is not examined."
+      - "Śaṅkara's argument at 2.2.31 concerns memory and recognition, and Kant's concerns the determination of one's existence in time. The entry treats them as sharing a premise and has not shown that the two needs are the same."
 problems:
   - id: transcendental-idealism-p1
     question: "Do any of the notes Kant wrote on the Refutation of Idealism after 1787 (R 5653–5654, R 6311–6317) say that the persisting thing is a thing in itself, or that it is independent of the forms of sensibility?"
@@ -411,6 +686,7 @@ problems:
     question: "Does Meillassoux's reply to the transcendental objection state, and argue for, the premise that the conditions of knowledge came to be in time, and not only the beings that know?"
     kind: textual
     test: "The sentences of *After Finitude*, pp. 22–26, that state the premise, with any argument given for it, quoted from the book."
+    findings: "December 30, 2026: pages 22 to 24 and 26 of the 2008 Continuum printing were read in page images of the editor's copy, in the project's separate check of sources. The reply is stated on pp. 22 to 23 and answered on pp. 24 to 26. Meillassoux states the premise: transcendental subjects 'went from not-taking-place to taking-place' (p. 26), and givenness itself came to be in a time that preceded it (p. 22). He argues for it: 'there can only be a transcendental subject on condition that such a subject *takes place*' (p. 24), because a subject with no point of view would not be finite. What he dates is the taking place of the subject, and these pages hold no separate argument that a condition has a date when it is considered only as a rule. The section meillassoux reports this with page numbers that a reader can check in that printing, and transcendental-idealism-c17 states what the entry concludes. Limits: page 25, which holds the step from a point of view to a body, could not be read, and page 26 lost the ends of its lines, so the test is not yet met."
     bears_on: [transcendental-idealism-c17]
     status: open
   - id: transcendental-idealism-p4
@@ -443,13 +719,25 @@ problems:
     test: "A passage that answers the question, from the replies to Meillassoux (Malabou 2014 is the first place to look) or from the literature on what Kant means by 'our' sensibility, or a search of those works that finds none."
     bears_on: [transcendental-idealism-c17, transcendental-idealism-c18]
     status: open
+  - id: transcendental-idealism-p9
+    question: "Is the dependence of the world of many things on ignorance, in Śaṅkara's commentary on the Brahma-sūtra, formal in the sense of transcendental-idealism-c1, so that his doctrine passes all three marks of a transcendental dependence?"
+    kind: textual
+    test: "The passages of the introduction and of the commentary on 2.1.14–20 that say what ignorance contributes (name and form) and what is there without it, read in the Sanskrit or in a second translation beside Thibaut's."
+    bears_on: [transcendental-idealism-c1, transcendental-idealism-c21]
+    status: open
+  - id: transcendental-idealism-p10
+    question: "Has the comparison of Kant's Refutation of Idealism with Śaṅkara's commentary on Brahma-sūtra 2.2.28–31 been made in print, and does any such work say that the two divide on whether what persists is in space or is the witnessing Self?"
+    kind: textual
+    test: "A search of the literature on Śaṅkara and Kant, beginning with Deussen's writings on the Vedānta, that finds the comparison or finds none."
+    bears_on: [transcendental-idealism-c21]
+    status: open
 ---
 
 Transcendental idealism is Kant's doctrine that the objects we experience in space and time are appearances and not things in themselves, and that space and time are forms of our sensible intuition. Kant joined it to an empirical realism, according to which bodies in space are perceived directly, exist when no one perceives them, and are as real as the perceiver's own states. He held that the two doctrines belong together, because only someone who takes space and time to belong to things in themselves is driven to doubt that bodies exist.
 
 The pairing rests on a distinction between two levels at which words such as "real," "ideal," "appearance," and "outside us" can be used. Kant calls the levels empirical and transcendental. Most misreadings of the doctrine, and several well-known objections to it, move a claim from one level to the other. This entry states the doctrine ([section 1](#doctrine)), sets out the two levels and proposes a test for telling them apart ([section 2](#levels)), and reviews the dispute about what appearances are ([section 3](#interpretations)). It then applies the distinction to three questions on which other entries of this encyclopedia depend. What does "outside us" mean for Kant, and does his Refutation of Idealism prove more than the existence of objects as appearances ([section 4](#outside))? Is linguistic idealism the same doctrine with language in place of the categories ([section 5](#language))? Does Quentin Meillassoux's objection from ancestral time refute it ([section 6](#ancestrality))?
 
-The entry takes sides, and its own claims are marked where they occur. The four main ones are as follows. First, a claim that objects depend on a subject is transcendental only if the dependence is formal, is the same for every object, and is not a relation between items in the world, so that an idealism whose conditioning term has a date or a place is an empirical idealism, whatever it calls itself. Second, the Refutation of Idealism proves that there are objects in space which are neither the subject's representations nor constructions out of them, and it proves nothing about those objects beyond what belongs to them as appearances. Third, linguistic idealism is not transcendental idealism with language in place of the categories, because the substitution, carried out strictly, yields a thesis about the conditions of thought that leaves realism and truth where they were. Fourth, Meillassoux's difficulty about ancestral time does not arise for Kant's idealism when the dependence is read as the first claim requires. The reply that shows this is already in print, and the entry argues that it rests on a premise for which nobody has argued. The difficulty has a second form, about a universe in which life never begins, and that form is the one which counts against idealisms that make the world depend on something with a history, the strong linguistic kind included. [Section 7](#assessment) says which parts of Kant's doctrine should be kept and which given up.
+The entry takes sides, and its own claims are marked where they occur. The four main ones are as follows. First, a claim that objects depend on a subject is transcendental only if the dependence is formal, is the same for every object, and is not a relation between items in the world, so that an idealism whose conditioning term has a date or a place is an empirical idealism, whatever it calls itself. Second, the Refutation of Idealism proves that there are objects in space which are neither the subject's representations nor constructions out of them, and it proves nothing about those objects beyond what belongs to them as appearances. Third, linguistic idealism is not transcendental idealism with language in place of the categories, because the substitution, carried out strictly, yields a thesis about the conditions of thought that leaves realism and truth where they were. Fourth, Meillassoux's difficulty about ancestral time does not arise for Kant's idealism when the dependence is read as the first claim requires. The reply that shows this is already in print, and the entry argues that it rests on a premise for which nobody has argued. The difficulty has a second form, about a universe in which life never begins, and that form is the one which counts against idealisms that make the world depend on something with a history, the strong linguistic kind included. [Section 7](#assessment) says which parts of Kant's doctrine should be kept and which given up, and it considers the objection of Kant's successors that a limit to knowledge cannot be drawn from within.
 
 ## The doctrine {#doctrine}
 
@@ -582,6 +870,8 @@ A third family agrees that there is one set of things and takes the two-fold dis
 
 Lucy Allais holds that appearances are things in their relation to minds like ours, and she compares their spatial properties to color on a view that takes color to be a real feature of objects that nevertheless cannot be specified apart from how the objects look. Such "essentially manifest" qualities depend on the possibility of their being presented to perceivers without being states of any perceiver. Appearances on this account are mind-dependent and are not in the mind, and the things that have them also have a nature in themselves which we do not know (Allais 2015).
 
+All of these readings suppose that things have a nature apart from their relations, and they differ about whether it can be known. A fourth answer denies the supposition. The Buddhist philosopher Nāgārjuna, who wrote in India in about the second century, argues that nothing has a nature of its own (*svabhāva*, which Jay Garfield translates as "essence"). A nature of that kind would have to belong to a thing independently of causes, conditions, and everything else, and "Essence arising from / Causes and conditions makes no sense" (*Mūlamadhyamakakārikā* 15.1, trans. Garfield 1995). Since everything arises in dependence on something, "a nonempty thing / Does not exist" (24.19). He says that the Buddha's teaching rests on two truths, "A truth of worldly convention / And an ultimate truth" (24.8), and he warns against taking the second for a further doctrine about how things are, since "emptiness is the relinquishing of all views" (13.8). If he is right, Langton's humility has no object, since we cannot be ignorant of the intrinsic natures of things when there are none. The dependence he speaks of is first of all dependence on causes and conditions and not on a knower, so the position is not an idealism of the kind that the test of [section 2](#criterion) sorts. One verse bears on the theses about language in [section 5](#three-theses), and its translators read it differently. Garfield has "Whatever is dependently co-arisen / That is explained to be emptiness. / That, being a dependent designation, / Is itself the middle way" (24.18), and he comments that "the identity of any dependently arisen thing depends upon verbal conventions" (Garfield 1995: 305). On that reading Nāgārjuna holds something close to the constitution thesis. Siderits and Katsura translate "It [emptiness] is a dependent concept" (2013: 277), which makes the phrase a remark about emptiness alone, and then the verse says nothing about ordinary things and words. This entry does not decide between the two readings. The entry on [language and truth](language-and-truth#self-refutation) discusses the verse and his reply to the charge that such a position refutes itself. This entry does not adopt Nāgārjuna's answer and has not refuted it ([section 7](#limit)).
+
 ### Three difficulties, and a choice {#difficulties}
 
 Every reading has to deal with three difficulties.
@@ -666,6 +956,18 @@ The parallel with Kant holds in one respect and fails in another, as a test of t
 
 The entry on the external world reaches a similar result by a different route ([section 6 of that entry](external-world#structure)), and it differs from Kant on the point just made. It treats the nature of the underlying reality as open to inquiry, where Kant held that it cannot be known and that it is not spatial. [Section 7](#assessment) agrees with that entry against Kant.
 
+### A refutation of idealism in Śaṅkara {#shankara}
+
+The pairing of realism about bodies with their ideality at another level has been treated so far as Kant's. It is older than Kant, and Schopenhauer said so. In the first section of his main work he quotes Sir William Jones on the Vedānta school of India, whose fundamental tenet "consisted not in denying the existence of matter, that is, of solidity, impenetrability, and extended figure (to deny which would be lunacy), but in correcting the popular notion of it, and in contending that it has no essence independent of mental perception; that existence and perceptibility are convertible terms." Schopenhauer comments: "These words adequately express the compatibility of empirical reality and transcendental ideality" (Schopenhauer 1818 [1883], §1).
+
+The chief philosopher of that school does not say what Jones says. In his commentary on the *Brahma-sūtra*, Śaṅkara (eighth century) argues against Buddhist philosophers who held that only cognitions exist, and the thesis he attacks is close to the one Jones describes. "The non-existence of external things cannot be maintained because we are conscious of external things," he replies, and "Nobody when perceiving a post or a wall is conscious of his perception only, but all men are conscious of posts and walls and the like as objects of their perceptions" (on 2.2.28, trans. Thibaut 1890). His opponents allow that the object of a cognition appears "like something external." Śaṅkara answers that the comparison concedes the point, because "No one says, 'Vish*n*umitra appears like the son of a barren mother'" (on 2.2.28). Something can look like an outer thing only to someone who knows what an outer thing is. Kant argues in the same way in the note to the Refutation: "in order even to imagine something as outer, that is, to present it to sense in intuition, we must already have an outer sense" (B276–277 n.). The entry on the [external world](external-world#priority) sets Śaṅkara's argument beside those of Putnam and Davidson. Śaṅkara also refuses to let an argument about what is possible overrule perception. Whether a thing is possible is decided by whether the means of knowledge apprehend it, and the means of knowledge, he says, "are not to be made dependent on preconceived possibilities or impossibilities" (on 2.2.28).
+
+One of his arguments comes close to the Refutation itself. The Buddhist explains the variety of experience by the impressions that earlier cognitions leave behind. Śaṅkara objects that the cognitions are momentary and that impressions and memory need something that lasts: "unless there exists one continuous principle equally connected with the past, the present, and the future, or an absolutely unchangeable (Self) which cognises everything, we are unable to account for remembrance, recognition, and so on" (on 2.2.31). Kant agrees that a succession of passing states cannot order itself and requires something persisting. He then argues that nothing persisting is given within. The I of self-consciousness "has not the least predicate of intuition which, as persisting, could serve as the correlate of time-determination in inner sense" (B278), and so the persisting thing must be found in space. Śaṅkara takes the other course. What persists, for him, is a Self that witnesses the passing ideas, and its existence "is self-proved and cannot therefore be denied" (on 2.2.28). He reaches outer things by the arguments from perception just given and not by this one. *An objector can therefore grant the Refutation's premise about persistence and resist its conclusion, by holding with Śaṅkara that the subject is aware of itself as lasting. Kant's answer is the sentence from B278, and the Refutation is only as strong as that sentence.*
+
+Śaṅkara's realism holds at one level only. To the objection that his doctrine of a single reality leaves perception and inference without objects, he replies that "the entire complex of phenomenal existence is considered as true as long as the knowledge of Brahman being the Self of all has not arisen; just as the phantoms of a dream are considered to be true until the sleeper wakes" (on 2.1.14). Against the Buddhist he had said that the things of waking life, unlike those of dreams, "are never negated in any state" (on 2.2.29). The two statements agree only if they are made at different levels, as Kant's two uses of "real" are ([section 2](#two-uses)). At the level of ordinary dealings the difference between waking and dreaming stands, and bodies are distinct from our awareness of them. At the other level the whole world of many things is set aside.
+
+What is peculiar to Kant, then, is the ground he gives for the lower level and the limit he sets at the higher one, and not the pairing of the two. For Śaṅkara the world of ordinary dealings rests on ignorance, the mistaking of the Self for what it is not, which he calls "the presupposition on which there base all the practical distinctions" between knowers, means of knowledge, and things known (Introduction), and knowledge removes it. For Kant that world rests on forms of sensibility, which are not a mistake and cannot be removed, and what lies beyond them is not known. Two of the three marks of [section 2](#criterion) appear to be met in Śaṅkara's doctrine, since the dependence is the same for every object and is not a relation between items in the world. Whether it is formal this entry has not examined. The subsection rests on one translation of parts of one work. The comparison of Śaṅkara with Kant is an old one, and the entry has not surveyed what has been written on it.
+
 ## Language in place of the categories {#language}
 
 ### The proposal and its history {#metacritique}
@@ -677,6 +979,8 @@ It is often said that the philosophies of language of the twentieth century are 
 His lectures speak of a "transcendental grammar" that would contain the ground of human language (see D'Agostino 2023; Thielke 2025).
 
 The first critic to turn the comparison against Kant was J. G. Hamann. In the *Metacritique on the Purism of Reason*, written in 1784 and published in 1800, Hamann describes the critical philosophy as a series of attempts to purify reason: of tradition, of experience, and finally of language. The last cannot be done, he holds, because the entire ability to think rests on language (Hamann 1784 [2007]; Griffith-Dickson 2022). Language is at once sensible and intelligible, received and spontaneous, and so it undoes Kant's division of the two stems of knowledge.
+
+The thought that concepts joined to words shape what we take ourselves to perceive had been worked out in India long before, with the parts differently assigned. Dharmakīrti, a Buddhist logician of the seventh century, defines perception as knowledge that is "neither construction (judgment) nor illusion," and he defines construction as "a distinct cognition of a mental reflex which is capable of coalescing with a verbal designation" (*Nyāyabindu* I.4–5, trans. Stcherbatsky 1930: 14, 19; the parentheses are the translator's). The entry on [language and thought](language-and-thought#tradition) describes the Indian debate about cognition without speech to which the second definition belongs. The object of perception is "the (extreme) particular" (I.12). It alone "represents ultimate reality" (I.14), "Because the essence of reality is just efficiency" (I.15), and what is general is "the province of indirect knowledge (inference)" (I.16–17; 1930: 33–38). His commentator Dharmottara draws the consequence that "inference, (as indirect knowledge, is to a certain extent) an illusion," because it deals with "mental contents of a (general), unreal character" (on I.4; 1930: 17). In Kant the ideal element comes with the forms of sensibility and the objective element with the concepts of the understanding. In Dharmakīrti the assignment is reversed: what is sensed is real, and what concepts and words add is constructed. The reversal is not complete, because Dharmottara also says that "a unique moment can never be realized in a definite cognition" (on I.12), so that everything determinate in what we know is owed to construction, as it is in Kant. Dharmakīrti ties everything general in our knowledge to what can be joined with a word, and he denies that words reach what ultimately exists. In the terms of the [next subsection](#three-theses), he holds a thesis about the conditions of conceptual thought and rejects the ultimacy thesis. Stcherbatsky read the text through Kant, and his additions show it: in the commentary on I.12 the particular is glossed in parentheses as "the thing in itself." The entry relies on his translation of one chapter only.
 
 In the twentieth century the comparison became a program. Wittgenstein's *Tractatus* says that "the limits of my language mean the limits of my world" (5.6). Bernard Williams argued that the later Wittgenstein keeps the structure of this thought and changes its subject from "I" to "we": the limits of our language are the limits of our world, where "we" does not pick out one human group in contrast with others (Williams 1974). Jonathan Lear developed the reading and gave the problem its name, the disappearing "we" (Lear 1984). A. W. Moore treats transcendental idealism in this form as a temptation to be diagnosed and resisted (Moore 1997). Karl-Otto Apel proposed a "transformation" of transcendental philosophy in which the community of those who communicate takes the place of Kant's subject (Apel 1973 [1980]). Michel Foucault wrote of a "historical a priori," the conditions that determine at a given period what can count as an object of knowledge (Foucault 1966 [1970]). Jacques Derrida wrote that "there is nothing outside of the text" (Derrida 1967 [1976: 158]).[^2]
 
@@ -734,6 +1038,8 @@ Transcendental idealism does not say that the judgments we hold true are illusio
 
 The inference to illusion needs a further premise. The premise is that for a judgment to be true is for it to agree with things as they are in themselves, apart from every condition of our knowing them. Add that we have no access to things so considered, and it follows that nothing we call true is true. Nietzsche's early essay on truth argues in this way. It equates pure truth with the thing in itself, declares the thing in itself inaccessible to those who make and use language, and concludes that truths are illusions whose origin has been forgotten (Nietzsche 1873 [1979]). Maudemarie Clark has argued that this conclusion depends on the standard of the thing in itself and that Nietzsche gave up both together in his later work (Clark 1990).
 
+A standard of that kind does not by itself yield Nietzsche's conclusion. The school of Dharmakīrti, described [above](#metacritique), holds that there is something real which conceptual judgments do not present as it is, and Dharmottara calls inference an illusion for that reason. He does not conclude that such judgments are not knowledge. "Right knowledge is knowledge not contradicted (by experience)," he writes, and "Knowledge is right when it makes us reach the object" (on I.1, trans. Stcherbatsky 1930: 4, 6). A judgment whose content is general, and to that extent constructed, is right when action guided by it does not fail. The strong thesis therefore needs more than a reality that our judgments fall short of. It needs the claim that matching this reality is what truth consists in, and that is the premise as it was stated above.
+
 Kant's analysis of the skeptic about bodies applies to this case as well. The skeptic first assumes that bodies, to be real, must be real as the transcendental realist conceives them, and then finds that no evidence could establish that they are. The denier of truth first assumes that truth, to be truth, must be agreement with things in themselves, and then finds that no statement could achieve it. In Kant's phrase, each is a transcendental realist who afterward plays the empirical idealist. The thesis that truth is an illusion is therefore not a consequence of putting language in the place of the categories. It is the result of keeping a transcendental realist's standard of truth while denying that the standard can be met.
 
 The phrase "truth is an illusion" also has a weaker sense, on which the illusion is a belief about truth, namely that truth consists in agreement with a reality wholly independent of our ways of knowing or of saying. In that sense Kant holds the thesis himself, since he denies that the truth of our judgments is their agreement with things in themselves, and the thesis leaves every ordinary truth standing. The argument of this subsection concerns the stronger sense, on which the judgments we hold true are not true. The entry on [language and truth](language-and-truth#self-refutation) reaches a parallel result from the side of language: the claim that everything a community holds true is an illusion cannot be combined with the claim that how things are is fixed by what the community holds true.
@@ -746,11 +1052,11 @@ In *After Finitude* (2006) Quentin Meillassoux gives the name "correlationism" t
 
 The first chapter of the book presses one objection. The sciences date events that took place before there was any life, among them the origin of the universe and the accretion of the earth, and they date the appearance of life itself. Meillassoux calls "ancestral" "any reality anterior to the emergence of the human species" (2008: 10), and he calls an "arche-fossil" any of the "materials indicating the existence of an ancestral reality or event; one that is anterior to terrestrial life" (2008: 10), such as an isotope whose rate of decay allows a rock to be dated. What does a statement about such an event mean, if being is always being for thought?
 
-The correlationist, Meillassoux says, cannot take the statement as it stands. He must add a codicil to it, which is always the same: the event occurred so many years before the emergence of humans "for humans (or even, for the human scientist)" (2008: 13). On this reading the statement is objective in the sense that any member of the scientific community can verify it now, and what it describes did not take place as described. The past is projected backward from the present. Meillassoux holds that this destroys the statement's meaning: "an ancestral statement only has sense if its literal sense is also its ultimate sense" (2008: 17).
+The correlationist, Meillassoux says, cannot take the statement as it stands. He must add a codicil to it, which is always the same: the event occurred so many years before the emergence of humans "*for humans* (or even, for *the human scientist*)" (2008: 13). On this reading the statement is objective in the sense that any member of the scientific community can verify it now, and what it describes did not take place as described. The past is projected backward from the present. Meillassoux holds that this destroys the statement's meaning: "*an ancestral statement only has sense if its literal sense is also its ultimate sense*" (2008: 17).
 
-He considers two replies. The first says that the ancestral is one more case of the unperceived, like the far side of the moon, and that the idealist has always handled such cases with a counterfactual: had there been an observer, the observer would have perceived the event (2008: 18–21). Meillassoux answers that the cases differ, because an unwitnessed event is a gap within what is given, whereas "the ancestral does not designate an ancient event." It designates one "anterior to terrestrial life and hence anterior to givenness itself" (2008: 20). The question is how givenness as such came to be, and a counterfactual about a witness presupposes the givenness it is asked to explain.
+He considers two replies. The first says that the ancestral is one more case of the unperceived, like the far side of the moon, and that the idealist has always handled such cases with a counterfactual: had there been an observer, the observer would have perceived the event (2008: 18–21). Meillassoux answers that the cases differ, because an unwitnessed event is a gap within what is given, whereas "the ancestral does *not* designate an ancient event." It designates one "*anterior* to terrestrial life and *hence anterior to givenness itself*" (2008: 20). The question is how givenness as such came to be, and a counterfactual about a witness presupposes the givenness it is asked to explain.
 
-The second reply says that the objection confuses the empirical with the transcendental. Bodies and brains arise in time. The transcendental subject is not a thing in time and does not arise (2008: 22–26). Meillassoux has two answers. The first comes before he states the reply. Science, he says, describes a time in which givenness itself came to be, and "givenness could just as well never have emerged if life had not arisen" (2008: 22). The case in view is a universe in which life never begins, and whoever separates the two levels has to say what holds of such a universe. The second answer is that the transcendental subject, though it is not an entity, must take place. It is a point of view on the world, and a point of view is located. The subject "remains indissociable from its incarnation in a body" (2008: 25). Science, when it describes the emergence of living bodies, therefore describes "the emergence of the conditions for the taking place of the transcendental" (2008: 25). On this argument there is a time in which the correlation itself came to be, and that time cannot be a time the correlation constitutes.[^3]
+The second reply says that the objection confuses the empirical with the transcendental. Bodies and brains arise in time. The conditions of knowledge are not things in time, and the correlationist says that they "cannot be said to be born or to die" (2008: 23). Meillassoux has two answers. The first comes before he states the reply. Science, he says, describes a time in which givenness itself came to be, and "givenness could just as well *never* have emerged if life had not arisen" (2008: 22). The case in view is a universe in which life never begins, and whoever separates the two levels has to say what holds of such a universe. The second answer grants that the transcendental subject does not exist in the way objects do, and holds that it must nevertheless take place: "there can only be a transcendental subject on condition that such a subject *takes place*" (2008: 24). To take place is to have a point of view on the world, and a subject without one would lose its finitude. The next step is that a point of view within the world requires a body. The subject "remains indissociable from its incarnation in a body," and its having a body is "a non-empirical condition of its taking place" (2008: 25). Science, when it describes the emergence of living bodies, therefore describes "the emergence of the conditions for the taking place of the transcendental" (2008: 25).[^p25] Meillassoux concludes that transcendental subjects "went from not-taking-place to taking-place" (2008: 26), in a time and space that preceded the forms of representation. On this argument there is a time in which the correlation itself came to be, and that time cannot be a time the correlation constitutes.[^3]
 
 Meillassoux has since said that the chapter was not meant to refute its target. In a lecture of 2008 he describes it in these words: "I simply try to lay out an aporia, rather than a refutation" (Meillassoux 2014: 17). On one side, correlationism seems unable to account for what the sciences say about the ancestral. On the other, it seems impossible to refute, because nobody can say what there is when nobody is there. He calls this "the aporia of the correlation versus the arche-fossil" (2014: 19). A finding that the argument does not refute Kant is therefore one that Meillassoux grants in advance. What has to be judged is whether Kant's doctrine removes the first side of the aporia, and what it has to give up in order to do so.
 
@@ -824,7 +1130,7 @@ The reply that separates two levels is in print, and this entry takes it from tw
 
 In the terms of [section 2](#criterion), the reply is that two dependences are in play and that they have different terms. One is the dependence of acts of knowing on organisms. It holds between items in the world, it is causal, and it has a date: before there were organisms of the right kind there was no knowing. The other is the dependence asserted by transcendental idealism. What depends is the spatial and temporal form of objects, and what it depends on is the form of a kind of sensibility. By the third mark, the relation between these is not causal and has no date.
 
-*The rest of this subsection is the entry's own, and it concerns what the reply assumes.* Meillassoux does not overlook the difference between the two dependences. He joins them by a premise, that the transcendental subject has no being apart from the bodies in which it takes place. The reply needs the contrary premise: the form of a kind of sensibility can condition objects at a time, or in a course of nature, in which nothing has that sensibility. Neither O'Shea nor Muller argues for it. What O'Shea defends is conditional in form. If there is a finite knower of a certain kind, its world has a certain form, and a conditional of that sort is silent about objects at a time when nothing satisfies its antecedent. Muller rests the whole world of appearance on there being a subject in it somewhere, so on his statement of the view there would be no such world if there were never a subject.
+*The rest of this subsection is the entry's own, and it concerns what the reply assumes.* Meillassoux does not overlook the difference between the two dependences. He joins them by a premise, that there is a transcendental subject only where one takes place, and he argues for it: a subject with no point of view would not be finite ([section 6](#meillassoux)). What this argument dates is the taking place of subjects. The correlationist had said that the conditions, as distinct from the beings that meet them, cannot be born, and on the pages read for this entry Meillassoux gives no separate argument that the conditions so considered have a date. His position is that nothing is left to consider once the bearers are taken away. A subject, he writes, "is instantiated rather than exemplified by a thinking body" (2008: 25, as Ennis 2011 quotes the page), and this entry reads the contrast as saying that the subject has no being apart from the bodies in which it takes place. The reply about levels needs the contrary premise: the form of a kind of sensibility can condition objects at a time, or in a course of nature, in which nothing has that sensibility. Neither O'Shea nor Muller argues for it. What O'Shea defends is conditional in form. If there is a finite knower of a certain kind, its world has a certain form, and a conditional of that sort is silent about objects at a time when nothing satisfies its antecedent. Muller rests the whole world of appearance on there being a subject in it somewhere, so on his statement of the view there would be no such world if there were never a subject.
 
 An earlier version of this entry put a comparison where an argument was needed. The first creature that had spatial intuition, it said, did not bring the form of spatial intuition into being, any more than the first creature that counted brought a rule of arithmetic into being. The comparison fails at the point in dispute. A rule of arithmetic is not the form of any creature's faculty, and it holds whatever creatures there are. Kant says that we can speak of space "only from the standpoint of a human being" (A26/B42), that we cannot judge whether other thinking beings are bound to the same conditions (A27/B43), and that no ground can be given for our having these forms and no others (B145–146). A form that belongs to one kind of being, for no reason that can be given, looks like a fact about beings of that kind. Meillassoux's argument is that facts about a kind of being began when beings of the kind did.
 
@@ -832,7 +1138,7 @@ The premise can be supplied in three ways. The first treats the forms as holding
 
 The second supplies a bearer that never began. Emanuel Rutten replies to Meillassoux in this way. "The possibility of a transcendental uninstantiated subject cannot be ruled out on correlationism," he writes, and God can have a point of view on the world without being located in it (Rutten 2024: 13). Kant has something of the kind for the actual world. The self that inner sense presents is an appearance of "this being unknown to us" (A492/B520), and on his doctrine that being, as it is in itself, is not in time. Whether there would be such a being in a universe without life, his doctrine does not say. The claim that there is a subject outside time is, besides, a claim about things in themselves. A reader who keeps the Restriction of [section 1](#statements) may make it. A reader who holds that we are ignorant of things in themselves, as [section 7](#give-up) recommends, may not.
 
-The third takes the forms to be those of actual knowers. Actual knowers describe the time before there were any knowers, and they describe courses of nature in which there never are any, and in both cases they use the forms they have. Nothing has to bear the forms at the earlier time or in the other course of nature, because the dependence is a feature of the describing and holds where the describing is done. Paul Redding reads in this way the counterfactual that Brandom brings against Rorty, that there would have been facts even if we had never existed. With acknowledgment to Stalnaker, he answers that in such talk "we are only saying something about what the facts actually are" (Redding 2014; p. 10 of the author's manuscript). This third way agrees with the rule of [section 2](#criterion), and it is the one the entry adopts.
+The third takes the forms to be those of actual knowers. Actual knowers describe the time before there were any knowers, and they describe courses of nature in which there never are any, and in both cases they use the forms they have. Nothing has to bear the forms at the earlier time or in the other course of nature, because the dependence is a feature of the describing and holds where the describing is done. Paul Redding reads in this way the counterfactual that Brandom brings against Rorty, that there would have been facts even if we had never existed. With acknowledgment to Stalnaker, he answers that in such talk "we are only saying something about what the facts actually are" (Redding 2014; p. 10 of the author's manuscript). This third way grants Meillassoux's premise, since actual knowers are located and have bodies, and it denies that his conclusion follows from it. It agrees with the rule of [section 2](#criterion), and it is the one the entry adopts.
 
 The case that tests the third way is the one Meillassoux raises, a universe in which life never begins. The laws by which the sciences date the formation of the earth make no reference to life, so by those laws the earth would have formed whether or not life arose later. On the third way that counterfactual is true in its literal sense. It is established as ancestral statements are, from present evidence and laws, and the knowers who establish it are actual ones. What the idealism then says about such a universe depends on the Restriction. A reader who keeps the Restriction says that what there would be in that universe is not in space or time, and that the scientific description gives the way it would appear to beings with our sensibility. This brings back the possible witness, which Kant's account of the actual past did without. A reader who gives up the Restriction says nothing further. For that reader the idealism is a thesis about the standpoint from which every description is given, the description of a universe without knowers included, and it asserts nothing about what such a universe would contain. In particular it does not assert what Muller takes correlationism to be committed to: "Without subjects, there is no world" (2020: 446).
 
@@ -868,7 +1174,7 @@ The second concerns the Antinomy. Kant's treatment of the past as a regress from
 
 ### What to keep {#keep}
 
-*The two levels.* The distinction between empirical and transcendental uses of "real," "ideal," "appearance," and "outside us" is the most durable part of Kant's doctrine. It does not depend on his arguments for the ideality of space and time, and a philosopher who rejects those arguments can still use it. It explains how the problem of the external world arises, by a crossing of levels in one direction, and how the Berkeleian reading of Kant arises, by a crossing in the other. With the three marks of [section 2](#criterion) it also gives a test that tells a transcendental dependence from an empirical one, and sections 5 and 6 rely on that test.
+*The two levels.* The distinction between empirical and transcendental uses of "real," "ideal," "appearance," and "outside us" is the most durable part of Kant's doctrine. It does not depend on his arguments for the ideality of space and time, and a philosopher who rejects those arguments can still use it. Nor is it peculiar to him ([section 4](#shankara)). It explains how the problem of the external world arises, by a crossing of levels in one direction, and how the Berkeleian reading of Kant arises, by a crossing in the other. With the three marks of [section 2](#criterion) it also gives a test that tells a transcendental dependence from an empirical one, and sections 5 and 6 rely on that test.
 
 *Empirical realism.* Bodies are in space, at places other than ours, and they are distinct from every state of the perceiver. They exist unperceived, and they existed before there were perceivers. Judgments about them are true or false according to how they are, and the standard for deciding is the connection of perceptions under laws. All of this Kant asserts, and none of it is qualified by anything said at the transcendental level.
 
@@ -876,7 +1182,7 @@ The second concerns the Antinomy. Kant's treatment of the past as a regress from
 
 *Humility.* What we know of things, we know through their relations to us and to each other. Whether they have a further nature, and what it is, cannot be settled from experience. This is the defensible content of the doctrine that we do not know things in themselves (Langton 1998; Allais 2015).
 
-Two things can be meant by a further nature, and they should be kept apart ([section 4](#skeptic)). One is whatever realizes the order we know, such as the machinery of a simulation, and ignorance of that kind could in principle be removed. The other is a nature that no experience could present, and Husserl held that the supposition of such a nature is empty. Phenomenology, he wrote, is not "a Kantian idealism, which believes it can keep open, at least as a limiting concept, the possibility of a world of things in themselves" (Husserl 1931 [1960: 86]), and his reason was that being which lies "outside the universe of possible consciousness, possible knowledge, possible evidence" is "nonsensical" (1960: 84). The objection rests on the premise that what there is cannot outrun what could be evident to some consciousness. A realist is not bound to grant that premise, which is one of the bridges examined in the entry on [transcendental arguments](transcendental-arguments#bridges), and so the objection does not refute humility. It is recorded here because it is the main reason given in the phenomenological tradition for rejecting what this entry keeps.
+Two things can be meant by a further nature, and they should be kept apart ([section 4](#skeptic)). One is whatever realizes the order we know, such as the machinery of a simulation, and ignorance of that kind could in principle be removed. The other is a nature that no experience could present, and Husserl held that the supposition of such a nature is empty. Phenomenology, he wrote, is not "a Kantian idealism, which believes it can keep open, at least as a limiting concept, the possibility of a world of things in themselves" (Husserl 1931 [1960: 86]), and his reason was that being which lies "outside the universe of possible consciousness, possible knowledge, possible evidence" is "nonsensical" (1960: 84). The objection rests on the premise that what there is cannot outrun what could be evident to some consciousness. A realist is not bound to grant that premise, which is one of the bridges examined in the entry on [transcendental arguments](transcendental-arguments#bridges), and so the objection does not refute humility. It is recorded here because it is the main reason given in the phenomenological tradition for rejecting what this entry keeps. The objection is older than Husserl and has other forms, which are taken up [below](#limit).
 
 ### What to give up {#give-up}
 
@@ -888,7 +1194,7 @@ The second is that the indirect proof from the Antinomy depends on arguments abo
 
 The third is that Trendelenburg's alternative was never closed. That space and time are the forms of our sensibility does not show that they are only that.
 
-The fourth is internal. The doctrine says that we know nothing of things as they are in themselves. A denial that they are spatial or temporal is a claim to know something about them. Kant can answer that the denial is trivial: space is by definition the form of our outer intuition, so things considered apart from our intuition are not in it. But the answer gives the realist everything. If the denial is only that things in themselves lack a form defined by reference to us, it leaves open that they have an order to which that form corresponds, and nothing more was ever claimed for them.
+The fourth is internal. The doctrine says that we know nothing of things as they are in themselves. A denial that they are spatial or temporal is a claim to know something about them. Kant can answer that the denial is trivial: space is by definition the form of our outer intuition, so things considered apart from our intuition are not in it. But the answer gives the realist everything. If the denial is only that things in themselves lack a form defined by reference to us, it leaves open that they have an order to which that form corresponds, and nothing more was ever claimed for them. Hegel had made the general point, that whoever says what lies beyond a limit of knowledge has passed the limit ([below](#limit)).
 
 What remains when the Restriction is replaced by agnosticism is a position with four parts: the two levels, empirical realism, the formality of the knower's contribution, and humility about the ultimate nature of things, with the question whether that nature is spatio-temporal left open.
 
@@ -898,17 +1204,43 @@ It may also be objected that the remainder is too little to be called idealism. 
 
 It should be said what is lost. Kant used the Restriction to resolve the antinomies and to make room for freedom, by denying that the causal order of nature holds of things as they are in themselves. A position that is merely agnostic about the Restriction cannot make those uses of it. Whether they can be had by other means is not a question for this entry.
 
+### Whether the limit can be drawn {#limit}
+
+What the last two subsections keep includes a doctrine of ignorance. Something appears to us, and what it is apart from its relations to us we do not know. Kant's first successors attacked this part of his doctrine before any other, and their arguments apply to the remainder as much as to the original. *The entry's assessment is that three arguments have to be separated, because they have different targets, and that none of them refutes the remainder although each takes something from it. The parts of this assessment are old, and the results section says so.*
+
+*The thing in itself is a thought.* Fichte asks what a noumenon is, and he answers in words he takes from Kant and the Kantians: "a something, which our thinking ... adds to the appearance" (Fichte 1797b [1867: 143]). Those who go on to make this something the cause of our sensations seem to him like people whose globe rests on an elephant that rests on the globe. "Their thing in itself, which is a mere thought, they say affects the Ego" (1797b [1867: 143]). In the First Introduction of the same year he writes that "The Thing in itself is a mere invention, and has no reality at all" (Fichte 1797a [1867: 26]). What is given to us, on his account, is a limitation of our own activity: "all our knowledge proceeds from an affection, but not an affection through an object" (Fichte 1797b [1867: 146]). The limitation is felt, and "the determinedness of this limitedness cannot be deduced" (1797b [1867: 146]). To explain the feeling by "the causality of a something" is, he says, "the dogmatism of the Kantians" (1797b [1867: 146]). Hegel repeats the point. The thing in itself is what is left when every determinate thought has been taken away, it is "the work of the empty 'Ego,'" and so "there is nothing we can know so easily" (Hegel 1830 [1892], §44).
+
+The argument shows that the concept of a thing in itself is reached by thinking, which Kant never denied. It does not show that what the concept is a concept of is a thought. The planet whose place Leverrier calculated before anyone had seen it was reached by thinking and was not a thought. Fichte's point has force only with a further premise, that the rule by which the thought is reached, that an appearance is the appearance of something, tells us nothing beyond appearances. Fichte states the rule himself: the empirical I, he says, "explains this feeling to itself by the law, 'No limitation without a limiting'" (1797b [1867: 147]), and he treats the law as a rule of our own explaining, which holds within experience. The premise is Kant's own teaching about the categories, and with it the argument is Jacobi's difficulty about affection ([section 3](#difficulties)), widened from causation to existence. Fichte refers his readers to Jacobi for it (1797b [1867: 143]). This entry's claim that the Refutation implies something not produced by the subject was stated as holding together with Kant's principle that an appearance requires something that appears ([section 4](#more-than-appearances)), and it stays conditional on that principle. Fichte did not claim that idealism refutes its opponent directly. "Neither of these two systems can directly refute the other," he wrote of idealism and the view he calls dogmatism, "for their dispute is a dispute about the first principle" (Fichte 1797a [1867: 27]), and "what philosophy a man chooses depends entirely upon what kind of man he is" (1797a [1867: 29]). His case against dogmatism is a second argument, that it "is totally incapable of explaining what it should explain" (1797a [1867: 30]). What it should explain is the representation of things, which it takes to be an effect of the things, and the action of one thing on another yields "a Being, and nothing further" (1797a [1867: 30]). That argument is directed at a philosophy that derives the mind from things, which the remainder does not attempt. It resembles the later argument that no account of causes among things explains experience, which the entry on [consciousness](consciousness) examines. The argument that the thing in itself is a thought takes a proof away from the realist and leaves the realist's position where it was.
+
+*To know a limit is to be beyond it.* Hegel's best-known objection is that a limit cannot be drawn from one side. "No one knows, or even feels, that anything is a limit or defect, until he is at the same time above and beyond it," and there can be knowledge of a limit only "when the unlimited is *on this side* in consciousness" (Hegel 1830 [1892], §60). In the *Science of Logic* he says of the claim that the limits of thought cannot be passed that it fails to notice one thing: "in the very fact that something is determined as a limit, it has already been gone beyond" (Hegel 1832, book 1, remark on the limit and the ought; translated for this entry).
+
+Kant had granted the premise. In the *Prolegomena* he distinguishes limits (*Schranken*), which "are mere negations," from bounds (*Grenzen*), which "always presuppose a space existing outside a certain definite place," and he says that our reason "sees in its surroundings a space for the cognition of things in themselves, though we can never have definite notions of them" (§57, trans. Carus). To know a bound is to know "the relation between that which lies without it, and that which is contained within it" (§59). Kant agrees, then, that whoever marks a bound must think of what lies beyond it. Hegel's conclusion needs more. It needs the premise that to think what lies beyond is already to know it, and Kant denies that premise, since for him a thought to which no intuition can be given is not knowledge. Hegel's *Logic* is his argument that thought supplies its own content, and this entry has not examined it. The objection therefore leaves the dispute between the two unsettled, and it shows that the dispute is about whether thinking alone can give knowledge.
+
+Against one thing the objection does succeed. A person who says that nothing can be known beyond a bound, and who also says something determinate about what lies there, has passed the bound in saying it. Kant's Restriction is a statement of that kind, and the fourth reason given [above](#give-up) for withdrawing it is Hegel's objection in a limited form. Once the Restriction is withdrawn, the remainder says of the far side only that something appears to us. That is a statement of a relation, which is what Kant said the knowledge of a bound consists in. In this respect the remainder is better placed against Hegel than Kant's own doctrine was.
+
+*The unknowable cannot be meant.* The third argument is the one reported from Husserl in the subsection on [what to keep](#keep). Charles Peirce had given it more than sixty years earlier, from a theory of signs. "We have no conception of the absolutely incognizable" (Peirce 1868b: 141), and since "the meaning of a word is the conception it conveys, the absolutely incognizable has no meaning" (1868b: 155). He concludes that "cognizability (in its widest sense) and being are not merely metaphysically the same, but are synonymous terms" (Peirce 1868a: 112). He names the view he is rejecting, which supposes beneath what we know "a thing in itself, an incognizable reality" (1868b: 156), and he puts in its place the real as what "information and reasoning would finally result in" (1868b: 155).
+
+Peirce's cognizability is wide. Whatever inquiry continued without end would bring to light is cognizable in his sense, and so the argument leaves alone the first of the two kinds of further nature distinguished [above](#keep), the kind that realizes the order we know. Engels made a point of the same sort from practice. When chemists learned to make alizarin from coal tar, he wrote, "the thing in itself became a thing for us" (Engels 1886 [1903], part 2). That is how ignorance of the first kind is removed, and Kant would have agreed: "Observation and analysis of appearances penetrate into the interior of nature, and one cannot know how far this will go in time" (A278/B334). By the test of [section 2](#criterion), alizarin before and after its synthesis is an empirical object, and nothing follows from the chemists' success about a nature of the second kind.
+
+The argument also assumes what the realist denies. That being and cognizability are the same is the point in dispute, and Peirce himself calls the principle "directly idealistic" (1868b: 155). His support for it is that "all our conceptions are obtained by abstractions and combinations of cognitions first occurring in judgments of experience" (1868a: 112), so that none can be the conception of something beyond every possible experience. Kant holds a version of that premise for knowledge and rejects it for thought (Bxxvi n.). The reply this entry gave to Husserl therefore holds for Peirce as well. A realist is not bound to grant the premise, and without it the supposition of a nature that no inquiry could reach has not been shown to be empty.
+
+It has not been shown to have content either, and here the entry owes an admission. The only thing the remainder can say of such a nature is that it is whatever stands in the relations we know. Asked whether that something is spatial apart from our sensibility, the remainder answers that the question is open. Peirce would ask what difference the two answers could make to any possible inquiry, and if they make none he would say that there are not two answers. The entry has no reply to him that does not assume realism, and the matter is added to the questions it leaves open ([below](#remains)).
+
+The three arguments leave the remainder standing, and each exacts something. The existence of something that appears rests on a principle and not on a proof. Nothing determinate may be said about what lies beyond the bound, which is why the Restriction had to go. And the remainder cannot show that its open question has two possible answers. Kant's successors judged that a thing in itself held on these terms was not worth holding, and they gave it up. Nāgārjuna's answer, that nothing has a nature of its own ([section 3](#humility)), comes to the same result from another starting point.
+
 ### What remains open {#remains}
 
-The results section of this entry lists problems that a proof, an experiment, or a check of the texts could settle. Four questions that the entry leaves open are not of that kind.
+The results section of this entry lists problems that a proof, an experiment, or a check of the texts could settle. Five questions that the entry leaves open are not of that kind.
 
-*Affection.* If the category of cause may not be used beyond experience, the relation between a thing and its appearance needs some other statement. Jacobi's dilemma has had many answers, and none is generally accepted. The readings preferred in [section 3](#difficulties) make the relation that of a thing to its own relational or manifest properties, which avoids a causal relation between two things, but they still speak of things affecting us.
+*Affection.* If the category of cause may not be used beyond experience, the relation between a thing and its appearance needs some other statement. Jacobi's dilemma has had many answers, and none is generally accepted. Fichte's was to give up the thing in itself ([above](#limit)). The readings preferred in [section 3](#difficulties) make the relation that of a thing to its own relational or manifest properties, which avoids a causal relation between two things, but they still speak of things affecting us.
 
 *The forms and the organism.* Kant held that the relation between the subject of the forms and the animal that has experiences cannot be explained. Lorenz explained it and gave up the idealism. Meillassoux's instantiation reply leaves the question whether there is a third course, and this entry has not answered it. A test of the entry examined the three best-known attempts in the continental tradition ([report](continental-tests-3#third-course)). Sartre, and after him Deleuze and Guattari, drop the subject and make the transcendental field impersonal (Sartre 1936 [1957]; Deleuze and Guattari 1991 [1994]). Heidegger puts Dasein in the subject's place, and the entry on [phenomenology](phenomenology) finds that his thesis passes the test of [section 2](#criterion) only if what depends on Dasein is the intelligibility of entities and not the entities. Merleau-Ponty makes the subject the living body ([section 6](#codicil)). The report finds that each attempt either gives up the dependence of objects on the condition or accepts a condition with a date. A condition with a date is not thereby refuted ([section 6](#sorting)). It makes the dependence a claim about the world, and the case of a universe without life then tests it. If that is right, a third course needs a condition that is neither unknown nor an item in the world and on which objects still depend, and none of these supplies one. A narrower question is left by the discussion of the [instantiation reply](#instantiation): what a form of sensibility is at a time, or in a course of nature, in which nothing has it. The entry has not found an answer in print that avoids both a subject outside the world and forms that hold as numbers do, and its search was short.
 
 *Revisable forms.* If the framework that a physical theory presupposes can be revised as physics develops, something must distinguish a transcendental condition from a very general empirical truth. The marks of [section 2](#criterion) say when a claim of dependence is transcendental. They do not say which conditions, if any, are fixed for every possible experience.
 
 *The "we" without contrast.* The condition thesis about language depends on a "we" that is not one group among others. Williams and Lear suggest that there is such a "we," and neither they nor this entry have shown it.
+
+*The limit.* The remainder leaves open whether the ground of appearances is spatial apart from our sensibility. Peirce's argument puts in doubt whether that question has two possible answers, since no inquiry could tell them apart. Nāgārjuna's puts in doubt whether there is a nature of the kind the question is about. The entry has answered neither without assuming what they deny ([above](#limit)).
 
 ## Language models {#language-models}
 
@@ -949,10 +1281,16 @@ The entry on the external world treats large language models at length ([section
 - D'Agostino, P., 2023, "Kant's Transcendental Theory of Universal Grammar. The Cognitive Foundation of the Structure of Language," *Kant Yearbook*, 15(1): 1–24.
 - Davidson, D., 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20.
 - Deleuze, G., and F. Guattari, 1991, *Qu'est-ce que la philosophie?*, Paris: Minuit. Translated as *What Is Philosophy?* by H. Tomlinson and G. Burchell, New York: Columbia University Press, 1994.
+- Deligiorgi, K., 2002, "Kant, Hegel, and the Bounds of Thought," *Bulletin of the Hegel Society of Great Britain*, 23(1–2): 56–71.
 - Derrida, J., 1967, *De la grammatologie*, Paris: Minuit. Translated as *Of Grammatology* by G. C. Spivak, Baltimore: Johns Hopkins University Press, 1976.
 - Derrida, J., 1988, *Limited Inc*, Evanston: Northwestern University Press.
+- Dharmakīrti, *Nyāyabindu*, with the commentary of Dharmottara, trans. Th. Stcherbatsky, in *Buddhist Logic*, vol. 2, Leningrad: Academy of Sciences of the USSR, 1930. Cited by chapter and sūtra.
 - Dicker, G., 2008, "Kant's Refutation of Idealism," *Noûs*, 42(1): 80–108.
+- Engels, F., 1886, *Ludwig Feuerbach und der Ausgang der klassischen deutschen Philosophie*. Translated as *Feuerbach: The Roots of the Socialist Philosophy* by A. Lewis, Chicago: Charles H. Kerr, 1903. Cited by part.
+- Ennis, P. J., 2011, "The Transcendental Core of Correlationism," *Cosmos and History: The Journal of Natural and Social Philosophy*, 7(1): 37–48.
 - Feder, J. G. H., and C. Garve, 1782, review of the *Critique of Pure Reason*, *Zugabe zu den Göttingischen Anzeigen von gelehrten Sachen*, January 19, 1782: 40–48. Translated in B. Sassen (ed.), *Kant's Early Critics: The Empiricist Critique of the Theoretical Philosophy*, Cambridge: Cambridge University Press, 2000, 53–58.
+- Fichte, J. G., 1797a, "Erste Einleitung in die Wissenschaftslehre." Translated as "Introduction to Fichte's Science of Knowledge" by A. E. Kroeger, *The Journal of Speculative Philosophy*, 1(1) (1867): 23–36.
+- Fichte, J. G., 1797b, "Zweite Einleitung in die Wissenschaftslehre." Translated as "A Criticism of Philosophical Systems" by A. E. Kroeger, *The Journal of Speculative Philosophy*, 1 (1867): 79–86 and 137–159.
 - Fitch, F. B., 1963, "A Logical Analysis of Some Value Concepts," *The Journal of Symbolic Logic*, 28(2): 135–142.
 - Foucault, M., 1966, *Les Mots et les choses*, Paris: Gallimard. Translated as *The Order of Things: An Archaeology of the Human Sciences*, New York: Pantheon, 1970.
 - Friedman, M., 2001, *Dynamics of Reason*, Stanford: CSLI Publications.
@@ -962,11 +1300,14 @@ The entry on the external world treats large language models at length ([section
 - Guyer, P., 1987, *Kant and the Claims of Knowledge*, Cambridge: Cambridge University Press.
 - Hallward, P., 2008, "Anything is Possible," *Radical Philosophy*, 152: 51–57.
 - Hamann, J. G., 1784, "Metakritik über den Purismum der Vernunft," first published 1800. Translated as "Metacritique on the Purism of Reason" in *Writings on Philosophy and Language*, ed. and trans. K. Haynes, Cambridge: Cambridge University Press, 2007.
+- Hegel, G. W. F., 1830, *Enzyklopädie der philosophischen Wissenschaften im Grundrisse*, third edition, part 1. Translated as *The Logic of Hegel* by W. Wallace, second edition, Oxford: Clarendon Press, 1892. Cited by section.
+- Hegel, G. W. F., 1832, *Wissenschaft der Logik*, part 1, book 1, second edition, Stuttgart and Tübingen: Cotta.
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
 - Husserl, E., 1931, *Cartesian Meditations: An Introduction to Phenomenology*, trans. D. Cairns, The Hague: Nijhoff, 1960.
 - Husserl, E., 1936, *The Crisis of European Sciences and Transcendental Phenomenology*, trans. D. Carr, Evanston: Northwestern University Press, 1970.
 - Jacobi, F. H., 1787, *David Hume über den Glauben, oder Idealismus und Realismus. Ein Gespräch*, Breslau: Loewe. Translated in *The Main Philosophical Writings and the Novel Allwill*, ed. and trans. G. di Giovanni, Montreal and Kingston: McGill-Queen's University Press, 1994.
 - Jauernig, A., 2021, *The World According to Kant: Appearances and Things in Themselves in Critical Idealism*, Oxford: Oxford University Press.
+- Kreines, J., 2007, "Between the Bounds of Experience and Divine Intuition: Kant's Epistemic Limits and Hegel's Ambitions," *Inquiry*, 50(3): 306–334.
 - Langton, R., 1998, *Kantian Humility: Our Ignorance of Things in Themselves*, Oxford: Clarendon Press.
 - Lear, J., 1984, "The Disappearing 'We'," *Proceedings of the Aristotelian Society, Supplementary Volumes*, 58: 219–242.
 - Lenin, V. I., 1909, *Materialism and Empirio-criticism: Critical Comments on a Reactionary Philosophy*, in *Collected Works*, vol. 14, Moscow: Progress Publishers, 1962.
@@ -978,15 +1319,20 @@ The entry on the external world treats large language models at length ([section
 - Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962.
 - Moore, A. W., 1997, *Points of View*, Oxford: Clarendon Press.
 - Muller, F. A., 2020, "The Paradox of the Arche-fossil: An Analysis of Meillassoux's Challenge to Correlationism, Idealism included," *Dialectica*, 74(3): 439–473.
+- Nāgārjuna, *Mūlamadhyamakakārikā*. Translated as *The Fundamental Wisdom of the Middle Way* by J. L. Garfield, New York: Oxford University Press, 1995. Cited by chapter and verse.
 - Nietzsche, F., 1873, "On Truth and Lies in a Nonmoral Sense," in *Philosophy and Truth: Selections from Nietzsche's Notebooks of the Early 1870's*, ed. and trans. D. Breazeale, Atlantic Highlands, NJ: Humanities Press, 1979, 79–97.
 - O'Shea, J. R., 2018, "After Kant, Sellars, and Meillassoux: Back to Empirical Realism?," in F. Gironi (ed.), *The Legacy of Kant in Sellars and Meillassoux: Analytic and Continental Kantianism*, New York: Routledge, 21–40.
+- Peirce, C. S., 1868a, "Questions Concerning Certain Faculties Claimed for Man," *The Journal of Speculative Philosophy*, 2(2): 103–114.
+- Peirce, C. S., 1868b, "Some Consequences of Four Incapacities," *The Journal of Speculative Philosophy*, 2(3): 140–157.
 - Prauss, G., 1974, *Kant und das Problem der Dinge an sich*, Bonn: Bouvier.
 - Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
 - Redding, P., 2014, "Pragmatism, Idealism, and the Modal Menace: Rorty, Brandom, and Truths about Photons," *The European Legacy*, 19(2): 174–186.
 - Rutten, E., 2024, "Prison Break? In Defense of Correlationism," *Atlantika*, 2(1): 1–22.
+- Śaṅkara, *Brahmasūtrabhāṣya*, in *The Vedânta-Sûtras with the Commentary by Śaṅkarâcârya*, part 1, trans. G. Thibaut, Sacred Books of the East 34, Oxford: Clarendon Press, 1890. Cited by sūtra.
 - Sartre, J.-P., 1936, "La Transcendance de l'ego." Translated as *The Transcendence of the Ego* by F. Williams and R. Kirkpatrick, New York: Noonday, 1957.
 - Schopenhauer, A., 1818, *Die Welt als Wille und Vorstellung*, Leipzig: Brockhaus. Translated as *The World as Will and Idea* by R. B. Haldane and J. Kemp, vol. 1, London: Trübner, 1883.
 - Schwitzgebel, E., 2019, "Kant Meets Cyberpunk," *Disputatio*, 11(55): 411–435.
+- Siderits, M., and S. Katsura, 2013, *Nāgārjuna's Middle Way: Mūlamadhyamakakārikā*, Boston: Wisdom Publications.
 - Stang, N. F., 2016, "Kant's Transcendental Idealism," *The Stanford Encyclopedia of Philosophy*, E. N. Zalta (ed.), <https://plato.stanford.edu/entries/kant-transcendental-idealism/>.
 - Stephenson, A., 2015, "Kant, the Paradox of Knowability, and the Meaning of 'Experience'," *Philosophers' Imprint*, 15(27): 1–19.
 - Strawson, P. F., 1966, *The Bounds of Sense: An Essay on Kant's Critique of Pure Reason*, London: Methuen.
@@ -1003,6 +1349,8 @@ The entry on the external world treats large language models at length ([section
 [^1]: Quotations from the *Critique of Pure Reason* are translated for this entry from the German of the first and second editions and have been checked against that text. The standard English translation is that of Guyer and Wood (1998), and readers will find its wording close to what is given here.
 
 [^2]: Derrida later glossed the sentence as meaning that there is nothing outside context (Derrida 1988: 136). How it should be read, and whether it commits him to any of the three theses distinguished below, is a matter for the entry on language and truth.
+
+[^p25]: Pages 22 to 24 and 26 were read in page images of the printed book on December 30, 2026. Page 25 could not be read in them. Of the three phrases quoted from it here, the last was confirmed in a printed copy by the project's editor on December 27, 2026, and Ennis quotes the sentence that it ends (2011, note 19). The first is given as Muller quotes it (2020: 457) and the second as Ennis quotes it (2011). The step from a point of view to a body is reported from those quotations, and the open problem transcendental-idealism-p3 waits on that page.
 
 [^3]: Meillassoux's principal argument against correlationism comes later in his book, in chapter 3, and proceeds from what he calls the facticity of the correlation. It is not treated here. This entry concerns the objection from ancestrality only.
 

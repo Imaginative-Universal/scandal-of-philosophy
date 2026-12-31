@@ -1,0 +1,27 @@
+We need to write a reply to E14. The thesis: in every normal modal logic, □q follows from □(p→q) and □p. The objection claims the proof assumes transitivity and that necessity at w "must hold through every chain of accessible worlds" — that's a mistaken gloss on the semantics. The standard semantics: □φ true at w iff φ true at all accessible worlds of w. Nothing about chains. So the objection is simply wrong. We should answer: Stand.
+
+Explain: The counterexample described doesn't work. If □(p→q) and □p are true at w, then for every u with wRu, p→q and p true at u, hence q true at u. v being two steps away is irrelevant: □ is interpreted relative to immediate successors only. The "chain" intuition conflates □ with the transitive closure R*, which governs iterated modalities like □□q, not □q. Indeed, transitivity is exactly what's needed for □q → □□q, i.e., 4.
+
+Also we can note syntactically: K contains the distribution axiom □(A→B) → (□A → □B) and is closed under necessitation and modus ponens; so □(p→q), □p ⊢_K □q. Hence holds in every normal logic including K and T.
+
+Also should test the strongest objection to any grant — but we're not granting anything, so we just answer. Actually the rules say "Test before you grant." We're not granting. But should we consider conceding in part? Is there any part of the objection that has merit? The objection's claim that the inference holds "in S4 and stronger systems only" — hmm, is there any sense in which transitivity matters? Consider: the thesis is about a normal modal logic. There's a subtlety: normal modal logics are closed under necessitation, and K proves the K distribution axiom, so the inference is derivable. So the thesis holds fully in K, which is the weakest normal modal logic. So no concession needed.
+
+One nuance: "necessarily q follows from" — this is the deduction inside the logic; the semantic argument given is fine. But maybe a tiny concession: the semantic argument establishes validity (truth-preservation in all models/frames), which by completeness yields derivability in K. That's not a concession to the objection though.
+
+Word limit: 110 words. Let's write tightly.
+
+Draft:
+
+"Stand. The objection misstates the semantics of □. □φ is true at w iff φ is true at every world u with wRu — the immediate successors of w, not the transitive closure of R. Iterated modalities like □□q are what the transitive closure governs, and transitivity is exactly the frame condition for 4, □φ→□□φ, not for distribution. In the counterexample, wRu gives p→q and p at u, hence q at u; the truth of q at v two steps off is irrelevant. And syntactically K proves □(p→q)→(□p→□q) as its first axiom, so the inference needs no frame condition at all."
+
+Count words: let's count.
+
+"Stand." (1) The(2) objection(3) misstates(4) the(5) semantics(6) of(7) □(8). □φ(9) is(10) true(11) at(12) w(13) iff(14) φ(15) is(16) true(17) at(18) every(19) world(20) u(21) with(22) wRu(23) —(not counted) the(24) immediate(25) successors(26) of(27) w(28), not(29) the(30) transitive(31) closure(32) of(33) R(34). Iterated(35) modalities(36) like(37) □□q(38) are(39) what(40) the(41) transitive(42) closure(43) governs(44), and(45) transitivity(46) is(47) exactly(48) the(49) frame(50) condition(51) for(52) 4(53), □φ→□□φ(54), not(55) for(56) distribution(57). In(58) the(59) counterexample(60), wRu(61) gives(62) p→q(63) and(64) p(65) at(66) u(67), hence(68) q(69) at(70) u(71); the(72) truth(73) of(74) q(75) at(76) v(77) two(78) steps(79) off(80) is(81) irrelevant(82). And(83) syntactically(84) K(85) proves(86) □(p→q)→(□p→□q)(87) as(88) its(89) first(90) axiom(91), so(92) the(93) inference(94) needs(95) no(96) frame(97) condition(98) at(99) all(100).
+
+Good, ~100 words. Maybe add a sentence noting the objection's premise "necessity must hold through every chain" is a conflation. Already covered.
+
+Maybe add: "So nothing is granted." Not necessary. Perhaps mention T and S4 also validate it. It's fine.
+
+One more consideration: should I address that even in the described model, □q fails at w? Only if the model makes □q false at w — but that would require some successor of w where q false, which contradicts. Actually the objection says q false at v, and □q false at w — but the semantics requires q false at some successor of w. So their model just doesn't satisfy the semantics. Covered.
+
+Final answer.

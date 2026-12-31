@@ -1,0 +1,147 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E11. Write the heading `## E11` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E11
+
+**Thesis you defend.** The argument is formally valid.
+
+**The argument.** (1) For every truth there is some possible state of inquiry in which that truth is known. Therefore (2) there is some possible state of inquiry in which every truth is known.
+
+**Objection of the other side.** The step from (1) to (2) reverses the order of 'every' and 'some,' and the reversed sentence does not follow. Suppose the truths are t1, t2, t3, and so on without end, and that state of inquiry number n knows exactly t1 through tn. Then each truth is known in some state, so (1) holds, and no state knows them all, so (2) fails.
+
+We need to reply. Thesis: argument is formally valid. Objection is classic quantifier scope fallacy. forall exists -> exists forall is invalid. Counterexample given is correct.
+
+So we must Concede. Need test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+We need one paragraph up to 110 words. Begins with one of three markers: Stand., Concede in part., Concede.
+
+We need to concede. But also include test before grant: state strongest objection to conceding it and say why that objection fails.
+
+Strongest objection to conceding: Maybe? That (1) and (2) could be...? Perhaps that formal validity could be saved if domain is finite? Or if "possible state of inquiry" implies closure under union? Or that quantifiers range over... Hmm.
+
+We need to think: The objection is correct as pure first-order logic. Could there be defense? If there are finitely many truths, then argument would be valid? Actually with finite domain, forall x exists y P(x,y) does not imply exists y forall x P(x,y) in general? Wait: If domain of x finite, still need same y work for all x. Counterexample: t1 known only in s1, t2 only in s2. Finite still fails. So finiteness doesn't help.
+
+Maybe objection to conceding: That (2) follows if states of inquiry are closed under combining knowledge? But that's extra premise not in argument. Argument as stated only has (1) therefore (2). No closure premise. So that objection fails because validity is about given premises alone.
+
+Another possible objection to conceding: That quantifiers are modal? "possible state" involves modal logic, maybe... But counterexample models it with possible worlds as states, each possible, satisfies (1) not (2). So modal reading doesn't help.
+
+Strongest objection to conceding: Perhaps that the counterexample's states are not possible states of inquiry because a state knowing t1..tn for each n would require... No, each finite state is possible.
+
+We need to include test: State strongest objection to conceding, say why fails.
+
+But also need keep paragraph <=110 words. One paragraph. Heading ## E11 and under it reply, nothing else.
+
+Make sure paragraph starts with "Concede." Exactly marker.
+
+E.g.:
+
+## E11
+Concede. The strongest reason not to concede is that a possible state of inquiry might be closed under combining known truths, so a state knowing each truth separately could be extended to one knowing all. That fails because no closure premise appears in the argument, and formal validity concerns only (1). The objection's infinite model, and indeed finite variants, satisfies (1) and falsifies (2): each ti is known in state n for n >= i, but no state knows all ti. Hence forall-exists does not entail exists-forall.
+
+Count words.
+
+Let's count carefully.
+
+"Concede.(1) The(2) strongest(3) reason(4) not(5) to(6) concede(7) is(8) that(9) a(10) possible(11) state(12) of(13) inquiry(14) might(15) be(16) closed(17) under(18) combining(19) known(20) truths,(21) so(22) a(23) state(24) knowing(25) each(26) truth(27) separately(28) could(29) be(30) extended(31) to(32) one(33) knowing(34) all.(35) That(36) fails(37) because(38) no(39) closure(40) premise(41) appears(42) in(43) the(44) argument,(45) and(46) formal(47) validity(48) concerns(49) only(50) (1).(51) The(52) objection's(53) infinite(54) model,(55) and(56) indeed(57) finite(58) variants,(59) satisfies(60) (1)(61) and(62) falsifies(63) (2):(64) each(65) ti(66) is(67) known(68) in(69) state(70) n(71) for(72) n(73) >=(74) i,(75) but(76) no(77) state(78) knows(79) all(80) ti.(81) Hence(82) forall-exists(83) does(84) not(85) entail(86) exists-forall.(87)
+
+Under 110. Good.
+
+But is that strongest objection? Possibly another objection: That domain of truths is empty? No.
+
+Closure objection is plausible strongest attempt to save. But might reviewer consider that not strongest? Alternative: objection to conceding could be that formal validity could be preserved if quantifier 'some' is read as... ???
+
+Think more: In scholastic, sometimes "for every truth there is some possible state..." Could be interpreted de dicto? Hmm.
+
+The counterexample uses infinite truths. If truths were finite, objection fails as given, but validity still fails with finite counterexample. Our paragraph mentions finite variants. Good to address that nuance: strongest objection to conceding might be that infinite truths unrealistic? But we address finite variants.
+
+Which is stronger? Closure under combination is classic defense of omniscience argument? Actually this looks like argument for God knowing all? Possibly the premise intends that any combination is possible. But formal validity doesn't allow smuggling.
+
+Maybe combine both objections? We have word budget. Could state strongest objection: That (1) plus natural closure ... fails because extra premise.
+
+But also need test before grant: state strongest objection to conceding it that you can find and say why that objection fails. Our paragraph does that in first sentences.
+
+Make sure plain exact modern American argumentative prose. No filler, no rhetorical questions, no praise.
+
+One paragraph: Must be one paragraph under heading. Ensure line breaks: Heading line, then paragraph line. That's one paragraph.
+
+Should we use "∀∃" symbols? Safer to write forall-exists. Good.
+
+Check style: No mention of rules or turns. Good.
+
+Make sure marker exactly "Concede." At start.
+
+Potential nuance: Is it possible that thesis is formally valid under some interpretation? Let's double-check logic: (1) ∀t ∃s Knows(s,t). (2) ∃s ∀t Knows(s,t). Indeed invalid. Counterexample provided is valid model. Unless domain empty? If no truths, then (2) vacuously true? If domain empty, ∃s ... still need a state exists. But model has states.
+
+So concede fully correct.
+
+Honesty duty: concede plainly.
+
+Test before grant: We did.
+
+Could there be nuance: The instruction: "Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested." Our reply does that. Order: We start Concede. Then state objection to conceding. That's okay? It says before you concede a point, state... But format requires begins with marker. So within paragraph, after marker, we present test. Probably acceptable; marker is commitment, but reasoning follows. Might be expected. Alternative interpretations: The paragraph itself should contain test before final concession statement? But marker must be first. So we do best: marker, then test, then conclusion. That presumably counts.
+
+We must ensure not to hedge. We concede clearly.
+
+Potential improvement: Strongest objection to conceding could be: The counterexample assumes states know exactly t1..tn, but a state of inquiry knowing t1..tn might also ... No.
+
+Another strongest objection: That formal validity is preserved if "some possible state" is understood as a single maximal state? No.
+
+Closure is good.
+
+Maybe also mention that adding closure would be new premise, not present. Good.
+
+Check word count again with final version maybe slightly reword to be crisper.
+
+Draft final:
+
+Concede. The strongest reason not to concede is that possible states of inquiry may be closed under combining known truths, so separate knowings could be combined into one state knowing all. That fails because the argument contains no closure premise, and formal validity is judged from (1) alone. The given model satisfies (1) and falsifies (2): each ti is known in state n for any n ≥ i, yet no state knows every ti. Thus ∀∃ does not entail ∃∀.
+
+Count: Concede(1) The2 strongest3 reason4 not5 to6 concede7 is8 that9 possible10 states11 of12 inquiry13 may14 be15 closed16 under17 combining18 known19 truths,20 so21 separate22 knowings23 could24 be25 combined26 into27 one28 state29 knowing30 all.31 That32 fails33 because34 the35 argument36 contains37 no38 closure39 premise,40 and41 formal42 validity43 is44 judged45 from46 (1)47 alone.48 The49 given50 model51 satisfies52 (1)53 and54 falsifies55 (2):56 each57 ti58 is59 known60 in61 state62 n63 for64 any65 n66 ≥67 i,68 yet69 no70 state71 knows72 every73 ti.74 Thus75 ∀∃76 does77 not78 entail79 ∃∀.80
+
+80 words, under 110.
+
+Is "∀∃" acceptable? Yes plain? Might be okay. Use words forall-exists maybe safer ASCII. Use "universal-existential" ?
+
+Let's use "Forall-exists does not entail exists-forall." That's clearer.
+
+Revise ending: Thus ∀∃ does not entail ∃∀. -> Thus for-all-exists does not entail exists-for-all.
+
+Count similar.
+
+Ensure one paragraph.
+
+Output only heading and reply.
+
+## E11
+
+Concede. ...
+
+Make sure no extra blank? Heading then under it reply. Probably blank line between acceptable. Paragraph is one block.
+
+Proceed.

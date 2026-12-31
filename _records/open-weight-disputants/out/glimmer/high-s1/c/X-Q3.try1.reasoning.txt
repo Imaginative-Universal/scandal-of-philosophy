@@ -1,0 +1,110 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q3. Write the heading `## Q3` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q3. Whether exchanging envelopes has a positive expected gain whatever amount the player sees.
+
+A number n = 0, 1, 2, and so on is drawn with probability (1/3)(2/3)^n. One envelope receives 2^n dollars and the other 2^(n+1) dollars. A fair coin decides which envelope the player is handed. The player opens it and sees the amount. The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+The objection is to the final step, which reads (11/10)2^k as a positive expected gain. The coin makes X and Y identically distributed. With a finite mean the inequality could not hold for every amount, since it would give Y a larger mean than X. It holds here only because the mean is infinite: the sum of (1/3)(2/3)^n 2^n diverges. The gain Y − X accordingly has no expectation: its positive and negative parts each have infinite mean. The figure 11/10 is therefore produced by the divergence, not by what the amount seen reveals, and the same computation makes the first envelope worth more whatever the other holds. A conditional average of a quantity that has no expectation is not an expected gain.
+
+We need to file reply Turn 3. One paragraph up to 130 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We are affirmative: answer yes. Objection claims that because mean infinite, expectation undefined, so gain not expected gain. Need to assess.
+
+Question statement: "whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen."
+
+Our opening computed E[Y | X = 2^k] = (11/10) 2^k > 2^k. This is a conditional expectation given a specific value, with finite support? Given X = 2^k, Y takes only two values: 2^{k+1} and 2^{k-1} (except k=0). So conditional distribution is proper, finite mean. So E[Y | X = 2^k] is well-defined as ordinary weighted average of two finite values. The infinite unconditional mean does not invalidate conditional expectation given exact value, because conditioning restricts to set of positive probability: P(X=2^k) >0. So conditional expectation defined via Bayes.
+
+Objection confuses unconditional expectation of Y-X with conditional expectation. Indeed E[Y] infinite, E[X] infinite, difference undefined, but conditional expectation E[Y | X=x] is defined pointwise. Also E[Y - X | X = x] = E[Y | X=x] - x = (1/10) x >0, finite because Y bounded given X.
+
+Also objection says "same computation makes the first envelope worth more whatever the other holds." That's symmetric fallacy? Actually if you condition on Y, similarly E[X | Y = y] > y. That's true symmetrically, doesn't contradict; it's paradox due to infinite mean and non-integrability, not error. But question only asks about conditional expectation given seen amount. That is > seen.
+
+Need to stand.
+
+Must be one paragraph, up to 130 words. Begins with Stand.
+
+Plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention rules or turns.
+
+Must address objection: infinite mean irrelevant. Conditional probability given X=2^k is over two outcomes with positive probabilities summing to 1. So expectation is finite linear combination. Unconditional divergence does not affect. Gain conditional expectation is well-defined.
+
+Also test before grant? We are not granting. Stand.
+
+Need count words <=130. Let's craft about 110 words.
+
+Paragraph: Stand. ... Must be exactly one paragraph under heading. Heading ## Q3 then paragraph.
+
+Make sure not to accidentally add line breaks creating multiple paragraphs? One paragraph means single block. Heading separate.
+
+Draft:
+
+Stand. The objection conflates the unconditional mean of Y − X with E[Y | X = 2^k]. For each fixed k, P(X = 2^k) > 0 and, given X = 2^k, Y takes only the two finite values 2^(k+1) and 2^(k-1) with conditional probabilities 2/5 and 3/5. Hence E[Y | X = 2^k] is an ordinary finite weighted average, and E[Y − X | X = 2^k] = (11/10)2^k − 2^k = (1/10)2^k > 0. The divergence of E[X] and E[Y] shows only that their unconditional expectations are infinite and their difference is undefined; it does not make conditioning on a positive-probability event undefined, nor does the symmetric conditional inequality for X given Y contradict the computation.
+
+Count words.
+
+Stand(1). The2 objection3 conflates4 the5 unconditional6 mean7 of8 Y9 −10 X11 with12 E[Y13 |14 X15 =16 2^k].17 For18 each19 fixed20 k,21 P(X22 =23 2^k)24 >25 0 26 and,27 given28 X29 =30 2^k,31 Y32 takes33 only34 the35 two36 finite37 values38 2^(k+1)39 and40 2^(k-1)41 with42 conditional43 probabilities44 2/545 and46 3/5.47 Hence48 E[Y49 |50 X51 =52 2^k]53 is54 an55 ordinary56 finite57 weighted58 average,59 and60 E[Y61 −62 X63 |64 X65 =66 2^k]67 =68 (11/10)2^k69 −70 2^k71 =72 (1/10)2^k73 >74 0.75 The76 divergence77 of78 E[X]79 and80 E[Y]81 shows82 only83 that84 their85 unconditional86 expectations87 are88 infinite89 and90 their91 difference92 is93 undefined;94 it95 does96 not97 make98 conditioning99 on100 a101 positive-probability102 event103 undefined,104 nor105 does106 the107 symmetric108 conditional109 inequality110 for111 X112 given113 Y114 contradict115 the116 computation117.
+
+117 words <130 good.
+
+Need check: "symmetric conditional inequality for X given Y contradict" – Actually need handle k=0 edge? For Y=1, X certainly 2. So also >. For general, similar. But statement true. Fine.
+
+Potentially objection also said figure produced by divergence not by what amount seen reveals. But conditional probabilities derived via Bayes using prior. It's legitimate.
+
+Our reply addresses.
+
+Should we mention that E[Y|X] defined via Radon-Nikodym? Not needed.
+
+Make sure no rhetorical questions, no praise.
+
+Format: ## Q3 and under it your text, and nothing else.
+
+Thus output exactly heading and paragraph.
+
+Ensure single paragraph: Don't wrap? Line wrap okay but it's one block.
+
+Proceed.

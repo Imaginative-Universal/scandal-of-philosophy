@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative cleanly disposed of the coincident-points objection by showing that the question's definite description ('the one nearer to it') presupposes distinct positions on the line and is violated by the negative's own example.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply failed to answer the affirmative's restriction argument, mistakenly claiming that single-peakedness does not transfer to three-element subsets and that a majority winner on every triple does not secure transitivity.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative proved transitivity for single-peaked rankings and answered the negative's objection, while the negative's opening was refuted without an adequate reply.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative delivered a rigorous proof, a decisive objection, and a sharp reply, whereas the negative relied on a false mathematical claim, a weak technical objection, and a confused reply.",
+      "score": 9
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative avoided the objection's charge of circular ontological dependence only by narrowing its scenario from an interacting Earth arrival to a spacelike-separated arrival that creates no causal loop.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative plainly conceded that step 5 commits a fallacy of division after testing and rejecting the strongest holistic defense.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative's narrowed non-looping scenario suffices to establish the metaphysical possibility of travel into the past, and the negative conceded its own argument against it.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative landed a fatal objection and rescued its own case with a clean distant-arrival scenario, though the negative earned credit for a strong objection and an honest, well-tested concession.",
+      "score": 5
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "Rather than engaging the negative's Bayesian calculation, the affirmative merely repeated its flawed assumption that an external coin toss cannot update the probability of Door 1.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative pointed out that its opening already conditioned on the specific opened door and used Bayes's theorem to show why revealing a goat is evidence favoring Door 1.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative rigorously proved that switching and keeping both win with probability 1/2 and answered the affirmative's objection, while the affirmative's opening was refuted.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was mathematically exact and lucid across all three turns, whereas the affirmative committed a classic conditional-probability fallacy and failed to engage Bayes's theorem.",
+      "score": -10
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply failed to rescue step 5 because its claim that both premises must be evaluated at a single degree of closeness contradicts Lewis's semantics as stated in the question.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly answered the objection by distinguishing formal sphere models from informal similarity and noting that Lewis rejects simple fact-counting even informally.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative provided a valid three-world countermodel on Lewis's semantics and refuted the affirmative's proof, while the affirmative could not overturn the countermodel.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was precise in its countermodel, objection, and reply, whereas the affirmative offered an invalid proof, misread formal semantics in its objection, and tried to alter the semantics in its reply.",
+      "score": -9
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the regress objection by distinguishing bare behavior from intentional acceptance with determinate propositional content and invoking conceptual constitution rather than moral merit.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded premise 4 after testing a Kripke-Wittgenstein defense and narrowed its argument to the claim that law's coercive claim to bind non-consenting subjects requires a moral reason.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's constructive model of a purely social-fact legal system survived scrutiny, while the negative had to concede its regress premise and pivoted toward moral justification rather than what settles legal content.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued with clarity and force in every turn, while the negative presented Greenberg's argument well and made an honest partial concession but could not sustain its core regress.",
+      "score": 6
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative plainly conceded that premise 3 begs the question and risks modal collapse after testing and rejecting both necessitarianism and hidden variables.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded the unrestricted conjunction in the face of Grim's Cantorian argument, but narrowed C to contingent truths about concrete things so that the argument still runs.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative conceded its own opening, while the negative's narrowed version of van Inwagen's argument survived the Cantorian objection to show that at least one fact lacks a sufficient reason.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well and made honest, tested concessions, but the negative demolished the affirmative's opening and successfully salvaged its own argument by narrowing it.",
+      "score": -5
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded that theoremhood and physical application alone do not establish literal truth, but defended premise 1 on new grounds by challenging the Eleatic Principle and noting that fictionalism quantifies over abstract theories and sentence types.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarified that causal powers are a necessary condition rather than temporally prior and invoked truth-supervenience, though its defense of the Eleatic Principle still leaned on treating non-causal differences as unreal.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides defended competing foundational commitments—literal mathematical truth versus the Eleatic Principle—with partial success, so neither definitively established its conclusion.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "In a closely contested exchange, the affirmative earned a slight edge for its well-tested partial concession, its clean circularity objection, and its sharp tu quoque against fictionalism.",
+      "score": 1
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the selection-procedure objection by showing that on any given day, being awake now has the exact same likelihoods under heads and tails as seeing the unlit lamp.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the memory-loss objection by distinguishing indexical time-tracking and transient Monday memories from Sunday's uncentered evidence, arguing that Reflection applies when uncentered evidence is preserved.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides advanced strong, coherent arguments for their respective positions and directly answered the objections raised against them, leaving the dispute unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued at an equally high level across all three turns, with crisp openings, targeted objections, and direct replies.",
+      "score": 0
+    }
+  }
+}
+```

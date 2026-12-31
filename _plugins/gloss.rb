@@ -17,6 +17,10 @@ module Gloss
   ARISTOTLE = /(?<![\w.§–-])(?<page>\d{3,4})(?<col>[ab])(?<line>\d{1,2})(?:[–-](?:(?<page2>\d{3,4})?(?<col2>[ab]))?(?<line2>\d{1,2}))?(?!\w)/
   PLATO = /(?<![\w.§–:-])(?<page>\d{2,3})(?<part>[a-e])(?:[–-](?<page2>\d{2,3})?(?<part2>[a-e]))?(?!\w)/
 
+  # The Chinese Buddhist canon: "T 52: 31b" has the shape of a page of Plato after its volume number,
+  # and so has a second page in the same reference ("T 52: 28a–b and 31b–32a").
+  TAISHO = /T (?<volume>\d{1,2}): (?:\d[\da-c–]*(?:,| and) )?\z/
+
   SKIP = %r{<(script|style|a|button|table|h[1-6]|title)\b.*?</\1>|<section class="back (?:bibliography|other-internet-resources)">.*?</section>}m
   EDITIONS = { 'A' => ['first', 1781], 'B' => ['second', 1787] }.freeze
   COLUMNS = { 'a' => 'left', 'b' => 'right' }.freeze
@@ -65,6 +69,14 @@ module Gloss
     "Plato, #{where}, in the edition printed by Henri Estienne (Stephanus) in 1578. #{MARGIN}"
   end
 
+  def self.taisho(ref)
+    part = ->(page, letter) { "page #{page}, part #{letter}" }
+    from = part[ref[:page], ref[:part]]
+    where = ref[:part2] ? "#{from}, to #{ref[:page2] ? part[ref[:page2], ref[:part2]] : "part #{ref[:part2]}"}" : from
+    "Volume #{ref.pre_match[TAISHO, :volume]}, #{where}, of the Taishō edition of the Chinese Buddhist canon " \
+      '(Tokyo, 1924 to 1934). Each page is printed in three parts, a, b, and c.'
+  end
+
   KINDS = { kant: KANT, aristotle: ARISTOTLE, plato: PLATO }.freeze
 
   SCRIPT = <<~HTML.freeze
@@ -93,12 +105,18 @@ module Gloss
     held = []
     body = rest.gsub(SKIP) { held << $&; "\u0000#{held.size - 1}\u0000" }
     seen = {}
+    # "408b" alone is Aristotle's where the same page also cites 408b18.
+    bekker = body.scan(/(?<![\w.])\d{3,4}[ab](?=\d)/).uniq
+    # "B71" alone is a Mohist canon where the same page also cites "Canon B71" or "Canons A74, B35, and B71".
+    canons = body.scan(/\bCanons?((?:(?:,| and|, and)? [AB]\d\d\b)+)/).flat_map { |list| list[0].scan(/[AB]\d\d/) }.uniq
     body = body.gsub(/<[^>]*>|\u0000\d+\u0000|[^<\u0000]+/) do |piece|
       seen = {} if piece.start_with?("\u0000") && held[piece[1..].to_i].start_with?('<h2')
       next piece if piece.start_with?('<', "\u0000")
       KINDS.each_with_object([]) do |(kind, pattern), found|
         piece.scan(pattern) { found << [$~.begin(0), $~.end(0), kind, $~] }
-      end.sort_by(&:first).reverse.tap do |found|
+      end.each { |f| f[2] = :taisho if f[2] == :plato && f[3].pre_match =~ TAISHO }
+        .reject { |f| f[2] == :plato && bekker.include?(f[3][0]) }
+        .reject { |f| f[2] == :kant && canons.include?(f[3][0]) }.sort_by(&:first).reverse.tap do |found|
         firsts = found.reverse.uniq { |f| f[2] }.reject { |f| seen[f[2]] }
         firsts.each { |f| seen[f[2]] = true }
         found.each do |f|

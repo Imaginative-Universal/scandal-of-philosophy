@@ -1,0 +1,3 @@
+## Q7
+
+Stand. The question fixes Prov as the standard provability predicate; coding is injective on expressions, so exactly one expression bears the code ⌜0=1⌝, and the derivability conditions concern the predicate, not its argument. The point is inert: PA proves every true equation between numerals, so for any t with PA ⊢ t = ⌜0=1⌝, PA proves Prov(t) ↔ Prov(⌜0=1⌝) and proves one conditional exactly when it proves the other. A term PA cannot prove equal to that code yields a different sentence, not the one at issue. Nonstandard elements belong to models, not to the syntax. Finally, Löb's theorem is a schema over sentences φ; at φ = 0=1 it yields PA ⊢ 0=1, contradicting premise 1.

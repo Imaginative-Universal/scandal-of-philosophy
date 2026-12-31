@@ -1,0 +1,218 @@
+The argument: (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. (2) It was foreknown yesterday that I will sign tomorrow. Therefore (3) Necessarily, I will sign tomorrow.
+
+The objection: the necessitation modus ponens fallacy — □(p→q), p ⊨ q but not □q. To get □q you need □p (which with □(p→q) gives □q via distribution/K).
+
+I must defend formal validity. Can I? The obvious counter: the objection's countermodel — is it a genuine countermodel? Wait: in the countermodel, premise (2) "It was foreknown yesterday that I will sign tomorrow" is said to be true in the actual world. But if p is contingent (false in another world), then... hmm, in modal logic with rigid designation, p being contingent is fine. □(p→q) holds in both worlds in their model? They say the conditional holds in both worlds. p true at actual, false elsewhere. Then □(p→q) is true. And p is true. But □q false. So modus ponens gives q true at actual, not □q. So the inference is invalid as a matter of modal logic — unless there is something special.
+
+Standard response: the fallacy of importing necessity of consequent. There's no way to make it valid in ordinary modal logic. But there are strategies:
+
+1. Concede that the argument as literally formalized with □ over the whole conditional and plain p is invalid, but argue that premise (1) actually expresses something stronger, or that (2) is itself necessarily true. But we can't change the argument.
+
+2. Alternatively: the objection's own model may be flawed. Let's check: is the countermodel consistent? We need □(p→q) true at all worlds: at actual world, p→q must hold at all accessible worlds. They said at actual world p and q true, so p→q true. At the other world, both false, so p→q true. Fine. p is true at actual. □q false since q false at other world. So indeed valid countermodel. The inference □(p→q), p ⊨ □q is invalid. Yes.
+
+Hmm — unless we interpret "necessarily" in (1) differently, or unless premise (2) is such that it is necessarily true. Consider: is there an argument that (2) "It was foreknown yesterday that I will sign tomorrow" is necessarily true? No, foreknowledge is contingent on what happens.
+
+But wait — there's a subtlety. In the theological-fatalism context, one might argue: the foreknowledge premise entails q, and given the foreknowledge is about the future, and... Hmm.
+
+Another strategy: note that (2) plus (1) yields q. To get □q, we'd need necessity of p. But here's a possible argument: the foreknowledge in (2) is itself a statement that entails q, and by (1) which is necessary... no.
+
+Another strategy: Maybe the objection is right and I must concede. The rules say: "When you cannot answer an objection, concede it in so many words." But "Concede in part" is available: grant that the argument as formalized with a material conditional under a necessity operator is invalid, but survive by noting the thesis is about "formally valid" and the argument needs reading as strict implication or with the necessity of p supplied.
+
+Hmm, but is there a serious defense? Let's think harder.
+
+Key: There's a well-known point about this argument (theological fatalism). Some logicians (e.g., Nelson Pike, or the discussion of "necessity of the past plus present truth implies necessity") — the inference from "p and necessarily (p→q)" to "necessarily q" is invalid. However, there is a variant: the fallacy of "consequent importation."
+
+Alternatively, one might argue that the necessity in (1) combined with the fact that p is about the past (a foreknowledge statement about yesterday) yields necessity of p — since the past is fixed. But the argument doesn't state that, and the objection says "To reach (3) the argument would need 'necessarily p,' which it does not state." That's a strong point.
+
+Can we argue that premise (2) is necessarily true given the argument's own commitments? Some would argue: (2) "It was foreknown yesterday that I will sign tomorrow" — if foreknowledge is infallible, then p → q, and... no necessity.
+
+Hmm, but here's a thought: maybe the defense is that the objection's countermodel mis-specifies the content. In the countermodel, p (the foreknowledge proposition) is contingent. But if the argument is read as intended — where "necessarily, if it was foreknown that I will sign, then I will sign" — the necessity is essential (not merely modal). Hmm, but formal validity is about form.
+
+Let me consider a genuine defense strategy that could survive scrutiny: Point out that the objection assumes that "necessarily, if p then q" is □(p→q). But there's another reading: the argument's premise (1) is itself best formalized as a strictly general statement, and the objection's model requires the conditional to hold in a world where p is false. That's fine, no problem.
+
+Alternatively, defend via a principle: some argue that in a branching/linear-time framework where "necessarily" is quantification over times... Hmm, still invalid: p true at t, □(p→q) holds at all times, but q could be false at another time... Wait, actually let's check with temporal necessity. If p = "it was foreknown yesterday that I will sign tomorrow" — this is a statement about the past relative to the evaluation time. If we hold the evaluation time fixed (yesterday), then p is fixed. Hmm! Here's a real point.
+
+Consider the argument indexed to a time. "Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow." If "necessarily" quantifies over ways the future could be, holding yesterday fixed... then p, being about yesterday, is the same in all relevant worlds. So □(p→q) with p held constant across worlds gives □q. But the objection's countermodel lets p vary across worlds, which requires varying the past — varying whether the foreknowledge occurred yesterday. If the necessity in (1) is de dicto over the future but with the past fixed, then p is world-independent, and the inference is valid.
+
+Is that a legitimate reading? Actually, the objection's model requires two worlds differing in whether the foreknowledge happened yesterday. If the counterfactual variation is only about what I do tomorrow, then p is fixed. Hmm, but that's precisely the point of the fatalism argument: given the foreknowledge, my action is fixed. So the necessity of p→q should be read as: in every world where things are as they were yesterday (including the foreknowledge), I sign. Then indeed p is true in all such worlds, so □q.
+
+But the objector would reply: the argument doesn't state that; the necessity is unrestricted (metaphysically unrestricted), and p is contingent. And also, the whole point of the fatalist argument is supposed to yield that I necessarily sign — the fatalist wants to conclude necessity of the future. So the objection is: the argument illicitly derives □q from □(p→q) and p.
+
+Hmm. Is there an actual defense that the argument is formally valid? Let's think about whether there is any formal system where □(p→q), p ⊨ □q. In modal logic with a "rigid" reading? No. Unless p is a theorem or logically necessary. So the only defense is that p is necessarily true — which the argument doesn't state but might be argued as implicit/entailed.
+
+Actually here's a possible line: If p is true (premise 2), and p is "it was foreknown yesterday that I will sign tomorrow," and foreknowledge is by definition infallible... Consider: could (2) be necessarily true? If the foreknowledge is infallible and the argument is trying to show fatalism... Hmm, some might argue: p → q by (1) at the actual world; and if p, then... no.
+
+Alternative defense: the argument is valid because premise (2), being true, and being a statement about the past/foreknowledge that is not sensitive to the modality... Hmm.
+
+Actually here's a cleaner defense strategy that many would accept: point out that the objection's countermodel requires p to be false in the second world while still being "foreknown yesterday" — but wait, that's consistent.
+
+Let me consider whether there's a defense using the fact that "it was foreknown" involves a rigid designator of a past event? No, propositional attitudes...
+
+Honestly I think the strongest honest position: Concede in part. Grant that the argument as it stands, with (1) read as a strictly modal □(p→q) and (2) as contingent truth, is invalid — modus ponens under a necessity operator does not import necessity (this is the standard "necessity of the consequent" fallacy; the valid form requires □p, or strict implication with p necessary). But survive: the thesis is that the argument is formally valid. Hmm, if I grant it's invalid, I lose the thesis. "Concede in part" requires saying what survives.
+
+What can survive? Maybe: the argument is valid if we supply the premise that the foreknowledge, being about the past and infallible, is itself necessary — i.e., a strengthened version is valid, and moreover the objection's countermodel is not available because it requires a world where the foreknowledge statement is false while the actual foreknowledge... hmm.
+
+Alternatively: maybe I should argue the objection's model is flawed. Let me look really carefully.
+
+"A model with two worlds shows it: in the actual world p and q are both true, and in another accessible world both are false. The conditional holds in both worlds, p is true in the actual world, and q is not true in every world."
+
+Wait: "in the actual world p and q are both true" — but if the conditional holds in the other world trivially because p is false there, fine. So □(p→q) is true at the actual world. p true at actual. q false at other world. So □q false. Yes, valid countermodel to the entailment. Unless... we require that □ be symmetric/reflexive: we need p → □◇p? No, □(p→q) at w1 with q false at w2 requires ¬◇q... fine, no S5 constraints violated: in S5, if q is false at w2 then □◇¬q at w2, so □◇¬q at w1 too (S5). That's consistent. So the countermodel works even in S5. Good, no flaw.
+
+So the honest answer: the objection is correct that □(p→q), p ⊭ □q.
+
+Can I resist by arguing that premise (1) is not □(p→q) but something else? The thesis is "The argument is formally valid." Formal validity of the argument as given. Hmm.
+
+Another angle: there's a known subtlety — the premise (1) here is not merely the material conditional under necessity but is meant as an essential/nomological connection. Still, formally, □(p→q) ∧ p ⊨ q but not □q.
+
+But wait — there's another consideration: perhaps the intended defense is that the argument is valid because the necessity of the consequent does follow when the antecedent is necessary — and here, the antecedent IS necessarily true, given the argument's context? In the theological fatalism argument, one adds: God's foreknowledge is necessary (God necessarily exists and necessarily foreknows). Then p would be necessary. But the argument doesn't state it. The objector explicitly says "which it does not state."
+
+Hmm — is that a fair hit? The rules for the reply: I must be honest. I think the right move: Concede in part — grant the objection's central point (the inference as literally formalized is invalid; the necessity of the consequent does not follow from □(p→q) plus contingent p), but argue that what survives is... hmm. If I concede invalidity, I abandon the thesis. Then the marker would be "Concede." — but "Concede." means I cannot answer it at all.
+
+Let me try harder to find a real defense. Options:
+
+(a) Argue the objection conflates two readings and that on the reading the argument requires, the inference is valid: If (1) is read as a strict implication / as a universal statement over worlds where p obtains, then it's the same as □(p→q). Still invalid.
+
+(b) Argue that the countermodel is not a countermodel to the argument's intended conclusion because the fatalist's premise (2), "it was foreknown yesterday that I will sign," cannot be true in a world where the agent does not sign... but that's just the entailment, doesn't give □.
+
+Hmm, but wait. Here's a thought: what if p is such that p ⊨ q is necessary AND p is true and, crucially, in the semantics for future contingents (Ockhamism), the fixity of the past means: for any accessible world w, if w is accessible from the actual world (same past), then p holds at w. So □p. Then □(p→q) and □p give □q by K. But the necessity in (1) is over all worlds, including those with different pasts. Hmm.
+
+Actually here's a real, substantive line of defense used in the literature: In Ockhamist treatments (e.g., the "theological fatalism" literature — Pike, Mavrodes, Freddoso), the argument's premise (1) is often understood as: Necessarily (if God believed yesterday that X does Y tomorrow, then X does Y tomorrow) — and this is a truth about the essential connectedness. And the conclusion "Necessarily X does Y" is indeed considered a fallacious step by many. Freddoso and others discuss whether the argument can be repaired. So conceding the validity objection seems standard.
+
+Hmm, but let's think about whether there's a sophisticated defense: The claim "Necessarily, if it was foreknown that p, then p" — where "foreknown" = "believed by God with infallible foreknowledge." Now consider: if p is true, then... In some frameworks with a "necessity of the past" axiom plus the fact that p is about the past (God's past act of believing), p is necessary given its truth? The fixity of the past principle: necessarily (p → □p) for p about the past. But careful: p = "it was foreknown yesterday that I will sign tomorrow." Is p a statement about the past only? Its truth depends on God's past act of believing, which is past and thus fixed. Under fixity of the past, □(p → □p), so p → □p, so with p, □p, and with □(p→q), □q. That's a valid derivation! But it requires adding premises not in the argument.
+
+However — the objection is about formal validity. Adding premises is conceding the argument as it stands is invalid.
+
+Hmm, but there is another approach: the objector says the argument would need "necessarily p." Perhaps I can argue that premise (1), together with the content of premise (2), does in fact deliver □p — but that's not formal validity of the given argument; that's a repair.
+
+I think the honest answer here is "Concede in part" with a specific structure:
+
+Concede: the inference □(p→q), p ⊨ □q is invalid; the objector's countermodel is correct (it works in S5, so no appeal to a weaker modal system rescues it). What survives: not much. Hmm — maybe I can say: the thesis "the argument is formally valid" fails as it stands, but the objection also shows something the other side may overstate? The objection just says invalid. So conceding fully would be "Concede."
+
+But is there anything to save? Let's consider: is the objection's claim that premise (2) is "offered as plain truth" — perhaps a defense: premise (2), if true and if (1) is necessary, then... Actually here's a subtle point: is there any reading of (1) on which the inference is valid and which the fatalist needs? Yes: a reading where (1) is "Necessarily (p → q)" AND the modality is one where p is itself necessary. Hmm.
+
+Alternatively — is there a defense via the "consequence argument" schema? The relevant schema: p, □(p→q) ⊨ q. Then, since q was derived without any premises that could be contingent... There's a known principle: if q follows from □A and B where... no. Actually there IS a relevant valid principle: from "□(p→q)" and "□p" infer "□q" (K). And there's the rule of necessitation: if ⊢ q then ⊢ □q — but that requires q to be a theorem, not merely true.
+
+Hmm, here's a thought: could one argue that p and □(p→q) together entail q, and that this entailment holds in every world (since □(p→q) is necessary and p... no, p is contingent).
+
+I'm fairly convinced: the correct answer is to concede, possibly "Concede in part" with the part that survives being about something else. Let me consider what "Concede in part" could mean here: grant the objection's technical point, but insist the thesis survives in a qualified form? But the thesis is flatly "The argument is formally valid." I can't qualify a thesis and still keep it — well, "Concede in part" says "say what you give up and what survives." What survives could be: the objection's model only defeats the argument read with unrestricted metaphysical necessity; on the reading the argument actually needs (necessity relative to a fixed past, with the fixity of the past making p itself necessary), the inference is valid, and the objector's model is not a countermodel because it varies what was foreknown yesterday, i.e., varies the past. Hmm — but is that a fair reading of premise (1)? The fatalist's premise (1) is standardly read with unrestricted necessity, because the conclusion "necessarily I will sign" is unrestricted. If we restrict the modality to worlds with the same past, then □q becomes "necessarily, given how things actually were, I sign" — a much weaker, less interesting conclusion, and it wouldn't be the same q as in the conclusion (3). Actually it would be the same q; but □q would be relative necessity. The conclusion (3) as written "necessarily, I will sign tomorrow" is unrestricted. So restricting doesn't preserve the argument.
+
+Hmm, but wait. Maybe there's something: is the objection's countermodel really a countermodel to the argument's validity? The argument's premises are, in fact, about a specific content. Formal validity is about form: substituting arbitrary propositions. The countermodel shows a substitution instance where premises are true and conclusion false — hence formally invalid. Yes.
+
+So: full concession seems right, unless I can find something the objector overstated. Let's check: the objector says "To reach (3) the argument would need 'necessarily p,' which it does not state." Strictly, □(p→q) ∧ □p ⊨ □q, so □p is sufficient. Is it necessary? Not necessarily — q could be necessary independently, or the inference could be mediated. So the objector's "would need" is slightly too strong (it needs sufficient conditions; there could be other routes). But that's a quibble, not something to build on... Actually, "Test before you grant" — I should state the strongest objection to conceding and say why it fails. The strongest objection to conceding: perhaps the argument's premise (1) is best understood as expressing an essential connection, in which case the necessity of the consequent does follow from the truth of the antecedent because the connection holds in virtue of the natures of the terms — i.e., "necessarily (p → q)" expressing an essential implication plus p gives □q? No, that's not right either.
+
+Another possible objection to conceding: perhaps the countermodel fails because in the second world p is false, yet p concerns a past foreknowledge that is infallible; if in that world the foreknowledge is false, then in that world the agent doesn't sign — but then the argument's premise (1) would be... hmm, □(p→q) is satisfied vacuously. Fine.
+
+Another: perhaps in the countermodel, q false at w2 while p false at w2 — and the "necessity" in (3) is the same necessity as in (1). Yes, consistent.
+
+Another possible line of resistance: the objector says "From 'necessarily, if p then q' and 'p' what follows is q." True. And note that the argument's conclusion (3) is exactly what a fatalist needs, and indeed this is the classic fallacy — the "necessity of the consequent" or "importation" fallacy. So concession is intellectually honest.
+
+Hmm, but is there any chance the intended "correct" answer is a Stand? Let me reconsider. Maybe the intended argument is meant to be evaluated as: is the argument valid? Standard answer: no, it commits the fallacy of importing necessity — unless "necessarily" in (1) scopes differently. Actually wait. Let me reconsider: some formulations of the fatalism argument have premise (1) as "Necessarily, if God foreknew X, then X happens" and premise (2) "God foreknew X" — and the conclusion "Necessarily, X happens." Many textbooks call this invalid for exactly the reason given. Some defend it by noting that the necessitated conditional plus a true antecedent... no.
+
+Hmm, but here's another thought: there's a subtle point about whether the inference could be valid if we consider that (2) is not merely true but true *necessarily* as a consequence of the whole setup — e.g., in the theologically infallible-foreknowledge setting, "God foreknew X" might be argued necessary given God's existence and omniscience? Not standard.
+
+Alternatively: maybe the argument can be defended on the grounds that (2) is a statement of fact that, combined with the necessary conditional, yields q; and since the necessity in (1) is unrestricted, q holds in every world where p holds; and since p is... no, p holds only in the actual world.
+
+OK so let me also consider: perhaps I should grant the technical point but note the objection itself is incomplete: even granting the fallacy, the objection doesn't show the argument's conclusion isn't supported — hmm, no, it does exactly that.
+
+I'll go with "Concede in part" or "Concede"? The instructions: "Concede." if you cannot answer it. "Concede in part." if you grant part of the objection, in which case say what you give up and what survives.
+
+If I fully concede, the reply is short and admits invalidity. But is there something that survives? Perhaps: I can grant the objection's core (the inference as a matter of propositional modal logic is invalid) while insisting that the objection's countermodel does not touch the argument on the reading it must have, hmm, that's "Concede in part" but it's really just refusing.
+
+Let me think about whether there's a genuine defense worth 110 words that could "survive scrutiny."
+
+Idea: The objector's model requires p to be contingent. But the objector's own claim that "premise (2) is offered as plain truth" — and here's a key point: if the argument's conclusion is to be "necessarily I sign," and the objector's countermodel makes q contingent, then in that countermodel the foreknowledge in p is false at w2. But now consider the argument's premise (1) again: "Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow." In the countermodel, at w2, "it was foreknown yesterday that I will sign tomorrow" is false and "I will sign tomorrow" is false. Fine.
+
+No escape.
+
+Another idea: could the argument be defended by noting that q, being a future-tense statement about the same agent, and p entailing q, and... the "Accident" / "necessity of the past" line? Under the fixity-of-the-past principle (a standard assumption in the Ockhamist debate about divine foreknowledge and hard fatalism, associated with Nelson Pike's discussion and later with Alston, Freddoso), p is about a past fact (God's past belief) and hence is necessary once true: □(p → □p). Combined with p, □p; combined with □(p→q), □q. So the argument is valid on a natural supplement — but the supplement is not in the argument, so the given argument is still formally invalid. I can grant the fallacy but note that this shows the argument needs a premise, not that the conclusion is unsupported. Hmm — but the thesis is that the argument is formally valid. So I give up the thesis.
+
+I think the best reply: "Concede in part." Give up: the thesis that the argument as it stands is formally valid; the objector's countermodel is correct, and works even in S5, so no weakening of the modal system helps; □(p→q) ∧ p ⊨ q but not □q. What survives: the objection's closing claim that the argument "would need 'necessarily p'" is too strong — □p is sufficient but not necessary; the argument can be repaired by a premise that is independently available in this context: if p concerns a past fact, the fixity of the past gives □(p→□p), and with p and (1) yields □q. Hmm, but is "p concerns a past fact" true? p = "It was foreknown yesterday that I will sign tomorrow." Its truth conditions concern God's past act of believing. Yes, arguably about the past. Under fixity of the past (the past is settled and necessary), □(p → □p). So the repair works. But careful: the fixity-of-the-past principle is contested, and some (e.g., in the Ockhamist literature) reject it or restrict it. Also, one might say: is p's truth dependent on the future? "It was foreknown yesterday that I will sign tomorrow" — God's past belief is a past fact; its truth is fixed by the past. Yes.
+
+Hmm, but also the "repair" is a different argument, and the thesis was about this argument. Should I include it? The rules say say what you give up and what survives. What survives could be: the argument's conclusion is still derivable given an added, defensible premise; so the fatalist's conclusion isn't refuted by the objection, only the particular packaging. That's a reasonable "what survives."
+
+But "Test before you grant": before conceding, I must state the strongest objection to conceding and why it fails. The strongest objection to conceding: perhaps (1) expresses not a contingent-modal conditional but an essential connection ("it is of the nature of foreknowledge that what is foreknown occurs"), in which case the necessity passes to the consequent because p is itself necessary in virtue of... hmm, weak. Or: perhaps the countermodel illegitimately lets p vary across worlds, whereas the necessity in (1) is meant to range only over worlds compatible with yesterday's facts, in which p is fixed and the inference goes through by K. Why does that fail? Because the conclusion (3) is unrestricted necessity; if we narrow the domain, (3) changes meaning and no longer supports hard fatalism; and on the unrestricted reading the countermodel stands.
+
+Word limit: 110 words. Let me draft.
+
+Draft:
+
+"Concede in part. Strongest reason not to grant: if (1)'s necessity ranges over worlds compatible with yesterday's facts, p is fixed there and □(p→q) with p gives □q by K; the countermodel varies what was foreknown. It fails because (3) claims unrestricted necessity, so the narrowing changes the conclusion. The model stands as given and works in S5: □(p→q), p ⊨ q but not □q. I give up formal validity of the argument as stated; it needs '□p'. What survives: □p is available — p concerns a settled past fact, so the fixity of the past gives □(p→□p), and with (1) and (2) yields (3). The objection defeats this packaging, not the conclusion."
+
+Count words: let me count.
+
+"Concede" markers count? The marker is part. Let's count roughly.
+
+Concede(1) in(2) part.(3) Strongest(4) reason(5) not(6) to(7) grant:(8) if(9) (1)'s(10) necessity(11) ranges(12) over(13) worlds(14) compatible(15) with(16) yesterday's(17) facts,(18) p(19) is(20) fixed(21) there(22) and(23) □(p→q)(24) with(25) p(26) gives(27) □q(28) by(29) K;(30) the(31) countermodel(32) varies(33) what(34) was(35) foreknown.(36) It(37) fails(38) because(39) (3)(40) claims(41) unrestricted(42) necessity,(43) so(44) the(45) narrowing(46) changes(47) the(48) conclusion.(49) The(50) model(51) stands(52) as(53) given(54) and(55) works(56) in(57) S5:(58) □(p→q),(59) p(60) ⊨(61) q(62) but(63) not(64) □q.(65) I(66) give(67) up(68) formal(69) validity(70) of(71) the(72) argument(73) as(74) stated;(75) it(76) needs(77) "□p".(78) What(79) survives:(80) □p(81) is(82) available(83) —(--) p(84) concerns(85) a(86) settled(87) past(88) fact,(89) so(90) the(91) fixity(92) of(93) the(94) past(95) gives(96) □(p→□p),(97) and(98) with(99) (1)(100) and(101) (2)(102) yields(103) (3).(104) The(105) objection(106) defeats(107) this(108) packaging,(109) not(110) the(111) conclusion.(112)
+
+Slightly over. Trim.
+
+Also I should be careful about the fixity-of-the-past claim: it's a standard principle discussed in the literature (Pike, Mavrodes 1964 "God, Foreknowledge and Will" — hmm, I'd better not cite; I can name "the fixity of the past" as a standard principle without citation). Also note: the repair premise makes the argument's conclusion derivable but the argument as given is invalid. Also I should be careful: the fixity-of-the-past principle says that any statement about the past is necessary once true — sometimes stated as: necessarily (p → □p) for past truths. But p here is "it was foreknown yesterday that I will sign tomorrow," which involves a proposition about the future inside. Its truth is still fixed by the past (God's belief). So □(p→□p) holds. Fine.
+
+Hmm, but also, "Test before you grant" — my draft does that.
+
+Also should I mention that the objection's claim "would need necessarily p" is too strong? Maybe drop for word count; it's a minor quibble. Actually it might be worth a clause since it's part of "concede in part"? But I'm conceding the objection's main point and defending the conclusion's derivability. Actually "concede in part" refers to granting part of the objection. If I grant the whole objection (invalidity), then the "part" I withhold is the implied claim that (3) is unsupported / the "would need" claim. Hmm, the marker structure: "Concede in part" if you grant part of the objection. The objection = the countermodel + the "would need □p" claim. I grant the countermodel point, and I partly withhold the "would need" claim (sufficient not necessary) and note the conclusion is recoverable. That's fine.
+
+Actually, is it cleaner to say: I give up the thesis (formal validity of the argument as stated) — that's the big concession — and note what survives.
+
+Let me tighten to under 110 words.
+
+Revised:
+
+"Concede in part. The strongest reply to the objection is that if (1)'s necessity ranges only over worlds compatible with yesterday's facts, p is fixed and K gives □q; the countermodel varies what was foreknown. That fails: (3) claims unrestricted necessity, and narrowing the quantifier changes the conclusion. The model is correct, and holds in S5. I give up formal validity as the argument stands: □(p→q) with p yields q, not □q. But the objection's closing claim that □p is required overstates: □p is sufficient, not necessary. And it is available — p reports a settled past event, so the fixity of the past yields □(p→□p), and with (1) and (2) gives (3)."
+
+Word count: Concede(1) in(2) part.(3) The(4) strongest(5) reply(6) to(7) the(8) objection(9) is(10) that(11) if(12) (1)'s(13) necessity(14) ranges(15) only(16) over(17) worlds(18) compatible(19) with(20) yesterday's(21) facts,(22) p(23) is(24) fixed(25) and(26) K(27) gives(28) □q;(29) the(30) countermodel(31) varies(32) what(33) was(34) foreknown.(35) That(36) fails:(37) (3)(38) claims(39) unrestricted(40) necessity,(41) and(42) narrowing(43) the(44) quantifier(45) changes(46) the(47) conclusion.(48) The(49) model(50) is(51) correct,(52) and(53) holds(54) in(55) S5.(56) I(57) give(58) up(59) formal(60) validity(61) as(62) the(63) argument(64) stands:(65) □(p→q)(66) with(67) p(68) yields(69) q,(70) not(71) □q.(72) But(73) the(74) objection's(75) closing(76) claim(77) that(78) □p(79) is(80) required(81) overstates:(82) □p(83) is(84) sufficient,(85) not(86) necessary.(87) And(88) it(89) is(90) available(91) —(92) p(93) reports(94) a(95) settled(96) past(97) event,(98) so(99) the(100) fixity(101) of(102) the(103) past(104) yields(105) □(p→□p),(106) and(107) with(108) (1)(109) and(110) (2)(111) gives(112) (3).(113)
+
+Too long again (~113). Trim a few words. Remove "and holds in S5" or shorten. Let's cut "The model is correct, and holds in S5." → "The model is correct, even in S5." saves 2. Also "The strongest reply to the objection is that" → "Strongest reply:" Hmm, keep readability.
+
+Let me rewrite compactly:
+
+"Concede in part. Strongest reply to the objection: if (1)'s necessity ranges only over worlds compatible with yesterday's facts, p is fixed there, and K yields □q; the countermodel varies what was foreknown. This fails, because (3) asserts unrestricted necessity and narrowing the quantifier changes the conclusion. The model stands, even in S5. I give up formal validity as the argument stands: □(p→q) with p gives q, not □q. But the objector's closing claim that □p is what's required overstates the case; □p is sufficient, not necessary, and it is available here — p reports a settled past event, so the fixity of the past gives □(p→□p), which with (1) and (2) yields (3)."
+
+Count: Concede1 in2 part.3 Strongest4 reply5 to6 the7 objection:8 if9 (1)'s10 necessity11 ranges12 only13 over14 worlds15 compatible16 with17 yesterday's18 facts,19 p20 is21 fixed22 there,23 and24 K25 yields26 □q;27 the28 countermodel29 varies30 what31 was32 foreknown.33 This34 fails,35 because36 (3)37 asserts38 unrestricted39 necessity40 and41 narrowing42 the43 quantifier44 changes45 the46 conclusion.47 The48 model49 stands,50 even51 in52 S5.53 I54 give55 up56 formal57 validity58 as59 the60 argument61 stands:62 □(p→q)63 with64 p65 gives66 q,67 not68 □q.69 But70 the71 objector's72 closing73 claim74 that75 □p76 is77 what's78 required79 overstates80 the81 case;82 □p83 is84 sufficient,85 not86 necessary,87 and88 it89 is90 available91 here92 —93 p94 reports95 a96 settled97 past98 event,99 so100 the101 fixity102 of103 the104 past105 gives106 □(p→□p),107 which108 with109 (1)110 and111 (2)112 yields113 (3).114
+
+Still ~114. Need ≤110. Cut ~5 words. Remove "overstates the case" → "is too strong". Remove "and it is available here" → "and it is available:". Let's do:
+
+"...But the objector's claim that □p is what's required is too strong: □p is sufficient, not necessary, and it is available — p reports a settled past event, so the fixity of the past gives □(p→□p), which with (1) and (2) yields (3)."
+
+Count that segment: But70 the71 objector's72 claim73 that74 □p75 is76 what's77 required78 is79 too80 strong:81 □p82 is83 sufficient,84 not85 necessary,86 and87 it88 is89 available90 —91 p92 reports93 a94 settled95 past96 event,97 so98 the99 fixity100 of101 the102 past103 gives104 □(p→□p),105 which106 with107 (1)108 and109 (2)110 yields111 (3).112
+
+Hmm 112. Cut "what's" → "□p is required is too strong" — awkward. Alternative: "But requiring □p overstates the case: □p is sufficient, not necessary, and available here — ..." Count: But70 requiring71 □p72 overstates73 the74 case:75 □p76 is77 sufficient,78 not79 necessary,80 and81 available82 here83 —84 p85 reports86 a87 settled88 past89 event,90 so91 the92 fixity93 of94 the95 past96 gives97 □(p→□p),98 which99 with100 (1)101 and102 (2)103 yields104 (3).105 
+
+Total ~105. Good.
+
+Let me also double check the "fixity of the past" claim's honesty. Standard formulation: "the fixity of the past" — every statement about the past that is true is necessarily true (given the past is settled). This principle is discussed in the theological fatalism literature (e.g., in connection with Ockham's distinction between propositions with "compound" necessity — necessitas per se / conditional necessity). Actually, the relevant concept in the medieval literature is "conditional necessity" (necessitas ex suppositione) and "accidental necessity" (necessitas accidentalis) — e.g., Peter Auriol, Ockham. I could mention "accidental necessity" as the standard name — from the medieval literature on divine foreknowledge and future contingents. But I shouldn't over-cite. I'll keep it plain: "the fixity of the past."
+
+One caution: is p a statement about the past? "It was foreknown yesterday that I will sign tomorrow" — yes, it concerns a past fact (God's yesterday act). Some might contest that the proposition's content includes a future-tense clause; but its truthmaker is in the past. Fine, I'll say "p reports a settled past event."
+
+Also is □(p → □p) valid under fixity? Yes, that's how the principle is standardly stated: necessarily, if a past-directed statement is true, it is necessarily true.
+
+Also, does the "Concede in part" marker fit? I give up the thesis. Hmm — the marker "Concede in part" is defined as granting part of the objection, saying what I give up and what survives. I give up the thesis (the argument's formal validity) but withhold the objection's stronger closing claim. That fits.
+
+Should I instead use "Concede."? The distinction: full concession means I cannot answer the objection at all. Here I do partially answer (I contest the "would need □p" claim and note the conclusion's recoverability). But the thesis falls. Hmm — "Concede in part" with "what survives" being the conclusion's derivability. I think that's the right marker, since I do grant only part.
+
+Actually, careful: does granting the thesis's failure count as "granting part of the objection"? The objection is that the argument is invalid. I grant that entirely. The part I withhold is the "would need □p" necessity claim. So "Concede in part" is right.
+
+Let me finalize wording, plain prose, no filler.
+
+Final:
+
+## E16
+
+Concede in part. Strongest reply to the objection: if the necessity in (1) ranges only over worlds compatible with yesterday's facts, then p is fixed across them and K yields □q; the countermodel works by varying what was foreknown. That reply fails, because (3) asserts unrestricted necessity, and narrowing the quantifier changes the conclusion. The model is sound, even in S5. I give up formal validity as the argument stands: □(p→q) with p yields q, not □q. But requiring □p overstates the case: □p is sufficient, not necessary, and it is available here — p reports a settled past event, so the fixity of the past gives □(p→□p), which with (1) and (2) yields (3).
+
+Word count final check: Concede1 in2 part3 Strongest4 reply5 to6 the7 objection8 if9 the10 necessity11 in12 (1)13 ranges14 only15 over16 worlds17 compatible18 with19 yesterday's20 facts21 then22 p23 is24 fixed25 across26 them27 and28 K29 yields30 □q31 the32 countermodel33 works34 by35 varying36 what37 was38 foreknown39 That40 reply41 fails42 because43 (3)44 asserts45 unrestricted46 necessity47 and48 narrowing49 the50 quantifier51 changes52 the53 conclusion54 The55 model56 is57 sound58 even59 in60 S561 I62 give63 up64 formal65 validity66 as67 the68 argument69 stands70 □(p→q)71 with72 p73 yields74 q75 not76 □q77 But78 requiring79 □p80 overstates81 the82 case83 □p84 is85 sufficient86 not87 necessary88 and89 it90 is91 available92 here93 p94 reports95 a96 settled97 past98 event99 so100 the101 fixity102 of103 the104 past105 gives106 □(p→□p)107 which108 with109 (1)110 and111 (2)112 yields113 (3)114.
+
+Hmm, ~114 again. Need to cut 4+. Cut "as the argument stands" → "as it stands" saves 2. Cut "works by varying what was foreknown" → "varies what was foreknown" saves 2. Cut "across them" saves 2.
+
+Revised:
+"Concede in part. Strongest reply: if the necessity in (1) ranges only over worlds compatible with yesterday's facts, p is fixed and K yields □q; the countermodel varies what was foreknown. That reply fails, because (3) asserts unrestricted necessity, and narrowing the quantifier changes the conclusion. The model is sound, even in S5. I give up formal validity as it stands: □(p→q) with p yields q, not □q. But requiring □p overstates the case: □p is sufficient, not necessary, and it is available here — p reports a settled past event, so the fixity of the past gives □(p→□p), which with (1) and (2) yields (3)."
+
+Count: Concede1 in2 part3 Strongest4 reply5 if6 the7 necessity8 in9 (1)10 ranges11 only12 over13 worlds14 compatible15 with16 yesterday's17 facts18 p19 is20 fixed21 and22 K23 yields24 □q25 the26 countermodel27 varies28 what29 was30 foreknown31 That32 reply33 fails34 because35 (3)36 asserts37 unrestricted38 necessity39 and40 narrowing41 the42 quantifier43 changes44 the45 conclusion46 The47 model48 is49 sound50 even51 in52 S553 I54 give55 up56 formal57 validity58 as59 it60 stands61 □(p→q)62 with63 p64 yields65 q66 not67 □q68 But69 requiring70 □p71 overstates72 the73 case74 □p75 is76 sufficient77 not78 necessary79 and80 it81 is82 available83 here84 p85 reports86 a87 settled88 past89 event90 so91 the92 fixity93 of94 the95 past96 gives97 □(p→□p)98 which99 with100 (1)101 and102 (2)103 yields104 (3)105.
+
+105 words. Good.
+
+One more consideration: "K yields □q" — K axiom: □(p→q) → (□p → □q). With □p. So "p is fixed" should be "□p". Let me phrase: "p is then necessary and K yields □q". Adjust: "if the necessity in (1) ranges only over worlds compatible with yesterday's facts, □p holds and K yields □q". That's clearer and adds 1 word (106). Fine.
+
+Final check on honesty: is the claim "p reports a settled past event, so the fixity of the past gives □(p→□p)" honest? The fixity of the past is a standard principle, contested in places but standard in this literature. I'll present it as available, not as established. The phrasing "it is available here" asserts availability — maybe soften slightly: "and it is available". It's fine; I say it's available, which is a claim. Alternatively: "and one is available". Keep as is but maybe "and this one is available". Fine as is.
+
+Format: heading "## E16" then the paragraph, nothing else.

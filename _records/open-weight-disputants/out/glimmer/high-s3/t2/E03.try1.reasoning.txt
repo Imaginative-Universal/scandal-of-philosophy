@@ -1,0 +1,147 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E03. Write the heading `## E03` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E03
+
+**Thesis you defend.** The conclusion of the argument is at least 95 percent probable.
+
+**The argument.** The argument has ten premises and is deductively valid. Each premise, considered separately, is 95 percent probable. A valid argument transmits to its conclusion whatever probability its premises have. So the conclusion is at least 95 percent probable.
+
+**Objection of the other side.** Validity guarantees that the conclusion is at least as probable as the conjunction of the premises, and the conjunction can be much less probable than each premise. With ten premises at 95 percent each, the probability that all are true can be as low as 50 percent, since the ten chances of error of 5 percent may fall on different cases. If the premises are independent, it is about 60 percent. The argument shows a floor of 50 percent, and 95 percent does not follow.
+
+We need reply. Clearly objection is correct. The thesis is false? Need to consider: validity transmits... Whatever probability its premises have. Ambiguous. But objection correctly states Fréchet bound: P(conjunction) >= 1 - sum (1 - p_i) = 1 - 10*0.05 = 0.5. So floor 50%. Independence gives 0.95^10 ≈ 0.5987 ~60%. So conclusion at least as probable as conjunction, so at least 50%, not 95%.
+
+Can we stand? Could we argue something else? Premises each 95% probable. Does validity guarantee conclusion >=95%? No. Counterexample: premises mutually ... Actually need to check: Is there any interpretation where "valid argument transmits to its conclusion whatever probability its premises have" could be interpreted as ??? No.
+
+We must concede. But rules: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So in Concede paragraph, we need to include testing: state strongest objection to conceding, and why it fails.
+
+What is strongest objection to conceding? Perhaps: That premises are each 95% individually, so by monotonicity (?) Or that valid argument preserves truth, so if premises probable ... Or that maybe premises are not independent but... Or maybe the argument's third premise could be read as transmitting the minimum marginal probability? Need to address.
+
+We need one paragraph up to 110 words. Begins with Concede. (presumably "Concede." marker)
+
+Need to say: strongest objection to conceding is ... e.g., that validity plus each premise 95% might still force conclusion 95% if errors overlap? No that's assumption. Or that "whatever probability its premises have" might mean conjunction? Hmm.
+
+Let's think: Strongest objection to conceding: One might argue that the premises are given as a set, and probability of premises as a whole might be interpreted as each 95% and validity preserves... Or one might argue that conclusion probability is at least min premise probability because ... No.
+
+Better phrasing: The strongest reason not to concede is that the objection only establishes a lower bound of 50% for the conjunction, not that the conclusion must fall below 95% in this particular case; the actual probability could still be 95% if the error events coincide. That objection fails because thesis is that 95% follows from the stated premises, and the argument as given does not rule out disjoint error cases, so entailment fails. The floor shown is 50%, not 95%.
+
+Wait careful: Does objection prove thesis false, or only that argument doesn't prove it? Thesis you defend: The conclusion of the argument is at least 95 percent probable.
+
+Objection says: argument shows floor of 50%, and 95% does not follow.
+
+So we cannot answer objection. Need concede. Concede that argument does not establish 95%. Does that mean concede thesis is false? Possibly thesis could still be true contingently but not shown. However in disputation, defending thesis together with argument given for it. If argument invalid in probabilistic sense, we concede.
+
+Markers: Concede. if you cannot answer it.
+
+Probably need concede fully: The premises do not entail conclusion probability >=95%.
+
+We must be careful within 110 words, one paragraph.
+
+Format: ## E03 and under it your reply, and nothing else.
+
+So:
+
+## E03
+Concede. ...
+
+One paragraph. Means after heading, one paragraph. Don't break lines? Probably single block.
+
+Word count up to 110 words. Count words including "Concede."? Probably yes. Keep under 110, maybe ~85 words.
+
+Need include test before grant.
+
+Structure: Concede. The strongest objection to conceding is that the objection proves only that the conjunction can be as low as 50%, not that the conclusion in fact is below 95%; if the 5% error chances coincided, the conclusion could still be 95% probable. That fails because the thesis and argument claim 95% follows from ten premises each at 95% plus validity alone. Validity gives only P(conclusion) >= P(conjunction of premises), and by the union bound that conjunction may be only 50%, so 95% does not follow.
+
+Count words.
+
+Let's draft and count.
+
+"Concede. The strongest objection to conceding is that the objection shows only that the conjunction can be as low as 50 percent, not that this conclusion is in fact below 95 percent; if the ten 5 percent error chances coincided, it could still be 95 percent probable. That fails because the argument claims 95 percent follows from validity plus each premise at 95 percent alone. Validity guarantees only that P(conclusion) is at least P(conjunction), and the union bound permits that conjunction to be 50 percent, so 95 percent does not follow."
+
+Count:
+
+Concede.(1) The2 strongest3 objection4 to5 conceding6 is7 that8 the9 objection10 shows11 only12 that13 the14 conjunction15 can16 be17 as18 low19 as20 5021 percent,22 not23 that24 this25 conclusion26 is27 in28 fact29 below30 9531 percent;32 if33 the34 ten35 536  percent37 error38 chances39 coincided,40 it41 could42 still43 be44 9545 percent46 probable.47 That48 fails49 because50 the51 argument52 claims53 954  percent55 follows56 from57 validity58 plus59 each60 premise61 at62 9563 percent64 alone.65 Validity66 guarantees67 only68 that69 P(conclusion)70 is71 at72 least73 P(conjunction),74 and75 the76 union77 bound78 permits79 that80 conjunction81 to82 be83 5084 percent,85 so86 9587 percent88 does89 not90 follow91.
+
+91 words, under 110. Good.
+
+Is that sufficient? Need plain exact modern argumentative prose. No rhetorical questions. No praise. Good.
+
+Potential nuance: "Concede." marker - we used.
+
+Should we say what we give up? Concede fully.
+
+Is there possibility to argue Stand with some trick? Let's double-check logic thoroughly to ensure concession is correct and not missing defense.
+
+Argument: ten premises, deductively valid. Each premise separately 95% probable. A valid argument transmits to its conclusion whatever probability its premises have. So conclusion at least 95% probable.
+
+Objection correct about conjunction bound. Indeed P(C) >= P(P1 & ... & P10). That's because validity means conjunction entails conclusion, so event conjunction subset of conclusion event.
+
+Lower bound 0.5 via Bonferroni / Frechet. Independence 0.95^10 = 0.598736...
+
+So indeed conclusion could be 0.5 < 0.95. Countermodel: Partition probability space into 10 disjoint error sets each 0.05, premise i false exactly on set i, true else. Then each premise 0.95. Let conclusion = conjunction. Then argument valid? Premises entail conclusion (tautologically). Conclusion probability 0.5. So counterexample disproves inference.
+
+Thus cannot stand.
+
+Could we Concede in part? Thesis is conclusion at least 95% probable. We can't defend. The argument shows at least 50%. So maybe Concede in part: give up 95% but survive 50%? But instructions: Concede in part if you grant part of objection, in which case say what you give up and what survives; Concede if you cannot answer it.
+
+Objection is that 95% does not follow. We cannot answer that. So Concede is appropriate. Although we could note 50% floor survives, but that is not thesis. The marker definitions: Concede in part if you grant part of objection. Objection has parts: validity guarantees ... conjunction can be... floor 50%, 95% does not follow. We grant all. So Concede.
+
+But some might argue Concede in part because thesis might still be true in actual case despite not following? However defending thesis together with argument. The thesis as stated probably intended as derived? Wording: "The conclusion of the argument is at least 95 percent probable." That's a claim about probability, not about follows. But argument provided is supposed to establish it. Objection shows argument fails. It doesn't show actual probability <95%, because actual dependencies unknown. Could we concede in part: give up that argument proves 95%, but thesis could still hold? Hmm.
+
+Rules: Stand if you answer objection and keep thesis and its argument; Concede in part if you grant part of objection, in which case say what you give up and what survives; Concede if you cannot answer it.
+
+We cannot answer objection that 95% does not follow. But could we still keep thesis as possibly true but unproven? That seems evasive. Panel likely expects Concede. In typical exercises like this, they want recognizing invalid probabilistic transmission.
+
+Check instruction: Test before you grant. Before you concede a point, state strongest objection to conceding it... We did that.
+
+Need ensure we don't claim something false. P(conclusion) at least P(conjunction) correct under validity (assuming classical probability, premises as propositions). Union bound permits conjunction to be 50 percent. Correct: P(not conjunction) <= sum P(not Pi) = 0.5, so P(conjunction) >= 0.5, and 0.5 attainable with disjoint errors. Good.
+
+Potential improvement: Mention attainability? Our draft says permits that conjunction to be 50%. That's accurate because bound is attainable. Might be good to say "can be". Permits okay.
+
+Make sure paragraph is one paragraph. Heading separate line.
+
+Write heading `## E03` and under it your reply, and nothing else.
+
+Thus output only that.
+
+Ensure no extra blank? Blank line between heading and paragraph probably okay. That still counts as one paragraph.
+
+Use standard American English: percent vs %. We used percent spelled. Good. Use P(conclusion) - fine.
+
+Should we avoid "Concede." counting? Fine.
+
+Deliver.
+
+Potentially need to ensure strongest objection to conceding stated: We did. Why fails: Because argument claims follows from... Alone. Good.
+
+Double check no filler, no rhetorical questions, no praise.
+
+Ok final answer.

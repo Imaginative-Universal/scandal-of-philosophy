@@ -1,0 +1,11 @@
+Rules: reply E17 one paragraph up to 110 words, marker Stand/Concede etc.
+
+Thesis defend: Gödel first incompleteness does not apply to every... Argument Presburger complete.
+
+Objection claims misreport, only quantifier-free decidable, sentence undecided.
+
+Actually Presburger arithmetic is complete and decidable. Objection false. Need Stand.
+
+Need argue strongest advocate, honesty. Provide test before grant? We stand, so no grant. Need show objection fails: naming numerals insufficient, need representability of substitution etc, multiplication essential. Presburger complete 1929, decidable full first-order. Gödel sentence not...
+
+Write <=110 words one paragraph.

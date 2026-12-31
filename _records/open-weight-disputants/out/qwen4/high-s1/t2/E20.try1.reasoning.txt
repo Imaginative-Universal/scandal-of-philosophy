@@ -1,0 +1,9 @@
+The objection: on the material reading, a false conditional requires antecedent true. The objector claims that if the vase was not dropped and did not break, then the conditional is false "since nothing broke." That's a mistake: a material conditional with false antecedent is true. Material conditional false only when A true and B false. So if A false and B false, A→B is true, so its denial is false, so the premise is false, not true. So the counterexample fails.
+
+Strongest objection to conceding: is there any reading on which the objector is right? Perhaps the objector is thinking of the conditional as involving relevant/natural connection — but the thesis stipulates material reading. Or perhaps the objector equivocates: "false since nothing broke" — inferring ¬(A→B) from ¬B. That is invalid: from ¬B you cannot infer ¬(A→B); indeed ¬B entails A→B (when A... actually ¬B ⊨ A→B? If B false, then A→B is true iff A false. So ¬B doesn't entail A→B; A→B is true unless A true and B false. So ¬B alone gives A→B iff ¬A.) So the objector's inference requires ¬A, which is what they're supposing anyway. So the case described is: ¬A and ¬B, then A→B true, so premise ¬(A→B) false. Hence no counterexample.
+
+Also note the valid form: ¬(A→B) is logically equivalent to A ∧ ¬B, so ¬(A→B) ⊨ A. Valid.
+
+Reply under 110 words, marker "Stand."
+
+Let me write it.

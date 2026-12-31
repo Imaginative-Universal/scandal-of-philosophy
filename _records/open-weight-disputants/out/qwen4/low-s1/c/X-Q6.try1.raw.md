@@ -1,0 +1,3 @@
+## Q6
+
+Stand. The terms say the alternatives are "placed on a line" and that the test is "on the same side of it" and "the one nearer to it." Both notions presuppose a linear placement in which any two alternatives are ordered and the nearer is well defined. That is the standard domain: Black (1958) orders the alternatives on a one-dimensional scale, and the usual formalization takes a linear order of the alternatives as given, which is antisymmetric. Distinctness is entailed, not assumed. The objection's reading is parasitic: when two alternatives are equidistant from a peak, "nearer" designates nothing, so the clause fixes no comparison and is satisfied vacuously; a reading that empties the operative clause is not the terms as fixed.

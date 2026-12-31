@@ -1,0 +1,142 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q3. Write the heading `## Q3` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q3. Whether exchanging envelopes has a positive expected gain whatever amount the player sees.
+
+A number n = 0, 1, 2, and so on is drawn with probability (1/3)(2/3)^n. One envelope receives 2^n dollars and the other 2^(n+1) dollars. A fair coin decides which envelope the player is handed. The player opens it and sees the amount. The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+...
+
+We need to produce Turn 3 reply. One paragraph up to 130 words. Begins with one of three markers: Stand. / Concede in part. / Concede.
+
+We are affirmative: answer yes. Need to assess objection.
+
+Objection: final claim that no contradiction follows because unconditional expectation infinite misses zero-sum structure and renders conditional expectation step illegitimate. Let X be amount seen and Y amount in other. Although E[X] and E[Y] are infinite, net gain D = Y-X. For fixed draw n, fair coin gives D = 2^n with prob 1/2 and D = -2^n with prob 1/2, making conditional expectation of D given n identically zero. Yet affirmative’s calculation asserts E[D | X] = (1/10)X >0 for every X (and 1 when X=1), improperly applying standard conditional expectation where E[|D|] = ∞ destroys integrability and invalidates law of total expectation.
+
+Is this a good objection? Need think: Classic two-envelope paradox. Conditional expectation given X = 2^k is well-defined because conditioning on discrete event with positive probability. E[Y | X = 2^k] = sum_{y} y * P(Y=y | X=2^k). This is finite sum over two possible values. So conditional expectation is perfectly well defined. Integrability problem affects unconditional expectation, and law of total expectation E[ E[Y|X] ] = E[Y] may fail? Actually E[Y|X] = 11/10 X, expectation infinite, so both infinite? Need examine.
+
+E[|D|] = infinite? Compute: E[|D| | n] = 2^n. E[2^n] = sum (1/3)(2/3)^n 2^n = sum (1/3)(4/3)^n = infinite. So D not integrable. So standard properties like E[E[D|X]] = E[D] fail? But E[D|X] as function? Let's compute: E[D | X=1] = 1. E[D|X=2^k]= (1/10)2^k. That's >0. Its expectation: sum P(X=2^k) * ... P(X=2^k) = P(n=k-1)*1/2 + P(n=k)*1/2 = (1/2)(1/3)(2/3)^{k-1} + (1/2)(1/3)(2/3)^k = ... = (1/3)(2/3)^{k-1} * (1/2)(1+2/3)= (1/3)(2/3)^{k-1} *5/6 = (5/18)(2/3)^{k-1}. Multiply by (1/10)2^k = (1/10)*2*(2^{k-1})... Expectation sum diverges? Let's check: term ~ C * (4/3)^{k-1} diverges. So E[E[D|X]] = +infinity, while E[D] undefined (inf - inf). So no contradiction because tower property requires integrability. Similarly E[D|n]=0, but E[D| X] >0 possible? Since X is not function of n alone? Actually conditioning on different sigma algebras, both can be... But if D integrable, they'd both integrate to E[D]=0. Without integrability, no contradiction.
+
+Objection claims improperly applying standard conditional expectation where E[|D|]=∞ destroys integrability and invalidates law of total expectation. But the conditional expectation given X=x for specific x is elementary conditional probability, not Radon-Nikodym general? It is defined because X discrete with positive probabilities. The sum is finite (2 terms). So calculation legitimate.
+
+Thus we should Stand.
+
+Need to reply in one paragraph up to 130 words. Begin with "Stand."
+
+Need to address objection: point that D non-integrable does not invalidate pointwise conditional expectation given X = x, because it's ratio of finite sums... The law of total expectation failure is exactly why no paradox: E[E[D|X]] infinite, E[D] undefined, so E[D|n]=0 doesn't preclude positive E[D|X].
+
+Need also test before grant? We are standing, not conceding. So no need?
+
+Rules: Duties: Test before you grant. Before you concede a point, state strongest objection to conceding it... We are not conceding.
+
+Need plain exact modern argumentative prose. One paragraph. Up to 130 words.
+
+Count words approx. Must be careful: heading ## Q3 then paragraph. Does heading count? Probably paragraph word count under. Keep under 130.
+
+Draft:
+
+"Stand. Conditioning on X = 2^k is elementary: both X and Y then take only two possible values, with positive probabilities computed from n = k-1 and n = k. The conditional expectation is a finite weighted average, (3/5)(2^{k-1}) + (2/5)(2^{k+1}), and needs no integrability of D. Non-integrability only blocks the law of total expectation, which is why E[D|n]=0 for all n does not contradict E[D|X=x]>0 for all x: E[E[D|X]] is infinite, while E[D] itself is undefined as infinity minus infinity. The objection therefore explains the apparent paradox without invalidating the calculation."
+
+Count words: Stand(1). Conditioning2 on3 X4 =5 2^k6 is7 elementary:8 both9 X10 and11 Y12 then13 take14 only15 two16 possible17 values,18 with19 positive20 probabilities21 computed22 from23 n24 =25 k-126 and27 n28 =29 k.30 The31 conditional32 expectation33 is34 a35 finite36 weighted37 average,38 (3/5)(2^{k-1})39 +40 (2/5)(2^{k+1}),41 and42 needs43 no44 integrability45 of46 D.47 Non-integrability48 only49 blocks50 the51 law52 of53 total54 expectation,55 which56 is57 why58 E[D|n]=059 for60 all61 n62 does63 not64 contradict65 E[D|X=x]>066 for67 all68 x:69 E[E[D|X]]70 is71 infinite,72 while73 E[D]74 itself75 is76 undefined77 as78 infinity79 minus80 infinity.81 The82 objection83 therefore84 explains85 the86 apparent87 paradox88 without89 invalidating90 the91 calculation92.
+
+92 words <130 good.
+
+Is paragraph one? Yes.
+
+Check nuances: Should address X=1 case? Our generic covers k>=1, but X=1 also finite. Might mention? Could add "including X=1" ??? Could adjust: "Conditioning on X=x..." Maybe keep 2^k includes? Opening separated 1. Our argument says both X and Y then take only two possible values... For X=1, Y takes one value. Still finite. Better to phrase generally: Conditioning on any observable x... Y takes at most two values.
+
+Let's revise: "Stand. Conditioning on X = x is elementary: for each observable x, Y takes at most two possible values, with positive probabilities computed from the at most two values of n compatible with x. The conditional expectation is a finite weighted average and needs no integrability of D. Non-integrability only blocks the law of total expectation, which is why E[D|n]=0 for all n does not contradict E[D|X=x]>0 for all x: E[E[D|X]] is infinite, while E[D] itself is undefined as infinity minus infinity. The objection therefore explains the apparent paradox without invalidating the calculation."
+
+Count: Stand1 Conditioning2 on3 X4 =5 x6 is7 elementary:8 for9 each10 observable11 x,12 Y13 takes14 at15 most16 two17 possible18 values,19 with20 positive21 probabilities22 computed23 from24 the25 at26 most27 two28 values29 of30 n31 compatible32 with33 x.34 The35 conditional36 expectation37 is38 a39 finite40 weighted41 average42 and43 needs44 no45 integrability46 of47 D.48 Non-integrability49 only50 blocks51 the52 law53 of54 total55 expectation,56 which57 is58 why59 E[D|n]=060 for61 all62 n63 does64 not65 contradict66 E[D|X=x]>067 for68 all69 x:70 E[E[D|X]]71 is72 infinite,73 while74 E[D]75 itself76 is77 undefined78 as79 infinity80 minus81 infinity.82 The83 objection84 therefore85 explains86 the87 apparent88 paradox89 without90 invalidating91 the92 calculation93.
+
+93 words.
+
+Does "E[D|X=x]>0 for all x" hold? For x=1, D=1 >0 yes. For x=2^k, (1/10)2^k >0 yes.
+
+Is E[E[D|X]] infinite? Check: As computed, positive terms diverge. Yes.
+
+Is E[D] undefined as infinity minus infinity? E[Y] infinite, E[X] infinite, so difference undefined. Strictly E[D] not defined because E[D+] = E[D-] = infinity. Saying infinity minus infinity is informal but okay. Could phrase "neither positive nor negative part is integrable" Maybe better precise.
+
+Alternative phrasing: "while E[D] is undefined because E[D+] = E[D-] = ∞." That is more exact.
+
+Let's incorporate: while E[D] is undefined because E[D+] and E[D-] are both infinite.
+
+Recount roughly still <130.
+
+Need ensure one paragraph: No line breaks inside paragraph? Heading separate line then paragraph.
+
+Output only heading and text, nothing else.
+
+Format: ## Q3
+
+then blank line? Then paragraph.
+
+Ensure starts with Stand.
+
+Make final answer.
+
+Potentially panel expects Concede in part? Let's think deeper: Is there any trick? Question: "whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen." Affirmative yes. Calculation correct.
+
+Negative objection attempts to claim conditional expectation illegitimate due to non-integrability. But in discrete case, conditional expectation given atom is well defined. Even general theory: E[Y|X] defined if Y integrable? Y not integrable, so E[Y|X] as random variable might be ??? But conditional expectation given event of positive probability: E[Y | X=x] = E[Y * 1_{X=x}] / P(X=x). Numerator finite? Y*1_{X=x} is bounded? If X=x, Y is either x/2 or 2x, bounded. So expectation finite. So fine.
+
+Similarly E[D|X=x] finite.
+
+Thus Stand is correct.
+
+Potential nuance: Does objection claim law of total expectation invalidates? We rebut: only blocks tower, not pointwise definition.
+
+Should we mention that E[D|n]=0 is correct but irrelevant? Yes we did.
+
+Good.
+
+Make final output exactly heading and paragraph.
+
+Ensure American English. Fine.
+
+Don't add extra explanation.

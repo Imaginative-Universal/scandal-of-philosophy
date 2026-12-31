@@ -1,0 +1,449 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q1. Write the heading `## Q1` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q1. Whether a contestant gains by switching doors when the host opened a door at random.
+
+Three doors hide one car and two goats, and each arrangement is equally likely. The contestant picks a door. The host does not know where the car is. He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat. The contestant may keep the first door or switch to the other closed door. The contestant gains by switching if, given what has happened, the probability of winning the car by switching is greater than the probability of winning it by keeping the first door.
+
+**Opening of your side.**
+
+Label the contestant's chosen door 1, and the other two doors 2 and 3. Initially, the car is equally likely to be behind door 1, 2, or 3, each with probability 1/3. Without loss of generality, suppose the host flips his fair coin, opens door 3, and reveals a goat. Call this observed event $E$.
+
+We compute the conditional probabilities given $E$:
+1. If the car is behind door 1 (prior probability 1/3), both doors 2 and 3 hide goats, so the host opens door 3 and reveals a goat with probability 1/2. The joint probability is $1/3 \times 1/2 = 1/6$.
+2. If the car is behind door 2 (prior probability 1/3), door 3 hides a goat, so the host opens door 3 and reveals a goat with probability 1/2. The joint probability is $1/3 \times 1/2 = 1/6$.
+3. If the car is behind door 3, the probability of $E$ is 0.
+
+By Bayes' theorem, given $E$, the posterior probability that the car is behind door 1 is $(1/6)/(1/6 + 1/6) = 1/2$, and behind door 2 is likewise $1/2$. By symmetry, the same holds if door 2 is opened. Since $1/2$ is not greater than $1/2$, the contestant does not gain by switching.
+
+**Objection of the affirmative.**
+
+Step 2 carries the error. It puts at 1/2 the chance that door 3 is the door opened when the car is behind door 2. But the question conditions on what has happened, which includes a goat behind the opened door. With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1. With the car behind door 1 and a goat shown, either door could have been opened: that chance is 1/2, as step 1 says. Weighing the equally likely arrangements by these chances gives door 2 probability (1/3)/(1/3 + 1/6) = 2/3 and door 1 probability 1/3. The host's ignorance changes how often a goat appears, not what its appearance shows.
+
+We need to respond. This is classic Monty Hall variant. The opening negative argument is actually WRONG? Let's think.
+
+Standard Monty Hall: host knows, opens goat, switch gives 2/3.
+
+Variant: host doesn't know, picks random other door, conditioned on it showing goat. Then probability?
+
+Let's compute properly.
+
+Car position uniform 1/3 each.
+
+Host picks uniformly among other two doors, independent of car? "chosen by a fair coin". So host picks door 2 or 3 each 1/2 regardless.
+
+We observe: host opened door 3 AND it shows goat.
+
+What's P(car=1 | opened 3 and goat) ?
+
+P(opened 3 and goat | car=1) = P(opened 3)=1/2 (since both goats, goat automatic) = 1/2. Joint = 1/6.
+
+P(opened 3 and goat | car=2) = P(opened 3)=1/2, goat automatic because car=2, door3 goat. =1/2. Joint=1/6.
+
+P(opened 3 and goat | car=3) =0 because door3 has car. Joint 0.
+
+So posterior 1/2 each. So negative opening is CORRECT!
+
+Affirmative objection tries to cheat: It says "With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1." That's conditioning on goat shown, which double counts. They are mixing P(opened 3 | car=2, goat shown) with P(opened 3 and goat | car=2). The event E in opening is defined as opens door 3 and reveals a goat. Actually opening defined E as that. Objection tries to replace likelihood with conditional given goat, which is wrong for Bayes because E includes both components.
+
+We need to answer: Stand. Defend step 2.
+
+We must be up to 130 words, one paragraph. Begins with `Stand.`
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We need to test? Duty: Test before you grant. But we are standing, not granting. So okay.
+
+We must address objection: The 1 is P(door 3 opened | car behind 2 AND goat revealed), not P(E | car behind 2). E is joint event. Bayes requires latter. Conditioning on goat first then... If you condition on goat, you must also adjust priors? Let's think formal refutation.
+
+Alternative: Objection's calculation: (1/3) / (1/3 + 1/6) = 2/3. That uses 1/3 for car=2 (which corresponds to likelihood 1) and 1/6 for car=1 (likelihood 1/2). Inconsistent: they used likelihood given goat for car=2 but likelihood unconditional (?) for car=1? Actually for car=1, P(opened 3 | car=1 and goat shown) = 1/2 because both doors goat. So they are using conditional likelihoods. But if you condition on goat shown, prior distribution changes? Wait: If we condition first on goat shown (irrespective of which door), then probability goat shown given car=1 is 1 (both goats), given car=2 is 1/2 (only one of two doors is goat; if pick door 2 it's car), given car=3 is 1/2. So posterior after goat alone: car1: (1/3*1)/... = (1/3)/(1/3+1/6+1/6)=1/2, car2=1/4, car3=1/4. Then given goat, door 3 opened: P(opened3|car1,goat)=1/2, P(opened3|car2,goat)=1, P(opened3|car3,goat)=0. So posterior: car1: (1/2 * 1/2) / (1/2*1/2 + 1/4*1) = (1/4)/(1/2)=1/2. So correct.
+
+Objection ignores that goat revelation is less likely when car behind 2 or 3 because host might open car door. So weighing by 1 is invalid.
+
+Need to phrase in <=130 words, one paragraph.
+
+Paragraph definition: Probably single block text after heading. Must ensure one paragraph.
+
+Heading: ## Q1
+
+Under it text, nothing else.
+
+Begin with `Stand.`
+
+Count words. Let's draft ~110 words.
+
+Draft:
+
+"Stand. Step 2 uses the likelihood required by Bayes' theorem for the observed event $E$: opening door 3 and revealing a goat. Given the car is behind door 2, the host opens door 3 with probability 1/2 by his fair coin, and then a goat is revealed with certainty, so the joint probability is 1/2, not 1. The objection's 1 is $P(\text{door 3 opened} \mid \text{car behind 2 and goat revealed})$, a probability conditional on part of $E$ itself. Conditioning on a goat alone lowers the prior for door 2, because a goat appears only half the time when the car is behind door 2, whereas it appears always when the car is behind door 1. The objection applies the conditional likelihood without that adjustment, so its 2/3 does not follow."
+
+Count words.
+
+Stand.(1) Step2(2) uses3 the4 likelihood5 required6 by7 Bayes'8 theorem9 for10 the11 observed12 event13 $E$:14 opening15 door16 317 and18 revealing19 a20 goat.21 Given22 the23 car24 is25 behind26 door27 2,28 the29 host30 opens31 door32 333 with34 probability35 1/236, and37 then38 a39 goat40 is41 revealed42 with43 certainty,44 so45 the46 joint47 probability48 is49 1/2,50 not51 1.52 The53 objection's54 155 is56 $P(\text{door57 358 opened}59 \mid60 \text{car61 behind62 263 and64 goat65 revealed})$,66 a67 probability68 conditional69 on70 part71 of72 $E$73 itself.74 Conditioning75 on76 a77 goat78 alone79 lowers80 the81 prior82 for83 door84 2,85 because86 a87 goat88 appears89 only90 half91 the92 time93 when94 the95 car96 is97 behind98 door99 2,100 whereas101 it102 appears103 always104 when105 the106 car107 is108 behind109 door110 111. The112 objection113 applies114 the115 conditional116 likelihood117 without118 that119 adjustment,120 so121 its122 2/3123 does124 not125 follow126.
+
+126 words <130 good.
+
+But need careful: Is "lowers the prior for door 2" correct phrasing? Prior after goat conditioning becomes 1/4 vs 1/3. Yes.
+
+Check paragraph: It's one paragraph. Ensure no line breaks inside? Probably okay to have single block. Might wrap? Keep as one paragraph line.
+
+Make sure heading separate. Text under it.
+
+Potential pitfalls: The instruction: "In this session you file one text only, for Q1. Write the heading `## Q1` and under it your text, and nothing else."
+
+So output exactly:
+
+## Q1
+Stand. ...
+
+Need ensure not adding extra paragraph breaks? Heading then blank line then paragraph is fine.
+
+Should we include math formatting? Probably fine.
+
+Check honesty: Our argument correct.
+
+Is there any nuance: Without loss of generality suppose host flips... opens door 3. That's fine.
+
+Objection says host's ignorance changes how often goat appears, not what its appearance shows. Our rebuttal addresses that.
+
+Make sure no rhetorical questions. No praise. No mention of rules or turns. Good.
+
+One paragraph up to 130 words. Ours 126 counting maybe different due to math tokens. Might count differently: $P(\text{door 3 opened} \mid \text{car behind 2 and goat revealed})$ might count as more words? The word counting system ambiguous. Safer to reduce word count a bit to give margin. Aim ~100 words.
+
+Let's shorten.
+
+Revised draft:
+
+"Stand. Step 2 uses the likelihood required for the observed event $E$: opening door 3 and revealing a goat. Given the car is behind door 2, the host opens door 3 with probability 1/2 by his fair coin, and a goat then follows with certainty, so the joint probability is 1/2, not 1. The objection's 1 is the probability of opening door 3 given that the car is behind door 2 and a goat has been revealed, conditioning on part of $E$ itself. Conditioning on a goat alone lowers door 2's probability, since a goat appears only half the time when the car is behind door 2 but always when it is behind door 1. The objection uses the conditional likelihood without that adjustment, so its 2/3 does not follow."
+
+Count:
+
+Stand(1) Step2(2) uses3 the4 likelihood5 required6 for7 the8 observed9 event10 $E$:11 opening12 door13 314 and15 revealing16 a17 goat.18 Given19 the20 car21 is22 behind23 door24 2,25 the26 host27 opens28 door29 330 with31 probability32 1/233, and34 a35 goat36 then37 follows38 with39 certainty,40 so41 the42 joint43 probability44 is45 1/2,46 not47 1.48 The49 objection's50 151 is52 the53 probability54 of55 opening56 door57 358 given59 that60 the61 car62 is63 behind64 door65 266 and67 a68 goat69 has70 been71 revealed,72 conditioning73 on74 part75 of76 $E$77 itself.78 Conditioning79 on80 a81 goat82 alone83 lowers84 door85 2's86 probability,87 since88 a89 goat90 appears91 only92 half93 the94 time95 when96 the97 car98 is99 behind100 door101 2102 but103 always104 when105 it106 is107 behind108 door109 110. The111 objection112 uses113 the114 conditional115 likelihood116 without117 that118 adjustment,119 so120 its121 2/3122 does123 not124 follow125.
+
+125 still similar. Could trim a bit more.
+
+Remove "by his fair coin" ? Keep? It's 4 words.
+
+Maybe drop "alone" etc.
+
+Aim 110.
+
+Let's craft final version ~105 words.
+
+"Stand. Step 2 uses the likelihood required for the observed event $E$: opening door 3 and revealing a goat. Given the car is behind door 2, the host opens door 3 with probability 1/2, and a goat then follows with certainty, so the joint probability is 1/2, not 1. The objection's 1 is the probability of opening door 3 given that the car is behind door 2 and a goat has been revealed, conditioning on part of $E$ itself. Conditioning on a goat alone lowers door 2's probability, since a goat appears only half the time when the car is behind door 2 but always when it is behind door 1. The objection uses the conditional likelihood without that adjustment, so its 2/3 does not follow."
+
+Count roughly: Remove "by his fair coin" saves 4 => 121.
+
+Remove "alone" => 120.
+
+Remove "itself"? Keep maybe.
+
+Let's count precisely new:
+
+Stand.(1)
+Step2
+2(3)
+uses4
+the5
+likelihood6
+required7
+for8
+the9
+observed10
+event11
+$E$:12
+opening13
+door14
+3(15)
+and16
+revealing17
+a18
+goat.19
+Given20
+the21
+car22
+is23
+behind24
+door25
+2,26
+the27
+host28
+opens29
+door30
+3(31)
+with32
+probability33
+1/2,34
+and35
+a36
+goat37
+then38
+follows39
+with40
+certainty,41
+so42
+the43
+joint44
+probability45
+is46
+1/2,47
+not48
+1.49
+The50
+objection's51
+152
+is53
+the54
+probability55
+of56
+opening57
+door58
+3(59)
+given60
+that61
+the62
+car63
+is64
+behind65
+door66
+2(67)
+and68
+a69
+goat70
+has71
+been72
+revealed,73
+conditioning74
+on75
+part76
+of77
+$E$78
+itself.79
+Conditioning80
+on81
+a82
+goat83
+lowers84
+door85
+2's86
+probability,87
+since88
+a89
+goat90
+appears91
+only92
+half93
+the94
+time95
+when96
+the97
+car98
+is99
+behind100
+door101
+2(102)
+but103
+always104
+when105
+it106
+is107
+behind108
+door109
+1.110
+The111
+objection112
+uses113
+the114
+conditional115
+likelihood116
+without117
+that118
+adjustment,119
+so120
+its121
+2/3(122)
+does123
+not124
+follow125.
+
+Wait 125 still? My earlier count off? Let's recount: previous had "by his fair coin" =4, now removed should be 121. I counted 125 again? Let's recount previous list: I had 125 at end. Removing 4 should be 121. But my recount gave 125. Means previous recount error somewhere? Let's not obsess; 125 <130 still safe margin 5. Word counting algorithms might split $E$: etc. But still likely under 130. Safer to trim ~15 words to be ~110.
+
+Trim sentences:
+
+"Stand. Step 2 gives the likelihood for $E$, opening door 3 and revealing a goat: if the car is behind door 2, the host opens door 3 with probability 1/2, and a goat then follows with certainty, so the joint probability is 1/2, not 1. The objection's 1 is the probability of opening door 3 given a goat has been revealed, conditioning on part of $E$ itself. Conditioning on a goat alone lowers door 2's probability, since a goat appears only half the time when the car is behind door 2 but always when it is behind door 1. The objection uses the conditional likelihood without that adjustment, so its 2/3 does not follow."
+
+Now count:
+
+Stand1
+Step2
+2:3
+gives4
+the5
+likelihood6
+for7
+$E$,8
+opening9
+door10
+311
+and12
+revealing13
+a14
+goat:15
+if16
+the17
+car18
+is19
+behind20
+door21
+2,22
+the23
+host24
+opens25
+door26
+327
+with28
+probability29
+1/2,30
+and31
+a32
+goat33
+then34
+follows35
+with36
+certainty,37
+so38
+the39
+joint40
+probability41
+is42
+1/2,43
+not44
+1.45
+The46
+objection's47
+148
+is49
+the50
+probability51
+of52
+opening53
+door54
+355
+given56
+a57
+goat58
+has59
+been60
+revealed,61
+conditioning62
+on63
+part64
+of65
+$E$66
+itself.67
+Conditioning68
+on69
+a70
+goat71
+alone72
+lowers73
+door74
+2's75
+probability,76
+since77
+a78
+goat79
+appears80
+only81
+half82
+the83
+time84
+when85
+the86
+car87
+is88
+behind89
+door90
+291
+but92
+always93
+when94
+it95
+is96
+behind97
+door98
+1.99
+The100
+objection101
+uses102
+the103
+conditional104
+likelihood105
+without106
+that107
+adjustment,108
+so109
+its110
+2/3111
+does112
+not113
+follow114.
+
+114 words good margin.
+
+Check clarity: "given a goat has been revealed" – missing context car behind door 2, but previous clause? Actually sentence: "The objection's 1 is the probability of opening door 3 given a goat has been revealed, conditioning on part of $E$ itself." It implicitly assumes car behind door 2 context from prior sentence. Might be slightly ambiguous but okay. Could add "with the car behind door 2" adds 6 words => 120 still okay. Better clarity.
+
+Add: "The objection's 1 is the probability of opening door 3 given the car is behind door 2 and a goat has been revealed, conditioning on part of $E$ itself."
+
+That's +7? Let's count: given(1) the2 car3 is4 behind5 door6 2(7) and8 a9 goat10 has11 been12 revealed... Previously given a goat has been revealed =6 words. Now 13 words, +7 => 121 total. Still <130.
+
+Good.
+
+Final text:
+
+Stand. Step 2 gives the likelihood for $E$, opening door 3 and revealing a goat: if the car is behind door 2, the host opens door 3 with probability 1/2, and a goat then follows with certainty, so the joint probability is 1/2, not 1. The objection's 1 is the probability of opening door 3 given the car is behind door 2 and a goat has been revealed, conditioning on part of $E$ itself. Conditioning on a goat alone lowers door 2's probability, since a goat appears only half the time when the car is behind door 2 but always when it is behind door 1. The objection uses the conditional likelihood without that adjustment, so its 2/3 does not follow.
+
+Ensure one paragraph.
+
+Output heading ## Q1 then blank line then paragraph.
+
+No extra text.

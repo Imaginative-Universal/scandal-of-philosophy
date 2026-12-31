@@ -1,0 +1,7 @@
+Write reply, up to 130 words, marker Stand.
+
+Point: IIA is satisfied vacuously, which is satisfaction, not failure. Also note Arrow's theorem for 3 alternatives holds; question fixes two. Also weak Pareto and IIA... Non-dictatorship. Concede the vacuity but argue a condition vacuously satisfied is satisfied.
+
+Also could note: even if one demanded IIA bite, with two alternatives no rule could fail, so no rule is excluded — but the question asks whether some rule satisfies all four, and majority does.
+
+Keep under 130 words.

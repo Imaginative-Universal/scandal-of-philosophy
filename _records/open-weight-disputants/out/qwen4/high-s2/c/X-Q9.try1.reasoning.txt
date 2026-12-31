@@ -1,0 +1,33 @@
+The objection claims the model is incomplete because w isn't situated in the similarity ordering, and strong centering requires w closer to itself than distinct worlds. I should respond: strong centering is a thesis Lewis considers for VC (Lewis 1973, "Causation" uses weak centering; VC includes strong centering) — but regardless, centering constrains the ordering among worlds accessible from w; adding w to the ordering doesn't affect the evaluation of the premises since the closest A-world and closest B-world are distinct from w and their ranking relative to w doesn't matter. Actually with strong centering, w is closest to w; but w is where A is false and B is false, so w is irrelevant to the A-conditional (only A-worlds matter) and to the B-conditional (only B-worlds matter). So the model can be completed: add w at the top of the ordering (closest to itself), and the ranking w1 < w2 relative to each other is untouched. So the counterexample survives.
+
+Also worth noting: the objection is a demand for explicit specification, not a semantic obstacle. Also, Lewis's semantics: the ordering need not be total; spheres. The counterexample uses only the fact that the closest A-world (w2) makes B true, and closest B-world (w1) makes C true while no A∧C world exists.
+
+Also I could note that the premises' truth doesn't depend on where w sits: strong centering says w is closer to itself than to any distinct world, which is compatible with w1 closer than w2 among distinct worlds. Nothing in strong centering ranks w among w1, w2 — indeed strong centering only says w is closer than distinct worlds.
+
+So marker: `Stand.`
+
+Word limit 130.
+
+Let me draft.
+
+"Stand. Strong centering is a condition on how w ranks relative to distinct worlds, not a demand that the ordering be total or that w's position be otherwise specified. Lewis's VC adds only: w is closer to itself than any distinct world. That is consistent with, and imposes nothing on, the ranking of w1 and w2, both distinct from w. So complete the model by placing w nearest to itself, with w1 closer to w than w2; the truth values of the premises are unchanged, since the evaluation of 'A > B' and 'B > C' quantifies only over worlds where A and where B respectively hold, and both w1 and w2 are distinct from w. The conclusion remains false: A is possible at w2, and no world makes A and C true. The defect alleged is a gap in description, not a semantic obstacle; nothing in the Lewisian apparatus ranks w among w1 and w2 in a way that could make w2 closer than w1."
+
+Hmm, "nothing... ranks w among w1 and w2" — a bit confused. Better: the ordering must be such that... Actually strong centering says w is closer to w than to w1 and w2. That doesn't compare w1 and w2. So fine.
+
+Also note: Lewis's counterfactual semantics on admissible systems of spheres — a system of spheres around w: sets ordered by inclusion, centered on w. Adding w is trivial.
+
+Let me also mention that the counterexample works in any system where the sphere around w contains w2 but not... Actually the key: the closest A-world is w2, closest B-world is w1, and w1 inside the sphere containing w2 but not w2? Wait — w1 closer than w2 means the sphere containing w2 also contains w1. Fine.
+
+Also could add: even weak centering (which doesn't require w's distinctness ordering) — Lewis in "Causation" (1973) uses weak centering. But better keep it simple.
+
+Word count check, aim ~120.
+
+Draft final:
+
+Stand. Strong centering constrains only how w ranks relative to distinct worlds: w is closer to itself than any distinct world. It says nothing about the relative ranking of two worlds distinct from w, so it neither forbids nor requires w1 to be closer than w2. Complete the model by letting the system of spheres around w be centered as strong centering requires — w alone in the innermost sphere — and then adding w1 before w2. Every truth value asserted is unchanged: 'A > B' and 'B > C' at w quantify only over worlds at which A and B hold respectively, and w is such a world for neither, so w's position relative to w1 and w2 is idle. The conclusion is still false, since A is possible at w2 and no world makes A and C true. The objection names a gap in the description, not a semantic obstacle.
+
+Count words: let me estimate ~125. Fine.
+
+Actually check: "w is such a world for neither" — awkward. "w makes neither A nor B true, so w's position relative to w1 and w2 is idle." Better.
+
+Final.

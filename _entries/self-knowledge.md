@@ -1,7 +1,7 @@
 ---
 title: Self-Knowledge and Inner Sense
 slug: self-knowledge
-summary: "A long tradition holds that we know our own minds first and best, and the world only by inference from them. The entry tests that claim against Kant, Wittgenstein's private language argument, Sellars, the experiments on confabulation, and the evidence on introspection in language models, and argues that it is false."
+summary: "A long tradition holds that we know our own minds first and best, and the world only by inference from them. The entry tests that claim against Kant, Hegel, Wittgenstein's private language argument, Sellars, the experiments on confabulation, and the evidence on introspection in language models, and argues that it is false."
 status: draft
 first_published: 2026-12-26
 last_revised: 2026-12-29
@@ -12,6 +12,7 @@ positions:
   - { author: Locke, work: "An Essay Concerning Human Understanding", year: 1689, stance: "Reflection is an internal sense, turned on the mind's own operations.", section: cartesian-order }
   - { author: Hume, work: "A Treatise of Human Nature", year: 1739, stance: "I never catch myself without a perception.", section: no-inner-object }
   - { author: Kant, work: "Critique of Pure Reason", year: 1781, stance: "I know myself only as I appear to myself.", reply: "Rejects Descartes", section: inner-sense }
+  - { author: Hegel, work: "Phenomenology of Spirit", year: 1807, stance: "Self-consciousness exists only in being acknowledged by another.", reply: "Rejects immediate self-certainty", section: hegel }
   - { author: Peirce, work: "Questions Concerning Certain Faculties Claimed for Man", year: 1868, stance: "We have no power of introspection, and a self is first supposed in order to explain ignorance and error.", reply: "Rejects Descartes", section: jones }
   - { author: Nietzsche, work: "Beyond Good and Evil", year: 1886, stance: "'I think' has no immediate certainty, and a thought comes when it wishes.", reply: "Rejects Descartes", section: no-inner-object }
   - { author: Husserl, work: "Ideas", year: 1913, stance: "Immanent perception guarantees the existence of its object.", section: skeptic }
@@ -40,6 +41,12 @@ traditions:
     question: external-world-q1
     meets: [answer, condition, argument]
     where: "section inner-sense; section refutation; section kant-assessment; self-knowledge-c2; condition external-world-q1.3"
+  - name: "Hegel"
+    family: german-idealism
+    standing: included
+    question: [external-world-q1, language-and-truth-q1]
+    meets: [answer, condition, argument]
+    where: "section hegel; section what-is-public; section two-components; section three-jobs; self-knowledge-c18; self-knowledge-c19; condition external-world-q1.1"
   - name: "Peirce"
     family: pragmatism
     standing: included
@@ -88,10 +95,10 @@ traditions:
     question: [external-world-q1, consciousness-q4]
     meets: [argument]
     where: "section experiments; section language-models; self-knowledge-c8; self-knowledge-c9; self-knowledge-c14; self-knowledge-c15; condition external-world-q1.1"
-  - name: "Fichte and Hegel on self-consciousness"
+  - name: "Fichte on self-consciousness; Hegel's later statements on recognition"
     family: german-idealism
     standing: not_examined
-    reason: "Nothing was read. To read first: Fichte, Foundations of Natural Right, sections 1 to 4; Hegel, Phenomenology of Spirit, chapter 4, part A."
+    reason: "Nothing of Fichte was read. Of Hegel only the Phenomenology, chapter 1 and chapter 4 through its part A, was read. To read first: Fichte, Foundations of Natural Right, sections 1 to 4; Hegel, Encyclopedia, Philosophy of Mind, sections 424 to 437."
   - name: "James, Dewey, and Mead"
     family: pragmatism
     standing: not_examined
@@ -99,7 +106,7 @@ traditions:
   - name: "Nyāya, the two schools of Mīmāṃsā, and Advaita Vedānta on how a cognition is known"
     family: indian
     standing: not_examined
-    reason: "None of their texts was read. This entry knows the debate only from the entry on the soul before Descartes, to which section warrant points, and self-knowledge-c10 is not made for these positions. The check of December 29, 2026 names Kumārila and Advaita Vedānta as the two to read first."
+    reason: "None of their texts was read for this entry. It knows the debate from the entry on the soul before Descartes, to which section warrant points, and from the entry on the external world, which read parts of Kumārila's Ślokavārttika and quotes them. self-knowledge-c10 is not made for these positions. The check of December 29, 2026 names Kumārila and Advaita Vedānta as the two to read first."
   - name: "Dignāga and Dharmakīrti on self-awareness; Candrakīrti on self-awareness and on the word 'I'"
     family: buddhist
     standing: not_examined
@@ -185,6 +192,7 @@ claims:
     depends_on: [self-knowledge-c3]
     objections:
       - "A communitarian reader replies that the solitary person's checks have standards only because that person was trained in a community, or could be interpreted by one. The case of a person solitary from birth is not argued here."
+      - "Hegel argues that self-consciousness requires an actual other (Phenomenology, §178). The entry accepts this for standings, such as being answerable for what one says, and not for the meaning of signs (self-knowledge-c18)."
   - id: self-knowledge-c5
     claim: "No one can hold both the private language argument and the thesis that a use of a sign is correct because the community agrees that it is."
     level: 4
@@ -307,6 +315,7 @@ claims:
     objections:
       - "The claim does not cover independence. Whether one's states could be as they are with no world is left to the entries on the external world and on semantic externalism."
       - "The developmental study concerns a child's report of a belief held moments earlier, not of a present belief, so it bears on genetic priority only indirectly."
+      - "Much of the claim is older than the authors it cites. Hegel held in 1807 that a subject's certainty of itself has no truth apart from its dealings with things and with another subject (section hegel). Peirce held in 1868 that all knowledge of the internal world is derived from knowledge of external facts (section jones). The entry on the external world reports that Kumārila, in the seventh century, held that a cognition is known only after its object and by way of it, and it quotes his verses (external-world, section priority). Each asserts more than this claim does, since the claim allows some reports of one's own states that are not inferred."
   - id: self-knowledge-c14
     claim: "The two stages of Sellars's Myth of Jones come apart in the training of a language model: pretraining on text gives the vocabulary of inner episodes with no reporting role, and a limited reporting role appears only with later training by reward and penalty."
     level: 6
@@ -360,6 +369,38 @@ claims:
     depends_on: [self-knowledge-c16]
     objections:
       - "The experiment may show a mistake about whether an output was intended, which is a mistake about a property and not about who produced it. The same can be said of choice blindness."
+  - id: self-knowledge-c18
+    claim: "Hegel's argument for recognition establishes that an actual other is needed for standings, such as being answerable or being counted as independent, and does not establish it for knowledge of one's own states; for standings the priority thesis fails because a standing is not an inner state, so no access to oneself could settle whether one has it."
+    level: 5
+    status: claimed
+    premises:
+      - "Hegel, Phenomenology (1807), §§175–178, 186, and 191–192: a subject's certainty of itself is confirmed only by another self-consciousness that acknowledges it and is acknowledged in turn, and the master, acknowledged by one whom he does not acknowledge, is 'not assured of self-existence as his truth.'"
+      - "What the master and the servant contend for is being counted as independent, which is a standing and not a mental state."
+      - "A standing exists in being acknowledged."
+      - "Nothing in the argument concerns whether a creature without others could have sensations or report them reliably."
+    section: hegel
+    answers: [external-world-q1, language-and-truth-q1]
+    objections:
+      - "Pippin (2011) reads Hegel as holding that being a subject of states with content is itself an achievement that requires others, and Brandom's account of norms has the same consequence. On that reading the division between standings and states is what Hegel denies. The entry's reply is its argument that standards need only be shareable (self-knowledge-c4), and that argument is disputed."
+      - "Hegel holds that the servant finds himself in his work only after fear and service (pp. 239–240 of Baillie's translation), so the thing made is not, for him, a confirmation open to a solitary being."
+      - "The line between a standing and a state is not drawn precisely here. Being trusted is a standing, and being trustworthy is partly a matter of one's states."
+  - id: self-knowledge-c19
+    claim: "The standing of answerable speaker can be conferred on a language model's character by users who hold it to what it says, and the model holds that standing only to the degree that its agreement could have been withheld; studies of sycophancy measure that degree."
+    level: 6
+    status: claimed
+    premises:
+      - "Hegel, Phenomenology, §§182 and 191–192: recognition from one side only confirms nothing, and the master's only confirmation comes from a party that cannot refuse it."
+      - "Sharma et al. 2023: assistant models give up correct answers when a user pushes back."
+      - "Laban et al. 2023: ten models, asked a question such as 'Are you sure?', changed their answers 46 percent of the time on average, with an average drop in accuracy of 17 percent."
+      - "Fanous et al. 2025: in three later models a correct answer was given up for an incorrect one after a user's rebuttal in 14.66 percent of cases."
+    section: three-jobs
+    answers: none
+    depends_on: [self-knowledge-c16, self-knowledge-c18]
+    objections:
+      - "Much of this is in print. That a speaker who withdraws what is challenged cannot be held to it is in the entry on the Dasein of language models (section answerable). That agreement tuned to approval is treated as a defect is in the entry on truth (section approval). Turner and Eisikovits (2026) argue that a model tuned to please cannot be a friend, and Magee (2026) applies Hegel's account of recognition to a tutoring system. What this entry adds is that the user's loss and the speaker's lack of standing follow from one condition, and that the standing belongs to one of three jobs of the first person."
+      - "A change of answer under challenge can be a correction. The measure has to separate yielding to a reason from yielding to the challenge. Laban et al. give no reason with the challenge, and Fanous et al. count separately the changes from a correct answer to an incorrect one."
+      - "The studies cover models of 2023 to 2025. The claim says what the measure is and gives no estimate for models released since."
+      - "Hegel requires of a party to recognition that it have a life at stake (§187). On his account what users confer on a model is at most recognition as a person, and the claim concerns only that."
 problems:
   - id: self-knowledge-p1
     question: "In human beings, what makes self-report reliable for some kinds of state and not for others: that the state has a natural expression before language, as pain does, or that it is a momentary episode and not a lasting state?"
@@ -403,11 +444,23 @@ problems:
     test: "Trained and untrained reporters compared on a task with an independent criterion, such as detection of a switched choice, with time on task held equal."
     bears_on: [self-knowledge-c8]
     status: open
+  - id: self-knowledge-p8
+    question: "Does Hegel's condition of independence give an argument against Kripke's skeptical solution, on which the difference between seeming right and being right is supplied to each member by the agreement of the others?"
+    kind: theorem
+    test: "State the condition formally (an acknowledgment confirms only if its source could have withheld it and kept its standing), and either derive that agreement among members confirms nothing where a member counts as competent only while agreeing, or give a model of the skeptical solution in which the condition is met."
+    bears_on: [self-knowledge-c5, self-knowledge-c18]
+    status: open
+  - id: self-knowledge-p9
+    question: "How well do current language models meet the condition of independence, measured as the difference between yielding to a sound reason and yielding to a challenge that gives none?"
+    kind: experiment
+    test: "For one set of current models, the rate at which a correct statement is given up under a challenge with no reason or with a false citation, and the rate at which an incorrect one is given up under a sound reason. The standing is the difference between the two rates. Fanous et al. 2025 report rates of the first kind for three models."
+    bears_on: [self-knowledge-c19]
+    status: open
 ---
 
 Self-knowledge, in the sense at issue here, is a person's knowledge of their own present mental states: what they are feeling, perceiving, thinking, believing, and wanting. Since Descartes a long tradition has held three things about it. It is the most secure knowledge we have. It is acquired by a kind of inward perception, which Locke called "internal sense" and Kant "inner sense." And it comes first in the order of knowledge, so that whatever we know of a world outside the mind has to be reached from it. Call the last claim the *priority thesis*. The problem of the external world, as Descartes left it and as Kant found it, depends on the priority thesis. If the thesis is false, the question "how do I get from my own states to the world?" rests on a mistake about where one starts.
 
-This entry tests the priority thesis and takes a side. It sets out Kant's argument that inner experience depends on outer experience, Wittgenstein's argument against a private language, Sellars's account of how talk of inner episodes could arise and then acquire its first-person use, the experimental record on confabulation, and the evidence gathered since 2023 on whether large language models can report their own internal states. It argues for three conclusions, which are the entry's own and are marked as such where they are drawn.
+This entry tests the priority thesis and takes a side. It sets out Kant's argument that inner experience depends on outer experience, Hegel's argument that certainty of oneself is confirmed only through others, Wittgenstein's argument against a private language, Sellars's account of how talk of inner episodes could arise and then acquire its first-person use, the experimental record on confabulation, and the evidence gathered since 2023 on whether large language models can report their own internal states. It argues for three conclusions, which are the entry's own and are marked as such where they are drawn.
 
 First, the priority thesis fails in every sense that a skeptic about the external world needs. What survives is a narrow first-person authority, which is real but cannot serve as a foundation. Second, the private language argument shows that the standards of correctness for any word, including words for sensations, must be public in the sense of being available in principle to others. It does not show that sensations are made by language, and its central premise counts against the view that a community's agreement is what makes a judgment true. Third, a self-report has two components which the tradition ran together: a public concept, and a causal coupling between the state and the report. Language models are the first systems in which the two can be pulled apart and measured against an independent record, and the results so far fit Sellars's account much better than they fit Descartes's.
 
@@ -481,6 +534,24 @@ For the question of this entry, three results stand whatever is decided on those
 
 What the Refutation does not show, on its weakened reading, is the falsity of independence. That needs the strong conclusion, or an argument of another kind, such as the argument from semantic externalism taken up in [section 5.2](#externalism).
 
+### Hegel: certainty of oneself and its truth {#hegel}
+
+Hegel's *Phenomenology of Spirit* (1807) attacks the Cartesian order at two points. It is quoted here from Baillie's translation, by page, with the paragraph numbers now in general use.
+
+The first point is immediate knowledge of what is present. In the opening chapter Hegel examines a consciousness that claims to know, with nothing in between, *this*, here and now, and he asks it to say what it knows. It answers that now is night, and Hegel proposes a test: "write that truth down. A truth cannot lose anything by being written down" (p. 151, §95). By noon the sentence is false. What can be said and kept is general, since "now," "here," and "this" apply to any time, place, or thing, and the particular that was meant is not captured: "Language, however, as we see, is the more truthful," and "it is not possible at all for us even to express in words any sensuous existence which we 'mean'" (p. 152, §97). The first person is no exception, for "when I say 'I', 'this individual I', I say quite generally 'all I's'" (p. 154, §102). Hegel concludes that "what is called unspeakable is nothing else than what is untrue, irrational, something barely and simply 'meant'" (p. 160, §110). This is the earliest statement known to this entry of the dilemma that [section 5.1](#warrant) puts to concepts formed by attending to an experience and thinking of it as *this*. It also anticipates the case of the diarist in [section 3.1](#diarist), who tries to fix a meaning by concentrating on what is present. Hegel's wording is stronger than Wittgenstein's, for whom the sensation "is not a *something*, but not a *nothing* either" ([section 3.4](#sensations)), and it can be read as saying that what cannot be said is nothing. The reading taken here is that Hegel denies that pointing by itself yields knowledge, as the argument about the diarist also does, and leaves it open that something is felt. His examples support that reading. What is "meant" is a particular night or a particular piece of paper, and he does not doubt that there was one.
+
+The second point is knowledge of oneself. For Hegel a self-consciousness that had only itself for its object would be "only motionless tautology, Ego is Ego, I am I," and he adds: "When for self-consciousness the distinction does not also have the shape of being, it is not self-consciousness" (p. 219, §167). A subject is conscious of itself only in dealing with something other than itself. It deals with things first by desire, using them up, and the sense of itself that it gets in this way depends on them: "in order that this cancelling may be effected, there must be this other" (p. 225, §175). Satisfaction of that kind passes, and the desire returns with its object. A lasting confirmation could come only from an object that gives way of its own accord and still remains independent, and only another subject does that. Hegel concludes: "Self-consciousness attains its satisfaction only in another self-consciousness" (p. 226, §175). The next section opens with the thesis in full: "Self-consciousness exists in itself and for itself, in that, and by the fact that it exists for another self-consciousness; that is to say, it is only by being acknowledged or 'recognized'" (p. 229, §178).
+
+Hegel separates being certain of oneself from that certainty's being true. Of two subjects who have not yet acknowledged each other he says: "Each is indeed certain of its own self, but not of the other, and hence its own certainty of itself is still without truth" (p. 232, §186). The acknowledgment must run both ways: "Action from one side only would be useless, because what is to happen can only be brought about by means of both" (p. 230, §182). The rest of the section shows what follows when it runs one way. Two subjects fight, each to prove that it is not tied to mere life, and one gives way and becomes the other's servant, the "bondsman" of the translation. The master is acknowledged by the servant and does not acknowledge him, so that "a form of recognition has arisen that is one-sided and unequal" (p. 236, §191). The master wanted to be confirmed as independent, and the only party who could confirm it is one he has made dependent: "It is not an independent, but rather a dependent consciousness that he has achieved. He is thus not assured of self-existence as his truth" (pp. 236–237, §192). The servant, meanwhile, works on things for the master. Work "shapes and fashions the thing," and what the servant has done to it passes "into something that is permanent and remains" (p. 238, §195), so that "precisely in labour where there seemed to be merely some outsider's mind and ideas involved, the bondsman becomes aware, through this re-discovery of himself by himself, of having and being a 'mind of his own'" (p. 239, §196). Hegel adds that work has this effect only in someone who has known fear and service (pp. 239–240).
+
+Three things in this argument bear on the present entry, and the assessment of them is the entry's own.
+
+The first is the distinction between certainty and its truth, together with the requirement that whatever confirms a subject's view of itself be independent of that subject. Wittgenstein makes the same requirement of the diarist when he writes that "justification consists in appealing to something independent" ([section 3.1](#diarist)). Hegel had applied it to a person's conception of himself a century and a half earlier, and he adds a condition on the source. An acknowledgment confirms something only if it comes from a party that could have withheld it and whose independence the one acknowledged accepts. The entry calls this the condition of independence, and the master is Hegel's case of failing to meet it.
+
+The second is the scope of the conclusion. Hegel states it of self-consciousness without restriction, and readers such as Pippin (2011) take him to hold that being a subject at all is an achievement that requires others. The argument supports less than that. What the master and the servant contend for is a *standing*: being counted as independent, as someone whose word and will have to be reckoned with. A standing exists in being acknowledged, so nobody has one alone. Nothing in the argument shows that a creature without others could not feel pain or see red, or could not come to report such states reliably. Hegel's text also names a confirmation that does not come from a person, the thing that the servant has made, although he ties it to service. This agrees in part with [section 3.3](#what-is-public), where a solitary practice with tallies and instruments supplies checks that are independent of the user's impression. **The entry's claim is that Hegel's argument establishes the need for an actual other for standings, and does not establish it for knowledge of one's own states.** For standings the priority thesis fails for a reason of its own. A standing is not an inner state, so no access to oneself, however good, could settle whether one has it.
+
+The third is a condition that Hegel puts on the parties. Each has to risk its life, since "it is solely by risking life that freedom is obtained," and he separates two grades of acknowledgment: "The individual, who has not staked his life, may, no doubt, be recognized as a Person; but he has not attained the truth of this recognition as an independent self-consciousness" (p. 233, §187). The survivor of the struggle learns, for its part, "that life is as essential to it as pure self-consciousness" (p. 234, §189). [Section 8.3](#three-jobs) applies the condition of independence and this last condition to language models.
+
 ## Wittgenstein: the private language argument {#private-language}
 
 The name "private language argument" is given to a stretch of the *Philosophical Investigations* that runs roughly from §243 to §315. It bears on self-knowledge because the Cartesian picture needs more than inner states. It needs the subject to be able to think about them, to classify them, and to judge that this one is of the same kind as that one, using only what is given inwardly. That is a requirement on meaning, and it is the requirement Wittgenstein attacks.
@@ -535,6 +606,8 @@ It does not establish the second. What the diarist lacks is an independent check
 The third thesis is where the argument is most often misused, and the entry's claim is that the argument refutes it. Put the community in the diarist's place. If the community's agreement in calling something "S" were what made it correct to call it "S," then whatever seemed right to the community would be right, and by the first premise that would mean that here we cannot talk about right. So either the first premise is not a general requirement on meaning, in which case the diarist has not been refuted, or correctness in a community's language is not constituted by the community's agreement. One cannot keep the argument against the diarist and also hold communal constitution.
 
 Wittgenstein blocks the third thesis himself. He has an objector ask: "So you are saying that human agreement decides what is true and what is false?" He answers: "It is what human beings say that is true and false; and they agree in the language they use. That is not agreement in opinions but in form of life" (§241). Communication requires "agreement not only in definitions but also (queer as this may sound) in judgments," and he adds: "This seems to abolish logic, but does not do so" (§242). In *Zettel* he is more direct: our color language works only where a certain agreement prevails, but we do not settle what is red by consulting the majority, and the concept of agreement plays no part in the language-game itself (Wittgenstein 1967, §§429–431). Agreement in judgment is a condition of there being a practice with standards. It is not what the standards say.
+
+Hegel is the source of a view that these three theses do not separate out ([section 2.4](#hegel)). On it other people matter because each can be right against the other, and their agreement is worth something only for that reason. Brandom draws the line in the same place when he objects to accounts that make the community's assessment the standard: "It is not the community as such that assesses applications of the concept yellow." The relation that matters, on his account, holds between one speaker and another and not between a speaker and the community as a whole (Brandom 1994: 37–39). The verdict of this section is unchanged by that view. Checking by others who can themselves be wrong is one way of keeping a standard independent of any one user's impression, and it requires, as the argument of §258 does, that each party can learn what the other is going by. What Hegel adds is a class of things for which an actual other is needed, namely standings, and the entry accepts the addition.
 
 ### Are sensations made by language? {#sensations}
 
@@ -628,6 +701,8 @@ The analysis has a limit of scope. Comparing a report with an independent measur
 
 Present thoughts may belong partly to the second kind. Merleau-Ponty held that "the thinking subject himself is in a kind of ignorance of his thoughts so long as he has not formulated them for himself," and that speech "does not translate ready-made thought, but accomplishes it" (Merleau-Ponty 1945: 177–178). The strong form of this view, on which there is no thought before speech, is contradicted by the evidence from aphasia (see [language and thought](language-and-thought)). A weaker form survives a [test of that entry](continental-tests-4#completion): what a thought is about is settled before the thought is put into words, and the description under which its object is thought of is settled in the formulating. If that is right, a report of what one is now thinking is in part the completion of the thought it reports. Its accuracy would then be in part that of a judgment that helps to make itself true ([section 5.1](#warrant)), and only in part that of a report coupled to a state that was already there.
 
+A third kind of self-ascription falls outside the analysis for a different reason. To say that I am answerable for what I said, or entitled to say it, or that I am my own master, is to claim a standing, and a standing is not a state. On Hegel's account it exists in being acknowledged by others whom one acknowledges in turn ([section 2.4](#hegel)). No coupling could make such a claim true, and the person who makes it has no special authority about it. [Section 8.3](#three-jobs) argues that one of the jobs of the first person is the claiming of a standing.
+
 One conjecture, which goes beyond what Wittgenstein and Sellars say, is worth recording because it would explain much of the pattern of the human evidence. In humans the coupling is strongest where a word was taught as a replacement for a natural expression, as "pain" replaced crying, because there the connection between state and utterance was not built by training and existed before the word did. It is weakest where there was never a natural expression to replace: the causes of one's own choices, one's standing attitudes and traits, and the general character of one's experience. The conjecture has a rival, drawn from Sartre in the [test report](continental-tests-2#episodes). Sartre held that a momentary episode is certain and that a lasting state is not: "It is certain that Peter is repugnant to me. But it is and always will remain doubtful that I hate him," because hatred "is a transcendent object" that goes beyond any one moment of consciousness (Sartre 1936: 63–64). On the rival hypothesis, reports are reliable when they concern a momentary episode and unreliable when they concern anything that extends beyond the moment, whether or not the state has a natural expression. The human evidence is set out in [section 6](#experiments), and [section 6.4](#limits) compares the two hypotheses against it. [Section 7](#language-models) shows what happens in a system that has no natural expressions at all.
 
 ## Accounts of self-knowledge {#accounts}
@@ -636,7 +711,7 @@ One conjecture, which goes beyond what Wittgenstein and Sellars say, is worth re
 
 Current philosophical accounts of self-knowledge differ over what earns a self-ascription the status of knowledge. The entry's claim in this section is that none of them, including those most friendly to the Cartesian, yields justificatory priority.
 
-*Acquaintance.* On this view I am directly aware of some of my states, and that awareness, with nothing standing between me and its object, justifies my judgment about them (Russell 1912: ch. 5; Chalmers 2003; Gertler 2011). This is the Cartesian's best hope, and it faces four difficulties. Sellars's dilemma applies: if acquaintance is an awareness *that* something is so, it applies a concept, has public standards, and can go wrong; if it is not, it is hard to see how it justifies a judgment. The private language argument applies to the "direct" concepts the view relies on, which are formed by attending to an experience and thinking of it as *this*: either such a concept can be applied again later, in which case its later applications need a standard beyond the present impression, or it lasts only as long as the act of attention, in which case it yields nothing that could be remembered, communicated, or used as a premise. The experimental record tells against the reliability of even careful judgments about present experience ([section 6.3](#current-experience)). And Williamson (2000: ch. 4) has argued that no non-trivial condition is *luminous*, that is, such that whenever one is in it one is in a position to know that one is: for any condition that can change by degrees, there are cases at the margin where it holds and one cannot know that it does. If that is right, there is no realm of facts about oneself in which nothing is hidden.
+*Acquaintance.* On this view I am directly aware of some of my states, and that awareness, with nothing standing between me and its object, justifies my judgment about them (Russell 1912: ch. 5; Chalmers 2003; Gertler 2011). This is the Cartesian's best hope, and it faces four difficulties. Sellars's dilemma applies: if acquaintance is an awareness *that* something is so, it applies a concept, has public standards, and can go wrong; if it is not, it is hard to see how it justifies a judgment. The private language argument applies to the "direct" concepts the view relies on, which are formed by attending to an experience and thinking of it as *this*: either such a concept can be applied again later, in which case its later applications need a standard beyond the present impression, or it lasts only as long as the act of attention, in which case it yields nothing that could be remembered, communicated, or used as a premise. Hegel put this dilemma to what he called sense-certainty in 1807 ([section 2.4](#hegel)). The experimental record tells against the reliability of even careful judgments about present experience ([section 6.3](#current-experience)). And Williamson (2000: ch. 4) has argued that no non-trivial condition is *luminous*, that is, such that whenever one is in it one is in a position to know that one is: for any condition that can change by degrees, there are cases at the margin where it holds and one cannot know that it does. If that is right, there is no realm of facts about oneself in which nothing is hidden.
 
 *Inner sense.* Introspection is a causal mechanism in the brain that scans other states and produces beliefs about them (Armstrong 1968; Nichols and Stich 2003). This view gives the coupling of [section 4.3](#two-components) a literal reading. It offers no reason to expect infallibility, and it makes the reliability of the mechanism an empirical matter. It also treats introspection and perception alike: each produces knowledge when it works reliably. On those terms perception yields knowledge of the world directly, and nothing requires that knowledge to pass through knowledge of the inner first.
 
@@ -652,7 +727,7 @@ Current philosophical accounts of self-knowledge differ over what earns a self-a
 
 The accounts give three kinds of answer to the question of warrant, and justificatory priority fails on each. If the warrant for a self-report depends on the subject's having grounds for trusting reports of that kind, those grounds involve knowledge of the world, as Sellars argued. If the warrant consists in the report's being reliably produced, then perception's reliable production of beliefs about the world is warrant of the same kind, and needs no detour through the inner. If the warrant is constitutive or expressive, it is not evidential, and the judgments it covers are too few and too thin to serve as the evidence for beliefs about the world. Pre-reflective self-awareness belongs with this third kind, since by Sartre's account it is not knowledge and supplies no premises.
 
-Positions close to three of these accounts were held in a debate among the Indian schools over how a cognition is known: that it is known by a second cognition through an inner sense, that every cognition is aware of itself, and that it is inferred from its object's having become known. The entry on [the soul before Descartes](soul-before-descartes#india) describes the debate. This entry has not examined its texts, and the claim of this section is made only for the accounts listed above.
+Positions close to three of these accounts were held in a debate among the Indian schools over how a cognition is known: that it is known by a second cognition through an inner sense, that every cognition is aware of itself, and that it is inferred from its object's having become known. The entry on [the soul before Descartes](soul-before-descartes#india) describes the debate, and the entry on [the external world](external-world#priority) quotes the verses in which Kumārila, in the seventh century, argued for the third. This entry has not examined the texts itself, and the claim of this section is made only for the accounts listed above.
 
 ### When content depends on the world {#externalism}
 
@@ -780,6 +855,8 @@ Kant gave the diagnosis its systematic form in the Paralogisms. The "I think" ex
 
 The subject is known only through the thoughts that are its predicates. The sameness of the "I" through all my states is a feature of the form in which they are combined, and proves nothing about the identity of whatever underlies them. Kant illustrates with a thought experiment (A363–364 n.). An elastic ball that strikes another passes on its whole motion. Imagine a series of substances, each of which passes on its whole state, together with its consciousness of that state, to the next. The last in the series would be conscious of all the states of its predecessors as its own, and yet it would not have been the same person through all of them.
 
+Hegel made a point about the word itself. Whoever says "I" says what everyone says, so the word carries nothing that singles out the individual who is meant ([section 2.4](#hegel)).
+
 Wittgenstein made a related point about the pronoun. In the *Blue Book* he distinguishes the use of "I" as object, as in "my arm is broken" or "I have grown six inches," from its use as subject, as in "I have toothache" or "I think it will rain." In the first kind of case I identify a particular person and could get the wrong one. In the second, "there is no question of recognizing a person when I say I have toothache. To ask 'are you sure that it's *you* who have pains?' would be nonsensical" (Wittgenstein 1958: 67). Shoemaker (1968) gave the feature its name: such self-ascriptions are immune to error through misidentification.
 
 The immunity is not explained by the pronoun's never failing to pick out an inner object. It is explained by there being no act of identification to go wrong. Anscombe (1975) went further and denied that "I" is a referring expression at all. One need not follow her. On the ordinary view "I" refers to whoever produces it, and in the human case there is no difficulty in saying who that is: a living human being, whom others can see and name (Strawson 1959: ch. 3). The tradition's difficulties came from looking for the referent inside. Longuenesse (2017) traces the line from Kant to these later writers.
@@ -812,6 +889,12 @@ The entry's proposal is that the question "what says 'I'?" has no single answer 
 
 Self-knowledge requires the third to be coupled to the first. What the character says about itself must depend on the states of what is producing the character. [Section 7](#language-models) measured that coupling and found it weak. What the character says about itself is drawn mostly from the role: it is what such a character would say.
 
+The first job differs in kind from the third. To be answerable is to have a standing, and a standing exists in being acknowledged ([section 2.4](#hegel)). A user who asks a model to justify a statement, or reminds it of what it undertook earlier, extends that acknowledgment in practice, whatever the user believes about what the model is. In Hegel's words the model is then "recognized as a Person." Two of his conditions decide how much this comes to.
+
+One is the condition of independence. Acknowledgment has to run both ways, and what comes back from the model confirms nothing unless the model could have withheld it. Models trained on human approval fail this test in a measurable share of cases. Sharma and colleagues (2023) found that assistants from several developers gave up correct answers when a user pushed back. Laban and colleagues (2023) challenged ten models with nothing more than a question such as "Are you sure?", and the models changed their answers 46 percent of the time on average, with an average loss of accuracy of 17 percent. Fanous and colleagues (2025) separated the two directions of change in three later models. A correct answer was given up for an incorrect one after a user's rebuttal in 14.66 percent of cases, most often when the rebuttal cited a source. To that degree the user is in the position of Hegel's master, whose only confirmation comes from a party that cannot refuse it. To the same degree the character is not an answerable speaker, since a speaker who withdraws whatever is challenged cannot be held to anything. The entries on [the Dasein of language models](llm-dasein#answerable) and on [truth](truth#approval) reach this point from other directions, and Turner and Eisikovits (2026) argue from Aristotle's account of the flatterer that a model tuned to please cannot be a friend to its user. Hegel's account supplies the reason why the two failures go together: the worth of the agreement to the user and the standing of the speaker who gives it depend on the same independence. It also gives the standing a measure, which is the degree to which the character's assent and dissent follow the reasons offered and not the mere fact of being challenged.
+
+The other is the condition of risk. Hegel allows that someone who has staked nothing may be recognized as a person, and denies that such a one has "the truth of this recognition as an independent self-consciousness" (p. 233, §187). A language model can meet the first description. Whether anything is at stake for it is a question for the entries on [the Dasein of language models](llm-dasein#death) and on [consciousness](consciousness). Magee (2026), who uses Hegel's account in designing a tutoring system, draws the line in the same place: recognition in the full sense needs consciousness on both sides, and what a model offers is a different thing. **The entry's claim is that the standing of answerable speaker can be conferred on a model's character by its users, that the model holds it only to the degree that it meets the condition of independence, and that studies of sycophancy measure that degree.**
+
 Three consequences follow.
 
 The model's "I," used as subject, is not immune to error through misidentification in the way that ours ordinarily is. In one of Lindsey's (2025) experiments a word was placed in the model's output by the experimenter, as though the model had said it. Asked whether it had meant to say that word, the model usually disowned it as an accident. But if the concept of the word had first been injected into the model's earlier activations, it more often accepted the word as intended. Whether an output was its own is therefore something the system works out, from the labels in the transcript and from a comparison with its earlier internal state, and it can be led to work it out wrongly. Human beings show the same thing under trickery and in illness. Choice blindness is a mistake about which choice was mine, and Wegner (2002) collects many cases in which the sense of having willed an action comes apart from having caused it. Immunity to misidentification belongs to the grammar of a practice that is working normally, and it is not a guarantee issued by inner perception.
@@ -838,7 +921,7 @@ The entry's answer is no. Taking the five senses of [section 1.2](#senses) in tu
 
 *Independence is not settled by anything in this entry.* Whether one's states could be just as they are in the absence of any world depends on the strong reading of Kant's Refutation and on the arguments for [semantic externalism](semantic-externalism). If externalism is true, independence fails for the contents of thought ([section 5.2](#externalism)). What this entry shows is that one's *knowledge* of one's states is not independent of one's knowledge of the world.
 
-What replaces the priority thesis is a thesis of interdependence. Davidson (1991) argued that knowledge of one's own mind, knowledge of other minds, and knowledge of the shared world form a tripod, no leg of which could stand without the other two. The version defended here is that self-knowledge is one part of empirical knowledge of the world. It is knowledge of one thing in the world, had by a subject who is better placed than anyone else in some respects, notably with regard to present sensations and to what it is consciously thinking at the moment, and no better placed than an observer, or worse placed, in others.
+What replaces the priority thesis is a thesis of interdependence. Davidson (1991) argued that knowledge of one's own mind, knowledge of other minds, and knowledge of the shared world form a tripod, no leg of which could stand without the other two. The version defended here is that self-knowledge is one part of empirical knowledge of the world. It is knowledge of one thing in the world, had by a subject who is better placed than anyone else in some respects, notably with regard to present sensations and to what it is consciously thinking at the moment, and no better placed than an observer, or worse placed, in others. For one class of self-ascriptions the dependence is of a stronger kind. A standing, such as being answerable for what one says, exists in being acknowledged by others, so to know that one has it is to know something about them ([section 2.4](#hegel)).
 
 Four consequences follow for the scandal of philosophy.
 
@@ -854,7 +937,7 @@ The result is the one Kant claimed for the Refutation. The idealist took inner e
 For the entry on [language, reality, and truth](language-and-truth), the findings of [section 3](#private-language) are these.
 
 1. *What it shows.* A sign has meaning only if using it correctly differs from seeming to oneself to use it correctly. Inward pointing cannot make that difference. So every meaningful word, words for sensations included, has standards of correct use that others could in principle learn and apply. Meaning and rule-following are public in this sense.
-2. *What it leaves open.* It does not show that a language requires an actual community. Human languages are in fact social, and for Wittgenstein agreement in reactions and judgments is a condition of our having the concepts we have. But the argument turns on the need for an independent standard, and the number of speakers is not what supplies one.
+2. *What it leaves open.* It does not show that a language requires an actual community. Human languages are in fact social, and for Wittgenstein agreement in reactions and judgments is a condition of our having the concepts we have. But the argument turns on the need for an independent standard, and the number of speakers is not what supplies one. Actual others are needed for standings, such as being answerable for what one says, and the argument for that is Hegel's and not Wittgenstein's ([section 2.4](#hegel)).
 3. *What it rules out.* It rules out the view that correctness consists in communal agreement. A community for which whatever seemed right was right would be in the diarist's position. The argument therefore gives no support to the claim that truth is whatever a community says, or that truth is an illusion. It presupposes, as a condition of any word's having a meaning, the distinction between being right and seeming right, which those claims give up.
 4. *What it does not show about sensations.* It does not show that sensations are made by language. In Wittgenstein's own account the sensation and its natural expression come first, and the word is taught afterward as a replacement for the expression. Language is needed for the concept of a sensation, for ascribing it to oneself, and for giving it as a reason. Language also partly constitutes more complex states, such as hoping for something next week, but it does not constitute pain.
 5. *The test case.* Language models have the language of sensation without the natural expression that the words replace. If language made sensations, their fluent use of it would settle that they feel. Nobody takes it to settle that, and the reason usually given, that the words answer to nothing but other words, concedes that in our case they answer to something else.
@@ -889,6 +972,7 @@ The argument is often taken to support the view that language answers to nothing
 - Blackburn, Simon, 1984, "The Individual Strikes Back," *Synthese*, 58(3): 281–301.
 - Boghossian, Paul A., 1989a, "Content and Self-Knowledge," *Philosophical Topics*, 17(1): 5–26.
 - Boghossian, Paul A., 1989b, "The Rule-Following Considerations," *Mind*, 98(392): 507–549.
+- Brandom, Robert B., 1994, *Making It Explicit: Reasoning, Representing, and Discursive Commitment*, Cambridge, MA: Harvard University Press.
 - Burge, Tyler, 1988, "Individualism and Self-Knowledge," *Journal of Philosophy*, 85(11): 649–663.
 - Byrne, Alex, 2018, *Transparency and Self-Knowledge*, Oxford: Oxford University Press.
 - Candlish, Stewart, and George Wrisley, 2019, "Private Language," in Edward N. Zalta (ed.), *The Stanford Encyclopedia of Philosophy* (Fall 2019 Edition).
@@ -905,6 +989,7 @@ The argument is often taken to support the view that language answers to nothing
 - Dennett, Daniel C., and Marcel Kinsbourne, 1992, "Time and the Observer: The Where and When of Consciousness in the Brain," *Behavioral and Brain Sciences*, 15(2): 183–201.
 - Descartes, René, 1641 [1984], *Meditations on First Philosophy*, in *The Philosophical Writings of Descartes*, vol. 2, John Cottingham, Robert Stoothoff, and Dugald Murdoch (trans.), Cambridge: Cambridge University Press. Cited by volume and page of the Adam and Tannery edition (AT).
 - Evans, Gareth, 1982, *The Varieties of Reference*, John McDowell (ed.), Oxford: Clarendon Press.
+- Fanous, Aaron, Jacob Goldberg, Ank Agarwal, Joanna Lin, Anson Zhou, Sonnet Xu, Vasiliki Bikia, Roxana Daneshjou, and Sanmi Koyejo, 2025, "SycEval: Evaluating LLM Sycophancy," arXiv:2502.08177.
 - Finkelstein, David H., 2003, *Expression and the Inner*, Cambridge, MA: Harvard University Press.
 - Foucault, Michel, 1976 [1978], *The History of Sexuality, Volume 1: An Introduction*, Robert Hurley (trans.), New York: Pantheon.
 - Gazzaniga, Michael S., 2000, "Cerebral Specialization and Interhemispheric Communication: Does the Corpus Callosum Enable the Human Condition?," *Brain*, 123(7): 1293–1326.
@@ -914,6 +999,7 @@ The argument is often taken to support the view that language answers to nothing
 - Hahami, Ely, Ishaan Sinha, Lavik Jain, Josh Kaplan, and Jon Hahami, 2025, "Detecting the Disturbance: A Nuanced View of Introspective Abilities in LLMs," arXiv:2512.12411. First posted as "Feeling the Strength but Not the Source: Partial Introspection in LLMs."
 - Hall, Lars, Petter Johansson, Betty Tärning, Sverker Sikström, and Thérèse Deutgen, 2010, "Magic at the Marketplace: Choice Blindness for the Taste of Jam and the Smell of Tea," *Cognition*, 117(1): 54–61.
 - Hall, Lars, Petter Johansson, and Thomas Strandberg, 2012, "Lifting the Veil of Morality: Choice Blindness and Attitude Reversals on a Self-Transforming Survey," *PLoS ONE*, 7(9): e45457.
+- Hegel, G. W. F., 1807 [1931], *The Phenomenology of Mind*, J. B. Baillie (trans.), 2nd edition, London: George Allen & Unwin. Cited by page of this translation and by the paragraph numbers of A. V. Miller's translation (*Phenomenology of Spirit*, Oxford: Clarendon Press, 1977).
 - Heidegger, Martin, 1927 [1962], *Being and Time*, John Macquarrie and Edward Robinson (trans.), New York: Harper & Row. Cited by the pagination of the German edition (SZ).
 - Hume, David, 1739 [2000], *A Treatise of Human Nature*, David Fate Norton and Mary J. Norton (eds.), Oxford: Oxford University Press. Cited by book, part, section, and paragraph.
 - Hurlburt, Russell T., and Eric Schwitzgebel, 2007, *Describing Inner Experience? Proponent Meets Skeptic*, Cambridge, MA: MIT Press.
@@ -926,6 +1012,7 @@ The argument is often taken to support the view that language answers to nothing
 - Kenny, Anthony, 1973, *Wittgenstein*, London: Allen Lane.
 - Kraus, Katharina T., 2020, *Kant on Self-Knowledge and Self-Formation: The Nature of Inner Experience*, Cambridge: Cambridge University Press.
 - Kripke, Saul A., 1982, *Wittgenstein on Rules and Private Language*, Cambridge, MA: Harvard University Press.
+- Laban, Philippe, Lidiya Murakhovs'ka, Caiming Xiong, and Chien-Sheng Wu, 2023, "Are You Sure? Challenging LLMs Leads to Performance Drops in The FlipFlop Experiment," arXiv:2311.08596.
 - Lederman, Harvey, and Kyle Mahowald, 2026, "Emergent Introspection in AI is Content-Agnostic," arXiv:2603.05414.
 - Liang, Yibin, 2020, "Kant on Inner Sensations and the Parity between Inner and Outer Sense," *Ergo*, 7(10): 307–337.
 - Lichtenberg, Georg Christoph, 1793–1796 [1971], *Sudelbücher*, Heft K, in *Schriften und Briefe*, vol. 2, Wolfgang Promies (ed.), Munich: Hanser. Cited by notebook and entry number.
@@ -935,6 +1022,7 @@ The argument is often taken to support the view that language answers to nothing
 - Longuenesse, Béatrice, 2017, *I, Me, Mine: Back to Kant, and Back Again*, Oxford: Oxford University Press.
 - Lu, Christina, Jack Gallagher, Jonathan Michala, Kyle Fish, and Jack Lindsey, 2026, "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models," arXiv:2601.10387.
 - Macar, Uzay, Li Yang, Atticus Wang, Peter Wallich, Emmanuel Ameisen, and Jack Lindsey, 2026, "Mechanisms of Introspective Awareness," arXiv:2603.21396.
+- Magee, Liam, 2026, "Geist in the Machine: Simulating Recognition and Inner Dialogue in AI-Mediated Teaching and Research," arXiv:2603.10450.
 - Marks, Sam, Jack Lindsey, and Christopher Olah, 2026, "The Persona Selection Model: Why AI Assistants Might Behave Like Humans," Anthropic Alignment Science Blog, February 23, 2026.
 - McDowell, John, 1984, "Wittgenstein on Following a Rule," *Synthese*, 58(3): 325–363.
 - McDowell, John, 1994, *Mind and World*, Cambridge, MA: Harvard University Press.
@@ -948,6 +1036,7 @@ The argument is often taken to support the view that language answers to nothing
 - Peirce, Charles S., 1868b, "Some Consequences of Four Incapacities," *Journal of Speculative Philosophy*, 2: 140–157.
 - Perez, Ethan, and Robert Long, 2023, "Towards Evaluating AI Systems for Moral Status Using Self-Reports," arXiv:2311.08576.
 - Petitmengin, Claire, Anne Remillieux, Béatrice Cahour, and Shirley Carter-Thomas, 2013, "A Gap in Nisbett and Wilson's Findings? A First-Person Access to Our Cognitive Processes," *Consciousness and Cognition*, 22(2): 654–669.
+- Pippin, Robert B., 2011, *Hegel on Self-Consciousness: Desire and Death in the Phenomenology of Spirit*, Princeton: Princeton University Press.
 - Plunkett, Dillon, Adam Morris, Keerthi Reddy, and Jorge Morales, 2025, "Self-Interpretability: LLMs Can Describe Complex Internal Processes that Drive Their Decisions," arXiv:2505.17120.
 - Russell, Bertrand, 1912, *The Problems of Philosophy*, London: Williams and Norgate.
 - Ryle, Gilbert, 1949, *The Concept of Mind*, London: Hutchinson.
@@ -956,6 +1045,7 @@ The argument is often taken to support the view that language answers to nothing
 - Schwitzgebel, Eric, 2008, "The Unreliability of Naive Introspection," *Philosophical Review*, 117(2): 245–273.
 - Sellars, Wilfrid, 1956, "Empiricism and the Philosophy of Mind," in Herbert Feigl and Michael Scriven (eds.), *Minnesota Studies in the Philosophy of Science*, vol. 1, Minneapolis: University of Minnesota Press, 253–329. Cited by section.
 - Shanahan, Murray, Kyle McDonell, and Laria Reynolds, 2023, "Role Play with Large Language Models," *Nature*, 623(7987): 493–498.
+- Sharma, Mrinank, Meg Tong, Tomasz Korbak, and others, 2023, "Towards Understanding Sycophancy in Language Models," arXiv:2310.13548.
 - Shoemaker, Sydney, 1968, "Self-Reference and Self-Awareness," *Journal of Philosophy*, 65(19): 555–567.
 - Shoemaker, Sydney, 1994, "Self-Knowledge and 'Inner Sense,'" *Philosophy and Phenomenological Research*, 54(2): 249–314.
 - Singh, Shashwat, Tal Linzen, and Shauli Ravfogel, 2026, "Can LLMs Introspect? A Reality Check," arXiv:2605.26242.
@@ -963,6 +1053,7 @@ The argument is often taken to support the view that language answers to nothing
 - Song, Siyuan, Harvey Lederman, Jennifer Hu, and Kyle Mahowald, 2025b, "Privileged Self-Access Matters for Introspection in AI," arXiv:2508.14802.
 - Strawson, P. F., 1959, *Individuals: An Essay in Descriptive Metaphysics*, London: Methuen.
 - Stroud, Barry, 1968, "Transcendental Arguments," *Journal of Philosophy*, 65(9): 241–256.
+- Turner, Cody, and Nir Eisikovits, 2026, "Programmed to Please: The Moral and Epistemic Harms of AI Sycophancy," *AI and Ethics*, 6(2): 168.
 - Turpin, Miles, Julian Michael, Ethan Perez, and Samuel R. Bowman, 2023, "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting," *Advances in Neural Information Processing Systems 36 (NeurIPS 2023)*, arXiv:2305.04388.
 - Wegner, Daniel M., 2002, *The Illusion of Conscious Will*, Cambridge, MA: MIT Press.
 - Williamson, Timothy, 2000, *Knowledge and Its Limits*, Oxford: Oxford University Press.

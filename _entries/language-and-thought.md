@@ -4,7 +4,7 @@ slug: language-and-thought
 summary: "Does thinking, or being conscious, depend on having a language? This entry sets out the evidence from aphasia, infancy, animals, brain imaging, cross-linguistic experiments, and inner speech. It argues that a public language is needed to acquire exact number, and probably the explicit understanding of belief, and supplies most of what people think about, but is neither the medium of thought nor a condition of consciousness."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - language-and-truth
@@ -15,10 +15,55 @@ related:
   - linguistic-turn
   - external-world
 positions:
+  - author: Plato
+    work: Theaetetus
+    year: -369
+    stance: "Thinking is the conversation that the soul holds with itself."
+    section: tradition
+  - author: Aristotle
+    work: On Interpretation
+    year: -350
+    stance: "Spoken words are symbols of mental experiences, which are the same for all."
+    section: tradition
+  - author: Vātsyāyana
+    work: Commentary on the Nyāya-sūtra
+    year: 450
+    stance: "A thing is apprehended before its name is learned, and the name is added to the apprehension."
+    section: tradition
+  - author: Bhartṛhari
+    work: Vākyapadīya
+    year: 480
+    stance: "No cognition occurs without the word, and the newborn has it from traces of earlier lives."
+    section: tradition
+  - author: Kumārila
+    work: Ślokavārttika
+    year: 660
+    stance: "Perception begins with an undefined cognition like that of the infant or the mute."
+    section: tradition
+  - author: Dharmakīrti
+    work: Nyāyabindu
+    year: 650
+    stance: "Conceptual thought is cognition fit to be joined to a word, and the newborn has it."
+    section: tradition
+  - author: Ibn Ṭufayl
+    work: Ḥayy ibn Yaqẓān
+    year: 1170
+    stance: "A man who grows up alone and without speech reaches science and the knowledge of God."
+    section: tradition
+  - author: Hobbes
+    work: Leviathan
+    year: 1651
+    stance: "Without words there is no reckoning of numbers and no truth or falsehood, though there is error."
+    section: tradition
   - author: Locke
     work: An Essay Concerning Human Understanding
     year: 1690
     stance: "Words are sensible marks of ideas."
+    section: tradition
+  - author: Condillac
+    work: An Essay on the Origin of Human Knowledge
+    year: 1746
+    stance: "Signs are needed to command attention and to have determinate ideas of numbers."
     section: tradition
   - author: Humboldt
     work: On Language
@@ -45,6 +90,11 @@ positions:
     year: 1934
     stance: "Inner speech is social speech turned inward."
     section: inner-speech
+  - author: Voloshinov
+    work: Marxism and the Philosophy of Language
+    year: 1929
+    stance: "Consciousness exists only in signs that arise between the members of a social group, among them gestures and images as well as words."
+    section: dilemma
   - author: Merleau-Ponty
     work: Phenomenology of Perception
     year: 1945
@@ -154,11 +204,172 @@ positions:
     year: 2026
     stance: "The language of thought is not natural language."
     section: network
+traditions:
+  - name: "Bhartṛhari and the grammarians' doctrine of the word"
+    family: indian
+    standing: included
+    meets: [answer, condition, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section dilemma; language-and-thought-c7; condition language-and-truth-q1.2"
+  - name: "Nyāya: Vātsyāyana on the definition of perception"
+    family: indian
+    standing: included
+    meets: [argument]
+    question: language-and-truth-q1
+    where: "section tradition; section ladder; language-and-thought-c11"
+  - name: "Mīmāṃsā: Kumārila on perception"
+    family: indian
+    standing: included
+    meets: [answer, condition]
+    question: language-and-truth-q1
+    where: "section tradition; condition language-and-truth-q1.1"
+  - name: "The Buddhist logicians Dharmakīrti and Dharmottara"
+    family: buddhist
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section tradition"
+  - name: "Ibn Ṭufayl"
+    family: islamic-jewish
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section tradition"
+  - name: "Hobbes"
+    family: early-modern
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section ladder; section error; language-and-thought-c8; language-and-thought-c12"
+  - name: "Locke and Condillac"
+    family: early-modern
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section language-deprivation; section ladder; language-and-thought-c12"
+  - name: "Humboldt"
+    family: german-idealism
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section tradition"
+  - name: "Nietzsche"
+    family: nineteenth-century
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section tradition; section consciousness-theories; language-and-thought-c6"
+  - name: "William James"
+    family: pragmatism
+    standing: included
+    meets: [argument]
+    question: language-and-truth-q1
+    where: "section language-deprivation"
+  - name: "The Course in General Linguistics, Benveniste, Lacan, and Derrida"
+    family: structuralism
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section tradition; section dilemma; language-and-thought-c7"
+  - name: "Vygotsky"
+    family: marxism
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section inner-speech"
+  - name: "Voloshinov on signs and consciousness"
+    family: marxism
+    standing: included
+    question: language-and-truth-q1
+    meets: [answer, argument]
+    where: "section tradition; section dilemma; language-and-thought-c7"
+  - name: "Heidegger, Merleau-Ponty, and Gadamer"
+    family: phenomenology
+    standing: included
+    meets: [answer, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section case; section kinds; section dilemma; section error; language-and-thought-c7"
+  - name: "Analytic philosophy from Wittgenstein and Sellars to Davidson, Fodor, Dennett, McDowell, Bermúdez, Carruthers, and Clark"
+    family: analytic
+    standing: included
+    meets: [answer, condition, argument]
+    question: language-and-truth-q1
+    where: "section tradition; section case; section dilemma; section error; language-and-thought-c9; language-and-thought-c11; condition language-and-truth-q1.1"
+  - name: "American linguistics: Whorf, and the experimental work on linguistic relativity that followed"
+    family: other
+    standing: included
+    meets: [answer]
+    question: language-and-truth-q1
+    where: "section tradition; section relativity; section direction; language-and-thought-c4; language-and-thought-c5"
+  - name: "Plato and Aristotle on thought and speech"
+    family: greek-hellenistic
+    standing: left_out
+    question: language-and-truth-q1
+    read: "Plato, Theaetetus 189e to 190a, Sophist 263d to 264b, and Philebus 38c to 39c, in Jowett's translation; Aristotle, On Interpretation, chapter 1, in Edghill's translation (1928)."
+    reason: "In these passages Plato identifies thinking with silent speech, and Aristotle makes speech the sign of thoughts that are the same for all. The entry has both answers in later forms: inner speech in Vygotsky and Carruthers, and words as marks of ideas in Locke. Neither passage rejects a condition of the question or gives an argument that the entry lacks. Section tradition cites them for the history of the question. Other works of theirs that bear on it were not read."
+  - name: "The Stoics on reason in thought and in speech; the ancient dispute over the reason of animals (Plutarch, Porphyry)"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Only an opponent's report was read: Sextus Empiricus, Outlines of Pyrrhonism I.62 to 78, in Patrick's translation (1899), from which section tradition takes two arguments. No Stoic text was read. To read first: the Stoic fragments on what can be said and on the impressions of rational animals, in Long and Sedley's collection; Porphyry, On Abstinence, book 3."
+  - name: "Later Nyāya, and the rest of Bhartṛhari's work"
+    family: indian
+    standing: not_examined
+    reason: "Of the Nyāya only Vātsyāyana on sūtra 1.1.4 was read, of Kumārila only verses 111 to 120 of the chapter on perception, and of Bhartṛhari only verses 1.118 to 1.130, with the commentary on 1.121 to 1.126, all in translation. To read first: Vācaspati Miśra and Jayanta Bhaṭṭa on the same sūtra; the first book of the Vākyapadīya entire (language-and-thought-p11)."
+  - name: "Dignāga; the Buddhist account of what words mean"
+    family: buddhist
+    standing: not_examined
+    reason: "Of the Buddhist logicians only Nyāyabindu I.4 and I.5 with Dharmottara's commentary were read, in Stcherbatsky's translation. To read first: Dignāga, Pramāṇasamuccaya, chapter 1, in Hattori's translation (1968); Śāntarakṣita, Tattvasaṅgraha, the chapters on perception and on the meaning of words, in Jha's translation (1937 to 1939)."
+  - name: "The debate between the grammarian al-Sīrāfī and the logician Mattā ibn Yūnus (Baghdad, 932); al-Fārābī"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. The debate bears on Benveniste's thesis in section tradition. To read first: the report of the debate in Margoliouth's translation (1905); al-Fārābī, Book of Letters."
+  - name: "Augustine on the inner word; Ockham on mental language"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Nothing was read. Augustine's account of learning to speak is known to the entry only from Wittgenstein's quotation of it. To read first: Augustine, On the Trinity, book 15; Ockham, Summa Logicae, part I, chapter 1."
+  - name: "The dispute over whether words exhaust meaning (the Zhuangzi, Wang Bi, Ouyang Jian); Mohist and Confucian writings on names"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. To read first: Zhuangzi, chapter 26; Wang Bi's essay on the images of the Book of Changes; Ouyang Jian's essay that words exhaust meaning."
+  - name: "Kagame on Bantu grammar and the categories of being; Hountondji's criticism of him"
+    family: african
+    standing: not_examined
+    reason: "Nothing was read. They bear on Benveniste's thesis in section tradition. To read first: Kagame, La philosophie bantu-rwandaise de l'être (1956); Hountondji, African Philosophy: Myth and Reality (1976, English 1983)."
+  - name: "Leibniz on thinking in symbols; Rousseau and Herder on the origin of language; Hegel"
+    family: [early-modern, german-idealism]
+    standing: not_examined
+    reason: "Nothing was read. To read first: Leibniz, New Essays, book 3; Rousseau, Discourse on Inequality, part 1; Herder, Treatise on the Origin of Language; Hegel, Encyclopedia, Philosophy of Mind, sections 458 to 464."
+  - name: "Max Müller and his critics; Bergson; Cassirer"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing was read. To read first: Müller, The Science of Thought (1887), with Galton's reply in Nature the same year; Bergson, Time and Free Will, chapter 2; Cassirer, The Philosophy of Symbolic Forms, volume 1."
+  - name: "Luria's studies of unschooled adults in Central Asia"
+    family: marxism
+    standing: not_examined
+    reason: "Nothing was read. Luria's studies bear on language-and-thought-p10. To read first: Luria, Cognitive Development (1976)."
+  - name: "Studies of literacy and schooling: Goody, Ong, Olson, and Scribner and Cole"
+    family: other
+    standing: not_examined
+    reason: "Nothing was read. They bear on language-and-thought-p10 and on the third variation of scope in section kinds. To read first: Scribner and Cole, The Psychology of Literacy (1981)."
+  - name: "Peirce and Mead"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. To read first: Peirce, Some Consequences of Four Incapacities (1868); Mead, Mind, Self, and Society (1934), part 2."
+  - name: "The ancient Near East and its scriptures"
+    family: ancient-near-east
+    standing: not_examined
+    reason: "Nothing was read. Hobbes's chapter on speech cites the naming of the animals and the Tower of Babel from Genesis, which the entry does not discuss."
+  - name: "Japanese and Korean philosophy; the Indigenous philosophies of the Americas and Latin American philosophy; feminist philosophy"
+    family: [japanese-korean, americas, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry, and no work was named as a candidate. Whorf's papers on Hopi are an outsider's description of a language and are not counted as Indigenous philosophy."
+
 claims:
   - id: language-and-thought-c1
     claim: "The question whether thought depends on language is six questions, and the evidence that has been taken to show that thinking consists in the use of language shows dependence of the developmental, content-supplying, or evidential kind."
     level: 5
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Dependence on language can be constitutive, developmental, augmentative, content-supplying, individuative, or evidential, as those terms are defined in the section. Evidential dependence includes a thinker's own reliance on formulating a thought in order to know what it is."
       - "The first three kinds predict different outcomes under loss, deprivation, interference, and variation. Individuative and evidential dependence predict none, because they are not claims about how thinking is carried out."
@@ -173,6 +384,7 @@ claims:
     claim: "In adults, causal, logical, arithmetical, spatial, and social reasoning do not consist in the use of a natural language or of the brain network that processes one."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Adults with severe aphasia perform within or near the range of controls on tests of causal reasoning, arithmetic, false belief, spatial reorientation, rule induction, and matrix reasoning (Varley and Siegal 2000; Varley et al. 2005; Apperly et al. 2006; Bek et al. 2010; Kean et al. 2026)."
       - "In healthy adults the language network responds little or not at all during arithmetic, deduction, algebra, advanced mathematics, the reading of computer code, categorization, reasoning about beliefs, and formal reasoning (Fedorenko et al. 2011; Monti et al. 2009, 2012; Amalric and Dehaene 2016; Ivanova et al. 2020; Benn et al. 2023; Shain et al. 2023; Kean et al. 2026)."
@@ -189,6 +401,7 @@ claims:
     claim: "Exact number beyond four and the explicit understanding of false belief are acquired only with the help of a public language and are retained when that language is lost."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Adult homesigners, and speakers of languages without number words, match and remember quantities above three or four only approximately (Spaepen et al. 2011; Gordon 2004; Frank et al. 2008; Pica et al. 2004; Pitt et al. 2022)."
       - "Signers whose language had few words for mental states failed false-belief tasks as adults and improved after acquiring the vocabulary, and adult homesigners fail such tasks (Pyers and Senghas 2009; Gagne and Coppola 2017)."
@@ -206,6 +419,7 @@ claims:
     claim: "Outside number, the effects of a speaker's particular language on perception and cognition are augmentative: they are small, they vary with the task, and they tend to disappear when the use of words during the task is prevented."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "The advantage in discriminating colors across a boundary in the viewer's vocabulary disappears under verbal interference and has failed to replicate (Kay and Kempton 1984; Winawer et al. 2007; Martinovic et al. 2020; Witzel and Gegenfurtner 2011; Brown et al. 2011)."
       - "Speakers of languages with different spatial vocabularies use the other group's strategy when the task calls for it (Li and Gleitman 2002; Li et al. 2011)."
@@ -220,6 +434,7 @@ claims:
     claim: "An experiment that compares speakers of two languages on stimuli specified independently of both languages cannot show that the speakers live in different worlds, because the comparison presupposes that the stimuli are the same for both groups."
     level: 1
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Every experiment on linguistic relativity presents both groups with stimuli specified in terms that belong to neither language, such as wavelengths or numbers of dots."
       - "A difference in response is a finding about the two languages only if the stimuli were the same for both groups."
@@ -232,6 +447,7 @@ claims:
     claim: "On present evidence, experience as such does not depend on language constitutively or developmentally, and the appearance that it does arises from the dependence of our evidence on verbal report."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "People with severe aphasia remain conscious, and Brother John remained conscious through spells in which he had neither outer nor inner speech (Lecours and Joanette 1980)."
       - "Infants of five months show the late brain response that marks conscious perception in adults (Kouider et al. 2013), and crows have neurons whose activity follows what the bird reports seeing (Nieder et al. 2020)."
@@ -247,24 +463,30 @@ claims:
     claim: "No reading of 'language' makes it both true that thought and experience are constituted by language and true that the language in question is communal."
     level: 4
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "If 'language' means a public language, the thesis predicts that thought and experience are absent where a public language is absent, and the prediction fails for people with aphasia, homesigners, infants, and animals."
       - "If 'language' is widened to any system of differing marks related by rules, as Derrida widens 'writing' to the genetic program (1967 [1976: 9]), the thesis covers the representational systems of infants and of solitary animals, which are not communal or cultural."
       - "If thought is defined as participation in a social practice of giving and asking for reasons, the thesis is true by definition, explains nothing about the creatures it excludes, and has to count a person with severe aphasia as a thinker on the strength of a practice in which he can no longer take part."
       - "If the thesis is weakened to the claim that a public language forms the adult mind, it holds for a short list of capacities and fails for the capacities that infants and animals have."
       - "If what depends on a communal language is narrowed to having a world as against an environment (Gadamer, *Truth and Method*, p. 441 of the 2004 printing), the thesis is a developmental claim. On the evidence so far it holds for the acquisition of the explicit understanding that a belief may be false, which adults keep when language is lost, and it fails for the states of infants, animals, and homesigners that concern what is absent and are revised on evidence (language-and-thought-c8; language-and-truth-c38)."
+      - "If 'language' is widened only as far as signs that arise between the members of a social group, gestures and images included (Voloshinov 1929 [1986: 12–13]), homesigners and people with aphasia who still gesture are no longer counterexamples, and the thesis predicts that states which can be correct or mistaken are absent before any sign for their content has been exchanged. The prediction fails for the expectations of young infants and the memories of jays (language-and-thought-c8), unless those states are classed as physiological acts without consciousness, which is the definitional reading again."
     section: dilemma
     depends_on: [language-and-thought-c2, language-and-thought-c12, language-and-thought-c8]
     objections:
       - "An inferentialist can reply that a person with aphasia still occupies a position in the practice, since others go on treating him as answerable for what he does. Whether that is enough is not settled here."
       - "A defender may hold that the representational systems of infants and animals are shared across a species and so are communal in an extended sense. The entry has not examined this reading."
-      - "Four of the five readings are the ones found in the literature surveyed, and the fifth, Gadamer's, was proposed in a test of the entry (continental-tests-4#whorf-gadamer). No proof is given that there is no sixth."
+      - "Four of the six readings are the ones found in the literature first surveyed. The fifth, Gadamer's, was proposed in a test of the entry (continental-tests-4#whorf-gadamer), and the sixth, Voloshinov's, was pointed out by the entry on language and truth (language-and-truth-c48) while this entry still listed him as not examined. The first survey therefore missed two readings, and no proof is given that there is no seventh."
+      - "Against the sixth reading the claim rests on infants and animals alone, since homesigners and most people with aphasia keep signs in Voloshinov's sense. A defender can deny that an infant's expectation or a jay's memory is experience, and studies of looking time do not show that the infant's state is conscious. The entry's answer is the indirect evidence of section 5.2 (language-and-thought-c6)."
       - "The answer to the fifth reading takes having a world to be the freedom to stand back from what is present, which is the test report's reading of Gadamer. The entry has not read the pages, and a reader of Gadamer may hold that having a world is more than that."
+      - "Bhartṛhari can be read as holding both things together. Every cognition involves the word, the newborn's included, and the commentary derives the newborn's latent word from the use of words in earlier lives (Vākyapadīya 1.121 to 1.123, in Pillai's translation, with the commentary in Iyer's). The section replies that such a word is not the language of any community to which the child yet belongs, and the entry on language and truth reads it as a word that no community made and that has no beginning (language-and-truth-c45). Whether that reply meets his position depends on a reading of the text that this entry could not check (language-and-thought-p11)."
       - "Whether Derrida's and Lacan's widened notions apply, by their own statements, to systems that are not communal is a textual question (language-and-thought-p5)."
+    denied_by: "V. N. Voloshinov, Marxism and the Philosophy of Language (1929), in Matejka and Titunik's translation (1986), holds a position that the claim rules out. He takes consciousness to be constituted by signs and the signs to be communal: 'Consciousness takes shape and being in the material of signs created by an organized group in the process of its social intercourse' (p. 13), and 'Signs can arise only on interindividual territory' (p. 12). No living author has been matched."
   - id: language-and-thought-c8
     claim: "The contrast between how things are and how a creature takes them to be is not a product of linguistic practice, because infants and animals without language are in states that can fail to fit the world and that are revised when they fail."
     level: 1
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Looking-time experiments yield results only because infants look longer at outcomes that do not fit a state they were in (Baillargeon 1987; Wynn 1992)."
       - "A state that is formed by perception, persists when its object is hidden, guides several kinds of action, and is revised when an outcome goes against it represents things as being a certain way."
@@ -275,11 +497,13 @@ claims:
       - "A follower of Davidson can deny that these states have truth conditions, on the ground that nothing fixes their content finely enough. The entry replies that a coarse content can still be correct or incorrect. It does not show what kind of dependence on language fine-grained content has (language-and-thought-p9)."
       - "The marks that separate a representing state from the setting of a thermostat are given as a list. The entry offers no criterion that says why those marks are sufficient."
       - "It may be replied that the thesis that truth is an illusion concerns the concept of truth and not the fact of error. In that case this claim leaves the thesis standing, and language-and-thought-c9 bears on it instead."
+      - "The claim is in print in outline. Hobbes (1651, ch. 4) held that where there is no speech there may be error, as when a creature expects what does not happen. He also held that truth and falsehood belong only to speech, so he would deny that the wordless state is true or false, a question that the wording of this claim leaves open and that section error answers against him."
       - "The early Heidegger agrees for human beings: assertion rests on a dealing with things in which they are already taken as something (*Being and Time*, SZ 156–158). He does not extend the point to animals, and the later Heidegger is usually read, as Gadamer is, as holding that things are open as things only in language. Gadamer's thesis is examined under language-and-thought-c7 and in language-and-truth-c38. The entry does not judge the later Heidegger (continental-tests-4#tacit-cogito)."
   - id: language-and-thought-c9
     claim: "Davidson's premise that having beliefs requires having the concept of belief is refuted by surprise in infants and animals, and his premise that the concept of belief requires language is supported as a claim about development."
     level: 2
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Davidson (1982) rests the first premise on two claims: that belief requires the capacity for surprise, and that surprise requires awareness of a contrast between what one believed and what is so."
       - "Infants and animals without language show the behavioral and physiological signs of surprise."
@@ -295,6 +519,7 @@ claims:
     claim: "Large language models show the converse of the dissociation found in aphasia, and their internal representations are not tied to any one language, so the case most favorable to the view that thinking is carried out in a public language does not support that view."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "In the models, command of linguistic form can be distinguished from other capacities, and it is acquired earlier in training (Mahowald et al. 2024; AlKhamissi et al. 2025)."
       - "Models trained on many languages represent inputs with the same meaning in similar ways whatever the language, and features shared across languages have been traced in one model (Wu et al. 2025; Lindsey et al. 2025)."
@@ -307,12 +532,14 @@ claims:
     claim: "Learning a first language requires capacities that are not linguistic, so no account on which all thought is acquired through language can be correct."
     level: 1
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "To learn a word, a child must form some idea of what the speaker is attending to and talking about."
       - "Infants track objects and approximate quantities, and share attention with adults, before they produce words (Carey 2009; Tomasello 1999)."
       - "Fodor (1975): learning a language involves forming and testing hypotheses about what its expressions mean."
     section: ladder
     objections:
+      - "The claim is not new. The argument from learning is Fodor's (1975), and the premise that a thing is apprehended before its name is learned was argued by Vātsyāyana in his commentary on Nyāya-sūtra 1.1.4, about the fifth century."
       - "The argument does not establish Fodor's conclusion that the prior system is itself a language of thought."
       - "A defender can decline to call the prior capacities thought, which is the definitional reading considered under language-and-thought-c7."
       - "Wittgenstein's objection to Augustine (1953: §§28–32) is that pointing does not fix what a word means unless a practice is already in place. The entry does not answer that objection."
@@ -320,6 +547,7 @@ claims:
     claim: "Exact number beyond four is acquired only with the help of a public language. The studies so far support, and do not establish, that the explicit understanding of false belief is likewise acquired only by people who have a language. Both capacities are retained when language is lost."
     level: 6
     status: claimed
+    answers: language-and-truth-q1
     premises:
       - "Adult homesigners, and speakers of languages without number words, match and remember quantities above three or four only approximately (Spaepen et al. 2011; Gordon 2004; Frank et al. 2008; Pica et al. 2004; Pitt et al. 2022)."
       - "Deaf children whose access to a language is delayed are delayed in passing false-belief tests, on tasks that need almost no language as well as on verbal ones, and vocabulary and the grammar of complement clauses predict success (Peterson and Siegal 1995; Woolfe et al. 2002; Schick et al. 2007). Training on the sentence forms improves children's performance (Hale and Tager-Flusberg 2003; Lohmann and Tomasello 2003)."
@@ -327,7 +555,11 @@ claims:
       - "None of four adult homesigners passed either of two false-belief tasks (Gagne and Coppola 2017)."
       - "Adults with severe aphasia calculate exactly and pass first-order and second-order false-belief tasks (Varley et al. 2005; Varley and Siegal 2000; Apperly et al. 2006)."
     section: ladder
+    replaces: language-and-thought-c3
+    gave_up: "That the explicit understanding of false belief is acquired only with the help of a public language. language-and-thought-c3 asserted this without qualification, and the claim now says only that the studies so far support it and do not establish it. The objection that led to the change is recorded under language-and-thought-c3."
+    denied_by: "Butterworth, Reeve, Reynolds, and Lloyd (2008, abstract) deny the first sentence as the premises understand it, that exact number waits on the number words of a language: \"children who are monolingual speakers of two Australian languages with very restricted number vocabularies possess the same numerical concepts as a comparable group of English-speaking indigenous Australian children.\" The entry can name nobody who denies the second sentence as it is now worded, or the third."
     objections:
+      - "The first sentence is in print since the seventeenth century as a thesis. Hobbes (1651, ch. 4), Locke (1690, II.xvi.5–7), and Condillac (1746, part I, section 4, ch. 1) held that numbers cannot be reckoned without names or signs, and the experiments cited in the premises are the work of their authors. What the claim adds is the conjunction with the third sentence. Condillac's version, which speaks of signs in general, is untouched by that sentence, because the patients who calculate use written numerals (language-and-thought-p2)."
       - "In the study of the homesigners, three of six first-cohort signers with about ten years of schooling passed one false-belief task and one of six the other, and four and three of eight unschooled hearing adults passed (Gagne and Coppola 2017). Having a language is therefore not sufficient, and the homesigners' failure may be due to the lack of schooling or of talk about what people think (language-and-thought-p10)."
       - "Gagne and Coppola report that five of the six first-cohort signers had not improved in ten years on tasks of the kind they used. The improvement reported by Pyers and Senghas 2009 was on a different task and was partial. The entry has not examined why the two kinds of task differ."
       - "The homesigners passed a test with an outdated photograph, so what they lack is specific to belief, and their failure on the belief tasks may reflect the demands of those tasks."
@@ -396,6 +628,12 @@ problems:
     test: "The false-belief tasks of Gagne and Coppola 2017 and a task that needs no instruction in words, given to adult homesigners, to unschooled and schooled hearing adults from the same communities, and to adults who learned a full sign language late, in groups large enough to compare statistically. If unschooled speakers pass where homesigners fail, the lack of a language is the cause. If the two groups do not differ, it is not shown to be."
     bears_on: [language-and-thought-c12]
     status: open
+  - id: language-and-thought-p11
+    question: "Does section 1.1 state the four Indian positions correctly, and in particular does 'the word' in Bhartṛhari name speech among people or a principle prior to it?"
+    kind: textual
+    test: "A reader of Sanskrit, or of the scholarly literature, which this entry has not consulted, checks the four attributions against the first book of the Vākyapadīya with its commentary, Vātsyāyana and Vācaspati Miśra on Nyāya-sūtra 1.1.4, verses 111 to 120 of the chapter on perception in the Ślokavārttika, and the first chapter of the Nyāyabindu with Dharmottara's commentary. The entry read only the passages named, in the translations of Pillai, Iyer, Jha, and Stcherbatsky."
+    bears_on: [language-and-thought-c7, language-and-thought-c11]
+    status: open
 ---
 
 Does a creature need a language in order to think? Does it need one in order to be conscious? A long line of philosophers has answered yes to the first question, and some have answered yes to both. The *Course in General Linguistics* published under Saussure's name says that thought without language is "a vague, uncharted nebula." Sellars held that all awareness of kinds and facts "is a linguistic affair." Davidson argued that a creature that cannot interpret speech has no beliefs. The thesis examined in the entry on [language and truth](language-and-truth), that language is the ground of consciousness as well as of reality, needs the answer to be yes in the strongest sense: thinking and experiencing would have to consist in the use of a communal system of signs.
@@ -410,7 +648,7 @@ The classification of [section 1.3](#kinds), the tests of [section 1.4](#tests),
 
 ### Who has held it {#tradition}
 
-The claim has been made in at least four traditions, which seldom cite one another.
+Since about 1800 the claim has been made in at least four traditions, which seldom cite one another. Both the claim and the opposition to it are much older, and the older debates are described at the end of this section.
 
 The first is the tradition of the sign. Wilhelm von Humboldt called language "the formative organ of thought" (1836 [1988: 54]). The *Course in General Linguistics*, which two colleagues compiled after Saussure's death from students' notes of his lectures, gave the idea the form in which the twentieth century received it:
 
@@ -428,13 +666,21 @@ Gadamer rejected the conclusion that is usually drawn from Whorf. He granted tha
 
 The third tradition is analytic. Wittgenstein criticized Augustine's account of learning to speak for describing the matter "as if the child could already think, only not yet speak" (1953: §32), and remarked that when a person thinks in language, "the language is itself the vehicle of thought" (§329). Sellars defended a "psychological nominalism" on which "all awareness of sorts, resemblances, facts, etc., … is a linguistic affair" (1956: §29). Davidson argued in two steps that only a speaker can believe anything: to have a belief one must have the concept of belief, and to have the concept of belief one must have a language (1975; 1982). Malcolm (1972) allowed that a dog may think that a cat has gone up a tree, and denied that the dog has the thought. McDowell (1994) holds that human experience is conceptual through and through, and that the conceptual capacities it draws on come with initiation into a first language.
 
-The fourth tradition is psychological. Vygotsky (1934) proposed that thought and speech have separate roots in the child and merge in the second year, after which speech, turned inward, becomes the instrument of thinking. Dennett (1991; 1996) argued that the human mind is in large part a product of the habits that language installs. Carruthers (1996; 2002) argued first that conscious propositional thinking is carried out in inner speech, and later that language is the format in which the outputs of separate mental systems are combined. Spelke (2003) proposed, from inside the study of infant cognition, that natural language is what allows children to combine the outputs of otherwise separate "core" systems. Clark (1998; 2006) defended a weaker thesis, which has lasted better: words are tools, and a mind equipped with them can solve problems that the bare brain cannot.
+The fourth tradition is psychological. Vygotsky (1934) proposed that thought and speech have separate roots in the child and merge in the second year, after which speech, turned inward, becomes the instrument of thinking. Voloshinov (1929), writing in the Soviet Union in the same years, made the stronger claim that consciousness exists only in signs that arise between the members of a social group, among which he counted gestures and images as well as words ([section 7.3](#dilemma)). Dennett (1991; 1996) argued that the human mind is in large part a product of the habits that language installs. Carruthers (1996; 2002) argued first that conscious propositional thinking is carried out in inner speech, and later that language is the format in which the outputs of separate mental systems are combined. Spelke (2003) proposed, from inside the study of infant cognition, that natural language is what allows children to combine the outputs of otherwise separate "core" systems. Clark (1998; 2006) defended a weaker thesis, which has lasted better: words are tools, and a mind equipped with them can solve problems that the bare brain cannot.
 
 Opposed to all of these is the older view that words are the outward signs of thoughts that exist without them (Locke 1690: III.ii). Its modern form is the hypothesis of a language of thought, an inner code that is not any spoken language. Fodor (1975) argued that learning a first language is itself a feat of thinking, which therefore cannot depend on the language being learned. Pinker (1994) popularized the view. Its current empirical statement is the claim of Fedorenko, Piantadosi, and Gibson (2024) that language is "primarily a tool for communication rather than thought."
 
 Some of the authors who are cited for the dependence of thought on language also set limits to it. Nietzsche wrote that "the thinking that rises to consciousness is only the smallest part of all this—the most superficial and worst part—for only this conscious thinking takes the form of words, which is to say signs of communication" (1887 [1974]: §354). In *Being and Time* Heidegger treated assertion as derived from a dealing with things in which they are already taken as something: "Assertion is not a free-floating kind of behaviour which, in its own right, might be capable of disclosing entities in general in a primary way: on the contrary it always maintains itself on the basis of Being-in-the-world" (1927 [1962]: 156, in the pagination of the German edition). Merleau-Ponty argued that speech completes thought, as the next section reports, and he wrote in the same work that "consciousness is never subordinated to any empirical language" (1945 [1962: 403]). Sections [5.1](#consciousness-theories), [7.2](#ladder), and [7.4](#error) return to these three.
 
 Chomsky's position does not fit this division. He has long held that language is primarily an instrument of thought and only secondarily a means of communication (Berwick and Chomsky 2016), and the reply to Fedorenko and her colleagues from that quarter restates the position (Watumull 2024). But language in Chomsky's sense is a computational system inside the individual and not a communal institution. The two parties therefore do not divide as the parties to the dispute over linguistic idealism do, a point taken up in [section 7.3](#dilemma).
+
+The older debates begin in Greece. Plato has Socrates describe thinking as "the conversation which the soul holds with herself in considering of anything" (*Theaetetus* 189e), and the visitor from Elea in the *Sophist* says that thought is "the unuttered conversation of the soul with herself" (263e; both in Jowett's translation). For Aristotle speech is the sign of a thought that does not vary with it. "Spoken words are the symbols of mental experience," he wrote at the beginning of *On Interpretation*, and although people do not all make the same speech sounds, "the mental experiences, which these directly symbolize, are the same for all" (16a3–8, in Edghill's translation). The view is found again in Locke, and it denies in advance what Whorf would assert. The Stoics, as their critic Sextus Empiricus reports them, distinguished reasoning in thought from reasoning in speech and counted animals as irrational. Sextus replied with two arguments that return in this entry as experiments. One is an example that he credits to the Stoic Chrysippus himself: a dog that comes to a meeting of three roads and finds no scent on two of them "presses forward quickly in the third without scenting it," which is an inference by exclusion of the kind now tested in infants ([section 3.1](#infants)). The other concerns reasoning in speech: "let it be supposed that a man is dumb, no one would say that he is consequently irrational" (*Outlines of Pyrrhonism* I.69 and I.73, in Patrick's translation). [Section 2](#loss) reports what happens when the supposition is realized.
+
+A debate in India between about the fifth and the eighth centuries turned on the same two cases, the infant and the person who cannot speak. The grammarian Bhartṛhari held that "in this world no comprehension is possible except as accompanied by speech. All knowledge shines as permeated by speech" (*Vākyapadīya* 1.123, in Pillai's translation). He provided for the infant: even a boy knows what to do in a situation, "having in him the accumulated experience of the past," and a newborn's first movements of the breath and of the organs of speech "would not be possible but for verbal imagination" (1.121–122). The commentary transmitted with the verses explains that children have "the residual traces of their use of words in their former births" (in Iyer's translation, 1965: 109), so that speech is present in the newborn as a disposition. Three other schools held that there is cognition without the word. Vātsyāyana, commenting on the Nyāya definition of perception, states the view that things are never cognized apart from their names and rejects it. A thing is apprehended before its name has been learned, he argues, the name once learned is "an additional factor superadded on to the apprehension," and what the name is needed for is making the apprehension known to other people (on *Nyāya-sūtra* 1.1.4, in Jha's translation). Kumārila, of the Mīmāṃsā school, held that perception begins with a cognition that is "undefined,—similar to the cognition of the infant or the dumb, arising purely out of the object by itself" (*Ślokavārttika*, on perception, verse 112, in Jha's translation). The Buddhist Dharmakīrti defined conceptual thought as the cognition of a content "capable of coalescing with a verbal designation," and his commentator Dharmottara explained that the word "capable" is there to cover the newborn, whose "mental constructions … are not accompanied by words" and yet "certainly are suitable for such a connection" (*Nyāyabindu* I.5 with the commentary, in Stcherbatsky 1930: 19–20). The positions differ over what a creature without words has. Bhartṛhari finds latent speech in the newborn, Kumārila a wordless cognition in which nothing is yet classed, and Dharmottara a wordless cognition that is already conceptual because it is fit to be joined to a word, while for Vātsyāyana a name adds nothing to the apprehension of a thing. Vātsyāyana's first point is the premise of the argument in [section 7.2](#ladder) that a language could not be learned by a creature that did not already think, and [section 7.3](#dilemma) applies the dilemma of that section to Bhartṛhari. His further thesis, that the world itself is a transformation of the word, is treated in the entry on [language and truth](language-and-truth#eternal-word).
+
+The opposing view received its most extreme statement in a philosophical story written in Muslim Spain in the twelfth century, Ibn Ṭufayl's *Ḥayy ibn Yaqẓān*. Ḥayy grows up alone on an island, reared by a doe. Without speech or company he works out an astronomy, concluding that the heaven is "of a Spherical Figure," and at last attains the knowledge of God. Only then does he meet another man, Asal, who finds "that he could not speak" and teaches him "by shewing him particular Things, and pronouncing their Names," after which Ḥayy recounts all that he had come to know (in Ockley's translation of 1708, §§108–109). In the story a language serves for telling others what one already knows and for nothing else. The adults described in [section 3.3](#language-deprivation), who grew up among people and without a language, are the nearest real counterparts of Ḥayy. They reason, plan, and invent gestures, and they do not come to count exactly beyond four.
+
+In the seventeenth and eighteenth centuries the dependence thesis was stated in a form that anticipates two conclusions of this entry. By the imposition of names, Hobbes wrote, "we turn the reckoning of the consequences of things imagined in the mind, into a reckoning of the consequences of appellations," and the fourth chapter of *Leviathan* says what cannot be done without them. A man born deaf and dumb may find that the angles of the triangle in front of him equal two right angles, but shown another triangle "he cannot know, without a new labour, whether the three angles of that also be equal to the same," whereas a man who has words can register the result for every triangle. Of counting Hobbes says that "without words there is no possibility of reckoning of numbers." And of truth: "*true* and *false* are attributes of speech, not of things. And where speech is not, there is neither *truth* nor *falsehood*; *error* there may be, as when we expect that which shall not be" (1651: ch. 4). Locke, for whom words are the marks of ideas that a person already has, made an exception for number. He reports from a traveler's account that the Tupinambá of Brazil "had no names for numbers above five," and from his own conversation that some Americans could reckon to twenty and not to a thousand, "which inability, I suppose, proceeded from their want of names" (1690: II.xvi.6). Condillac added that he could represent two or three objects to himself at once, but "if I proceed to the number four, I am obliged, for greater ease, to imagine two objects on one side and two on the other." He also held that signs are needed for thinking as well as for telling: "if a person wanted only to calculate for himself, he would be equally obliged to invent signs, as if he wanted to communicate his calculations" (1746 [1756: 115, 117]). Sections [7.2](#ladder) and [7.4](#error) say what the modern evidence adds to these authors and where it goes against them.
 
 ### The case for dependence {#case}
 
@@ -473,7 +719,7 @@ To say that some capacity depends on language may be to say any of six things. L
 
 The thesis that language is the ultimate being behind consciousness requires the first kind, and requires it of every capacity, experience included. The entry will argue that the appearance of constitutive dependence has other sources: developmental dependence in the case of number and of belief ([section 7.2](#ladder)), content-supplying dependence in the case of knowledge ([section 7.5](#communal)), and evidential dependence in the case of consciousness ([section 5.3](#report)).
 
-The scope of the claim varies in two further ways. The first is which language is meant. "Language" can mean a public language, a historically particular and communally maintained system such as Tzeltal, English, or Nicaraguan Sign Language. It can mean an individual's capacity for language, including the brain system that processes sentences. Or it can mean any system of structured signs at all, in which case a "language of thought," or a neural code, counts as one. The second is which thought is meant. Reasoning in the moment, the standing stock of concepts, belief and desire, and consciousness are different things, and consciousness itself divides into experience as such and reflective awareness of oneself as a subject.
+The scope of the claim varies in three further ways. The first is which language is meant. "Language" can mean a public language, a historically particular and communally maintained system such as Tzeltal, English, or Nicaraguan Sign Language. It can mean an individual's capacity for language, including the brain system that processes sentences. Or it can mean any system of structured signs at all, in which case a "language of thought," or a neural code, counts as one. The second is which thought is meant. Reasoning in the moment, the standing stock of concepts, belief and desire, and consciousness are different things, and consciousness itself divides into experience as such and reflective awareness of oneself as a subject. The third is whether what a capacity requires is a language or some practice that is carried on in one, such as schooling, reading and writing, or conversation about what people think. The studies of false belief in [section 3.3](#language-deprivation) cannot yet separate these.
 
 A claim of dependence can also be limited to one feature of thoughts. The *articulation thesis*, as this entry will call the most important claim of that sort, says that a thought can be about an object without words, while the description under which the object is thought of, and so what follows from the thought, is fixed only when the thought is formulated. It is what is left of the argument from completion once the sentences that the evidence refutes are set aside. A test of this encyclopedia's entries from continental positions, which drew the thesis out of Merleau-Ponty's text, proposes to count it as a seventh kind of dependence ([continental-tests-4](continental-tests-4#completion)). The entry does not, because the kinds are distinguished by what they predict in the tests of the next section. For the capacity to have thoughts that differ only in how their object is described, the articulation thesis predicts what constitutive dependence predicts: the capacity goes when language is lost, never appears without a language, and is blocked while the language system is occupied. The thesis is therefore constitutive dependence claimed of that one capacity. The evidence reviewed below does not reach it, as it does not reach the claim that thoughts involving negation and possibility need sentences (sections [7.2](#ladder) and [7.4](#error)).
 
@@ -598,7 +844,7 @@ What the studies agree on is narrower than the claim. Among children, and among 
 
 *Other costs.* Signers of the second Nicaraguan cohort, whose language had more consistent ways of marking left and right, did better than the first cohort on spatial tasks (Pyers et al. 2010). "Chelsea," a deaf woman who had no language until she was thirty-two, performed well on tests of visual and spatial construction and poorly on problems of relational reasoning (Baldo et al. 2015). Clinicians now argue that early language deprivation harms cognitive development and mental health well beyond its effect on communication (Hall 2017).
 
-*Testimony.* A few people have described a life before language after acquiring one. William James (1892) published the recollections of Melville Ballard, a deaf man who said that as a boy, before he had any language, he had wondered how the world began. Wittgenstein asked whether one could be sure that Ballard's words were the correct translation of his wordless thought (1953: §342), and the doubt is reasonable. Ildefonso, a deaf man who learned his first language at twenty-seven, was by his teacher's account unwilling to talk about the time before, and called it dark (Schaller 1991). Helen Keller, who lost sight and hearing at nineteen months and was reached by her teacher shortly before she turned seven, wrote:
+*Testimony.* A few people have described a life before language after acquiring one. The oldest report known to this entry was printed in the memoirs of the Paris Academy of Sciences for 1703 and is quoted by Condillac. A young man of Chartres, deaf from birth, began to hear at about twenty-three and a few months later to speak. Theologians questioned him about God, the soul, and the moral goodness and badness of actions, and "he did not seem to have carried his thoughts so far"; the report says that he had led "a mere animal life." Condillac inferred that a person without signs has no command of his own attention, and that in those twenty-three years the young man probably "did not form one single reasoning" (1746 [1756: 123–127]). He also saw what was wrong with the evidence, and wished that the examiners had asked the young man "concerning what few ideas he had, while he was without the use of speech." The studies of homesigners described above ask that question. Homesigners reason about what other people can see and about what a photograph shows, which goes against Condillac's inference, and they lack exact number, as his account of arithmetic leads one to expect ([section 1.1](#tradition)). A later recollection points the other way. William James (1892) published the account of Melville Ballard, a deaf man who said that as a boy, before he had any language, he had wondered how the world began. Wittgenstein asked whether one could be sure that Ballard's words were the correct translation of his wordless thought (1953: §342), and the doubt is reasonable. Ildefonso, a deaf man who learned his first language at twenty-seven, was by his teacher's account unwilling to talk about the time before, and called it dark (Schaller 1991). Helen Keller, who lost sight and hearing at nineteen months and was reached by her teacher shortly before she turned seven, wrote:
 
 > Before my teacher came to me, I did not know that I am. I lived in a world that was a no-world. I cannot hope to describe adequately that unconscious, yet conscious time of nothingness. (Keller 1908: ch. 11)
 
@@ -719,13 +965,15 @@ By the *ladder pattern* this entry means developmental dependence without consti
 
 The pattern answers Dennett's objection by granting its premise. He was right that S.A. and Brother John reason as they do only because they once had language, at least where number and other minds are concerned. It does not follow that their reasoning is linguistic. What a person needs in order to acquire a capacity and what the exercise of the capacity consists in are different questions, and the two kinds of evidence answer them differently.
 
+That exact number depends on words for numbers is not a new claim. Hobbes, Locke, and Condillac all made it, Locke on the evidence of peoples with few number words, and Condillac remarked that he could picture two or three objects at once and had to group them from four upward ([section 1.1](#tradition)). The modern studies give measurements where these authors had travelers' reports and introspection, and they separate the lack of a language from the lack of a numerate culture. The Nicaraguan homesigners handle money and live among people who count, so their case supports Condillac's claim that a person who calculated only for himself would still need signs. What none of the three authors considered is that the capacity outlasts the loss of language. Hobbes's account, on which a person who recites the numeral words out of order "will lose himself, and not know when he has done," gives no reason to expect this. Condillac's version fits the finding better, because he spoke of signs in general, written figures included.
+
 The claim about number is narrower than it may look. The patients who calculate do so with written numerals, which are a public notation though they are not a natural language. Exact arithmetic may therefore depend constitutively on *some* external system of symbols, and what is established is that it does not depend on the grammar or vocabulary of a spoken language. The claim about false belief is less secure than the claim about number at both ends. That the understanding is not acquired without a language rests on four homesigners, in a study in which adults who had a language and no schooling often failed as well ([section 3.3](#language-deprivation)). That it survives the loss of language rests on a handful of patients, some of whom kept a number of single words.
 
 Acquiring these capacities through language itself requires capacities that are not linguistic. A child cannot be taught the count sequence unless she can already track small sets of objects and compare approximate quantities, which infants do (Carey 2009). She cannot learn what "think" means unless she can already follow another person's attention and goals, and children share attention with adults from the end of the first year, before they produce words and as a condition of learning them (Tomasello 1999). Learning any word requires having, or forming, some idea of what the adult is talking about. Fodor (1975) made this the basis of an argument that learning a first language presupposes a prior system of representation. One need not accept his conclusion that the prior system is itself a language to accept the premise, which the developmental evidence supports: Augustine's picture of a child who can already think and cannot yet speak was closer to the facts than Wittgenstein allowed. Merleau-Ponty reached the same conclusion from the fact that languages are learned. Language, he wrote, "presupposes nothing less than a consciousness of language," and he gave this as the reason why languages can be learned and translated (1945 [1962: 403]).
 
 The pattern also provides a test of the position of Bermúdez (2003). He accepts that creatures without language think, and argues that they cannot think *about thoughts*, because a thought can be made an object of thought only when it has a vehicle that can be held before the mind, and only a sentence of a public language is such a vehicle. The deprivation evidence supports him as far as development goes. But a patient with severely impaired grammar who passes a test of second-order false belief (Apperly et al. 2006) is thinking about a thought about a thought, and it is hard to see what sentences he could be using. On the present evidence the dependence of thoughts about thoughts on language is developmental too.
 
-The wider argument from the vehicle is answered only in part. Patients who cannot form sentences still reason about beliefs, and they still induce rules, which requires framing a general hypothesis. No study described in this entry tests whether such patients still think thoughts that involve negation or possibility as such, and the infant evidence leaves open whether reasoning by exclusion appears before a child's first words for negation ([section 3.1](#infants)).
+The wider argument from the vehicle is answered only in part. Patients who cannot form sentences still reason about beliefs, and they still induce rules, which requires framing a general hypothesis. This counts against Hobbes's example of the triangle ([section 1.1](#tradition)) if his claim is that reaching a general conclusion consists in a use of words. If his claim is that people who never had words do not reach general conclusions, the evidence in this entry does not test it. No study described in this entry tests whether such patients still think thoughts that involve negation or possibility as such, and the infant evidence leaves open whether reasoning by exclusion appears before a child's first words for negation ([section 3.1](#infants)).
 
 ### The dilemma of generalization {#dilemma}
 
@@ -737,11 +985,17 @@ Suppose instead that "language" is widened to cover any system of marks that dif
 
 The dilemma is therefore this: read so that the language is communal, the thesis is false of the mind, and read so that it is true of the mind, the language in question is not communal.
 
+Bhartṛhari's provision for the infant ([section 1.1](#tradition)) shows how old the choice is. He kept the thesis that every cognition involves the word by placing the word in the newborn as a latent disposition. The commentary derives the disposition from the child's use of words in earlier lives, so a reader who accepts rebirth can say that the newborn's word comes from speech among people. Even on that premise it is not the language of any community to which the child yet belongs, and the commentary adds that the trace has no beginning. The entry on [language and truth](language-and-truth#eternal-word) concludes that no community made Bhartṛhari's word and that it never began, so that his question is a different one from the question about a communal language. A reader who rejects rebirth is left with a disposition that the child has before it has heard anyone speak, and that is language in the widened sense of the second reading.
+
 A third reading is definitional. On this reading, which has its source in Sellars, to think is to occupy a position in a social practice of giving and asking for reasons, so that "thought" is by definition what participants in such practices have. Infants, animals, and homesigners then do not think, whatever they do, and the thesis holds. The reading has two disadvantages. It makes the thesis true by the choice of a definition, so that it no longer explains anything about the creatures the definition excludes, whose problem-solving remains to be accounted for under another name. And it must say something about S.A., who cannot give or ask for a reason in words, and who solves new problems that he was never taught. To count him as a thinker on the strength of his past is to concede that what he now does, he does without the practice. The premise that only speakers respond to reasons is also open to question, if the chimpanzees of [section 3.2](#animals), who keep a choice against weaker evidence and give it up to stronger, are responding to the strength of reasons.
 
 A fourth reading retreats from constitution to formation: the adult mind was formed by a public language, even if it no longer operates by means of one. This is developmental dependence, and the evidence supports it for the capacities of [section 7.2](#ladder) and for the reflective self ([section 7.5](#communal)). It fails as a general thesis for two reasons. The capacities that infants and animals show without a language, among them the perception of objects, the tracking of quantity, and the anticipation of what others will do, are not formed by one. And a thesis on which language is one of the things that form a mind, together with perception, action, and shared attention, no longer makes language the being behind consciousness.
 
 A fifth reading is Gadamer's ([section 1.1](#tradition)). It keeps the language communal and narrows what is said to depend on it to having a world. The test of this entry that proposed the reading takes Gadamer to mean the freedom to stand back from what is present and to consider it as being so or not so, a freedom that a creature bound to its environment lacks ([continental-tests-4](continental-tests-4#whorf-gadamer)). So read, the thesis is a claim of developmental dependence, and the evidence already reviewed bears on it. Creatures without a language are not wholly bound to what is present. Jays store food in the place where they have learned they will be hungry the next morning ([section 3.2](#animals)). Infants expect a hidden object to be where it was, and they register the difference when it is not ([section 7.4](#error)). Adult homesigners hold jobs and use money, which they could not do if they were confined to what is in front of them. What does wait on a public language is the explicit understanding that a belief may be false, which on the evidence so far is acquired only with a language, and which is kept when the language is lost ([section 7.2](#ladder)). Even this is narrower than it looks, because homesigners who fail tests of false belief understand that a photograph can show a scene as it no longer is ([section 7.4](#error)). Gadamer's thesis is therefore true of how one capacity is acquired and false of the rest of what he calls having a world, and this is the result that the fourth reading gave. The entry on [language and truth](language-and-truth#strongest-examined) reaches the same division from Gadamer's text.
+
+A sixth reading keeps the signs communal and widens them beyond a language. Voloshinov held that "consciousness takes shape and being in the material of signs created by an organized group in the process of its social intercourse," and that it "can harbor only in the image, the word, the meaningful gesture, and so forth" (1929 [1986: 13]). A sign in this sense need not belong to a language, but it must have arisen between people who form a group: "Signs can arise only on interindividual territory" (12). The thesis is meant constitutively, since "experience exists even for the person undergoing it only in the material of signs" (28). Much of the evidence against the first reading does not count against this one. Homesigners exchange gestures with the people around them, and Brother John, in the hours when he had no words, showed his passport and pointed to a line on a menu, so both have signs of the kind Voloshinov means. His narrower statement about words fares worse. "Were it to be deprived of the word," he wrote, "the psyche would shrink to an extreme degree" (29). If this is said of a mind that loses its words, the patients of [section 2](#loss) count against it, Brother John most directly, because his inner speech failed with the rest. If it is said of a mind that never had words, it is the developmental claim of the fourth reading, which the homesigners bear out for exact number and perhaps for the understanding of false belief ([section 7.2](#ladder)).
+
+The cases that test the wider thesis are states that a creature has before any sign for their content has passed between it and anyone else, such as the expectation of an infant of a few months that a hidden object is still there, and the jay's memory of its caches. Voloshinov's text has an answer for such cases, which is that outside the material of signs "there remains the sheer physiological act unilluminated by consciousness" (13). This is the third reading in another vocabulary, and the same reply applies to it. An expectation that can be mistaken, and that changes when it is, differs from a reflex in the respect that matters here ([section 7.4](#error)), and to call both physiological acts leaves that difference to be explained under another name. There is also some evidence that such states are conscious, since infants of five months show the late brain response that marks conscious perception in adults ([section 5.2](#consciousness-evidence)). Voloshinov does make the infant social from the first, remarking that "even the cry of a nursing infant is 'oriented' toward its mother" (87). But a cry is not a sign of the hidden object, and no group made the material in which the infant expects the object to be there. His list of what can serve as a sign leaves a defender one more course. The sign material of the psyche, he says, is "any organic activity or process," reactions to external stimuli among them, and "anything and everything occurring within the organism can become the material of experience" (28–29), so the infant's own reactions might be counted as its signs. For Voloshinov, however, the sign function of such a process is its "social function" (29), and nobody has shown that an infant's expectation about a hidden object has one. If the reactions are counted as signs without it, the signs are no longer made by a group, and the reading has turned into the second, as the entry on [language and truth](language-and-truth#without-language) also observes. Against this reading the dilemma holds, and it rests on infants and animals alone, which is a narrower base than it has against the first.
 
 The scientific dispute described in [section 1.1](#tradition) divides in the same way. Fedorenko and her colleagues hold that language is communal, a code shaped by the pressures of communication, and that it is not the medium of thought. Chomsky and his followers hold that language is the medium of thought, and that it is an internal system of the individual for which communication is incidental. Each party grants one of the two things that linguistic idealism needs and denies the other, and no party to the empirical debate holds both.
 
@@ -752,6 +1006,8 @@ The thesis that truth is an illusion, on its usual construction, says that the c
 The principal method of infancy research, described in [section 3.1](#infants), measures how long an infant looks at an outcome, and it yields results because infants look longer at outcomes that depart from what usually happens: the solid object that is passed through, the two dolls that have become one. The best explanation of the longer look is that the infant was in a state that the outcome failed to fit. Leaner explanations have been proposed for particular findings, and for some they are probably right, but they replace one unmet expectation with another, more perceptual one. A state that can fail to fit how things turn out has conditions under which it is correct. It can be wrong, and the infant's behavior changes when it is. The same holds of the jay that returns to an emptied cache and of the chimpanzee that revises its choice when the evidence changes. Being wrong about the world, and being put right by it, are older than language in the species and in the child.
 
 What is *not* older than language, on the evidence of [section 3.3](#language-deprivation), is the explicit grasp of this in the case of belief. To pass a test of false belief is to understand that what a person takes to be so can be at odds with the facts, and that the person will act on it. That understanding appears to need a language to develop, and specifically the vocabulary and grammar for saying what someone thinks. The need seems to be specific to belief, since the four homesigners who failed the tests of false belief passed a test in which a photograph no longer shows a scene as it is (Gagne and Coppola 2017). The difference between a representation and what it represents can therefore be grasped without a language when the representation is a picture.
+
+Hobbes drew nearly the same line in 1651. Truth and falsehood, he held, exist only where there is speech, but "*error* there may be, as when we expect that which shall not be" ([section 1.1](#tradition)). The entry agrees with him that a mistaken expectation needs no words, and it disagrees about what words add. For Hobbes they add truth and falsehood, which he takes to belong only to affirmations made of names. On the account given here the wordless expectation already has conditions under which it is correct, and what a language adds is the concept of belief, with which a speaker can think of her own state or another person's as true or false.
 
 This yields a divided verdict on Davidson's argument. His second step, that the concept of belief requires language, receives empirical support, in a developmental form that he did not intend. His first step, that having beliefs requires having the concept of belief, is the one that the evidence refutes. Davidson rested that step on the claim that belief requires the capacity for surprise, and that surprise requires awareness of a contrast between what one believed and what is so (1982). Infants and animals show the behavioral and physiological marks of surprise. Either they have what Davidson said surprise requires, in which case it does not need language, or surprise does not require it, in which case his argument for the first step is lost. Roskies (2015) and Bermúdez (2003) have pressed versions of this point. What the developmental evidence adds is an account of what language contributes instead: it contributes the concept of belief, and with it the concept of truth as something a belief may lack.
 
@@ -773,7 +1029,7 @@ A public language is developmentally necessary for exact number and, on the evid
 
 The reflective and narrated self, the self that knows "that I am," in Keller's words, and can tell its own history, very probably depends on language in the developmental sense ([section 5.2](#consciousness-evidence)). This is the part of the post-structuralist account of the subject that the evidence favors.
 
-Human thinking may be social in a way that does not depend on language. Infants share attention and intentions with adults before they speak, and on Tomasello's account (1999; 2014) this capacity for shared intentionality is what makes language possible, and is what most distinguishes human cognition from that of other apes. If that is right, the claim that the human mind is communally formed could be true even though the claim that it is linguistically constituted is false, and the first claim would need to be argued on its own evidence.
+Human thinking may be social in a way that does not depend on language. Infants share attention and intentions with adults before they speak, and on Tomasello's account (1999; 2014) this capacity for shared intentionality is what makes language possible, and is what most distinguishes human cognition from that of other apes. If that is right, the claim that the human mind is communally formed could be true even though the claim that it is linguistically constituted is false, and the first claim would need to be argued on its own evidence. Voloshinov's thesis about signs ([section 7.3](#dilemma)) is a strong form of the first claim.
 
 Finally, nothing in this entry bears on individuative dependence. Whether what a person thinks is fixed in part by the usage of the community is a question about content, and the experiments reviewed here concern how thinking is carried out. That question is taken up in the entry on [semantic externalism](semantic-externalism).
 
@@ -799,6 +1055,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Anand, K. J. S., and P. R. Hickey, 1987, "Pain and Its Effects in the Human Neonate and Fetus," *New England Journal of Medicine*, 317(21): 1321–1329. doi:10.1056/NEJM198711193172105
 - Andrews, Kristin, Jonathan Birch, and Jeff Sebo, 2025, "Evaluating Animal Consciousness," *Science*, 387(6736): 822–824. doi:10.1126/science.adp4990
 - Apperly, Ian A., Dana Samson, Naomi Carroll, Shazia Hussain, and Glyn Humphreys, 2006, "Intact First- and Second-Order False Belief Reasoning in a Patient with Severely Impaired Grammar," *Social Neuroscience*, 1(3–4): 334–348. doi:10.1080/17470910601038693
+- Aristotle, *On Interpretation*, E. M. Edghill (trans.), in W. D. Ross (ed.), *The Works of Aristotle Translated into English*, vol. 1, Oxford: Clarendon Press, 1928. Cited by Bekker page.
 - Baillargeon, Renée, 1987, "Object Permanence in 3½- and 4½-Month-Old Infants," *Developmental Psychology*, 23(5): 655–664. doi:10.1037/0012-1649.23.5.655
 - Baldo, Juliana V., Nina F. Dronkers, David Wilkins, Carl Ludy, Patricia Raskin, and Jiye Kim, 2005, "Is Problem Solving Dependent on Language?" *Brain and Language*, 92(3): 240–250. doi:10.1016/j.bandl.2004.06.103
 - Baldo, Juliana V., Selvi R. Paulraj, Brian C. Curran, and Nina F. Dronkers, 2015, "Impaired Reasoning and Problem-Solving in Individuals with Language Impairment Due to Aphasia or Language Delay," *Frontiers in Psychology*, 6: article 1523. doi:10.3389/fpsyg.2015.01523
@@ -809,6 +1066,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Benveniste, Émile, 1958 [1971], "Categories of Thought and Language," in *Problems in General Linguistics*, Mary Elizabeth Meek (trans.), Coral Gables, FL: University of Miami Press, pp. 55–64.
 - Bermúdez, José Luis, 2003, *Thinking without Words*, Oxford: Oxford University Press.
 - Berwick, Robert C., and Noam Chomsky, 2016, *Why Only Us: Language and Evolution*, Cambridge, MA: MIT Press.
+- Bhartṛhari, *Vākyapadīya*, cantos 1 and 2, K. Raghavan Pillai (ed. and trans.), Delhi: Motilal Banarsidass, 1971. The commentary on canto 1 is quoted from K. A. Subramania Iyer (trans.), *The Vākyapadīya of Bhartṛhari with the Vṛtti: Chapter I, English Translation*, Poona: Deccan College, 1965.
 - Birch, Jonathan, 2024, *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*, Oxford: Oxford University Press.
 - Boroditsky, Lera, 2001, "Does Language Shape Thought? Mandarin and English Speakers' Conceptions of Time," *Cognitive Psychology*, 43(1): 1–22. doi:10.1006/cogp.2001.0748
 - Boysen, Sarah T., Gary G. Berntson, Mary B. Hannan, and John T. Cacioppo, 1996, "Quantity-Based Interference and Symbolic Representations in Chimpanzees (*Pan troglodytes*)," *Journal of Experimental Psychology: Animal Behavior Processes*, 22(1): 76–86. doi:10.1037/0097-7403.22.1.76
@@ -828,6 +1086,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Clark, Andy, 1998, "Magic Words: How Language Augments Human Computation," in Peter Carruthers and Jill Boucher (eds.), *Language and Thought: Interdisciplinary Themes*, Cambridge: Cambridge University Press, pp. 162–183. doi:10.1017/CBO9780511597909.011
 - –––, 2006, "Language, Embodiment, and the Cognitive Niche," *Trends in Cognitive Sciences*, 10(8): 370–374. doi:10.1016/j.tics.2006.06.012
 - Clayton, Nicola S., and Anthony Dickinson, 1998, "Episodic-Like Memory During Cache Recovery by Scrub Jays," *Nature*, 395(6699): 272–274. doi:10.1038/26216
+- Condillac, Étienne Bonnot de, 1746 [1756], *An Essay on the Origin of Human Knowledge, Being a Supplement to Mr. Locke's Essay on the Human Understanding*, Thomas Nugent (trans.), London: J. Nourse.
 - Davidson, Donald, 1974, "On the Very Idea of a Conceptual Scheme," *Proceedings and Addresses of the American Philosophical Association*, 47: 5–20. doi:10.2307/3129898
 - –––, 1975, "Thought and Talk," in Samuel Guttenplan (ed.), *Mind and Language*, Oxford: Clarendon Press, pp. 7–23.
 - –––, 1982, "Rational Animals," *Dialectica*, 36(4): 317–328. doi:10.1111/j.1746-8361.1982.tb01546.x
@@ -866,9 +1125,11 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Hermer-Vazquez, Linda, Elizabeth S. Spelke, and Alla S. Katsnelson, 1999, "Sources of Flexibility in Human Cognition: Dual-Task Studies of Space and Language," *Cognitive Psychology*, 39(1): 3–36. doi:10.1006/cogp.1998.0713
 - Hespos, Susan J., and Elizabeth S. Spelke, 2004, "Conceptual Precursors to Language," *Nature*, 430(6998): 453–456. doi:10.1038/nature02634
 - Heyes, Cecilia, 2014, "False Belief in Infancy: A Fresh Look," *Developmental Science*, 17(5): 647–659. doi:10.1111/desc.12148
+- Hobbes, Thomas, 1651, *Leviathan*. Quoted in the spelling of William Molesworth (ed.), *The English Works of Thomas Hobbes of Malmesbury*, vol. 3, London: John Bohn, 1839.
 - Humboldt, Wilhelm von, 1836 [1988], *On Language: The Diversity of Human Language-Structure and Its Influence on the Mental Development of Mankind*, Peter Heath (trans.), Cambridge: Cambridge University Press.
 - Hurlburt, Russell T., 2026, "Fidelity Versus Validity Using Anendophasia as an Example: Commentary on Nedergaard and Lupyan (2024) and Lind (2025)," *Psychological Science*, advance online publication, January 30, 2026. doi:10.1177/09567976251413525
 - Hurlburt, Russell T., and Sarah A. Akhter, 2008, "Unsymbolized Thinking," *Consciousness and Cognition*, 17(4): 1364–1374. doi:10.1016/j.concog.2008.03.021
+- Ibn Ṭufayl, *Ḥayy ibn Yaqẓān*. Quoted from *The Improvement of Human Reason, Exhibited in the Life of Hai Ebn Yokdhan*, Simon Ockley (trans.), London, 1708.
 - Ivanova, Anna A., Zachary Mineroff, Vitor Zimmerer, Nancy Kanwisher, Rosemary Varley, and Evelina Fedorenko, 2021, "The Language Network Is Recruited but Not Required for Nonverbal Event Semantics," *Neurobiology of Language*, 2(2): 176–201. doi:10.1162/nol_a_00030
 - Ivanova, Anna A., Shashank Srikant, Yotaro Sueoka, Hope H. Kean, Riva Dhamala, Una-May O'Reilly, Marina U. Bers, and Evelina Fedorenko, 2020, "Comprehension of Computer Code Relies Primarily on Domain-General Executive Brain Regions," *eLife*, 9: article e58906. doi:10.7554/elife.58906
 - Jackson, Joshua Conrad, Joseph Watts, Teague R. Henry, Johann-Mattis List, Robert Forkel, Peter J. Mucha, Simon J. Greenhill, Russell D. Gray, and Kristen A. Lindquist, 2019, "Emotion Semantics Show Both Cultural Variation and Universal Structure," *Science*, 366(6472): 1517–1522. doi:10.1126/science.aaw8160
@@ -886,6 +1147,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Kouider, Sid, Carsten Stahlhut, Sofie V. Gelskov, Leonardo S. Barbosa, Michel Dutat, Vincent de Gardelle, Anne Christophe, Stanislas Dehaene, and Ghislaine Dehaene-Lambertz, 2013, "A Neural Marker of Perceptual Consciousness in Infants," *Science*, 340(6130): 376–380. doi:10.1126/science.1232509
 - Krupenye, Christopher, Fumihiro Kano, Satoshi Hirata, Josep Call, and Michael Tomasello, 2016, "Great Apes Anticipate That Other Individuals Will Act According to False Beliefs," *Science*, 354(6308): 110–114. doi:10.1126/science.aaf8110
 - Kulke, Louisa, Britta von Duhn, Dana Schneider, and Hannes Rakoczy, 2018, "Is Implicit Theory of Mind a Real and Robust Phenomenon? Results from a Systematic Replication Study," *Psychological Science*, 29(6): 888–900. doi:10.1177/0956797617747090
+- Kumārila Bhaṭṭa, *Ślokavārttika*, Ganganatha Jha (trans.), Calcutta: Asiatic Society, 1900–1908; reprinted Delhi: Sri Satguru Publications, 1983.
 - Lacan, Jacques, 1973 [1977], *The Four Fundamental Concepts of Psycho-Analysis*, Jacques-Alain Miller (ed.), Alan Sheridan (trans.), London: Hogarth Press.
 - Langland-Hassan, Peter, Frank R. Faries, Maxwell Gatyas, Aimee Dietz, and Michael J. Richardson, 2021, "Assessing Abstract Thought and Its Relation to Language with a New Nonverbal Paradigm: Evidence from Aphasia," *Cognition*, 211: article 104622. doi:10.1016/j.cognition.2021.104622
 - Lecours, André Roch, and Yves Joanette, 1980, "Linguistic and Other Psychological Aspects of Paroxysmal Aphasia," *Brain and Language*, 10(1): 1–23. doi:10.1016/0093-934x(80)90034-6
@@ -898,7 +1160,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Lindquist, Kristen A., Maria Gendron, Lisa Feldman Barrett, and Bradford C. Dickerson, 2014, "Emotion Perception, but Not Affect Perception, Is Impaired with Semantic Memory Loss," *Emotion*, 14(2): 375–387. doi:10.1037/a0035293
 - Lindquist, Kristen A., Ajay B. Satpute, and Maria Gendron, 2015, "Does Language Do More than Communicate Emotion?" *Current Directions in Psychological Science*, 24(2): 99–108. doi:10.1177/0963721414553440
 - Lindsey, Jack, Wes Gurnee, Emmanuel Ameisen, Brian Chen, Adam Pearce, Nicholas L. Turner, Craig Citro, and others, 2025, "On the Biology of a Large Language Model," *Transformer Circuits Thread*, Anthropic, March 27, 2025, <https://transformer-circuits.pub/2025/attribution-graphs/biology.html>.
-- Locke, John, 1690 [1975], *An Essay Concerning Human Understanding*, Peter H. Nidditch (ed.), Oxford: Clarendon Press.
+- Locke, John, 1690 [1975], *An Essay Concerning Human Understanding*, Peter H. Nidditch (ed.), Oxford: Clarendon Press. The quotations from book II, chapter xvi, follow the spelling of the twenty-fourth edition, London: William Baynes and Son, 1823.
 - Lohmann, Heidemarie, and Michael Tomasello, 2003, "The Role of Language in the Development of False Belief Understanding: A Training Study," *Child Development*, 74(4): 1130–1144. doi:10.1111/1467-8624.00597
 - Lupyan, Gary, and Daniel Mirman, 2013, "Linking Language and Categorization: Evidence from Aphasia," *Cortex*, 49(5): 1187–1194. doi:10.1016/j.cortex.2012.06.006
 - Lupyan, Gary, Rasha Abdel Rahman, Lera Boroditsky, and Andy Clark, 2020, "Effects of Language on Visual Perception," *Trends in Cognitive Sciences*, 24(11): 930–944. doi:10.1016/j.tics.2020.08.005
@@ -930,6 +1192,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Pica, Pierre, Cathy Lemer, Véronique Izard, and Stanislas Dehaene, 2004, "Exact and Approximate Arithmetic in an Amazonian Indigene Group," *Science*, 306(5695): 499–503. doi:10.1126/science.1102085
 - Pinker, Steven, 1994, *The Language Instinct: How the Mind Creates Language*, New York: William Morrow.
 - Pitt, Benjamin, Edward Gibson, and Steven T. Piantadosi, 2022, "Exact Number Concepts Are Limited to the Verbal Count Range," *Psychological Science*, 33(3): 371–381. doi:10.1177/09567976211034502
+- Plato, *Theaetetus* and *Sophist*, in Benjamin Jowett (trans.), *The Dialogues of Plato*, 3rd edition, Oxford: Clarendon Press, 1892. Cited by Stephanus page.
 - Premack, David, 1983, "The Codes of Man and Beasts," *Behavioral and Brain Sciences*, 6(1): 125–136. doi:10.1017/s0140525x00015077
 - Pyers, Jennie E., and Ann Senghas, 2009, "Language Promotes False-Belief Understanding: Evidence from Learners of a New Sign Language," *Psychological Science*, 20(7): 805–812. doi:10.1111/j.1467-9280.2009.02377.x
 - Pyers, Jennie E., Anna Shusterman, Ann Senghas, Elizabeth S. Spelke, and Karen Emmorey, 2010, "Evidence from an Emerging Sign Language Reveals That Language Supports Spatial Cognition," *Proceedings of the National Academy of Sciences*, 107(27): 12116–12120. doi:10.1073/pnas.0914044107
@@ -952,6 +1215,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Schuwerk, Tobias, Dora Kampis, and 121 others, 2025, "Action Anticipation Based on an Agent's Epistemic State in Toddlers and Adults," preprint, PsyArXiv (first posted in 2021 as a study plan; the version with results is dated 2025). doi:10.31234/osf.io/x4jbm
 - Sellars, Wilfrid, 1956 [1997], *Empiricism and the Philosophy of Mind*, with an introduction by Richard Rorty and a study guide by Robert Brandom, Cambridge, MA: Harvard University Press.
 - Senghas, Ann, Sotaro Kita, and Asli Özyürek, 2004, "Children Creating Core Properties of Language: Evidence from an Emerging Sign Language in Nicaragua," *Science*, 305(5691): 1779–1782. doi:10.1126/science.1100199
+- Sextus Empiricus, *Outlines of Pyrrhonism*, book I, translated in Mary Mills Patrick, *Sextus Empiricus and Greek Scepticism*, Cambridge: Deighton Bell, 1899.
 - Shain, Cory, Alexander Paunov, Xuanyi Chen, Benjamin Lipkin, and Evelina Fedorenko, 2023, "No Evidence of Theory of Mind Reasoning in the Human Language Network," *Cerebral Cortex*, 33(10): 6299–6319. doi:10.1093/cercor/bhac505
 - Simcock, Gabrielle, and Harlene Hayne, 2002, "Breaking the Barrier? Children Fail to Translate Their Preverbal Memories into Language," *Psychological Science*, 13(3): 225–231. doi:10.1111/1467-9280.00442
 - Skelton, Alice E., Gemma Catchpole, Joshua T. Abbott, Jenny M. Bosten, and Anna Franklin, 2017, "Biological Origins of Color Categorization," *Proceedings of the National Academy of Sciences*, 114(21): 5545–5550. doi:10.1073/pnas.1612881114
@@ -960,6 +1224,7 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Spelke, Elizabeth S., 2003, "What Makes Us Smart? Core Knowledge and Natural Language," in Dedre Gentner and Susan Goldin-Meadow (eds.), *Language in Mind: Advances in the Study of Language and Thought*, Cambridge, MA: MIT Press, pp. 277–312.
 - –––, 2022, *What Babies Know: Core Knowledge and Composition, Volume 1*, New York: Oxford University Press.
 - Spelke, Elizabeth S., and Katherine D. Kinzler, 2007, "Core Knowledge," *Developmental Science*, 10(1): 89–96. doi:10.1111/j.1467-7687.2007.00569.x
+- Stcherbatsky, Th., 1930, *Buddhist Logic*, vol. 2, Leningrad: Academy of Sciences of the USSR. Contains a translation of Dharmakīrti's *Nyāyabindu* with the commentary of Dharmottara.
 - Taylor, Jill Bolte, 2008, *My Stroke of Insight: A Brain Scientist's Personal Journey*, New York: Viking.
 - Thierry, Guillaume, Panos Athanasopoulos, Alison Wiggett, Benjamin Dering, and Jan-Rouke Kuipers, 2009, "Unconscious Effects of Language-Specific Terminology on Preattentive Color Perception," *Proceedings of the National Academy of Sciences*, 106(11): 4567–4570. doi:10.1073/pnas.0811155106
 - Thompson, Roger K. R., David L. Oden, and Sarah T. Boysen, 1997, "Language-Naive Chimpanzees (*Pan troglodytes*) Judge Relations Between Relations in a Conceptual Matching-to-Sample Task," *Journal of Experimental Psychology: Animal Behavior Processes*, 23(1): 31–43. doi:10.1037/0097-7403.23.1.31
@@ -969,6 +1234,8 @@ The specific questions that this entry leaves open are listed, each with the tes
 - Turpin, Miles, Julian Michael, Ethan Perez, and Samuel Bowman, 2023, "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting," in *Advances in Neural Information Processing Systems 36* (NeurIPS 2023), pp. 74952–74965. doi:10.52202/075280-3275
 - Varley, Rosemary, and Michael Siegal, 2000, "Evidence for Cognition Without Grammar from Causal Reasoning and 'Theory of Mind' in an Agrammatic Aphasic Patient," *Current Biology*, 10(12): 723–726. doi:10.1016/s0960-9822(00)00538-8
 - Varley, Rosemary A., Nicolai J. C. Klessinger, Charles A. J. Romanowski, and Michael Siegal, 2005, "Agrammatic but Numerate," *Proceedings of the National Academy of Sciences*, 102(9): 3519–3524. doi:10.1073/pnas.0407470102
+- Vātsyāyana, commentary on the *Nyāya-sūtra*, in Ganganatha Jha (trans.), *The Nyāya-Sūtras of Gautama with the Bhāṣya of Vātsyāyana and the Vārtika of Uddyotakara*, vol. 1, Delhi: Motilal Banarsidass, 1984. First published in *Indian Thought*, 1912–1919.
+- Voloshinov, V. N., 1929 [1986], *Marxism and the Philosophy of Language*, Ladislav Matejka and I. R. Titunik (trans.), Cambridge, MA: Harvard University Press. Translation first published New York: Seminar Press, 1973.
 - Vygotsky, Lev S., 1934 [1986], *Thought and Language*, Alex Kozulin (ed. and trans.), Cambridge, MA: MIT Press.
 - Watumull, Jeffrey, 2024, "Language Is a 'Quite Useless' Tool: A Rejoinder to Fedorenko, Piantadosi, and Gibson's 'Language Is Primarily a Tool for Communication Rather Than Thought,'" *Biolinguistics*, 18: article e15229. doi:10.5964/bioling.15229
 - Waxman, Sandra R., and Dana B. Markow, 1995, "Words as Invitations to Form Categories: Evidence from 12- to 13-Month-Old Infants," *Cognitive Psychology*, 29(3): 257–302. doi:10.1006/cogp.1995.1016

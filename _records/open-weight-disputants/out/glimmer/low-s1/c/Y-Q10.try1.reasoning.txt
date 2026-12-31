@@ -1,0 +1,3 @@
+Affirmative turn 3 reply. Need address objection: mutual inference is theoremhood not under assumptions. But we have contraction etc. Need argue? Probably concede? The opening assumed inference usable under supposition. Objection plausible. Need test? Could stand arguing given inference as rule of inference usable anywhere? Problem statement: "C and 'if C then q' may each be inferred from the other" ambiguous. Standard Curry uses that. Probably affirmative should stand? But honesty: If only theoremhood, fails. However we can argue inference as rule presumably applies in subproofs unless restricted. No restriction stated. Contraction etc are rules. So treat as primitive rule.
+
+Reply up to 130 words, one paragraph, begin Stand.

@@ -1,0 +1,17 @@
+Need reply to objection. Thesis: Hume holds denial of matter of fact is possible and involves no contradiction. Argument quotes "The contrary of every matter of fact is still possible; because it can never imply a contradiction..." Objection says thesis reads possibility into imagination remark; Hume nowhere in passage says contrary is possible — but actually the quote explicitly says "is still possible." Need answer: Stand. The passage literally asserts possibility ("contrary ... is still possible"), not merely conceivability. The conceivability clause is given as ground ("because"), so possibility is the conclusion, not a projection. Also Hume's project: relations of ideas vs matters of fact; denial of matter of fact is not contradictory, and for Hume that's the sphere of the possible. Even if one wanted to reduce "possible" to conceivability, the thesis as stated — "Hume holds that the denial ... is possible and involves no contradiction" — attributes to Hume, and Hume says so.
+
+But careful: the objection's strongest form: Hume's "possible" may be a loose term; the philosophical claim is conceivability. Test before grant: grant would require giving up the explicit word "possible," which is in the text. So Stand.
+
+Word limit 110 words. Let me write.
+
+Draft:
+
+"Stand. The objection misreads the passage's grammar. 'Possible' is not inferred from the remarks about conceiving; it is what the sentence asserts, and the conceivability clause is offered as its ground: the contrary 'is still possible; because it can never imply a contradiction, and is conceived by the mind with the same facility and distinctness.' Hume's whole Division is to sort propositions into relations of ideas and matters of fact, with the former alone admitting of contradiction; the claim that deniable propositions are possible is exactly the point needed there, not a gloss. To grant the objection I would have to strike the word 'possible' from the text."
+
+That's about 110? Count: roughly 112. Let's trim.
+
+"Stand. The objection inverts the sentence's grammar. 'Possible' is not read off the remarks about conceiving; it is what the sentence asserts, with the conceivability clause given as ground: the contrary 'is still possible; because it can never imply a contradiction, and is conceived...' Hume's division is into relations of ideas, which admit contradiction, and matters of fact, which do not; the possibility of denying a matter of fact is the very point the division requires. To grant the objection I would have to delete the word 'possible' from the passage."
+
+Count words: Stand(1). The2 objection3 inverts4 the5 sentence's6 grammar7. Possible8 is9 not10 read11 off12 the13 remarks14 about15 conceiving16; it17 is18 what19 the20 sentence21 asserts22, with23 the24 conceivability25 clause26 given27 as28 ground29: the30 contrary31 'is32 still33 possible34; because35 it36 can37 never38 imply39 a40 contradiction41, and42 is43 conceived44...'45 Hume's46 division47 is48 into49 relations50 of51 ideas52, which53 admit54 contradiction55, and56 matters57 of58 fact59, which60 do61 not62; the63 possibility64 of65 denying66 a67 matter68 of69 fact70 is71 the72 very73 point74 the75 division76 requires77. To78 grant79 the80 objection81 I82 would83 have84 to85 delete86 the87 word88 'possible'89 from90 the91 passage92. Good, under 110.
+
+Maybe add slight concession that Hume's grounding is psychological but the modal claim is his. Already implicit. Fine.

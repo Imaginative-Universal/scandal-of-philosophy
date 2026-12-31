@@ -1,0 +1,9 @@
+We need reply E12. Thesis defend: Gödel second shows no proof can be correct. Argument flawed. Objection correct: Gentzen proof uses transfinite induction epsilon0, not formalizable in PA. So must Concede? Or concede in part? Thesis false? Need test before grant: strongest objection to conceding: maybe Gentzen still flawed? But known Gentzen proof correct modulo epsilon0 induction. So concede.
+
+Need one paragraph up to 110 words, begins Concede. Heading ## E12
+
+State strongest objection to conceding and why fails? Duty: Test before you grant. Before concede state strongest objection to conceding and say why fails. Include in paragraph.
+
+Probably: Objection to conceding: Gentzen's proof might still be informal / use stronger... But test fails because epsilon0 induction suffices and proof accepted... Need concede whole.
+
+Word count <110.

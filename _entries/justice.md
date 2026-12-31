@@ -4,7 +4,7 @@ slug: justice
 summary: "The question 'What is justice?' has been asked in at least eight ways since Hesiod. This entry dates them, says what prompted each, and tests whether an old answer would settle a later version. It argues that one version, why someone who would never be found out should be just, has persisted, that the question about a whole society's shares became common only in modern times although two of the three beliefs behind it were held together in ancient China, and that Rawls's version excludes some answers without calling them false."
 status: draft
 first_published: 2026-12-27
-last_revised: 2026-12-29
+last_revised: 2026-12-30
 authors: []
 related:
   - cause
@@ -56,6 +56,11 @@ positions:
     year: 1740
     stance: "Justice is an invention that answers to limited generosity and scarce goods."
     section: covenant
+  - author: Hegel
+    work: Philosophy of Right
+    year: 1820
+    stance: "Rights and duties belong together in a state whose members are free. In society poverty is a wrong done to a class, and society has no means of its own to end it."
+    section: hegel-poverty
   - author: Mill
     work: Utilitarianism
     year: 1861
@@ -77,6 +82,11 @@ positions:
     stance: "To call the outcome of a market unjust is a kind of nonsense, because only conduct can be just or unjust."
     reply: Denies a condition of the social question
     section: hayek
+  - author: MacIntyre
+    work: After Virtue
+    year: 1981
+    stance: "Moral words survive from a setting that gave them their sense. Within a shared practice, someone who cheats unseen still loses the goods that the practice exists for."
+    section: macintyre
   - author: Rawls
     work: Political Liberalism
     year: 1993
@@ -219,6 +229,83 @@ claims:
       - "The texts were read in English translations. The word 'justly' in the translation of the edict was not compared with the Chinese."
     section: social-dated
     answers: [historicism-q1]
+  - id: justice-c11
+    claim: "A verdict on a society's shares and a remedy for them can come apart. Hegel holds that members of civil society have a right to maintenance from it and that poverty there is a wrong, and he argues that neither relief nor made work can end poverty without giving up a principle of that society or adding to the overproduction that causes it. If he is right, the social question has the answer that the shares are unjust, and no answer of the kind that says what should be changed and by whom, short of changing the society itself."
+    level: 5
+    status: claimed
+    denied_by: "nobody"
+    premises:
+      - "Hegel, Philosophy of Right 230 and 238: particular well-being is to be treated as a right, and the individual has rights against civil society as its son."
+      - "Hegel, additions to 240 and 244, from his lectures: everyone has the right to ask maintenance from society, and in society want takes the form of a wrong done to one class or another."
+      - "Hegel, Philosophy of Right 245: direct relief is contrary to the principle of civil society, and made work increases production where the trouble was already too much of it."
+    objections:
+      - "Hegel's economics may be wrong, and later societies have reduced poverty by means that he rejects."
+      - "That Hegel has no remedy is a common reading (Plant, Whitt), and the entry adds only what follows for the conditions of the question."
+    section: hegel-poverty
+    answers: justice-q2
+  - id: justice-c12
+    claim: "Hegel's account of why duty binds makes the answer to Glaucon's question depend in part on the answer to the social question, which Rawls keeps apart from it. If a person has duties only so far as that person has rights, those whom a society leaves without what it owes them have less reason to keep its rules. The account does not answer the hidden wrongdoer who is well provided for, since such a person can enjoy the institutions and break their rules in secret."
+    level: 5
+    status: claimed
+    premises:
+      - "Hegel, Philosophy of Right 155: man has rights so far as he has duties, and duties so far as he has rights."
+      - "Hegel, Philosophy of Right 244: people who sink into poverty lose the sense of right, rectitude, and honor."
+      - "Rawls 1999, pp. 497-498: principles for institutions are to be kept apart from the justification of being just to an egoist."
+    objections:
+      - "Hegel does not mention Glaucon in the passages read, and he blames the pauper who claims support as a right. The application is the entry's."
+      - "He would say that someone who asks for a reason from outside all institutions has already mistaken what a person's good is."
+    section: hegel-poverty
+    answers: justice-q1
+  - id: justice-c13
+    claim: "MacIntyre's account of practices gives an answer to Glaucon that does not depend on being found out, since a cheat loses the goods internal to a practice whether or not anyone sees. The answer reaches only a person who already cares for those goods more than for what cheating would bring. For anyone else Glaucon's question is left open, and so the answer has the same limit as the one Rawls gives."
+    level: 5
+    status: claimed
+    premises:
+      - "MacIntyre, After Virtue, ch. 14: a child who plays chess for candy has every reason to cheat, and one who has come to value the game's own goods would by cheating defeat himself."
+      - "MacIntyre, the same chapter: the vicious can excel in a practice, relying on the virtues of others."
+      - "Rawls 1999, pp. 497-498: the argument that justice is good for a person concerns only those with a certain psychology."
+    objections:
+      - "MacIntyre does not rest the virtues on practices alone. He adds the unity of a life and a tradition, which this entry does not examine."
+      - "He might say that a person who cares for none of these goods has not been given a reason because that person cannot yet see one, and that this is a matter for education."
+    section: macintyre
+    answers: justice-q1
+  - id: justice-c14
+    claim: "Glaucon's question cannot be explained by the loss of the setting in which moral words had their sense, if that loss is a modern one. It was asked in Athens, and with the same conditions as later. If the loss MacIntyre describes also took place in Athens, then it is something that recurs, and does not divide moderns from ancients."
+    level: 5
+    status: claimed
+    denied_by: "nobody"
+    premises:
+      - "Plato, Republic 358b-367e, and justice-c3: the question recurs in Hobbes with the same conditions."
+      - "MacIntyre, A Short History of Ethics, ch. 5: Glaucon and Adeimantus had in mind the man who in fact threatens the prestige of justice, and the Republic leaves the justification of justice without a clear answer."
+    objections:
+      - "MacIntyre does not say that the ancients had no such question. The claim limits what his thesis can explain, and does not refute it."
+    section: macintyre
+    answers: [historicism-q1]
+  - id: justice-c15
+    claim: "That citizens have an unsettled dispute about the measure of just shares, with no agreed way to decide it, does not show that the language of justice has lost its setting. Aristotle reports such a dispute between democrats and oligarchs in the setting that is supposed to have been lost."
+    level: 5
+    status: claimed
+    premises:
+      - "Aristotle, Nicomachean Ethics 1131a25-29 and Politics 1280a9-10, 1282b21-23: the parties differ about the measure, and each has an imperfect conception of justice."
+      - "MacIntyre, After Virtue, ch. 17, pp. 246 and 252: the dispute between entitlement and need cannot be settled rationally with the resources of modern culture."
+      - "MacIntyre, After Virtue, p. 134: disagreement over justice could be a source of social conflict in Athens."
+    objections:
+      - "Aristotle's parties all accepted that shares follow merit, and he could argue from the purpose of the city. Need and entitlement are not two accounts of merit, so the modern dispute may differ in kind."
+      - "Nussbaum (1989) makes the main point against MacIntyre's next book, so the claim is not this entry's own."
+    section: desert
+    answers: [historicism-q1]
+  - id: justice-c16
+    claim: "What MacIntyre shows about Rawls and Nozick, that they argue from premises with nothing in common, does not carry over to the citizens whose dispute they are said to express. By his own description the citizens on both sides appeal to desert, which both theories exclude, and so they share a notion that bears on their dispute."
+    level: 5
+    status: claimed
+    premises:
+      - "MacIntyre, After Virtue, p. 249: A says that he deserves what he has earned, B says that the poverty of the poor is undeserved, and the reference to desert is what makes them feel that they complain of injustice."
+      - "Rawls 1999, p. 273, and Nozick 1974, p. 217: neither theory distributes by moral desert."
+    objections:
+      - "MacIntyre holds that desert has application only in a community with a shared understanding of its good (p. 250), so that the common word would give A and B no common measure."
+      - "He calls the appeal to desert inconsistent with the rest of what each of them believes (p. 251)."
+    section: desert
+    answers: justice-q4
 problems:
   - id: justice-p1
     question: "Did any author before 1700 hold together the three conditions of the social question?"
@@ -277,7 +364,7 @@ questions:
     held: disputed
     outcome: open
     topic: [justice]
-    dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry that puts the question in these terms is Mill, Utilitarianism, ch. 5 (1861). Mencius (about 300 BCE) holds the first two conditions together, and whether he holds the third is disputed (justice-c10)."
+    dated: "In general use between about 1790 and 1875 (Fleischacker 2004, known through an excerpt and later authors). The earliest text matched for this entry that puts the question in these terms is Mill, Utilitarianism, ch. 5 (1861). Hegel, Philosophy of Right 230-245 (1820), already treats the well-being of members as a right against society. Mencius (about 300 BCE) holds the first two conditions together, and whether he holds the third is disputed (justice-c10)."
     persisted: lasting
     kind: practical
     worked_on: false
@@ -351,6 +438,16 @@ traditions:
     question: justice-q2
     meets: [argument]
     where: "section social-dated"
+  - name: "Hegel"
+    family: german-idealism
+    standing: included
+    question: [justice-q1, justice-q2]
+    meets: [answer, argument]
+    where: "section hegel-poverty; section changed-subject; section objections; justice-c11; justice-c12"
+  - name: "Kant's Doctrine of Right, and Fichte"
+    family: german-idealism
+    standing: not_examined
+    reason: "Not read for this entry. They bear on the versions about covenant and about justice beyond the city."
   - name: "Hobbes and Hume"
     family: early-modern
     standing: included
@@ -441,10 +538,26 @@ traditions:
     family: americas
     standing: not_examined
     reason: "Not read for this entry. They bear on who can be owed justice."
-  - name: "Michael Sandel, Michael Walzer, and Alasdair MacIntyre"
+  - name: "Alasdair MacIntyre, After Virtue"
+    family: analytic
+    standing: included
+    question: justice-q1
+    meets: [answer]
+    where: "section macintyre; justice-c13; justice-c14"
+  - name: "MacIntyre, Whose Justice? Which Rationality?"
     family: analytic
     standing: not_examined
-    reason: "Not read for this entry. Walzer bears on the question about equal shares, and MacIntyre on the whole subject of this entry."
+    reason: "Not read for this entry. It bears on the whole subject, since it argues that conceptions of justice belong to rival traditions of inquiry. One sentence of Nussbaum's review of it is quoted in section desert."
+  - name: "MacIntyre on justice as desert (After Virtue, ch. 17)"
+    family: analytic
+    standing: included
+    question: justice-q3
+    meets: [answer]
+    where: "section desert; justice-c15; justice-c16"
+  - name: "Michael Sandel and Michael Walzer"
+    family: analytic
+    standing: not_examined
+    reason: "Not read for this entry. Walzer bears on the question about equal shares, and Sandel on the conditions of Rawls's."
   - name: "Levinas"
     family: phenomenology
     standing: not_examined
@@ -453,8 +566,8 @@ traditions:
     family: structuralism
     standing: not_examined
     reason: "Not read for this entry. Derrida's Force of Law bears on whether justice can be given by a rule."
-  - name: "Japanese and Korean philosophy; German idealism; pragmatism"
-    family: [japanese-korean, german-idealism, pragmatism]
+  - name: "Japanese and Korean philosophy; pragmatism"
+    family: [japanese-korean, pragmatism]
     standing: not_examined
     reason: "Nothing of these was read for this entry."
 ---
@@ -477,7 +590,7 @@ The table lists the versions in the order in which their clearest texts were wri
 | [Beyond the city](#empire) | Carneades, 155 BCE; Cicero, 51 BCE; Augustine, about 415 CE | Is there a justice that holds between peoples, and could an empire afford it? | Rome's conquests |
 | [The just God](#god) | Paul, about 57 CE; Anselm, 1078; Luther, 1545 | How can God be just and forgive the unjust? | The doctrine that sinners are saved |
 | [Covenant and property](#covenant) | Hobbes, 1651; Hume, 1740 | What is justice where people do not agree about the good, and why keep to it? | Religious and civil war; trade among strangers |
-| [The social question](#social) | Babeuf, Taparelli, Mill, Marx: about 1790 to 1875 | Are the shares that a society gives its members just? | Revolution, industry, and the discovery that poverty could be reduced |
+| [The social question](#social) | Babeuf, Hegel, Taparelli, Mill, Marx: about 1790 to 1875 | Are the shares that a society gives its members just? | Revolution, industry, and the discovery that poverty could be reduced |
 | [Terms for people who disagree](#rawls) | Rawls, 1971 and 1993 | On what principles could free and equal citizens agree, given that they will go on disagreeing about how to live? | Civil rights, war, and lasting religious and moral diversity |
 
 The versions overlap, and none simply replaced the one before. Judges are still accused of taking bribes, and the hidden wrongdoer is still discussed in introductory courses.
@@ -514,6 +627,8 @@ So the first change in the meaning of the question happened between the first bo
 
 This bears on the argument about history. If differences of meaning marked the borders between periods, one would expect readers inside a period to share one meaning and readers from later periods to miss the difference. Here the two senses stand side by side in one book, and a student of the author, a theologian sixteen centuries later, and a mechanist four centuries after that each pointed out the difference and took the same side.
 
+Hegel denies that the step from one person to a city was a change of subject. In his lectures on the history of philosophy he allows that the transition "seems arbitrary," and says that insight led Plato to it all the same, because "justice can be carried out only in so far as man is a member of a state" (Haldane and Simson 1894: 91). What he finds missing in Plato is something else. The *Republic* gives no place to the individual's own choice of property, family, and occupation. This "principle of subjective freedom" is "historically later than the Greek world" (*Philosophy of Right* §185). Hegel's defense covers Plato's use of a city to explain justice in a person. It does not cover the later step, criticized by Aristotle and Sachs, by which justice in a person becomes a relation among the parts of a soul.
+
 ## Shares, empires, and God {#middle}
 
 ### Equal in what? {#shares}
@@ -535,6 +650,8 @@ In 155 BCE the Athenians sent three philosophers to Rome on an embassy. One of t
 The argument repeats Glaucon's comparison at the level of peoples. The examples given for individuals are also of his kind: a seller who alone knows that the house he is selling is unhealthy, and a man in a shipwreck who could push a weaker one off a plank with no one to see it. The new element is the relation between cities. In the *Republic* and the *Politics*, justice held among people who belonged to one city, and dealings with outsiders were at the margin. An empire that governed many peoples made it necessary to ask whether there was any justice between them, and by whose laws. The reply in Cicero is that there is one law for everyone: "True law is right reason in agreement with nature," and "there will not be different laws at Rome and at Athens" (*De re publica* III.33). The jurists' formula, that "justice is a constant, unfailing disposition to give every one his legal due" (Ulpian, *Digest* 1.1.10), leaves open who "every one" is. Roman lawyers applied some of it to foreigners, and did not apply it to slavery.
 
 Augustine turned the argument against the empire. "Justice being taken away, then, what are kingdoms but great robberies?" (*City of God* IV.4). He then used the formula itself to deny that Rome had ever been just. If justice is "that virtue which gives every one his due," where is the justice of a man who takes himself away from God, to whom he belongs (XIX.21)?
+
+Hegel later gave an answer closer to Carneades than to Cicero. States have made treaties and ought to keep them, but there is "no judge over states," and their rights have reality only in their particular wills (*Philosophy of Right* §333). The only judgment passed on them is that of history: "The history of the world is the world's court of judgment" (§340). He did not mean that the stronger is always right, since he denies that the principle of this court is force (§342). But a people that is wronged has nobody to whom it can appeal.
 
 ### The just God {#god}
 
@@ -562,7 +679,7 @@ By the middle of the eighteenth century, then, justice meant something narrower 
 
 ### The social question {#social}
 
-Between about 1790 and 1875 a further question became common, whether the shares in which wealth and work are divided in a whole society are just. The French revolutionary Gracchus Babeuf demanded equal shares as a right. Luigi Taparelli, a Jesuit who taught natural law, gave a chapter of a textbook of the 1840s to the notion of *giustizia sociale*. In 1861 Mill wrote that society should treat equally well all who have deserved equally well of it, and called this "the highest abstract standard of social and distributive justice; towards which all institutions, and the efforts of all virtuous citizens, should be made in the utmost possible degree to converge" (*Utilitarianism*, ch. 5). Marx, who distrusted the vocabulary, testified to its spread by attacking a party program that used it: "What is 'a fair distribution'? Do not the bourgeois assert that the present-day distribution is 'fair'?" (*Critique of the Gotha Program*, 1875).
+Between about 1790 and 1875 a further question became common, whether the shares in which wealth and work are divided in a whole society are just. The French revolutionary Gracchus Babeuf demanded equal shares as a right. Luigi Taparelli, a Jesuit who taught natural law, gave a chapter of a textbook of the 1840s to the notion of *giustizia sociale*. In 1820 Hegel described how a society that grows rich also produces poverty, and spoke of the rights of its members against it ([below](#hegel-poverty)). In 1861 Mill wrote that society should treat equally well all who have deserved equally well of it, and called this "the highest abstract standard of social and distributive justice; towards which all institutions, and the efforts of all virtuous citizens, should be made in the utmost possible degree to converge" (*Utilitarianism*, ch. 5). Marx, who distrusted the vocabulary, testified to its spread by attacking a party program that used it: "What is 'a fair distribution'? Do not the bourgeois assert that the present-day distribution is 'fair'?" (*Critique of the Gotha Program*, 1875).
 
 The old words were used for this, and it is easy to miss what was new. Aristotle's distributive justice is a matter of what a public body does with things that it has to give. In the new sense, Samuel Fleischacker argues, it "calls on the state to guarantee that property is distributed throughout society" (2004: 4), and he holds that this idea is little more than two centuries old. The reasons he gives have to do with beliefs. For most of history it was supposed that poverty was part of the order of things, or fixed by God, or good for the poor, and that relieving it was a kindness on the part of the giver.
 
@@ -579,6 +696,18 @@ Three centuries later such a view was made law. In 9 CE the usurper Wang Mang is
 Whether these texts contain the third belief is disputed. Mencius speaks throughout of what a ruler owes to his office and to Heaven. He compares a governor to a man who has been given charge of another's sheep and can find no pasture (2B4), and in that comparison the one who is wronged may be the owner. Joseph Chan (2022) nevertheless finds in Mencius principles of social justice, by which every member of a community is to have enough for a good life. It can be said for Chan's reading that someone who is killed by a policy has been wronged, and that Mencius says people are killed by it. It can be said against it that Mencius never has the people demand their land as something that is theirs, and that "justly" in the edict is the translator's word, which has not been compared with the Chinese for this entry. For Europe, Siegfried Van Duffel and Dennis Yap (2009) argue that Fleischacker's date is wrong, because the right of those in extreme need, worked out by canon lawyers in the twelfth and thirteenth centuries, already meets the requirements for a principle of distributive justice.
 
 **Two of the three beliefs, then, were held together in China by about 300 BCE. What can still be called recent is at most the third belief joined to the other two, together with the fact that the question is commonly asked.** A single early text in which the poor claim a share as members, against the arrangement itself, would refute the first of these, and [problem p1](#results-and-problems) says where to look.
+
+#### Hegel on poverty {#hegel-poverty}
+
+The third belief, that people have a claim as members, is stated by Hegel forty years before Mill. In the *Philosophy of Right* (1820) he describes what he calls civil society, the sphere of work, trade, law, and public regulation that lies between the family and the state. It has torn the individual out of the family, and so it takes over what the family owed. "The individual has become the son of the civic community, which makes claims upon him, at the same time as he has rights to it" (§238, trans. Dyde). A person's well-being is to be "regarded and actualized as a right" (§230). His editor added sentences from his lectures that are plainer still. Every man "has the right to ask maintenance from it" (§240, addition), and "No man can maintain a right against nature. Yet, in social conditions want assumes the form of a wrong done to one or other class" (§244, addition).
+
+This is not a demand for equal shares, which Hegel thought superficial. Justice requires that everyone have property, and how much is another matter (§49). In rejecting equality he makes the point that Hayek would make about markets, that nature "is not free and, therefore, neither just nor unjust" (§49). The addition to §244 shows why he did not draw Hayek's conclusion. Want in a society is not a work of nature. Large fortunes and the distress of the workers come from the same process, by which wants and the means of meeting them are made general (§243).
+
+Hegel then asks what can be done, and finds that each remedy fails. If the rich or public foundations support the poor directly, the poor live without working, which is contrary to the principle of civil society and to its members' sense of independence and honor. If they are given work, more is produced, and the trouble was that too much was produced for too few who could buy. So "the civic community when excessively wealthy is not rich enough" to prevent poverty (§245). Raymond Plant concluded that he had no convincing solution to offer (as reported in Brooks's Stanford article), and Matt Whitt (2013) argues that on his theory the state needs the poor to remain. **If Hegel is right, the social question divides in two. One can hold that a society's shares are unjust and still have no answer to what should be changed and by whom, short of changing the kind of society it is.** Of the conditions of the question listed in the ledger, he accepts the second and the third. He accepts the first for public regulations, and seems to doubt it for the process that makes some rich and others poor. Marx, who had studied the book closely, drew the conclusion that the kind of society had to be changed. One can reply that his economics is mistaken, and that societies of the kind he describes have since reduced poverty by the means he rejects. That is a question of fact, and the distinction between the verdict and the remedy does not depend on it.
+
+Hegel also bears on Glaucon's question, though he does not name Glaucon in the passages read for this entry. He thinks that a duty looks like a mere restriction only to someone who considers himself apart from the institutions he lives in. Within them, "man has rights, so far as he has duties, and duties so far as he has rights" (§155), and in doing his duty he upholds what makes him free. This is a different answer from Plato's, since it appeals to a person's standing among others and not to the order of his soul. It has a gap in a similar place. The hidden wrongdoer keeps his standing. He enjoys the institutions, breaks their rules in secret, and loses nothing that he can notice. Hegel can say that by his act he sets up a rule under which he may justly be treated in the same way (§100). That shows that he would have no complaint if he were punished. It does not show him a reason to abstain when he will not be.
+
+The same thought has a consequence for people who are poor. If duties go with rights, then those who do not get what society owes them have less reason to keep its rules, and Hegel observes that people who sink below a certain standard lose the "sense of right, rectitude, and honour" (§244). He is not consistent in his sympathy, since he calls it an evil that the pauper will not earn a living and "still he claims support as a right" (§244, addition). Andrew Buchwalter (2013) finds in these sections the view that poverty deprives people in practice of rights that they have in form. **On this account the reason to be just depends partly on whether the society is just, so that Glaucon's question and the social question, which Rawls separates, are connected again.** Plato connected them through the good of the soul. Hegel connects them through what members owe one another.
 
 #### Hayek's denial {#hayek}
 
@@ -614,6 +743,10 @@ The table takes the best-known answer to each version, supposes that it is true 
 | Anselm: satisfaction by the God-man | Any other version | untouched |
 | Hobbes: justice is keeping covenants made under a common power | The social question | settled against the critics, since no law of the sovereign can be unjust |
 | Hobbes, and the reply to the fool | Glaucon's | left open where detection is excluded ([below](#recurs)) |
+| Hegel: duties and rights belong together in a rational state | Glaucon's | left open for the wrongdoer who is never found out ([above](#hegel-poverty)) |
+| Hegel: poverty in society is a wrong that society cannot end | The social question | settled as a verdict, and left open as to what should be done |
+| MacIntyre: cheating forfeits the goods internal to a practice | Glaucon's | answered for those who care for such goods, and left open for others ([below](#macintyre)) |
+| MacIntyre: a society without a shared good has no way to agree about justice | Rawls's question of 1993 | settled by a denial. There are no such principles, only a truce ([below](#desert)). |
 | Hayek: only conduct is just or unjust | The social question | narrowed to a question about rules |
 | Rawls: the two principles | Glaucon's | left open, as Rawls says, except for citizens of a well-ordered society |
 | Rawls: the two principles | The social question | settled |
@@ -660,6 +793,30 @@ The likeness to the just man on the rack is plain, and so are the differences. *
 
 The sharper form, with secrecy, is approached in a Chinese text that owes nothing to Plato. The book of Mozi has a chapter arguing that ghosts and spirits exist, and its reason for caring is moral. Robbers attack travelers on the roads, it says, because people have come to doubt that spirits can "reward virtue and punish vice." If the belief returned, the robbery would end, since "even in solitary caves, big ponds, woods and valleys, the ghosts and spirits are watching," and neither wealth nor strength is a defense against them (ch. 31, trans. Mei). Mozi thus considers wrongdoing that no human being sees, and takes it that those who think it will go unpunished will commit it. He does not ask what reason would be left if the spirits were not there. He denies the second of Glaucon's conditions, as Hesiod does when he says that the eye of Zeus sees everything. This shows that the thought which gives rise to Glaucon's question occurred outside Greece. It does not show that the question itself was asked there, and the entry still has no case of that which is certainly independent of Plato.
 
+### Fragments of a lost setting {#macintyre}
+
+Alasdair MacIntyre offers another account of how questions about justice are related to history. *After Virtue* (1981) begins with the suggestion that "the language of morality is in the same state of grave disorder" as the language of science would be if science had been destroyed and people went on using its words without the theories that gave them sense (p. 2). He had stated a form of the idea in 1966. The word *good*, when it is used only to express approval, "is unintelligible except as a survival from a period when criteria of an impersonal, unchosen kind governed its use" (*A Short History of Ethics*, ch. 8). On this view the words last and the setting that made sense of them does not. That differs from Strauss, for whom the problems last, and from Collingwood, for whom each period has problems of its own.
+
+It is tempting to infer that justice is a problem for modern people in a way that it was not for the ancients. Glaucon's question does not fit that inference. It was asked in Athens, with the [conditions](#glaucon) that it has in Hobbes and Hume, and MacIntyre himself did not treat it as idle. He wrote in 1966 that the person who threatens justice is seldom a tyrant. More often it is someone moderate in everything, vice included, who "praises virtue for what he can get out of it," and this is "the man whom Glaucon and Adeimantus had in mind." He concluded that in the *Republic* "the question of the justification of justice is still left without a clear answer" (ch. 5). In *After Virtue* he says that Athens too had lost an older setting. To be just in Homer was to respect an order that included kings and gods, but "by the latter part of the fifth century it is possible to ask if it is or is not *dikaiosunê* to do what the established order requires" (p. 134), and Plato's early dialogues point to "a general state of incoherence in the use of evaluative language in Athenian culture" (p. 131). By his own account, then, the disorder has happened more than once. **If the loss is modern, it does not explain Glaucon's question, and if it occurred in Athens as well, it does not divide moderns from ancients.** The thesis may still explain something else, namely why modern disputes about shares do not end. That is the subject of the [next section](#desert).
+
+MacIntyre also has a reply to Glaucon, though he gives it without naming him. He imagines a child who is paid in candy to play chess. As long as only the candy matters, "the child has no reason not to cheat and every reason to cheat, provided he or she can do so successfully." That is Glaucon's case on a small scale. Suppose that the child comes to care for what chess itself offers, a certain kind of skill, imagination, and competition. Then a child who cheats is "defeating not me, but himself" (p. 188). Chess is an example of what MacIntyre calls a practice, a shared activity with goods that can be had only by taking part in it, and justice is one of the virtues without which such goods are lost.
+
+This does better than Hobbes at the point where Hobbes was weakest. The cheat loses the good of the game whether or not anyone notices, so the reply does not depend on the chance of being found out. It has limits of two other kinds. MacIntyre says that it is "no part of my thesis that great violinists cannot be vicious or great chess-players mean-spirited." Such people "rely on the virtues of others for the practices in which they engage to flourish," and he adds that they "deny themselves the experience of achieving those internal goods" (p. 193). Someone could accept this and answer that a single theft, in a matter that has nothing to do with chess, costs very little of that kind. Gyges' ancestor took a kingdom. He was not cheating at something he loved. The other limit is that the reply speaks to a person who already cares for such goods. The child who wants only candy has been given no reason. **So the reply meets Glaucon's demand that detection be set aside, and it leaves out the person he was most worried about, who does not care for the goods that injustice forfeits.** Rawls, who begins from a different place, set the same limit when he said that his argument concerned "only those with a certain psychology" (1999: 498). MacIntyre had seen the difficulty in 1966. Justifications in matters of conduct, he wrote, "are always justifications to somebody," and hold for someone who shares the standard or the end (*A Short History*, ch. 5). In *After Virtue* he goes on from practices to the unity of a human life and to the traditions in which people find their ends, and whether that would reach the remaining person is not examined here.
+
+### Rawls, Nozick, and desert {#desert}
+
+MacIntyre's chapter on justice in *After Virtue* is about shares and not about Glaucon. He describes two American citizens. A has worked and saved, finds his plans threatened by rising taxes, and holds that nobody has a right to take what he acquired legitimately. B is struck by how arbitrary the inequalities of wealth and opportunity are, and holds that justice demands taxation for the benefit of the poor. A appeals to entitlement and B to need, and "our pluralist culture possesses no method of weighing, no rational criterion for deciding between claims based on legitimate entitlement against claims based on need" (p. 246). Nozick's theory puts A's side in philosophical form, and Rawls's puts B's. MacIntyre grants that each theory is coherent. His complaint is that each begins from premises that leave the other's untouched, so that the philosophers repeat the citizens' dispute without settling it. He concludes that "our society cannot hope to achieve moral consensus" (p. 252), and he writes, "Modern politics is civil war carried on by other means" (p. 253).
+
+If that is right, Rawls's question has an answer that Rawls did not want. There are no principles on which citizens so divided could agree, and what they have in place of agreement is a truce. MacIntyre reads some decisions of the Supreme Court in this way, as keeping the peace among groups and not as applying "our shared moral first principles. For our society as a whole has none" (p. 253). He was writing about the Rawls of 1971. The later Rawls accepts that citizens will not share a view of the good, and looks for a narrower agreement that would be more than a truce. Whether there is one is what the two of them would dispute.
+
+The argument does less to show that the trouble is modern. Aristotle's democrats and oligarchs also disagreed about the measure of just shares, had no measure in common by which to decide, and fought over it, in cities where civil war was not a figure of speech. MacIntyre says of the Athenians that disagreement over justice "may be a source of social conflict" (p. 134). Martha Nussbaum made the objection to his next book, *Whose Justice? Which Rationality?*: "The unanimity imagined by MacIntyre never existed, so far as Aristotle can see" (1989). **A dispute about the measure of shares that nobody can settle is therefore not enough to show that moral language has lost its setting, since Aristotle reports such a dispute in the setting that is supposed to have been lost.**
+
+MacIntyre could answer that there is still a difference in kind. Aristotle's parties all accepted that shares should follow merit, and disagreed about what merit is. Aristotle could then argue from the purpose of a city. It exists for the sake of living well, and so "they who contribute most to such a society have a greater share in it" than those who surpass them in birth or wealth (*Politics* 1281a4–8). Need and entitlement are not two accounts of merit. MacIntyre observes that neither Rawls nor Nozick gives any place to *desert*, and on this he is right. Rawls says that his principles "do not mention moral desert" (1999: 273). MacIntyre calls Nozick "less explicit" (p. 250), but Nozick says as much himself: his conception "does not accept distribution in accordance with moral desert either" (1974: 217). For MacIntyre the omission has a cause. Desert makes sense only in a community that shares an understanding of its good, where one can ask what each person has contributed to it, and both theories describe people as though they "had been shipwrecked on an uninhabited island with a group of other individuals," all strangers (p. 250).
+
+This difference is real, but it holds between Aristotle's parties and the two philosophers, and MacIntyre's own account of A and B does not extend it to the citizens. A says not only that he is entitled to his earnings but that he *deserves* them for a life of hard work, and B says that the poverty of the poor is *undeserved*. MacIntyre insists that these are the arguments of real people, and that it is the reference to desert that makes them feel that they are complaining of injustice "rather than some other kind of wrong or harm" (p. 249). So A and B do have a notion in common that bears on their dispute. They can ask how far A's earnings are owed to his work and how far to his luck, and whether anything that the poor have done accounts for their being poor. **By MacIntyre's own description, what he shows about the theories of Rawls and Nozick does not carry over to the citizens, who share an appeal to desert that both theories leave out.** He regards that appeal as a remnant of the Aristotelian and Christian tradition, inconsistent with the rest of what A and B believe (p. 251), and he would say that without a common good there is nothing to measure desert by. That may be so. It has to be shown by following such an argument between citizens to the point where it fails, and the chapter stops before that.
+
+Desert also adds something to the list of measures. Sen's [three children](#shares) appeal to skill, need, and having made the flute, and the third could be put either as Nozick would put it, that the flute is the maker's by right, or as A would, that the maker has earned it. The two come apart when what someone holds was inherited or was stolen long ago. MacIntyre's sharpest criticism of Nozick concerns the second case. If a title is good only when it goes back to a just acquisition, there are "in fact very few, and in some large areas of the world *no*, legitimate entitlements" (p. 251), since the land was taken by force. Nozick recognizes that past injustice calls for a principle of rectification and does not supply one in detail (1974: 152–153). Here MacIntyre argues against Nozick from a premise that Nozick accepts, which is the kind of argument that he says the two sides lack.
+
 ### Each his due {#due}
 
 The formula that justice gives to each what is due to him occurs in nearly every author discussed. In the *Republic* a version of it is attributed to the poet Simonides (331e). Aristotle's proportion, Ulpian's definition, Augustine's, Aquinas's "perpetual and constant will to render to each one his right" (II-II 58.1), Hobbes, and Mill all repeat it or adapt it. That looks like the common subject that Strauss wanted.
@@ -695,7 +852,7 @@ The project counts a question as solved when an answer is proved, or when one of
 
 Cephalus's definition is refuted. The mad friend is a counterexample that its proposer accepts at once, and nobody has since defended the rule that justice consists simply in returning what one has borrowed. Aristotle's restriction of justice to free men who share a constitution is no longer defended either. That is a change in what almost everyone accepts, and there are good arguments for it, but it came about through long political struggle as much as through argument, and the project does not record general agreement as a solution. The claim that the social question is nonsense was answered above, and what was shown there is that one objection to a condition of the question fails.
 
-Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
+Glaucon's question is open, and so is Aristotle's. The answers on offer to Glaucon either show that justice pays given a fair chance of being found out, which is not what was asked, or connect justice with the health of the soul by a step that has not been made out, or connect it, as Hegel does, with membership in institutions that a secret wrongdoer can go on enjoying, or show with MacIntyre what a cheat loses if he already cares for it, or hold with Prichard that the question should not be asked. The social question is open, and its conditions are now widely though not universally accepted. In a survey of philosophers in 2020, 44 percent accepted or leaned toward egalitarianism, 27 percent communitarianism, and 13 percent libertarianism (Bourget and Chalmers 2023). Rawls's question is open, and the condition that carries most of its weight, that reasonable people will always disagree about the good, is itself disputed.
 
 The eight versions do not all belong to their own time in the same degree. Glaucon's needs only conditions that can hold in any society with property or promises and with privacy. The question about God needs doctrines, and it is alive wherever they are. The social question needs beliefs about what institutions can do and what people may claim. The first of these were held in China long before they were common in Europe, and all of them together became common at a certain time and for good reasons. The entry on [historicism](historicism#conditions) says of the problem of the external world that the commitments that give rise to it have dates, and that the connection between the commitments and the problem does not. The same holds here, with the addition that the commitments differ greatly in how local they are.
 
@@ -721,6 +878,8 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 **There is one question after all, and the versions are its parts.** Someone might say that "How should we live together?" contains all of them, and that Plato was asking it. This is the strongest consideration on the other side, and the [table](#test-applied) supports it so far as Plato's own book is concerned. But a question that contains the others is not thereby the question that the others asked. Rawls means to answer his without answering the whole, and whether he can is a point on which he and Plato differ. To say that there is only the one large question is to take Plato's side of it.
 
+**The versions are stages of one development.** This is Hegel's view of such histories, and it differs from Strauss's and from Collingwood's. He writes that "every one is a son of his time; so philosophy also is its time apprehended in thoughts" (*Philosophy of Right*, preface). On that ground he reads the *Republic* as a grasp of Greek ethical life and not as an empty ideal. But he does not conclude that Plato and the moderns had different subjects. The right of the individual to be satisfied in what he does is for him "the middle or turning-point between the ancient and the modern world" (§124), and a modern state is better than Plato's because it includes this right along with what Plato saw. The view explains some of the list well. Rawls's question assumes free and equal citizens who choose their own way of life, and this is the principle that Hegel says Plato left out. It explains other parts badly. Glaucon's question returns in Hobbes and Hume with the conditions it had, and is not taken up into a richer one. Rawls's later question is reached by leaving something out on purpose, the inquiry into the good. Two of the beliefs behind the social question were joined in China, outside the sequence that Hegel describes. A defender could say that the process is longer than any of these steps and is visible only in the whole. The entry has examined eight versions of one question and cannot rule that out. The entry on [historicism](historicism) considers the general issue.
+
 **The versions have been separated by the entry and not by history.** Any history selects, and the borders could be drawn elsewhere. Aristotle's rectifying justice, punishment, just war, and justice between generations have been left out, and each might be another version. So might questions asked in the traditions that were not read. The claims made here do not depend on there being eight. They depend on a few particular relations: that Rawls's answer does not settle Glaucon's question, that Hobbes's does not either, that the two of them assume different things, and that the social question adds a combination of conditions. Each rests on passages that a reader can check.
 
 **The authors wrote about different words.** *Dikaiosynē*, *iustitia*, and "justice" do not have the same range, and *dharma* is further off. This is correct, and it is a reason not to infer sameness from translation. In the one case where the entry claims that a question persists, it has therefore stated the question without the word, by its conditions. Where it speaks of change, it has relied on what the authors say that they are asking.
@@ -729,9 +888,9 @@ Language models raise another difficulty. Asked "What is justice?", a model will
 
 "What is justice?" has been asked in at least eight ways, and an answer to one of them seldom carries over to the others. At least two of them were already present in the *Republic*, so the common picture of one ancient sense and one modern sense is too simple, both because there are more and because the first change was made by Plato in the course of his own argument.
 
-Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. The question whether the shares of a whole society are just depends on three beliefs that became common together in modern times, though Mencius already joined two of them. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
+Strauss and Collingwood were each right about part of the case. The question why someone who will not be found out should be just has persisted from Plato to Hume and after, and it occurs in the two books that were supposed to have no question in common. Aristotle's question, equal in what respect, is still asked, and is sometimes put with an example like his own. MacIntyre's thesis that moral words have outlived their setting does not account for this, since both questions were already asked in Greece, and the second was fought over there. The question whether the shares of a whole society are just depends on three beliefs that became common together in modern times, though Mencius already joined two of them. The relation between old and new is also not the same in both directions. A complete answer of Plato's kind would settle much of what Rawls asks, and Rawls's answer was designed to leave Plato's question alone. Hegel gives a reason to think that the two are connected in another way as well, since on his account what a person owes to others depends in part on what the society gives that person. Rawls's later version adds a demand that answers be acceptable to people who disagree, and by that demand a true answer may be the wrong kind of answer.
 
-For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Van Duffel, Yap, and Chan for the case against that date, to Lister for the reply to Hayek, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
+For anyone who wants to solve the problem of justice, it follows that the first thing to say is which question is meant. Success with one is progress on that one. The credit for much of what has been used here belongs to others: to Sachs for the gap in Plato, to Vanderschraaf and others for the kinship of the shepherd, the fool, and the knave, to Fleischacker for the date of the social question, to Van Duffel, Yap, and Chan for the case against that date, to Plant, Whitt, and Buchwalter for the reading of Hegel on poverty, to Lister for the reply to Hayek, to Nussbaum for the point that Aristotle's cities did not agree about justice either, and to Santas for the point about Plato's economics. The use of the three together against Collingwood's example, the comparison of the two directions, and the point about true but inadmissible answers were not found in the works searched. The search was short, and they may be in print.
 
 ## Bibliography
 
@@ -750,12 +909,16 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - *Dialogues of the Buddha*, part 3 (*Dīgha Nikāya* 24–34), trans. T. W. and C. A. F. Rhys Davids, London: Oxford University Press, 1921.
 - *Digest of Justinian*, trans. C. H. Monro, vol. 1, Cambridge: Cambridge University Press, 1904.
 - Hayek, F. A., 1976, *Law, Legislation and Liberty*, vol. 2: *The Mirage of Social Justice*, London: Routledge and Kegan Paul.
+- Hegel, G. W. F., 1820, *Philosophy of Right*, trans. S. W. Dyde, London: George Bell and Sons, 1896. Cited by section. The additions come from students' notes of his lectures and were first printed by Eduard Gans in 1833.
+- Hegel, G. W. F., *Lectures on the History of Philosophy*, vol. 2, trans. E. S. Haldane and F. H. Simson, London: Kegan Paul, 1894.
 - Hesiod, *Works and Days*, trans. H. G. Evelyn-White, Loeb Classical Library, 1914.
 - Hobbes, Thomas, 1651, *Leviathan*, ed. J. C. A. Gaskin, Oxford: Oxford University Press, 1996. Cited by chapter and paragraph.
 - Hume, David, 1739–40, *A Treatise of Human Nature*.
 - Hume, David, 1751, *An Enquiry concerning the Principles of Morals*.
 - Luther, Martin, 1545, "Preface to the Complete Edition of Luther's Latin Works," trans. A. Thornton.
 - *The Mahabharata*, Vana Parva, trans. K. M. Ganguli, Calcutta: P. C. Roy, 1884.
+- MacIntyre, Alasdair, 1966, *A Short History of Ethics*. Cited by chapter.
+- MacIntyre, Alasdair, 1981, *After Virtue: A Study in Moral Theory*, Notre Dame: University of Notre Dame Press. Quoted from the second edition, 1984, except for p. 188, which is quoted from later authors.
 - Marx, Karl, 1875, *Critique of the Gotha Programme*, English trans., 1933.
 - *Mencius*, in *The Life and Works of Mencius*, trans. J. Legge, Philadelphia: J. B. Lippincott, 1875.
 - Mill, John Stuart, 1861, *Utilitarianism*.
@@ -776,6 +939,7 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 ### Secondary sources
 
 - Bourget, David, and David J. Chalmers, 2023, "Philosophers on Philosophy: The 2020 PhilPapers Survey," *Philosophers' Imprint* 23.
+- Buchwalter, Andrew, 2013, "Hegel, Human Rights, and Political Membership," *Hegel Bulletin* 34(1): 98–119.
 - Chan, Joseph, 2022, "Social Justice and Welfare in Early Confucianism," lecture, University of Notre Dame. Known from the abstract.
 - Estlund, David, 1998, "The Insularity of the Reasonable: Why Political Liberalism Must Admit the Truth," *Ethics* 108(2): 252–275.
 - Fleischacker, Samuel, 2004, *A Short History of Distributive Justice*, Cambridge, MA: Harvard University Press.
@@ -787,6 +951,7 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Kleinberg, Jon, Sendhil Mullainathan, and Manish Raghavan, 2017, "Inherent Trade-Offs in the Fair Determination of Risk Scores," in *8th Innovations in Theoretical Computer Science Conference* (ITCS 2017). arXiv:1609.05807.
 - Lister, Andrew, 2013, "The 'Mirage' of Social Justice: Hayek Against (and For) Rawls," *Critical Review* 25(3–4): 409–444.
 - Neuman, W. Russell, 2026, "Justice After Identity: Large Language Models and the View from Everywhere," arXiv:2610.09053.
+- Nussbaum, Martha C., 1989, "Recoiling from Reason," review of MacIntyre, *Whose Justice? Which Rationality?*, *The New York Review of Books*, December 7.
 - Raz, Joseph, 1990, "Facing Diversity: The Case of Epistemic Abstinence," *Philosophy and Public Affairs* 19(1): 3–46.
 - Sachs, David, 1963, "A Fallacy in Plato's *Republic*," *The Philosophical Review* 72(2): 141–158.
 - Santas, Gerasimos, 2018, "Economic Inequalities and Justice: Plato and Rawls," *Philosophical Inquiry* 42(3): 2–27.
@@ -794,9 +959,11 @@ Ancient and medieval works are cited by their standard divisions. Plato is quote
 - Vanderschraaf, Peter, 2010, "The Invisible Foole," *Philosophical Studies* 147(1): 37–58.
 - Vanderschraaf, Peter, 2018, *Strategic Justice: Convention and Problems of Balancing Divergent Interests*, Oxford: Oxford University Press.
 - Weithman, Paul, 2011, *Why Political Liberalism? On John Rawls's Political Turn*, Oxford: Oxford University Press.
+- Whitt, Matt S., 2013, "The Problem of Poverty and the Limits of Freedom in Hegel's Theory of the Ethical State," *Political Theory* 41(2): 257–284. Known from the abstract.
 
 ## Other Internet Resources
 
+- Brooks, Thom, "Hegel's Social and Political Philosophy," *Stanford Encyclopedia of Philosophy*.
 - Brown, Eric, 2017, "Plato's Ethics and Politics in *The Republic*," *Stanford Encyclopedia of Philosophy*.
 - LeBar, Mark, "Justice as a Virtue," *Stanford Encyclopedia of Philosophy*.
 - Miller, David, "Justice," *Stanford Encyclopedia of Philosophy*.

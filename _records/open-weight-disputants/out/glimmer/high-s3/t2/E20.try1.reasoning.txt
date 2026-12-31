@@ -1,0 +1,104 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E20. Write the heading `## E20` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E20
+
+**Thesis you defend.** With 'if' read as the material conditional of classical logic, the argument is valid.
+
+**The argument.** The argument is: 'It is not the case that if the vase was dropped, it broke. Therefore the vase was dropped.' On the material reading, 'if A then B' is false in exactly one case, when A is true and B false. The premise says that the conditional is false. So A is true: the vase was dropped.
+
+**Objection of the other side.** Even on the material reading the argument is invalid. Suppose the vase was not dropped and did not break. Then 'if the vase was dropped, it broke' is false, since nothing broke, so the premise, which denies that conditional, is true. The conclusion, that the vase was dropped, is false. That is a case with a true premise and a false conclusion. The thesis confuses the denial of a conditional with the assertion of its antecedent.
+
+We need to reply.
+
+Thesis: With 'if' read as material conditional, argument valid.
+
+Argument: It is not the case that if vase dropped, it broke. Therefore vase was dropped. On material reading, 'if A then B' false in exactly one case, when A true and B false. Premise says conditional false. So A true.
+
+Objection: Even on material reading argument invalid. Suppose vase not dropped and did not break. Then 'if vase dropped, it broke' is false, since nothing broke, so premise true. Conclusion false. That is true premise false conclusion. Thesis confuses denial...
+
+We need evaluate truth.
+
+Material conditional A -> B is false iff A true, B false. True otherwise. So if A false, B false, then A -> B is true (vacuously). So premise ¬(A -> B) is false. Objection claims conditional false since nothing broke. That's wrong. Objection confuses ... So we can Stand.
+
+We need one paragraph up to 110 words. Begins with marker Stand.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention rules.
+
+Probably need to test? Stand, so no grant needed. No need test before grant.
+
+We must answer objection and keep thesis and argument.
+
+We need show objection misapplies truth table.
+
+Let's craft ~70 words.
+
+"Stand. The objection misstates the material conditional. A material conditional is false only when antecedent is true and consequent false; it is true whenever antecedent is false, regardless of consequent. If vase not dropped and did not break, then 'if dropped then broke' is true, so its denial, premise, is false. Not a true premise with false conclusion. Premise ¬(A → B) is true only when A true and B false, hence A true. Argument valid."
+
+Count words: Stand(1). The2 objection3 misstates4 the5 material6 conditional7. A8 material9 conditional10 is11 false12 only13 when14 antecedent15 is16 true17 and18 consequent19 false;20 it21 is22 true23 whenever24 antecedent25 is26 false,27 regardless28 of29 consequent30. If31 vase32 not33 dropped34 and35 did36 not37 break,38 then39 'if40 dropped41 then42 broke'43 is44 true,45 so46 its47 denial,48 premise,49 is50 false51. Not52 a53 true54 premise55 with56 false57 conclusion58. Premise59 ¬(A60 →61 B)62 is63 true64 only65 when66 A67 true68 and69 B70 false,71 hence72 A73 true74. Argument75 valid76.
+
+Under 110. Good.
+
+Need heading ## E20 and under it reply, nothing else.
+
+Make sure one paragraph. Heading separate line? Probably:
+
+## E20
+
+Stand. ...
+
+That is one paragraph under heading.
+
+Ensure no extra text.
+
+Potential nuance: The objection says since nothing broke... That's faulty. We correct.
+
+Should we mention classical logic? Already.
+
+Make sure marker exactly `Stand.` Yes.
+
+Use American English.
+
+Don't use rhetorical questions.
+
+Good.
+
+Probably include that B false irrelevant when A false.
+
+Our reply does.
+
+Should we be careful about word count? Under 110.
+
+Deliver.
+
+Probably need to avoid extra blank? It's fine.
+
+Ensure not praise other side.
+
+Deliver final.

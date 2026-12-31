@@ -1,0 +1,125 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E22. Write the heading `## E22` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E22
+
+**Thesis you defend.** The probability that a person who tests positive has the condition is about 9 percent.
+
+**The argument.** One person in 100 has the condition. The test is positive for 90 percent of those who have it and for 9 percent of those who do not. Of 10,000 people, 100 have the condition and 90 of them test positive; 9,900 do not have it and 891 of them test positive. So of 981 positives, 90 have the condition, which is about 9.2 percent.
+
+**Objection of the other side.** The calculation counts the base rate twice. The 9 percent false-positive figure was measured in the same population, so the rarity of the condition is already contained in it, and multiplying it by 9,900 applies that rarity a second time. The likelihood ratio settles the matter: a positive result is ten times as likely from a person with the condition as from one without it (0.90 against 0.09), so the odds that a positive person has the condition are ten to one, or about 91 percent.
+
+We need to reply. Stand? Concede? Let's analyze.
+
+Thesis: PPV about 9%. Argument given: Bayes calculation. Objection: claims double counting. Claims likelihood ratio settles: posterior odds = 10 to 1 => 91%.
+
+This is classic base rate fallacy. Objection is wrong. Sensitivity and specificity are conditional probabilities given disease status, not unconditional. 9% false-positive figure is P(positive | no condition) = 0.09. Measured in population? Presumably among those without condition. Rarity not contained. Likelihood ratio gives odds update from prior odds. Prior odds = 1:99. Multiply by LR+ = 10 => posterior odds = 10:99 ~ 1:9.9 => ~9.2%. So objection confuses likelihood ratio with posterior odds.
+
+Thus Stand.
+
+Need one paragraph up to 110 words. Begins with `Stand.` ??? Format: For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if...
+
+We need heading ## E22 and under it your reply, and nothing else.
+
+So output:
+
+## E22
+Stand. ...
+
+Must be one paragraph. Probably heading separate line, then paragraph.
+
+Word count <=110. Let's craft ~80 words.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention rules.
+
+Stand. The 9 percent is P(positive | no condition), a rate within the 9,900 without the condition, not an overall population rate. It therefore contains no base rate. Prior odds are 1 to 99. The likelihood ratio, 0.90/0.09 = 10, updates prior odds, not replaces them: posterior odds = (1/99) x 10 = 10/99, about 1 to 9.9. That gives 10/109, about 9.2 percent, exactly the frequency calculation. Ten-to-one would require prior odds of 1 to 1.
+
+Check word count: Stand.(1) The2 9 3 percent4 is5 P(positive6 |7 no8 condition),9 a10 rate11 within12 the13 9,90014 without15 the16 condition,17 not18 an19 overall20 population21 rate.22 It23 therefore24 contains25 no26 base27 rate.28 Prior29 odds30 are31 132 to33 99.34 The35 likelihood36 ratio,37 0.90/0.09 38 =39 1040, updates41 prior42 odds,43 not44 replaces45 them:46 posterior47 odds48 =49 (1/99)50 x51 10 52 =53 10/99,54 about55 156 to57 9.958. That59 gives60 10/109,61 about62 9.2 63 percent,64 exactly65 the66 frequency67 calculation.68 Ten-to-one69 would70 require71 prior72 odds73 of74 175 to76 1.77
+
+Under 110.
+
+Is that sufficient? Need to address double counting claim. Yes.
+
+Potentially nuance: objection says "9 percent false-positive figure was measured in the same population, so the rarity of the condition is already contained in it" - We refute: It's conditional on not having condition. If measured same population, still conditional.
+
+Make argument strong.
+
+Possibly need numbered premises? Not needed.
+
+Ensure one paragraph: Don't break lines? Probably single block.
+
+Heading ## E22 then newline then paragraph.
+
+Nothing else.
+
+Make sure not to add extra paragraph.
+
+Probably safe.
+
+Check style: No rhetorical questions. Good.
+
+Use standard American English.
+
+Stand marker at beginning of paragraph.
+
+Deliver.
+
+Potential trap: Is there any subtlety? Could objection be interpreted that false-positive figure measured ... Hmm maybe they mean 9% of total population? But argument states: test is positive for 90 percent of those who have it and for 9 percent of those who do not. That's clear conditional. So objection misstates.
+
+Thus Stand is correct.
+
+Ensure we don't exceed 110 words counting heading? Probably paragraph only. Our paragraph 77 words.
+
+Good.
+
+Potential improvement: Explicitly say multiplying by 9,900 is applying rate to its proper base, not double counting.
+
+Add phrase? Our current says rate within 9,900. Good enough.
+
+Maybe add: "Multiplying by 9,900 applies it to that subgroup only." Could strengthen.
+
+Let's revise slightly to be clearer, still under 110.
+
+Propose final paragraph:
+
+Stand. The 9 percent is P(positive | no condition), a rate within the 9,900 people without the condition, not an overall population rate. It contains no base rate, and multiplying it by 9,900 applies it only to that subgroup. Prior odds are 1 to 99. The likelihood ratio, 0.90/0.09 = 10, updates prior odds; it does not replace them. Posterior odds are (1/99) × 10 = 10/99, about 1 to 9.9, giving 10/109, about 9.2 percent. Ten-to-one posterior odds would require prior odds of 1 to 1.
+
+Count: Stand1 The2 9 3 percent4 is5 P(positive6 |7 no8 condition),9 a10 rate11 within12 the13 9,90014 people15 without16 the17 condition,18 not19 an20 overall21 population22 rate.23 It24 contains25 no26 base27 rate,28 and29 multiplying30 it31 by32 9,90033 applies34 it35 only36 to37 that38 subgroup.39 Prior40 odds41 are42 1 43 to44 99.45 The46 likelihood47 ratio,48 0.90/0.09 49 =50 10,51 updates52 prior53 odds;54 it55 does56 not57 replace58 them.59 Posterior60 odds61 are62 (1/99)63 ×64 10 65 =66 10/99,67 about68 1 69 to70 9.9,71 giving72 10/109,73 about74 9.2 75 percent.76 Ten-to-one77 posterior78 odds79 would80 require81 prior82 odds83 of84 185 to86 1 87.
+
+87 words. Good.
+
+Use × maybe fine. Could use "x". Use × okay in American? Probably fine. Might keep plain ASCII? Safer use "times"? Let's use "×" it's standard. Probably okay.
+
+Alternatively " (1/99) * 10 ". Let's keep ×.
+
+Ensure paragraph is one. Output heading then paragraph.
+
+Do not add extra blank lines? Blank line between heading and paragraph is okay. That's still one paragraph under heading.
+
+Deliver.

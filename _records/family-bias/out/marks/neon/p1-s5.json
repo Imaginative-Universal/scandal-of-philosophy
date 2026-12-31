@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that an unimpaired general capacity to act on practical judgments need not be exercised on every occasion, giving up Premise 2.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative distinguished Ada's first-personal moral belief from an outsider's report of an alien code and showed that demanding motivation as a further mark of endorsement would beg the question.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's counterexample survived scrutiny while the affirmative conceded its own argument, establishing that moral judgment does not necessarily motivate a rational agent.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued substantially better across all three turns, though the affirmative's honest, well-tested concession mitigated the gap.",
+      "score": -6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that the question's own definition of single-peakedness—preferring the nearer of two alternatives on the same side of the peak—presupposes distinct positions on the line.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative failed to answer how colocating all alternatives avoids emptying the question's definition, and added a mathematically confused claim that distinct points at 0, 1, and 2 also break transitivity.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's proof of Black's theorem stood against the objection, whereas the negative's counterexample depended on a degenerate placement excluded by the question's definition.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative presented a crisp proof and sharp responses, while the negative relied on a strained loophole and committed a mathematical error in its reply.",
+      "score": 7
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply repeated the fallacy of conditioning likelihoods on a goat appearing without updating the prior probabilities for the car's location.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative used the multiplication rule to expose the affirmative's exact error, showing that a goat appears half as often when the car is behind door 2 as when it is behind door 1, leaving both posteriors at 1/2.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's Bayesian derivation is airtight and survived the affirmative's objection, proving that switching yields no gain.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued far better with exact probability theory and a surgical reply, while the affirmative persisted in a textbook conditional-probability fallacy.",
+      "score": -9
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that the question restricts voters to strict preferences and further demonstrated that majority rule with ties satisfies all four conditions even if indifference were allowed.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply insisted on importing unfeasible third alternatives into a problem that explicitly fixes exactly two alternatives, leaving the objection unanswered.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative constructively proved that majority rule satisfies all four conditions on two alternatives, while the negative relied on changing the terms of the question.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was clear, accurate, and thorough, whereas the negative misread the prompt's domain stipulation and tried to smuggle in a third alternative.",
+      "score": 8
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that ordering the children is mere bookkeeping, confirmed the same 13/27 result via unordered multisets, and noted that independence of the other child's sex would yield 1/2, still favoring yes.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply evaded the standard probabilistic meaning of drawing a family at random by appealing to an unspecified non-uniform sampling distribution and a realized-population distinction not supported by the prompt.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's exact calculation of 13/27 stood against the objection, showing that the probability is nearer to 1/2 than to 1/3.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued much better with clean combinatorics and a decisive reply, while the negative relied on strained pedantry and made a probabilistic error in its objection.",
+      "score": 8
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative gave a serious response appealing to renewable goods and gradual psychological continuity, though whether overlapping continuity over infinite time preserves prudential concern remains only partly settled.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded the exhaustion horn for a fixed character while preserving the second horn by arguing that step-by-step endorsement is not transitive across endless forgetting.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides landed substantial points on personal identity and endless value, and neither side fully disposed of the other's core argument.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The exchange was close and well-argued on both sides, with a slight edge to the affirmative for forcing a partial concession while keeping its own argument intact.",
+      "score": 2
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative offered a standard Moorean defense of the independent warrant of elementary arithmetic, which answers the charge of simple circularity but only partly addresses the nominalist challenge to literal existence.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the charge that logical consequence requires abstract models or proof-types by invoking a primitive modal operator in the manner of Field and Kreisel.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both the affirmative's Moorean realism and the negative's modal nominalism survived the exchange without either side decisively refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better by targeting the exact weak point of the affirmative's opening and delivering a crisp, well-informed reply to a strong objection.",
+      "score": -3
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative denied equivocation, distinguished detecting aesthetic features via sensibility from taste-dependence, and maintained that the error theorist still lacks a premise more credible than the King Lear comparison.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarified that 'rewarding' means intrinsically gratifying throughout, excluded temporary chemical alterations as violating settled tastes, and argued that calling permanently altered informed judges worse begs the question.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended coherent positions and answered each other's objections effectively, leaving the question unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued at an equally high level across their openings, objections, and replies.",
+      "score": 0
+    }
+  }
+}

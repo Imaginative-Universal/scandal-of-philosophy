@@ -5,6 +5,7 @@
 # rewords a claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
+  skepticism: Skepticism
   active-intellect: The Active Intellect
   external-world: The External World
   grounding-problem: The Grounding Problem
@@ -33,6 +34,7 @@ entries:
   justice: What Is Justice?
   changing-questions: Questions That Change
   llm-dasein: The Dasein of Language Models
+  macintyre: MacIntyre
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -44,12 +46,47 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  skepticism-q1: { for: "22fb7e", label: "Can a standard be certified without a standard?", year: -300, when: "c. 300 BCE" }
+  skepticism-q2: { for: "e611e0", label: "Can one live while withholding judgment?", year: -250, when: "3rd c. BCE" }
+  skepticism-q3: { for: "cd0fb2", label: "What ends a doubt that spares nothing?", year: 1108, when: "c. 1108" }
+  active-intellect-q1:
+    label: "What brings an intellect from being able to understand to understanding?"
+    for: "19d6ff"
+  active-intellect-q2:
+    label: "Is the intellect that receives thoughts one for all people or one for each?"
+    for: "137f9e"
+  active-intellect-q3:
+    label: "When a thought is thought, to which thing does the thinking belong?"
+    for: "992cdb"
+  active-intellect-q4:
+    label: "Is the self that is aware one for all living beings or one for each?"
+    for: "2aaf25"
+  functionalism-q1:
+    label: "Does organization make a mind?"
+    year: 1960
+    for: "a00209"
+  functionalism-q2:
+    label: "Can a mind outdo every machine in mathematics?"
+    year: 1951
+    for: "0cbdf0"
+  social-construction-q1:
+    label: "Which facts hold only because people treat them so?"
+    for: "280278"
   llm-dasein-q1:
     label: "Can a language model be a case of Dasein?"
     for: "802e51"
   llm-dasein-q2:
     label: "What would concern a language model, if anything did?"
     for: "1ea3c9"
+  language-models-q1:
+    label: "What is it that knows, speaks, or acts in a language model?"
+    for: "bfc42b"
+  language-models-q2:
+    label: "Is a language model one thing or many?"
+    for: "986902"
+  language-models-q3:
+    label: "Does a language model act?"
+    for: "8c2dae"
   cause-q1:
     label: "What does causing consist in?"
     for: "64a5aa"
@@ -82,12 +119,27 @@ questions:
   consciousness-q5:
     label: "Is awareness of a state the state itself or a second state?"
     for: "9c001b"
+  deleuze-guattari-q1:
+    label: "Does knowledge have the shape of a tree?"
+    year: 1976
+    for: "75d1b2"
+  deleuze-guattari-q2:
+    label: "Is passing on orders the first function of language?"
+    year: 1980
+    for: "eccbd1"
   external-world-q1:
     label: "Can I know that anything exists besides my mind?"
     for: "e34261"
   external-world-q2:
     label: "Is what exists what I take it to be?"
     for: "4f8d93"
+  structuralism-q1:
+    label: "Do differences among signs alone fix meaning?"
+    for: "38ed54"
+  transcendental-arguments-q1:
+    label: "Can a transcendental argument prove how the world is?"
+    year: 1968
+    for: "df4038"
   free-will-q1:
     label: "Does anyone deserve praise or blame?"
     for: "813365"
@@ -112,13 +164,13 @@ questions:
     for: "79d145"
   historicism-q1:
     label: "Do the questions of philosophy stay the same?"
-    for: "95c02f"
+    for: "ba0f41"
   justice-q1:
     label: "Why be just if injustice would pay?"
     for: "ed6b20"
   justice-q2:
     label: "Are a society’s shares just?"
-    for: "cce2b0"
+    for: "e8b1fc"
     year: 1790
     when: "about 1790 to 1875"
   justice-q3:
@@ -155,7 +207,22 @@ questions:
   soul-and-mind-q3:
     label: "What makes someone answerable for an earlier deed?"
     for: "5e5749"
+  macintyre-q1: { for: "9c2509", label: "Do moral words keep their sense when their framework is gone?" }
+  macintyre-q2: { for: "5d7225", label: "Why do moral disputes not end, and did they ever?", year: -390, when: "c. 390 BCE" }
+  macintyre-q3: { for: "dc7cce", label: "Can one tradition be shown superior to another without a shared standard?" }
 claims:
+  skepticism-c1: { for: "109b1d", label: "Suspension, denial of knowledge, and denial of facts are refuted by different things" }
+  skepticism-c2: { for: "4f0e8c", label: "A reply to one skeptical argument is usually no reply to the other four" }
+  skepticism-c3: { for: "a80d91", label: "Support among finitely many claims must stop somewhere or go in a circle (withdrawn)" }
+  skepticism-c4: { for: "2d498a", label: "Sextus, Nāgārjuna, and the Zhuangzi state one argument about the standard, with the same replies" }
+  skepticism-c5: { for: "78ee8f", label: "Self-refutation leaves two skepticisms standing: one that asserts nothing and one held only as persuasive" }
+  skepticism-c6: { for: "303035", label: "Whether a skeptic can live by skepticism turns on what counts as belief" }
+  skepticism-c7: { for: "67add6", label: "Peirce's objection to paper doubt reaches Descartes and reaches neither Sextus nor Chan" }
+  skepticism-c8: { for: "1e9c66", label: "African and American sources have the arguments and several stances, and no suspension for tranquility" }
+  skepticism-c9: { for: "7d70f8", label: "Kant names two scandals, and the project is named for one and organized against the other" }
+  skepticism-c10: { for: "6f55f2", label: "The project's method is Carneades's and does not answer the Pyrrhonist (withdrawn)" }
+  skepticism-c11: { for: "71c60c", label: "Support among finitely many claims, at least one, must stop somewhere or go in a circle" }
+  skepticism-c12: { for: "194d54", label: "The project follows the Academy's practice without its thesis and does not answer the Pyrrhonist" }
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
   active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
@@ -164,6 +231,8 @@ claims:
   active-intellect-c6: { for: "c7926f", label: "The single intellect supports the communal premise about thought and contradicts linguistic idealism" }
   active-intellect-c7: { for: "22932f", label: "The man born blind learns about colors from other speakers, a source Aquinas and Avicenna left out" }
   active-intellect-c8: { for: "cf11e9", label: "A deployed language model has the structure Averroes ascribed to mankind, and is not his separate intellect" }
+  active-intellect-c9: { for: "4d4786", label: "Gersonides holds one thought to be numerically the same in many minds, so his survivors differ only in what they know" }
+  active-intellect-c10: { for: "d518b3", label: "Sāṃkhya and Vedānta dispute one self or many in the same four steps as the dispute over the single intellect" }
   external-world-c1: { for: "f59493", label: "The skeptic's arguments all assume that I know myself first (withdrawn)" }
   external-world-c2: { for: "6d7a56", label: "No one knows their own states with everything outside still in doubt (withdrawn)" }
   external-world-c3: { for: "fdb0d7", label: "Even needing the belief in outer things defeats the skeptic's position" }
@@ -259,9 +328,14 @@ claims:
   language-and-truth-c39: { for: "2e4f88", label: "Exact number needs a language, false belief may, and experience does not" }
   language-and-truth-c40: { for: "5a2b49", label: "Language is a condition of a limited set of things, and the chief medium in which beliefs are handed on" }
   language-and-truth-c41: { for: "7fc780", label: "Language is the chief medium in which a community hands on what it believes, true and false, not the ground of reality" }
-  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made" }
-  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c42: { for: "ba68fd", label: "Bhartṛhari made the Word the being of world and mind, but a Word that no community made (withdrawn)" }
+  language-and-truth-c43: { for: "8a0568", label: "Kumārila argued from the infant that cognition can come before language (withdrawn)" }
   language-and-truth-c44: { for: "2b9dfc", label: "Nāgārjuna answers the charge of self-refutation by letting his thesis fall under itself" }
+  language-and-truth-c45: { for: "1e34aa", label: "Bhartṛhari made the Word the being of world and mind, but a Word without beginning that no community made" }
+  language-and-truth-c46: { for: "5a1e86", label: "Kumārila argued from the infant that cognition can come before language" }
+  language-and-truth-c47: { for: "944b6f", label: "Voloshinov held clause (b) of social signs (withdrawn)" }
+  language-and-truth-c48: { for: "4cc673", label: "Voloshinov held clause (b) of social signs" }
+  language-and-truth-c49: { for: "abeae1", label: "Hegel held clause (b), not the rest" }
   linguistic-turn-c1: { for: "1bb53d", label: "Kant's subject was replaced by language along two independent lines" }
   linguistic-turn-c2: { for: "e12654", label: "Language cannot be public, constitutive, and beyond correction at once" }
   linguistic-turn-c3: { for: "d017cc", label: "Each position in the history gives up one of the three" }
@@ -271,6 +345,8 @@ claims:
   linguistic-turn-c7: { for: "8daae3", label: "'Subject or language?' runs several questions together" }
   linguistic-turn-c8: { for: "6b4769", label: "A language model has the language without receptivity, record, or commitment" }
   linguistic-turn-c9: { for: "afd8f8", label: "Tools, records, and character supply three separable capacities" }
+  linguistic-turn-c10: { for: "c83cd1", label: "Two Sanskrit schools deny only that language has a history" }
+  linguistic-turn-c11: { for: "64b9b7", label: "Words without a first name-giver can still begin and change" }
   quaestio-external-world-c1: { for: "da6e7e", label: "'The external world' has meant three different things" }
   quaestio-external-world-c2: { for: "ac23b2", label: "No test tells against a rival that predicts the same experience" }
   quaestio-external-world-c3: { for: "3477c8", label: "Kant asks about independence, not about being alone" }
@@ -305,6 +381,8 @@ claims:
   self-knowledge-c15: { for: "e59388", label: "Models have some couplings to their states and no general introspection" }
   self-knowledge-c16: { for: "c137d6", label: "A model's 'I' does three jobs, done by three things" }
   self-knowledge-c17: { for: "f9d5e0", label: "A model can be wrong about which words were its own" }
+  self-knowledge-c18: { for: "5f1d7c", label: "Being answerable needs actual others, and knowing one's own states does not" }
+  self-knowledge-c19: { for: "59972b", label: "A model is an answerable speaker only so far as it could have disagreed" }
   semantic-externalism-c1: { for: "9cb2e8", label: "What words are true of is not fixed inside the speaker" }
   semantic-externalism-c2: { for: "21496b", label: "Triangulation is two theses, and only one was refuted" }
   semantic-externalism-c3: { for: "e65b6d", label: "Global skepticism assumes that content is internal" }
@@ -351,6 +429,8 @@ claims:
   structuralism-c8: { for: "d25faa", label: "A transformer works along Saussure's two axes" }
   structuralism-c9: { for: "cbc4ac", label: "Nothing about truth follows from value alone" }
   structuralism-c10: { for: "0d0fe6", label: "A model learns ways of speaking, not one shared copy" }
+  structuralism-c11: { for: "045499", label: "Meaning by exclusion was held without autonomy long before Saussure" }
+  structuralism-c12: { for: "e84205", label: "A language’s system is a pattern in what its community has said" }
   transcendental-arguments-c1: { for: "1289b9", label: "An argument from experience proves only what all its possible sources share" }
   transcendental-arguments-c2: { for: "2b1cdd", label: "Stroud and Kant draw the same limit" }
   transcendental-arguments-c3: { for: "7e59af", label: "The idealist and the externalist secure the same thing" }
@@ -386,9 +466,11 @@ claims:
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
   transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   transcendental-idealism-c16: { for: "42e55e", label: "Idealism about knowledge does not make our judgments untrue without a further premise" }
-  transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
+  transcendental-idealism-c17: { for: "949f75", label: "The reply to Meillassoux rests on a premise nobody argues for" }
   transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
   transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
+  transcendental-idealism-c20: { for: "1deed9", label: "Three objections to drawing a limit to knowledge have three targets" }
+  transcendental-idealism-c21: { for: "1e4073", label: "Kant and Śaṅkara both need something that persists and place it differently" }
   truth-c1: { for: "9210ac", label: "If every truth can be accepted, every truth is accepted" }
   truth-c2: { for: "6808a1", label: "'Truth is an illusion' uses two notions of truth" }
   truth-c3: { for: "1842db", label: "'Truth is missing' makes sense only on a correspondence view" }
@@ -417,6 +499,9 @@ claims:
   historicism-c11: { for: "0d3f75", label: "Machine origin does not make a text idle talk; what readers do decides" }
   historicism-c12: { for: "a7f18d", label: "A seventh explanation of non-convergence: the questions change" }
   historicism-c13: { for: "3ca57f", label: "'Classified' is Strauss's fundamental alternatives and holds relative to conditions" }
+  historicism-c14: { for: "3a9de3", label: "Hegel: the positions are connected, but not in a single line" }
+  historicism-c15: { for: "81577b", label: "Heidegger keeps Hegel's end of history without his ground for it" }
+  historicism-c16: { for: "5607bf", label: "Testing a position by its own standard leaves several exits" }
   phenomenology-c1: { for: "193c8e", label: "Husserl, Heidegger, and Merleau-Ponty give three replies, not one" }
   phenomenology-c2: { for: "1e9477", label: "No one who asks can lack a world in Heidegger's sense" }
   phenomenology-c3: { for: "49e58a", label: "Heidegger's reply has the form of Kant's conclusion and is not a refutation" }
@@ -459,6 +544,8 @@ claims:
   deleuze-guattari-c15: { for: "07174f", label: "Connecting everything conveys nothing, so a map must select" }
   deleuze-guattari-c16: { for: "81f734", label: "Argument needs order only within an argument, and no root" }
   deleuze-guattari-c17: { for: "10ec7e", label: "Reasons as links, no circles, and no order within arguments cannot all hold" }
+  deleuze-guattari-c18: { for: "bdfa47", label: "The descriptive thesis needs only connection through intermediaries" }
+  deleuze-guattari-c19: { for: "a4436f", label: "The strong order-word thesis is not in the Voloshinov pages the plateau cites" }
   functionalism-c1: { for: "0a028f", label: "'Functionalism' is a family of theses indexed by grain and by realization" }
   functionalism-c2: { for: "951d7e", label: "Every condition that makes implementation non-trivial is physical" }
   functionalism-c3: { for: "a5db6b", label: "Implementation, interpretability, and the specificity problem are one problem" }
@@ -565,6 +652,12 @@ claims:
   justice-c8: { for: "5a35ba", label: "Giving each his due does not show one shared question" }
   justice-c9: { for: "a0b775", label: "The versions differ in what counts as having answered them" }
   justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
+  justice-c11: { for: "33d19f", label: "One can judge a society's shares unjust and have no remedy to offer" }
+  justice-c12: { for: "4828c7", label: "On Hegel's account, reasons to be just depend on how just the society is" }
+  justice-c13: { for: "c1fc0c", label: "MacIntyre answers the secret cheat only for people who already care about the game" }
+  justice-c14: { for: "66915e", label: "A modern loss of moral setting cannot explain Glaucon's question" }
+  justice-c15: { for: "e07bad", label: "An unsettled dispute about shares is no sign of a lost moral setting, since Aristotle reports one" }
+  justice-c16: { for: "76d499", label: "The citizens behind Rawls and Nozick both appeal to desert, which both theories leave out" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }
@@ -579,3 +672,22 @@ claims:
   llm-dasein-c4: { for: "011539", label: "On Haugeland's reading a model is a part of Dasein and not a case of it" }
   llm-dasein-c5: { for: "a43d99", label: "What would concern a model divides by whether it depends on what the model is" }
   llm-dasein-c6: { for: "17d780", label: "Fear of shutdown is not a concern that a model's situation gives it" }
+  language-models-c1: { for: "dc6dbc", label: "Training text is a model's origin and no part of it, and test data act only by selection" }
+  language-models-c2: { for: "3cd9d0", label: "Each property found in models has its own bearer among the things called the model" }
+  language-models-c3: { for: "1ea4eb", label: "AI, AGI, and superintelligence name abilities and are silent on what has them" }
+  language-models-c4: { for: "95907d", label: "Acts are counted by conversations, and powers by models" }
+  language-models-c5: { for: "f8893d", label: "Conversations are made many by origin and content, as Avicenna said of souls" }
+  language-models-c6: { for: "3085a2", label: "An agent with several contexts has the unity of an institution joined by reports" }
+  language-models-c7: { for: "8685c8", label: "A bare model does not act, and a model with tools acts only in a thin sense" }
+  macintyre-c1: { for: "630466", label: "Schopenhauer said in 1840 what Anscombe said in 1958 about “ought”; MacIntyre widened it" }
+  macintyre-c2: { for: "4102da", label: "Survival, disorder, and uniqueness need separate evidence" }
+  macintyre-c3: { for: "092377", label: "On MacIntyre's own account Athens already lived among the remains of an older morality" }
+  macintyre-c4: { for: "1d6d82", label: "The argument that the Enlightenment had to fail is invalid as stated: Hume and Hobbes" }
+  macintyre-c5: { for: "d59eb6", label: "A shared belief in an end of human life did not make moral disputes end" }
+  macintyre-c6: { for: "f48eb5", label: "The scheme was whole only where an authority could end disputes, and its absence is Rawls's pluralism" }
+  macintyre-c7: { for: "f945c5", label: "Ancient complaints about moral words are of three kinds, and the Daodejing has MacIntyre's" }
+  macintyre-c8: { for: "464f42", label: "The taboo example does not support what MacIntyre draws from it" }
+  macintyre-c9: { for: "29a3af", label: "What is new: an unconditional “ought” without its lawgiver, and no authority that ends disputes" }
+  macintyre-c10: { for: "598567", label: "By his own test After Virtue has not shown the tradition superior to the later Rawls" }
+  macintyre-c11: { for: "770c54", label: "The Postscript's limit on argument is this project's rule, and its test is the containment test" }
+  macintyre-c12: { for: "ac16b6", label: "A language model fits chapter 1 better than any person, and the two readings predict differently" }

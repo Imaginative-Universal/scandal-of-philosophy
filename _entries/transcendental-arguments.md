@@ -4,7 +4,7 @@ slug: transcendental-arguments
 summary: "A transcendental argument reasons from the fact of experience or thought to what must be so for it to be possible. This entry asks whether Barry Stroud was right that such arguments show only what we must believe, and argues that he was right about proof and wrong about how much that leaves the skeptic."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-26
+last_revised: 2026-12-29
 authors: []
 related:
   - external-world
@@ -14,6 +14,23 @@ related:
   - self-knowledge
   - grounding-problem
 positions:
+  - author: Gautama
+    work: Nyāya-sūtra
+    year: 200
+    stance: "Whoever denies every means of knowledge cannot establish the denial."
+    section: ancestors
+  - author: Nāgārjuna
+    work: Vigrahavyāvartanī
+    year: 200
+    stance: "Whoever puts forward no proposition has no defect to answer for."
+    reply: Answers the objection that his denial refutes itself
+    section: ancestors
+  - author: Śaṅkara
+    work: Brahma-sūtra-bhāṣya
+    year: 750
+    stance: "To call objects 'like something external' is to admit the external."
+    reply: Answers the Buddhist idealist
+    section: ancestors
   - author: Hume
     work: A Treatise of Human Nature
     year: 1739
@@ -25,6 +42,27 @@ positions:
     stance: "The conditions of experience are conditions of its objects."
     reply: Answers Hume
     section: kant
+  - author: Hegel
+    work: Phenomenology of Spirit
+    year: 1807
+    stance: "The fear of error rests on untested assumptions about knowledge."
+    reply: Answers Kant
+    section: diagnosis
+  - author: Peirce
+    work: Minute Logic
+    year: 1902
+    stance: "Indispensability is no ground of belief; logic warrants only a hope."
+    section: ancestors
+  - author: Lewis
+    work: Mind and the World-Order
+    year: 1929
+    stance: "A priori principles are laid down by us and limit reality, not experience."
+    section: korner
+  - author: Collingwood
+    work: An Essay on Metaphysics
+    year: 1940
+    stance: "What thought absolutely presupposes is neither true nor false."
+    section: entitlement
   - author: Strawson
     work: Individuals
     year: 1959
@@ -102,6 +140,7 @@ claims:
     claim: "Given that the premise of a transcendental argument holds in each of several possible situations, the argument cannot establish anything that is false in one of them, so an argument from experience alone establishes at most what is common to every possible source of that experience."
     level: 4
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "An argument from P to Q is valid just in case there is no possible situation in which P holds and Q does not."
       - "Plurality: there are possible situations that differ in what produces experience (bodies in space, Berkeley's God, Descartes's demon, a vat and its computer), and the premise holds in each of them as the skeptic grants it."
@@ -115,6 +154,7 @@ claims:
     claim: "Stroud's objection to transcendental arguments and Kant's restriction of their conclusions to appearances state the same limit: such an argument reaches objects only as they fall under the conditions of the experience from which it starts."
     level: 5
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "The limit stated in transcendental-arguments-c1."
       - "Kant: the Refutation of Idealism proves the existence of objects in space, and space is a form of our sensibility (B274–279; A26/B42)."
@@ -128,6 +168,7 @@ claims:
     claim: "The idealist and the externalist replies to Stroud start from opposite accounts of how thought and world are related and secure the same thing: that there is a world our thoughts are about and that it has the order experience requires, with its ultimate nature left open."
     level: 5
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "Kant: objects conform to the conditions of our cognition, and things as they are in themselves are not known (Bxvi; Langton 1998 on humility)."
       - "Putnam: a brain that was always in a vat has mostly true beliefs about what its words are connected with, and the view of truth he adopts is one he ascribes to Kant (1981: ch. 1 and p. 60)."
@@ -142,6 +183,7 @@ claims:
     claim: "Once it is granted that the premise requires belief in the conclusion, the ambitious argument is valid exactly when the situation described by Stroud's weakening move is impossible, so the move is a claim about what is possible and needs support as much as the premise it replaces."
     level: 1
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "An argument from P to Q is valid just in case there is no possible situation in which P holds and Q does not."
       - "The modest result: Q is believed in every possible situation in which P holds."
@@ -156,6 +198,7 @@ claims:
     claim: "The dispute over whether belief would be enough is the dispute between internalism and externalism about content: the weakening move assumes that a belief with a given content could exist whatever lies outside the believer, so the skeptic who makes it argues from a theory of content and not from no premises."
     level: 5
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "The weakening move describes a situation in which the belief that Q, with that content, exists and Q is false."
       - "Internalism about content: what a subject believes is fixed by her intrinsic states."
@@ -169,6 +212,7 @@ claims:
     claim: "Two conditions on a conclusion Q are equivalent: that the weakening move for Q fails against every premise, and that Q cannot be falsely believed. Every condition of there being belief at all meets both."
     level: 1
     status: checked
+    answers: transcendental-arguments-q1
     premises:
       - "The weakening move for Q, made against an argument from a premise P, says that there is a possible situation in which P holds, Q is believed, and Q is false. It fails against P when there is no such situation."
       - "Q cannot be falsely believed when there is no possible situation in which Q is believed and Q is false."
@@ -191,6 +235,7 @@ claims:
     claim: "The proposition that some belief is false cannot be falsely believed, and neither can the proposition that belief and truth differ somewhere, so the weakening move fails for each of them against every premise. An identity of truth with acceptance is false of any believer or community that accepts its denial."
     level: 1
     status: checked
+    answers: [transcendental-arguments-q1, language-and-truth-q1]
     premises:
       - "Propositions can be quantified over, and the quantifier ranges over propositions that are stated by means of it, among them the two named in the claim and the denial of the identity."
       - "A proposition cannot be falsely believed when there is no possible situation in which it is believed and is not the case, and the weakening move for it then fails against every premise (transcendental-arguments-c6)."
@@ -227,6 +272,7 @@ claims:
     claim: "A modest transcendental argument, which shows only that every thinker must believe Q, defeats anyone who denies Q and rules out suspending judgment about Q, although it does not show that Q is true."
     level: 3
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "Indispensability in the strong sense: no one can think at all without believing Q, so the act of denying Q involves believing it."
       - "A position that no thinker can hold consistently fails as a thesis offered for acceptance."
@@ -236,10 +282,13 @@ claims:
       - "The denial might still be true. A thesis that nobody can consistently hold is not thereby false, which is Stroud's own point about invulnerability."
       - "An error theorist can accept that her practice and her theory conflict, and say that the conflict is no objection to the theory."
       - "No belief about the world has yet been shown to be indispensable in the strong sense."
+      - "Peirce held that what an inquiry cannot do without need only be hoped and acted on: 'all that logic warrants is a hope, and not a belief' (1902, Collected Papers 2.113). If indispensability to inquiry is all that an argument shows, the first premise is not met, and the claim says nothing of an opponent who proceeds as if Q without believing it."
+      - "Nāgārjuna says that he has no proposition and that he neither affirms nor denies (Vigrahavyāvartanī 29 and 30, trans. Bhattacharya 1998: 113–114). An opponent who rejects the proofs of Q without asserting its negation is not inconsistent even if he believes Q, so the claim reaches him only as it reaches the doubter."
   - id: transcendental-arguments-c10
     claim: "Each standard argument for doubt about the external world (from inference, from thin experience, from underdetermination, from the regress of reasons) needs a premise about us, and premises about us are what Stroud allows transcendental arguments to refute, so a doubter who grants that she must believe can be answered by removing her reasons."
     level: 5
     status: claimed
+    answers: [transcendental-arguments-q1, external-world-q1]
     premises:
       - "The argument from inference needs the priority of self-knowledge, at the least in the form that the evidence I have is evidence I could have, exactly the same, if nothing besides my mind had ever existed (external-world-c27). The argument from thin experience needs a thesis about the content of experience. The underdetermination argument needs the thesis that evidence is what the good case and the bad case share. The regress argument needs the thesis that every rational belief rests on another."
       - "Stroud: transcendental arguments can establish conclusions about how we must think and experience (1994; 1999a)."
@@ -250,10 +299,13 @@ claims:
       - "A closure argument defended by the requirement that knowledge exclude every possibility of error uses no premise of this kind. The entry leaves it to the theory of knowledge."
       - "If a self-directed argument shows only that beliefs about outer things are an enabling condition of self-knowledge, and not its grounds, the premise of the argument from inference survives."
       - "The entry cites candidate arguments against each of the four premises and defends none of them."
+      - "The general point is Hegel's, who wrote in 1807 that the fear of error 'presupposes something, indeed a great deal, as truth' (Phenomenology, Introduction, trans. Baillie 1931: 133). The claim adds the list of premises and of the arguments aimed at each, and it is not put forward as new."
+      - "A skeptic may hold none of the premises and argue only from what her opponent holds, as Nāgārjuna does when he asks how the means of knowledge are established for those who rely on them (Vigrahavyāvartanī 31 to 33). To remove the premise is then to change the opponent's own position, and Nāgārjuna asks for the reason why some things need to be established and others do not. The claim does not supply that reason."
   - id: transcendental-arguments-c11
     claim: "Read as a proof that the things I perceive in space exist, and are spatial, independently of the conditions of my experience, Kant's Refutation of Idealism is invalid."
     level: 2
     status: claimed
+    answers: [external-world-q1, transcendental-arguments-q1]
     premises:
       - "Counter-model: Berkeley's world, in which God sustains an orderly series of representations of persisting things and there are no material things. The premise of the Refutation holds in it, and the conclusion, read in this way, does not."
     section: refutation
@@ -264,6 +316,7 @@ claims:
     claim: "Read as an argument that knowledge of the order of one's own states depends on knowledge of things in space, the Refutation has a conclusion about us, so Stroud's objection does not apply to it, and if it is sound the skeptical argument from inference loses its premise."
     level: 1
     status: claimed
+    answers: [external-world-q1, transcendental-arguments-q1]
     premises:
       - "Stroud's objection concerns the step from how we must think to how the world is."
       - "On the priority reading the conclusion is that inner experience is not a separate and better secured body of knowledge (Guyer 1987: Part IV; Dicker 2008)."
@@ -291,6 +344,7 @@ claims:
     claim: "If a state can be about anything only by depending on something other than itself, then that there is something besides my present states cannot be merely believed, and the conclusion still gives only existence and structure and leaves the nature of that something open."
     level: 1
     status: claimed
+    answers: [transcendental-arguments-q1, external-world-q1]
     premises:
       - "The minimal externalist thesis: a state has conditions of correctness only if it depends in the right way on something other than itself."
       - "The result of transcendental-arguments-c6."
@@ -304,6 +358,7 @@ claims:
     claim: "A language model that reasons from the coherence of its text to a source with matching structure cannot tell by that reasoning whether the source is a community describing a world or a program generating text, and to tell it needs information about its own history that the text alone does not supply."
     level: 1
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "The limit stated in transcendental-arguments-c1, with the model's training text in the place of experience."
       - "Plurality for text: the same body of text could have been produced by sources of more than one kind."
@@ -315,6 +370,7 @@ claims:
     claim: "Where the premise of a transcendental argument reports an achievement, such as knowing, remembering, perceiving, or meaning something definite, and the conclusion states a condition of that achievement, belief in the conclusion is not enough for the premise. A skeptic who makes the weakening move must then either deny that the conclusion states a condition of the achievement or apply the move to the premise and grant only that the achievement seems to occur."
     level: 1
     status: claimed
+    answers: transcendental-arguments-q1
     premises:
       - "An achievement does not occur just because the subject believes that its conditions are met."
       - "A skeptic can always decline to grant that an achievement occurs and grant only that it seems to."
@@ -343,6 +399,7 @@ claims:
     claim: "Against the external world entry's argument from knowledge of one's own past, the weakening move can be made at the first premise, by granting only that it seems to me that I know my past, or against the second, by denying that knowing the past requires a judgment that is responsive to it. So anyone who accepts the other three premises must accept one of three things: that she does not know even her own past, that something existed besides the representations she was aware of, or that her past is the one that is marked by the absence of everything else."
     level: 1
     status: claimed
+    answers: [external-world-q1, transcendental-arguments-q1]
     premises:
       - "The four premises of external-world-c23 (K, R, L, and G) and its conclusion: at some moment, how things stood besides the representations I was aware of differed according to how the past fact stood."
       - "If how things stood besides my representations differed between two pasts, then on at least one of them something existed besides my representations."
@@ -362,6 +419,7 @@ claims:
     claim: "Whoever makes the weakening move, against any premise and for any conclusion, is committed to the proposition that a belief can be false. That proposition cannot be falsely believed, so the move fails for it against every premise. No such result holds for what she says of a particular conclusion Q, that the belief in Q can be false: if Q cannot be falsely believed, then whoever believes that the belief in Q can be false believes it falsely."
     level: 1
     status: checked
+    answers: transcendental-arguments-q1
     premises:
       - "The weakening move for Q against P says that there is a possible situation in which P holds, Q is believed, and Q is false (transcendental-arguments-c6)."
       - "A proposition cannot be falsely believed when there is no possible situation in which it is believed and is not the case, and the weakening move for it then fails against every premise (transcendental-arguments-c6)."
@@ -430,6 +488,158 @@ problems:
     test: "Train one architecture on a corpus written by people and on a synthetic corpus sampled to match it. Probes for the structure of the source should succeed on both, and a classifier for the kind of source, given only the model's internal states, should do no better than the measurable statistical differences between the two corpora allow."
     bears_on: [transcendental-arguments-c15, external-world-c12]
     status: open
+  - id: transcendental-arguments-p9
+    question: "Can a thinker rely on a proposition in all her reasoning and not believe it, so that what an argument shows to be indispensable is an assumption or a hope and not a belief (Peirce 1902: 2.113)?"
+    kind: theorem
+    test: "From a stated account of belief that the modest positions accept, either a derivation that an agent who relies on Q in every inference and action believes Q, or a description of an agent who relies on Q throughout and does not believe it."
+    bears_on: [transcendental-arguments-c9]
+    status: open
+questions:
+  - id: transcendental-arguments-q1
+    question: "Can an argument from the conditions of experience, thought, or speech prove to someone who doubts it that the world is a certain way, or can it show only what we must believe?"
+    conditions:
+      - "The opponent is to be answered from a premise that she grants, about experience, thought, or speech, and she grants nothing about the world beyond them (the task as Kant sets it at B275, where the proof is to start from the inner experience that Descartes did not doubt; Stroud 1968 addresses the same opponent; Cassam 2007 rejects the task, and Hegel refused it in 1807)."
+      - "Some connection between such a premise and a further thing can be known to be necessary by reflection, without relying on what the opponent doubts (held by Kant and by Strawson 1966; rejected by Körner 1967, for whom no scheme of concepts can be shown to be the only one)."
+      - "How the world is, is one thing, and what anyone believes, experiences, or can verify is another, so that of a proposition about the world it can always be asked whether it might be believed, or seem true, and be false (the premise of Stroud's weakening move, 1968; rejected in different ways by verificationists, by Kant's idealism, and by Putnam 1981 and Davidson 1983)."
+      - "The opponent is answered only if the proposition is shown to be true. To show that she cannot help believing it, or that she may rely on it, is not to answer her (held by Kant, Bxxxix n., who calls it a scandal that the belief should rest on faith; rejected by Strawson 1985, Stern 2000, and Wright 2004)."
+    held: disputed
+    outcome: open
+    topic: [external-world]
+    dated: "Stroud, 'Transcendental Arguments' (1968), of the arguments of Strawson (1959, 1966) and Shoemaker (1963); Peirce had stated the limit in 1902 (Collected Papers 2.113)."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+    condition_links:
+      - condition: 4
+        relation: denies
+        ids: [transcendental-arguments-c9, transcendental-arguments-c10]
+traditions:
+  - name: "Plato and Aristotle"
+    family: greek-hellenistic
+    standing: included
+    meets: [argument]
+    question: transcendental-arguments-q1
+    where: "section ancestors; transcendental-arguments-c7"
+  - name: "Nyāya (the Nyāya-sūtra on the means of knowledge)"
+    family: indian
+    standing: included
+    meets: [argument]
+    question: transcendental-arguments-q1
+    where: "section ancestors; section about-us"
+  - name: "Madhyamaka (Nāgārjuna, Vigrahavyāvartanī)"
+    family: buddhist
+    standing: included
+    meets: [condition, argument]
+    question: transcendental-arguments-q1
+    where: "section ancestors; section denial; section about-us; section conditions, on condition transcendental-arguments-q1.1, which he rejects by granting no premise; transcendental-arguments-c9; transcendental-arguments-c10"
+  - name: "Advaita Vedānta (Śaṅkara, Brahma-sūtra-bhāṣya)"
+    family: indian
+    standing: included
+    meets: [argument]
+    question: [transcendental-arguments-q1, external-world-q1]
+    where: "section ancestors"
+  - name: "Descartes and Hume"
+    family: early-modern
+    standing: included
+    meets: [answer, argument]
+    question: transcendental-arguments-q1
+    where: "section ancestors; section naturalism; section denial"
+  - name: "Kant"
+    family: german-idealism
+    standing: included
+    meets: [answer, argument]
+    question: [transcendental-arguments-q1, external-world-q1]
+    where: "section kant; section idealism; section refutation; transcendental-arguments-c2; transcendental-arguments-c11; transcendental-arguments-c12"
+  - name: "Hegel"
+    family: german-idealism
+    standing: included
+    meets: [condition, argument]
+    question: transcendental-arguments-q1
+    where: "section diagnosis, which reports his rejection of conditions transcendental-arguments-q1.1 and transcendental-arguments-q1.3; section about-us; section conditions; transcendental-arguments-c10"
+  - name: "Peirce"
+    family: pragmatism
+    standing: included
+    meets: [answer]
+    question: transcendental-arguments-q1
+    where: "section ancestors; section entitlement; section denial; transcendental-arguments-c9"
+  - name: "C. I. Lewis"
+    family: pragmatism
+    standing: included
+    meets: [answer]
+    question: transcendental-arguments-q1
+    where: "section korner; section conditions"
+  - name: "Rorty"
+    family: pragmatism
+    standing: included
+    meets: [answer]
+    question: transcendental-arguments-q1
+    where: "section verificationism"
+  - name: "Collingwood"
+    family: nineteenth-century
+    standing: included
+    meets: [condition]
+    question: transcendental-arguments-q1
+    where: "section entitlement, which reports his rejection of condition transcendental-arguments-q1.4; section conditions"
+  - name: "Phenomenology (Heidegger, Husserl, Merleau-Ponty)"
+    family: phenomenology
+    standing: included
+    meets: [answer]
+    question: transcendental-arguments-q1
+    where: "section ancestors; section common; section weakening"
+  - name: "Foucault"
+    family: structuralism
+    standing: included
+    meets: [answer]
+    question: transcendental-arguments-q1
+    where: "transcendental-arguments-c9, as the other reading of the claim"
+  - name: "Critical theory (Apel, Habermas)"
+    family: marxism
+    standing: included
+    meets: [argument]
+    question: transcendental-arguments-q1
+    where: "section other-uses"
+  - name: "Analytic philosophy (Strawson, Shoemaker, Körner, Stroud, Putnam, Davidson, Stern, Wright, McDowell, Cassam, Wittgenstein)"
+    family: analytic
+    standing: included
+    meets: [answer, condition, argument]
+    question: [transcendental-arguments-q1, external-world-q1]
+    where: "section revival; section stroud; section bridges; section modest; section conditions, on those who reject conditions transcendental-arguments-q1.1, transcendental-arguments-q1.2, transcendental-arguments-q1.3, and transcendental-arguments-q1.4"
+  - name: "Mīmāṃsā on postulation as a means of knowledge, and the Nyāya reply"
+    family: indian
+    standing: not_examined
+    reason: "Two aphorisms were read, Nyāya-sūtra 2.2.1 and 2.2.2 with the translator's gloss (Vidyabhusana 1913). Śabara's commentary and Kumārila's Ślokavārttika were not read. They are the first things to read, for the section on the schema."
+  - name: "Kumārila on a cognition that nothing has defeated"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. The Ślokavārttika is the place to start, for the section on hinges and entitlement."
+  - name: "Fichte, Foundations of Natural Right"
+    family: german-idealism
+    standing: not_examined
+    reason: "Nothing was read. The first four numbered sections of the work are the place to start."
+  - name: "Pyrrhonism (Sextus Empiricus)"
+    family: greek-hellenistic
+    standing: not_examined
+    reason: "Nothing was read for this entry. The first book of the Outlines of Pyrrhonism is the place to start, and the sentence to test against it is the one about suspending judgment in the section on denial."
+  - name: "The Later Mohist Canons on statements that refute themselves"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. The check of this entry names two canons as the place to start, numbered 71 and 79 in part B."
+  - name: "Al-Ghazālī, Deliverance from Error"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read for this entry."
+  - name: "Augustine and the medieval Latin writers"
+    family: medieval-latin
+    standing: not_examined
+    reason: "Nothing was read for this entry. Augustine's Against the Academics and City of God 11.26 are the first things to read."
+  - name: "The neo-Kantians, and other writers of the nineteenth century"
+    family: nineteenth-century
+    standing: not_examined
+    reason: "Nothing of these was read for this entry. Collingwood, who is included, is the only writer of this family that the entry uses."
+  - name: "The ancient Near East; Japanese and Korean philosophy; African and Africana philosophy; the philosophies of the Americas; feminist philosophy"
+    family: [ancient-near-east, japanese-korean, african, americas, feminist]
+    standing: not_examined
+    reason: "Nothing of these was read for this entry."
 ---
 
 A transcendental argument starts from something its opponent cannot sensibly deny, such as that she has experience, or thinks, or means something by her words, and claims that something else must be the case if that is to be possible. The pattern comes from Kant, who used it to argue that experience requires objects in space and a causal order among them. Its attraction is that it promises to answer the skeptic from the skeptic's own starting point: she doubts that there is a world outside her mind, and the argument replies that she could not have the inner life she takes for granted unless there were one.
@@ -484,11 +694,17 @@ The form is ancient. In Plato's *Theaetetus* Socrates turns against itself the d
 
 All that is asked of the opponent is that he "say something which is significant both for himself and for another" (1006a21–22). Aristotle then argues that to say anything significant is already to respect the principle. The elements of the later arguments are here: an opponent, a minimal act that the opponent cannot forgo, and a demonstration that the act involves what he denies.
 
-Descartes's *cogito* has the same shape with a different act. I may doubt everything, but doubting is a way of thinking, and there is no thinking without a thinker (Descartes 1641, Second Meditation).
+The same form appears in Indian philosophy, in a dispute over the means of knowledge, and there the opponent's answer is on record. The *Nyāya-sūtra* considers an objector who says that perception and the other means of knowledge are invalid. It replies that "the denial itself cannot be established, if you deny all means of right knowledge," and it goes on: "If you say that your denial is based on a certain means of right knowledge, you do thereby acknowledge the validity of the means" (*Nyāya-sūtra* 2.1.13–14, trans. Vidyabhusana 1913: 26). Establishing something plays the part here that saying something plays in Aristotle. The other side of the dispute is given by the Buddhist philosopher Nāgārjuna, of the second or third century, in the *Vigrahavyāvartanī*, which his translator calls "the Mādhyamika's own version of this controversy" (Bhattacharya 1998: 115 n. 1). Nāgārjuna puts the objection to himself and answers by declining the act it depends on: "If I had any proposition, then this defect would be mine. I have, however, no proposition" (verse 29, trans. Bhattacharya 1998: 113, without the Sanskrit that the translator adds in parentheses). He neither affirms nor denies anything on the strength of a means of knowledge, he says, and he has a question for those who do. If objects are established through the means of knowledge, which the translation leaves as *pramāṇas*, "tell me how those pramāṇas are established for you" (verse 31). To establish each by another gives a series without end, and if they need no establishing, the opponent must say why objects do (verses 32–33). Aristotle thought it absurd to reason with an opponent who says nothing. Nāgārjuna is an opponent who says a great deal and claims to assert none of it, and [section 6.3](#denial) asks what a transcendental argument can do against him.
+
+Descartes's *cogito* has the same shape with a different act. I may doubt everything, but doubting is a way of thinking, and there is no thinking without a thinker (Descartes 1641, Second Meditation). The Indian philosopher Śaṅkara had argued in the eighth century that the self cannot be refuted, because it is "the essential nature of him who refutes" (*Brahma-sūtra-bhāṣya* 2.3.7, trans. Thibaut 1896: 14).
 
 Kant's arguments claim more than these. Aristotle's argument secures a principle of logic and Descartes's the existence of the thinker, so that each stays within what is given along with the act of thinking. Kant's arguments are meant to pass from the fact of experience to substantial claims about what is experienced: that it contains persisting things in space, standing in causal relations. Stroud's objection is aimed at this step beyond the thinker.
 
-The limit of arguments of this form was noticed before Stroud. Of the argument that whoever denies truth presupposes it, Heidegger wrote that it "stops half way," because "what it shows, as a formal argument, is simply that if anything gets judged, truth has been presupposed." He concluded: "A sceptic can no more be refuted than the Being of truth can be 'proved'" (1927: §44c [1962: 271]). His reason differs from Stroud's: the presupposition is one that anyone who judges has already made, and that there is anyone to judge cannot itself be proved. But the verdict is the one that Stroud reached about forty years later for the arguments of Kant and Strawson. The argument shows what a thinker must presuppose, and that is not a proof that the skeptic is wrong ([continental-tests-3](continental-tests-3#halfway)).
+The step had been taken before Kant, and against an idealist. Śaṅkara reports a Buddhist opponent for whom there are no external things, and what is perceived is an internal object of cognition that appears "like something external." His first reply is that we are conscious of outward things, and "that of which we are conscious cannot but exist." When the Buddhist answers that he is conscious of no object apart from the act of consciousness, Śaṅkara turns to the opponent's own phrase: "If they did not themselves at the bottom acknowledge the existence of the external world, how could they use the expression 'like something external?'" No one, he says, describes a man as looking like the son of a barren mother (2.2.28, trans. Thibaut 1890: 420–421). The argument runs from the opponent's description of his own experience to a world outside it, and the reply that Stroud would make long afterward is open to the Buddhist. The comparison requires the idea of something external and does not require the thing, and he has already said where such ideas come from when there are no objects: from the impressions left by earlier ideas, in a series without beginning. Both parties, he says, admit that ideas arise in this way in dreams. Śaṅkara has an answer to this as well: impressions vary as the things perceived vary, he says, and "How, indeed, could various impressions originate if no external things were perceived?" (2.2.30, trans. Thibaut 1890: 426). That is a further claim about a condition, this time a condition of having impressions, and the series without beginning is the Buddhist's way of denying it. The exchange has the pattern described in [section 6.2](#weakening). Śaṅkara's first premise reports an achievement, being conscious of an outward thing, and his opponent's first move is to withdraw it for a weaker one.
+
+The limit of arguments of this form was noticed before Stroud. C. S. Peirce stated it in 1902, against philosophers who "call for a quantity of big admissions" as the indispensable presuppositions of logic. He would grant the indispensability only for the single case in hand, "and even then, I do not admit that indispensability is any ground of belief. It may be indispensable that I should have $500 in the bank—because I have given checks to that amount. But I have never found that the indispensability directly affected my balance, in the least." A whist player may rightly lead on the assumption that the cards lie in the one way that would save the trick, he adds, "But all that logic warrants is a hope, and not a belief" (Peirce 1902: 2.113). He remarks in the same paragraph that he used to talk of indispensable presuppositions himself, when his philosophy came from Kant. This is Stroud's objection, made against the same kind of argument, and it goes further than Stroud's, since it denies that what inquiry cannot do without must even be believed ([section 5.4](#entitlement)).
+
+Heidegger reached a similar verdict by another route. Of the argument that whoever denies truth presupposes it, he wrote that it "stops half way," because "what it shows, as a formal argument, is simply that if anything gets judged, truth has been presupposed." He concluded: "A sceptic can no more be refuted than the Being of truth can be 'proved'" (1927: §44c [1962: 271]). His reason differs from Stroud's: the presupposition is one that anyone who judges has already made, and that there is anyone to judge cannot itself be proved. But the verdict is the one that Stroud reached about forty years later for the arguments of Kant and Strawson. The argument shows what a thinker must presuppose, and that is not a proof that the skeptic is wrong ([continental-tests-3](continental-tests-3#halfway)).
 
 ## The revival: Strawson and Shoemaker {#revival}
 
@@ -526,6 +742,8 @@ A year before Stroud's paper, Stephan Körner had attacked the second premise fr
 
 The objection is independent of Stroud's, and it applies to modest arguments as much as to ambitious ones, since "we must believe Q" contains the same "must." The usual reply is that a transcendental argument need not survey whole schemes. It claims that one feature, such as the contrast between how things are and how they seem, is required for one capacity, such as ascribing experiences to oneself, and it supports the claim by showing that each attempt to describe the capacity without the feature falls apart. That is a reasonable way to proceed, but it does not deliver certainty, because a failure to conceive an alternative may show only the limits of the person conceiving (Mizrahi 2017). Kant's own list of the conditions of experience included the Euclidean structure of space, which physics later gave up. Kant himself confined his claims about space to beings with our kind of sensibility, and said that we cannot judge whether other thinking beings are bound by the same conditions (A27/B43).
 
+C. I. Lewis had accepted Körner's conclusion in advance and denied that it was an objection. For Lewis the principles that order experience are laid down by us and could be otherwise: "The necessity of the a priori is its character as legislative act. It represents a constraint imposed by the mind, not a constraint imposed upon mind by something else" (Lewis 1929: 197). A principle of this kind says nothing about what experience will contain. It fixes what is to count as real, so that an experience that fails to conform can be set aside as not real: "A priori principles of categorial interpretation are required to limit reality; they are not required to limit experience" (1929: 222). Where there are "alternative conceptual systems" that are equally valid, he says, "choice will be determined, consciously or unconsciously, on pragmatic grounds" (1929: 271). On this account the second premise of a transcendental argument needs no proof of uniqueness. The price is that the premise becomes, in Lewis's words, "a truth about our own interpretative attitude" (1929: 231), and a conclusion drawn from it is about how we classify. Whether anything answers to the classification is not settled by the principle, and that is the question the skeptic was asking.
+
 This entry treats the second premise of every transcendental argument as fallible. That limits the confidence any one of them deserves, but it does not set them apart from other arguments in philosophy, whose premises are open to the same kind of doubt.
 
 ### Why the gap is not an accident {#ceiling}
@@ -549,6 +767,23 @@ The result is an upper limit on what these arguments can show, which this entry 
 The entry on the external world separates four questions: whether anything exists besides my own representations (Existence), whether it is as I represent it (Nature), whether I know either answer (Knowledge), and whether knowledge of my own states comes first (Priority) (see [that entry](external-world#questions)). In those terms the ceiling says that a transcendental argument may bear on Existence and on Priority and cannot settle Nature.
 
 So Stroud was right, for a reason more general than the one he gave, and the limit he found is one that Kant had already drawn. Kant never claimed that the Refutation shows what things are like in themselves, apart from the conditions under which we experience them. It proves the existence of objects in space, and space belongs to those conditions. Stroud's objection and Kant's idealism therefore state the same limit. Stroud says that an argument from the conditions of experience cannot reach what is independent of those conditions, and Kant says that his arguments reach objects only as they fall under them.
+
+### What the question takes for granted {#conditions}
+
+The question whether a transcendental argument shows what is so, or only what we must believe, does not arise for everyone. It arises for someone who holds four things together, and they are listed with the entry's results as the conditions of the question.
+
+1. The opponent is to be answered from a premise that she grants, about experience, thought, or speech, and she grants nothing about the world beyond them.
+2. Some connection between such a premise and a further thing can be known to be necessary by reflection, without relying on what the opponent doubts.
+3. How the world is, is one thing, and what anyone believes, experiences, or can verify is another, so that of a proposition about the world it can always be asked whether it might be believed, or seem true, and be false.
+4. The opponent is answered only if the proposition is shown to be true. To show that she cannot help believing it, or that she may rely on it, is not to answer her.
+
+The first two make a transcendental argument possible, by supplying a premise that the opponent will not refuse and a necessary step from it. The third says that where the step leads to a belief or an appearance, the truth of what is believed is a further matter. The fourth says that the further matter is the only one that counts. Together they leave the argument with a conclusion about us and a demand that it cannot meet, which is the result of the [previous subsection](#ceiling).
+
+Each of the four has been rejected, and most of the positions in this entry can be placed by the condition they reject. Those who question the first ask who the opponent is. Stern finds more than one skeptic, with different demands ([section 5.3](#stern)). Hegel refuses to answer the doubter from any premise fixed in advance, and Cassam holds that the task is to explain how we know and not to argue from what an opponent grants ([section 5.5](#diagnosis)). Nāgārjuna is an opponent who claims to grant nothing ([section 1.3](#ancestors)). This entry keeps the first condition and qualifies it: where the premise that the opponent grants is one of knowing, remembering, or meaning something, more follows than from a premise about how things seem ([section 6.2](#weakening)). Körner rejects the second condition, and C. I. Lewis keeps it at the price of making the necessary step a truth about our own classifications ([section 3.3](#korner)). The verificationist, the idealist, and the externalist about content each reject the third in a different way ([section 4](#bridges)). The fourth is rejected by the modest positions of [section 5](#modest), and by Collingwood for another reason, that what thought presupposes is not the kind of thing that is true or false ([section 5.4](#entitlement)).
+
+The results of this entry are addressed to a reader who holds all four, and a reader who rejects one of them is differently placed. For a reader who rejects the third, the weakening move is not available for the propositions that her view ties to thought, and a transcendental argument reaches the world as far as the tie goes ([section 4.4](#common)). A reader who rejects the fourth has an answer to an opponent who denies and no direct answer to one who doubts ([section 6.3](#denial)). A reader who rejects the second has no transcendental arguments to assess, and one who rejects the first has to say which opponent she means before the question can be put.
+
+The ledger records the question as *disputed*. That is a judgment about a profession, and nothing checks it. It is made here over philosophers who have published on transcendental arguments since Stroud's paper of 1968, and it rests on the works cited in this entry and on two surveys of the literature (Stern and Cheng 2023; Bardon n.d.), and not on a count. Stroud's objection takes the first, third, and fourth conditions for granted and allows the second, at least for connections among facts about our own thought. Each condition is rejected by someone in the same period: the first by Cassam (2007), the second by Körner (1967), the third by Putnam (1981) and Davidson (1983), and the fourth by Strawson (1985), Stern (2000), and Wright (2004). The ledger also records the question as lasting, because it has been asked in the same sense throughout that period: the collection edited by Stern (1999) and both surveys are organized around Stroud's objection.
 
 ## Three bridges {#bridges}
 
@@ -638,9 +873,15 @@ Crispin Wright turns the idea into a theory of warrant (Wright 2004). A presuppo
 
 So the gap remains on Wright's account. Entitlement connects the indispensability of a presupposition with a right to rely on it, and does not connect it with its truth.
 
+Two other writers stand on either side of Wright. Peirce allows less than an entitlement: what an inquiry cannot do without may be hoped and acted on, as the whist player acts on the one distribution of the cards that would save the trick, but it is not thereby to be believed ([section 1.3](#ancestors)). If that is right, an argument that shows a presupposition to be indispensable to inquiry has not shown that the inquirer believes it, and even the modest conclusion, that we *must believe*, claims too much unless the belief itself is what cannot be done without.
+
+R. G. Collingwood denies that there is a gap to bridge. What a piece of thinking takes for granted without ever putting it in question he calls an absolute presupposition, one that stands to every question it is related to "as a presupposition, never as an answer" (Collingwood 1940: 31). Such presuppositions, he holds, "are not propositions," and "the distinction between truth and falsehood does not apply to absolute presuppositions at all" (1940: 32). To ask of one whether it is true, what evidence there is for it, or what right we have to presuppose it, is to ask "a nonsense question" (1940: 33). On this view Stroud's contrast between what we must believe and what is so has nothing to apply to, because what thought presupposes is not put forward as true and cannot be false. The price is that a set of presuppositions cannot be defended against a rival set. All that can be said is who made them and when, and Collingwood accordingly defines metaphysics as "the attempt to find out what absolute presuppositions have been made by this or that person or group of persons, on this or that occasion" (1940: 47). The doubt that was put aside as nonsense comes back as the fact that others have presupposed otherwise, which is the uniqueness problem of [section 3.3](#korner).
+
 ### Diagnosis instead of proof {#diagnosis}
 
 A last group of responses uses transcendental reasoning to remove an assumption of the skeptic's, without claiming to prove that she is wrong about the world.
+
+An early response of this kind is Hegel's, and it was made against Kant. The critical philosophy asks that the faculty of knowledge be examined before it is trusted. Hegel answers that the examination "can only be carried out by an act of knowledge," so that the demand resembles the resolution "not to venture into the water until he had learned to swim" (Hegel 1830: §10 [1892: 17]). In the Introduction to the *Phenomenology* he turns the point on the doubt itself. It is hard to see, he writes, "why we should not take care lest the fear of error is not just the initial error. As a matter of fact, this fear presupposes something, indeed a great deal, as truth." What it presupposes is a picture of knowledge as an instrument or a medium, with the Absolute on one side and knowledge on the other (Hegel 1807 [1931: 132–133]). Hegel does not then answer the doubter from a premise she grants. A bare assurance that she is wrong would be worth no more than her assurance that she is right, he says, and he proposes to test each form of knowledge by the standard it sets for itself, since "Consciousness furnishes its own criterion in itself" (1807 [1931: 135, 140]).
 
 John McDowell starts from something the skeptic grants, that experience at least purports to be of an objective world (McDowell 2006). He argues that we can make sense of this only if we can make sense of experiences in which how things are is directly available to the subject. An experience is then either a case of a fact making itself manifest or a case of its merely seeming to. This disjunctive conception does not show that any given experience is of the first kind. It shows that the skeptic is not entitled to assume what her argument needs, namely that the most experience ever gives us is what the two cases have in common.
 
@@ -686,6 +927,8 @@ The second *suspends judgment* about Q. If belief in Q is indispensable, this is
 
 The third grants that she believes Q and cannot help it, and says that the belief is not knowledge, or is not justified. This is the skeptic of the modern literature, and a modest argument does not answer her directly. What it can do is take away her reasons, as the next subsection explains.
 
+The Indian debate described in [section 1.3](#ancestors) adds an opponent who, by his own account, is none of these. Nāgārjuna says that he has no proposition and that he neither affirms nor denies. Whether that is a fourth position depends on the premise of the modest argument. If belief in Q really is a condition of thinking, then he believes Q whatever he says, and since he does not also believe its negation he is not caught in the denier's inconsistency. He stands where the third opponent stands, with the difference that the reasons he gives for doubt are taken from his opponent and are not held by him, and [section 6.4](#about-us) considers what can be said to that. If on the other hand a thinker can do without the belief and merely proceed as if Q, as Peirce held of the presuppositions of inquiry ([section 5.4](#entitlement)), then the premise of the modest argument is false, and neither of the first two results follows.
+
 The distinction matters beyond the problem of the external world, because some positions that are called skeptical are denials: that there is truth, that there are facts independent of discourse, that there is a self. Against a denial a modest transcendental argument is enough, provided that its claim of indispensability can be made good.
 
 ### The skeptic's arguments are about us {#about-us}
@@ -697,13 +940,15 @@ The doubter of the third kind needs an argument. The main ones are listed here, 
 - *The argument from underdetermination.* My evidence would be exactly the same in the skeptical scenario, so it favors neither. The premise is that my evidence consists of what the two cases have in common.
 - *The regress argument.* Every belief needs a reason, and reasons give out. The premise is that nothing is rationally held unless it is held on the basis of something else.
 
-Each of these premises is about us: about the order of our knowledge, the content of our experience, the nature of our evidence, or the structure of our reasons. Conclusions about us are what Stroud allows transcendental arguments to reach. So arguments that cannot prove that there is a world can still remove the skeptic's reasons for doubting it. Kant's Refutation is aimed at the first premise, and so, by other routes, are Wittgenstein's remarks on private language and Sellars's attack on the given (see the entry on [self-knowledge](self-knowledge)). Strawson's objectivity argument and Stern's modest arguments are aimed at the second, McDowell's at the third, and the hinge and entitlement proposals at the fourth.
+Each of these premises is about us: about the order of our knowledge, the content of our experience, the nature of our evidence, or the structure of our reasons. Conclusions about us are what Stroud allows transcendental arguments to reach. So arguments that cannot prove that there is a world can still remove the skeptic's reasons for doubting it. The general point is Hegel's, that the doubt "presupposes something, indeed a great deal, as truth" ([section 5.5](#diagnosis)), and what is added here is the list of what each argument presupposes. Kant's Refutation is aimed at the first premise, and so, by other routes, are Wittgenstein's remarks on private language and Sellars's attack on the given (see the entry on [self-knowledge](self-knowledge)). Strawson's objectivity argument and Stern's modest arguments are aimed at the second, McDowell's at the third, and the hinge and entitlement proposals at the fourth.
 
 The first of two qualifications is that it matters what kind of dependence such an argument establishes. Suppose it shows that I cannot know the order of my own past states without beliefs about things in space. If those beliefs were only a causal or enabling condition of self-knowledge, the Cartesian could keep his asymmetry: he knows his own states, and happens to need some unjustified beliefs in order to do so. If they are *grounds*, as when I settle which of two experiences came first by appeal to what I know about the events I witnessed, the asymmetry goes, since a judgment is no better justified than the grounds it rests on. Kant's argument, on the reading of Guyer (1987: Part IV), claims dependence of the second kind.
 
 The second qualification is that the arguments are fallible, for the reasons of [section 3.3](#korner). Each has to be assessed on its merits, and none carries the certainty Kant hoped for.
 
 What happens when the skeptic gives up a premise instead of defending it? She can retreat from "I know the order of my past states" to "it seems to me that I do," and from "I mean something by these words" to "it seems to me that I mean something." Each retreat surrenders something that the classical skeptic kept, and that her own reasoning uses, since an argument takes time and has to be understood by the person giving it. The last position in the series has no premises at all: it may be that everything we cannot help believing is false. Nothing in this entry removes that possibility. But a bare possibility gives no reason to think that things are so, and it cannot be turned into a reason without some claim about us of the kind listed above.
+
+A skeptic may also hold none of the premises herself. Nāgārjuna claims no proposition of his own ([section 1.3](#ancestors)). He asks how the means of knowledge are established for those who rely on them, so the premise of the regress argument is his opponent's, and to remove it is to change the opponent's position. Nāgārjuna considers the change himself. If the means of knowledge are established without means of knowledge, he says, then the opponent has abandoned the position that objects are established through them, and owes "the special reason" why some things are established in that way and others are not (verse 33, trans. Bhattacharya 1998: 116). The *Nyāya-sūtra* gives a reason: "the means of right knowledge are established like the illumination of a lamp" (2.1.19, trans. Vidyabhusana 1913: 28), which on one reading that the translator records means that they establish themselves along with their objects, as a lamp lights itself and the room. Nāgārjuna states this reply too, with fire in place of the lamp, and rejects the comparison: "Fire does not illuminate itself," because it was never first in darkness and then lit, as a pot is (verse 34, trans. Bhattacharya 1998: 117). The hinge and entitlement proposals of [section 5.4](#entitlement) owe the same reason, for exempting these presuppositions and no others, and Wright's conditions are an attempt to give it. Against this skeptic, then, the removal of a premise is complete only when the exception has been given a principle. He still offers no reason to think that things are otherwise than we believe, and he does not claim to.
 
 The contemporary closure argument may seem to need no such claim: I do not know that the possibility fails to obtain, so I know nothing that would exclude it. Its first premise needs a defense, however, and the usual one is the premise of the underdetermination argument, that my evidence would be the same either way (see the entry on [the external world](external-world#doubt)). If the premise is defended instead by the requirement that knowledge exclude every possibility of error, transcendental arguments have nothing special to offer, and the reply has to come from the theory of knowledge (see [the same entry](external-world#recent)).
 
@@ -770,6 +1015,7 @@ None of this decides whether such systems think. It does suggest that the questi
 - Cassam, Q., 1999, "Self-Directed Transcendental Arguments," in Stern 1999.
 - Cassam, Q., 2007, *The Possibility of Knowledge*, Oxford: Clarendon Press.
 - Chalmers, D. J., 2018, "Structuralism as a Response to Skepticism," *Journal of Philosophy*, 115(12): 625–660.
+- Collingwood, R. G., 1940, *An Essay on Metaphysics*, Oxford: Clarendon Press.
 - Davidson, D., 1983, "A Coherence Theory of Truth and Knowledge," in D. Henrich (ed.), *Kant oder Hegel?*, Stuttgart: Klett-Cotta, 423–438. Reprinted with "Afterthoughts" (1987) in Davidson 2001: 137–158.
 - Davidson, D., 2001, *Subjective, Intersubjective, Objective*, Oxford: Clarendon Press.
 - De Brigard, F., 2020, "The Explanatory Indispensability of Memory Traces," *Harvard Review of Philosophy*, 27: 23–47. Quoted from the author's final draft, listed under Other Internet Resources.
@@ -782,6 +1028,8 @@ None of this decides whether such systems think. It does suggest that the questi
 - Habermas, J., 1983, *Moralbewusstsein und kommunikatives Handeln*, Frankfurt: Suhrkamp. Translated as *Moral Consciousness and Communicative Action* by C. Lenhardt and S. Weber Nicholsen, Cambridge, MA: MIT Press, 1990.
 - Hahn, L. E. (ed.), 1999, *The Philosophy of Donald Davidson* (Library of Living Philosophers, vol. 27), Chicago: Open Court.
 - Hasan, A., 2021, "The Reliability of Memory: An Argument from the Armchair," *Episteme*, 18(2): 142–159. First published online in 2019. Quoted from the author's draft, listed under Other Internet Resources.
+- Hegel, G. W. F., 1807, *Phänomenologie des Geistes*, Bamberg and Würzburg: Goebhardt. Translated as *The Phenomenology of Mind* by J. B. Baillie, 2nd ed., London: George Allen and Unwin, 1931.
+- Hegel, G. W. F., 1830, *Enzyklopädie der philosophischen Wissenschaften im Grundrisse*, 3rd ed., part 1. Translated as *The Logic of Hegel* by W. Wallace, 2nd ed., Oxford: Clarendon Press, 1892. Cited by section and by page of the translation.
 - Heidegger, M., 1927, *Sein und Zeit*, Halle: Niemeyer. Translated as *Being and Time* by J. Macquarrie and E. Robinson, New York: Harper and Row, 1962.
 - Horgan, T. and Tienson, J., 2002, "The Intentionality of Phenomenology and the Phenomenology of Intentionality," in D. J. Chalmers (ed.), *Philosophy of Mind: Classical and Contemporary Readings*, New York: Oxford University Press, 520–533.
 - Hume, D., 1739, *A Treatise of Human Nature*, London: John Noon. Cited by book, part, section, and paragraph.
@@ -791,18 +1039,23 @@ None of this decides whether such systems think. It does suggest that the questi
 - Körner, S., 1967, "The Impossibility of Transcendental Deductions," *The Monist*, 51: 317–331.
 - Korsgaard, C. M., 1996, *The Sources of Normativity*, Cambridge: Cambridge University Press.
 - Langton, R., 1998, *Kantian Humility: Our Ignorance of Things in Themselves*, Oxford: Clarendon Press.
+- Lewis, C. I., 1929, *Mind and the World-Order: Outline of a Theory of Knowledge*, New York: Charles Scribner's Sons.
 - Mandelkern, M. and Linzen, T., 2024, "Do Language Models' Words Refer?," *Computational Linguistics*, 50(3): 1191–1200.
 - Martin, C. B. and Deutscher, M., 1966, "Remembering," *Philosophical Review*, 75(2): 161–196. Cited as De Brigard 2020 reports it.
 - McDowell, J., 2006, "The Disjunctive Conception of Experience as Material for a Transcendental Argument," *Teorema*, 25(1): 19–33. Reprinted in *The Engaged Intellect: Philosophical Essays*, Cambridge, MA: Harvard University Press, 2009, 225–242.
 - McKinsey, M., 1991, "Anti-Individualism and Privileged Access," *Analysis*, 51(1): 9–16.
 - Merleau-Ponty, M., 1945, *Phénoménologie de la perception*, Paris: Gallimard. Translated as *Phenomenology of Perception* by C. Smith, London: Routledge and Kegan Paul, 1962.
 - Mizrahi, M., 2017, "Transcendental Arguments, Conceivability, and Global vs. Local Skepticism," *Philosophia*, 45: 735–749.
+- Nāgārjuna, *Vigrahavyāvartanī*. Translated by K. Bhattacharya in *The Dialectical Method of Nāgārjuna: Vigrahavyāvartanī*, text edited by E. H. Johnston and A. Kunst, 4th ed., Delhi: Motilal Banarsidass, 1998. Cited by verse and by page of the translation.
+- *Nyāya-sūtra*. Translated by S. C. Vidyabhusana as *The Nyâya Sûtras of Gotama* (Sacred Books of the Hindus, vol. 8), Allahabad: Pāṇini Office, 1913. Cited by book, chapter, and aphorism.
 - Peacocke, C., 1989, *Transcendental Arguments in the Theory of Content*, Oxford: Clarendon Press.
+- Peirce, C. S., 1902, "Minute Logic," chapter 1, in *Collected Papers of Charles Sanders Peirce*, vol. 2, ed. C. Hartshorne and P. Weiss, Cambridge, MA: Harvard University Press, 1932. Cited by volume and paragraph.
 - Plato, *Theaetetus*. Cited by Stephanus page.
 - Prior, A. N., 1961, "On a Family of Paradoxes," *Notre Dame Journal of Formal Logic*, 2(1): 16–32.
 - Putnam, H., 1981, *Reason, Truth and History*, Cambridge: Cambridge University Press.
 - Rorty, R., 1971, "Verificationism and Transcendental Arguments," *Noûs*, 5: 3–14.
 - Sacks, M., 2000, *Objectivity and Insight*, Oxford: Clarendon Press.
+- Śaṅkara, *Brahma-sūtra-bhāṣya*. Translated by G. Thibaut as *The Vedânta-Sûtras with the Commentary by Śaṅkarâcârya*, 2 vols. (Sacred Books of the East, vols. 34 and 38), Oxford: Clarendon Press, 1890–1896. Cited by chapter, section, and aphorism.
 - Sawyer, S., 1998, "Privileged Access to the World," *Australasian Journal of Philosophy*, 76(4): 523–533.
 - Schwitzgebel, E. and Moore, A. T., 2015, "Experimental Evidence for the Existence of an External World," *Journal of the American Philosophical Association*, 1(3): 564–582. Quoted from the authors' draft, listed under Other Internet Resources.
 - Shoemaker, S., 1963, *Self-Knowledge and Self-Identity*, Ithaca, NY: Cornell University Press.

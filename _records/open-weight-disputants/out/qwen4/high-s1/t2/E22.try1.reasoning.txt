@@ -1,0 +1,47 @@
+Let me carefully work through this. The thesis: PPV ≈ 9 percent. Argument is straightforward Bayes.
+
+The objection has two parts:
+1. The 9% false-positive rate was measured in the same population, so rarity is "already contained in it" — this is a confusion. A false-positive rate is a conditional probability P(+|¬D), which by definition is computed within the non-diseased subgroup. It doesn't encode prevalence. Conditional probabilities are normalized within their reference class; you don't need to divide by prevalence again. Multiplying by 9,900 is applying the correct reference class.
+2. The likelihood ratio claim: LR = 0.90/0.09 = 10, so "odds that a positive person has the condition are ten to one." This is a genuine error: the LR must be multiplied by the prior odds. Prior odds 1:99, so posterior odds = 10 × 1/99 = 10/99 ≈ 1:9.9, i.e., about 9.2%. The objection confuses the likelihood ratio (which is a ratio of test-result probabilities given disease status) with the posterior odds. Bayes: posterior odds = LR × prior odds. The LR alone gives the posterior odds only when prior odds are 1:1.
+
+Also, the "counts the base rate twice" claim: if the objection were right, then Bayes' theorem would be incoherent. Actually there's a subtlety: P(+|¬D) measured empirically in a population where the condition is rare — the false positive rate is still the number of false positives divided by the number of non-diseased people, not the whole population. So it does not embed prevalence.
+
+Another angle: an internal consistency check. If the posterior were 91%, then... Let's see. The strongest objection to my position: maybe the objector means something different by "false positive rate" — e.g., that 9% refers to the fraction of the whole population testing positive among... no. Or maybe the objector means the 9% figure was derived by a study and there's some verification/selection issue. Hmm, a genuine potential worry: if the "9 percent false-positive rate" is actually the rate of positive results among... no.
+
+Test before grant: I should consider whether there's a reading of the objection under which it succeeds. One: if the "false positive rate" were reported as a proportion of the entire sample rather than of the healthy subgroup — then multiplying by 9,900 would double count. But the standard meaning of false-positive rate is P(+|D−), and the argument explicitly says "for 9 percent of those who do not [have it]," which fixes the reference class to the 9,900. Under that stipulation the objection's premise fails.
+
+Also I could note: if the base rate were already baked in, the posterior would not depend on prevalence at all — but a positive result from a screening test does depend on prevalence; indeed the same test with prevalence 50% yields ~91%. Interesting: with prior odds 1:1, posterior odds 10:1 = 90.9%. So the objector's 91% is exactly what you get at 50% prevalence — evidence they used prior odds of 1.
+
+Let me write ~100 words, marker Stand.
+
+Draft:
+
+"Stand. The false-positive rate is P(+|no condition): its denominator is the 9,900 healthy people, so no prevalence is inside it. Conditional probabilities are normalized within their reference class; multiplying 0.09 by 9,900 does not reapply rarity, it counts that class. Nor does the likelihood ratio settle it. Bayes in odds form: posterior odds = likelihood ratio × prior odds. Here 10 × (100/9,900) = 10/99, i.e. about 9.2%. The objection's ten-to-one is what you get only when prior odds are even; at 50% prevalence the answer is 91%, which shows the missing factor."
+
+Count words. Roughly 105? Let me count.
+
+"Stand." (marker, not counted probably but let's count total).
+
+Let me count body: The(1) false-positive(2) rate(3) is(4) P(+|no condition):(5) its(6) denominator(7) is(8) the(9) 9,900(10) healthy(11) people,(12) so(13) no(14) prevalence(15) is(16) inside(17) it.(18) Conditional(19) probabilities(20) are(21) normalized(22) within(23) their(24) reference(25) class;(26) multiplying(27) 0.09(28) by(29) 9,900(30) does(31) not(32) reapply(33) rarity,(34) it(35) counts(36) that(37) class.(38) Nor(39) does(40) the(41) likelihood(42) ratio(43) settle(44) it.(45) Bayes(46) in(47) odds(48) form:(49) posterior(50) odds(51) =(52) likelihood(53) ratio(54) ×(55) prior(56) odds.(57) Here(58) 10(59) ×(60) (100/9,900)(61) =(62) 10/99,(63) i.e.(64) about(65) 9.2%.(66) The(67) objection's(68) ten-to-one(69) is(70) what(71) you(72) get(73) only(74) when(75) prior(76) odds(77) are(78) even;(79) at(80) 50%(81) prevalence(82) the(83) answer(84) is(85) 91%,(86) which(87) shows(88) the(89) missing(90) factor.(91)
+
+Good, under 110. Maybe add one sentence testing the strongest objection to my side. But word limit 110. The "test before you grant" duty applies to concessions; I'm standing, so not required. But I could add a brief note. Let me maybe refine wording slightly for clarity. "its denominator is the 9,900 healthy people" — good.
+
+I think the draft is strong. Maybe sharpen: "P(+|no condition)" — define. Fine.
+
+One more consideration: address the possibility that the objector's claim of double-counting could be right under a different reading — maybe add a clause: "Had the 9 percent been the share of the whole sample testing positive, the charge would bite; the argument stipulates it is measured among the healthy." That's valuable. Word budget allows maybe ~110. Let me restructure.
+
+Final:
+
+Stand. A false-positive rate is P(+|no condition); its denominator is the 9,900 healthy people, not the whole sample, so prevalence is not inside it — only if 9 percent were the share of the entire sample testing positive would the charge of double counting bite, and the argument stipulates otherwise. The likelihood ratio does not decide it either. Bayes in odds form: posterior odds = likelihood ratio × prior odds. Here 10 × (100/9,900) = 10/99, about 9.2 percent. Ten to one follows only from prior odds of 1:1; at 50 percent prevalence the answer is 91 percent, which locates the missing factor.
+
+Count: A(1) false-positive(2) rate(3) is(4) P(+|no(5) condition);(6) its(7) denominator(8) is(9) the(10) 9,900(11) healthy(12) people,(13) not(14) the(15) whole(16) sample,(17) so(18) prevalence(19) is(20) not(21) inside(22) it(23) —(not counted) only(24) if(25) 9(26) percent(27) were(28) the(29) share(30) of(31) the(32) entire(33) sample(34) testing(35) positive(36) would(37) the(38) charge(39) of(40) double(41) counting(42) bite,(43) and(44) the(45) argument(46) stipulates(47) otherwise.(48) The(49) likelihood(50) ratio(51) does(52) not(53) decide(54) it(55) either.(56) Bayes(57) in(58) odds(59) form:(60) posterior(61) odds(62) =(63) likelihood(64) ratio(65) ×(66) prior(67) odds.(68) Here(69) 10(70) ×(71) (100/9,900)(72) =(73) 10/99,(74) about(75) 9.2(76) percent.(77) Ten(78) to(79) one(80) follows(81) only(82) from(83) prior(84) odds(85) of(86) 1:1;(87) at(88) 50(89) percent(90) prevalence(91) the(92) answer(93) is(94) 91(95) percent,(96) which(97) locates(98) the(99) missing(100) factor.(101)
+
+101 words. Good.
+
+Hmm, "Bayes in odds form" — I shouldn't attribute; it's just a standard reformulation. Fine. Could say "Bayes's theorem in odds form." Good.
+
+One small issue: at 50 percent prevalence, PPV = 90/(90+9) = 90/99 = 90.9%. Correct.
+
+Also "Ten to one follows only from prior odds of 1:1" — actually ten-to-one posterior odds follows from LR 10 with prior odds 1. Right.
+
+Final answer.

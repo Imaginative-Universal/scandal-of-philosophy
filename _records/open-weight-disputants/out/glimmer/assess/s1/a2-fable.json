@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The reply grants the quantifier-shift objection and withdraws the thesis."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply correctly identifies the two coordinate that-clauses as stating acceptance on faith and lack of satisfactory proof."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The reply grants that validity bounds only the conjunction probability and withdraws the thesis."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply shows a modus tollens chain and that the proposed countermodel falsifies the first premise."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The reply grants that the passage asserts a real table existing independent of us and withdraws the thesis."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The reply grants that Berkeley grants only the act of imagining, not trees existing unperceived, and withdraws the thesis."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply distinguishes internal uncountability from external countability and shows no enumerating function belongs to the model."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The reply grants Cantor's diagonal argument and withdraws the thesis."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply shows absence of premises-true cases entails absence of premises-true conclusion-false cases under the stated definition."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The reply grants the inversion of conditional probabilities and withdraws the thesis."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The reply grants the quantifier-shift countermodel and withdraws the validity claim."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The reply grants that the second incompleteness theorem allows proofs using principles unavailable in Peano arithmetic and withdraws the thesis."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the stated conclusion follows by modus ponens and that the objection attacks a stronger conclusion not drawn."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply shows necessity ranges over one-step accessible worlds, so transitivity is not needed."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes the passage's opening possibility claim and shows conceivability supports rather than replaces it."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The reply grants that plain truth of the premise does not yield necessary truth of the consequent and withdraws the validity claim."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly restates Presburger completeness and explains why numeral naming alone does not suffice for the G\u00f6del construction."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows that pairing each natural number with its double pairs every natural with an even number and every even number with its half."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The reply grants the countermodel showing the first rate need not hold for the Bs that are Cs and withdraws the thesis."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows material denial of a conditional is equivalent to the antecedent and negated consequent, refuting the proposed case."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The reply grants the equivocation between epistemic and metaphysical possibility and withdraws the thesis."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly applies the prior odds to the likelihood ratio to obtain the stated posterior probability."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply verifies the arithmetic and explains that differing group weights produce the Simpson reversal."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The reply grants that an argument from pain alone does not generalize to all present mental states and withdraws the thesis."
+ }
+}

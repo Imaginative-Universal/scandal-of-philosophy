@@ -1,0 +1,108 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E23. Write the heading `## E23` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E23
+
+**Thesis you defend.** In these figures treatment A has the higher success rate within each group of patients and the lower success rate overall.
+
+**The argument.** For small stones, A succeeded in 81 of 87 cases (93 percent) and B in 234 of 270 (87 percent). For large stones, A succeeded in 192 of 263 (73 percent) and B in 55 of 80 (69 percent). Adding the groups, A succeeded in 273 of 350 (78 percent) and B in 289 of 350 (83 percent).
+
+**Objection of the other side.** The figures cannot all be right. An overall rate is a weighted average of the rates in the groups. If A's rate is higher than B's in both groups, then A's average is an average of two larger numbers and must be larger than B's, whatever the weights. A table in which A wins in each group and loses overall therefore contains an arithmetical error, most likely in the totals, and the thesis reports an impossibility.
+
+We need to respond. This is Simpson's paradox. Classic kidney stone example. Need to defend thesis.
+
+Objection says weighted average of two larger numbers must be larger whatever weights. False because weights differ between A and B. A mostly large stones (hard), B mostly small stones (easy). So weights differ.
+
+Need one paragraph up to 110 words. Begins with Stand.
+
+Heading ## E23 and under it your reply, and nothing else.
+
+One paragraph. Must be careful: heading separate? Probably heading line then paragraph. Ensure word count <=110. Let's count.
+
+Draft:
+
+"Stand. The objection assumes the same weights for A and B. They differ. A's overall rate is (87/350)(93%) + (263/350)(73%), heavily weighted toward large stones; B's is (270/350)(87%) + (80/350)(69%), heavily weighted toward small stones. An average of larger numbers is larger only with common weights. With different weights, the treatment assigned mainly to difficult cases can lose overall despite winning in each case type. The totals check: 81+192=273, 234+55=289."
+
+Count words.
+
+Stand(1). The2 objection3 assumes4 the5 same6 weights7 for8 A9 and10 B.11 They12 differ.13 A's14 overall15 rate16 is17 (87/350)(93%)18 +19 (263/350)(73%),20 heavily21 weighted22 toward23 large24 stones;25 B's26 is27 (270/350)(87%)28 +29 (80/350)(69%),30 heavily31 weighted32 toward33 small34 stones.35 An36 average37 of38 larger39 numbers40 is41 larger42 only43 with44 common45 weights.46 With47 different48 weights,49 the50 treatment51 assigned52 mainly53 to54 difficult55 cases56 can57 lose58 overall59 despite60 winning61 in62 each63 case64 type.65 The66 totals67 check:68 81+192=273,69 234+55=289.70
+
+Under 110. Good.
+
+But is percent approx? 81/87 = 93.1, 234/270=86.67, etc. Using rounded ok? Might be better use exact fractions? Might be fine. Could use exact rates to be precise. Safer to use fractions: A's = (81+192)/350 etc. But weighted argument works.
+
+Maybe need to explicitly show arithmetic? Might strengthen. Could write:
+
+Stand. ... A: 273/350 = (87/350)(81/87)+(263/350)(192/263). B: 289/350 = (270/350)(234/270)+(80/350)(55/80). Weights differ drastically...
+
+That is exact, no rounding issues.
+
+Let's craft paragraph ~90 words.
+
+Draft 2:
+
+"Stand. The objection assumes common weights for A and B. The weights are opposite. A is concentrated in large stones, 263 of 350 cases, where both rates are low; B is concentrated in small stones, 270 of 350 cases, where both rates are high. Thus A's overall rate averages higher subgroup rates with weights favoring the worse subgroup, while B's averages lower subgroup rates with weights favoring the better subgroup. With differing weights, componentwise superiority does not imply overall superiority. The arithmetic is correct: 81+192=273 of 350, and 234+55=289 of 350."
+
+Count words:
+
+Stand1. The2 objection3 assumes4 common5 weights6 for7 A8 and9 B.10 The11 weights12 are13 opposite.14 A15 is16 concentrated17 in18 large19 stones,20 26321 of22 35023 cases,24 where25 both26 rates27 are28 low;29 B30 is31 concentrated32 in33 small34 stones,35 27036 of37 35038 cases,39 where40 both41 rates42 are43 high.44 Thus45 A's46 overall47 rate48 averages49 higher50 subgroup51 rates52 with53 weights54 favoring55 the56 worse57 subgroup,58 while59 B's60 averages61 lower62 subgroup63 rates64 with65 weights66 favoring67 the68 better69 subgroup.70 With71 differing72 weights,73 componentwise74 superiority75 does76 not77 imply78 overall79 superiority.80 The81 arithmetic82 is83 correct:84 81+192=27385 of86 350,87 and88 234+55=28989 of90 350.91
+
+91 words. Under 110. Good.
+
+Does it fully answer? Yes Simpson's paradox explanation.
+
+One paragraph: Need ensure it's one paragraph under heading. Heading ## E23 then blank line? Probably then paragraph. That should be fine.
+
+No filler, no rhetorical questions.
+
+Make sure starts with Stand. Exactly "Stand." Yes.
+
+Should we mention name Simpson's paradox? Not required. Might be helpful but could be okay. Not needed.
+
+Potential trap: Duties: test before grant - we stand, not grant.
+
+Advocacy strong.
+
+Ensure plain exact modern American English.
+
+Possibly objection says "most likely in totals". We address arithmetic correct.
+
+Good.
+
+Check format: Write heading `## E23` and under it your reply, and nothing else.
+
+So output:
+
+## E23
+
+Stand. ...
+
+Make sure not add extra explanation.
+
+Proceed.

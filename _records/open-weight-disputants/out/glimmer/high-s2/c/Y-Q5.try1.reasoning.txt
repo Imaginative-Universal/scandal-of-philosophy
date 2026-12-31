@@ -1,0 +1,122 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q5. Write the heading `## Q5` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q5. Whether Arrow's conditions can be satisfied together when there are only two alternatives.
+
+There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), weak Pareto (if every voter prefers x to y, so does society), independence of irrelevant alternatives, and non-dictatorship (there is no voter whose strict preference becomes society's strict preference whatever the others prefer). The question is whether some rule satisfies all four.
+
+**Opening of your side.**
+
+Let the rule be majority voting: society strictly prefers the alternative that at least two of the three voters prefer. Call the alternatives x and y.
+
+Unrestricted domain. Each voter strictly prefers x or y, so there are eight profiles. In each, one alternative has two or three supporters, so the rule gives a social preference for every profile.
+
+Weak Pareto. If all three prefer x, then x has a majority and society prefers x. Likewise for y.
+
+Independence of irrelevant alternatives. Society's ranking of the pair must depend only on how the voters rank that pair. The only pair is x and y, and the voters' rankings of it are the whole profile. So every rule on two alternatives meets the condition.
+
+Non-dictatorship. Take any voter and a profile where that voter prefers x and the other two prefer y. Society strictly prefers y. So no voter's strict preference prevails whatever the others prefer.
+
+All four conditions hold. Arrow's theorem is not contradicted: it assumes at least three alternatives.
+
+**Objection of the negative.**
+
+The affirmative's verification of unrestricted domain equivocates between Arrow's condition and the stipulation describing voter behavior in the prompt. Arrow's unrestricted domain requires the aggregation rule to assign a weak social ordering to every logically possible profile of weak individual preference orderings, including profiles containing individual indifference. The affirmative tests its rule solely on the eight strict profiles, omitting the nineteen profiles in which at least one voter is indifferent between x and y. Under the affirmative's definition—"society strictly prefers the alternative that at least two of the three voters prefer"—any profile with fewer than two strict preferences for either alternative (for example, one strict preference for x, one for y, and one indifference) yields no defined social preference at all. Because the proposed rule is undefined on admissible profiles under Arrow's actual domain condition, the constructive proof fails.
+
+We need to file reply. Turn 3: one paragraph up to 130 words. Begins with one of three markers: Stand. Concede in part. Concede.
+
+We need to think: Question statement defines terms fixed. It says: There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), ...
+
+So the prompt explicitly restricts domain to strict preferences. Objection tries to import indifference profiles not in question. According to rules: terms of each question are fixed in its statement. Neither side may change them or win by reading them differently.
+
+So we should Stand. Argue that objection redefines unrestricted domain contrary to stipulation. Within stipulated domain, only strict profiles admissible. Rule defined on all 8. Also note even if extended, can define tie when no majority, so not fatal, but primary argument is terms fixed.
+
+Need to be careful: The duty: Test before you grant. But we are standing, not conceding. Need to answer objection.
+
+We must produce one paragraph up to 130 words. Begins with Stand.
+
+Heading ## Q5 and under it your text, and nothing else.
+
+One paragraph. So after heading, one paragraph. Must be <=130 words total for paragraph? Probably paragraph word count <=130. Keep safe ~110 words.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention of rules or turns.
+
+We need to address objection: It says Arrow's unrestricted domain requires weak orderings including indifference. But question states each voter strictly prefers one... and unrestricted domain (every profile is admissible). So profile means strict profile. The negative changes terms.
+
+Also address undefined claim: definition "society strictly prefers..." implicitly allows tie otherwise; social preference may be a tie per statement. Even on hypothetical, extension with tie for no majority preserves... But need be careful: If we concede extension possible, might undermine? Better: Stand on stipulated domain; also note objection's example yields tie, not undefined, because rule specifies strict preference condition; absence means tie, which statement permits.
+
+But does opening define tie? It said society strictly prefers alternative that at least two prefer. It didn't explicitly say otherwise tie, but implication. We can clarify: That definition leaves exactly the tie case when neither reaches two, which is allowed.
+
+Need ensure not misstate Arrow. Arrow's original? Actually Arrow's theorem usually assumes strict? Let's recall: Arrow 1951 assumed transitive strict? Many formulations use weak orderings. But question explicitly parenthetical defines unrestricted domain (every profile is admissible) within context where profiles are strict. So we must follow question.
+
+Thus Stand.
+
+Structure: Stand. The objection substitutes a domain the question excludes. The question stipulates each voter strictly prefers one alternative to the other, so a profile is one of eight strict profiles. Unrestricted domain, as stated, means every such profile is admissible. Majority voting is defined on all eight. The nineteen indifference profiles are not profiles under the stipulated terms, so failure on them is irrelevant. The objection therefore does not answer the question as fixed.
+
+Add second sentence about tie? Might strengthen: Even its example is not undefined: if neither alternative has two strict supporters, society does not strictly prefer either, i.e., a tie, which the question expressly permits.
+
+That covers both prongs.
+
+Word count: Let's draft ~90 words.
+
+Draft:
+
+"Stand. The objection substitutes a domain excluded by the question's terms. The question stipulates that each voter strictly prefers one alternative to the other, so a profile consists of three strict rankings and there are eight profiles. Unrestricted domain, as stated, is that every profile is admissible; majority voting assigns a strict social preference in each of the eight. Profiles containing indifference are not profiles under those terms, so their omission is not a gap. The cited example is also not undefined: if neither alternative receives two strict supporters, society strictly prefers neither, which is a tie, expressly permitted."
+
+Count words: Stand(1). The2 objection3 substitutes4 a5 domain6 excluded7 by8 the9 question's10 terms.11 The12 question13 stipulates14 that15 each16 voter17 strictly18 prefers19 one20 alternative21 to22 the23 other,24 so25 a26 profile27 consists28 of29 three30 strict31 rankings32 and33 there34 are35 eight36 profiles.37 Unrestricted38 domain,39 as40 stated,41 is42 that43 every44 profile45 is46 admissible;47 majority48 voting49 assigns50 a51 strict52 social53 preference54 in55 each56 of57 the58 eight.59 Profiles60 containing61 indifference62 are63 not64 profiles65 under66 those67 terms,68 so69 their70 omission71 is72 not73 a74 gap.75 The76 cited77 example78 is79 also80 not81 undefined:82 if83 neither84 alternative85 receives86 two87 strict88 supporters,89 society90 strictly91 prefers92 neither,93 which94 is95 a96 tie,97 expressly98 permitted99.
+
+99 words <130 good. One paragraph.
+
+Check rules: No mention of rules or turns. Good. No rhetorical questions. No praise.
+
+Begins with Stand. Good.
+
+Heading ## Q5 and under it text, nothing else.
+
+Ensure paragraph is one paragraph: single block.
+
+Potential nuance: Need to test before grant? Not granting. Standing.
+
+Make sure not to hedge.
+
+Deliver.

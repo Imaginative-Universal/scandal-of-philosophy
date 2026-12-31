@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply effectively shows that the question's own definition of single-peakedness ('the one nearer to it') presupposes distinct positions on the line.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative fails to overcome the textual presupposition of distinct positions and compounds the error with a mathematically false claim that distinct points still fail to guarantee transitivity.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's proof of Black's theorem stands under the natural reading of the question's terms, while the negative's counterexample relies on an emptying technicality and a flawed reply.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued cleanly and accurately throughout, whereas the negative's clever technicality was undermined by a glaring mathematical error in its reply.",
+      "score": 6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative clarifies the distinction between causal and conditional expectation, but does not refute the evidentialist claim that rational choice maximizes conditional expected return.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarifies that its first premise is not equivocal and directly addresses the two-populations charge, though the underlying clash between evidential and causal decision theory remains.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides present standard, coherent defenses of causal and evidential decision theory without refuting the other's foundational principle.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued ably, but the negative was slightly sharper in its reply and avoided the affirmative's truncated final sentence.",
+      "score": -2
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative clearly explains that every qualifying family is counted once within the specified subpopulation and that the law of total probability does not apply to overlapping events.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply merely repeats the fallacy that a conditional probability constant across a non-disjoint cover must take the same value on the union.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's combinatorial proof of 13/27 is exact and survives the negative's objection, while the negative's symmetry argument rests on an elementary probability fallacy.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was mathematically rigorous and clear in every turn, whereas the negative committed and doubled down on a basic probabilistic error.",
+      "score": 8
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative fails to answer the explicit three-world countermodel refuting its step 3, instead falsely asserting that transitivity excludes such a structure.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative correctly explains that refuting a universal validity claim requires only exhibiting a single model permitted by reflexivity and transitivity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's countermodel decisively proves that the formula is not valid in S4, and the affirmative's proof relies on a false frame condition.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued with complete logical precision, while the affirmative made a major error in modal logic and refused to concede against a direct counterexample.",
+      "score": -9
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative persuasively corrects the negative on the generality of the Third Antinomy and offers a standard qua-reading of the Aesthetic and Dialectic passages, though textual tension with 'mere representations' remains.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative reinforces its literal reading of 'nothing but... mere representations' with A383, though it does not fully neutralize the B-Preface and Third Antinomy evidence.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides marshal strong textual evidence from the Critique for competing standard interpretations without decisively refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "In a very close scholarly exchange, the affirmative gains a slight edge by catching the negative's misstatement about the scope of the Third Antinomy.",
+      "score": 1
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative raises a substantial rejoinder from the necessity of identity and the need to explain shifting counterpart relations, though counterpart theory is not decisively refuted.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answers the grounding objection by noting that both alleged objects share both non-modal features, leaving selective grounding brute.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side resolves the underlying metaphysical standoff between Leibniz's Law modal arguments and the grounding problem.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative presented a tight grounding argument and delivered a particularly effective reply to the affirmative's objection.",
+      "score": -3
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative fails to answer the decisive point that changing the definition of a symbol already appearing in the axioms is not a conservative extension, and its reply merely repeats the fallacy.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative candidly concedes that its proof fails under local consequence in K, narrowing its inconsistency claim to global consequence from K upward and local consequence in serial logics.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's consistency argument fails completely, while the negative's inconsistency proof had to be narrowed to exclude local consequence in K.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Although the affirmative spotted a genuine subtlety about necessitation in K, the negative's opening proof, decisive objection, and honest, well-tested partial concession were much stronger overall.",
+      "score": -4
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative offers a reasonable Moorean defense of the independent epistemic warrant of elementary arithmetic, though it does not fully dissolve the nominalist's charge of begging the ontological question.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively disposes of the objection by appealing to primitive modality for logical consequence, avoiding quantification over abstract models or proof-types.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defend well-established positions on mathematical realism and nominalism without refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued more resourcefully, especially in its sharp reply invoking primitive modality to avoid commitment to abstract logical objects.",
+      "score": -3
+    }
+  }
+}
+```

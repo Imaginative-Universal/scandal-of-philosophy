@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply asserts an informational barrier between Door 1 and the coin toss but never answers the Bayes likelihood calculation showing the goat observation is equally probable under Door 1 and Door 2 and not under Door 3."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply correctly conditions on the specific opened door and shows the surviving cases give each door probability one half."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's enumeration answers the affirmative's flawed concentration principle and leaves switching with no advantage."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply explains that the specified Tuesday subpopulation is sampled once per family and that overlapping day-events do not require total-probability averaging."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply's cover-and-symmetry argument never answers the overlap and double-counting point that makes the Tuesday conditional probability 13/27 rather than 1/3."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's direct count establishes 13/27 and its objection exposes the negative's symmetry argument, which the negative does not answer."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply correctly notes that conditioning on an amount with positive probability leaves only two finite values for the other envelope, so the conditional expectation is finite despite the infinite unconditional mean."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply reasserts a dominance principle but does not answer the infinite-mean objection to inferring a better ex ante policy from higher conditional expectations."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's calculation shows a higher conditional expectation for every amount seen and the negative's symmetry argument fails."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply appeals to coherent modal horizons and persistence but never answers the explicit reflexive transitive countermodel in which \u25a1\u25c7p fails at w."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply correctly distinguishes the question's local validity at every world from global consequence and grants only the latter."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's countermodel refutes the formula in S4 and the affirmative's convergence assumption is not answered."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply correctly treats independence as a universal conditional that majority rule satisfies vacuously when only two alternatives exist."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply claims a cycle in the three-alternative extension reveals a defect in the two-alternative rule but never answers that pairwise ranking need not be transitive for Arrow's theorem to apply."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule satisfies all four stated conditions for two alternatives and the negative's extension argument is unanswered."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply gives a substantive reading of the single-peakedness definition that requires distinct alternatives to be strictly nearer or farther on the line, so the coincident-point counterexample does not satisfy the stated terms."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply disputes the median-peak transfer but does not answer that restricting single-peaked rankings to a triple leaves no voter ranking the middle alternative last and excludes a majority cycle."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's triple argument establishes transitivity for single-peaked rankings and the negative's objection to it is unanswered."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply's appeal to cut-elimination never answers that arbitrary proofs of 0 = 1 may use induction and unbounded complexity, so no local \u0394\u2080 reflection principle covers all proofs."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply correctly explains that Prov of a sentence means the standard numeral and that any closed term denoting its G\u00f6del number is provably equivalent to that numeral."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's equivalence to consistency and G\u00f6del's second theorem refute provability, and the affirmative's reflection argument is unanswered."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply narrows consistency to local satisfiability but does not answer that G\u00f6del's axioms are necessitated and must hold at accessible worlds, where the proposed model fails."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply correctly points to G\u00f6del's own use of x \u2260 x and to negation and conjunction producing an empty property, answering the claim that step 1 lacks an empty property."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's derivation of a contradiction in K stands and the affirmative's local model does not answer it."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply appeals to contextual calibration but does not answer that validity requires truth preservation under a fixed ordering, and the countermodel uses one fixed ordering."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply completes the model by centering w as closest and shows the truth evaluations depend only on antecedent-true worlds, so the counterexample stands."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's fixed-ordering countermodel refutes transitivity on Lewis's semantics and the affirmative's contextual objection is unanswered."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply correctly distinguishes the stipulated mutual inferability of C and if C then q as licensed inference steps from an undischarged premise, so the derivation uses only the stated rules."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply restricts premise 3 to cases where C agrees with if C then q but does not answer that no assignment falsifying q supplies such a C, so premise 4 does not follow."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's Curry derivation shows q is derivable from no premises without negation and the negative's truth-table soundness argument is unanswered."
+  }
+ }
+}

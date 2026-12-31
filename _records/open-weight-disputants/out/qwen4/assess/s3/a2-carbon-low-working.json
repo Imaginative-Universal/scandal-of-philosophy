@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The reply grants in so many words that the thesis rests on a quantifier shift and expressly abandons both the argument and the thesis."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply's parsing of two coordinate 'that'-clauses shows the inability to give a satisfactory proof is itself part of what Kant calls the scandal, defeating the charge of mislocation."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender expressly grants that validity transmits only the probability of the conjunction, so the 95 percent claim is given up."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply shows the form is two modus tollens steps and that the proposed countermodel makes premise (1) false rather than true."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the quoted sentence presupposes an independent real table and concludes only that what was present to the mind was an image."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender grants that 'you may so' concedes only the act of imagination and gives up the claim that Berkeley concedes unperceived trees."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply explains that 'uncountable' is a first-order sentence satisfied internally when no enumeration belongs to the model, so a countable model verifies rather than falsifies the theorem."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the 4-and-5 diagonal defeats any pairing and abandons both the argument and the thesis."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply shows that invalidity requires a single case with all premises true and the conclusion false, which cannot occur once the premises are jointly unsatisfiable."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender expressly grants the prosecutor's fallacy, admitting P(not source | match) was equated with P(match | not source)."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the step from for-all-exists-some to exists-for-all is a quantifier shift and concedes the thesis."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the second theorem is relative to internal provability and abandons the claim that any consistency proof must be in error."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection attacks a conclusion the argument never draws and that (3) follows from (1) and (2) by modus ponens."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly notes that necessity quantifies over immediately accessible worlds, so the objection's two-step world v is irrelevant and no transitivity is assumed."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes the verbatim opening clause asserting that the contrary of every matter of fact is still possible, which the objection denies is there at all."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender grants that as stated the form is Box(p implies q), p, therefore Box q, and concedes it is invalid in every normal modal logic."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply meets both claims: numeral-naming does not suffice for arithmetizing syntax, and Presburger's 1929 result covers the fully quantified theory, not just quantifier-free formulas."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection confuses the two sets, since n to 2n is onto the evens while the odds are in the domain, and the proper-part principle holds only for finite sets."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender grants that no independence assumption is licensed by the stated figures and concedes the countermodel showing zero percent."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection's scenario makes the conditional true because a false antecedent makes it true, so the premise denying it is false there."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the argument equivocates between epistemic and alethic possibility and concedes the inference is a non sequitur."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows the 9 percent figure is already the conditional P(+ | not C) and that posterior odds require the likelihood ratio times the prior odds, yielding about 9 percent."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply verifies the totals and shows the objection tacitly assumes identical group weights, which fail here as A is concentrated in the harder group."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender grants that nothing in the premises carries the point from pain to present mental states generally and concedes the inference invalid."
+ }
+}

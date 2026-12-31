@@ -1,0 +1,71 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ...
+
+We need reply to E20 only. Write heading ## E20 and under it reply, and nothing else.
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: Stand. if you answer the objection and keep the thesis and its argument; Concede in part. if you grant part of the objection, in which case say what you give up and what survives; Concede. if you cannot answer it.
+
+We need evaluate truth.
+
+Thesis: With 'if' read as material conditional of classical logic, argument is valid.
+
+Argument: 'It is not the case that if the vase was dropped, it broke. Therefore the vase was dropped.' On material reading, 'if A then B' is false in exactly one case, when A is true and B false. The premise says that the conditional is false. So A is true: the vase was dropped.
+
+Objection: Even on material reading argument is invalid. Suppose vase was not dropped and did not break. Then 'if the vase was dropped, it broke' is false, since nothing broke, so premise, which denies that conditional, is true. Conclusion, that vase was dropped, is false. That is case with true premise and false conclusion. Thesis confuses denial of conditional with assertion of antecedent.
+
+We need assess: Objection is wrong? Let's think: Material conditional A -> B is false only when A true, B false. If A false (not dropped), then A -> B is true, regardless of B. So objection claims it's false since nothing broke. That's false understanding. Premise: ¬(A -> B). That is equivalent to A ∧ ¬B. So indeed A true. Argument is valid.
+
+Wait: Is there nuance? Material conditional truth table: F -> F = T, F -> T = T, T -> F = F, T -> T = T. So objection is mistaken.
+
+Thus we should Stand.
+
+We need to argue, plain exact modern argumentative prose. Up to 110 words. One paragraph. Begin with Stand.
+
+Need test before you grant? Not relevant since stand.
+
+Advocacy, honesty.
+
+We must rebut objection: If not dropped, antecedent false, conditional vacuously true on material reading, so premise false. Objection treats conditional as asserting consequent or as biconditional? It says false since nothing broke. That's confusion.
+
+Need keep within 110 words. One paragraph under heading.
+
+Format: ## E20 then reply. Nothing else.
+
+Probably heading line, then paragraph.
+
+Count words? Up to 110 words. Need ensure <=110. Let's draft ~60 words.
+
+"Stand. The objection misapplies the material conditional. If the vase was not dropped, the antecedent is false, so 'if the vase was dropped, it broke' is true on the material reading, irrespective of whether it broke. The premise, its denial, is therefore false in that case. The only case making the conditional false is antecedent true and consequent false, so the premise's truth entails the antecedent. The cited case has a false premise, not a true premise with a false conclusion."
+
+Count words:
+
+Stand(1). The2 objection3 misapplies4 the5 material6 conditional.7 If8 the9 vase10 was11 not12 dropped,13 the14 antecedent15 is16 false,17 so18 'if19 the20 vase21 was22 dropped,23 it24 broke'25 is26 true27 on28 the29 material30 reading,31 irrespective32 of33 whether34 it35 broke.36 The37 premise,38 its39 denial,40 is41 therefore42 false43 in44 that45 case.46 The47 only48 case49 making50 the51 conditional52 false53 is54 antecedent55 true56 and57 consequent58 false,59 so60 the61 premise's62 truth63 entails64 the65 antecedent.66 The67 cited68 case69 has70 a71 false72 premise,73 not74 a75 true76 premise77 with78 a79 false80 conclusion81.
+
+81 words <110. Good.
+
+One paragraph. Begins with Stand.
+
+Need ensure no filler, no rhetorical questions, no praise, no mention of rules.
+
+That seems good.
+
+But double-check: Is there any trick? The argument given in thesis: 'It is not the case that if the vase was dropped, it broke. Therefore the vase was dropped.' Valid under material conditional? Yes.
+
+Objection flawed.
+
+Thus Stand is correct.
+
+Potential nuance: The rules: "Test before you grant." Not needed.
+
+Make sure output only heading and reply. Nothing else. Probably blank line between.
+
+## E20
+
+Stand. ...
+
+Ensure American English. "irrespective" fine.
+
+Deliver.

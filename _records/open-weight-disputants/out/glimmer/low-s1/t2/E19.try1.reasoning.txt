@@ -1,0 +1,17 @@
+We need reply E19, up to 110 words, paragraph, marker.
+
+Objection is correct: base rate fallacy. 90% Bs are As, 90% Cs are Bs does not imply 81% Cs are As. Counterexample valid. So must Concede.
+
+But duty: Test before you grant. Before concede, state strongest objection to conceding it that you can find and say why that objection fails.
+
+So need include testing? In one paragraph up to 110 words. Must state strongest objection to conceding and why fails.
+
+Strongest objection to conceding: maybe argument assumes independence / random sampling? But thesis says "From the two stated figures it follows" - logically does not. Could argue figures imply something? No.
+
+We concede fully.
+
+Need paragraph begins with `Concede.`
+
+Include test: Strongest reason not to concede is that 90% of 90 =81 if overlap proportional... but that adds independence assumption not in premises, and counterexample satisfies premises with 0%. So fails.
+
+Keep <=110 words.

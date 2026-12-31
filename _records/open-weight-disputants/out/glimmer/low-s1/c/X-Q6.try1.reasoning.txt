@@ -1,0 +1,7 @@
+Reply turn 3. Must start with marker. Objection: distinct points? Need argue placement implies distinct? Finite alternatives placed on line - typically distinct positions. Also counterexample? Check rankings: peaks? If x=y point, voter peak x: then y same point, definition: of two alternatives on same side... y not on side, so ok. Voter ranking xyz: peak x, then y vs z? y at same, z right. Not constrained? Might be single-peaked vacuously? Need concede? Probably intended trick: distinctness implicit? "placed on a line" usually distinct positions. But objection says not say distinct. Honesty: need test before grant? This is reply.
+
+We can Concede in part? Or Stand arguing placement entails distinct locations, otherwise not placement of alternatives as points; also peak definition presupposes ordering? Single-peaked definition given uses nearer, implies distinct positions else nearer undefined. Also three voters example: check voter2 yzx: peak y, x same point, z right... ok. Voter3 zxy: peak z, x,y left equally near, definition requires nearer preference only if different distances? Equal so ok. So counterexample valid under literal reading.
+
+Thus answer is No under literal? But affirmative must? We should concede. The opening assumed distinct. That is fatal.
+
+So Concede.

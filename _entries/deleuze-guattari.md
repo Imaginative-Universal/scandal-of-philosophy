@@ -4,7 +4,7 @@ slug: deleuze-guattari
 summary: "Deleuze and Guattari set the rhizome, a network with no center and no fixed order, against the tree that had pictured knowledge since Porphyry. This entry sets out that argument and their account of language as the transmission of orders, tests both against later work in several fields and against language models, and asks what they require of this encyclopedia's method and of its map of arguments."
 status: draft
 first_published: 2026-12-26
-last_revised: 2026-12-27
+last_revised: 2026-12-30
 authors: []
 related:
   - language-and-truth
@@ -34,11 +34,27 @@ positions:
     year: 1751
     stance: "The system of our knowledge is a labyrinth, and an encyclopedic tree is one of many maps that could be drawn of it."
     section: encyclopedie
+  - author: Hegel
+    work: Encyclopaedia of the Philosophical Sciences
+    year: 1830
+    stance: "Philosophy is a circle that closes with itself and has no beginning as the other sciences have, and the whole of it is a circle of circles."
+    section: reply
   - author: Darwin
     work: On the Origin of Species
     year: 1859
     stance: "The affinities of all the beings of the same class have sometimes been represented by a great tree, and the simile largely speaks the truth."
     section: porphyry-to-chomsky
+  - author: William James
+    work: A Pluralistic Universe
+    year: 1909
+    stance: "The world may exist in the each-form, in which every part is joined to every other through its neighbors and nothing includes or dominates everything."
+    reply: Opposes the monism of the absolute idealists
+    section: james
+  - author: Voloshinov
+    work: Marxism and the Philosophy of Language
+    year: 1929
+    stance: "Every word has an evaluative accent, referential meaning is molded by evaluation, and reported speech keeps its own referential content."
+    section: compliance
   - author: Neurath
     work: Protocol Sentences
     year: 1932
@@ -173,11 +189,41 @@ positions:
     stance: "Generative models perform an enunciation that is collective and machinic, as human enunciation is."
     reply: Develops Deleuze and Guattari
     section: hearsay
+questions:
+  - id: deleuze-guattari-q1
+    question: "Does a body of knowledge, such as the claims of philosophy, have the shape of a tree, with a single root, one place for each item, dependence that runs one way, and an arrangement fixed before the items are placed in it?"
+    conditions:
+      - "The claims of a body of knowledge are joined by links of dependence, in which one claim rests on another (Descartes's tree, as quoted in the section 'From Porphyry to Chomsky'; the ledger of this encyclopedia, which records what each claim depends on; denied for concepts by Deleuze and Guattari, for whom concepts 'resonate rather than cohere or correspond,' 1994 [1991]: 23)."
+      - "These links hold the body together, so that no part of it is cut off from the rest (d'Alembert, whose map of knowledge shows the countries and 'their mutual dependence,' 1995 [1751]: 47; denied by James, for whom the parts hang together through relations that may be external, 1909: 321 and 325)."
+      - "Nothing in the body serves as a root: no claim is exempt from revision in the light of the others (Sellars 1956: §38; Neurath 1932 and Quine 1951 as the section 'Justification' describes them from general knowledge; denied by Descartes)."
+    held: disputed
+    outcome: open
+    topic: [method]
+    dated: "Deleuze and Guattari, 'Rhizome' (1976), reprinted with changes as the introduction to A Thousand Plateaus (1980), the earliest text found here that asks it of the tree as a model that could be refused. D'Alembert's 'Preliminary Discourse' (1751) had granted that any tree of knowledge is one of several that could be drawn, and James (1909) had asked a neighboring question about the unity of the world."
+    persisted: lasting
+    kind: theoretical
+    worked_on: true
+    case: "Two articles of an encyclopedia each cite the other for a premise. The editor has to decide whether one of them comes first, whether both rest on a third, or whether neither needs to."
+  - id: deleuze-guattari-q2
+    question: "Is the passing on of orders and of what others have said the first function of language, with the giving of information derived from it?"
+    conditions:
+      - "Every statement is an act with a force and a social obligation that what it says does not explain (Deleuze and Guattari 1987 [1980]: 79; Voloshinov 1986 [1929]: 103, for whom every word has an evaluative accent)."
+      - "Much of what a speaker says was received from other speakers and not from what the speaker saw (Deleuze and Guattari 1987 [1980]: 76–77; the entry on language and truth, which calls this inheritance)."
+      - "A statement can be right or wrong about how things are, and a report can be right or wrong about what was said (granted by Deleuze and Guattari for a relay that distorts, 1987 [1980]: 76, and for dates, 81)."
+    held: disputed
+    outcome: open
+    topic: [meaning]
+    dated: "Deleuze and Guattari, 'November 20, 1923: Postulates of Linguistics,' the fourth plateau of A Thousand Plateaus (1980), pp. 75 to 79 of the translation."
+    persisted: disputed
+    kind: theoretical
+    worked_on: true
+    case: "A teacher tells a class a rule of arithmetic, and the pupils repeat it without having checked it."
 claims:
   - id: deleuze-guattari-c1
     claim: "The tree model of knowledge consists of four theses that can be held or given up separately (a single root, exclusive placement, one-way dependence, and a structure prior to its content), and the six principles by which Deleuze and Guattari define the rhizome deny all four."
     level: 5
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "Root: one item from which all others derive. Exclusive placement: each item has one place, and any two classes are nested or disjoint. One-way dependence: the lower depends on the higher and never the reverse. Prior structure: the arrangement is fixed before the items are placed in it."
       - "A classification in which a class may fall under two higher classes keeps a root and one-way dependence without exclusive placement (Alexander 1965). A set of separate trees keeps exclusive placement and one-way dependence without a root. A network with exactly one path between any two points and no top keeps unique paths without root or direction. A classification redrawn as items arrive can satisfy the first three at each moment without the fourth."
@@ -190,6 +236,7 @@ claims:
     claim: "Deleuze and Guattari hold a descriptive thesis (thought, language, living things, and societies are not trees), a priority thesis (hierarchies form within acentered multiplicities as local and temporary products), and a method (make maps, and put tracings back on the map), and they do not hold that hierarchies are unreal or that networks are good."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "Deleuze and Guattari: 'There are knots of arborescence in rhizomes, and rhizomatic offshoots in roots. Moreover, there are despotic formations of immanence and channelization specific to rhizomes' (1987 [1980]: 20)."
       - "Deleuze and Guattari: 'We employ a dualism of models only in order to arrive at a process that challenges all models' (20); 'Good and bad are only the products of an active and temporary selection, which must be renewed' (10)."
@@ -204,6 +251,7 @@ claims:
     claim: "In language models that are trained only to predict words and are given no grammar, the syntactic trees of sentences can be recovered from the internal representations, so the hierarchy of the sentence appears there as a product of a process that has no such hierarchy built in."
     level: 6
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "The transformer architecture lets each word draw directly on any other word within the system's view and supplies no grammar (Vaswani et al. 2017)."
       - "Hewitt and Manning tested whether 'syntax trees are embedded in a linear transformation of a neural network's word representation space' and found such a transformation for the models they examined (2019)."
@@ -219,6 +267,7 @@ claims:
     claim: "The abandonment of the tree in biological classification, in the theory of justification, in systems of documents, in the logic of classification, and in models of syntax are instances of one result, which is the descriptive and priority theses of Deleuze and Guattari with the slogans removed."
     level: 5
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "Classification: overlapping sets replace exclusive placement (Alexander 1965), and a tree of genus and difference cannot be completed as a tree (Eco 1984, as reported by Paolucci 2021)."
       - "Phylogeny: where genes pass between lineages, 'the history of life cannot properly be represented as a tree' (Doolittle 1999: 2124)."
@@ -236,6 +285,7 @@ claims:
     claim: "Deleuze and Guattari reject the thesis that language is the being behind reality, which they call 'the imperialism of language,' and of the three statements in the trilemma of the linguistic turn they keep publicity and give up constitution and priority."
     level: 0
     status: claimed
+    answers: none
     premises:
       - "Deleuze and Guattari: to find signs on every level of reality 'lays the groundwork for or reinforces the imperialism of language' (1987 [1980]: 65)."
       - "Deleuze and Guattari: 'one can never assign the form of expression the function of simply representing, describing, or averring a corresponding content: there is neither correspondence nor conformity' (86); 'one cannot posit a primacy of expression over content, or content over expression' (87)."
@@ -251,6 +301,7 @@ claims:
     claim: "The strong order-word thesis, that informing is derived from the transmission of orders and has no standing of its own, conflicts with the examples its authors give, because an order, a relay of what was said, and a declaration each have conditions of success that are conditions of truth."
     level: 3
     status: claimed
+    answers: [deleuze-guattari-q2, language-and-truth-q1]
     premises:
       - "Deleuze and Guattari: 'Information is only the strict minimum necessary for the emission, transmission, and observation of orders as commands. One must be just informed enough not to confuse \"Fire!\" with \"Fore!\"' (1987 [1980]: 76)."
       - "An order has been carried out or it has not, and 'Fire!' has been obeyed if and only if the soldier fired."
@@ -266,6 +317,7 @@ claims:
     claim: "From the fourth plateau's own statements it follows that a language model trained only on text has language in what the plateau calls its first determination, and that its statements effect nothing until an assemblage of bodies and institutions takes them up."
     level: 1
     status: claimed
+    answers: deleuze-guattari-q2
     premises:
       - "Deleuze and Guattari: 'The \"first\" language, or rather the first determination of language, is not the trope or metaphor but indirect discourse' (1987 [1980]: 76–77); language 'goes from a second party to a third party, neither of whom has seen' (77)."
       - "A model trained on text alone has only what was said and has seen nothing."
@@ -281,6 +333,7 @@ claims:
     claim: "On December 26, 2026 the dependence recorded in this encyclopedia's ledgers, 138 links among 190 claims with no cycle, was the least connected of its structures, and most of what joined the entries to one another lay outside it, in 280 links in the prose, 91 positions that answer other positions, and 367 recorded objections."
     level: 6
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "A script read the front matter and text of the thirteen entries in the project's files on that date and counted the items under `claims`, `depends_on`, `objections`, and `positions`, and the links from one entry to another."
       - "Of the 190 claims, 105 depended on no other claim, 58 had no link of dependence in either direction, and 35 depended on more than one. Of the 138 links, 37 joined claims in different entries."
@@ -293,6 +346,7 @@ claims:
     claim: "In a body of claims held together by links of dependence, no claim is ordered before another only if every claim depends on every other."
     level: 1
     status: survived
+    answers: deleuze-guattari-q1
     premises:
       - "One claim depends on another when a chain of links of dependence leads from the first to the second. One claim is ordered before another when the second depends on the first and the first does not depend on the second."
       - "The body is held together: for any two claims, a chain of links followed in either direction leads from one to the other."
@@ -304,6 +358,7 @@ claims:
     objections:
       - "Deleuze and Guattari deny that the links among concepts are links of dependence, so the theorem does not reach their own account of concepts. The entry grants this and uses the theorem only against the objection to ordered argument."
       - "A coherentist accepts the one case and denies that it is extreme."
+      - "The one case is wider than the support of each claim by every other at one step. A circle of claims in which each depends on the next is an instance, and Hegel describes philosophy as a circle that closes with itself (section reply). The theorem does not tell against that shape. The entry read sections 15 and 17 of his *Encyclopaedia* in Wallace's translation and no more of him."
       - "Lean 4.34.1 accepts the linked proof file, which states the claim as the theorem no_order_only_if_all_depend. Two sessions of a model of the author's company read the file, and the one that compared it with the claim judged that it says what the claim says. A model of another company (Gemini 4 Carbon) then read the file with its comments removed and reached the same judgment. The claim rests on no quotation, so it meets the project's three conditions for the status checked. The status means that the conclusion follows from the two premises. It does not mean that the links among philosophical claims are links of dependence, and no person outside the project has read the file. The proof uses excluded middle, and the first audit showed that it cannot do without it."
       - "A body of one claim and no links counts as held together, and for it the claim holds emptily."
       - "The entry can name no party who holds that a body of claims joined by dependence lacks order while some claim in it does not depend on some other. The objection that the claim answers was put together by the entry from the texts of Deleuze and Guattari, who deny that concepts are joined by dependence, and a coherentist accepts the one case. Under the project's rule on rewordings a claim that nobody denies stays in the ledger and does not count as progress, whatever its status."
@@ -312,6 +367,7 @@ claims:
     claim: "No account can hold all three of the following: that the links among philosophical claims are reasons, that within an argument reasons are asymmetric, and that no claim is ordered before any other."
     level: 4
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "To give a reason is to offer one claim in support of another."
       - "Within one argument, to offer a premise as a reason for a conclusion is not to offer the conclusion as a reason for the premise."
@@ -327,6 +383,7 @@ claims:
     claim: "The objection that any ordered structure of argument is arborescent, when it is pressed in the name of Deleuze and Guattari, conflicts with three statements of theirs: that there are knots of arborescence in rhizomes, that tracings should be put back on the map, and that all progress is made by and in striated space."
     level: 3
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "Deleuze and Guattari: 'There are knots of arborescence in rhizomes' (1987 [1980]: 20); 'the tracing should always be put back on the map' (13); 'all progress is made by and in striated space' (486)."
       - "The fourth plateau numbers the postulates it rejects, says that Austin's theses 'clearly demonstrate' a conclusion, and lists three consequences in order (77–78)."
@@ -339,20 +396,22 @@ claims:
     claim: "Results about the form of a problem, which say what combinations of commitments the problem allows, are not answers to a problem taken as given, so Deleuze's criticism of ready-made problems does not reach this encyclopedia's cost claims and classifications, and his own example of Abel and Galois is a result of this kind."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Deleuze: 'We are led to believe that problems are given ready-made, and that they disappear in the responses or the solution' (1994 [1968]: 158). The project's editor set the passage beside a printed copy on December 27, 2026 and confirmed it."
-      - "Deleuze calls the work of Abel and Galois 'a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican' (1994 [1968]: 180). The project's editor confirmed the sentence in a printed copy on December 27, 2026, read the passage, and found the entry's account of it right. The page number is from memory and was not separately confirmed."
-      - "Abel and Galois determined from the form of an equation whether a solution by formula is possible."
+      - "Deleuze credits Abel with a method on which the solvability of a problem follows from the form of the problem, writes of it 'This is a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican,' and says in the next lines that the work of Galois confirms the judgment (1994 [1968]: 179–180). The project's editor confirmed the sentence in a printed copy on December 27, 2026. Its page and the lines around it were read from the editor's scan on December 30, 2026."
+      - "Abel and Galois determined from the form of an equation whether a solution by formula is possible. The case the entry uses, the general equation of the fifth degree, is from the history of mathematics and is not named on those two pages."
       - "A cost claim says that several statements cannot be held together, and a classification lists the surviving positions with what each must deny."
     section: reply
     objections:
-      - "Three passages of *Difference and Repetition* that the entry paraphrases, at pages 139, 153, and 167, have not been checked against the book, and the page number of the sentence on Abel and Galois is from memory (deleuze-guattari-p1). The account of that passage has been read against the book by one person, the project's editor."
+      - "Deleuze's sentence is said of Abel, and Galois enters in the next lines as confirming it. The claim's phrase 'his own example of Abel and Galois' joins the two, and the equation of the fifth degree is the entry's illustration."
       - "Abel's question was new, and the trilemmas of this encyclopedia are built from inherited questions. The likeness may hold for the form of the result and fail for the origin of the problem, which is what Deleuze cared about."
       - "For Deleuze a problem is an Idea with its own structure and is not a set of propositions, so a classification of positions may be only what the problem looks like once it has been turned into propositions."
   - id: deleuze-guattari-c13
     claim: "Agreement among language models trained on largely the same text may be redundancy in the sense of the fourth plateau, the repetition of what all were told, so convergence among such models is weaker evidence than the convergence of independent reasoners."
     level: 1
     status: claimed
+    answers: none
     premises:
       - "The method counts convergence as evidence only when the reasoners are independent."
       - "Deleuze and Guattari: 'ordering is redundancy' (1987 [1980]: 75). Speakers who have received the same order-words repeat them."
@@ -365,6 +424,7 @@ claims:
     claim: "A diagram of this encyclopedia's arguments is a map in Deleuze and Guattari's sense only to the extent that its use changes the entries, and a graph generated from the ledgers that changes nothing is a tracing however it is drawn."
     level: 5
     status: claimed
+    answers: none
     premises:
       - "Deleuze and Guattari: 'What distinguishes the map from the tracing is that it is entirely oriented toward an experimentation in contact with the real' (1987 [1980]: 12)."
       - "Deleuze and Guattari: the map is 'open and connectable in all of its dimensions; it is detachable, reversible, susceptible to constant modification', and it 'has multiple entryways, as opposed to the tracing, which always comes back \"to the same\"' (12)."
@@ -378,6 +438,7 @@ claims:
     claim: "The principle that any point of a rhizome can and must be connected to any other does not suffice for a map, because a structure in which everything is connected to everything conveys nothing, and the six principles supply no criterion for selecting connections."
     level: 2
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "Deleuze and Guattari: 'Any point of a rhizome can be connected to anything other, and must be' (1987 [1980]: 7)."
       - "The information in a map lies in which connections are present and which are absent, or in how they differ in strength."
@@ -390,6 +451,7 @@ claims:
     claim: "Of the four theses of the tree model, argument requires only one-way dependence, and requires it only within an argument: a body of argued claims has no root, no exclusive placement, and no structure prior to the arguments made, and its cost claims join statements without ordering them."
     level: 5
     status: claimed
+    answers: deleuze-guattari-q1
     premises:
       - "deleuze-guattari-c17: within an argument the reasons do not run in a circle, so every reason offered in an argument orders its two claims there."
       - "Order within each argument does not give order among the claims of all arguments together: two arguments that run in opposite directions each order their two claims, and together they order nothing."
@@ -406,6 +468,7 @@ claims:
     claim: "No account that finds at least one link among philosophical claims can hold all three of the following: that the links among the claims are reasons, that within an argument no chain of reasons leads from a claim back to itself, and that within no argument is one claim ordered before another."
     level: 4
     status: checked
+    answers: deleuze-guattari-q1
     premises:
       - "A link joins one claim to one claim, and the two may be the same claim. 'The links are reasons' means that wherever a link joins a claim to a claim, some argument offers one of them as a reason for the other, so that where a link joins a claim to itself, some argument offers that claim as a reason for itself."
       - "Within an argument, one claim depends on another when a chain of one or more reasons offered in that argument leads from the second to the first. One claim is ordered before another within the argument when the second depends on the first there and the first does not depend on the second. This is the order of deleuze-guattari-c9, applied to the reasons of one argument."
@@ -424,13 +487,45 @@ claims:
       - "A holist can hold that support is mutual across the whole body of belief. The claim allows this, since it concerns order within an argument, and so it shows less against the holist than the withdrawn wording appeared to."
       - "The second statement is stronger than the asymmetry of a reason and its conclusion. A defender of the rhizome may accept asymmetry and deny that arguments are free of circles."
       - "The entry does not show that the links among concepts must be reasons, which is the statement that *What Is Philosophy?* gives up."
+  - id: deleuze-guattari-c18
+    claim: "The descriptive thesis requires of connection only what William James called the strung-along type, in which every part is joined to every other through intermediaries and no connection has to be immediate or actual, and the first principle of the rhizome, on which any point must be connected to any other, adds a requirement that the thesis does not need and that deleuze-guattari-c15 tells against."
+    level: 5
+    status: claimed
+    answers: deleuze-guattari-q1
+    premises:
+      - "James: in the each-form 'a thing may be connected by intermediary things, with a thing with which it has no immediate or essential connexion. It is thus at all times in many possible connexions which are not necessarily actualized at the moment' (1909: 324)."
+      - "James: 'every part, tho it may not be in actual or immediate connexion, is nevertheless in some possible or mediated connexion, with every other part however remote, through the fact that each part hangs together with its very next neighbors in inextricable interfusion'; this union 'is not a universal co-implication,' and he calls it 'the strung-along type, the type of continuity, contiguity, or concatenation' (325)."
+      - "Deleuze and Guattari: 'Any point of a rhizome can be connected to anything other, and must be' (1987 [1980]: 7)."
+      - "The descriptive thesis denies of a field one or more of the four theses of the tree model (deleuze-guattari-c1, deleuze-guattari-c2). A field can lack a root, exclusive placement, one-way dependence, and a prior arrangement while some of its items are joined only through others."
+    section: james
+    depends_on: [deleuze-guattari-c1, deleuze-guattari-c2, deleuze-guattari-c15]
+    objections:
+      - "'Can be connected' may already state a possibility, and 'must be' may say only that no connection is ruled out beforehand, which is the first objection to deleuze-guattari-c15. On that reading the plateau and James say the same thing, and the claim marks a difference of wording."
+      - "James speaks of the parts of reality and of experience. He does not speak of claims or of a body of knowledge, and the application is the entry's."
+      - "A chain in which each item is joined only to its neighbors has exactly one path between any two points, as a tree has. The strung-along union therefore does not by itself deny the root. James denies it in a separate sentence: 'nothing includes everything, or dominates over everything' (321)."
+      - "The entry read pages 34 and 321 to 328 of James's book and nothing else of his. His account of relations in other works may qualify these passages."
+  - id: deleuze-guattari-c19
+    claim: "In the pages of Voloshinov's *Marxism and the Philosophy of Language* read for this entry, which include the opening of the part that the fourth plateau cites for indirect discourse, a word has referential content together with an evaluative accent and reported speech keeps the referential content of what it reports, so the thesis that informing is derived from the transmission of orders is not taken from those pages."
+    level: 0
+    status: claimed
+    answers: none
+    premises:
+      - "Deleuze and Guattari cite part 3 of the book, pp. 109–200, for 'the importance of indirect discourse' (1987 [1980]: 523, note 5), and take from it the remark that what makes a single word an utterance is 'an extra something' outside linguistic categories (82)."
+      - "Voloshinov: 'Any word used in actual speech possesses not only theme and meaning in the referential, or content, sense of these words, but also value judgment'; 'There is no such thing as word without evaluative accent' (1986 [1929]: 103)."
+      - "Voloshinov: 'Referential meaning is molded by evaluation' (105)."
+      - "Voloshinov: what someone said 'could be disclosed only by way of reporting his words' (115), and reported speech 'is transposed into an authorial context while retaining its own referential content' (116)."
+    section: compliance
+    objections:
+      - "The entry read passages on pp. 86, 96, 103 to 106, 110, and 115 to 117. The plateau cites the whole of part 3, and the later chapters on indirect and quasi-direct discourse may say more (deleuze-guattari-p9)."
+      - "'Referential meaning is molded by evaluation' gives evaluation a priority of a kind, since on that page evaluation decides which meanings come into the speakers' view. A defender can read the strong thesis as this priority and no more, which is the reading recorded under deleuze-guattari-c6."
+      - "The plateau does not say that Voloshinov holds the order-word thesis. It cites him for indirect discourse and for the 'extra something,' so the claim corrects no attribution made by the authors."
 problems:
   - id: deleuze-guattari-p1
     question: "Do the passages of *Difference and Repetition* that this entry quotes or reports (the English preface, p. xvii; pp. 139, 153, 158–159, 167, and 180 of Patton's translation) read as given, and does Deleuze present the work of Abel and Galois as the determination of a problem's conditions of solvability?"
     kind: textual
-    test: "Each quotation set beside the printed page, and the passage on Abel and Galois (about pp. 179–182) read in full. On December 27, 2026 the project's editor set the quotations from pp. xvii, 158, 159, and 180 beside a printed copy and found them right, read the passage on Abel and Galois, and found the entry's account of it and of the sentence in the preface right. Still to do: the passages paraphrased from pp. 139, 153, and 167, and the page number of the sentence cited to p. 180."
+    test: "Each quotation set beside the printed page, and the passage on Abel and Galois (about pp. 179–182) read in full. On December 27, 2026 the project's editor set the quotations from pp. xvii, 158, 159, and 180 beside a printed copy and found them right, read the passage on Abel and Galois, and found the entry's account of it and of the sentence in the preface right. On December 30, 2026 the editor scanned pp. 139, 153, 167, and 180, and another session of the project read the images. The three paraphrases are right, and the sentence is on p. 180. It is said of Abel, and the next lines say that Galois confirms the judgment. The passage begins at the foot of p. 179 and does not name the equation of the fifth degree, which the entry now gives as its own illustration. No wording or page number needed correcting."
     bears_on: [deleuze-guattari-c12]
-    status: open
+    status: solved
   - id: deleuze-guattari-p2
     question: "Can deleuze-guattari-c9 and deleuze-guattari-c17 be stated formally so that the formal statements say what the claims say?"
     kind: theorem
@@ -473,6 +568,116 @@ problems:
     test: "For a set of claims graded by how common, rare, or contested they are in a large body of text, the rate of agreement among models from at least two laboratories, compared across the grades."
     bears_on: [deleuze-guattari-c13]
     status: open
+  - id: deleuze-guattari-p9
+    question: "Do the works on which the two plateaus rely for the order-word and for the remark about the East (Voloshinov's *Marxism and the Philosophy of Language*, part 3; Canetti's *Crowds and Power*, pp. 303–333; Haudricourt's articles of 1962 and 1964) say what the plateaus take from them?"
+    kind: textual
+    test: "Each work read at the pages the plateaus cite, and each statement the plateaus attribute to it set beside its text: for Voloshinov, that indirect discourse has the importance the fourth plateau gives it; for Canetti, that an order leaves a sting that is relieved by passing the order on; for Haudricourt, the contrast between the cultivation of grain and of tubers and the contrast of moralities drawn from it."
+    bears_on: [deleuze-guattari-c6, deleuze-guattari-c19]
+    findings: "December 29, 2026: passages of Voloshinov's book were read in the 1986 printing of Matejka and Titunik's translation, at pp. 86, 96, 103 to 106, 110, and 115 to 117. The 'extra something' that the plateau quotes is at p. 110, as its note says. The pages read treat the forms of reported speech as a record of how a society receives the speech of others, and they give a word a referential content together with an evaluative accent. The section compliance reports this with page numbers that a reader can check in that printing, and deleuze-guattari-c19 states the entry's conclusion. Limits: the later chapters of part 3 were not read, and nothing of Canetti or of Haudricourt was read."
+    status: open
+traditions:
+  - name: "Porphyry's tree of genus and species, its medieval drawing, and Llull's trees of the sciences"
+    family: [greek-hellenistic, medieval-latin]
+    standing: included
+    question: deleuze-guattari-q1
+    meets: [answer]
+    where: "section porphyry-to-chomsky; section tree-theses. The entry describes these from general knowledge. No text of Porphyry, of the medieval logicians, or of Llull was read."
+  - name: "Bacon's division of learning, Descartes's tree of philosophy, and d'Alembert's Preliminary Discourse"
+    family: early-modern
+    standing: included
+    question: deleuze-guattari-q1
+    meets: [answer, argument]
+    where: "section porphyry-to-chomsky; section encyclopedie. D'Alembert's sentences were matched against a translation. Descartes is quoted from memory, and Bacon is described from general knowledge."
+  - name: "William James's pluralism"
+    family: pragmatism
+    standing: included
+    question: deleuze-guattari-q1
+    meets: [answer, condition, argument]
+    where: "section james; section reply; deleuze-guattari-c18; condition deleuze-guattari-q1.2, which he rejects for the parts of reality"
+  - name: "Voloshinov on evaluation and reported speech"
+    family: marxism
+    standing: included
+    question: deleuze-guattari-q2
+    meets: [answer]
+    where: "section order-words; section compliance; deleuze-guattari-c19"
+  - name: "Deleuze and Guattari, with Hjelmslev, Benveniste, and Ducrot as they report them, Eco as Paolucci reports him, and Badiou's objection"
+    family: structuralism
+    standing: included
+    question: [deleuze-guattari-q1, deleuze-guattari-q2]
+    meets: [answer, condition, argument]
+    where: "section principles; section order-words; section content-expression; section classification; section badiou; condition deleuze-guattari-q1.1, which the two authors reject for concepts"
+  - name: "Sellars, Neurath, Quine, and Sosa on justification; Chomsky on syntax; Austin and Searle on speech acts"
+    family: analytic
+    standing: included
+    question: [deleuze-guattari-q1, deleuze-guattari-q2]
+    meets: [answer, argument]
+    where: "section justification; section porphyry-to-chomsky; section incorporeal. Only the sentence of Sellars was matched against his text. The others are described from general knowledge or as the fourth plateau reports them."
+  - name: "Work outside philosophy that gave up the tree: Alexander on classification, Darwin and Doolittle on descent, Berners-Lee and Barabási and Albert on documents and networks, Hewitt and Manning on syntax in language models"
+    family: other
+    standing: included
+    question: deleuze-guattari-q1
+    meets: [answer, argument]
+    where: "section classification; section tree-of-life; section hypertext; section syntax; deleuze-guattari-c3; deleuze-guattari-c4"
+  - name: "Huayan Buddhism (Fazang)"
+    family: buddhist
+    standing: not_examined
+    reason: "Nothing was read. The introduction says that 'Buddha's tree itself becomes a rhizome' (20), and the entry has not set the remark against any Buddhist text. The project's check of traditions named Fazang as the author to read first, for deleuze-guattari-q1, deleuze-guattari-c9, and deleuze-guattari-c16."
+  - name: "The Jain doctrine of standpoints"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. The project's check of traditions named it as bearing on the second thesis of the tree model, exclusive placement, and so on deleuze-guattari-q1."
+  - name: "The categories of Nyāya and Vaiśeṣika"
+    family: indian
+    standing: not_examined
+    reason: "Nothing was read. The project's check of traditions named them as a classification to set beside Porphyry's, for deleuze-guattari-q1."
+  - name: "Chinese classified encyclopedias and correlative classification; François Jullien's account of Chinese thought"
+    family: chinese
+    standing: not_examined
+    reason: "Nothing was read. The introduction's remark about the East (18 to 20) has not been set against any Chinese text. To read first, for deleuze-guattari-q1: a classified encyclopedia in translation or a study of one, and Jullien together with his critics."
+  - name: "Rae Langton and Judith Butler on speech, authority, and silencing"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. Both write on what a speech act needs in order to take effect, which is the subject of the section compliance. To read first, for deleuze-guattari-q2: Langton, 'Speech Acts and Unspeakable Acts' (1993); Butler, Excitable Speech (1997)."
+  - name: "Feminist criticism of 'becoming-woman' (Alice Jardine)"
+    family: feminist
+    standing: not_examined
+    reason: "Nothing was read. The criticism concerns the tenth plateau, which the entry does not treat. To read first: Jardine, Gynesis (1985)."
+  - name: "Édouard Glissant's Poetics of Relation"
+    family: [americas, african]
+    standing: not_examined
+    reason: "Nothing was read. The project's check of traditions named it as a use of the rhizome outside Europe, for deleuze-guattari-q1 and deleuze-guattari-c15."
+  - name: "Eduardo Viveiros de Castro's Cannibal Metaphysics"
+    family: americas
+    standing: not_examined
+    reason: "Nothing was read. The project's check of traditions named it as a use of the two authors' work on Amazonian thought. To read it for deleuze-guattari-q1."
+  - name: "The page of the printed Talmud, and the rabbinic rule about earlier and later in the Torah"
+    family: islamic-jewish
+    standing: not_examined
+    reason: "Nothing was read. The project's check of traditions judged from general knowledge that this belongs to the history told in the section hypertext and meets no test. Under the rule that judgment needs the texts."
+  - name: "Kant on the system of knowledge, and Hegel on philosophy as a circle"
+    family: german-idealism
+    standing: not_examined
+    reason: "Of Kant the entry uses one passage in paraphrase (A832–833/B860–861), and of Hegel it read sections 15 and 17 of the Encyclopaedia in Wallace's translation, which the section reply quotes. That is too little to apply the tests. To read first, for deleuze-guattari-q1: the Architectonic of Pure Reason in full, and Hegel's introduction to the Encyclopaedia with the last chapter of the Science of Logic."
+  - name: "Peirce on continuity"
+    family: pragmatism
+    standing: not_examined
+    reason: "Nothing was read. James says that his strung-along union may be called 'the synechistic type' (1909: 325), which is Peirce's word. It bears on deleuze-guattari-q1."
+  - name: "Recent analytic work on metaphysical grounding and on whether dependence must run one way and must end somewhere"
+    family: analytic
+    standing: not_examined
+    reason: "Nothing was read. It bears on deleuze-guattari-q1 and on deleuze-guattari-c9, deleuze-guattari-c16, and deleuze-guattari-c17, and it is the first place to look for someone who denies them. To read first: Bliss and Priest (eds.), Reality and Its Structure (2018)."
+  - name: "The hermeneutic circle in Heidegger and Gadamer"
+    family: phenomenology
+    standing: not_examined
+    reason: "Nothing was read for this entry. The entries on historicism and on truth discuss Gadamer. It bears on deleuze-guattari-q1."
+  - name: "The philosophers from whom Deleuze and Guattari took most: Spinoza, Leibniz, Nietzsche, Bergson, and Marx"
+    family: [early-modern, nineteenth-century, marxism]
+    standing: not_examined
+    reason: "Not read for this entry, and left aside on purpose. The entry tests two theses of two plateaus against later work and does not trace them to the authors' sources. Hjelmslev, Benveniste, and the Stoics appear only as the plateaus report them, and the sources of the order-word are the subject of deleuze-guattari-p9."
+  - name: "Japanese and Korean philosophy; African philosophy; the ancient Near East and its scriptures"
+    family: [japanese-korean, african, ancient-near-east]
+    standing: not_examined
+    reason: "Nothing was read, and the project's check of traditions named no candidate."
 ---
 
 Gilles Deleuze and Félix Guattari opened *A Thousand Plateaus* (1980) with an attack on a picture of knowledge. On that picture knowledge has the shape of a tree. It grows from one root, divides by ordered branchings, and gives each thing one place. They held that the picture had "dominated Western reality and all of Western thought, from botany to biology and anatomy, but also gnosiology, theology, ontology, all of philosophy" (1987 [1980]: 18). Against it they set the rhizome, the underground stem of plants such as couch grass, which spreads sideways, has no trunk, and grows again from any piece of itself.
@@ -576,15 +781,27 @@ Three theses can be separated in what remains.
 
 **The entry reads Deleuze and Guattari as holding these three, and as not holding either that hierarchies are unreal or that networks are good.** The slogans express a preference, and the surrounding sentences limit it. This reading decides how their position bears on the method of the present encyclopedia, a question taken up [below](#project).
 
+### An earlier pluralism: William James {#james}
+
+The descriptive thesis had been stated, with arguments, some seventy years before the plateau. William James gave the Hibbert Lectures at Manchester College, Oxford, in 1908 and published them as *A Pluralistic Universe* (1909). A search of the text of *A Thousand Plateaus* does not find his name. The introduction ends by praising English and American literature for knowing how to "establish a logic of the AND" (25), and James had written that on the pluralist view "the word 'and' trails along after every sentence" (1909: 321).
+
+James contrasts two forms in which the world might exist. In the "all-form," which he ascribes to the absolute idealists, "the parts are essentially and eternally co-implicated." In the "each-form," "a thing may be connected by intermediary things, with a thing with which it has no immediate or essential connexion" (324). He holds that the each-form "is logically as acceptable and empirically as probable as the all-form" (34), and he describes it in terms close to the plateau's: "Things are 'with' one another in many ways, but nothing includes everything, or dominates over everything. The word 'and' trails along after every sentence. Something always escapes" (321).
+
+Set beside the [four theses](#tree-theses) of the tree model, this denies the root, since nothing includes or dominates everything, and it denies a prior structure, since a thing "can either take up or drop another thing" without losing its identity (323). On dependence James goes further than the anti-foundationalists discussed [below](#justification). Pluralism, he says, "means only that the sundry parts of reality may be externally related" (321). On his account a part need not depend, for what it is, on the parts to which it is joined.
+
+On one point James asks for less than the plateau does. The first principle of the rhizome says that any point "can be connected to anything other, and must be" (7). In James's world every part "is nevertheless in some possible or mediated connexion, with every other part however remote," because each part "hangs together with its very next neighbors," and he adds that this union "is not a universal co-implication." He calls it "the strung-along type, the type of continuity, contiguity, or concatenation" (325). A thing is "at all times in many possible connexions which are not necessarily actualized at the moment" (324). **The entry claims that the descriptive thesis needs only connection of this kind, in which every part is joined to every other through intermediaries and no connection has to be immediate or actual, and that the plateau's "must be" adds a requirement that the thesis does not need and that the objection from selection, made [below](#selection), tells against.**
+
+The comparison has limits. James speaks of the parts of reality and of experience, and the application to a body of knowledge is the entry's. A chain in which each item is joined only to its neighbors has exactly one path between any two of its points, as a tree has, so the strung-along union does not by itself deny the root. What denies it is his separate statement that nothing dominates everything. The pages read for this entry, 34 and 321 to 328, contain no counterpart of the priority thesis. James also presents as a hypothesis what the plateau asserts: "This world may, in the last resort, be a block-universe; but on the other hand it may be a universe only strung-along, not rounded in and closed" (328). The plateau arrives at what it calls "the magic formula we all seek—PLURALISM = MONISM" (20), where James sets the two out as a "plain alternative" (326).
+
 ### The image of thought {#image-of-thought}
 
 In *Difference and Repetition* Deleuze argues that philosophy, when it claims to begin without presuppositions, presupposes a picture of what thinking is. The picture has eight parts, which he calls postulates (1994 [1968]: 167). Thinking is supposed to have a natural affinity with the truth and the thinker a natural good will. The faculties are supposed to agree with one another on a common object, and the model of their exercise is recognition, as when one says "this is a table." Thought fails only by error, which is taking the false for the true. Truth belongs to propositions, by way of what they designate. Problems are defined by their solutions, and learning is a passage to knowledge, which is the result that counts.
 
-Against each of these he sets a counter-claim. Thought, he holds, does not begin from good will. It begins when something forces it, an encounter with what cannot be recognized (139). Its ordinary failure is not error. What teachers find in students' work, he says, is seldom a false statement and far more often remarks without interest or importance and problems badly posed (153). And problems are not questions handed down with their answers withheld:
+Against each of these he sets a counter-claim. Thought, he holds, does not begin from good will. It begins when something forces it, an encounter with what cannot be recognized (139). Its ordinary failure is not error. What teachers find in students' work, he says, apart from exercises in which a fixed result has to be produced, is seldom a false statement and far more often remarks without interest or importance and problems badly posed (153). And problems are not questions handed down with their answers withheld:
 
 > We are led to believe that problems are given ready-made, and that they disappear in the responses or the solution. […] According to this infantile prejudice, the master sets a problem, our task is to solve it, and the result is accredited true or false by a powerful authority. (158)
 
-A problem, on his account, is a structure with its own conditions, and "a solution always has the truth it deserves according to the problem to which it is a response" (159). His example of a problem treated properly comes from mathematics. Before Abel, mathematicians looked for a formula that would solve the general equation of the fifth degree. Abel asked what in the form of an equation determines whether such a formula can exist, and Galois gave the answer a general shape. Deleuze calls this "a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican" (180).
+A problem, on his account, is a structure with its own conditions, and "a solution always has the truth it deserves according to the problem to which it is a response" (159). His example of a problem treated properly comes from mathematics (179–180). He credits Abel with a method on which the solvability of a problem follows from the form of the problem, and writes of it: "This is a radical reversal in the problem-solution relation, a more considerable revolution than the Copernican" (180). The next lines say that the work of Galois confirms the judgment. Those pages do not name the case that the entry has in mind, which comes from the history of mathematics. Before Abel, mathematicians looked for a formula that would solve the general equation of the fifth degree. Abel asked what in the form of an equation determines whether such a formula can exist, and Galois gave the answer a general shape.
 
 *What Is Philosophy?* draws the consequence for philosophy as a discipline. "Philosophy is the art of forming, inventing, and fabricating concepts" (1994 [1991]: 2). A concept is not a statement: "the concept is not discursive, and philosophy is not a discursive formation, because it does not link propositions together" (22). Its success is not measured by truth. "Philosophy does not consist in knowing and is not inspired by truth. Rather, it is categories like Interesting, Remarkable, or Important that determine success or failure" (82). Discussion contributes nothing to it, since "the best one can say about discussions is that they take things no farther, since the participants never talk about the same thing" (28). Logic, which "wants to turn the concept into a function" (135), is its rival.
 
@@ -654,6 +871,8 @@ A second claim concerns where statements come from. Language, they write, "does 
 
 It follows that speech does not originate in the individual who speaks. "There is no individual enunciation. There is not even a subject of enunciation" (79). What speaks is a "collective assemblage of enunciation," an arrangement of established statements, roles, and acts, and the clearest evidence for it is free indirect discourse, in which a narrator's sentence carries the words of a character without marking them, so that there are "all the voices present within a single voice" (80).
 
+The plateau names two sources for these claims. For indirect discourse a note cites the third part of V. N. Voloshinov's *Marxism and the Philosophy of Language* (1929), which the French edition used by the authors attributed to Mikhail Bakhtin (523, note 5), and the text takes from Voloshinov the remark that linguistic categories leave out the "extra something" that makes a single word a complete utterance (82). For the command another note cites Elias Canetti's *Crowds and Power*. In the plateau's report, Canetti "hypothesizes that an order inflicts a kind of sting on the soul," which can be relieved only by passing the order on (525, note 17), and a later page reads: "Following Canetti's suggestions, we may begin from the following pragmatic situation: the order-word is a death sentence" (107). The entry has read parts of Voloshinov's book, which are used [below](#compliance), and nothing of Canetti's.
+
 ### Incorporeal transformations {#incorporeal}
 
 What an order-word does is described with a term from the Stoics. A judge's sentence is the example, taken from the linguist Oswald Ducrot. The crime and the punishment are things that happen to bodies. "But the transformation of the accused into a convict is a pure instantaneous act or incorporeal attribute that is the expressed of the judge's sentence" (80–81). Coming of age, retirement, the declaration of a general mobilization, and the moment at which the passengers of a hijacked plane become hostages are of the same kind. Each is "recognizable by its instantaneousness, its immediacy, by the simultaneity of the statement expressing the transformation and the effect the transformation produces; that is why order-words are precisely dated" (81). The plateau's title is such a date. On November 20, 1923, in the account by J. K. Galbraith that they quote, the old German mark "was declared to be no longer money" and a new currency was put in its place, which ended the inflation.
@@ -700,6 +919,8 @@ The argument applies again at each of their own steps. Hearsay is the passing on
 **The entry claims that the order-word thesis cannot place truth among the derivative effects of language, because orders, relays, and declarations each have conditions of success that are conditions of truth.** Deleuze and Guattari could reply that conditions of fulfillment are not truth in the sense they reject, which is the conformity of a statement to a state of things that it resembles. They write of statements that have "a development without resemblance" (88) to the bodies they concern. The reply changes the subject. No account of truth discussed in the entry on [truth](truth#accounts) requires resemblance, and the argument needs only that statements have conditions under which they are right, which their examples supply.
 
 The inference from Benveniste's bee has a gap of the same kind. His observation shows that human language can do what the bee's code cannot: it can pass on what was only heard. The conclusion drawn is that language "necessarily goes from a second party to a third party, neither of whom has seen." The premise establishes a capacity, and the conclusion asserts a necessity and drops the capacity that the bee does have, which is to tell what one has seen. Human speakers have both. A speaker who reports what she saw does something that a relay cannot do, and the difference between the two is the subject of the next section.
+
+The plateau's source for indirect discourse does not take this step. Voloshinov holds that every utterance carries a judgment of value. "There is no such thing as word without evaluative accent" (1986 [1929]: 103). He calls the separation of referential meaning from evaluation "totally inadmissible" and writes: "Referential meaning is molded by evaluation" (105). This is the weak form of the thesis, stated half a century before the plateau. The word as he describes it nevertheless has both sides at once. It "possesses not only theme and meaning in the referential, or content, sense of these words, but also value judgment" (103). Reported speech, the subject of the part of his book that the plateau cites, is "transposed into an authorial context while retaining its own referential content" (116), and what someone said "could be disclosed only by way of reporting his words" (115), so that a report answers to what was said. The forms of reported speech are for him "an objective document" of how a society receives the speech of others (117). **The entry claims that the strong thesis is not taken from this source: in the pages read, a word has a referential content together with its evaluative accent, and reported speech keeps the referential content of what it reports.** The entry read the opening of the part that the plateau cites and some earlier pages, and the later chapters may say more.
 
 The weak form survives, and it corrects something in this encyclopedia. The entry on language and truth proposes that what language contributes is [inheritance](language-and-truth#assessment): each speaker knows most of what she knows by testimony. Deleuze and Guattari's observation is that what is inherited comes as what one is to say. It arrives with an obligation attached and is passed on because it was received, whether or not anyone along the way checked it. An account of inheritance that describes only the transmission of information leaves out the transmission of orders, and with it the reason why a community can hand on falsehoods as reliably as truths.
 
@@ -765,7 +986,9 @@ Three things follow about shape. The recorded dependence is not a tree, since th
 
 ### What argument cannot give up {#reply}
 
-*On order.* Take any finite collection of items and any relation of dependence among them, with loops allowed. The collection divides in exactly one way into groups whose members all depend on one another, directly or through other members, and if each group is treated as a single item, the relation among the groups contains no loop. This is an elementary theorem about directed graphs. Its bearing is that wherever the links are links of dependence, any two items are related in one of three ways. They may belong to the same group, and then each depends on the other. They may belong to different groups of which one depends on the other, and then they are ordered. Or no chain of dependence may lead from either to the other. Now suppose that the collection hangs together, in the sense that some chain of links, followed in either direction, leads from any item to any other. If it has more than one group, some link joins two different groups, and the items it joins are ordered. **The entry claims, as a consequence, that a body of claims held together by links of dependence can lack order altogether in only one case, the case in which every claim depends on every other.** That case is the extreme form of the coherence picture of justification, and Deleuze and Guattari do not want it.
+*On order.* Take any finite collection of items and any relation of dependence among them, with loops allowed. The collection divides in exactly one way into groups whose members all depend on one another, directly or through other members, and if each group is treated as a single item, the relation among the groups contains no loop. This is an elementary theorem about directed graphs. Its bearing is that wherever the links are links of dependence, any two items are related in one of three ways. They may belong to the same group, and then each depends on the other. They may belong to different groups of which one depends on the other, and then they are ordered. Or no chain of dependence may lead from either to the other. Now suppose that the collection hangs together, in the sense that some chain of links, followed in either direction, leads from any item to any other. If it has more than one group, some link joins two different groups, and the items it joins are ordered. **The entry claims, as a consequence, that a body of claims held together by links of dependence can lack order altogether in only one case, the case in which every claim depends on every other.**
+
+The case is wider than it sounds, because dependence here runs through chains. A circle of claims in which each rests on the next is an instance of it, with no more links than claims. Hegel describes philosophy in such terms in the *Encyclopaedia*. The point of view from which philosophy starts "must in the course of the science be converted to a result," so that philosophy "exhibits the appearance of a circle which closes with itself, and has no beginning in the same way as the other sciences have" (1892 [1830]: §17), and the whole "resembles a circle of circles" (§15). The monism that James opposed, in which "the parts are essentially and eternally co-implicated" (1909: 324), has the same shape for the parts of reality, and the coherence picture of justification has it for beliefs when it is taken to its limit. The theorem tells against none of them. It says that an account on which the links are links of dependence has to choose between order somewhere in the body and mutual dependence throughout. Deleuze and Guattari want neither. They avoid the choice as James [did](#james), by holding that what joins the items need not be dependence.
 
 Nor can the first principle of the rhizome be met by links of support. Consider three statements about an account that finds any links at all among philosophical claims: that the links are reasons; that within any one argument the reasons do not run in a circle, so that no chain of reasons leads from a claim back to itself; and that within no argument is one claim ordered before another. **The entry claims that no such account can hold all three.** *What Is Philosophy?* gives up the first, for concepts, which "resonate rather than cohere or correspond," and this encyclopedia gives up the third.
 
@@ -773,7 +996,7 @@ The first version of this entry stated the claim more loosely, with reasons said
 
 Deleuze and Guattari's own critical writing gives up neither of the first two. The fourth plateau numbers the postulates it rejects, says that Austin's theses "clearly demonstrate" a conclusion, and lists three consequences in order (1987 [1980]: 77–78). That is no inconsistency on the reading given [above](#not-a-dualism), since they allow knots of arborescence, ask that tracings be put back on the map and not destroyed, and write that "all progress is made by and in striated space." **The entry claims that the third part of the objection, when it is pressed in their name against any ordered structure of argument, conflicts with these three statements of theirs.** In that sentence progress is contrasted with becoming, which is what they care about more, so the statement is a concession and not an endorsement. For a project that aims at progress the concession is enough.
 
-*On problems.* Several of the kinds of result that the ledger records are not answers. A claim that no view can hold several named things together, a claim that two disputes are one, and the outcome that the method calls classification, in which the surviving positions are listed with what each must deny, are results about the form of a problem. They state which combinations of commitments the problem allows. Deleuze's example of a problem rightly treated is of this kind. Abel and Galois did not find the formula for the equation of the fifth degree. They determined from the form of the problem which solutions are possible. **The entry claims that the first two parts of the objection do not reach results of this kind, and that Deleuze's own paradigm is one of them.**
+*On problems.* Several of the kinds of result that the ledger records are not answers. A claim that no view can hold several named things together, a claim that two disputes are one, and the outcome that the method calls classification, in which the surviving positions are listed with what each must deny, are results about the form of a problem. They state which combinations of commitments the problem allows. Deleuze's example of a problem rightly treated is of this kind. Abel and Galois did not find the formula for the equation of the fifth degree. They determined from the form of the problem whether a solution by formula is possible, and that is what Deleuze praises in Abel. **The entry claims that the first two parts of the objection do not reach results of this kind, and that Deleuze's own paradigm is one of them.**
 
 Part of the second objection stands. The list of questions is inherited, and nothing in the method produces a new problem. On Deleuze's account thought begins from an encounter with something that cannot be recognized, and the arrival of language models is such an encounter for the philosophy of language and mind. The results in this encyclopedia that are least like exercises are those in which the machine changes the form of an old problem, as when a system that has only text makes it possible to ask what can be learned from text alone. The method essay calls its list a first draft, and it would be consistent with the essay to say that the list is expected to change as problems are restated. The entry on [historicism](historicism#conditions) reaches a related conclusion from Gadamer, that a problem arises for anyone who holds certain commitments and that the commitments have a history.
 
@@ -819,6 +1042,8 @@ Sokal and Bricmont (1998) included Deleuze and Guattari among the authors whom t
 
 The conjecture about gene transfer was confirmed, as reported [above](#tree-of-life). The reference to acentered automata is to a real mathematical result, correctly described. The statement that "the brain itself is much more a grass than a tree" (15) is half right. No neuron commands the rest and the connections among neurons run in loops, but the sensory and motor systems of the brain are organized in levels. The statement that "short-term memory is of the rhizome or diagram type, and long-term memory is arborescent and centralized" (16) corresponds to nothing that the entry can find in the psychology of memory. The remarks on the trees of the West and the rhizomes of the East and of America are generalizations about cultures, and the authors half withdraw them in the same passage: "Of course it is all too easy to depict an Orient of rhizomes and immanence" (19).
 
+The passage on the East is where the introduction looks outside Europe and America for its model, and it is thinly supported. It asks, "Does not the East, Oceania in particular, offer something like a rhizomatic model opposed in every respect to the Western model of the tree?" and calls transcendence "a specifically European disease" (18). Its sources are two articles by the ethnologist André Haudricourt on the cultivation of grain and of tubers (520, note 16) and a page of Henry Miller. Two pages later the authors write that "Buddha's tree itself becomes a rhizome," and then that "we are on the wrong track with all these geographical distributions. An impasse. So much the better" (20). The entry has not set the remark against any Buddhist, Indian, or Chinese text, and it has not read Haudricourt. Whether those traditions contain a worked-out model of the kind the passage imagines, or a tree as strict as Porphyry's, is a question for works that the entry's record of traditions lists as not examined.
+
 The argument of the introduction does not rest on the weaker items. The objection shows that the descriptive thesis has to be established by the fields concerned, as the entry has tried to do, and cannot be taken on the authors' word.
 
 ### Networks and power {#network-power}
@@ -842,12 +1067,23 @@ The verdicts reached in the preceding sections are these.
 | The things said to be trees are not trees (the descriptive thesis) | Holds in each field examined, with a different thesis of the tree model failing in each |
 | Hierarchy is a product of processes that have none (the priority thesis) | Holds where it has been tested, in the growth of the Web and in the sentence structure found in language models. Unproved as a general claim, and better not made as one |
 | Make maps, and put tracings back on the map (the method) | Sound. It yields a test that can be applied to a diagram |
+| Every part is joined to every other through intermediaries, and no connection has to be immediate or actual (James's form of the first principle) | Enough for the descriptive thesis, and not open to the objection from selection |
 | Networks free and hierarchies bind | False, and not the authors' view |
 | Language does not form bodies or things | Holds, and agrees with the entries here on language |
 | Every statement has a force and a social condition that its content does not explain (the weak order-word thesis) | Holds |
 | Informing is derived from ordering (the strong order-word thesis) | Fails, by the argument from compliance |
 | The products of philosophy are not propositions, and argument about them contributes nothing | Not established. Their own critical writing argues, and in order |
 | A philosophy can fail by being unimportant though true | Holds. The method of this encyclopedia has no check for it |
+
+### The two questions and their conditions {#two-questions}
+
+The ledger records the two questions on which the entry works, each with the commitments under which it arises.
+
+The first is whether a body of knowledge has the shape of a tree. It arises for a reader who holds three things together: that the claims of the body are joined by links of dependence, that these links hold the body together, and that nothing in it serves as a root. By the theorem on order stated [above](#reply), the first two leave a choice between order somewhere in the body and the dependence of every claim on every other. The tree was the usual way of having order, and the third commitment removes its root, so what is left to decide is which of the [four theses](#tree-theses) survive. A reader who rejects the first commitment, as Deleuze and Guattari do for concepts, or who holds with James that what joins the parts need not be dependence, and so rejects the second, is left with a question about connection alone, which the descriptive thesis answers. A reader who rejects the second because the body falls into separate parts may find a tree in each part. A reader who rejects the third has Descartes's tree.
+
+The entry judges the three commitments to be disputed among those who have written on the structure of justification since 1950. Its evidence is the debate described [above](#justification), in which foundationalists reject the third, and it has no survey to cite. The question has gone on being asked in the sense that the introduction gave it, by Eco in 1984, as Paolucci reports him, and by Paolucci in 2021, among the works used here. The project works on it because its ledger, its layers of questions, and its map each assume an answer. The entry's claims about syntax and about other fields are recorded as bearing on it, because the plateau asserts its theses of fields in general, and a general thesis is tested by its instances.
+
+The second is whether the passing on of orders and of what others have said is the first function of language, with informing derived from it. It arises from three commitments: that every statement is an act with a force that its content does not explain, that much of what a speaker says was received from other speakers, and that a statement can be right or wrong about how things are. The three do not conflict. They leave open which of them is to be explained from which, and the plateau's answer is that the third is derived from the first two. A reader who rejects the first, and takes the giving of information to be what language is for, has no such question. The plateau presents that as the common view of the linguistics of its time (75), and on that evidence alone the entry records the commitments as disputed among linguists and philosophers of language who have written on speech acts since Austin. Whether the question is still asked in the plateau's sense the entry cannot say, since the two recent papers that apply the order-word to language models were read only as abstracts. The project works on it because the answer bears on the question of the entry on [language and truth](language-and-truth), whether truth is something that language produces.
 
 ### Order without a center {#local-trees}
 
@@ -889,11 +1125,11 @@ The multiplicity, described [above](#principles) as relational identity without 
 
 Several matters are left open, and the ledger lists those for which a test can be stated.
 
-The entry's quotations from *Difference and Repetition* were written from memory and from search excerpts. The project's editor has since set them beside a printed copy and found them right, and has read the passage on Abel and Galois, on which one of the entry's claims depends, and found the entry's account of it right. Three passages that the entry paraphrases, at pages 139, 153, and 167, have not been checked, and the page number given for the sentence on Abel and Galois is from memory.
-
 The introduction was first published separately in 1976, and the 1980 text differs from it. Whether the passages that qualify the opposition of tree and rhizome, on which the entry's reading depends, were present in 1976 has not been checked. If they were added, the reading describes the authors' second thoughts.
 
 The theorem about order and the three-statement claim have been written out for a proof checker. In a first audit, two sessions of a model from the same company as the author read the file, and the one that compared it with the claims judged that the formal statement of the theorem says what the claim says and that the three-statement claim was weaker than it was worded, which led to the rewording reported [above](#reply). A model of another company, Gemini 4 Carbon, then read the file with its comments removed and judged that the formal statements say what the theorem and the reworded claim say. The records of both audits are in the project's repository, and both claims now have the status "checked." The status means that the proof checker accepts the proofs and that a model of another company judged the formal statements to say what the claims say. It does not mean that the premises hold of philosophy: the theorem assumes that claims are joined by links of dependence, and the three-statement claim shows only that its three statements cannot be held together. No person outside the project has read the file. Both claims were then attacked by models of two companies. No objection was raised to the theorem, which now has the status "survived." The attack on the three-statement claim found no fault in its proof and two in its wording, which the ledger reports. One premise could be read so that an account whose only link joins a claim to itself escaped. That premise has been made more exact and read again against the proof by the same outside model. And the claim does not reach an account whose links join three or more claims at once and no two of them, which is a limit of the claim and stands in the ledger as an objection. The project's rule on rewordings asks who still denies a claim as it is now worded. The entry can name no one for either of these two, so by that rule neither counts as progress, and the ledger says so. Their use is local: they show what the objection to ordered argument would have to hold, and nobody was found who holds it.
+
+The entry's record of traditions lists what was not read, and some of it bears on claims made above. The introduction's remark about the East has not been set against any Buddhist, Indian, or Chinese text. Canetti's chapter on the command, on which the plateau relies for what an order does to the one who receives it, was not read, and of Voloshinov's book only the pages cited. The philosophers from whom Deleuze and Guattari took most, among them Spinoza, Nietzsche, and Bergson, were left aside on purpose, because the entry tests two theses of two plateaus against later work and does not trace them to their sources. A reader who holds that the theses cannot be understood apart from those sources will find the reading given here too thin. The recent work in analytic philosophy on whether dependence must run one way and must end somewhere was not read either, and the theorem on order and the claim about order within an argument would have to be set against it before anyone could say who denies them.
 
 Whether the trees recovered from language models are used by the models in producing text, or are only recoverable from them, is an experimental question on which the priority thesis partly depends. If the trees are not used, the case shows that hierarchy can be read off a process without hierarchy and does not show that the process produces it.
 
@@ -915,6 +1151,7 @@ One further question has no test and is not in the ledger. A claim can be checke
 - Benveniste, Émile, 1971 [1966], *Problems in General Linguistics*, Mary Elizabeth Meek (trans.), Coral Gables, FL: University of Miami Press. ("Animal Communication and Human Language," first published 1952, is at pp. 49–54.)
 - Berners-Lee, Tim, 1989, "Information Management: A Proposal," Geneva: CERN, March 1989, revised May 1990.
 - Boltanski, Luc, and Ève Chiapello, 2005 [1999], *The New Spirit of Capitalism*, Gregory Elliott (trans.), London: Verso.
+- Canetti, Elias, 1963 [1960], *Crowds and Power*, Carol Stewart (trans.), New York: Viking Press. Not read for this entry. Cited as Deleuze and Guattari cite it.
 - Chomsky, Noam, 1957, *Syntactic Structures*, The Hague: Mouton.
 - d'Alembert, Jean Le Rond, 1995 [1751], *Preliminary Discourse to the Encyclopedia of Diderot*, Richard N. Schwab (trans.), Chicago: University of Chicago Press. Translation first published 1963.
 - Darwin, Charles, 1859, *On the Origin of Species by Means of Natural Selection*, London: John Murray.
@@ -938,10 +1175,13 @@ One further question has no test and is not in the ledger. A claim can be checke
 - Galloway, Alexander R., 2004, *Protocol: How Control Exists after Decentralization*, Cambridge, MA: MIT Press. doi:10.7551/mitpress/5658.001.0001
 - Gastaldi, Juan Luis, 2021, "Why Can Computers Understand Natural Language? The Structuralist Image of Language Behind Word Embeddings," *Philosophy & Technology*, 34(1): 149–214. doi:10.1007/s13347-020-00393-9
 - Gray, Chantelle, 2026, "The Cybernetic Order-word: Tensors, Tensions and LLM Vector Spaces," *Deleuze and Guattari Studies*, 20(3): 368–386. doi:10.3366/dlgs.2026.0648
+- Haudricourt, André-Georges, 1962, "Domestication des animaux, culture des plantes et traitement d'autrui," *L'Homme*, 2(1): 40–50; and 1964, "Nature et culture dans la civilisation de l'igname: l'origine des clones et des clans," *L'Homme*, 4(1): 93–104. Not read for this entry. Cited as Deleuze and Guattari cite them.
+- Hegel, G. W. F., 1892 [1830], *The Logic of Hegel*, translated from the *Encyclopaedia of the Philosophical Sciences* by William Wallace, 2nd edition, Oxford: Clarendon Press. Cited by section.
 - Hewitt, John, and Percy Liang, 2019, "Designing and Interpreting Probes with Control Tasks," in *Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing*, pp. 2733–2743. doi:10.18653/v1/D19-1275
 - Hewitt, John, and Christopher D. Manning, 2019, "A Structural Probe for Finding Syntax in Word Representations," in *Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies*, pp. 4129–4138. doi:10.18653/v1/N19-1419
 - Hjelmslev, Louis, 1961 [1943], *Prolegomena to a Theory of Language*, Francis J. Whitfield (trans.), revised edition, Madison: University of Wisconsin Press.
 - Holland, Eugene W., 2013, *Deleuze and Guattari's* A Thousand Plateaus: *A Reader's Guide*, London: Bloomsbury.
+- James, William, 1909, *A Pluralistic Universe: Hibbert Lectures at Manchester College on the Present Situation in Philosophy*, New York: Longmans, Green, and Co.
 - Kant, Immanuel, 1998 [1781/1787], *Critique of Pure Reason*, Paul Guyer and Allen W. Wood (trans. and eds.), Cambridge: Cambridge University Press. Cited by the pages of the first (A) and second (B) editions.
 - Labov, William, 1972, *Sociolinguistic Patterns*, Philadelphia: University of Pennsylvania Press.
 - Lecercle, Jean-Jacques, 2002, *Deleuze and Language*, Basingstoke: Palgrave Macmillan. doi:10.1057/9780230599956
@@ -964,6 +1204,7 @@ One further question has no test and is not in the ledger. A claim can be checke
 - Sosa, Ernest, 1980, "The Raft and the Pyramid: Coherence versus Foundations in the Theory of Knowledge," *Midwest Studies in Philosophy*, 5: 3–25. doi:10.1111/j.1475-4975.1980.tb00394.x
 - Tarjan, Robert, 1972, "Depth-First Search and Linear Graph Algorithms," *SIAM Journal on Computing*, 1(2): 146–160. doi:10.1137/0201010
 - Vaswani, Ashish, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin, 2017, "Attention Is All You Need," in *Advances in Neural Information Processing Systems 30*, pp. 5998–6008. arXiv:1706.03762
+- Voloshinov, V. N., 1986 [1929], *Marxism and the Philosophy of Language*, Ladislav Matejka and I. R. Titunik (trans.), Cambridge, MA: Harvard University Press. (The translation was first published in 1973 by Seminar Press, New York.)
 - Weatherby, Leif, 2025, *Language Machines: Cultural AI and the End of Remainder Humanism*, Minneapolis: University of Minnesota Press.
 - Weizman, Eyal, 2007, *Hollow Land: Israel's Architecture of Occupation*, London: Verso.
 

@@ -1,0 +1,181 @@
+## Q6. Whether majority voting among single-peaked rankings always gives a transitive result.
+
+Affirmative (yes), turn 1, up to 180 words.
+
+Wait — I should think about whether the answer is actually yes. Single-peaked preferences, odd number of voters, strict rankings, pairwise majority. The classic result: with single-peaked preferences, the majority relation is transitive (indeed it's a linear order / there's a median voter). Actually the standard result is that the core is nonempty (median voter) and majority rule with single-peaked preferences yields a transitive social ordering. Yes, the answer is yes.
+
+Let me be careful: single-peaked on a line, strict individual preferences, then majority rule is transitive — this is Black's (1948) median voter / Arrow's theorem. Actually yes: if all preferences are single-peaked with respect to a common ordering, then the majority relation is a transitive (indeed complete and transitive) relation. The proof: for any x, y, the majority winner between x and y is the one closer to the median peak. More precisely, majority rule on single-peaked profiles is a weak order with a "top" (the median peak's alternative), and it's transitive.
+
+Let me recall the standard proof. Suppose alternatives on a line 1..m, voters with peaks p_i. Claim: majority relation is transitive. 
+
+Proof approach: Define the median peak M. Claim: for any x, the majority relation ranks... Hmm, let me think about the direct argument.
+
+Key lemma: If a and b are on the line with a < b, and every voter's peak is ≤ a, then a is majority-preferred to b. Similarly if every peak ≥ b, b preferred to a.
+
+General claim: Majority is transitive. Let's do: suppose x, y, z distinct, society prefers x to y and y to z; show x to z. Hmm, that's the approach in the opening.
+
+Alternative cleaner proof: Show that majority preference is a "linear order" induced by ... Actually there's a nice result: with single-peaked preferences, majority rule coincides with the following: for each pair, the majority direction is determined by the median voter. The median voter (with peak at position p) ranks any two alternatives a < b according to... hmm not exactly, but: for two alternatives a < b, the median voter prefers whichever is closer to p. And the median voter's preference between a and b coincides with the majority preference? Let's check: with n odd and single-peaked, for a pair a < b, consider position p = median peak. Voters with peak ≤ a: prefer a. Voters with peak ≥ b: prefer b. Voters with peak in (a,b): prefer the one closer to p. So majority on a vs b: need to compare. Hmm, that's not determined by the median voter alone in general. But there's a lemma: for a pair a<b, the set of voters preferring a is exactly those with peak... hmm, it's "voters with peak < (a+b)/2-ish" roughly? Let's see: voter with peak p. If p ≤ a: prefers a. If p ≥ b: prefers b. If a < p < b: prefers a if p is closer to a, i.e., p < (a+b)/2; prefers b if p > (a+b)/2. So define threshold t = midpoint. Then voter prefers a iff peak < t (with ties at midpoint broken by... at p = midpoint exactly, both equidistant; single-peaked strict ranking — the voter prefers one; that's a tie in "nearness" so either is allowed by single-peakedness as long as monotone on each side... Actually the definition given says "of two alternatives on the same side of it the voter prefers the one nearer to it." At the exact midpoint they're equally near, so no constraint. Hmm.)
+
+Anyway: voter prefers a iff peak < t or peak = t with a chosen. So the set of voters preferring a is an "up-set" in terms of peak position: all peaks below t plus possibly some at t. And the set preferring b is all peaks above t plus possibly some at t. Since it's determined by peak position relative to threshold t, majority on a vs b is decided by comparing counts of peaks on either side of t. That's not necessarily the median voter... Hmm, but wait: is it? The median voter has peak p*. Voters preferring a: peak < t (plus possibly some at t). If p* < t, then at least half+ voters... hmm, median peak < t means the median is strictly below t, so at least (n+1)/2 voters have peak ≤ p* < t, so all of them prefer a; hence a beats b. And conversely if p* > t then median > t means at least (n+1)/2 voters have peak ≥ p* > t, all prefer b, so b beats a. If p* = t exactly: then... median peak = t. Voters with peak < t: could be (n-1)/2 or fewer. Voters with peak > t similarly. And voters at t split. So majority is not determined by median alone; it's a tie-break among voters at t. Hmm, so with peaks exactly at midpoints, the median voter doesn't determine it. But that's fine — transitivity still holds? Let's test: alternatives 1,2,3 on line. Peaks: suppose we have voters at positions... Consider a pair a=1, b=2, midpoint 1.5 — no integer peak at 1.5. Midpoints can be non-integers if positions are integers. If alternatives are at real positions, a voter's peak could coincide with the midpoint. Hmm, but the definition of single-peaked: peak must be at an alternative position presumably. If midpoint of a and b is not an alternative, then no voter peak equals it, and median determines everything. If midpoint is an alternative c, then a voter could have peak at c.
+
+OK so the general result: majority is transitive. This is Black's theorem (1948, "A difficulty in the concept of social welfare"? Actually Black 1958 "The Theory of Committees and Elections" Ch. 6, and Black 1948). Also Arrow (1951) Ch. ... The standard statement: single-peaked preferences imply a nonempty core and transitive majority relation.
+
+Hmm, but let me verify transitivity directly with a potential counterexample to be safe, since I'm arguing yes and need a solid proof.
+
+Let me try to construct a cycle. Alternatives on line: positions 0, 1, 2 (a=0, b=1, c=2). Single-peaked strict rankings: any strict ranking where the alternative is best, and on each side of peak preference decreases with distance. So possible orderings (with peak p):
+- peak a(0): a > b > c (forced, since b nearer than c on same side) — actually a must be top, then among {b,c} both on right, b nearer, so a>b>c. Forced.
+- peak b(1): b top; a and c on opposite sides, no constraint: b > a > c or b > c > a.
+- peak c(2): c > b > a forced.
+
+So only 4 possible orderings: abc, bac, bca, cba. That's exactly the four in my opening. Note: a>b>c requires all... Let's compute majority on triples:
+Group counts: n1 (abc), n2 (bac), n3 (bca), n4 (cba).
+a vs b: a preferred by group 1 only (abc has a>b; bac has b>a; bca has b>a; cba has b>a). So a beats b iff n1 > n. Since n1 ≤ n, a beats b only if n1 = n... wait n1 > (n)/2. Hmm, a over b requires n1 > n/2.
+b vs c: b preferred by groups 1 and 2. So b beats c iff n1+n2 > n/2.
+c vs a: c preferred by groups 3 and 4: n3+n4 > n/2.
+
+Cycle x→y→z→x in some direction. Let's take the specific cycle a>b, b>c, c>a: requires n1 > n/2 and n3+n4 > n/2, i.e., n1 > n/2 and n - (n1+n2) > n/2, i.e., n2 + n3... let's see n3+n4 = n - n1 - n2 > n/2 → n1+n2 < n/2. But n1 > n/2 and n2 ≥ 0 gives n1+n2 > n/2. Contradiction. Good.
+Other direction cycle a<c? Let's enumerate: the majority relation among {a,b,c}. Actually general transitivity: we need majority restricted to {a,b,c} transitive. Let's just check all cycles. The 6 cycles... Let's define:
+a>b iff n1 > n/2
+b>c iff n1+n2 > n/2
+c>a iff n3+n4 > n/2
+And:
+b>a iff n2+n3+n4 > n/2
+c>b iff n3+n4 > n/2
+a>c iff n1+n2 > n/2
+
+Note c>a iff n3+n4 > n/2 and c>b iff n3+n4>n/2 — same condition. And a>c iff n1+n2>n/2 and b>c iff n1+n2>n/2 — same. So c beats both a and b, or loses to both. Also a>b iff n1>n/2 and b>a iff n2+n3+n4 > n/2 = n - n1 > n/2 i.e. n1 < n/2. So a>b iff n1 > n/2, and a>c iff n1+n2 > n/2.
+
+Suppose n1 = n/2 exactly... n odd so no ties at half-integers? n odd means n/2 not integer, so counts are either ≤ (n-1)/2 or ≥ (n+1)/2. So strict majority determined.
+
+Case n1 ≥ (n+1)/2: then a>b, a>c (since n1+n2 ≥ (n+1)/2 > n/2). And c vs b: n3+n4 = n - n1 - n2 ≤ n - (n+1)/2 = (n-1)/2 < n/2, so b>c. So a > b > c: transitive.
+Case n1 ≤ (n-1)/2: then b>a, c>b... wait b>a since n1 < n/2 → b>a. And a vs c: n1+n2 vs n/2 — undetermined. Sub-case n1+n2 > n/2: then a>c, and c>b (as computed: n3+n4 < n/2), and b>a. So a > c > b > a?? Let's check: b>a, a>c, c>b. That's a cycle! b > a, a > c, c > b. Hmm, that's a cycle b>a>c>b. Let's verify with actual counts.
+
+n odd, say n=3. n1 ≤ 1. n1+n2 > 1.5 → n1+n2 = 3, so n1+n2=3 means all voters are in group 1 or 2, n3=n4=0. n1 ≤ 1, so n1=0, n2=3, or n1=1,n2=2.
+Check n1=0, n2=3, n3=n4=0: all voters have ranking b>a>c. Majority: b>a (3-0), a>c (3-0), c>b? Groups with c>b: none. So b>c (3-0). So b>a>c>b? b>a yes, a>c yes, c>b no (b>c). So b>a, a>c, c... wait we need to check the cycle: b>a, a>c, and c>b? No, b>c. So relation: b>a>c and b>c. Transitive: b>a, a>c, b>c. ✓.
+
+Hmm I made an error. Let me redo. c>b iff n3+n4 > n/2. With n3=n4=0, that's false. So b>c. Let me redo my derivation: c beats a iff n3+n4 > n/2, and b beats c iff n1+n2 > n/2. I wrote "c>b iff n3+n4 > n/2" — let's check: c over b: which groups prefer c to b? Group 1 (abc): b>c. Group 2 (bac): b>c. Group 3 (bca): c>b. Group 4 (cba): c>b. So c>b iff n3+n4 > n/2. Yes. And a>c: groups preferring a to c: group 1 (a>c yes), group 2 (a>c yes: b>a>c), group 3 (b>c>a: c>a), group 4 (c>b>a: c>a). So a>c iff n1+n2 > n/2. And b>c iff n1+n2 > n/2 (groups 1,2 prefer b to c: group1 b<c! wait). Group 1 is a>b>c: b>c yes. Group 2 b>a>c: b>c yes. Group 3 b>c>a: c>b. Group 4 c>b>a: c>b. So b>c iff n1+n2>n/2. ✓ consistent with "a>c iff n1+n2>n/2" — interesting coincidence? Both a>c and b>c equal n1+n2. Hmm, and c>a and c>b both equal n3+n4 = n - n1 - n2. Since n odd, exactly one of these holds. OK.
+
+So: with n1+n2 > n/2, we get a>c and b>c, so c is bottom. Then a vs b: n1 > n/2 or n1 < n/2. Either way transitive (c last, a and b ordered). Good.
+With n1+n2 < n/2 (so n3+n4 > n/2), c beats a and b, c top; a vs b by n1. Transitive.
+
+So on any 3-element subset, transitive. Great — so the general result holds for alternatives on a line with peaks at alternatives... but the general case has more alternatives. The claim I proved only for the case where the three alternatives are the only ones or where the induced rankings on {a,b,c} are single-peaked. Actually, the key insight: the restriction of a single-peaked ranking to a subset {a,b,c} is single-peaked on the induced line order. So the induced profile on any 3-subset is single-peaked with respect to the order induced from the line. And then the enumeration above applies: with a<b<c on the line, the induced rankings are exactly one of the four (well, if the peak is strictly between... let's verify: induced ranking on {a,b,c} from a voter with peak p (p an alternative, possibly outside {a,b,c}). If p ≤ a: ranking a>b>c. If p = a: a top, then b, c: a>b>c. If a < p < b (p is an alternative between a and b): then peak p, alternatives a (left), b,c (right). So b > c > a? Since a is left of peak and b, c right of peak, peak alternative p isn't in the set. So ranking: on right side {b,c}: b nearer → b > c; on left {a}: a. And p > b > c > a? Single-peaked: p is top; then going right b then c. So induced: b > c > a. If p = b: b top, a and c on opposite sides, free: b>a>c or b>c>a. If b < p < c: induced: a > b? p top, a and b on left with b nearer → b > a; c on right → c. So induced ranking: b > a? Hmm wait: p between b and c. Then on the left of p we have a, b with b nearer → b > a. On right: c. So p > ... and c vs a: unconstrained? Single-peakedness says: for two alternatives on the same side of the peak, prefer nearer. c is on the right, a and b on left. So c vs a unconstrained. So induced: b > a > c, or... we need c somewhere: b > c > a? But b > a is required (same side, b nearer). So induced: b > a > c. Or b > a with c above b? c is on right side, so c could be ranked above b? Hmm, single-peaked: peak p is most preferred. So p > everything. But p is not in {a,b,c}. Then among {a,b,c}: b > a (same side, nearer), and c unconstrained relative to a and b. So induced could be c > b > a. Yes! That's group 4. OK so still one of the four. Similarly p ≥ c: c top, then b then a: c > b > a.
+
+Great, so the four list is exhaustive for induced rankings on {a,b,c} where a<b<c on the line. Good. So my opening's argument is essentially correct, provided we handle the case where two alternatives coincide in position — which the negative raises as an objection... but wait, this is turn 1 opening for me, and the objection comes later. I just need the opening.
+
+Actually hold on. I should think about whether the negative's objection about coincident points is real. The question says "a finite number of alternatives placed on a line" — typically implies distinct positions. And the definition "the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it" presupposes a linear (not merely partial) order and that "same side" is well-defined, which presupposes distinct positions. If two alternatives are at the same point, "the one nearer" is undefined/equally near, and the condition is vacuous for them. Hmm. But the affirmative could argue: the statement's condition ("of two alternatives on the same side of it") presupposes that for any two distinct alternatives and any peak, they are either on the same side or opposite sides, i.e., positions are distinct and the line order is a linear order. Also, "placed on a line" in the standard formulation means an injective placement. I'll take the affirmative: the answer is yes.
+
+But my job here is only turn 1: opening, ≤180 words, one argument.
+
+Let me write the cleanest argument. Options:
+
+(A) The 3-element reduction argument: transitivity of a relation reduces to checking triples (since a complete asymmetric relation on a finite set is transitive iff it has no 3-cycle). Then show no 3-cycle among any {x,y,z} using the four induced orderings.
+
+Wait, careful: majority relation here is complete (odd n, strict rankings → no ties) and asymmetric (if x beats y then y doesn't beat x). A tournament is transitive iff acyclic iff no directed 3-cycle. Yes: for a tournament, transitivity is equivalent to absence of 3-cycles. Proof: suppose no 3-cycle but x→y, y→z. Then either x→z or z→x. If z→x, then z→x→y→z is a 3-cycle. So x→z. Hence transitive. 
+
+(B) The median voter argument: define the majority relation and show it's a linear order determined by... Actually a cleaner high-level: show majority relation coincides with the order "closer to median"? Not exactly, as noted. But there's a cleaner argument: the majority relation is transitive because it's the "revealed" order... Hmm.
+
+Alternative clean proof (B'): For distinct alternatives a < b < c... that's (A).
+
+Another approach: Show that for each pair, majority direction is determined by comparing counts of peaks in intervals, and then show transitivity. More work.
+
+I think (A) is the strongest and most concise, and it's what I'll use. But I could also mention the median-voter/core fact as corroboration. Given 180 words, let's focus.
+
+Let me draft:
+
+"Transitivity of a complete asymmetric relation on a finite set is equivalent to the absence of a three-cycle: if x beats y and y beats z, then z beats x would close a cycle x→y→z→x, while x→z is what transitivity requires. With n odd and strict rankings, majority never ties, so the social relation is a tournament; it suffices to rule out cycles on three distinct alternatives.
+
+Let x, y, z be distinct and place them on the line as a < b < c. Restrict any single-peaked ranking to {a,b,c}: a voter with peak at or left of a yields a>b>c; a peak strictly between a and b yields b>c>a; a peak at b yields b>a>c or b>c>a; a peak strictly between b and c yields c>b>a; a peak at or right of c yields c>b>a. So only four orderings occur: abc, bac, bca, cba.
+
+Call these groups 1–4. Then a beats b only if group 1 alone is a majority, while c beats a only if groups 3 and 4 are a majority; both cannot hold. The reverse cycle fails symmetrically. Hence no three-cycle, so the relation is transitive."
+
+Hmm wait, I need to double check the restriction claims. Peak strictly between a and b: then b and c are on the right of the peak (both to the right), a on the left. b nearer than c → b > c. And a is unconstrained relative to b, c. So induced ranking: a could be anywhere? No — single-peaked only constrains same-side pairs. So a vs b: unconstrained; a vs c: unconstrained. So induced could be b>c>a, or b>a>c, or a>b>c? Wait, is a > b > c allowed? The peak p is between a and b, p not in the set. Constraints: b > c (same side, b nearer). a unconstrained. So a > b > c is possible? Check single-peakedness of the full ranking with peak p between a and b: full ranking includes p as top. Alternatives on line: a < p < b < c presumably (with possibly other alternatives). Single-peaked: for two alternatives on same side of p, nearer preferred. a is alone on left. b, c on right, b nearer → b > c. So yes, a > b > c is a valid induced ranking (a could be above b if the voter ranks the unlisted p... no wait, p is the peak and p > everything. But p is not in {a,b,c}. Hmm, in the restriction to {a,b,c} we just need the relative order of a, b, c. The constraint is only b > c. So a could be ranked first among the three: a > b > c. Hmm! That breaks my enumeration.
+
+Wait, but hold on: is that consistent? If p is between a and b on the line, and the voter's full ranking has p on top, then a and b are both "far" from p but on opposite sides. The voter can rank a above b or b above a. And c is on the right of p, so c is on the same side as b, and b is nearer → b > c. So yes: a > b > c is achievable with peak between a and b? Let's construct concrete example: alternatives at positions 0, 1, 2, 3: a=0, p=1, b=2, c=3. Voter peak at 1. Ranking: 1 > 2 > 0 > 3? Check single-peaked: peak 1 top. Left of 1: only 0. Right of 1: 2, 3; 2 nearer → 2 > 3. And 0 vs 2, 0 vs 3 unconstrained. So ranking 1 > 2 > 0 > 3 is single-peaked. Induced on {a,b,c} = {0,2,3}: 2 > 0 > 3, i.e., b > a > c. Hmm that's group 2, not group 1.
+
+Let me try to get a > b > c with peak between a and b: need a > b and b > c with peak p, a < p < b < c. a > b means a is ranked above b. But a is on the left, b on the right. Is that allowed? Single-peakedness as stated: "the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it." So the constraint is only within each side. a on left, b on right: unconstrained. So a > b > c: is this consistent? a > b (unconstrained, fine), b > c (same side, b nearer ✓), a vs c unconstrained. So the ranking a > b > c with peak p between a and b... but wait, the peak must be the most preferred alternative overall. The peak is p, not in {a,b,c}. So the full ranking is p > ... and among a, b, c we have a > b > c. Is that single-peaked? The condition is about pairs on the same side. a is alone on left. b, c on right with b > c. ✓. So yes, a > b > c is an allowed induced ranking with peak strictly between a and b.
+
+Hmm! So my enumeration in the opening was wrong?? Let me recheck. In my opening I listed four: abc, bac, bca, cba. But the analysis above suggests more possibilities: e.g., peak strictly between a and b allows a > b > c, b > a > c, b > c > a. Hmm, so group 1 (abc) can arise from peaks at or left of a AND from peaks between a and b. That doesn't break the argument though — the argument only used which groups vote for which pairwise comparison, and group 1 is defined by the induced ranking abc regardless of where the peak is. Let me recheck: the four possible induced orderings — I claimed abc, bac, bca, cba. Are all single-peaked-consistent orderings of {a,b,c} among these four? Let's enumerate all 6 orderings of {a,b,c} and check which are realizable:
+
+Given a<b<c on the line, and any peak p (an alternative, could be anywhere on the line, including outside [a,c]).
+
+Constraints on induced order:
+- If p ≤ a: p ≤ a < b < c, all on same side (right) of p. So a > b > c forced. → abc.
+- If p = a: a top. b, c on right: b > c. → abc.
+- If a < p < b: b, c right (b > c forced), a left (unconstrained). → abc, bac, bca. (cba? c > b > a violates b > c. Not allowed.)
+- If p = b: b top; a left, c right, unconstrained between them → bac, bca.
+- If b < p < c: a, b left (b > a forced since b nearer), c right (unconstrained) → bac? Need b > a: orderings with b > a: bac, bca. And c anywhere: c > b > a (cba), b > c > a (bca), b > a > c (bac). So bac, bca, cba.
+- If p = c: c top, a, b left with b > a → cba.
+- If p ≥ c: all left, b > a, a... wait p ≥ c: a, b, c all on left of p (or equal). Then order by distance: c nearest, then b, then a → c > b > a → cba.
+
+Union: abc, bac, bca, cba. All six? Missing: acb (a > c > b) and cba ✓ present, acb missing. acb requires c > b, which is never allowed. And cba present. So the four are: abc, bac, bca, cba — i.e., all orderings except acb (a>c>b) and cab (c>a>b), both of which have c > b. Indeed c > b is never allowed! Because for any peak, either c is on the same side as b (and then whichever is nearer wins, and b is nearer to any peak that isn't... hmm, need care: if peak p is between b and c, then b and c are on opposite sides, so unconstrained — c > b allowed! That's cba. Yes, c > b is allowed when peak is strictly between b and c (or at c... if p = c, c top so c > b). OK so c > b is allowed only when p ≥ b-ish. Right: c > b requires p ≥ b region.
+
+So the four induced orderings are exactly abc, bac, bca, cba — equivalently, the orderings in which... hmm, actually the union above is abc, bac, bca, cba. Yes, all four are realizable, and acb, cab are not. Good — so my opening's claim "every voter ranks {a,b,c} in one of four ways" is correct, though the justification via peaks needs the finer analysis. In the opening I wrote a justification for b not being ranked below both a and c, which gives: not acb (a > c > b has c > b and b below both? acb: a > c > b, so b is below a and c — yes b below both) and not cab (c > a > b, b below both). So the argument "b cannot be ranked below both a and c" eliminates exactly acb and cab, leaving the four. That's a cleaner justification. Let me verify that claim: can b ever be ranked below both a and c? 
+- p ≤ a or p = a: a > b > c, b above c. 
+- a < p < b: b > c, so b above c. 
+- p = b: b top. 
+- b < p < c: b > a, so b above a. 
+- p ≥ c: c > b > a. 
+So b is never below both. ✓ Correct. And the argument given in my opening: "if p < b, then p < b < c, so b and c lie on the same side of p with b nearer, giving b > c" — hmm, if p < b then p could be < a too; then b, c both on right, b nearer → b > c. ✓. "if p > b, then a < b < p, giving b > a" ✓ (a and b same side, b nearer). Good, the justification is fine and doesn't need p's exact location.
+
+OK so the opening is sound. Now for turn 1 I just write the opening. But I should make it as strong as possible and anticipate... no, turn 1 is just the opening. Let me write it well, ≤180 words.
+
+Actually, I want to reconsider: is the answer genuinely yes? Let me double-check the tournament-transitivity reduction and the three-element case once more, including the case where x, y, z are not "consecutive" and there are other alternatives — handled since we only restrict to the triple. And the pairwise majority within the triple: society's preference between x and y is determined by all voters, and my group analysis uses the induced rankings. Fine.
+
+Also need: majority relation is complete and asymmetric (odd n, strict rankings → no ties). ✓. And a tournament with no 3-cycle is transitive. ✓ (proved above).
+
+One subtlety: transitivity of the social preference as defined ("Society prefers x to y when more voters rank x above y") — the relation is complete and asymmetric on distinct alternatives, so it's a tournament. Transitive means: xPy and yPz → xPz. ✓.
+
+Also should I handle x = z? If x ≠ y and y ≠ z but x = z, transitivity is trivially... xPy and yPx can't both hold (asymmetry). Fine.
+
+Let me write the opening at ~175 words.
+
+Draft:
+
+"Majority here yields a tournament: with an odd number of voters and strict rankings, no pairwise vote ties, so exactly one of xPy, yPx holds for each pair. A tournament is transitive if and only if it has no three-cycle: given xPy and yPz, the alternative zPx would close the cycle x→y→z→x. So it suffices to show no triple {x, y, z} of distinct alternatives is cyclic.
+
+Place them on the line as a < b < c and restrict each voter's ranking to them. For any peak p, b is never ranked below both a and c: if p < b then a, and b, c lie on the same side of p with b nearer, so b > c; if p > b then a < b < p, so b > a; if p = b, b is top. Hence only four restricted orderings occur: abc, bac, bca, cba — call them groups 1–4.
+
+Now a beats b only if group 1 is a majority, while c beats a only if groups 3 and 4 are. Both cannot exceed half. The reverse cycle is symmetric. So no triple cycles; the relation is transitive."
+
+Word count check. Let me count roughly. Paragraph 1: "Majority here yields a tournament: with an odd number of voters and strict rankings, no pairwise vote ties, so exactly one of xPy, yPx holds for each pair." ~26. "A tournament is transitive if and only if it has no three-cycle: given xPy and yPz, the alternative zPx would close the cycle x→y→z→x." ~25. "So it suffices to show no triple {x, y, z} of distinct alternatives is cyclic." ~15. Total ~66.
+
+Paragraph 2: "Place them on the line as a < b < c and restrict each voter's ranking to them." ~17. "For any peak p, b is never ranked below both a and c: if p < b then a, and b, c lie on the same side of p with b nearer, so b > c; if p > b then a < b < p, so b > a; if p = b, b is top." ~55. Hmm that's long. "Hence only four restricted orderings occur: abc, bac, bca, cba — call them groups 1–4." ~15. Total ~87. Running ~153.
+
+Paragraph 3: "Now a beats b only if group 1 is a majority, while c beats a only if groups 3 and 4 are. Both cannot exceed half. The reverse cycle is symmetric. So no triple cycles; the relation is transitive." ~38. Total ~191. Slightly over. Trim.
+
+Also "if p < b then a, and b, c lie on the same side" — grammar. Let me rewrite: "if p < b then b and c lie on the same side of p with b nearer, so b > c".
+
+Hmm, but careful: if p < b, is it guaranteed b and c are on the same side? Yes if p < b < c then both b, c are right of p. ✓. And "nearer" means distance; b < c so b nearer. But distance depends on positions; b is between p and c so b is nearer. ✓ (assuming a linear metric on the line — fine, "nearer" on a line means closer in position).
+
+Also need: "if p > b then a < b < p so a, b same side with b nearer → b > a" ✓.
+
+Trim to fit 180. Let me finalize:
+
+"Majority yields a tournament: the number of voters is odd and rankings are strict, so no pairwise vote ties. A tournament is transitive exactly when it has no three-cycle: from xPy and yPz, the only alternative to xPz is zPx, which closes x→y→z→x. So it suffices to rule out cycles on three distinct alternatives.
+
+Place them on the line as a < b < c and restrict each ranking to them. No voter ranks b below both a and c: if p < b, then b and c lie on the same side of p with b nearer, so b > c; if p > b, then a and b lie on the same side with b nearer, so b > a; if p = b, b is top. Hence only four restricted orderings occur: abc, bac, bca, cba (groups 1–4).
+
+Then a beats b only if group 1 alone is a majority, while c beats a only if groups 3 and 4 are a majority; these cannot both exceed half. The reverse cycle fails symmetrically. No triple cycles, so the relation is transitive."
+
+Count: 
+P1: "Majority yields a tournament: the number of voters is odd and rankings are strict, so no pairwise vote ties." = Majority(1) yields2 a3 tournament4 the5 number6 of7 voters8 is9 odd10 and11 rankings12 are13 strict14 so15 no16 pairwise17 vote18 ties19. "A tournament is transitive exactly when it has no three-cycle: from xPy and yPz, the only alternative to xPz is zPx, which closes x→y→z→x." = A20 tournament21 is22 transitive23 exactly24 when25 it26 has27 no28 three-cycle29 from30 xPy31 and32 yPz33 the34 only35 alternative36 to37 xPz38 is39 zPx40 which41 closes42 x→y→z→x43. "So it suffices to rule out cycles on three distinct alternatives." So44 it45 suffices46 to47 rule48 out49 cycles50 on51 three52 distinct53 alternatives54. → 54 words.
+
+P2: "Place them on the line as a < b < c and restrict each ranking to them." Place55 them56 on57 the58 line59 as60 a61 b62 c63 and64 restrict65 each66 ranking67 to68 them69. Hmm "a < b < c" counts as tokens; roughly 15 words. Let's say 15 → 69.
+"No voter ranks b below both a and c: if p < b, then b and c lie on the same side of p with b nearer, so b > c; if p > b, then a and b lie on the same side with b nearer, so b > a; if p = b, b is top." ≈ 55 words → 124.
+"Hence only four restricted orderings occur: abc, bac, bca, cba (groups 1–4)." ≈ 12 → 136.
+
+P3: "Then a beats b only if group 1 alone is a majority, while c beats a only if groups 3 and 4 are a majority; these cannot both exceed half." ≈ 29 → 165. "The reverse cycle fails symmetrically." 4 → 169. "No triple cycles, so the relation is transitive." 8 → 177.
+
+Under 180. Good.
+
+One more check: "a beats b only if group 1 alone is a majority" — a over b: group 1 (abc) has a>b; group 2 (bac) b>a; group 3 (bca) b>a; group 4 (cba) b>a. So a beats b iff group 1 > half. ✓ "c beats a only if groups 3 and 4 are a majority": c>a: group1 a>c; group2 a>c; group3 c>a; group4 c>a. ✓. So both a>b and c>a requires n1 > n/2 and n3+n4 > n/2, but n1 + n3 + n4 ≤ n, so sum > n. Contradiction. ✓
+
+Reverse cycle: a>c, c>b, b>a. c>b: groups 3,4 (cba: c>b ✓; bca: c>b ✓; abc: b>c; bac: b>c) → n3+n4 > n/2. b>a: groups 2,3,4 → n2+n3+n4 > n/2. a>c: groups 1,2 → n1+n2 > n/2. Sum: (n3+n4) + (n1+n2) > n. Contradiction. ✓ Good, so reverse cycle fails too. My text says "fails symmetrically" — fine.
+
+Also should I mention Black/Arrow? "You may name standard results and their authors." Could add "This is Black's majority theorem" but word limit. Maybe skip; the self-contained proof is stronger. Actually naming it could add credibility but risks being seen as hand-waving. I'll leave it out or maybe a brief mention. I have 3 words of slack. Skip.
+
+Also: should I preempt the coincident-points objection in the opening? The instructions say turn 1 is one argument for my side. I could note "alternatives occupy distinct points of the line" — but that would just be restating. Hmm, a short clause like "the line order is strict, so distinct alternatives occupy distinct points" — but that's what the negative will attack. Better not to spend words; but maybe worth a parenthetical? I have limited words. I think the cleanest is to not dwell. Actually, since the negative's only objection will likely be about coincident points (as in the sample), it might be worth one clause. But 177/180 — no room. I could trim "the number of voters is odd and rankings are strict, so no pairwise vote ties" → "odd n and strict rankings mean no pairwise vote ties". Saves ~3 words. Then add "(the placement of distinct alternatives on the line is strict, so a<b<c means three distinct points)" — too long.
+
+I'll keep it as is; the argument is self-contained and the "placed on a line" with distinct points is the standard reading. Actually, let me add a tiny bit: change "Place them on the line as a < b < c" to "Order the three along the line: a < b < c." Fine.
+
+Final answer: heading "## Q6" and the text only.

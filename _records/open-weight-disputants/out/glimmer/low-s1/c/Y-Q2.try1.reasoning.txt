@@ -1,0 +1,7 @@
+Reply turn 3. Affirmative. Need marker Stand. Concede in part? Objection about ordered vs unordered, twins. Need argue ordering is just labeling, probability same. Twins still can label arbitrarily? Need defend.
+
+We must one paragraph up to 130 words. Begin with marker.
+
+Stand. ... Explain ordering is representation, not assumption; each unordered multiset weighted by multiplicity preserves probabilities. Twins distinct individuals even if simultaneous. Independence etc conditioning still gives same ratio because counting ordered pairs equally likely reflects random draws of two children. Removing order: count multisets with weights 1 or 2 gives same 13/27.
+
+Keep <130 words.

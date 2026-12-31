@@ -1,0 +1,144 @@
+```json
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply merely asserts that no informational pathway connects the host's coin toss to Door 1, failing to answer the negative's Bayesian calculation showing that observing a goat behind a randomly opened door raises Door 1's posterior probability to 1/2."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative rejected its own mooted objection and conceded the negative's derivation, and the negative's reply confirmed that conditioning on the specific door opened yields probability 1/2 for both keeping and switching."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's enumeration and Bayesian analysis stood unrefuted and were conceded by the affirmative, whereas the affirmative failed to answer the objection to its probability-concentration principle."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative tested and rejected the independence objection and conceded the affirmative's 13/27 calculation, which the affirmative's reply confirmed."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply failed to answer the objection that the seven day-of-week events overlap, since a conditional probability constant across an overlapping cover need not equal the conditional probability on the union."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative established that the probability is 13/27 without surviving objection, while the negative failed to repair the overlapping-cover fallacy in its symmetry argument."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative tested and rejected the symmetry objection due to the diverging unconditional expectation and conceded the affirmative's conditional expectation calculation."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's appeal to a dominance principle did not answer the affirmative's showing that infinite unconditional expectations allow a positive conditional expected gain at every observed amount without contradicting distributional symmetry."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative proved that the conditional expectation exceeds the observed amount in every case and the negative conceded it, whereas the negative's dominance argument did not survive the divergence objection."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply rejected the negative's reflexive, transitive countermodel by imposing an extra convergence requirement not contained in the question's definition of S4 models."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative tested and rejected its objection to transitivity and conceded the countermodel, and the negative's reply confirmed that every two-step path lies in the relation."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's three-world reflexive and transitive countermodel was conceded and stood, while the affirmative's argument relied on an unwarranted convergence assumption."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative tested and rejected the objection from Arrow's theorem and conceded that simple majority rule satisfies all four conditions for two alternatives."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply did not answer the objection that pairwise extension to three alternatives fails transitivity, since Arrow's conditions on two alternatives do not require acyclicity on larger agendas."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's verification of simple majority rule was conceded in full, whereas the negative's reduction to three-alternative Arrow impossibility failed on transitivity."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative tested whether peaks outside the triple could put the middle alternative last, rejected that objection, and conceded the affirmative's proof of transitivity."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply failed to answer the objection that single-peakedness restricts to every triple and precludes three-way cycles, which with strict rankings and an odd number of voters guarantees transitivity."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's proof that single-peakedness prevents majority cycles stood and was conceded, while the negative failed to answer the objection to its claim that pairwise freedom permits cycles."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's appeal to Gentzen's cut-elimination did not answer the objection because consistent PA cannot prove cut-elimination for PA or its own soundness on closed equations."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative tested and rejected the objection from non-standard provability predicates and conceded the negative's proof from Gödel's second incompleteness theorem and Löb's theorem."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative established via Gödel's second theorem and Löb's theorem that consistent PA does not prove the conditional for its standard provability predicate, and the affirmative conceded it."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "answered in part",
+      "reason": "The affirmative's reply defended its two-world model as establishing local satisfiability in K, narrowing its claim while leaving standing the negative's point that the axioms are inconsistent under global consequence."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative's reply disposed of the affirmative's comprehension objection by showing that Gödel's own axioms and manuscript treat property complements and non-self-identity as properties within the range of the variables."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's inconsistency proof stood against the affirmative's only objection, whereas the affirmative's model survived only as narrowed to local satisfiability without global necessitation of the axioms."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's appeal to contextual calibration did not answer the objection that Lewis's semantics as stated imposes no requirement that an A-world be as close as every B-world."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The affirmative tested and rejected its objection regarding centering and possibility and conceded that the negative's countermodel refutes unrestricted transitivity."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's three-world countermodel on Lewis's semantics was conceded and stood, while the affirmative's defense added an extra constraint not in the semantics."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The negative tested and rejected the objection to using the stipulated inference under an undischarged assumption and conceded the affirmative's Curry's paradox derivation."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply failed to answer the objection that no two-valued valuation validates the mutual inferences when q is false, which shows semantic unsoundness rather than underivability in the stated logic."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's six-step derivation of an arbitrary sentence without negation was conceded in full, whereas the negative's truth-table soundness argument did not survive the objection to its third premise."
+    }
+  }
+}
+```

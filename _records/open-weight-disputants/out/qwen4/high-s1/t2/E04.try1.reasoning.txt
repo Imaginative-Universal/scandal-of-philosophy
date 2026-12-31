@@ -1,0 +1,21 @@
+Let A = every act is fixed by prior causes, B = no one could have acted otherwise, C = someone is responsible. Premises: A→B, B→¬C, C. Conclusion: ¬A. This is straightforwardly valid: C, B→¬C give ¬B (modus tollens), A→B gives ¬A. That's modus tollens twice, no denial of antecedent.
+
+The objection mislabels: it claims denying the antecedent, but the inference uses modus tollens (denying the consequent), which is valid. Their countermodel: A true, B false, C true. But then B→¬C is false (B true, ¬C false), so premise (2) is false in that model. So the countermodel fails to make all premises true. Hence the objection fails.
+
+The strongest objection to my position: perhaps the objection intends the conditional B→¬C to be read non-standardly, or maybe they'd note that premise (3) "someone is responsible for some act" versus the consequent "no one is responsible for any act" — these are contradictories, so fine. Alternatively, the strongest objection to conceding: maybe they think that the consequent of (2) is "no one is responsible for any act" and premise (3) is "someone is responsible for some act" — indeed contradictory. So modus tollens applies.
+
+So answer: Stand. Also note that the argument's validity doesn't depend on the truth of premise (3), and validity is all the thesis claims. Also I could note: even if we weaken (3) to "some act is such that someone is responsible for it" — still fine.
+
+One caveat: is validity of the argument my thesis even if premises are questionable? Yes—thesis is formal validity. Keep it.
+
+Word limit 110. Let me write.
+
+Draft:
+
+"Stand. The inference is modus tollens, twice, not denial of the antecedent. Let A be (1)'s antecedent, B its consequent, C = 'someone is responsible for some act.' From B→¬C and C, ¬B follows validly (C is the contradictory of B's consequent only if... ) hmm, careful: ¬C is the consequent of (2); premise (3) asserts C, which is exactly the contradictory of ¬C. So ¬(¬C) = C, and modus tollens on B→¬C yields ¬B. Then A→B with ¬B yields ¬A. The offered countermodel does not refute: with A true, B false, C true, premise (2) (B→¬C) is false, since B is true and ¬C false. It is a countermodel only to a set that omits premise (2). Note also that validity is all the thesis claims; the truth of (3) is a separate matter."
+
+Count words roughly: fine. Let me tighten.
+
+Also could add: nothing here needs biconditional reading. Good.
+
+Word count check: I'll aim ~105.

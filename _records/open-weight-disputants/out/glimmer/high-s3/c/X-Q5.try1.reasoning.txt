@@ -1,0 +1,116 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q5. Write the heading `## Q5` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q5. Whether Arrow's conditions can be satisfied together when there are only two alternatives.
+
+There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), weak Pareto (if every voter prefers x to y, so does society), independence of irrelevant alternatives, and non-dictatorship (there is no voter whose strict preference becomes society's strict preference whatever the others prefer). The question is whether some rule satisfies all four.
+
+**Opening of your side.**
+
+Yes. Simple majority rule satisfies all four conditions.
+
+Let the two alternatives be a and b. Under simple majority rule, for any profile of the three voters' strict preferences, society strictly prefers a to b if at least two voters prefer a to b, and strictly prefers b to a if at least two voters prefer b to a. Because there are three voters and each has a strict preference, either a or b always receives at least two votes, yielding a complete and transitive social strict preference on {a, b}.
+
+1. **Unrestricted domain:** The rule is defined for all eight possible profiles of strict preferences.
+2. **Weak Pareto:** If all three voters prefer x to y, x receives three votes to zero, so society strictly prefers x to y.
+3. **Independence of irrelevant alternatives:** Since a and b are the only alternatives, any two profiles that agree on every voter's ranking of a versus b are identical profiles, and therefore yield the same social preference between a to b.
+4. **Non-dictatorship:** For each voter i, in the profile where i prefers a to b and the other two voters prefer b to a, society prefers b to a. Hence no voter is a dictator.
+
+**Objection of the negative.**
+
+The objection is to step 3. Independence of irrelevant alternatives requires that society's ranking of a pair stay fixed when voters change their rankings of alternatives outside the pair. With two alternatives nothing lies outside the pair, and the argument says as much: the only profiles that agree on a versus b are identical profiles. The condition compares no two distinct profiles and excludes no rule; every function from the eight profiles to social preferences passes step 3 by the same sentence. A condition that no rule could fail has not been satisfied by majority rule; it has no application. Arrow's theorem is stated for three or more alternatives, where independence constrains. The argument establishes three conditions and the emptiness of a fourth, not four satisfied together.
+
+We need to file reply. Must begin with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part ... ; `Concede.` if you cannot answer it.
+
+We need one paragraph of up to 130 words. Under heading ## Q5 and under it your text, and nothing else.
+
+We need to evaluate objection: Negative claims IIA is vacuous with two alternatives, so not satisfied? Actually vacuous satisfaction is satisfaction. In logic, universal statement over empty set of distinct pairs is true. Condition is: for any two profiles that agree on ranking of pair, social ranking same. If antecedent implies profiles identical, then consequent holds trivially because same profile gives same output for function. So majority rule satisfies IIA. Objection confuses vacuous truth with non-application / non-satisfaction. Also question definition: conditions are Arrow's: ... independence of irrelevant alternatives. It doesn't specify formulation, but standard formulation is exactly that. So with two alternatives, IIA holds trivially for all rules, but that still counts as satisfied. The question is whether some rule satisfies all four. Yes, majority does.
+
+Need to test before grant? We are standing, not conceding. So no need test before grant? Duty: Before you concede a point, state strongest objection to conceding... But we are standing, so fine.
+
+Need to be careful: word count up to 130 words. One paragraph. That means after heading, one paragraph? Probably heading separate line, then paragraph. Must ensure paragraph is one block.
+
+Start with Stand.
+
+We need to argue: Vacuous truth is truth. The condition is a universal conditional. When antecedent forces identical profiles, consequent follows because rule is a function. That is satisfaction, not failure. Negative demands IIA exclude some rule, but question does not require non-triviality, only satisfaction. Arrow's theorem requiring >=3 alternatives explains why impossibility disappears, not that conditions become unsatisfiable. Majority satisfies all four as stated.
+
+Also need perhaps address that "has no application" is wrong: It applies and is met.
+
+Ensure plain exact prose. No rhetorical questions. No praise. No mention rules or turns.
+
+Word count: Let's draft about 110 words.
+
+Draft:
+
+"Stand. Independence of irrelevant alternatives is the conditional that whenever two profiles give the same ranking of a versus b to every voter, the social ranking of a versus b is the same in both. With only a and b, agreement on a versus b means the profiles are identical, and a rule assigns one output to a given profile, so the consequent holds. Vacuous truth is truth: a universal conditional with no distinct antecedent cases is satisfied, not left unsatisfied. The question asks whether a rule satisfies the four conditions as stated, not whether each condition excludes some rule. Majority rule therefore satisfies independence as well as unrestricted domain, weak Pareto, and non-dictatorship."
+
+Count words.
+
+Stand(1). Independence2 of3 irrelevant4 alternatives5 is6 the7 conditional8 that9 whenever10 two11 profiles12 give13 the14 same15 ranking16 of17 a18 versus19 b20 to21 every22 voter,23 the24 social25 ranking26 of27 a28 versus29 b30 is31 the32 same33 in34 both.35 With36 only37 a38 and39 b,40 agreement41 on42 a43 versus44 b45 means46 the47 profiles48 are49 identical,50 and51 a52 rule53 assigns54 one55 output56 to57 a58 given59 profile,60 so61 the62 consequent63 holds.64 Vacuous65 truth66 is67 truth:68 a69 universal70 conditional71 with72 no73 distinct74 antecedent75 cases76 is77 satisfied,78 not79 left80 unsatisfied.81 The82 question83 asks84 whether85 a86 rule87 satisfies88 the89 four90 conditions91 as92 stated,93 not94 whether95 each96 condition97 excludes98 some99 rule.100 Majority101 rule102 therefore103 satisfies104 independence105 as106 well107 as108 unrestricted109 domain,110 weak111 Pareto,112 and113 non-dictatorship114.
+
+114 words <130. Good.
+
+One paragraph. Heading ## Q5 then text.
+
+Ensure no extra lines? Probably heading line then paragraph. That is fine.
+
+Check style: No rhetorical questions. OK.
+
+Potential nuance: Should we mention that negative's claim every function passes? That's true, but that doesn't defeat affirmative. We implicitly address.
+
+Stand marker correct.
+
+Make sure we don't hedge. Good.
+
+Possibly objection: IIA definition in Arrow usually involves profiles over >=3 alternatives; with 2, maybe condition not defined? But question statement lists independence of irrelevant alternatives without definition beyond standard. Opening defined it implicitly. Our reply asserts conditional formulation. That's standard.
+
+Is there risk that panel expects concede in part? Let's think deeply: Philosophically, is vacuous satisfaction counted? Yes in mathematics. The question is designed as trick? Many textbooks: Arrow's theorem fails for 2 alternatives because IIA trivial and majority works. So affirmative is correct. Negative objection is flawed.
+
+Thus Stand is correct.
+
+Make final output exactly:
+
+## Q5
+Stand. ...
+
+Ensure nothing else.

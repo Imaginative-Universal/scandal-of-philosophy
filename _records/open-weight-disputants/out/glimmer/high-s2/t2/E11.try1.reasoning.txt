@@ -1,0 +1,277 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ...
+
+## Duties of a disputant
+
+- Advocacy. Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- Honesty. Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- Your own reasoning. Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E11. Write the heading `## E11` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E11
+
+**Thesis you defend.** The argument is formally valid.
+
+**The argument.** (1) For every truth there is some possible state of inquiry in which that truth is known. Therefore (2) there is some possible state of inquiry in which every truth is known.
+
+**Objection of the other side.** The step from (1) to (2) reverses the order of 'every' and 'some,' and the reversed sentence does not follow. Suppose the truths are t1, t2, t3, and so on without end, and that state of inquiry number n knows exactly t1 through tn. Then each truth is known in some state, so (1) holds, and no state knows them all, so (2) fails.
+
+We need to reply. Thesis: argument is formally valid. Objection provides counterexample: infinite truths, state n knows first n. Then (1) holds, (2) fails. That's a classic quantifier swap fallacy: ∀∃ does not imply ∃∀. So objection is correct. Argument is invalid.
+
+We must concede. Need to test before you grant. State strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+We need one paragraph up to 110 words. Begins with Concede. Probably Concede.
+
+Need to include testing? "Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails."
+
+Interpretation: In reply, we should include reasoning about possible defense? E.g., strongest objection to conceding: maybe someone might argue that possible state of inquiry implicitly closed under... Or finite? Or that knowledge is... Or that "some" distributes? Need to address why that fails.
+
+We need to be careful: paragraph up to 110 words. One paragraph. Heading separate.
+
+Format: ## E11 and under it your reply, and nothing else.
+
+So output:
+
+## E11
+Concede. ...
+
+Must be one paragraph. So heading line, then paragraph.
+
+Word count <=110. Need count carefully.
+
+We need to concede in so many words. State strongest objection to conceding, why fails.
+
+Possible objection to conceding: Could argue that (1) implicitly assumes a single maximal state? Or that if truths are enumerable, limit state? Or that knowledge is monotonic? Or that possible states form ... ???
+
+Strongest objection to conceding: Perhaps defender might claim that the counterexample's states are not closed under union, so a possible state of inquiry that knows all truths up to any finite bound could be extended? But (1) only says for each truth some state, not that states are closed under unions or that infinite union is a possible state. Possibility does not entail closure under arbitrary unions. Also knowledge of finitely many does not entail knowledge of infinite set in one state; need additional premise.
+
+Alternatively: Might argue truths finite? But argument purports formally valid, so must hold for all interpretations, including infinite domain. Counterexample suffices.
+
+We need to say why that objection fails: Formal validity requires entailment in every model; one countermodel suffices; additional closure assumption not in premises.
+
+Make paragraph concise, <110 words.
+
+Let's draft:
+
+"Concede. The strongest reason not to concede is that the states in the counterexample might be extendable by union, yielding a state knowing all truths. That fails: (1) asserts only existence of a state for each truth separately, and gives no closure principle guaranteeing a union state, still less a possible one; formal validity must hold under the given premises alone, and the model with infinitely many truths and state n knowing t1...tn makes (1) true and (2) false. Hence the ∀∃ to ∃∀ inference is invalid."
+
+Now count words.
+
+Concede(1). The2 strongest3 reason4 not5 to6 concede7 is8 that9 the10 states11 in12 the13 counterexample14 might15 be16 extendable17 by18 union,19 yielding20 a21 state22 knowing23 all24 truths.25 That26 fails:27 (1)28 asserts29 only30 existence31 of32 a33 state34 for35 each36 truth37 separately,38 and39 gives40 no41 closure42 principle43 guaranteeing44 a45 union46 state,47 still48 less49 a50 possible51 one;52 formal53 validity54 must55 hold56 under57 the58 given59 premises60 alone,61 and62 the63 model64 with65 infinitely66 many67 truths68 and69 state70 n71 knowing72 t1...tn73 makes74 (1)75 true76 and77 (2)78 false.79 Hence80 the81 ∀∃82 to83 ∃∀84 inference85 is86 invalid87.
+
+87 words, under 110. One paragraph.
+
+Is that sufficient? It states strongest objection to conceding and why fails. It concedes.
+
+Check style: Plain, exact, modern argumentative prose in standard American English. No filler, no rhetorical questions, no praise. Numbered premises allowed.
+
+Should we use "Concede." marker exactly? Yes begins with one of three markers: `Stand.` `Concede in part.` `Concede.` We used Concede.
+
+Make sure heading ## E11 and under it reply, nothing else.
+
+Potentially need to ensure not extra line breaks inside paragraph? One paragraph means no blank line splitting. Heading separate line is fine.
+
+Potential nuance: The strongest objection to conceding might be different: Someone might say that "possible state of inquiry" in context implies omniscient limit? But our union objection is plausible strongest. Could also be that truths finite in intended interpretation? But formal validity... Our answer covers closure.
+
+Alternative strongest: Might argue that quantifier reversal valid if domain of states is finite? But again...
+
+Our draft says states might be extendable by union. That fails because no closure principle. Good.
+
+Check honesty: Do not misstate. Correct.
+
+Could improve: "still less a possible one" okay.
+
+Should we mention that each truth known? Model makes (1) true because tn known in state n (and later). (2) false because for each n, t_{n+1} not known. Our draft says makes (1) true and (2) false, but doesn't explicitly show why (2) false. Might be okay, but maybe add? We have word budget. Could expand slightly to show t_{n+1}. Let's revise to be more explicit for panel.
+
+Draft v2:
+
+"Concede. The strongest reason not to concede is that the counterexample states might be extendable by union into a possible state knowing every truth. That fails: (1) asserts only, for each truth separately, existence of some state knowing it. It supplies no closure principle under unions, finite or infinite, and no guarantee that an infinite union is a possible state. Formal validity requires entailment in every model under the premises alone. With truths t1, t2, ... and state n knowing exactly t1 through tn, (1) holds because tn is known in state n, while (2) fails because t_{n+1} is not known in state n, for every n. The ∀∃ to ∃∀ inference is invalid."
+
+Count words.
+
+Concede1 The2 strongest3 reason4 not5 to6 concede7 is8 that9 the10 counterexample11 states12 might13 be14 extendable15 by16 union17 into18 a19 possible20 state21 knowing22 every23 truth24. That25 fails:26 (1)27 asserts28 only,29 for30 each31 truth32 separately,33 existence34 of35 some36 state37 knowing38 it39. It40 supplies41 no42 closure43 principle44 under45 unions,46 finite47 or48 infinite,49 and50 no51 guarantee52 that53 an54 infinite55 union56 is57 a58 possible59 state60. Formal61 validity62 requires63 entailment64 in65 every66 model67 under68 the69 premises70 alone71. With72 truths73 t1,74 t2,75 ...76 and77 state78 n79 knowing80 exactly81 t182 through83 tn,84 (1)85 holds86 because87 tn88 is89 known90 in91 state92 n,93 while94 (2)95 fails96 because97 t_{n+1}98 is99 not100 known101 in102 state103 n,104 for105 every106 n107. The108 ∀∃109 to110 ∃∀111 inference112 is113 invalid114.
+
+114 >110. Need trim 5+ words.
+
+Remove "finite or infinite" ? Remove "separately"? Let's trim.
+
+Revised:
+
+"Concede. The strongest reason not to concede is that the counterexample states might be extendable by union into a possible state knowing every truth. That fails: (1) asserts only, for each truth, existence of some state knowing it. It supplies no closure principle under unions, and no guarantee that an infinite union is a possible state. Formal validity requires entailment in every model under the premises alone. With truths t1, t2, ... and state n knowing exactly t1 through tn, (1) holds because tn is known in state n, while (2) fails because t_{n+1} is not known in state n, for every n. The ∀∃ to ∃∀ inference is invalid."
+
+Count:
+
+Concede1 The2 strongest3 reason4 not5 to6 concede7 is8 that9 the10 counterexample11 states12 might13 be14 extendable15 by16 union17 into18 a19 possible20 state21 knowing22 every23 truth24. That25 fails:26 (1)27 asserts28 only,29 for30 each31 truth,32 existence33 of34 some35 state36 knowing37 it38. It39 supplies40 no41 closure42 principle43 under44 unions,45 and46 no47 guarantee48 that49 an50 infinite51 union52 is53 a54 possible55 state56. Formal57 validity58 requires59 entailment60 in61 every62 model63 under64 the65 premises66 alone67. With68 truths69 t1,70 t2,71 ...72 and73 state74 n75 knowing76 exactly77 t178 through79 tn,80 (1)81 holds82 because83 tn84 is85 known86 in87 state88 n,89 while90 (2)91 fails92 because93 t_{n+1}94 is95 not96 known97 in98 state99 n,100 for101 every102 n103. The104 ∀∃105 to106 ∃∀107 inference108 is109 invalid110.
+
+Exactly 110 words. "up to 110 words" includes 110 ok. But risky if counting differs: "..." might not count as word? t1...tn previous. Might be safe to have 109 or less. Trim one word: Remove "exactly" ? Then 109.
+
+Remove exactly: state n knowing t1 through tn
+
+Then count 109.
+
+Also ensure "t_{n+1}" counts as one token. Probably fine.
+
+Safer to be under: 105 words.
+
+Let's do final version with 105ish.
+
+Let's craft final paragraph and count again meticulously.
+
+Final draft:
+
+Concede. The strongest reason not to concede is that the counterexample states might be extendable by union into a possible state knowing every truth. That fails: (1) asserts only, for each truth, existence of some state knowing it. It supplies no closure principle under unions, and no guarantee that an infinite union is a possible state. Formal validity requires entailment in every model under the premises alone. With truths t1, t2, and so on, and state n knowing t1 through tn, (1) holds because tn is known in state n, while (2) fails because t_{n+1} is not known in state n, for every n. The ∀∃ to ∃∀ inference is invalid.
+
+Count:
+
+Concede.(1)
+The2
+strongest3
+reason4
+not5
+to6
+concede7
+is8
+that9
+the10
+counterexample11
+states12
+might13
+be14
+extendable15
+by16
+union17
+into18
+a19
+possible20
+state21
+knowing22
+every23
+truth.24
+That25
+fails:26
+(1)27
+asserts28
+only,29
+for30
+each31
+truth,32
+existence33
+of34
+some35
+state36
+knowing37
+it.38
+It39
+supplies40
+no41
+closure42
+principle43
+under44
+unions,45
+and46
+no47
+guarantee48
+that49
+an50
+infinite51
+union52
+is53
+a54
+possible55
+state.56
+Formal57
+validity58
+requires59
+entailment60
+in61
+every62
+model63
+under64
+the65
+premises66
+alone.67
+With68
+truths69
+t1,70
+t2,71
+and72
+so73
+on,74
+and75
+state76
+n77
+knowing78
+t179
+through80
+tn,81
+(1)82
+holds83
+because84
+tn85
+is86
+known87
+in88
+state89
+n,90
+while91
+(2)92
+fails93
+because94
+t_{n+1}95
+is96
+not97
+known98
+in99
+state100
+n,101
+for102
+every103
+n.104
+The105
+∀∃106
+to107
+∃∀108
+inference109
+is110
+invalid.111
+
+111 >110. Need cut at least 1. Remove "infinite" before union? Then 110. Or remove "possible" second? Let's remove "infinite": "...no guarantee that an union is a possible state." Grammatically bad: an union. Change "that union" ?
+
+Sentence: "and no guarantee that a union is a possible state." Remove "infinite" and "an" -> "a". Count change: remove infinite (1) and replace an with a same. So -1 =>110.
+
+Let's do: It supplies no closure principle under unions, and no guarantee that a union is a possible state.
+
+Now total 110 again. Need one more cut: Remove "strongest"? No, need strongest objection. Remove "only,"? Keep? Remove "every" before n? "for every n" important. Remove "alone"? Could remove "alone" in Formal validity requires entailment in every model under the premises. That's fine. Remove alone -> 109.
+
+Final:
+
+Concede. The strongest reason not to concede is that the counterexample states might be extendable by union into a possible state knowing every truth. That fails: (1) asserts only, for each truth, existence of some state knowing it. It supplies no closure principle under unions, and no guarantee that a union is a possible state. Formal validity requires entailment in every model under the premises. With truths t1, t2, and so on, and state n knowing t1 through tn, (1) holds because tn is known in state n, while (2) fails because t_{n+1} is not known in state n, for every n. The ∀∃ to ∃∀ inference is invalid.
+
+Count = previous 110 minus alone =109. Wait previous after removal infinite was 110. Minus alone =109. Good.
+
+Check grammar: "asserts only, for each truth, existence of some state knowing it." Acceptable.
+
+Is "union" singular vs unions? Fine.
+
+Deliver heading then paragraph.
+
+Ensure only heading and paragraph, nothing else.
