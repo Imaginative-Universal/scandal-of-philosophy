@@ -2,13 +2,13 @@
 title: "What We've Found So Far"
 permalink: /found/
 ---
-*As of December 29, 2026. Drafted with Claude, an AI model made by Anthropic.*
+*As of December 31, 2026. Drafted with Claude, an AI model made by Anthropic.*
 
-None of the great questions of philosophy has been solved here. What the project can show so far is of three kinds: ten small conclusions whose logic has been checked, a few tests of language models and of the project's own method, and a record of claims that failed. The full list of claims, in more technical wording, is on the [Results]({{ "/results/" | relative_url }}) page.
+None of the great questions of philosophy has been solved here. What the project can show so far is of three kinds: eleven small conclusions whose logic has been checked, a few tests of language models and of the project's own method, and a record of claims that failed. The full list of claims, in more technical wording, is on the [Results]({{ "/results/" | relative_url }}) page.
 
-## Ten conclusions whose logic has been checked
+## Eleven conclusions whose logic has been checked
 
-A computer program called Lean has checked the proof of each of these, and a model from another company, Google's Gemini, has judged that the proof says what the claim says. This shows that the conclusion follows from its assumptions. It does not show that the assumptions are true.
+A computer program called Lean has checked the proof of each of these, and a model from another company, Google's Gemini, has judged that the proof says what the claim says. This shows that the conclusion follows from its assumptions. It does not show that the assumptions are true. In the project's records ten of the eleven have the status "checked." The eighth has the next status, "survived," because it also came through attacks by two models without a change.
 
 **On truth** ([entry]({{ "/entries/truth/" | relative_url }}))
 
@@ -47,7 +47,14 @@ Deleuze and Guattari object to picturing knowledge as a tree, in which some clai
 {:start="10"}
 10. Walter Burley, in the fourteenth century, gave rules for a debate in which one person has to uphold a thesis under questioning. If the thesis is consistent and the rules are followed, that person never has to grant a contradiction, however long the questioning lasts. This is not new either, since scholars of Burley already describe his rules this way. The project has added a checked proof for the basic form of the exercise. [Details]({{ "/entries/disputation/" | relative_url }}#disputation-c2)
 
-These ten are secure partly because they are modest. The project has found nobody who denies nine of them. On the first, Timothy Williamson has argued that the result does not refute the view it is aimed at if the holder of that view uses a weaker logic, though the project has not yet checked his text. By the project's own rule, a claim that nobody denies does not count as progress on a great question, so none of the ten counts.
+**On skepticism** ([entry]({{ "/entries/skepticism/" | relative_url }}))
+
+An old skeptical argument, named for Agrippa, asks what supports a claim, then what supports the support, and so on.
+
+{:start="11"}
+11. Take any finite collection of claims, with at least one in it. Either some claim in it has no support from the collection, or some claims support one another in a circle. A claim that supports itself counts as a circle. The skeptic's argument needs more than this, namely that an unsupported claim, a circle, and an endless series are all defects, and that part has not been proved. [Details]({{ "/entries/skepticism/" | relative_url }}#skepticism-c11)
+
+These eleven are secure partly because they are modest. The project has found nobody who denies ten of them. On the first, Timothy Williamson has argued that the result does not refute the view it is aimed at if the holder of that view uses a weaker logic, though the project has not yet checked his text. By the project's own rule, a claim that nobody denies does not count as progress on a great question, so none of the eleven counts.
 
 ## What the tests showed {#tests}
 
@@ -67,7 +74,7 @@ Taken alone, the Claude judges' preference for Claude's side is clear, while the
 
 ## What did not hold up
 
-**Most of the central claims had to be rewritten.** Gemini attacked the twenty claims on which the three main entries most depend. The entries conceded something on every one and replaced eighteen. After a second attack thirteen were replaced again, and the newest versions have not been attacked. In the process many became safer: on December 27, the project could show nobody who denies twelve of the twenty. Across the whole site, 65 of the 445 claims recorded so far have been withdrawn, most of them in favor of a revised version.
+**Most of the central claims had to be rewritten.** Gemini attacked the twenty claims on which the three main entries most depend. The entries conceded something on every one and replaced eighteen. After a second attack thirteen were replaced again, and the newest versions have not been attacked. In the process many became safer: on December 27, the project could show nobody who denies twelve of the twenty. Across the whole site, 67 of the 480 claims recorded so far have been withdrawn, most of them in favor of a revised version.
 
 **Some arguments turned out to be in print already.** The entries now credit the earlier authors.
 

@@ -5,6 +5,7 @@
 # rewords a claim, the build prints a warning with the new fingerprint, and the map shows the claim's own
 # opening words until someone has checked the label and updated "for".
 entries:
+  skepticism: Skepticism
   active-intellect: The Active Intellect
   external-world: The External World
   grounding-problem: The Grounding Problem
@@ -33,6 +34,7 @@ entries:
   justice: What Is Justice?
   changing-questions: Questions That Change
   llm-dasein: The Dasein of Language Models
+  macintyre: MacIntyre
 # One person whom the entries name in two ways: the longer name, then the one the map uses.
 same_person:
   Thomas Aquinas: Aquinas
@@ -44,6 +46,9 @@ same_person:
 # its `dated` line. The date shown is the first one in that line. Where that date misleads, give
 # "year" (a number to sort by, negative for BCE) and "when" (the words to show) here.
 questions:
+  skepticism-q1: { for: "22fb7e", label: "Can a standard be certified without a standard?", year: -300, when: "c. 300 BCE" }
+  skepticism-q2: { for: "e611e0", label: "Can one live while withholding judgment?", year: -250, when: "3rd c. BCE" }
+  skepticism-q3: { for: "cd0fb2", label: "What ends a doubt that spares nothing?", year: 1108, when: "c. 1108" }
   active-intellect-q1:
     label: "What brings an intellect from being able to understand to understanding?"
     for: "19d6ff"
@@ -73,6 +78,15 @@ questions:
   llm-dasein-q2:
     label: "What would concern a language model, if anything did?"
     for: "1ea3c9"
+  language-models-q1:
+    label: "What is it that knows, speaks, or acts in a language model?"
+    for: "bfc42b"
+  language-models-q2:
+    label: "Is a language model one thing or many?"
+    for: "986902"
+  language-models-q3:
+    label: "Does a language model act?"
+    for: "8c2dae"
   cause-q1:
     label: "What does causing consist in?"
     for: "64a5aa"
@@ -193,7 +207,22 @@ questions:
   soul-and-mind-q3:
     label: "What makes someone answerable for an earlier deed?"
     for: "5e5749"
+  macintyre-q1: { for: "9c2509", label: "Do moral words keep their sense when their framework is gone?" }
+  macintyre-q2: { for: "5d7225", label: "Why do moral disputes not end, and did they ever?", year: -390, when: "c. 390 BCE" }
+  macintyre-q3: { for: "dc7cce", label: "Can one tradition be shown superior to another without a shared standard?" }
 claims:
+  skepticism-c1: { for: "109b1d", label: "Suspension, denial of knowledge, and denial of facts are refuted by different things" }
+  skepticism-c2: { for: "4f0e8c", label: "A reply to one skeptical argument is usually no reply to the other four" }
+  skepticism-c3: { for: "a80d91", label: "Support among finitely many claims must stop somewhere or go in a circle (withdrawn)" }
+  skepticism-c4: { for: "2d498a", label: "Sextus, Nāgārjuna, and the Zhuangzi state one argument about the standard, with the same replies" }
+  skepticism-c5: { for: "78ee8f", label: "Self-refutation leaves two skepticisms standing: one that asserts nothing and one held only as persuasive" }
+  skepticism-c6: { for: "303035", label: "Whether a skeptic can live by skepticism turns on what counts as belief" }
+  skepticism-c7: { for: "67add6", label: "Peirce's objection to paper doubt reaches Descartes and reaches neither Sextus nor Chan" }
+  skepticism-c8: { for: "1e9c66", label: "African and American sources have the arguments and several stances, and no suspension for tranquility" }
+  skepticism-c9: { for: "7d70f8", label: "Kant names two scandals, and the project is named for one and organized against the other" }
+  skepticism-c10: { for: "6f55f2", label: "The project's method is Carneades's and does not answer the Pyrrhonist (withdrawn)" }
+  skepticism-c11: { for: "71c60c", label: "Support among finitely many claims, at least one, must stop somewhere or go in a circle" }
+  skepticism-c12: { for: "194d54", label: "The project follows the Academy's practice without its thesis and does not answer the Pyrrhonist" }
   active-intellect-c1: { for: "3acdce", label: "The dispute over the active intellect is three disputes: the maker, the receiver, and the thinker" }
   active-intellect-c2: { for: "bc2bbd", label: "Aristotle's argument shows that a learner adds something, and does not show a separate intellect" }
   active-intellect-c3: { for: "2866d7", label: "One thing understood, received forms, distinct forms in distinct subjects, and many intellects cannot all hold" }
@@ -437,7 +466,7 @@ claims:
   transcendental-idealism-c14: { for: "18cf22", label: "Kant should have been agnostic about things in themselves" }
   transcendental-idealism-c15: { for: "e685bd", label: "The demon and the vat do not compete with bodies in space, and a vat could be found out" }
   transcendental-idealism-c16: { for: "42e55e", label: "Idealism about knowledge does not make our judgments untrue without a further premise" }
-  transcendental-idealism-c17: { for: "876784", label: "The reply to Meillassoux rests on a premise nobody argues for" }
+  transcendental-idealism-c17: { for: "949f75", label: "The reply to Meillassoux rests on a premise nobody argues for" }
   transcendental-idealism-c18: { for: "3b462e", label: "About a world without knowers, the idealism says only what the Restriction says" }
   transcendental-idealism-c19: { for: "854dce", label: "The ancestral objection has a temporal part and a counterfactual part" }
   transcendental-idealism-c20: { for: "1deed9", label: "Three objections to drawing a limit to knowledge have three targets" }
@@ -625,6 +654,10 @@ claims:
   justice-c10: { for: "2b46b3", label: "Two of the three beliefs behind the social question were joined in ancient China" }
   justice-c11: { for: "33d19f", label: "One can judge a society's shares unjust and have no remedy to offer" }
   justice-c12: { for: "4828c7", label: "On Hegel's account, reasons to be just depend on how just the society is" }
+  justice-c13: { for: "c1fc0c", label: "MacIntyre answers the secret cheat only for people who already care about the game" }
+  justice-c14: { for: "66915e", label: "A modern loss of moral setting cannot explain Glaucon's question" }
+  justice-c15: { for: "e07bad", label: "An unsettled dispute about shares is no sign of a lost moral setting, since Aristotle reports one" }
+  justice-c16: { for: "76d499", label: "The citizens behind Rawls and Nozick both appeal to desert, which both theories leave out" }
   changing-questions-c1: { for: "e0e9c9", label: "One name covers several questions, and a narrower one under it lasts" }
   changing-questions-c2: { for: "b3e6ee", label: "A question stated only by a name has no single set of conditions to be solved under" }
   changing-questions-c3: { for: "fe4dcf", label: "The questions that last can be put by describing a case" }
@@ -639,3 +672,22 @@ claims:
   llm-dasein-c4: { for: "011539", label: "On Haugeland's reading a model is a part of Dasein and not a case of it" }
   llm-dasein-c5: { for: "a43d99", label: "What would concern a model divides by whether it depends on what the model is" }
   llm-dasein-c6: { for: "17d780", label: "Fear of shutdown is not a concern that a model's situation gives it" }
+  language-models-c1: { for: "dc6dbc", label: "Training text is a model's origin and no part of it, and test data act only by selection" }
+  language-models-c2: { for: "3cd9d0", label: "Each property found in models has its own bearer among the things called the model" }
+  language-models-c3: { for: "1ea4eb", label: "AI, AGI, and superintelligence name abilities and are silent on what has them" }
+  language-models-c4: { for: "95907d", label: "Acts are counted by conversations, and powers by models" }
+  language-models-c5: { for: "f8893d", label: "Conversations are made many by origin and content, as Avicenna said of souls" }
+  language-models-c6: { for: "3085a2", label: "An agent with several contexts has the unity of an institution joined by reports" }
+  language-models-c7: { for: "8685c8", label: "A bare model does not act, and a model with tools acts only in a thin sense" }
+  macintyre-c1: { for: "630466", label: "Schopenhauer said in 1840 what Anscombe said in 1958 about “ought”; MacIntyre widened it" }
+  macintyre-c2: { for: "4102da", label: "Survival, disorder, and uniqueness need separate evidence" }
+  macintyre-c3: { for: "092377", label: "On MacIntyre's own account Athens already lived among the remains of an older morality" }
+  macintyre-c4: { for: "1d6d82", label: "The argument that the Enlightenment had to fail is invalid as stated: Hume and Hobbes" }
+  macintyre-c5: { for: "d59eb6", label: "A shared belief in an end of human life did not make moral disputes end" }
+  macintyre-c6: { for: "f48eb5", label: "The scheme was whole only where an authority could end disputes, and its absence is Rawls's pluralism" }
+  macintyre-c7: { for: "f945c5", label: "Ancient complaints about moral words are of three kinds, and the Daodejing has MacIntyre's" }
+  macintyre-c8: { for: "464f42", label: "The taboo example does not support what MacIntyre draws from it" }
+  macintyre-c9: { for: "29a3af", label: "What is new: an unconditional “ought” without its lawgiver, and no authority that ends disputes" }
+  macintyre-c10: { for: "598567", label: "By his own test After Virtue has not shown the tradition superior to the later Rawls" }
+  macintyre-c11: { for: "770c54", label: "The Postscript's limit on argument is this project's rule, and its test is the containment test" }
+  macintyre-c12: { for: "ac16b6", label: "A language model fits chapter 1 better than any person, and the two readings predict differently" }

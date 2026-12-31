@@ -23,4 +23,5 @@ roots = [
   "DeleuzeGuattari.Order",
   "Attack.PlantedFlaws",
   "Attack.Findings",
+  "Skepticism.Trilemma",
 ]

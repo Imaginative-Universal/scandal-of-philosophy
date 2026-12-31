@@ -11,6 +11,9 @@ baseurl: ""
 
 repository: Imaginative-Universal/scandal-of-philosophy
 
+# The project's YouTube channel, linked from the Films page, About, and the foot of every page.
+youtube: https://www.youtube.com/channel/UCz1-0ZId3d4DonG3jIiM51w
+
 collections:
   entries:
     output: true

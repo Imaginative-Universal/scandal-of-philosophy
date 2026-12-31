@@ -78,7 +78,7 @@ module Rhizome
     same = labels["same_person"] || {}
     briefs = labels["questions"] || {}
     file = "#{source}/_data/topics.yml"
-    topics = (File.exist?(file) ? YAML.safe_load(File.read(file, encoding: "UTF-8")) : []) + [{ "slug" => "other", "name" => "Outside the fifteen topics" }]
+    topics = (File.exist?(file) ? YAML.safe_load(File.read(file, encoding: "UTF-8")) : []) + [{ "slug" => "other", "name" => "Outside the listed topics" }]
     name_of = ->(pos) { same[pos["author"]] || pos["author"] }
     warnings = []
 

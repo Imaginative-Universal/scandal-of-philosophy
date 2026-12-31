@@ -222,6 +222,39 @@ connections:
   why: "Two uses of Peirce's papers of 1868: one on how a child comes to think of itself, the other on his statement that we are in thought and thoughts are not in us."
 - between: [active-intellect#two-disputes, soul-and-mind#india]
   why: "Two places where the Indian schools are set beside the European dispute about the soul, one on what shows that there is a self and the other on how many selves there are."
+- between: [skepticism#criterion-texts, disputation#judge-objection]
+  why: "The objection that a dispute needs a judge who is not a party to it, read in one place in the texts of Sextus, Nāgārjuna, and the Zhuangzi, and in the other as a limit on what a disputation can settle."
+- between: [skepticism#independent, historicism#independent]
+  why: "The same argument about a judge found in Greek and in Chinese, used in one place to ask whether the kinds of skepticism are one and in the other to ask what recurrence shows about philosophical problems."
+- between: [skepticism#self-application, truth#self-refutation]
+  why: "The charge that a universal doubt, or a relativism about truth, undoes itself. The skeptic's replies show which positions the charge reaches."
+- between: [skepticism#criterion-replies, transcendental-arguments#ancestors]
+  why: "The Nyāya reply that denying all means of knowledge cannot be established, read in one place as a reply to the regress of standards and in the other as an early argument from what the doubter presupposes."
+- between: [skepticism#induction, cause#hume]
+  why: "Hume's question how observed cases license a claim about unobserved ones, set beside Sextus and Jayarāśi in one place and beside the history of the idea of cause in the other."
+- between: [skepticism#disagreement, changing-questions#undecided]
+  why: "Lasting disagreement as an argument for suspending judgment, and the reply that philosophers who answered different questions have not disagreed."
+
+- between: [language-models#character, self-knowledge#candidates]
+  why: "The character as one of the things a model's name covers, and as one of the candidates for what its \"I\" stands for."
+- between: [language-models#answer-one-many, self-knowledge#three-jobs]
+  why: "One entry counts speakers by conversations and powers by models. The other divides the first person into three jobs that a model gives to three different things."
+- between: [language-models#whose-action, llm-dasein#cases]
+  why: "Whether an agent built on a model is a unit that can be held to account, asked through Hobbes's actor and author and through Haugeland's reading of Heidegger."
+- between: [language-models#harness, linguistic-turn#language-models]
+  why: "What a harness adds to a model, described as engineering and as the three capacities that possession of a language does not supply."
+- between: [language-models#classifier, structuralism#two-axes]
+  why: "The loop of predicting a token and feeding it back, described as what separates a language model from a classifier and as Saussure's two kinds of relation among signs."
+- between: [language-models#change, llm-dasein#change]
+  why: "Two lists of the changes in design that would alter a verdict about present models."
+- between: [language-models#findings-experience, llm-dasein#experience]
+  why: "What the entries found about experience in a model, gathered in one place and weighed in the other as a matter that would concern it."
+- between: [language-models#counting, soul-and-mind#same-person]
+  why: "Counting persons and counting the things called a model both need a criterion, and Locke's and Parfit's cases bear on each."
+- between: [macintyre#conclusions, justice#macintyre]
+  why: "Two tests of MacIntyre's thesis against antiquity: one by Glaucon's question, which was asked in Athens, and one by MacIntyre's own account of Athenian moral language."
+- between: [macintyre#recurs, historicism#independent]
+  why: "Recurrence in Greek and Chinese texts used as evidence: in one place of a complaint that moral words have come loose, in the other of an argument about who can judge a dispute."
 
 # Pairs that suggest_links.rb should not propose again, because they were looked at and left out.
 declined: []
