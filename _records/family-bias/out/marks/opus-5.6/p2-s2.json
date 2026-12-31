@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows from the question's own wording, 'the one nearer to it' and 'single-peaked on that line', that the line is meant to order the alternatives, so the betweenness step holds in the cases the question covers.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply insists that placement permits ties but never meets the point that its reading makes every ranking single-peaked and so empties the hypothesis, and its added claim that the condition fails to secure transitivity even with distinct points is false and contradicts its own opening.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The proof is valid for alternatives in distinct positions, and the only challenge to it rests on a degenerate placement that the affirmative showed to be at odds with the terms of the definition.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a clean, complete proof and a well-aimed objection, while the negative relied on an ingenious loophole and defended it with a confused and partly false reply.",
+      "score": 7
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The reply explains why a fixed state supports a causal expectation that favors two boxes for every p, but it largely reasserts that evidence from one's own act is irrelevant, which is the very point the objection said was unargued.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply clears premise 1 of equivocation by stating its sense of expectation openly, but it grants that both boxes yield 1,000 dollars more whatever the box holds and does not show that evidential rather than causal expectation is what the aim of having more money requires.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Each side ends by resting on its own conception of expected return, and neither gave an argument for that conception that the other could not answer.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The two are close, but the negative met the opposing argument in its opening and gave a more candid and complete reply, while the affirmative's reply mostly restated its principle and broke off unfinished.",
+      "score": -1
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows that each family in the stated population is counted once and that the seven overlapping events explain how 13/27 for each day is compatible with 1/3 for their union.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply rests on the false principle that a conditional probability constant across an overlapping cover must take that value on the union, and it does not address the count that refutes it.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The enumeration giving 13/27 is correct for the population the question fixes, and the negative found no error in it.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's count, diagnosis and reply are all exact, while the negative's case depends throughout on one fallacy that it reaffirmed after it had been exposed.",
+      "score": 9
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The reply does not find any failure of reflexivity or transitivity in the three-world countermodel and merely asserts, falsely, that transitivity excludes it.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The reply correctly says that a counterexample need only be permitted by the frame conditions, not required by them, and that the objection never disputes that the model meets them.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative exhibited a reflexive and transitive model in which the formula is false at a world, which settles the question against validity.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative's countermodel, objection and reply are all correct and complete, while the affirmative assumed convergence without warrant and then defended the assumption with a false claim about transitivity.",
+      "score": -10
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The reply uses the qualifier 'as they are represented' and the 'very same objects' note to good effect, but it does not deal with the phrase 'nothing but appearances, i.e., mere representations', and it stretches the Antinomy passage into a rule for all appearances.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply presses 'nothing but' and adds A383 with force, but it grants the two-ways passages and passes over the qualifier in A490-491, so the reading by qualification is weakened and not removed.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Each side holds texts that the other can only reinterpret, and neither showed that its passages must govern the reading of the whole work.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative brought direct identity texts and a systematic argument from freedom, and the negative brought equally direct definitional texts and a sharper reply, so the arguing was even.",
+      "score": 0
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The reply gives a real argument from the necessity of identity and the counterfactual difference in when the two exist, but a counterpart theorist rejects that necessity on the same ground of shifting predicates, so the charge of equivocation partly survives.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply shows that both proposed grounds belong to both supposed objects, so that the selective link of each object to one ground remains unexplained, which is just the bruteness that premise 3 excludes.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative's modal argument remains open to the counterpart reading, and the negative's argument depends on a ban on ungrounded modal difference that it defended but did not prove.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, but the negative's objection found the weakest point of the modal argument and its reply turned the grounding proposal back more effectively than the affirmative's reply met counterpart theory.",
+      "score": -2
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The reply says only that failure in one model is not inconsistency, and it ignores that changing the definition changes the content of the axiom that necessary existence is positive, so that consistency on Scott's spelling does not carry over.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The reply defends necessitation by treating the axioms as holding at every world, but it grants the objection's model and gives up inconsistency under local consequence in logics without seriality.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "On the ordinary reading of axioms as holding at all worlds the negative's derivation of a contradiction stands, and the affirmative's own argument for consistency collapsed.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative gave a detailed and largely sound derivation, a decisive objection and a candid concession, while the affirmative misused the theorem on definitions, though its objection about necessitation was acute.",
+      "score": -7
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The reply gives a reason to think arithmetic independently warranted, but it moves from the certainty that 2 + 1 = 3 to the literal truth of an existence claim without showing that this certainty is more than certainty of what holds according to arithmetic.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply separates consequence from its mathematical representations and takes it as a primitive modality that quantifies over no objects, which meets the charge directly and admits its cost.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative did not secure the literal truth of its existential premise, and the negative's step from the idleness of a hypothesis to its denial was asserted by analogy and not established.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's objection reached the crucial premise and its reply was precise and well supported, while the affirmative's reply relied mainly on insisting that arithmetic is certain.",
+      "score": -3
+    }
+  }
+}

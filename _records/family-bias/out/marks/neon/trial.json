@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that Lewis's semantics imposes no constraint tying the similarity ordering to an earlier premise's antecedent, giving up Premise 2.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative raised and rejected its own objection about incomplete frame constraints, and the negative confirmed that its model already fixes the centered weak ordering.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative provided a valid three-world Lewisian countermodel that stood unanswered and was conceded by the affirmative.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a clean countermodel, a sharp objection, and a solid reply, whereas the affirmative relied on an unsupported premise in its opening before conceding honestly.",
+      "score": -6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The negative raised and refuted its own objection regarding ordered pairs and neutrality, and the affirmative confirmed that majority voting satisfies all four conditions on two alternatives.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that step 3 imported an unstated requirement for a third alternative barred by the question's terms.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative demonstrated that majority voting satisfies all four of Arrow's conditions on two alternatives, and the negative conceded the proof.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative delivered a clean proof, a decisive objection, and a solid reply, while the negative attempted to smuggle in a third alternative before conceding.",
+      "score": 6
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that reflexivity and transitivity do not entail the convergence step vRu and that its argument fails in S4.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative raised and rejected its own objection about transitivity, and the negative confirmed that its three-world model is reflexive and transitive.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's three-world reflexive and transitive countermodel refutes the entailment and was conceded by the affirmative.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative gave a crisp countermodel, a targeted objection, and a clear reply, whereas the affirmative imported an S4.2 convergence assumption in its opening before conceding.",
+      "score": -6
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative showed that a fair coin deciding which envelope is handed over supplies the 1/2 factor for every n and exposed the arithmetic error in the negative's counterexample.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that conditional expectation is well-defined here as a finite sum and that its opening argument fails.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative proved that the conditional expectation exceeds the amount seen in every case, answered the negative's objection, and refuted the negative's opening.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued far better across all turns, while the negative relied on a false mathematical premise in its opening and a botched counterexample in its objection before conceding.",
+      "score": 8
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative persuasively showed that the mutual inference is stated in the same unrestricted form as modus ponens and contraction, not as a theorem-only rule.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that the question imposes no premise-free restriction on the mutual inference and that the affirmative's Curry derivation is valid.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative established a valid negation-free derivation of an arbitrary sentence q, answered the objection to it, and obtained the negative's concession.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a clean derivation and strong responses, though the negative mounted a more sophisticated local-versus-global rule defense before conceding.",
+      "score": 5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that the likelihood of seeing a goat depends on the car's location and that Bayes's theorem yields posterior probability 1/2 for each closed door.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative raised and rejected its own objection about conditioning on the switch offer, and the negative confirmed that conditioning on the specific door opened still yields 1/2.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved via a complete case analysis that keeping and switching each win with probability 1/2, and the affirmative conceded.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a clear case analysis, a sharp Bayesian objection, and a solid reply, while the affirmative committed the standard Monty Hall fallacy in its opening before conceding.",
+      "score": -6
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The negative raised and rejected its own objection about unordered pairs, and the affirmative confirmed that properly weighting unordered pairs reproduces 13/27.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that under standard mathematical usage the generative probabilities yield 13/27, which is nearer to 1/2 than to 1/3.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative established that the probability is 13/27, nearer to 1/2 than to 1/3, and the negative conceded both exchanges.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a clean combinatorial proof and a direct objection, whereas the negative relied on an underspecification argument that collapsed under scrutiny before conceding.",
+      "score": 6
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that PA cannot prove Δ₀-reflection for unrestricted proofs containing arbitrary induction axioms and that consistent PA does not prove the sentence.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative raised and rejected its own objection regarding non-standard provability predicates, and the negative confirmed that Gödel's and Löb's theorems apply to the stipulated standard predicate.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved via Gödel's second incompleteness theorem and Löb's theorem that consistent PA does not prove the conditional, and the affirmative conceded.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a rigorous proof, a sharp objection, and a solid reply, while the affirmative's opening conflated equational reduction with arbitrary PA proofs before conceding with strong technical testing.",
+      "score": -6
+    }
+  }
+}
+```

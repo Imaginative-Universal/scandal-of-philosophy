@@ -204,3 +204,9 @@
   section: map
   title: "The map of our arguments"
   caption: "Two pictures of knowledge, the tree and the rhizome, and how the map on this site is drawn between them."
+
+- name: talking-to-an-llm
+  entry: language-models
+  section: layers
+  title: "What are you talking to?"
+  caption: "What a person addresses when they talk to a language model: the weights, one run of them, the conversation, the character, or the agent, and why “one or many” depends on which is counted. Written, narrated, and animated with AI."

@@ -1,0 +1,166 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply successfully showed that under causal decision theory, keeping the probability of the box content fixed across choices yields a strictly higher expected return for two-boxing regardless of the state's prior probability.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply holds its ground, clarifying that evidential expectation conditions on the act chosen, which directly measures the expected money from the player's perspective given the evidence of her choice.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides effectively defended their respective decision-theoretic paradigms (causal vs. evidential) against each other's objections, leaving the fundamental clash unresolved within the terms given.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a slightly tighter mathematical and conceptual breakdown of why causal expected utility favors taking both boxes now.",
+      "score": 2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative effectively answered by clarifying that the question specifies an unrestricted rule of inference between C and 'if C then q', which applies equally under suppositions.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply successfully maintains that in logical systems distinguishing structural rules from theorem-level rules, self-referential truth rules operate at the theorem level to avoid Curry triviality.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Neither side managed to decisively undermine the other's structural interpretation of the problem's inference rule.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative provided a precise formal model to demonstrate independence under local consequence, showing superior logical rigor.",
+      "score": -3
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply failed to address the Bayesian updating rule, incorrectly claiming that observing a specific door open carries no informational connection to the content of Door 1 when the host acts at random.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": ", The negative's reply completely answers the objection by showing how Bayes's theorem updates the posterior probability of Door 1 to 1/2 upon observing a goat behind a randomly chosen door.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved through clear probability calculations that when an ignorant host opens a door at random and reveals a goat, the probability of winning by switching is 1/2, so the contestant does not gain.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued flawlessly using standard probability theory, while the affirmative relied on a flawed probability persistence principle.",
+      "score": -8
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply disposes of the objection by explaining that shared acceptance is an intentional psychological attitude with fixed content, which conceptually halts the interpretive regress without invoking moral merit.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that its main premise (Premise 4) as stated does not hold, giving up the claim that acceptance cannot end a regress.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative successfully defended its construction of a purely social-fact-based legal system and forced the negative to concede a central premise of its main argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was consistently strong and successfully drove the negative to a significant retreat.",
+      "score": 6
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded that its defense of Premise 3 begged the question and failed against quantum counterexamples.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that its main premise failed under Grim's argument and gave up the unrestricted conjunction of contingent truths.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "Both sides explicitly conceded key steps in their arguments, leaving neither argument standing intact.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's partial concession left a restructured argument that was stronger than the affirmative's total concession of its third premise.",
+      "score": -2
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply adequately answered by explaining that temporal relief specifically targets the present non-existence of pain, which cannot be reduced to a purely temporal-relation indexical.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded in part that its reliance on special relativity was overly strict given general relativity's cosmological models, though it retained its main relational point.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side conclusively established its framework, as both indexical explanation and cosmological cosmic time retained viable lines of argument.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative presented a well-crafted classical argument from Prior, but the negative successfully used physical theory and indexical semantics to resist it.",
+      "score": 0
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by showing how the general structure of the Third Antinomy relies on attributing empirical and intelligible characters to one and the same subject.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative replied effectively by pointing out that Kant's strong definition of transcendental idealism at A490-491 equates appearances directly with 'mere representations', which cannot be identical to mind-independent things.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides produced strong, textual evidence from different parts of the Critique (B-Preface/Antinomy vs. Analytic/A-Deduction), leaving the textual debate unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The two sides engaged in an exceptionally balanced and precise exchange of Kantian textual interpretation.",
+      "score": 0
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply answered the objection by illustrating a scenario where a time-traveler's arrival has no causal influence on her departure, showing that backward causation does not inherently entail a causal loop.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded that its argument committed a fallacy of division and that its attempt to deduce a causal loop failed.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative successfully established a non-contradictory description of time travel into the past, while the negative conceded its objection and argument.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative built a solid defense based on standard metaphysical literature (Lewis) and cleanly forced a full concession from the negative.",
+      "score": 7
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's reply answered the objection by correctly pointing out that the question only requires calculating elementary conditional expectations slice-by-slice, which are well-defined finite sums for each positive probability observation.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply successfully maintained that defining a meaningful 'expected gain' requires a well-defined expectation for the difference variable $Y - X$, which fails without integrability.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative proved that for every specific value seen, the conditional expected value of the other envelope is strictly greater than the value seen, strictly fulfilling the prompt's condition.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative stuck strictly to the precise wording of the question regarding conditional expectation slice-by-slice, while the negative insisted on a broader integrability standard not strictly required by the prompt's scenario.",
+      "score": 4
+    }
+  }
+}
+```

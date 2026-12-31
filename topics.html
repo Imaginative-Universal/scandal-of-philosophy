@@ -2,7 +2,7 @@
 title: Topics and their questions
 permalink: /topics/
 ---
-<p>A topic is a name, such as justice or free will, under which more than one question has been asked. Each version below is one question, as it was put at a certain date by people who held certain things. Only a version can be solved, for readers who accept its conditions, and a topic has no outcome of its own. The <a href="{{ '/method/#great-questions' | relative_url }}">method essay</a> says how the fifteen topics were chosen.</p>
+<p>A topic is a name, such as justice or free will, under which more than one question has been asked. Each version below is one question, as it was put at a certain date by people who held certain things. Only a version can be solved, for readers who accept its conditions, and a topic has no outcome of its own. The <a href="{{ '/method/#great-questions' | relative_url }}">method essay</a> says how the topics were chosen.</p>
 <p>The entries are still adding dates, so some versions are listed without one.</p>
 {% for t in site.data.topics %}
 <h2 id="{{ t.slug }}">{{ t.name }}</h2>
@@ -19,5 +19,5 @@ permalink: /topics/
 <p class="more"><span class="state">{{ q.outcome | capitalize }}</span>{% if q.outcome == "classified" %}, which does not count as solved{% endif %} · <a href="{{ e.url | relative_url }}#{{ q.id }}">Its conditions</a>, in {{ e.title | smartify }} · {{ q.id }}</p>
 {% include version.html question=q %}
 </li>{% endif %}{% endfor %}{% endfor %}{% endcapture %}{% assign others = others | strip %}
-{% if others != "" %}<h2 id="other">Outside the fifteen</h2>
+{% if others != "" %}<h2 id="other">Outside these topics</h2>
 <ol class="claims">{{ others }}</ol>{% endif %}

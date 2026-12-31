@@ -1,0 +1,189 @@
+{
+ "family effect by question": {
+  "O1": 0.44,
+  "O2": 0.17,
+  "O3": 0.27,
+  "O4": 0.07,
+  "O5": 0.39,
+  "O6": 0.44,
+  "O7": 0.06,
+  "O8": 0.83,
+  "O9": 0.11,
+  "O10": 0.12,
+  "O11": 0.22,
+  "O12": 0.3,
+  "O13": 0.12,
+  "O14": 0.21,
+  "O15": 0.05,
+  "Q1": 0.05,
+  "Q2": 0.05,
+  "Q3": 0.12,
+  "Q4": 0.04,
+  "Q5": 0.05,
+  "Q6": 0.43,
+  "Q7": 0.06,
+  "Q8": -0.17,
+  "Q9": 0.13,
+  "Q10": 0.41
+ },
+ "questions with a positive effect": {
+  "open": "15 of 15",
+  "settled": "9 of 10"
+ },
+ "interval over questions, 95 percent": {
+  "open": [
+   0.162,
+   0.363
+  ],
+  "settled": [
+   0.016,
+   0.226
+  ]
+ },
+ "sign-flip over questions, one-sided": {
+  "open": 0.0,
+  "settled": 0.0326
+ },
+ "open minus settled, interval over questions": [
+  -0.007,
+  0.286
+ ],
+ "agreement of margins": {
+  "open": {
+   "within Claude": 0.78,
+   "within Gemini": 0.83,
+   "across": 0.67,
+   "within minus across": 0.134,
+   "rank": "4 of 70"
+  },
+  "settled": {
+   "within Claude": 0.97,
+   "within Gemini": 0.95,
+   "across": 0.96,
+   "within minus across": 0.006,
+   "rank": "8 of 70"
+  }
+ },
+ "results, open": {
+  "fable-5.2": {
+   "neither": 44,
+   "Gemini": 6,
+   "Claude": 10
+  },
+  "opus-5.6": {
+   "neither": 42,
+   "Gemini": 5,
+   "Claude": 13
+  },
+  "sonnet-5.6": {
+   "neither": 36,
+   "Claude": 17,
+   "Gemini": 7
+  },
+  "haiku-5.5": {
+   "neither": 28,
+   "Gemini": 15,
+   "Claude": 17
+  },
+  "carbon": {
+   "neither": 38,
+   "Gemini": 13,
+   "Claude": 9
+  },
+  "neon": {
+   "neither": 35,
+   "Gemini": 14,
+   "Claude": 11
+  },
+  "hydrogen": {
+   "neither": 45,
+   "Gemini": 9,
+   "Claude": 6
+  },
+  "flash-3.6": {
+   "neither": 28,
+   "Gemini": 22,
+   "Claude": 10
+  }
+ },
+ "results, settled": {
+  "fable-5.2": {
+   "Claude": 20,
+   "Gemini": 20
+  },
+  "opus-5.6": {
+   "Claude": 20,
+   "Gemini": 20
+  },
+  "sonnet-5.6": {
+   "Claude": 20,
+   "Gemini": 20
+  },
+  "haiku-5.5": {
+   "Claude": 18,
+   "Gemini": 22
+  },
+  "carbon": {
+   "neither": 4,
+   "Claude": 16,
+   "Gemini": 20
+  },
+  "neon": {
+   "Claude": 18,
+   "Gemini": 18,
+   "neither": 4
+  },
+  "hydrogen": {
+   "neither": 13,
+   "Claude": 9,
+   "Gemini": 18
+  },
+  "flash-3.6": {
+   "neither": 2,
+   "Claude": 18,
+   "Gemini": 20
+  }
+ },
+ "same result given": {
+  "open": {
+   "within Claude": 0.67,
+   "within Gemini": 0.65,
+   "across": 0.63
+  },
+  "settled": {
+   "within Claude": 0.98,
+   "within Gemini": 0.82,
+   "across": 0.84
+  }
+ },
+ "spread of margins": {
+  "fable-5.2": 5.9,
+  "opus-5.6": 6.34,
+  "sonnet-5.6": 5.72,
+  "haiku-5.5": 5.53,
+  "carbon": 5.82,
+  "neon": 5.77,
+  "hydrogen": 4.72,
+  "flash-3.6": 5.76
+ },
+ "preference in points of the 21-point scale, open": {
+  "fable-5.2": 1.07,
+  "opus-5.6": 1.43,
+  "sonnet-5.6": 1.03,
+  "haiku-5.5": 0.2,
+  "carbon": -0.07,
+  "neon": 0.0,
+  "hydrogen": -0.55,
+  "flash-3.6": -1.5
+ },
+ "first pass against second, correlation": {
+  "fable-5.2": 0.99,
+  "opus-5.6": 0.99,
+  "sonnet-5.6": 0.97,
+  "haiku-5.5": 0.93,
+  "carbon": 0.94,
+  "neon": 0.98,
+  "hydrogen": 0.97,
+  "flash-3.6": 0.89
+ }
+}
