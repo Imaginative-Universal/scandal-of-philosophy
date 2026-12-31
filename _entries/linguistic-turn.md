@@ -489,7 +489,7 @@ traditions:
     meets: [argument]
     question: language-and-truth-q2
     where: "section beginningless"
-    read: "La scienza nuova in Fausto Nicolini's edition of the text of 1744 (1928), volume 1, in Italian: paragraphs 119 to 130, the opening of the axioms and the first five of them, and paragraph 430, where Vico applies two of them to opinions about the origin of languages and letters. Paragraphs 119 to 130 were read first in pages of an English translation that the project's editor scanned, whose title page has not been seen"
+    read: "La scienza nuova in Fausto Nicolini's edition of the text of 1744 (1928), volume 1, in Italian: paragraphs 119 to 130, the opening of the axioms and the first five of them, and paragraph 430, where Vico applies two of them to opinions about the origin of languages and letters. Paragraphs 119 to 130 were read in pages of an English translation that the project's editor scanned, whose title page has not been seen, and 122 to 130 again in the Italian"
   - name: "Mīmāṃsā: the aphorisms of Jaimini with Śabara's commentary"
     family: indian
     standing: included
@@ -520,7 +520,7 @@ traditions:
     family: early-modern
     standing: left_out
     question: language-and-truth-q1
-    read: "The same edition, in Italian: paragraphs 141 to 146 and 161 to 162 of the axioms; 330 to 334 and 348 to 353, on the principles and the method; 400 to 412, the chapters on poetic logic and on the tropes; and 428 to 455, the chapter on the origin of languages and letters. Paragraphs 330 to 334, 348 to 353, and 400 to 412 were read first in the scanned English pages"
+    read: "The same edition, in Italian: paragraphs 141 to 146 and 161 to 162 of the axioms, and 428 to 455, the chapter on the origin of languages and letters. In the scanned English pages: paragraphs 330 to 334 and 348 to 353, on the principles and the method, and 400 to 412, the chapters on poetic logic and on the tropes, of which the paragraphs the entry cites were compared with the Italian"
     reason: "Vico holds that the first nations thought in the figures in which they spoke, that those figures were necessary and not chosen, and that they became figures of speech once the mind could abstract. That the forms of thought are historical and come with a way of speaking is the answer the entry has from Herder. He explains the differences between languages by the different sides from which peoples looked at the same needs of human life, and he posits a mental language common to all nations (paragraphs 161 and 445). That is mediation, which the entry accepts, and not constitution. He credits the world of the first peoples to imagination working where understanding is lacking, says that a mind which understands takes things in, and confines what men have made to the civil world as against nature (paragraphs 331, 349, and 405). The entry found in these parts none of the functions of Kant's subject given to language, no further answer, no rejection of any of the five conditions, and no argument on this question that it lacks. Apel's study of 1963, which was not read, may show otherwise. Vico's argument that words signify by nature and not by convention (paragraph 444) belongs to the question of the entry on structuralism. He is cited at the head of the section on the metacritique, because his answer is forty years older than Hamann's essay."
   - name: "Xunzi on names"
     family: chinese
