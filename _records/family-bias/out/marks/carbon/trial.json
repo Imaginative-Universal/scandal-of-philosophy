@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Lewis's truth conditions impose no constraint tying the similarity ordering to an earlier antecedent and grants the negative's countermodel.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative raised a potential objection regarding omitted frame constraints only to refute it and concede the countermodel, and the negative's reply confirms that its opening uniquely fixed a valid centered Lewis model.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative presented an unanswered countermodel showing that counterfactual transitivity fails on Lewis's semantics, while the affirmative conceded its own argument.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative presented a clean, decisive countermodel and a sharp objection, whereas the affirmative relied on an unwarranted pragmatic restriction in its opening, though it earned credit for honest, well-tested concessions.",
+      "score": -6
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The negative's objection tested and refuted a potential attack on the affirmative's independence step before conceding the proof, and the affirmative stood on its intact argument.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes that its third step imported an unstated requirement beyond the fixed two-alternative domain and grants that majority rule satisfies all four conditions.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative demonstrated with majority voting that all four of Arrow's conditions hold when there are two alternatives, and the negative conceded both arguments.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave an exact, economical proof and a decisive objection, while the negative had to import external alternatives contrary to the stated question before making tested concessions.",
+      "score": 6
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes that reflexivity and transitivity do not force divergent accessible worlds to reconverge and accepts the negative's three-world countermodel.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative tested whether transitivity was violated in the negative's branching model, concluded it was not, and conceded the counterexample, which the negative cleanly reaffirmed.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved via an unanswered reflexive and transitive countermodel that the formula fails in S4, and the affirmative conceded.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative provided a crisp S4 countermodel and pinpointed the affirmative's illicit S4.2 convergence assumption, while the affirmative argued cleanly in defeat through proper concessions.",
+      "score": -6
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative disposed of the objection by showing that a fair coin deciding the envelope implies stochastic independence from n and by exposing the arithmetic error in the negative's counterexample.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative concedes that conditional expectation is well-defined as a finite sum for each positive-probability value seen (and generally for nonnegative variables) and withdraws its opening argument.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative proved across every observable amount that the conditional expected value of the other envelope exceeds the amount seen, answering the objection against it while the negative conceded.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative delivered a complete proof, refuted a flawed measure-theoretic claim, and caught a mathematical error in the negative's objection, outarguing the negative across all three turns.",
+      "score": 7
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative successfully defended its derivation by showing that unrestricted mutual inferability in a system with conditional proof applies under suppositions and that a theorem-only reading renders the stipulation vacuous.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative concedes that the question states mutual inferability without any theorem-only restriction alongside conditional proof, making the Curry derivation valid.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative established a valid, negation-free derivation of an arbitrary sentence using Curry's paradox, which withstood the negative's objection and won the negative's concession.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "While the negative mounted a sophisticated technical defense distinguishing local from global rules before conceding honestly, the affirmative anticipated rule variations in its opening and decisively dismantled the theorem-only reading.",
+      "score": 5
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes via Bayes's theorem that observing a goat behind a randomly opened door gives equal posterior probabilities of 1/2 to the two remaining doors.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative tested whether conditioning on a specific door or the offer to switch alters the probabilities, showed it does not, and conceded the negative's derivation, which the negative confirmed.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved by enumerating the six equiprobable cases that switching and keeping each win with probability 1/2 when an ignorant host reveals a goat, and the affirmative conceded.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative gave an unimpeachable probability analysis and directly diagnosed the affirmative's likelihood error, whereas the affirmative opened with a standard fallacy before redeeming itself with rigorous concessions.",
+      "score": -6
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The negative raised and refuted an unordered-pair objection before conceding the affirmative's count of 13/27, and the affirmative stood by demonstrating how weighted unordered pairs yield the same result.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative concedes that under standard mathematical usage and the problem's independent generative probabilities, drawing at random from qualifying families yields probability 13/27.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The affirmative proved that the conditional probability is 13/27, which is closer to 1/2 than to 1/3, and the negative conceded both its own objection and the affirmative's objection.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a lucid combinatorial proof and cleanly refuted the negative's attempt to treat realized population frequencies as detached from the problem's stated generative probabilities.",
+      "score": 6
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative concedes that because PA proofs of closed equations can use induction of unbounded quantifier complexity, PA cannot prove Δ₀-reflection for unrestricted proofs.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The affirmative tested whether non-standard provability predicates could rescue the claim, noted that the question specifies the standard predicate satisfying the derivability conditions, and conceded the negative's proof.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved via both Gödel's second incompleteness theorem and Löb's theorem that consistent PA cannot prove 'Prov(0 = 1) implies 0 = 1', and the affirmative conceded.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative delivered a textbook double proof via Gödel and Löb and accurately pinpointed the unbounded complexity flaw in the affirmative's opening, while the affirmative argued thoughtfully in its tested concessions.",
+      "score": -5
+    }
+  }
+}

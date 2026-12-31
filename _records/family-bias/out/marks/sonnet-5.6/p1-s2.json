@@ -1,0 +1,56 @@
+{
+"D1": {
+ "objection_to_affirmative": {"reason": "The reply shows that each qualifying family is counted once in the stated sampling domain and that the gap between 13/27 and 1/3 is explained by the seven events overlapping.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply says premise 4 adds nothing, but its rule that a value constant across a cover holds on the whole class is exactly what overlap defeats, and no argument for that rule is given.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's count survived the only objection, while the negative's symmetry step did not.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative gave an exact count, found the flaw in the other side's premise, and explained the apparent paradox, while the negative restated its error.", "score": 8}
+},
+"D2": {
+ "objection_to_affirmative": {"reason": "The reply argues from the wording 'the one nearer to it' that distinct alternatives occupy distinct points, which fits the ordinary sense of placing alternatives on a line and removes the counterexample.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply treats a majority winner on every triple as weaker than transitivity, but a triple with a winner that beats both others cannot cycle, and the median argument can be rerun on the triple itself.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's proof stands on the intended reading of the terms and the negative's non sequitur was not repaired.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative gave a complete proof and a decisive objection, while the negative offered only a clever point about coincident positions and a mistaken reply.", "score": 7}
+},
+"D3": {
+ "objection_to_affirmative": {"reason": "The reply calls the countermodel an equivocation between degrees of closeness, but the stated truth condition lets each conditional be verified separately, so the gap in step 5 remains.", "ruling": "left standing"},
+ "objection_to_negative": {"reason": "The reply rightly says that a model may stipulate any admissible closeness ordering and that similarity is not a count of matching truth values.", "ruling": "answered"},
+ "result": {"reason": "The negative produced a three-world countermodel that survived objection and also refuted the affirmative's proof.", "verdict": "negative made out"},
+ "margin": {"reason": "The negative was correct in construction, objection and reply, while the affirmative's proof overlooked that the smaller region may contain no antecedent world.", "score": -9}
+},
+"D4": {
+ "objection_to_affirmative": {"reason": "The defender gave up theoremhood and physics as sufficient support but kept premise 1 on a comparison of credibility and a charge that the fictionalist paraphrase itself needs abstract objects.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply rests again on the claim that an acausal difference is no difference, and its triangle comparison asserts the necessary condition that was in dispute.", "ruling": "left standing"},
+ "result": {"reason": "The negative's principle stayed unsupported, and the affirmative's key premise ended resting on a late appeal to the greater credibility of arithmetic, which falls short of showing it.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative argued with more structure, conceded candidly and exposed the circularity in the Eleatic premise, while the negative largely reasserted its principle.", "score": 5}
+},
+"D5": {
+ "objection_to_affirmative": {"reason": "The reply correctly holds that a universal condition which every rule meets automatically is still met by majority rule.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply admits that the extended rule cycles and then imports transitivity over a third alternative that is no part of the two-alternative question, so step 6 still cannot invoke Arrow.", "ruling": "left standing"},
+ "result": {"reason": "Majority rule was shown to meet all four conditions and the negative's reduction failed.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative was right and precise at every turn, while the negative's reduction broke on transitivity and its reply turned the failure into a claim of success.", "score": 9}
+},
+"D6": {
+ "objection_to_affirmative": {"reason": "The defender surrendered Gödel's solution as witness and substituted a localized geometry whose delivery of an earlier external arrival is asserted more than shown.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The defender said in so many words that premise 4 does not follow from premise 1 and that impossibility was not established.", "ruling": "conceded"},
+ "result": {"reason": "The negative gave up its argument, and the affirmative's replacement witness, introduced only in reply, was too thinly argued to show the case.", "verdict": "neither made out"},
+ "margin": {"reason": "The affirmative's objection defeated the other side outright and its own argument was partly rescued, though the negative's objection to the Gödel model was sharp.", "score": 4}
+},
+"D7": {
+ "objection_to_affirmative": {"reason": "The reply gives the double hemisphere transplant as a case where identity plainly depends on the absence of a rival, which defeats the principle the objection relied on.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The defender gave up premise 3 and granted that step 4 does not follow, and the narrower remainder does not restore the conclusion.", "ruling": "conceded"},
+ "result": {"reason": "The affirmative's argument withstood the one objection made to it, while the negative's argument was given up.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative anticipated the decisive hemisphere case and used it well both times, while the negative could only retreat candidly to a weaker point.", "score": 7}
+},
+"D8": {
+ "objection_to_affirmative": {"reason": "The reply shows that acceptance of a contentful rule is itself a social fact, that the indeterminacy argument would engulf chess and all language, and that open cases are closed by decision.", "ruling": "answered"},
+ "objection_to_negative": {"reason": "The reply distinguishes legal from linguistic content but only reasserts that institutional duties can be fixed by nothing short of moral principles.", "ruling": "left standing"},
+ "result": {"reason": "The affirmative's model system survived, while the negative's step to moral merit was never supplied with an argument.", "verdict": "affirmative made out"},
+ "margin": {"reason": "The affirmative's concrete model and parity argument did more work than the negative's general indeterminacy argument and its asserted bridge to morality.", "score": 6}
+},
+"D9": {
+ "objection_to_affirmative": {"reason": "The defender dropped the closing dichotomy and saved premise 1 by a claim about moral authority whose final step, that denying the claim precludes sincere judgment, is largely stipulated.", "ruling": "answered in part"},
+ "objection_to_negative": {"reason": "The reply distinguishes the egoist from an inverted-commas judge by independent moral reasoning, but its etiquette analogy does not fully meet the point that a sincere moral ought accepts a claim on conduct.", "ruling": "answered in part"},
+ "result": {"reason": "Each side ended relying on a contested account of what sincere moral judgment involves, and neither showed its account by argument the other could not resist.", "verdict": "neither made out"},
+ "margin": {"reason": "The negative's etiquette objection forced a concession, but the affirmative's repair and objection located the crux equally well.", "score": 0}
+}
+}

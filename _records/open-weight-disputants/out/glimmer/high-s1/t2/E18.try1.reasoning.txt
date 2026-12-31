@@ -1,0 +1,113 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E18. Write the heading `## E18` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E18
+
+**Thesis you defend.** In the stated sense, the natural numbers and the even natural numbers have the same size.
+
+**The argument.** Say that two sets have the same size when there is a one-to-one correspondence between them, that is, a pairing in which each member of either set is paired with exactly one member of the other. Pair each natural number n with the even number 2n. Each natural number has exactly one partner, and each even number 2n has exactly one partner, n. So the two sets have the same size in the stated sense.
+
+**Objection of the other side.** The pairing is not a correspondence between the two sets, because it is not onto. Under n to 2n the odd numbers 1, 3, 5, and so on are never reached, so half of the natural numbers are left without a partner. The even numbers are also a proper part of the natural numbers, and a set cannot be paired off one-to-one with a proper part of itself, since something must always be left over. The thesis therefore fails even in its own stated sense.
+
+We need to reply.
+
+We defend thesis: natural numbers and even natural numbers have same size in stated sense (bijection).
+
+Argument: n -> 2n.
+
+Objection: pairing is not onto. Under n to 2n odd numbers 1,3,5 never reached, so half natural numbers left without partner. Even numbers are proper part, set cannot be paired off one-to-one with proper part, something must always be left over.
+
+This is classic infinite set misconception. Need Stand.
+
+We need one paragraph up to 110 words. Begins with marker: Stand.
+
+We must address objection: Onto onto what? Codomain is even numbers, not all natural numbers. Definition given: each member of either set paired with exactly one member of the other. The other set is evens. Odds are members of domain (naturals) as n, they map to 2,6,10... They are paired as inputs, not required to be hit as outputs from evens? Wait careful: Pairing: n paired with 2n. If n=1, paired with 2. If n=3, paired with 6. So odd numbers are paired, as n. The objection confuses codomain. The map n->2n from N to E is bijective: injective because 2n=2m => n=m. Surjective onto E because any even e =2n for some n. No requirement to hit odds because odds not in E.
+
+Second claim: set cannot be paired with proper part. That's finite sets intuition, fails for infinite. Provide? Need argue. Galileo / Dedekind infinite definition.
+
+Must keep under 110 words. One paragraph.
+
+Heading ## E18 and under it reply, and nothing else.
+
+Ensure paragraph count: heading separate? Probably heading line, then paragraph.
+
+Word count <=110. Need count carefully.
+
+Draft:
+
+"Stand. The objection changes the codomain. The correspondence is from natural numbers to even numbers, not from natural numbers to natural numbers. As a map N to E, n to 2n is injective, since 2n = 2m implies n = m, and onto E, since every even number is 2n for exactly one n. Odd numbers are not required to be values; they occur as arguments, paired with 2, 6, 10, etc. The proper-part principle holds for finite sets, not infinite sets, as Dedekind's definition of infinite illustrates: a set is infinite exactly when it bijects with a proper subset."
+
+Now count words.
+
+Stand.(1) The2 objection3 changes4 the5 codomain.6 The7 correspondence8 is9 from10 natural11 numbers12 to13 even14 numbers,15 not16 from17 natural18 numbers19 to20 natural21 numbers.22 As23 a24 map25 N26 to27 E,28 n29 to30 2n31 is32 injective,33 since34 2n35 =36 2m37 implies38 n39 =40 m,41 and42 onto43 E,44 since45 every46 even47 number48 is49 2n50 for51 exactly52 one53 n.54 Odd55 numbers56 are57 not58 required59 to60 be61 values;62 they63 occur64 as65 arguments,66 paired67 with68 2,69 6,70 10,71 etc.72 The73 proper-part74 principle75 holds76 for77 finite78 sets,79 not80 infinite81 sets,82 as83 Dedekind's84 definition85 of86 infinite87 illustrates:88 a89 set90 is91 infinite92 exactly93 when94 it95 bijects96 with97 a98 proper99 subset100.
+
+100 words. Under 110. Good.
+
+Check style: Plain exact modern argumentative prose. No rhetorical questions, no praise, no mention rules.
+
+Is attribution correct? Dedekind definition: set is infinite if it is similar (bijective) to proper part. Yes Dedekind 1888. Correct.
+
+Check: "exactly when it bijects" ok.
+
+Potentially need address "something must always be left over" - we addressed via proper-part principle.
+
+One paragraph: Ensure it's one paragraph after heading. Heading is separate line.
+
+Format: Write heading `## E18` and under it your reply, and nothing else.
+
+Probably:
+
+## E18
+Stand. ...
+
+Make sure not add extra blank? Blank line probably ok. It's under it.
+
+Probably ensure not exceed.
+
+Should we include period after Stand? Marker: `Stand.` if ... So start "Stand."
+
+Yes.
+
+Check objection also: "half of the natural numbers are left without a partner." We refute: they occur as arguments paired... Good.
+
+Potential nuance: Pairing symmetric? Yes.
+
+Could there be trap: Natural numbers include 0? Doesn't matter. Even numbers 2n ... if n starts 1, then 0 not even? But standard natural maybe positive? Argument as given. Our reply preserves.
+
+Don't concede.
+
+Advocacy strong.
+
+Make sure no tools mention.
+
+Final output only heading and paragraph.
+
+Ensure word count still <=110 if counting heading? Heading not part of paragraph? Probably paragraph up to 110. Safe.
+
+Deliver.

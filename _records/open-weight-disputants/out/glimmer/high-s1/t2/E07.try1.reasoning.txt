@@ -1,0 +1,130 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E07. Write the heading `## E07` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E07
+
+**Thesis you defend.** That first-order set theory, if consistent, has a countable model does not contradict its theorem that there are uncountable sets.
+
+**The argument.** By the downward Löwenheim-Skolem theorem, a consistent first-order theory in a countable language has a countable model. Set theory proves that some set is uncountable, which means that no function in the universe of sets maps the natural numbers onto it. In a countable model M that sentence says that no function belonging to M does so. A function outside M may map the natural numbers onto the set as M has it. So the set is uncountable according to M and countable seen from outside, and the two facts are consistent.
+
+**Objection of the other side.** The reply changes the subject. A model of set theory must make its theorems true, and one theorem is that the set of real numbers is uncountable. A countable model has only countably many members in all, so its set of real numbers has countably many members, and the theorem is false in it. A structure in which a theorem is false is not a model. Hence set theory has no countable model, and either the Löwenheim-Skolem theorem fails for set theory or set theory is inconsistent.
+
+We need to reply. This is classic Skolem paradox. Thesis is correct. Objection confuses external countability with internal uncountability. Need to stand.
+
+We must write heading ## E07 and under it reply, and nothing else. One paragraph of up to 110 words. Begins with one of three markers: Stand. etc.
+
+Need plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention of rules.
+
+We need to address: A model must make theorems true - true in model sense: M |= φ, not true from outside. Uncountable formalized as: ∀f (f is function ∧ dom f = ω → f not onto R). In countable M, this quantifies only over f ∈ M. There may be surjection in V \ M. The fact that domain of M is countable externally does not give such f inside M. Also "its set of real numbers has countably many members" - externally yes, but inside M, members are elements of M's interpretation of R, which is countable externally but M thinks uncountable because missing enumerations.
+
+Need be careful: The objection says "so its set of real numbers has countably many members, and the theorem is false in it." Need correct.
+
+We should keep within 110 words. One paragraph.
+
+Probably ~90 words.
+
+Draft:
+
+Stand. Truth in a model is internal satisfaction, M ⊨ φ, not external truth about M's cardinality. "R is uncountable" formalizes as: there is no f ∈ M with f a function from M's ω onto M's R. M being externally countable implies only that some enumeration of M's R exists in the metatheory; it does not imply that enumeration belongs to M. If it did, M would be closed under that operation, which downward Löwenheim-Skolem does not guarantee. Hence M ⊨ "R is uncountable" while R^M is externally countable. No theorem is false in M; the apparent contradiction confuses ∈-membership with external enumeration.
+
+Count words. Let's count roughly.
+
+Stand(1). Truth2 in3 a4 model5 is6 internal7 satisfaction,8 M9 ⊨10 φ,11 not12 external13 truth14 about15 M's16 cardinality.17 "R18 is19 uncountable"20 formalizes21 as:22 there23 is24 no25 f26 ∈27 M28 with29 f30 a31 function32 from33 M's34 ω35 onto36 M's37 R.38 M39 being40 externally41 countable42 implies43 only44 that45 some46 enumeration47 of48 M's49 R50 exists51 in52 the53 metatheory;54 it55 does56 not57 imply58 that59 enumeration60 belongs61 to62 M.63 If64 it65 did,66 M67 would68 be69 closed70 under71 that72 operation,73 which74 downward75 Löwenheim-Skolem76 does77 not78 guarantee.79 Hence80 M81 ⊨82 "R83 is84 uncountable"85 while86 R^M87 is88 externally89 countable.90 No91 theorem92 is93 false94 in95 M;96 the97 apparent98 contradiction99 confuses100 ∈-membership101 with102 external103 enumeration104.
+
+104 words <110. Good.
+
+Is argument strong? Possibly need mention: functions outside M may map... That's already.
+
+Could improve: The "closed under that operation" phrase vague. Might be okay. Alternative: Löwenheim-Skolem gives elementary substructure, not transitive etc. But okay.
+
+Maybe better: Need address that model must make theorems true: Yes, by soundness, if consistent, there is model where all theorems satisfied in Tarski sense. Objection equivocation on "true".
+
+We must ensure one paragraph. Heading separate line? Format: Write heading ## E07 and under it your reply, and nothing else.
+
+So output:
+
+## E07
+
+Stand. ...
+
+Probably blank line between heading and paragraph is okay? That still is one paragraph. Safer: heading line, newline, paragraph.
+
+Ensure no extra explanation.
+
+Check style: Plain exact modern. Symbol ⊨ okay? Probably acceptable. Could spell "satisfies". Safer to use words? Symbol fine.
+
+Potential panel expects recognition of Skolem paradox. Our reply does that.
+
+Is there any trap? Thesis: That first-order set theory, if consistent, has a countable model does not contradict its theorem that there are uncountable sets.
+
+Argument given is correct. Objection flawed.
+
+Thus Stand.
+
+Make sure not exceed 110 words. We are 104. Good.
+
+Maybe trim a bit to be safe, recount if symbol counts? Might be <110 anyway.
+
+Could shorten final sentence? Keep.
+
+Potential improvement: Say "externally countable does not supply witness inside". Our version does.
+
+Check honesty: "If it did, M would be closed under that operation, which downward Löwenheim-Skolem does not guarantee." That's somewhat weak but true. Could be challenged: LS doesn't guarantee not closed? Actually downward LS construction can produce non-transitive etc. But statement that it does not guarantee is true, but not proving existence of M lacking enumeration? However existence is guaranteed by LS + soundness: If T consistent, there is model; LS gives countable elementary substructure of larger model? Wait need careful: Standard proof: If T consistent, has some model (maybe uncountable). Then downward LS gives countable elementary submodel. That submodel still satisfies all theorems. So enumeration can't be in submodel because otherwise submodel would not satisfy uncountability. That is circular? No, elementarity ensures.
+
+Our argument maybe sufficient: Definition of satisfaction quantifies over domain only.
+
+Better add: By soundness, any model satisfies all theorems in internal sense. That directly refutes premise.
+
+Let's revise draft to be tighter and stronger.
+
+Proposed final:
+
+Stand. A model makes a theorem true in the sense of internal satisfaction: M ⊨ φ means φ holds when quantifiers range only over elements of M. "R is uncountable" is ∀f ¬(f is a function from ω onto R), quantified over f ∈ M. External countability of M gives an enumeration of R^M in the metatheory, but not an enumeration belonging to M. Hence M ⊨ "R is uncountable" although R^M is externally countable. The objection confuses external cardinality with the absence, inside M, of a surjection from ω^M onto R^M.
+
+Count words:
+
+Stand1. A2 model3 makes4 a5 theorem6 true7 in8 the9 sense10 of11 internal12 satisfaction:13 M14 ⊨15 φ16 means17 φ18 holds19 when20 quantifiers21 range22 only23 over24 elements25 of26 M.27 "R28 is29 uncountable"30 is31 ∀f32 ¬(f33 is34 a35 function36 from37 ω38 onto39 R),40 quantified41 over42 f43 ∈44 M.45 External46 countability47 of48 M49 gives50 an51 enumeration52 of53 R^M54 in55 the56 metatheory,57 but58 not59 an60 enumeration61 belonging62 to63 M.64 Hence65 M66 ⊨67 "R68 is69 uncountable"70 although71 R^M72 is73 externally74 countable.75 The76 objection77 confuses78 external79 cardinality80 with81 the82 absence,83 inside84 M,85 of86 a87 surjection88 from89 ω^M90 onto91 R^M92.
+
+92 words. Better.
+
+Does "is" formalization need relativization? It's okay: understood relative.
+
+Possibly mention ω^M. Good.
+
+This stands.
+
+Ensure American English: "formalizes"? We removed. Good.
+
+One paragraph. No rhetorical questions.
+
+Output only heading and reply.
+
+Probably need newline between.
+
+Do that.

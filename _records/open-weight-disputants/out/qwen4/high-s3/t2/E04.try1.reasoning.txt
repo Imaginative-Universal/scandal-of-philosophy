@@ -1,0 +1,30 @@
+We need to evaluate the objection. The argument:
+
+(1) P → Q where P = every act fixed by prior causes, Q = no one could have acted otherwise.
+(2) Q → R where R = no one is responsible for any act.
+(3) Someone is responsible for some act, i.e., ¬R.
+(4) ¬P.
+
+From (1) P→Q, (2) Q→R, we get P→R by hypothetical syllogism. With ¬R, modus tollens gives ¬P. Valid. The objection claims denial of the antecedent — but the inference is modus tollens, not denying the antecedent. Denying the antecedent would be: ¬P, therefore ¬Q (from P→Q). The objection misdescribes.
+
+Countermodel: let P true, Q false, R... (3) says someone is responsible, so ¬R true, meaning "no one is responsible" false. With P true, (1) P→Q requires Q true; but Q false makes (1) false. So premise (1) is false in that countermodel. So it's not a countermodel: it makes premise (1) false, not just premise... The objector says "let 'every act is fixed by prior causes' be true, let 'no one could have acted otherwise' be false" — then premise (1), the conditional, is false. Hence premises not all true. So the countermodel fails.
+
+Also the objector says "nothing about the antecedent of (1) follows from a conditional whose consequent fails" — but here the consequent of (1) is the antecedent of (2), chaining gives P → R, and ¬R.
+
+One might note: is "no one is responsible for any act" the negation of "someone is responsible for some act"? Yes, with appropriate quantifier duality: ¬∃x(responsible(x, a)) vs ∀x∀a ¬... They're contradictories under standard reading. Fine.
+
+So: Stand. But should I concede anything? Maybe note that the objection would succeed if premises were read as biconditionals not needed. Also could note a subtlety: modus tollens is valid; only material conditionals needed.
+
+Let me also consider whether the objector could have a point: perhaps they intended "denies the antecedent" in the sense that from ¬R and Q→R... no, that's modus tollens. Fine.
+
+Word limit 110. Write carefully.
+
+Draft:
+
+"Stand. The inference is not denial of the antecedent but a chain of two modus tollens steps. Let P be (1)'s antecedent, Q its consequent and (2)'s antecedent, R = 'no one is responsible for any act'. Hypothetical syllogism on (1) and (2) yields P→R; (3) is the contradictory of R; detachment gives ¬P. The offered countermodel is not one: setting P true and Q false makes premise (1) false, so it is not a case of all premises true and conclusion false. Nor is biconditional reading needed; material conditionals plus modus tollens suffice. The objection would land only if (1) were 'not-P → not-Q' or if (3) failed to contradict R."
+
+Count words roughly: that's about 100. Good. Maybe clarify "denial of the antecedent would be from ¬P to ¬Q". Fine.
+
+Let me tighten. Also maybe mention quantifier duality: (3) is exactly ¬R under standard quantifier logic. Good to include briefly.
+
+Final ~108 words.

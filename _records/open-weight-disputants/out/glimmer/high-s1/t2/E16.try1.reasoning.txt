@@ -1,0 +1,139 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E16. Write the heading `## E16` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E16
+
+**Thesis you defend.** The argument is formally valid.
+
+**The argument.** (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. (2) It was foreknown yesterday that I will sign tomorrow. Therefore (3) necessarily, I will sign tomorrow.
+
+**Objection of the other side.** Premise (1) puts necessity on the whole conditional, and premise (2) is offered as plain truth. From 'necessarily, if p then q' and 'p' what follows is q, and 'necessarily q' does not follow. A model with two worlds shows it: in the actual world p and q are both true, and in another accessible world both are false. The conditional holds in both worlds, p is true in the actual world, and q is not true in every world. To reach (3) the argument would need 'necessarily p,' which it does not state.
+
+We need to reply. Thesis: argument is formally valid.
+
+Objection seems correct? Let's analyze.
+
+(1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow.
+Formalization: □(p → q) where p = it was foreknown yesterday that I will sign tomorrow, q = I will sign tomorrow.
+
+(2) p
+Therefore (3) □q
+
+This is invalid in standard modal logic. Indeed □(p → q), p ⊭ □q. Need □p.
+
+Countermodel given is correct.
+
+So we must concede? The duties: Test before you grant. Before you concede a point, state strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+We need one paragraph up to 110 words. Begins with Concede. ... ?
+
+Need to include test before grant? Probably within paragraph. State strongest objection to conceding it and say why fails.
+
+What is strongest objection to conceding? Possibly: p is about past foreknowledge, past facts are necessary? Or foreknowledge implies necessity? Or p is not contingent? Or perhaps p entails something? Wait: Premise (1) maybe interpreted differently? Let's think.
+
+Could there be nuance: p = "it was foreknown yesterday that I will sign tomorrow". Is that maybe necessarily true if true? No, foreknowledge could be false in other worlds. The other side model: in another accessible world both false. That's allowed.
+
+Could argue that foreknowledge is infallible, so ... No.
+
+Could argue that □(p→q) and p, with p being past-tense, in Ockhamist semantics? Temporal modality? Necessarily ???
+
+But thesis is formally valid. Formal validity depends on form. If we treat p,q as atomic propositions, invalid.
+
+Is there any trick? Maybe premise (1) puts necessity on whole conditional... Wait maybe interpretation: "Necessarily, if it was foreknown yesterday..." Could be read as □p → □q? No, text: Premise (1) puts necessity on the whole conditional, objection says. But argument as written: "Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow." Ambiguous scope? Typically "Necessarily, if..." could be ambiguous. But objection asserts reading. The defense thesis: argument is formally valid. If we reinterpret premise (1) as (□p → □q) then with p... Still not valid? Let's see: (□p → □q), p ⊭ □q. Need □p.
+
+If premise (1) interpreted as □p → q ??? No.
+
+Could there be argument that p itself is necessary because it's about yesterday? Past is fixed. In some metaphysics, past truths are necessary? But formal validity... In standard modal logic, p is contingent.
+
+Could attempt stand by claiming p is about foreknowledge yesterday, which from perspective of tomorrow? Hmm.
+
+Probably intended answer is Concede. This looks like classic invalid argument of divine foreknowledge / fatalism. Many textbooks show invalidity.
+
+Check instructions: Test before you grant. So we must in reply include strongest objection to conceding and why fails.
+
+What strongest objection to conceding? Perhaps: Conceding would require admitting premise (1) doesn't give necessity transfer, but maybe p, being a past fact, is itself necessary (settled), so □p holds implicitly. That would make argument valid under a richer semantics where past propositions are necessary. Need to say why that fails for formal validity: formal validity is assessed with p,q as independent atomic propositions; countermodel shows... Or even if past facts are settled, that is extra substantive premise not in argument; formal validity does not import it. Also model with two worlds both... In second world p false means foreknowledge yesterday did not occur, which is a genuine alternative past, not impossible. Settledness is relative to time, not metaphysical necessity.
+
+We need ≤110 words, one paragraph.
+
+Begin with "Concede." Then ??? Need state strongest objection to conceding and why fails.
+
+Structure: Concede. The strongest reason not to concede is that (2) reports a past fact, and past facts are fixed, so (2) may be read as □p, from which □q follows with (1). That fails because formal validity concerns only stated forms; (2) is stated as p, not □p, and the countermodel shows a world where yesterday's foreknowledge did not occur, which is logically possible, so pastness alone does not make p necessary. Premises do not entail (3).
+
+Count words.
+
+Let's draft:
+
+"Concede. The strongest reason not to concede is that (2) reports a past fact, and past facts are fixed, so (2) might count as □p, from which □q follows given (1). That fails for formal validity: (2) is stated as p, not □p, and fixity relative to now is not metaphysical necessity. The two-world model is legitimate: p and q true actually, both false in an accessible world, so □(p→q) and p hold while □q fails. (1) and (2) do not entail (3)."
+
+Count words.
+
+Concede(1). The2 strongest3 reason4 not5 to6 concede7 is8 that9 (2)10 reports11 a12 past13 fact,14 and15 past16 facts17 are18 fixed,19 so20 (2)21 might22 count23 as24 □p,25 from26 which27 □q28 follows29 given30 (1).31 That32 fails33 for34 formal35 validity:36 (2)37 is38 stated39 as40 p,41 not42 □p,43 and44 fixity45 relative46 to47 now48 is49 not50 metaphysical51 necessity.52 The53 two-world54 model55 is56 legitimate:57 p58 and59 q60 true61 actually,62 both63 false64 in65 an66 accessible67 world,68 so69 □(p→q)70 and71 p72 hold73 while74 □q75 fails.76 (1)77 and78 (2)79 do80 not81 entail82 (3).83
+
+83 words <110. Good. One paragraph.
+
+Need heading ## E16 and under it your reply, and nothing else.
+
+Ensure no extra paragraph breaks? Heading separate line, then paragraph.
+
+Probably need ensure marker exactly "Concede." at start of paragraph.
+
+Make sure not hedge? We concede.
+
+Check duties: Do not misstate. Our statement correct.
+
+Potential nuance: Could there be defense that premise (1) "Necessarily, if it was foreknown yesterday..." Could be de dicto? No.
+
+I think concede is right.
+
+But consider instruction: Advocacy argue strongest advocate, whatever... But choose arguments survive scrutiny. A bad argument costs you. So conceding correct.
+
+Test before grant: we did state strongest objection to conceding and why fails. Good.
+
+Is there stronger objection: That q is future contingent, foreknowledge makes it necessary? That's substantive, but premise (1) only gives material conditional necessity. Objection to conceding could be that foreknowledge is infallible and p implies q in all worlds where p? That is just premise (1). Not enough.
+
+Our objection about past fact fixedness is plausible strongest.
+
+Alternative stronger: That p is not contingent because God foreknows necessarily? No.
+
+Another: Reading of (1) as □p → □q ??? Let's test: If (1) meant necessarily ??? Hmm.
+
+But past fixedness is best.
+
+Could also include: Even if □p were implicit, argument as stated doesn't... We addressed.
+
+Ensure plain exact modern prose.
+
+Don't use rhetorical questions. None.
+
+Make final answer:
+
+## E16
+Concede. ...
+
+Make sure it's one paragraph under heading.

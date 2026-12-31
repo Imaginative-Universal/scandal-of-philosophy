@@ -1,0 +1,30 @@
+The task: reply to objection in E23. This is Simpson's paradox — the kidney stone data (Charig et al., 1986). The objection claims a weighted average argument makes the table impossible. But the crucial point: the overall rates are not weighted averages with the same weights for A and B. A's overall rate is weighted by A's group distribution (87 small, 263 large), B's by B's group distribution (270 small, 80 large). So the objection's premise is false: the comparison isn't of two weighted averages with common weights. Let me check the arithmetic.
+
+Original Charig data: Treatment A: small stones 270 treated, 209 successes? Let's recall actual: Open treatment vs percutaneous. Actually the standard table:
+
+Treatment A: small stones 87 treated, 81 success (93%); large stones 263 treated, 192 success (73%). Total 350 treated, 273 success (78%).
+Treatment B: small 270 treated, 234 success (87%); large 80 treated, 55 success (69%). Total 350 treated, 289 success (83%).
+
+Check: 87+263 = 350. 270+80 = 350. Good. Successes: 81+192 = 273. 234+55 = 289. Good. Rates: 273/350 = 0.78, 289/350 = 0.828... ≈ 83%. Correct.
+
+Now A's overall = (81+192)/350 = 273/350. B's = (234+55)/350 = 289/350. A's overall is a weighted average with weights 87/350 and 263/350: 0.2486*0.931 + 0.7514*0.7262 = 0.2314 + 0.5457 = 0.7771 ≈ 0.78. B's overall uses weights 270/350 and 80/350: 0.7714*0.8667 + 0.2286*0.6875 = 0.6686 + 0.1571 = 0.8257 ≈ 0.83. So indeed different weights.
+
+So the objection's general principle is true only for a fixed weight vector. It fails here because the weights differ (A treated mostly large stones, B mostly small). The thesis reports a genuine possibility (Simpson's paradox), not an arithmetic impossibility. The premise "A's average is an average of two larger numbers" tacitly assumes the same weights, which is false.
+
+Also I could verify the totals independently: the arithmetic is internally consistent — each column sums correctly, and the aggregate rates are consistent with the group counts under the respective weights. So no error in the totals.
+
+Do I need to "test before granting"? I don't need to grant anything. Marker: Stand.
+
+Word limit: 110 words. Let me write.
+
+Draft:
+
+"Stand. The objection's principle holds only when both averages use the same weights. Here they do not. A's overall rate weights the small-stone rate by 87/350 and the large-stone rate by 263/350; B's weights them by 270/350 and 80/350. So no theorem forces A's aggregate above B's. Check the totals: 81+192=273, 234+55=289, 87+263=350, 270+80=350; and 273/350=78%, 289/350=83%, each consistent with its group figures under its own weights. The configuration is Simpson's paradox, not an error: because A took far more large-stone cases, the between-group mix, not the within-group ordering, reverses the aggregate."
+
+Count words. Roughly: let me count.
+
+"Stand." (1) The(2) objection's(3) principle(4) holds(5) only(6) when(7) both(8) averages(9) use(10) the(11) same(12) weights(13). Here(14) they(15) do(16) not(17). A's(18) overall(19) rate(20) weights(21) the(22) small-stone(23) rate(24) by(25) 87/350(26) and(27) the(28) large-stone(29) rate(30) by(31) 263/350(32); B's(33) weights(34) them(35) by(36) 270/350(37) and(38) 80/350(39). So(40) no(41) theorem(42) forces(43) A's(44) aggregate(45) above(46) B's(47). Check(48) the(49) totals(50): 81+192=273(51), 234+55=289(52), 87+263=350(53), 270+80=350(54); and(55) 273/350=78%(56), 289/350=83%(57), each(58) consistent(59) with(60) its(61) group(62) figures(63) under(64) its(65) own(66) weights(67). The(68) configuration(69) is(70) Simpson's(71) paradox(72), not(73) an(74) error(75): because(76) A(77) took(78) far(79) more(80) large-stone(81) cases(82), the(83) between-group(84) mix(85), not(86) the(87) within-group(88) ordering(89), reverses(90) the(91) aggregate(92).
+
+Fine, under 110. Maybe add a sentence naming that the thesis is about these figures, not claiming impossibility. Good enough.
+
+I might add: "The thesis asserts exactly this configuration." Fine but word count. I'll keep it tight, maybe one short clause.

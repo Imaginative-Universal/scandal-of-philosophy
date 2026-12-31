@@ -235,6 +235,7 @@ Install Ruby, then run `bundle install` and `bundle exec jekyll serve`.
 - `_config.yml`: site name and description
 - `index.html` with `assets/home.css`: the home page. It goes from night to morning: the room from the film `kants-scandal` by candlelight at the top and by daylight at the bottom. The counts of claims and entries fill themselves in. The three answers under "Three questions we began with" are written by hand, so check them when a main entry changes its conclusion. The pictures are in `assets/img/home/`; `map.webp` is a still of the map and does not update itself
 - `contents.html`, `books.html`, `terms.html`, `about.md`: the pages around the entries
+- `found.md`: the plain-language page of findings. Its text and counts are written by hand, so check them when a claim it lists or a test changes
 - `_layouts/entry.html`: the entry page
 - `assets/style.css`: colors, type and spacing
 - `_plugins/crosslinks.rb`: links between entries, from `_data/terms.yml` and `_data/connections.yml`

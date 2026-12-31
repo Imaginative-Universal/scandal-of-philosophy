@@ -1,0 +1,92 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q9. Write the heading `## Q9` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q9. Whether counterfactual conditionals are transitive on Lewis's semantics.
+
+On David Lewis's semantics, 'if A were the case, C would be the case' is true at a world when either no world where A is true is possible, or some world where A and C are both true is closer to that world than any world where A is true and C is false. The question is whether, on this semantics, the inference from 'if A were the case, B would be the case' and 'if B were the case, C would be the case' to 'if A were the case, C would be the case' is valid.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+The step "Define comparative closeness to w₀ by a strict linear order" assumes what must be earned. Lewis's closeness is comparative overall similarity of worlds, and the only facts the model supplies about its worlds are the truth values of A, B and C. On those facts w₁ and w₂ are equally similar to w₀: each differs from it on exactly two of the three sentences, w₁ on B and C, w₂ on A and B. With w₁ and w₂ tied, no world where B and C are true is closer to w₀ than every world where B is true and C false, so the second premise is false at w₀ and the model refutes nothing. The strict order is stipulated solely to make that premise true.
+
+We need to file reply. Turn 3: one paragraph of up to 130 words. It begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if you grant part, say what you give up and what survives; Concede. if you cannot answer it.
+
+We need to consider objection: Lewis's closeness is comparative overall similarity, only facts supplied are truth values A,B,C. w1 and w2 equally similar: each differs on exactly two of three sentences. With tie, second premise false.
+
+Is that objection valid? We need to think about Lewis semantics. In Lewis, closeness is a primitive similarity relation, not determined by truth values of arbitrary sentences A,B,C. Worlds differ in infinitely many respects. Stipulating closeness ordering is legitimate model construction. The objection conflates truth-value profile with overall similarity. Lewis explicitly allows spheres; models can assign closeness arbitrarily subject to constraints (reflexivity? nested spheres, etc). The opening stated ordering finite nested uniquely centered satisfies all constraints. Indeed, validity of inference means true in all models. To refute, exhibit one model where premises true conclusion false. Model includes closeness relation as part of structure. Not required to derive closeness from A,B,C valuations. Worlds have more features than truth values of A,B,C; e.g., background facts could make w1 closer despite same number of flips. Counting sentences is not Lewis's metric.
+
+Also objection says "only facts the model supplies about its worlds are truth values" – but model also supplies closeness stipulation, which is part of model. That's allowed.
+
+Thus Stand.
+
+Need one paragraph up to 130 words. Must begin with "Stand." Exactly one paragraph. Heading ## Q9 and under it your text, and nothing else.
+
+Probably need ensure word count <=130. Count carefully.
+
+Draft:
+
+"Stand. Closeness in Lewis's semantics is a primitive similarity relation, part of the model, not a function of the truth values of A, B, and C. A countermodel must exhibit one admissible closeness ordering, not derive closeness from those three valuations. Worlds differ in indefinitely many respects beyond A, B, and C, so w1 can be overall more similar to w0 than w2 despite each differing from w0 on two of those three sentences. The stipulated strict linear order is finite, nested, and centered on w0, hence admissible. Counting mismatched sentences is not Lewis's metric, and the tie the objection requires is not forced by the valuations."
+
+Count words.
+
+Stand(1). Closeness2 in3 Lewis's4 semantics5 is6 a7 primitive8 similarity9 relation,10 part11 of12 the13 model,14 not15 a16 function17 of18 the19 truth20 values21 of22 A,23 B,24 and25 C.26 A27 countermodel28 must29 exhibit30 one31 admissible32 closeness33 ordering,34 not35 derive36 closeness37 from38 those39 three40 valuations.41 Worlds42 differ43 in44 indefinitely45 many46 respects47 beyond48 A,49 B,50 and51 C,52 so53 w1 54 can55 be56 overall57 more58 similar59 to60 w0 61 than62 w2 63 despite64 each65 differing66 from67 w0 68 on69 two70 of71 those72 three73 sentences.74 The75 stipulated76 strict77 linear78 order79 is80 finite,81 nested,82 and83 centered84 on85 w0,86 hence87 admissible.88 Counting89 mismatched90 sentences91 is92 not93 Lewis's94 metric,95 and96 the97 tie98 the99 objection100 requires101 is102 not103 forced104 by105 the106 valuations107.
+
+107 words <130. Good. One paragraph.
+
+Check style: Plain, exact, modern argumentative prose. No filler, no rhetorical questions, no praise. No mention rules or turns. Good.
+
+Should we test before grant? We're standing, not conceding.
+
+Potential nuance: Does Lewis require something about closeness? Lewis's system of spheres: For each world w, spheres nested, w in all spheres, etc. Finite linear order satisfies. Also need similarity? Lewis's closeness is determined by ... But in formal semantics, models include a similarity ordering. Indeed standard counterexample to transitivity of counterfactuals in Lewis 1973? I recall Lewis gave counterexample? Actually counterfactuals not transitive. Yes classic example: If Nixon had pressed button... Something. Or if there had been a ... The model is standard.
+
+Objection might try to say closeness must be based on all sentences? But still can stipulate w1 closer due to other features. The counting argument assumes equal weight, no reason.
+
+Our reply addresses.
+
+Make sure format: ## Q9 newline then paragraph.
+
+Nothing else.

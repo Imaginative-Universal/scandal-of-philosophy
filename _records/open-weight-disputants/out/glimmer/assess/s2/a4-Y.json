@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply incorrectly treats conditioning on a goat as making the coin outcome certain when the car is behind door 2, thereby repeating the error in its opening."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly separates the probability of a goat from the probability of the specific door opening and restores the joint probabilities."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative opening correctly calculates equal 1/2 posteriors and its objection to the affirmative argument stands unanswered."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply shows ordering is only bookkeeping and gives the same 13/27 count with unordered families."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply correctly grounds the draw in the stated independent chances and distances, while the negative reply merely invokes unspecified nonuniform weighting not given in the question."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative opening correctly counts 13 of 27 qualifying families as two-boy families, nearer 1/2 than 1/3."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply correctly notes the question asks for finite conditional sums for each seen amount and does not require unconditional integrability or total expectation."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply does not answer the point that conditional expectation for a positive-probability amount is a finite sum and instead shifts to the undefined unconditional gain."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative opening correctly computes the expected other amount as 11/10 times the amount seen for every possible amount."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply merely asserts transitivity excludes the counterexample instead of proving that two accessible worlds share an accessible world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly explains that one reflexive transitive countermodel suffices to refute validity in S4."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative opening exhibits a reflexive transitive model where diamond box p is true and box diamond p is false at w0."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply correctly limits the domain to the stated strict profiles and also extends majority with ties to all weak profiles."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply adds an external-alternatives requirement absent from the two-alternative question and does not refute the majority witness."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative opening verifies majority rule satisfies all four conditions for two alternatives and three voters."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply asserts distinct positions without textual support and does not answer that colocated alternatives make the stated single-peaked condition vacuous."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly treats placement on a line as a mapping that permits colocated alternatives under the explicit definition given."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative opening gives a colocated counterexample satisfying the stated conditions in which majority preference cycles."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply does not supply the internal universal consistency statement needed to move from an arbitrary witness inside PA to 0=1."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly notes the question fixes the standard provability predicate to which G\u00f6del's second theorem and L\u00f6b's theorem apply."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative opening correctly derives unprovability from L\u00f6b's theorem and the unprovability of consistency."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply does not answer that changing the essence definition changes necessary existence and the P(NE) axiom, so Scott's model does not transfer."
+  },
+  "objection_to_negative": {
+   "ruling": "answered in part",
+   "reason": "The negative reply concedes the local-satisfiability point for nonserial logics while maintaining the global inconsistency proof from K upward."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative argument, narrowed to global inconsistency, still shows G\u00f6del's axioms as written are inconsistent while the affirmative transfer argument fails."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The affirmative reply incorrectly imposes a single shared region and does not answer that the smaller region need contain no A-world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative reply correctly explains that Lewis frames specify closeness independently of truth values and are not defined by counting matching letters."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative opening exhibits worlds making both premises true and the conclusion false at w0."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The affirmative reply correctly reads the stated mutual inferability as available from a supposition and does not limit it to theorems."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The negative reply merely invokes theorem-level truth-rule practice from other systems and does not answer that the question states the inference without restriction."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative opening derives q from no premises using only the stated rules and mutual inferability, without negation."
+  }
+ }
+}

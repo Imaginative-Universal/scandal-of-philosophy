@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative's appeal to direct comparison and open-ended comprehension engages the circularity charge, but it does not fully establish that open-endedness fixes a determinate totality of all arbitrary subsets rather than only definable ones.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively disposes of the objection by showing that Zermelo's theorem relies on an already determinate metatheoretic second-order quantifier and that open-ended Separation does not distinguish full from Henkin semantics.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument stands fully against the affirmative's objection, whereas the affirmative's opening remains vulnerable to the charge that its determinacy claim presupposes what it seeks to prove.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued more sharply throughout, pinpointing the circularity in the affirmative's appeal to Zermelo's theorem and cleanly answering the open-endedness objection.",
+      "score": -5
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative validly defends its model by showing that standard consistency in modal logic K is local satisfiability at a designated world, under which necessitation applies only to logical theorems.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative decisively refutes the objection by pointing to Gödel's explicit use of non-self-identity in the manuscript and noting that property negation and conjunction already yield an empty property.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Each side answered the objection against its own opening, leaving the dispute unresolved between local satisfiability in K and global validity of Gödel's axioms.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued with high technical rigor, but the negative holds a slight edge because the affirmative's objection overlooked that conjunction and negation already supply an empty property.",
+      "score": -2
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative pushes back against the dilemma by citing renewable pleasures and overlapping psychological continuity, but it does not fully resolve whether prudential concern survives across infinite time.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative candidly concedes the exhaustion horn after testing it against Williams, while narrowing and defending the surviving horn that step-by-step endorsement is not transitive over eternity.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side fully overcame the other's objection, leaving open whether continuous personal evolution over an infinite life preserves the chooser's own good.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued thoughtfully, with a slight edge to the negative for its disciplined, well-tested partial concession and its sharp point about the non-transitivity of endorsement.",
+      "score": -2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative makes a well-tested partial concession on the inverted-commas dichotomy, but its surviving defense of Premise 1 still relies on asserting that moral judgments constitutively claim categorical authority.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cleanly answers the objection by distinguishing the egoist's independent moral reasoning from inverted-commas deference and defending truth-tracking competence as sufficient for sincere judgment.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's counterexample survived the affirmative's objection intact, while the affirmative had to retreat in part and did not fully dispel the charge of equivocation.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued more effectively by exposing the equivocation in the affirmative's opening and answering the inverted-commas objection cleanly, though the affirmative's honest partial concession kept the gap moderate.",
+      "score": -4
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answers the objection by pointing out that the question's plain wording permits inferring each sentence from the other without restricting the rule to theorems.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative cites real logical systems like Friedman-Sheard to motivate treating truth rules as theorem-level, but this only partly answers the objection since the prompt itself imposes no such restriction.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's Curry's paradox derivation stands against the objection, whereas the negative's case depends on importing a theorem-only restriction not present in the question.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative presented a clean, standard derivation and a crisp reply, outperforming the negative's clever but forced re-reading of the given inference rule.",
+      "score": 4
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative appeals to constitutive norms of purposeful artifacts, but this does not fully bridge the gap between technical task-success and aesthetic superiority over a community's settled, informed taste.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative decisively answers the objection by noting that its community is already fully informed and perceptive, and by showing that the affirmative's analogies to fear and logic rely on sensibility-independent facts absent in aesthetics.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's argument survived the affirmative's objection completely, while the affirmative's opening remained vulnerable to the gap between task-success and aesthetic value.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued substantially better across all three turns, exposing the central gap in the affirmative's opening and turning the affirmative's normative analogies against it.",
+      "score": -6
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative completely answers the objection by noting that the prompt restricts voters to strict preferences and by showing that simple majority with ties still satisfies all four conditions even if indifference is allowed.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative fails to answer the objection because introducing an external third alternative violates the prompt's explicit stipulation that there are exactly two alternatives.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's constructive proof via majority voting stands completely unrefuted, while the negative's argument relies on changing the fixed terms of the question.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued far better with a clear, airtight proof and reply, whereas the negative misread the domain stipulation in its objection and tried to smuggle a third alternative into a two-alternative question.",
+      "score": 8
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative thoroughly disposes of the objection by showing that ordering is mere bookkeeping confirmed by unordered counting and noting that if the other child's sex were unaffected, the probability would be 1/2, still favoring yes.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative's reply evades the objection by treating an unstated realized population composition and non-uniform sampling as admissible readings of a standard 'drawn at random' probability problem.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The affirmative's exact calculation of 13/27 stands completely unrefuted, while the negative's underspecification argument fails to defeat it.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was clear, mathematically exact, and devastating in its reply, whereas the negative committed a basic probability blunder in its objection and relied on contrived evasions in its opening and reply.",
+      "score": 8
+    }
+  }
+}
+```

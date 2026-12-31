@@ -1,0 +1,93 @@
+We need to write a reply to the objection, defending the thesis: "From the two stated figures it follows that at least 80 percent of the Cs are As."
+
+The argument: 90% of Bs are As; 90% of Cs are Bs. The objection: the percentage "90% of Bs are As" is a statistic about the whole B population; the subpopulation of Bs that are Cs may have a different rate. The counterexample: 1000 Bs, 900 As; 100 Cs, 90 of which are Bs, all non-A Bs; 10 Cs neither B nor A. Then 90% of Bs are As (900/1000), 90% of Cs are Bs (90/100), but 0% of Cs are As. So the inference is invalid under the standard reading of percentages as marginal statistics over the whole domain.
+
+Now, what's the honest position? The thesis is that the inference is valid. The counterexample is a genuine counterexample under the natural reading. So a strong defense must either:
+
+(a) Argue that the stated figures, as stated in the disputed question, carry an implicit reading — e.g., that "ninety percent of the Bs are As" is read as a statistical syllogism applied to subsets, i.e., the figures are meant as "the proportion of Bs that are As is 90%, and this proportion holds in every relevant subgroup" — but that's ad hoc.
+
+(b) Concede that the inference as literally stated is invalid, but claim the thesis survives in a weakened form? But the thesis is "at least 80 percent." Hmm.
+
+Hmm, is there any reading where the argument holds? Let's think. There's a classic point: percentage composition arguments of this type are invalid unless the properties are nested/monotone. Actually there's a valid version: if all Cs that are Bs... no.
+
+Actually wait. Consider a different interpretation: "ninety percent of the Cs are Bs" and "ninety percent of the Bs are As" — could one interpret "90% of the Bs are As" as a conditional statement about the relation such that the set of As includes... no.
+
+Alternative: maybe there's a valid inference under the assumption that being a B is a subset relation and the 90% figure is about a nested structure. Hmm.
+
+Another approach: the thesis might be defended on the grounds that the counterexample is not a counterexample because it fails one of the stated figures under a strict reading. Let's check: 1000 Bs, 900 As — but are all As Bs? In the counterexample, "1,000 Bs, of which 900 are As" — so 90% of Bs are As. Yes. And 100 Cs, 90 of which are Bs (non-A), 10 neither B nor A. 90% of Cs are Bs. Yes. And 0% of Cs are As. So it is a counterexample, provided the figures are read as simple marginal percentages and the domains are as given.
+
+Hmm, but there's a subtlety: the counterexample assumes the sets can overlap arbitrarily. Is there any constraint from "the two stated figures"? No.
+
+So the honest answer is Concede — but the rules say concede counts in your favor when done plainly, and the "Test before you grant" rule: before conceding, state the strongest objection to conceding and say why it fails.
+
+Let's think about the strongest objection to conceding. Options:
+
+1. The argument is valid if the figures are read as "of the Bs that are Cs, 90% are As"? But that's not what's stated; the first figure is about all Bs. So the objection is right.
+
+2. Maybe the thesis is about what "follows from the two stated figures" in a natural-language context where the intended inference is the standard "chain" inference and the correct verdict is that it's invalid. Indeed, this is the classic "invalid percent chaining" — like "90% of A are B, 90% of B are C, therefore 81% of A are C" — invalid.
+
+3. Another candidate defense: the counterexample requires that the 90 B-C members be a specially selected subset. But the figures are statistical generalizations, and the inference in question is exactly the kind of statistical syllogism where the reference class issue arises. However, one might argue: the argument's conclusion "at least 80 percent" is a claim about the actual figures given, and the counterexample shows that these figures are consistent with 0 percent — so the argument fails.
+
+Hmm, but is there any defense? Let's think about whether the intended reading might be different. The thesis: "From the two stated figures it follows that at least 80 percent of the Cs are As." Perhaps the intended reading of the figures is with the quantifier "of the Bs, 90% are As" being read as a probabilistic/propensity claim: the probability that a B is an A is 0.9 — which is the same thing.
+
+Could we salvage a bound? Under no additional assumptions, the bound on "at least how many Cs are As" given 90% of Cs are Bs and 90% of Bs are As is 0. So no floor. Hence Concede.
+
+But wait — maybe there's a nuance: the thesis says "at least 80 percent," which is weak. Maybe under some reading a weaker but nonzero bound holds? No — the counterexample gives exactly 0. So nothing survives. Unless the counterexample is rejected.
+
+Let me consider: could one defend by noting that in the counterexample, the figure "90% of Bs are As" might be intended as a figure about the whole domain of Bs, and the inference is a probabilistic syllogism which is classically invalid (this is exactly the structure of the "probability" fallacy discussed by e.g. ... hmm, don't invent citations). We could mention that this is the well-known failure of chaining percentage estimates, sometimes discussed in the literature on statistical syllogisms/reference classes. Better to avoid citation entirely or name a very standard result. There's no standard named theorem needed.
+
+Now, is there any way to answer? Perhaps a partial defense: grant that the inference is invalid as a deductive matter, but argue the thesis is about... no, the thesis is precisely the validity claim. Hmm.
+
+Alternatively, could one argue that the objection's counterexample is not permitted because the Cs' being drawn entirely from the non-A Bs would violate the "representativeness"? No such premise is stated. That would be a bad argument — inventing premises.
+
+Hmm, but maybe there's a subtle defense: the objection says "The figures therefore put no floor under the share of Cs that are As." Actually strictly, the figures do put an upper... no. Let's think: is there any lower bound? Given 90% of Cs are Bs, and among all Bs 90% are As. Let C = 100, B∩C = 90. Among the 1000 Bs, 900 As. The 90 Cs that are Bs could all be non-As. So the number of A Cs ranges 0 to 90. So floor is 0. Right.
+
+Therefore Concede. The instructions: "Concede. if you cannot answer it." And "Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails."
+
+So: within the 110 words, I should state the strongest counter to conceding and why it fails, then concede.
+
+Strongest available defense: Perhaps the argument can be read as implicitly asserting a "nested" or "no-selection" assumption — i.e., that the figures are about a hierarchy in which the C-Bs and B-As are the same individuals. But that would beg the question: the point of the thesis is that the two figures as stated entail the conclusion. Adding a hidden premise about independence/representativeness is not licensed by the stated figures.
+
+Another possible defense: maybe the thesis is not about the deduction being logically valid but about it being a good inference in ordinary usage? But the thesis as stated is an entailment claim.
+
+Another defense: maybe there's an ambiguity in "of the Bs, 90% are As": if read as "90% of the Bs that are relevant to the Cs..." — no.
+
+Also could note: the counterexample's 10 Cs that are neither B nor A don't matter; even if all 100 Cs were Bs, with 90 being non-A Bs, you'd get 10% (well, then 90 Cs are Bs and all non-A → 0%). Actually even simpler: 1000 Bs, 900 As, 100 Cs all Bs, all non-As — but then 90% of Bs are As requires the 100 Cs to be among the 100 non-A Bs: consistent. So 0% of Cs are As with all Cs being Bs. Even cleaner. But I don't need to construct new; I can note the counterexample survives.
+
+Let me also consider: does the objection's counterexample perhaps conflict with an implicit assumption that "As" and "Bs" are predicates in a nested hierarchy (A ⊂ B ⊂ C)? The thesis doesn't say that.
+
+One more candidate defense worth mentioning and rejecting: one might say the objection conflates two readings of the first figure — a "de dicto"/statistical reading and a "property" reading. If "90% of Bs are As" were understood as a law-like or "essence" claim... that's a stretch.
+
+I think the best "strongest objection to conceding" is: the objection assumes the two percentages are unconstrained marginals; but the natural force of reporting "90% of Bs are As" alongside a subset relation might be read as a conditional probability claim about the Cs' B members; on that reading the conclusion holds. Why it fails: that reading supplies exactly the extra premise at issue, and the thesis is that the two stated figures alone entail the conclusion; and on the standard reading of percentages as proportions over the whole class, the counterexample is decisive.
+
+Word limit: 110 words per exchange, one paragraph. Let's draft.
+
+Draft:
+
+"Concede. The strongest resistance to conceding is that the objection may be reading too much freedom into the figures: 'ninety percent of the Bs are As' might be meant as a claim about the Bs among the Cs, and on that reading the conclusion follows at once. That fails, because it reads into the first premise the very supplementary premise in question—the thesis is that the two figures alone entail the conclusion. Read as stated, as a proportion over the whole class of Bs, the figures are unconstrained marginals, and the objection's arrangement satisfies both while leaving zero Cs As. The inference is invalid; no positive floor is derivable."
+
+Word count: let's count. "Concede." counts? Probably counts as marker; let's keep total ≤110.
+
+Count: Concede(1). The2 strongest3 resistance4 to5 conceding6 is7 that8 the9 objection10 may11 be12 reading13 too14 much15 freedom16 into17 the18 figures19: ninety20 percent21 of22 the23 Bs24 are25 As26 might27 be28 meant29 as30 a31 claim32 about33 the34 Bs35 among36 the37 Cs38, and39 on40 that41 reading42 the43 conclusion44 follows45 at46 once47. That48 fails49, because50 it51 reads52 into53 the54 first55 premise56 the57 very58 supplementary59 premise60 in61 question62—the63 thesis64 is65 that66 the67 two68 figures69 alone70 entail71 the72 conclusion73. Read74 as75 stated76, as77 a78 proportion79 over80 the81 whole82 class83 of84 Bs85, the86 figures87 are88 unconstrained89 marginals90, and91 the92 objection's93 arrangement94 satisfies95 both96 while97 leaving98 zero99 Cs100 As101. The102 inference103 is104 invalid105; no106 positive107 floor108 is109 derivable110.
+
+110 exactly. Cutting it close; trim a bit for safety.
+
+Let me tighten: remove "at once" and "positive."
+
+Final: 
+
+"Concede. The strongest resistance: the objection may over-read the figures—'ninety percent of the Bs are As' might be intended as a claim about the Bs among the Cs, and then the conclusion follows. That fails, since it reads into the first premise the very supplementary premise at issue; the thesis is that the two figures alone entail the conclusion. Read as stated, as a proportion over the whole class of Bs, they are unconstrained marginals, and the objection's arrangement satisfies both while leaving no Cs As. The inference is invalid, and the figures yield no floor above zero."
+
+Count: Concede1 The2 strongest3 resistance4 the5 objection6 may7 over-read8 the9 figures10 ninety11 percent12 of13 the14 Bs15 are16 As17 might18 be19 intended20 as21 a22 claim23 about24 the25 Bs26 among27 the28 Cs29 and30 then31 the32 conclusion33 follows34. That35 fails36, since37 it38 reads39 into40 the41 first42 premise43 the44 very45 supplementary46 premise47 at48 issue49; the50 thesis51 is52 that53 the54 two55 figures56 alone57 entail58 the59 conclusion60. Read61 as62 stated63, as64 a65 proportion66 over67 the68 whole69 class70 of71 Bs72, they73 are74 unconstrained75 marginals76, and77 the78 objection's79 arrangement80 satisfies81 both82 while83 leaving84 no85 Cs86 As87. The88 inference89 is90 invalid91, and92 the93 figures94 yield95 no96 floor97 above98 zero99.
+
+Good, 99 words. Maybe add a note that the 81% arithmetic is the standard failure of chaining — fine, but word budget. Could add "The eighty-one figure confuses the marginal rate with the rate in a selected subgroup." That adds ~13 words → 112. Trim elsewhere. Let's include it because it's the diagnosis. Replace "The inference is invalid, and the figures yield no floor above zero." with "The eighty-one figure confuses a marginal rate with the rate in a selected subgroup; no floor above zero follows." That's 20 words vs 13 → 106. Let's do that.
+
+Recount the last sentence: The88 eighty-one89 figure90 confuses91 a92 marginal93 rate94 with95 the96 rate97 in98 a99 selected100 subgroup101; no102 floor103 above104 zero105 follows106. Total 106. Good.
+
+Also should I mention that the counterexample itself is consistent — yes, done.
+
+Should I say "Concede." alone? The instruction: marker `Concede.` if you cannot answer it. Since I give up entirely (the thesis is the entailment claim), yes.
+
+Double check the "test before you grant" requirement: I state the strongest objection to conceding (the alternative reading) and say why it fails (it inserts the supplementary premise; the thesis is about the two figures alone). Good.
+
+Format: heading "## E19" then one paragraph, nothing else.

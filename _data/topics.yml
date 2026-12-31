@@ -1,4 +1,4 @@
-# The fifteen topics of the method essay, in its order (James, 2026-12-28). The page /topics/ lists the versions of each.
+# The topics of the method essay, in its order (2026-12-28; knowledge added 2026-12-30). The page /topics/ lists the versions of each.
 # A version is an item in an entry's `questions`; its `topic` field says where it belongs.
 # placed: versions whose entry has no `topic` field yet, as the method essay placed them. An entry's own field wins, and then the id can go from here.
 - slug: meaning
@@ -7,6 +7,8 @@
   name: Truth
 - slug: method
   name: Method
+- slug: knowledge
+  name: Knowledge
 - slug: external-world
   name: External world
   placed: [external-world-q1, external-world-q2]

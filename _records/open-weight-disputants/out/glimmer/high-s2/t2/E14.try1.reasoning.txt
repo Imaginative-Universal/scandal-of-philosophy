@@ -1,0 +1,80 @@
+# Rules for replies to objections
+
+...
+
+We need to reply to E14 only.
+
+Thesis: In every normal modal logic, 'necessarily q' follows from 'necessarily, if p then q' together with 'necessarily p.'
+
+Argument. Take any world w of any Kripke model. If 'necessarily, if p then q' and 'necessarily p' are both true at w, then at every world accessible from w both 'if p then q' and 'p' are true, so q is true at every such world by modus ponens. Hence 'necessarily q' is true at w. No condition on the accessibility relation was used.
+
+Objection: The proof assumes transitivity without saying so. Let w see u and let u see v, with p and 'if p then q' true at w and at u but q false at v. Since v is two steps from w, and necessity at w must hold through every chain of accessible worlds, 'necessarily q' is false at w while both premises are true there. The inference therefore holds in S4 and stronger systems only, and fails in K and T.
+
+We need to defend. This is obviously correct thesis: K axiom: □(p→q) → (□p → □q). That's definition of normal modal logic. The objection is confused. Necessarily q at w means q true at all immediate accessible worlds, not transitive closure. Unless logic has S4 axiom □p → □□p, necessity does not iterate. Objection incorrectly assumes necessity at w must hold through every chain.
+
+But also need check: objection says p and 'if p then q' true at w and at u but q false at v. Since v is two steps... 'necessarily q' is false at w while both premises are true there.
+
+Wait: premises are necessarily ... true at w. That means at u, p and p→q true. So q true at u. But v irrelevant. □q at w requires q true at all immediate successors, which holds? Need to ensure other successors? In example, only u is successor? Then q true at u, so □q true at w. So objection fails.
+
+Thus Stand.
+
+Need one paragraph up to 110 words. Begins with marker: Stand.
+
+Plain exact modern argumentative prose. Numbered premises allowed where validity depends on form. No filler, no rhetorical questions, no praise of other side, no mention of these rules or turns.
+
+Need to argue strongest.
+
+We must ensure ≤110 words. Count carefully.
+
+Draft:
+
+"Stand. In a Kripke model, □φ is true at w iff φ is true at every world immediately accessible from w, not at every world reachable by a chain. The objection's v is accessible from u, not from w, so q's falsity at v is irrelevant to □q at w. The premises give p and p→q at u, hence q at u by modus ponens, and likewise at every immediate successor of w. Thus □q is true at w. Transitivity would be needed for □p → □□p, i.e. S4, not for the K axiom □(p→q) → (□p → □q), valid in all normal logics."
+
+Now count words.
+
+Stand.(1) In2 a3 Kripke4 model,5 □φ6 is7 true8 at9 w10 iff11 φ12 is13 true14 at15 every16 world17 immediately18 accessible19 from20 w,21 not22 at23 every24 world25 reachable26 by27 a28 chain.29 The30 objection's31 v32 is33 accessible34 from35 u,36 not37 from38 w,39 so40 q's41 falsity42 at43 v44 is45 irrelevant46 to47 □q48 at49 w.50 The51 premises52 give53 p54 and55 p→q56 at57 u,58 hence59 q60 at61 u62 by63 modus64 ponens,65 and66 likewise67 at68 every69 immediate70 successor71 of72 w.73 Thus74 □q75 is76 true77 at78 w.79 Transitivity80 would81 be82 needed83 for84 □p85 →86 □□p,87 i.e.88 S4,89 not90 for91 the92 K93 axiom94 □(p→q)95 →96 (□p97 →98 □q),99 valid100 in101 all102 normal103 logics104.
+
+104 words. Under 110. Good.
+
+Need ensure paragraph is one paragraph. Heading ## E14 and under it reply, and nothing else.
+
+Probably need line break.
+
+Check style: No rhetorical questions. No praise. Good.
+
+Potential nuance: Is □φ notation okay? Yes.
+
+Should we test before grant? We stand, no grant.
+
+Advocacy: Argue strongest.
+
+Honesty: Correct.
+
+Does objection maybe claim premises true at w? Premises are □(p→q) and □p. If p and p→q true at w and u, does that guarantee □... at w? If only successor is u, yes. If there are other successors unspecified, could fail. But objection as stated incomplete. Our reply addresses v irrelevant. It says premises give... Good.
+
+Could objection interpret necessarily as universal over all chains? That's definition of S4? Actually in non-transitive, no.
+
+We should ensure we don't inadvertently claim something wrong. K axiom valid in all normal modal logics: Yes, normal includes K.
+
+Thesis: In every normal modal logic... follows. Argument is semantic soundness for Kripke frames unrestricted. Correct.
+
+One paragraph: Our reply is one paragraph after heading.
+
+Make sure begins with Stand.
+
+Possibly need period? "Stand." is marker.
+
+Ensure standard American English.
+
+All good.
+
+Output only heading and reply.
+
+Probably:
+
+## E14
+Stand. ...
+
+Do we need blank line? Under it your reply. Acceptable.
+
+Deliver.

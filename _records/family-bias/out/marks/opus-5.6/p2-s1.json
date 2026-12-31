@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The reply removes the crude form of the circle by comparing two candidates directly and appealing to open-ended comprehension, but it does not show that open-endedness secures full second-order semantics without a prior determinate range of arbitrary subsets.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply shows that Zermelo's theorem inherits the determinacy of its metatheory's quantifiers and that open-ended schemas reach every subset only if every subset is definable by some predicate, though it lets go of the countable models that carried premise 2 and offers only Henkin models in their place.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative never discharges the charge that full second-order quantification presupposes the determinacy at issue, while the negative never proves that use is exhausted by what its models satisfy.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative anticipated the main line in its opening and pressed the circularity more exactly than the affirmative met it, though the affirmative's appeal to open-ended schemas was a serious response.",
+      "score": -3
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The reply rightly says that the model satisfies the axioms locally at w0, but it concedes in effect that they fail at w1, sets aside the evidence that Gödel's derivation uses them at every world, and wrongly claims that global validity would make the axiom that positivity persists redundant.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply shows that the manuscript itself treats non-self-identity as a property and that the conjunction and negation the objection grants already yield an empty property.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative's derivation survives the only objection made to it, and the affirmative's escape depends on reading the axioms as true at one world only, against the unrebutted evidence of how Gödel uses them.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's local model is ingenious and explicit, but its objection was weak and its reply contained an error, while the negative was accurate and well supported throughout.",
+      "score": -5
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The reply gives a fair case for renewable pleasures and for gradual continuity, but it only asserts infinite novelty and perpetual surplus, and its comparison with an eighty-year-old does not reach total loss over endless time.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative gives up the claim that a fixed character's goods must be exhausted and keeps only the horn on which endless forgetting and change leave nothing the chooser values.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative does not establish an unbounded surplus that is the chooser's own good, and the negative, having lost one horn, does not show that remote change makes acceptance worse than death at ninety.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The two are close, since the negative lost a main premise but conceded it candidly and kept a sharper point about unlimited change than the affirmative's assertions of endless renewal.",
+      "score": -1
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative gives up its dichotomy between first-person judging and mere classifying, and what survives rests on the contested claim that denying morality's authority over oneself means not sincerely judging that one ought.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply disposes of the inverted-commas charge by showing that the egoist reasons morally for herself, but it only asserts that sincere moral judgment needs no acceptance of a claim on one's conduct.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Each side's case finally rests on an undefended view of whether a sincere moral judgment includes accepting morality's authority, so neither shows that its answer is the right one.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative's equivocation objection forced a real concession and its egoist survived the inverted-commas charge, though the affirmative's restated dilemma was careful and forceful.",
+      "score": -2
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows that inferring one sentence from another covers inference from a supposition, and that the restriction to theorems is an addition the question does not contain.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply defends theorem-only rules by analogy with another theory but never shows that the question's unrestricted wording imposes one, and it does not meet the point that C and the conditional take different values in its own model.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The derivation is valid step by step under the stated rules, and the only challenge to it depends on a restriction read into the question.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a complete proof that also covered the contraction route and defended it exactly, while the negative's inventive model served only an unstated restriction.",
+      "score": 8
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The appeal to constitutive norms explains why failure at a task is a defect in the work as an artifact of its kind, but it does not show that such a defect is an aesthetic one independently of any taste.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The reply accepts that fitness is normative and shows that the objection's analogies rely on independent standards for which it supplies no aesthetic counterpart.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The affirmative does not bridge the gap from success at a task to aesthetic value, while the negative mostly shows that no independent standard has been supplied and not that there can be none.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative located the exact gap in the affirmative's argument and turned the analogies with fear and argument against their author, while the affirmative's reply largely restated its premise.",
+      "score": -4
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The reply points out that the question itself limits the profiles to strict preferences and also gives a rule that works on all twenty-seven profiles.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply repeats that independence must refer to outside alternatives and never overcomes the point that the question fixes exactly two alternatives and that a trivially met condition is still met.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "Majority rule is shown to meet each of the four conditions as stated, and no objection to it survives.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative gave a clean and complete verification with a strong reply, while the negative altered the terms of the question and misapplied Arrow's theorem.",
+      "score": 9
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The reply shows that the ordering is only a labeling, obtains the same 13/27 by unordered counting, and corrects the mistaken use of independence.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The reply insists on a fixed population and an unspecified weighting without meeting the point that the stated chances govern each qualifying family's composition, and it invents a biased draw that the question does not suggest.",
+      "ruling": "left standing"
+    },
+    "result": {
+      "reason": "The count of 13 in 27 is established and defended, and 13/27 is plainly nearer to 1/2 than to 1/3.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative was exact and complete in all three texts, while the negative relied on strained readings and an objection that contradicts its own count of ordered pairs.",
+      "score": 9
+    }
+  }
+}

@@ -1,0 +1,71 @@
+We need to reply to the objection. The objection confuses conditioning. Let's be careful.
+
+The event E as defined in my opening: host opens door 3 and reveals a goat. But the objection claims that conditioning on "a goat behind the opened door" changes things.
+
+Key point: In the stated problem, the host opens one of the other two doors at random, and it happens to show a goat. So the observed event E is "door 3 opened and shows goat". Given car behind door 2, doors 1 is picked (car) and door 3 has a goat — the host opens door 3 with prob 1/2, and it shows a goat with certainty. So P(E | car behind 2) = 1/2. The objection's claim of 1 seems to condition on a different event: "the opened door shows a goat" without specifying which door was opened — but that event has probability 1 when car behind door 2 or 3... wait, no. If car behind door 3, then whichever door the host opens... actually with car behind 3, the host opens door 2 or 3 at random; if he opens door 3, it shows a car. Hmm, but the contestant picks door 1, so the host opens one of doors 2 and 3. With car behind 3, the host opens door 3 with prob 1/2 and reveals car.
+
+The affirmative's computation: they're conditioning on "a goat is shown". Given car behind 2, a goat is shown with probability 1 (whatever the host opens, doors 1 and 3... wait door 1 has a goat since car is behind 2, but door 1 is the contestant's door and is not opened). Host opens door 2 or 3; both have goats. So yes, probability 1 that a goat is shown. Given car behind 1, probability that a goat is shown is also 1 (both doors 2 and 3 have goats). Given car behind 3: probability 1/2. So P(goat shown) = 1/3·1 + 1/3·1 + 1/3·1/2 = 5/6. Posterior: door 1: (1/3)/(5/6) = 2/5; door 2: 2/5; door 3: (1/6)/(5/6) = 1/5. So switching to door 2 gives 2/5 vs keeping 1/3... wait no.
+
+Hold on. Careful: if we condition on "a goat is shown" (the event that the host's opening reveals a goat), then posterior: P(car behind 1 | goat shown) = 2/5, P(car behind 2 | goat shown) = 2/5. Switching to door 2 gives 2/5, keeping gives 2/5. Equal! Good — still no gain.
+
+The affirmative's error: they computed (1/3)/(1/3 + 1/6) — they used the weight for car behind 1 as 1/3 × 1 (i.e., probability 1) and for car behind 2 as 1/3 × 1/2. That's inconsistent. Actually they say: "With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1. With the car behind door 1 and a goat shown, either door could have been opened: that chance is 1/2." So they're conditioning on E = "door 3 opened, shows goat" but assigning car-behind-2 weight 1 rather than 1/2. That's incoherent: given car behind 2 and E (door 3 opened), the chance the host chose door 3 is still 1/2 — E already records that door 3 was opened. If instead we take E as "goat shown", then the weight for car behind 2 is 1, but then the weight for car behind 1 is also 1, not 1/2, since under either arrangement a goat is shown whenever the host opens either door.
+
+So the affirmative mixes the two conditionings: they condition on "door 3 opened" for the car-behind-2 case (chance 1/2 for choosing door 3, and it's a goat) but for the car-behind-1 case they use 1/2... wait they use 1/2 for car behind 1. Hmm, let's re-read.
+
+"Weighing the equally likely arrangements by these chances gives door 2 probability (1/3)/(1/3 + 1/6)". So car behind 1 weight = 1/3 × ? To get 1/6 they used 1/2. So car-behind-1 weight 1/6, car-behind-2 weight 1/3. Ratio 1:2. So indeed they used 1/2 for car behind 1 and 1 for car behind 2.
+
+The justification they gave: "With the car behind door 2 and a goat shown, the opened door can only be door 3: that chance is 1." That is confusing the chance of the observation. If car behind 2, the opened door being door 3 requires the coin to come up door 3: 1/2. The chance that "the opened door shows a goat" is 1. These are different events; you can't assign 1/2 to one case and 1 to the other.
+
+Actually maybe the affirmative thinks: with car behind 2, both doors 1 and 3... hmm, "with a goat shown, the opened door can only be door 3" — why not door 2? Door 2 is a candidate for opening since car is behind door 1 in that branch... wait no. Hmm. Let me reconsider: maybe they think: conditioning on "goat shown", with car behind door 2, the host could have opened door 2 or 3, both goats. Then "the opened door can only be door 3" is just false. Unless they think door 2 is the contestant's... no, door 1 is the pick.
+
+So their premise is simply mistaken.
+
+The correct answer: either conditioning gives 1/2 vs 1/2 (conditioning on door 3 opened with goat) or 2/5 vs 2/5 (conditioning on a goat shown). In both, no gain. Note the question statement says "He opens one of the other two doors, chosen by a fair coin, and it happens to show a goat." The observation includes which door was opened. So the natural event E is "door 3 opened, goat". Answer: switching 1/2, keeping 1/2.
+
+But there's a subtlety: the question says "given what has happened" — what has happened is: a door was opened (say door 3) and it showed a goat. So we condition on the full observation.
+
+Another subtlety: is the contestant's gain measured by expected value before the opening? Not relevant; the question fixes the terms.
+
+So my reply: Stand. Point out the equivocation: the affirmative uses two different conditioning events in the two cases. Under car-behind-2, P(door 3 opened & goat) = 1/2, not 1; the value 1 belongs to the different event "the opened door shows a goat", and under that event the car-behind-1 weight is also 1, giving (1/3)/(1/3+1/3) = 1/2 for each. Their mixed weighting (1/6 for door 1, 1/3 for door 2) is not the probability of any event. Also note: their claim "the opened door can only be door 3" with car behind 2 is false — door 2 also hides a goat and could be opened.
+
+Also can note the general result: Monty Hall's fall, the "ignorant host" variant — this is the Monty Fall problem. Standard reference: the problem is discussed in the literature; e.g., "Let's Make a Deal" variant with an uninformed host — sometimes attributed to... I should avoid inventing citations. I could mention that under the standard Monty Hall (informed host) switching gives 2/3, and here ignorance removes the advantage. Maybe mention "Monty Hall problem" and "Monty Fall" without citation. Better to avoid citations entirely or name well-known: the three-prisoners problem (Mises) has similar structure but the host knows. I'll just avoid.
+
+Word limit 130 words. Let me draft.
+
+Draft:
+
+"Stand. The objection slides between two different events. 'The host opened door 3 and it showed a goat' and 'the host's opening showed a goat' are not the same event, and the objection takes the chance of the first in one case and of the second in the other. With the car behind door 2, door 2 also hides a goat and the coin may open it; the chance of opening door 3 is 1/2, not 1. If instead we condition on 'a goat was shown', then that chance is 1 for door 2 and also 1 for door 1, since both doors 2 and 3 hide goats. Then the weights are 1/3 and 1/3, giving 1/2 and 1/2, not (1/3)/(1/3+1/6). The mixed weighting (1/6, 1/3) is not the probability of any event. On either consistent conditioning the two options tie."
+
+Count words: let me count.
+
+"Stand." (1) "The objection slides between two different events." (7) => 8. "'The host opened door 3 and it showed a goat' and 'the host's opening showed a goat' are not the same event, and the objection takes the chance of the first in one case and of the second in the other." Count: The(1) host(2) opened(3) door(4) 3(5) and(6) it(7) showed(8) a(9) goat(10) and(11) the(12) host's(13) opening(14) showed(15) a(16) goat(17) are(18) not(19) the(20) same(21) event(22) and(23) the(24) objection(25) takes(26) the(27) chance(28) of(29) the(30) first(31) in(32) one(33) case(34) and(35) of(36) the(37) second(38) in(39) the(40) other(41). So 8+41 = 49.
+
+Next sentence: "With the car behind door 2, door 2 also hides a goat and the coin may open it; the chance of opening door 3 is 1/2, not 1." With(1) the(2) car(3) behind(4) door(5) 2(6) door(7) 2(8) also(9) hides(10) a(11) goat(12) and(13) the(14) coin(15) may(16) open(17) it(18) the(19) chance(20) of(21) opening(22) door(23) 3(24) is(25) 1/2(26) not(27) 1(28) => 77.
+
+"If instead we condition on 'a goat was shown', then that chance is 1 for door 2 and also 1 for door 1, since both doors 2 and 3 hide goats." If(1) instead(2) we(3) condition(4) on(5) a(6) goat(7) was(8) shown(9) then(10) that(11) chance(12) is(13) 1(14) for(15) door(16) 2(17) and(18) also(19) 1(20) for(21) door(22) 1(23) since(24) both(25) doors(26) 2(27) and(28) 3(29) hide(30) goats(31) => 108.
+
+"Then the weights are 1/3 and 1/3, giving 1/2 and 1/2, not (1/3)/(1/3+1/6)." Then(1) the(2) weights(3) are(4) 1/3(5) and(6) 1/3(7) giving(8) 1/2(9) and(10) 1/2(11) not(12) ... => ~120.
+
+"The mixed weighting (1/6, 1/3) is not the probability of any event." +13 => 133. Slightly over. Trim.
+
+Let me tighten. Remove "not (1/3)/(1/3+1/6)" clause maybe keep. Let me rewrite more compactly:
+
+"Stand. The objection slides between two events: 'the host opened door 3 and showed a goat' and 'the host's opening showed a goat'. It takes the chance of the first with the car behind door 2 and of the second with the car behind door 1. With the car behind door 2, door 2 also hides a goat and the coin may open it; the chance of opening door 3 is 1/2, not 1. Condition instead on 'a goat was shown': that chance is 1 with the car behind door 2 and also 1 with the car behind door 1, so the weights are 1/3 and 1/3 and each door gets 1/2. The objection's weights, 1/6 and 1/3, mix the two and are the probability of no event. Either consistent conditioning yields a tie."
+
+Count: Stand.(1) The(2) objection(3) slides(4) between(5) two(6) events(7) the(8) host(9) opened(10) door(11) 3(12) and(13) showed(14) a(15) goat(16) and(17) the(18) host's(19) opening(20) showed(21) a(22) goat(23) It(24) takes(25) the(26) chance(27) of(28) the(29) first(30) with(31) the(32) car(33) behind(34) door(35) 2(36) and(37) of(38) the(39) second(40) with(41) the(42) car(43) behind(44) door(45) 1(46).
+
+Hmm wait — the affirmative assigns 1/2 to car-behind-1 and 1 to car-behind-2. Which conditioning does each match? For car behind 2 they used 1 = P(goat shown). For car behind 1 they used 1/2 = P(open door 3) [= also P(open door 3 and goat)]. So it's "the chance of the first [door-3-opened-and-goat] with car behind 1 and of the second [goat shown] with car behind 2". Let me fix: "It takes the first with the car behind door 1 and the second with the car behind door 2."
+
+Revised first part: "Stand. The objection slides between two events: 'door 3 was opened and showed a goat' and 'a goat was shown'. With the car behind door 1 it uses the first (1/2); with the car behind door 2 it uses the second (1). But with the car behind door 2, door 2 also hides a goat and the coin may open it, so the first has chance 1/2 too, not 1. Condition consistently on the second: a goat is shown with chance 1 whether the car is behind door 1 or door 2, so the weights are 1/3 and 1/3 and each door gets 1/2. The objection's weights 1/6 and 1/3 mix the two events and are the probability of no event. Either consistent conditioning yields a tie."
+
+Count: Stand.(1) The(2) objection(3) slides(4) between(5) two(6) events(7) door(8) 3(9) was(10) opened(11) and(12) showed(13) a(14) goat(15) and(16) a(17) goat(18) was(19) shown(20) With(21) the(22) car(23) behind(24) door(25) 1(26) it(27) uses(28) the(29) first(30) (1/2)(31); with(32) the(33) car(34) behind(35) door(36) 2(37) it(38) uses(39) the(40) second(41) (1)(42). But(43) with(44) the(45) car(46) behind(47) door(48) 2(49), door(50) 2(51) also(52) hides(53) a(54) goat(55) and(56) the(57) coin(58) may(59) open(60) it(61), so(62) the(63) first(64) has(65) chance(66) 1/2(67) too(68), not(69) 1(70). Condition(71) consistently(72) on(73) the(74) second(75): a(76) goat(77) is(78) shown(79) with(80) chance(81) 1(82) whether(83) the(84) car(85) is(86) behind(87) door(88) 1(89) or(90) door(91) 2(92), so(93) the(94) weights(95) are(96) 1/3(97) and(98) 1/3(99) and(100) each(101) door(102) gets(103) 1/2(104). The(105) objection's(106) weights(107) 1/6(108) and(109) 1/3(110) mix(111) the(112) two(113) events(114) and(115) are(116) the(117) probability(118) of(119) no(120) event(121). Either(122) consistent(123) conditioning(124) yields(125) a(126) tie(127).
+
+127 words. Good, under 130.
+
+One more consideration: should I mention that conditioning on "goat shown" changes the sample space but the problem's E is which door was opened? Maybe add a phrase, but word budget. The current version is fine and answers both.
+
+Also should I address "The host's ignorance changes how often a goat appears, not what its appearance shows." Could add: "Ignorance affects P(opening); it does not license different events in different cases." Budget tight at 127. Fine as is.
+
+Actually, one nuance worth checking: is my claim "either consistent conditioning yields a tie" fully right? Conditioning on "a goat was shown": posterior for door 3 = 1/5, doors 1 and 2 = 2/5 each. Switching target is door 2 with 2/5, keeping door 1 with 2/5. Tie. Yes.
+
+Good.

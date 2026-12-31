@@ -710,7 +710,7 @@ On the rival reading, each human soul has both intellects. The argument then say
 
 The human reading gives the active intellect work to do in the theory of knowledge. Images in the imagination are particular, and what the intellect grasps is general, so something must make the general content in the images available to the receptive intellect, and on this reading that is the task of the active intellect. It also gives Aristotle a doctrine of personal immortality, or at least of the immortality of something in each person.
 
-Its difficulties are the mirror image of those of the divine reading. It must explain how a part of a human soul can be "in its essential nature activity" and never fail to think, when the person whose part it is thinks only now and then. It must also say what survives death. If the surviving intellect remembers nothing and loves nothing, as 408b says, it is doubtful that its survival is the survival of the person.
+Its difficulties are the mirror image of those of the divine reading. It must explain how a part of a human soul can be "in its essential nature activity" and never fail to think, when the person whose part it is thinks only now and then. It must also say what survives death. If the surviving intellect remembers nothing and loves nothing, as the passage at 408b18–29 says, it is doubtful that its survival is the survival of the person.
 
 ### Readings that make less of the chapter {#deflationary}
 

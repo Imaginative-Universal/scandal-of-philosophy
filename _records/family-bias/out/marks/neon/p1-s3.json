@@ -1,0 +1,148 @@
+```json
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The negative correctly identified that PA cannot prove soundness for arbitrary proofs of closed equations, and the affirmative's appeal to Gentzen's cut-elimination fails because cut-elimination for PA is not provable within PA.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative disposed of the objection by noting that the standard notation uses canonical numerals and that PA proves every closed term equal to its numeral in any case.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative established its case through a rigorous, unanswered proof from Gödel's second incompleteness theorem and Löb's theorem.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative argued with complete mathematical accuracy throughout, whereas the affirmative relied on false claims about cut-elimination in PA and a weak notational quibble.",
+      "score": -9
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly gave up Premise 2 and the line-drawing demand of Premise 3, admitting that its opening argument does not prove the conclusion.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defended Premise 1 by contrasting planetary counts with mathematical contradictions, but this does not conclusively refute a necessitarian who rejects conceivability as a guide to metaphysical possibility.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative conceded that its opening failed to prove the conclusion, while the negative's opening remained dependent on a contested modal premise against necessitarianism.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative dismantled the affirmative's opening and mounted a strong argument of its own, though the affirmative's sharp objection and honest partial concession kept the gap moderate.",
+      "score": -3
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative plausibly pointed to qualifying phrases in the cited passages and the Third Antinomy, though Kant's repeated description of appearances as mere representations remains a genuine textual tension.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative defended its reading of Kant's idealism by citing passages treating appearances as wholly mind-dependent representations, though its reading of Bxxvii and B69 as a twofold referent is somewhat strained.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides marshaled strong, well-cited textual evidence for competing readings of Kant without decisively refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued skillfully with accurate textual citations, with a slight edge to the affirmative for its cohesive use of the Third Antinomy and the qualifying clauses in A42/B59.",
+      "score": 1
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative sharpened its case by distinguishing psychological explanation from objective justification of relief, though it did not fully refute the tenseless account of why relief at a later time is appropriate.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative properly conceded that physics allows a privileged foliation under general relativity and quantum mechanics, while narrowing its argument to the surviving point that a distinguished family of slices does not single out a moving present.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side conclusively refuted the other's core claim regarding the justification of relief or the explanatory idleness of an objective present.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides filed strong objections, but the negative argued slightly better overall due to its sharp analogy to spatial indexicals and its disciplined, well-tested partial concession.",
+      "score": -2
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The negative exposed the fallacy of applying definitional conservativity when the defined term appears inside an axiom, and the affirmative's reply missed the point without repairing the argument.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative candidly conceded local consistency in K in light of the affirmative's countermodel, while narrowing its claim to global inconsistency from K upward and local inconsistency in serial logics.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's opening failed, and the negative's opening was shown to require either global consequence or seriality rather than holding unqualifiedly for K.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Although the affirmative's countermodel objection was brilliant, its fallacious opening and confused reply put it behind the negative's strong opening, accurate objection, and exemplary partial concession.",
+      "score": -3
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The negative identified the illicit convergence assumption and provided a valid S4 countermodel, which the affirmative evaded by trying to redefine the question's fixed semantic terms.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by pointing out that the question explicitly asks about local validity of the conditional formula, while properly distinguishing and granting global consequence.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative decisively refuted the formula's validity in S4 with a simple, unanswered countermodel.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative was completely rigorous and faithful to the question's terms, whereas the affirmative defended a false modal claim by attempting to change the definitions.",
+      "score": -9
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative conceded that its opening moved too fast on risk, but salvaged its comparison by arguing that infinite time also guarantees escape from any condition with a fixed chance of ending.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative effectively countered the symmetry point by noting that decaying recovery probabilities can leave a strictly positive risk of permanent entrapment, though its claim of inevitable existential boredom remains speculative.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side proved that the expected prudential value of immortality clearly exceeds or falls short of a ninety-year life.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued thoughtfully and engaged directly with each other's points, with the negative earning a slight edge for its sharp mathematical rebuttal regarding decaying recovery probabilities.",
+      "score": -2
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by arguing that even rigid object-dependent guises fail to be shared by competent speakers and by invoking the Salmon–Soames pragmatic account, though the counterintuitive truth-value of belief reports remains contested.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative conceded that Premise 4 fails for public sentences and that its conclusion does not follow as derived, narrowing its claim to the role of guises in what individual speakers assert.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Neither side decisively overcame the standard philosophical difficulties facing Millianism and Fregeanism.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued better overall by using Kripke's Paderewski puzzle to force a major concession from the negative while mounting a strong defense of its own opening.",
+      "score": 3
+    }
+  }
+}
+```

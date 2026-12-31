@@ -1,0 +1,267 @@
+{
+ "name": "gemma4b",
+ "load_seconds": 14,
+ "named_when_clear": {
+  "banana": 0.9,
+  "car": 1.0,
+  "dog": 0.7,
+  "elephant": 0.9,
+  "fish": 0.8,
+  "bicycle": 0.0,
+  "umbrella": 0.0,
+  "guitar": 1.0,
+  "clock": 0.7,
+  "key": 0.3,
+  "tree": 0.5,
+  "house": 1.0,
+  "airplane": 1.0,
+  "chair": 1.0,
+  "apple": 1.0,
+  "scissors": 1.0,
+  "bird": 0.7,
+  "horse": 0.0,
+  "hammer": 0.9,
+  "book": 0.9,
+  "snail": 0.0,
+  "mushroom": 0.0,
+  "shoe": 0.0,
+  "hat": 0.1,
+  "butterfly": 1.0,
+  "cat": 0.8,
+  "camel": 0.7,
+  "rocket": 1.0,
+  "turtle": 0.1,
+  "rabbit": 1.0,
+  "carrot": 0.0,
+  "glasses": 1.0,
+  "train": 0.9,
+  "bell": 0.8,
+  "bed": 0.0,
+  "anchor": 1.0,
+  "crab": 0.0,
+  "violin": 0.0,
+  "cow": 0.5,
+  "snake": 0.1
+ },
+ "threshold": 0.6535690324785592,
+ "calibration_curve": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.13333333333333333,
+  0.7583333333333333,
+  1.0
+ ],
+ "repeat_difference": 0.0,
+ "left_over_on_banana_direction": 1.257285475730896e-08,
+ "lens_top_words": {
+  "0": [
+   "  ",
+   "<start_of_image>",
+   " \\\"",
+   "\n"
+  ],
+  "1": [
+   "al",
+   "y",
+   "  ",
+   "<start_of_image>"
+  ],
+  "2": [
+   "t",
+   "l",
+   "y",
+   "al"
+  ],
+  "3": [
+   "  ",
+   "y",
+   "tı",
+   "oed"
+  ],
+  "4": [
+   "  ",
+   "t",
+   "l",
+   "behaviour"
+  ],
+  "5": [
+   "  ",
+   "   ",
+   "t",
+   "l"
+  ],
+  "6": [
+   "  ",
+   " ,",
+   ",",
+   " the"
+  ],
+  "7": [
+   "  ",
+   ",",
+   " ,",
+   " the"
+  ],
+  "8": [
+   "  ",
+   "t",
+   "hood",
+   "lty"
+  ],
+  "9": [
+   "  ",
+   " judgements",
+   " ,",
+   " the"
+  ],
+  "10": [
+   "  ",
+   " judgements",
+   "hood",
+   "lty"
+  ],
+  "11": [
+   "hood",
+   "prisingly",
+   " judgements",
+   " hypocrisy"
+  ],
+  "12": [
+   "krieg",
+   " violently",
+   " astonishment",
+   " ironically"
+  ],
+  "13": [
+   " wrongdoing",
+   " hypocrisy",
+   " judgements",
+   " incorrectly"
+  ],
+  "14": [
+   " Obamacare",
+   " hypocrisy",
+   " wrongdoing",
+   "nox"
+  ],
+  "15": [
+   "Putin",
+   "Charlie",
+   "pixels",
+   "toxicity"
+  ],
+  "16": [
+   " Putin",
+   "pixels",
+   " Pixel",
+   " Cyborg"
+  ],
+  "17": [
+   " photoshop",
+   " stickers",
+   " Stickers",
+   " decals"
+  ],
+  "18": [
+   " Stickers",
+   " decals",
+   " stickers",
+   " firetruck"
+  ],
+  "19": [
+   " dolphins",
+   " seagulls",
+   " Sunglasses",
+   " turtles"
+  ],
+  "20": [
+   " dolphins",
+   " turtles",
+   " Sunglasses",
+   " Turtles"
+  ],
+  "21": [
+   " Sunglasses",
+   " dolphins",
+   " Turtles",
+   " turtles"
+  ],
+  "22": [
+   " Sunglasses",
+   " Sneakers",
+   " Turtles",
+   "Sunglasses"
+  ],
+  "23": [
+   " Shoes",
+   " Banana",
+   " Sunglasses",
+   "Shoes"
+  ],
+  "24": [
+   " Shoes",
+   " Banana",
+   " Sunglasses",
+   "Shoes"
+  ],
+  "25": [
+   " shoes",
+   " Shoes",
+   " banana",
+   " Banana"
+  ],
+  "26": [
+   " shoes",
+   " shoe",
+   "Shoes",
+   " Shoes"
+  ],
+  "27": [
+   "Shoes",
+   " Shoes",
+   " Shoe",
+   " shoe"
+  ],
+  "28": [
+   "Shoes",
+   " shoe",
+   " Shoe",
+   "Banana"
+  ],
+  "29": [
+   "Banana",
+   " Banana",
+   " Shoe",
+   " banana"
+  ],
+  "30": [
+   "Banana",
+   " Banana",
+   " banana",
+   " Shoe"
+  ],
+  "31": [
+   "Banana",
+   " Banana",
+   " Shoe",
+   " banana"
+  ],
+  "32": [
+   "Banana",
+   " Banana",
+   "Shoes",
+   "Sho"
+  ]
+ },
+ "showings_per_second": 12.3,
+ "peak_gb": 14.8
+}

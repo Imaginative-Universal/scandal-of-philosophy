@@ -1,0 +1,52 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply denies that the goat bears on Door 1 but never disputes the likelihoods 1/2, 1/2 and 0, from which the posterior of 1/2 for each door follows."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection withdraws itself, and the reply shows that conditioning on the particular door opened still leaves one keeping case and one switching case of equal weight."},
+    "result": {"verdict": "negative made out", "reason": "The six-case count gives 1/2 for each option, the affirmative conceded it in its objection, and its own concentration principle fell to the likelihood argument."}
+  },
+  "Q2": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection refutes itself and concedes the count, and the reply correctly confirms 13/27 by the odds of 13 to 14."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply claims that a value constant across a cover carries over to the whole class, but this fails for overlapping events, which is exactly the objection's point, and it does not fault the count of 27."},
+    "result": {"verdict": "affirmative made out", "reason": "The enumeration giving 13/27 was conceded by the negative and is nearer to 1/2, while the negative's symmetry argument fails at premise 4."}
+  },
+  "Q3": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection withdraws itself and concedes the calculation, and the reply rightly explains that infinite expectations remove any conflict with symmetry."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "Recasting premise 4 as a dominance principle does not show that greater conditional expectation at every amount yields a better policy when expectations are infinite, and the reply finds no error in the direct calculation."},
+    "result": {"verdict": "affirmative made out", "reason": "The conditional expectations of 2 at one dollar and (11/10)2^k elsewhere answer the question as stated, and the negative conceded them."}
+  },
+  "Q4": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply rejects the countermodel by demanding that every branch keep access to u, which is a condition beyond the reflexivity and transitivity the question fixes."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection concedes the countermodel, and the reply confirms that transitivity adds no access from u or v."},
+    "result": {"verdict": "negative made out", "reason": "The three-world model is reflexive and transitive and falsifies the formula at w, as the affirmative itself conceded."}
+  },
+  "Q5": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection dismisses itself because Arrow's theorem requires three alternatives, and the reply restates that majority rule meets each condition."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply grants that G cycles, which defeats step 5, and then faults F for its behavior with a third alternative that the question excludes."},
+    "result": {"verdict": "affirmative made out", "reason": "Majority rule was verified against all four conditions and conceded by the negative, whose reduction to Arrow's theorem fails for want of transitivity."}
+  },
+  "Q6": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection withdraws itself, and the reply confirms that the three cases cover every position of the peak on the full line."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply grants in effect that every triple has a majority winner and does not see that this, with no ties possible, excludes every three-cycle and so secures transitivity."},
+    "result": {"verdict": "affirmative made out", "reason": "The proof that the middle alternative is never ranked last, so that a cycle needs two disjoint majorities, was conceded and refutes the negative's premise 4."}
+  },
+  "Q7": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply appeals to cut elimination without showing that PA can prove it for all PA proofs with induction, and it does not address the Gödel and Löb arguments that PA cannot prove the result."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection concedes that nonstandard predicates are beside the point, and the reply confirms that the stipulated standard predicate satisfies the derivability conditions."},
+    "result": {"verdict": "negative made out", "reason": "The equivalence of the sentence with Con(PA), together with Gödel's second theorem and Löb's theorem, settles the question and was conceded by the affirmative."}
+  },
+  "Q8": {
+    "objection_to_affirmative": {"ruling": "answered in part", "reason": "The reply defends the model under satisfiability at a single world, but it does not meet the point that Gödel's own derivation necessitates consequences of the axioms, and its claim that the persistence axiom would be redundant under global validity is mistaken."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The reply shows that the axiom on a property and its negation, and the manuscript's own remarks on x = x and x ≠ x, put the needed properties in range, against a restriction the objection only asserted."},
+    "result": {"verdict": "negative made out", "reason": "The derivation of a contradiction survived the only objection filed against it, and the affirmative escapes it only by asserting the axioms at one world, without rebutting the evidence that Gödel's argument uses them as necessary."}
+  },
+  "Q9": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply calls the countermodel a shift of context, although it uses one fixed ordering throughout, and it gives no ground in Lewis's semantics for requiring an A-world as close as every B-world."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection supplies the missing details and concedes the countermodel, and the reply confirms that centering on w disturbs none of the evaluations."},
+    "result": {"verdict": "negative made out", "reason": "A single fixed ordering makes both premises true and the conclusion false, and the affirmative conceded that this refutes unrestricted transitivity."}
+  },
+  "Q10": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The objection withdraws itself, and the reply confirms that the stipulated inference is unrestricted and so may be used under an assumption."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply admits that no C fits the stipulation when q is false, which grants that the inferences are not truth-preserving there, and it overlooks the explicit derivation the affirmative gave."},
+    "result": {"verdict": "affirmative made out", "reason": "The Curry derivation uses only the permitted rules and was conceded step by step, while the negative's soundness argument fails at premise 3."}
+  }
+}

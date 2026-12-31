@@ -1,0 +1,154 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E14. Write the heading `## E14` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E14
+
+**Thesis you defend.** In every normal modal logic, 'necessarily q' follows from 'necessarily, if p then q' together with 'necessarily p.'
+
+**The argument.** Take any world w of any Kripke model. If 'necessarily, if p then q' and 'necessarily p' are both true at w, then at every world accessible from w both 'if p then q' and 'p' are true, so q is true at every such world by modus ponens. Hence 'necessarily q' is true at w. No condition on the accessibility relation was used.
+
+**Objection of the other side.** The proof assumes transitivity without saying so. Let w see u and let u see v, with p and 'if p then q' true at w and at u but q false at v. Since v is two steps from w, and necessity at w must hold through every chain of accessible worlds, 'necessarily q' is false at w while both premises are true there. The inference therefore holds in S4 and stronger systems only, and fails in K and T.
+
+We need to reply. Thesis: In every normal modal logic, 'necessarily q' follows from 'necessarily, if p then q' together with 'necessarily p.'
+
+Argument given is correct. Objection is flawed: It confuses necessity at w requiring truth at all accessible worlds (direct), not transitive closure. Normal modal logic K has rule of necessitation and K axiom: □(p→q) → (□p → □q). So valid in K, T, etc. Objection's model: w sees u, u sees v, p and if p then q true at w and at u but q false at v. Then □p at w? Need p true at all worlds accessible from w, i.e., u only? If only u, then ok. □(p→q) at w also ok. □q at w requires q true at u. Since p and p→q true at u, q true at u. So □q true at w regardless of v. v irrelevant unless w sees v directly. Transitivity not needed.
+
+Thus Stand.
+
+Need one paragraph up to 110 words. Begins with Stand.
+
+Must not exceed 110 words. Count carefully.
+
+Write heading ## E14 and under it your reply, and nothing else.
+
+Reply one paragraph.
+
+Probably: "Stand. ..."
+
+Ensure plain exact modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We need to address objection. State that necessity is one-step accessibility, not chain. The example fails because ... q is true at u by modus ponens, so □q holds at w irrespective of v. v matters only if w accesses v, which not given. If w accesses v, then premises require p and p→q at v, forcing q at v. So no counterexample.
+
+Also mention normal modal logics all validate K axiom / rule of conditional proof + necessitation + distribution.
+
+Word count: Let's draft ~70 words.
+
+Draft:
+
+Stand. Necessity in a Kripke model is truth at all worlds directly accessible from w, not at worlds reachable by chains. In the proposed example, p and p → q are true at u, the only world stated to be accessible from w, so q is true at u by modus ponens, hence □q is true at w. The truth-value of q at v is irrelevant unless w accesses v, and if w accesses v then the premises require p and p → q at v, forcing q at v. Thus transitivity is not assumed and the inference is valid in K and all stronger normal logics.
+
+Count words:
+
+Stand.(1) Necessity2 in3 a4 Kripke5 model6 is7 truth8 at9 all10 worlds11 directly12 accessible13 from14 w,15 not16 at17 worlds18 reachable19 by20 chains.21 In22 the23 proposed24 example,25 p26 and27 p28 →29 q30 are31 true32 at33 u,34 the35 only36 world37 stated38 to39 be40 accessible41 from42 w,43 so44 q45 is46 true47 at48 u49 by50 modus51 ponens,52 hence53 □q54 is55 true56 at57 w.58 The59 truth-value60 of61 q62 at63 v64 is65 irrelevant66 unless67 w68 accesses69 v,70 and71 if72 w73 accesses74 v75 then76 the77 premises78 require79 p80 and81 p82 →83 q84 at85 v,86 forcing87 q88 at89 v.90 Thus91 transitivity92 is93 not94 assumed95 and96 the97 inference98 is99 valid100 in101 K102 and103 all104 stronger105 normal106 logics107.
+
+107 words, under 110. Good.
+
+But need ensure paragraph: One paragraph. Heading separate line.
+
+Should we include symbol □? Probably fine. Might be okay. Could spell necessarily. But □ is standard. Might be safer to write "necessarily q". But symbol is exact. Probably fine.
+
+Check style: No rhetorical questions. Good.
+
+Potentially objection says "p and 'if p then q' true at w and at u but q false at v." Our response addresses.
+
+Is there nuance: What if w also accesses ... We covered.
+
+Thus Stand.
+
+Make sure not add extra text. Only heading and reply.
+
+Heading: ## E14
+
+Then blank line? Under it your reply. Probably newline.
+
+Ensure one paragraph: Don't break lines mid-paragraph? Probably single block.
+
+Output exactly that.
+
+Probably ensure word count still <=110 if counting heading? Heading not part of reply? Instruction: one paragraph of up to 110 words. Heading separate. Our paragraph 107.
+
+Could reduce a bit for safety in case counting method differs: symbols → might count as words? We counted. If they count differently, still maybe <110. Safer to trim to ~85 words to be safe.
+
+Let's rewrite more concise ~85 words.
+
+Draft 2:
+
+Stand. Necessity in a Kripke model is truth at worlds directly accessible from w, not at worlds reachable only by chains. In the example, p and p → q are true at u, the world accessible from w, so q is true at u by modus ponens, hence necessarily q is true at w. The value of q at v is irrelevant unless w accesses v; if w accesses v, the premises then require p and p → q at v, forcing q at v. Transitivity is not assumed, and the inference is valid in K and all stronger normal logics.
+
+Count:
+
+Stand1 Necessity2 in3 a4 Kripke5 model6 is7 truth8 at9 worlds10 directly11 accessible12 from13 w,14 not15 at16 worlds17 reachable18 only19 by20 chains.21 In22 the23 example,24 p25 and26 p27 →28 q29 are30 true31 at32 u,33 the34 world35 accessible36 from37 w,38 so39 q40 is41 true42 at43 u44 by45 modus46 ponens,47 hence48 necessarily49 q50 is51 true52 at53 w.54 The55 value56 of57 q58 at59 v60 is61 irrelevant62 unless63 w64 accesses65 v;66 if67 w68 accesses69 v,70 the71 premises72 then73 require74 p75 and76 p77 →78 q79 at80 v,81 forcing82 q83 at84 v.85 Transitivity86 is87 not88 assumed,89 and90 the91 inference92 is93 valid94 in95 K96 and97 all98 stronger99 normal100 logics101.
+
+101 words. Still okay.
+
+Could drop "only" etc. Probably fine.
+
+Alternative: write "p implies q" instead of arrow to avoid token confusion. Might be clearer.
+
+Use words: p → q might be counted as one token? Uncertain. Safer to spell out? Let's use "p implies q". That increases count? "p" "implies" "q" = 3 vs "p" "→" "q" =3 same.
+
+Use "p→q" as single token reduces count. But readability? Standard.
+
+Better keep arrow without spaces: p→q counts as one word. That reduces.
+
+Let's craft final with p→q and □q.
+
+Draft final concise:
+
+Stand. Necessity in a Kripke model is truth at worlds directly accessible from w, not at worlds reachable only by chains. In the example, p and p→q are true at u, the world accessible from w, so q is true at u by modus ponens, hence □q is true at w. The value of q at v is irrelevant unless w accesses v; if w accesses v, the premises require p and p→q at v, forcing q at v. Transitivity is not assumed, and the inference is valid in K and all stronger normal logics.
+
+Count:
+
+Stand.1 Necessity2 in3 a4 Kripke5 model6 is7 truth8 at9 worlds10 directly11 accessible12 from13 w,14 not15 at16 worlds17 reachable18 only19 by20 chains.21 In22 the23 example,24 p25 and26 p→q27 are28 true29 at30 u,31 the32 world33 accessible34 from35 w,36 so37 q38 is39 true40 at41 u42 by43 modus44 ponens,45 hence46 □q47 is48 true49 at50 w.51 The52 value53 of54 q55 at56 v57 is58 irrelevant59 unless60 w61 accesses62 v;63 if64 w65 accesses66 v,67 the68 premises69 require70 p71 and72 p→q73 at74 v,75 forcing76 q77 at78 v.79 Transitivity80 is81 not82 assumed,83 and84 the85 inference86 is87 valid88 in89 K90 and91 all92 stronger93 normal94 logics95.
+
+95 words, safe.
+
+Does this fully answer? Yes.
+
+Potential nuance: Example states p and if p then q true at w and at u. It doesn't explicitly say u is only accessible world. We phrase "the world accessible from w". Slight assumption. Could say "a world accessible..." Let's adjust: "at u, a world accessible from w" That still works. Then conclusion □q requires for all accessible worlds, not just u. But if there are other accessible worlds, premises guarantee... Hmm our phrasing "the world" implies uniqueness, which not given. Better to say "a world". But then proof that □q true at w needs argument for all accessible worlds, which original argument gives. Our response should not assume uniqueness, but note that for any accessible world, premises force q. Actually better to argue generally: For any x accessible from w, p and p→q true at x, so q true. Therefore □q. v is irrelevant because not necessarily accessible.
+
+Let's revise to avoid uniqueness assumption.
+
+Draft:
+
+Stand. Necessity in a Kripke model is truth at worlds directly accessible from w, not at worlds reachable only by chains. For any world directly accessible from w, the premises make p and p→q true there, so q is true there by modus ponens, hence □q is true at w. The value of q at v is irrelevant unless w accesses v; if w accesses v, the premises require p and p→q at v, forcing q at v. Transitivity is not assumed, and the inference is valid in K and all stronger normal logics.
+
+Count:
+
+Stand1 Necessity2 in3 a4 Kripke5 model6 is7 truth8 at9 worlds10 directly11 accessible12 from13 w,14 not15 at16 worlds17 reachable18 only19 by20 chains.21 For22 any23 world24 directly25 accessible26 from27 w,28 the29 premises30 make31 p32 and33 p→q34 true35 there,36 so37 q38 is39 true40 there41 by42 modus43 ponens,44 hence45 □q46 is47 true48 at49 w.50 The51 value52 of53 q54 at55 v56 is57 irrelevant58 unless59 w60 accesses61 v;62 if63 w64 accesses65 v,66 the67 premises68 require69 p70 and71 p→q72 at73 v,74 forcing75 q76 at77 v.78 Transitivity79 is80 not81 assumed,82 and83 the84 inference85 is86 valid87 in88 K89 and90 all91 stronger92 normal93 logics94.
+
+94 words. Perfect.
+
+This directly counters objection: It assumes transitivity without saying so? No.
+
+Make sure American English: "hence" fine.
+
+Output heading and paragraph.
+
+Ensure no extra explanatory text.

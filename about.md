@@ -10,12 +10,16 @@ It began with two questions. The first is what Kant called the scandal of philos
 
 All three questions bear on large language models. These systems are trained on text, and their use of language raises again the questions of what words answer to, whether anything beyond language is needed to mean something or to know it, and whether a system that speaks as we do has any experience.
 
+A page in plain language sets out [what the project has found so far]({{ "/found/" | relative_url }}).
+
 ## What the project is for
 
 The aim is to make progress on these questions, beyond surveying what has been said about them. An entry therefore takes a side. It breaks its conclusion into separate claims, gives the premises of each, and lists the objections it has not answered. It also states the smaller questions that a proof, an experiment, or a close reading could settle, with what would count as an answer.
 {% assign method = site.pages | where: "slug", "method" | first %}{% if method %}
 The reasons for working this way, and the checks planned, are set out in the essay [{{ method.title }}]({{ method.url | relative_url }}). It opens with a three-minute film on what progress can look like here.
 {% endif %}
+The [Films]({{ "/films/" | relative_url }}) page gathers the short films that go with the entries. The project's films on language models and AI also have a YouTube channel, [What Are You Talking To?]({{ site.youtube }})
+
 ## Who writes the entries
 
 The entries are drafted with Claude, an AI model made by Anthropic. No person is named as their author, and each entry says how it was made. An AI model can misquote a text or misstate an argument, so check a quotation or citation against its source before relying on it.
@@ -64,7 +68,7 @@ Language models are also part of the subject. Whether words need anything beyond
 
 **They tend to agree with the person asking.** A [2023 study](https://arxiv.org/abs/2310.13548) found this in all five of the AI assistants it examined. One person edits this site and puts the questions to the models, and the project has not measured how far its conclusions follow what that person hopes to hear.
 
-**They share blind spots with their own kind.** Claude, made by Anthropic, drafts the entries. When claims that had already passed an audit were [attacked]({{ "/tests/attack-1/" | relative_url }}) by a model from Google, it faulted six of eight. Four of those objections had found wording that said something other than the proof behind it. Three fresh sessions of a Claude model had faulted none of the eight. There is also [evidence](https://arxiv.org/abs/2404.13076) that some models rate their own writing above that of others, and a test of whether this happens here has not yet given a result.
+**They share blind spots with their own kind.** Claude, made by Anthropic, drafts the entries. When claims that had already passed an audit were [attacked]({{ "/tests/attack-1/" | relative_url }}) by a model from Google, it faulted six of eight. Four of those objections had found wording that said something other than the proof behind it. Three fresh sessions of a Claude model had faulted none of the eight. There is also [evidence](https://arxiv.org/abs/2404.13076) that some models rate their own writing above that of others, and a [test run for this project]({{ "/found/" | relative_url }}#tests) found that Claude models, judging debates on open questions, favored the side a Claude model had written more than Gemini models did.
 
 **They misreport sources, including their own use of them.** In the [disputed question on machine consciousness]({{ "/entries/quaestio-language-model-consciousness/" | relative_url }}), one model stated that it had confirmed its citations by searching the web. The record shows that it ran no search. The project matches quotations against the works themselves where it can open them, and it lists [those not yet checked]({{ "/sources/" | relative_url }}).
 
@@ -78,7 +82,7 @@ An example is Fitch's argument, in the entry on [truth]({{ "/entries/truth/" | r
 
 Lean cannot tell whether a premise is true. It also cannot tell whether a formula says what the English sentence says, and that has been the more frequent source of trouble. Lean accepted the project's first version of Fitch's argument, and an audit then found that the formal version reached its conclusion by a route that was not Fitch's. Every audit since has found something to correct.
 
-Lean's part in the results is small so far. As of December 28, 2026, ten of the site's 405 claims rest on a proof whose wording has been audited by another company's model. For nine of the ten the project can name nobody who denies the claim, and for the tenth it has not yet confirmed the source, so by its own rule it counts none of them as progress. The arguments that have been made fully formal are, so far, not the ones that philosophers dispute.
+Lean's part in the results is small so far. As of December 31, 2026, eleven of the site's 480 claims rest on a proof whose wording has been audited by another company's model. For ten of the eleven the project can name nobody who denies the claim, and for the other it has not yet confirmed the source, so by its own rule it counts none of them as progress. The arguments that have been made fully formal are, so far, not the ones that philosophers dispute.
 
 ### Objections to the project as a whole
 

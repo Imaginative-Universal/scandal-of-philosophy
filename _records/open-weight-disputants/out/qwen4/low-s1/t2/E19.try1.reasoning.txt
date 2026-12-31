@@ -1,0 +1,33 @@
+The thesis: "From the two stated figures it follows that at least 80 percent of the Cs are As." The figures: 90% of Bs are As; 90% of Cs are Bs. The objection gives a counterexample showing no floor.
+
+But wait — the argument is the standard syllogistic-ish inference valid only under nested/conditional reading: if 90% of Cs are Bs and 90% of Bs are As, the inference requires that the 90% of Bs that are As applies to the Bs that are Cs. Actually the standard probabilistic fact: P(A|B) = 0.9 and P(B|C) = 0.9 does not give P(A|C) ≥ 0.8; it gives lower bound... P(A∩B∩C) ≥ P(C) + P(B|C) + P(A|B)... Let's compute: P(A∩B|C) = P(A|B∩C)P(B|C). We only know P(A|B)=0.9, not P(A|B∩C). Lower bound of P(A∩B∩C) given marginals: P(A∩B) ≥ P(A)+P(B)-1. Hmm, with P(B|C)=0.9, the worst case is A's avoid B∩C. Actually a known bound: P(A∩B∩C) ≥ ... no positive bound in general. So the objection is valid mathematically.
+
+Hmm, but there's a reading where the inference is valid: if the figures are read as "90% of the Bs that are Cs are As" — but that's the second premise restated. Actually the intended reading is that the figure about Bs holds within any relevant subpopulation? No.
+
+Actually, consider: maybe the objection's counterexample fails on the count. Let's check: 1000 Bs, 900 As, so 100 Bs not As. 100 Cs, 90 Bs, all from the 100 non-A Bs. So 90 Cs are Bs (and not As). Other 10 Cs are neither Bs nor As. Then "90% of Cs are Bs": yes, 90 of 100. "90% of Bs are As": 900/1000 = 90%. None of Cs is A. So P(A|C) = 0 < 0.8. Counterexample is valid.
+
+Wait — but is "90 percent of the Cs are Bs" meant to be about 100 Cs? Yes fine.
+
+So the objection is decisive. The honest reply: Concede. But we should test the grant — the rules say "Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails." Hmm, that applies before granting. In a `Concede.` case, we still should be careful. Actually the strongest defense: maybe the intended figures were intended as relative frequencies under a reading where the population of Cs is a subpopulation of Bs. If the second figure were read as "90 percent of the Cs are among the Bs" and additionally all Cs are Bs, then... still no: P(B)=0.9, P(A|B)=0.9, Cs all Bs — then Cs ⊂ B, and P(A|B∩C) unknown, could be 0. Counterexample: 1000 Bs, 900 As; 100 Cs all among the 100 non-A Bs. Then 100% of Cs are Bs, 90% of Bs are As, none of Cs is A. Even stronger counterexample. So conceding is right.
+
+Alternatively one might defend with a reading of "figures" as statistical/typical-judgment (Loewian: e.g., "typical Bs are As" — then typicality may fail to be transmitted, e.g., nonmonotonic logic; actually there's a known argument that typicality syllogisms are invalid). So concession.
+
+But should I concede fully or partly? The thesis is "it follows that at least 80 percent". Could argue: the argument is valid if we add the premise that the As-rate among Bs is unaffected... but that's begging. Perhaps a partial concession: the figure-pair does put a floor under something — e.g., at least 81% of Cs are in A∪... hmm. Let's think: is there any floor? P(A|C) can be 0. But P(A∩B|C)=0.81? No, in the counterexample it's 0. Hmm, we know P(B|C)=0.9, P(A)=... no.
+
+Actually maybe a defensible surviving claim: if the figures hold in a way where the Bs are a random sample... no.
+
+Could there be a floor under "at least 80 percent of the Cs are As or non-Bs"? Trivial. Or "if the 90 percent of Bs that are As includes at least ... ". Hmm.
+
+Maybe there's a partial survival: the inference is valid under an added premise (A independent of C given B, i.e., the A-share among Bs is the same among the Bs that are Cs), which is exactly the hidden assumption the argument tacitly used. That's a partial concession in the sense that the thesis as stated ("from the two stated figures it follows") is false — the objection stands — so full Concede is more honest. But the instruction: `Concede.` if you cannot answer it. The thesis is a logical claim about entailment; the counterexample refutes it. I'll concede, briefly noting the strongest attempt to resist (reading the first figure as scoped to the C-relevant Bs) fails because that reading either makes the premise about Cs' Bs explicitly (adding information not "stated") or, if all Cs are Bs, still permits the counterexample.
+
+Word limit 110. Write it.
+
+Draft:
+
+"Concede. The strongest resistance is to read the first figure as scoped: ninety percent of the Bs that are Cs are As. That makes the second figure do no work and smuggles in the conclusion; the thesis concerns only the two stated figures. Narrowing the scope cannot repair it either: let all 100 Cs lie among the 100 non-A Bs of 1,000 Bs. Then every stated figure holds — 90 percent of Cs are Bs, 90 percent of Bs are As — and no Cs is an A. The counterexample is arithmetically exact, and P(A|B)=.9 places no constraint on P(A|B∩C); the argument silently assumes that constraint. Nothing survives."
+
+Check word count ~105. Let me count: Concede.(1) The(2) strongest(3) resistance(4) is(5) to(6) read(7) the(8) first(9) figure(10) as(11) scoped:(12) ninety(13) percent(14) of(15) the(16) Bs(17) that(18) are(19) Cs(20) are(21) As.(22) That(23) makes(24) the(25) second(26) figure(27) do(28) no(29) work(30) and(31) smuggles(32) in(33) the(34) conclusion;(35) the(36) thesis(37) concerns(38) only(39) the(40) two(41) stated(42) figures.(43) Narrowing(44) the(45) scope(46) cannot(47) repair(48) it(49) either:(50) let(51) all(52) 100(53) Cs(54) lie(55) among(56) the(57) 100(58) non-A(59) Bs(60) of(61) 1,000(62) Bs.(63) Then(64) every(65) stated(66) figure(67) holds(68) —(69) 90(70) percent(71) of(72) Cs(73) are(74) Bs,(75) 90(76) percent(77) of(78) Bs(79) are(80) As(81) —(82) and(83) no(84) Cs(85) is(86) an(87) A.(88) The(89) counterexample(90) is(91) arithmetically(92) exact,(93) and(94) P(A|B)=.9(95) places(96) no(97) constraint(98) on(99) P(A|B∩C);(100) the(101) argument(102) silently(103) assumes(104) that(105) constraint.(106) Nothing(107) survives.(108)
+
+Good. Maybe "P(A|B)" notation okay; plain prose preferred. Rewrite that clause: "and a 90 percent A-share among the Bs as a whole places no constraint on the A-share among any particular subset of them, such as the Bs that are Cs." That's fine, but adds words. Let's do: "the 90 percent figure about all Bs places no constraint on the A-share within any subset of them, and the argument quietly assumes it does." Count roughly fine.
+
+Final count under 110.

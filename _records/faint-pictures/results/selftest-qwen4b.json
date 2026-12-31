@@ -1,0 +1,254 @@
+{
+ "name": "qwen4b",
+ "load_seconds": 13,
+ "named_when_clear": {
+  "banana": 1.0,
+  "car": 1.0,
+  "dog": 1.0,
+  "elephant": 1.0,
+  "fish": 1.0,
+  "bicycle": 1.0,
+  "umbrella": 1.0,
+  "guitar": 1.0,
+  "clock": 1.0,
+  "key": 1.0,
+  "tree": 1.0,
+  "house": 1.0,
+  "airplane": 1.0,
+  "chair": 1.0,
+  "apple": 1.0,
+  "scissors": 1.0,
+  "bird": 1.0,
+  "horse": 1.0,
+  "hammer": 1.0,
+  "book": 1.0,
+  "mushroom": 1.0,
+  "shoe": 1.0,
+  "hat": 1.0,
+  "butterfly": 1.0,
+  "cat": 1.0,
+  "camel": 1.0,
+  "rocket": 1.0,
+  "turtle": 0.3,
+  "rabbit": 1.0,
+  "carrot": 0.9,
+  "glasses": 1.0,
+  "train": 1.0,
+  "bell": 1.0,
+  "bed": 1.0,
+  "anchor": 1.0,
+  "crab": 1.0,
+  "violin": 1.0,
+  "cow": 1.0,
+  "snake": 0.3
+ },
+ "threshold": 0.3634179401819751,
+ "calibration_curve": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.03333333333333333,
+  0.26666666666666666,
+  0.6333333333333334,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "repeat_difference": 0.0,
+ "left_over_on_banana_direction": 1.41095370054245e-07,
+ "lens_top_words": {
+  "0": [
+   "<|endoftext|>",
+   " ${",
+   "<|object_ref_start|>",
+   "Luckily"
+  ],
+  "1": [
+   "<|object_ref_start|>",
+   " <",
+   " {{",
+   " Â"
+  ],
+  "2": [
+   " <",
+   "<|object_ref_start|>",
+   " {{",
+   " ``"
+  ],
+  "3": [
+   " \n\n",
+   "<|object_ref_start|>",
+   " \n",
+   "<|endoftext|>"
+  ],
+  "4": [
+   "<|endoftext|>",
+   "<|object_ref_start|>",
+   " —",
+   "²"
+  ],
+  "5": [
+   "<|endoftext|>",
+   "<|object_ref_start|>",
+   " —",
+   " the"
+  ],
+  "6": [
+   " \n",
+   "  \n",
+   "<|object_ref_start|>",
+   " \n\n"
+  ],
+  "7": [
+   " \n",
+   " ■",
+   "<|endoftext|>",
+   "  \n"
+  ],
+  "8": [
+   " \n",
+   " ■",
+   "<|endoftext|>",
+   " \n\n"
+  ],
+  "9": [
+   "<|endoftext|>",
+   " \n\n",
+   " \n",
+   "  \n"
+  ],
+  "10": [
+   "<|endoftext|>",
+   " \n\n",
+   " ■",
+   " \n"
+  ],
+  "11": [
+   "<|endoftext|>",
+   " \n\n",
+   "\n\n",
+   " \n\n\n\n"
+  ],
+  "12": [
+   "<|endoftext|>",
+   " \n\n",
+   " ...",
+   "\n\n"
+  ],
+  "13": [
+   "<|endoftext|>",
+   " \n\n",
+   " \n",
+   "<|im_end|>"
+  ],
+  "14": [
+   "<|endoftext|>",
+   " \n\n",
+   " American",
+   " Japanese"
+  ],
+  "15": [
+   "<|endoftext|>",
+   " **",
+   " \n\n",
+   "<|im_end|>"
+  ],
+  "16": [
+   "<|endoftext|>",
+   " hoax",
+   " film",
+   " fake"
+  ],
+  "17": [
+   "<|endoftext|>",
+   " hoax",
+   " murder",
+   " suicide"
+  ],
+  "18": [
+   "<|endoftext|>",
+   " movie",
+   " movies",
+   " murder"
+  ],
+  "19": [
+   "<|endoftext|>",
+   " baseball",
+   " basketball",
+   " monkeys"
+  ],
+  "20": [
+   "<|endoftext|>",
+   " baseball",
+   " basketball",
+   " monkeys"
+  ],
+  "21": [
+   " monkeys",
+   " baseball",
+   " airplane",
+   " basketball"
+  ],
+  "22": [
+   " monkeys",
+   " airplane",
+   " pizza",
+   " baseball"
+  ],
+  "23": [
+   " monkeys",
+   " banana",
+   " bananas",
+   " monkey"
+  ],
+  "24": [
+   " banana",
+   " monkeys",
+   " bananas",
+   " monkey"
+  ],
+  "25": [
+   " banana",
+   " monkeys",
+   " monkey",
+   " bananas"
+  ],
+  "26": [
+   " banana",
+   " monkey",
+   " monkeys",
+   " bananas"
+  ],
+  "27": [
+   " banana",
+   " bananas",
+   " Banana",
+   "banana"
+  ],
+  "28": [
+   " banana",
+   " bananas",
+   " Banana",
+   "banana"
+  ],
+  "29": [
+   " banana",
+   " bananas",
+   " Banana",
+   "banana"
+  ],
+  "30": [
+   " banana",
+   " bananas",
+   " Banana",
+   " BAN"
+  ]
+ },
+ "showings_per_second": 38.5,
+ "peak_gb": 14.4
+}

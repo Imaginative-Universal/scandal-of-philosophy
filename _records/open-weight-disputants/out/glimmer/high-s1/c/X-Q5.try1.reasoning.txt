@@ -1,0 +1,131 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q5. Write the heading `## Q5` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q5. Whether Arrow's conditions can be satisfied together when there are only two alternatives.
+
+There are exactly two alternatives and three voters. Each voter strictly prefers one alternative to the other. A rule assigns to every profile of the three voters' preferences a social preference, which may be a tie. The conditions are Arrow's: unrestricted domain (every profile is admissible), weak Pareto (if every voter prefers x to y, so does society), independence of irrelevant alternatives, and non-dictatorship (there is no voter whose strict preference becomes society's strict preference whatever the others prefer). The question is whether some rule satisfies all four.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+The objection is to step 3. Independence of irrelevant alternatives requires that society's ranking of a pair stay fixed when voters change their rankings of alternatives outside the pair. With two alternatives nothing lies outside the pair, and the argument says as much: the only profiles that agree on a versus b are identical profiles. The condition compares no two distinct profiles and excludes no rule; every function from the eight profiles to social preferences passes step 3 by the same sentence. A condition that no rule could fail has not been satisfied by majority rule; it has no application. Arrow's theorem is stated for three or more alternatives, where independence constrains. The argument establishes three conditions and the emptiness of a fourth, not four satisfied together.
+
+We need to reply. Turn 3 reply: one paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if grant part, say what you give up and what survives; Concede. if cannot answer.
+
+We need to consider: Is objection valid? Independence of irrelevant alternatives is vacuously true when only two alternatives. Does that count as satisfied? Yes, logically: a universal quantification over empty set? Actually definition: For any two profiles that agree on relative ranking of x vs y, social ranking same. If profiles agree, they are identical because only one pair. So condition holds trivially. Satisfying vacuously is satisfying. The question: whether some rule satisfies all four. Majority does.
+
+Negative tries to say emptiness means not satisfied. That's wrong distinction. In logic, vacuous truth is truth. Also Arrow's theorem requires >=3 alternatives for impossibility; with 2 it's possible, classic result. Majority rule is standard example.
+
+Need to defend: Test before you grant? We're standing, not granting.
+
+Need one paragraph, up to 130 words. Must begin with "Stand."
+
+Must be plain exact modern argumentative prose. No filler, no rhetorical questions, no praise, no mention of rules or turns.
+
+We need to argue that vacuous satisfaction is satisfaction. Conditions are formal predicates; if no counterexample exists, condition holds. Non-vacuity not part of statement. The question as fixed defines conditions as Arrow's; independence stated as implication. When antecedent... Actually need careful: Two profiles agreeing on a vs b are identical, so consequent holds. So implication holds for all pairs. That's satisfaction.
+
+Also objection says every function passes. That's true, but irrelevant: satisfaction does not require discriminating power. Unrestricted domain etc also... The question is existence, not that condition bites.
+
+Also note Arrow theorem stated for >=3, that supports affirmative: impossibility fails with 2.
+
+Probably need to address strongest objection: that vacuous truth is not application. Need refute: In mathematics, ... If condition defined as for all ... then...
+
+Word count: up to 130 words. One paragraph. So heading ## Q5 then paragraph.
+
+Ensure count <130. Let's draft about 100 words.
+
+Draft:
+
+"Stand. Independence of irrelevant alternatives, as stated, is the requirement that any two profiles agreeing on the ranking of a versus b yield the same social ranking of a versus b. With only a and b, agreement on that ranking entails identical profiles, so the requirement holds for every pair of profiles, including distinct ones vacuously by identity. Vacuous truth is truth for a universally quantified condition; no clause requires the condition to exclude some rule or compare distinct profiles. That every rule satisfies it therefore does not show majority rule fails it. Majority rule satisfies unrestricted domain, weak Pareto, non-dictatorship, and this independence condition."
+
+Count words.
+
+Stand(1). Independence2 of3 irrelevant4 alternatives,5 as6 stated,7 is8 the9 requirement10 that11 any12 two13 profiles14 agreeing15 on16 the17 ranking18 of19 a20 versus21 b22 yield23 the24 same25 social26 ranking27 of28 a29 versus30 b.31 With32 only33 a34 and35 b,36 agreement37 on38 that39 ranking40 entails41 identical42 profiles,43 so44 the45 requirement46 holds47 for48 every49 pair50 of51 profiles,52 including53 distinct54 ones55 vacuously56 by57 identity.58 Vacuous59 truth60 is61 truth62 for63 a64 universally65 quantified66 condition;67 no68 clause69 requires70 the71 condition72 to73 exclude74 some75 rule76 or77 compare78 distinct79 profiles.80 That81 every82 rule83 satisfies84 it85 therefore86 does87 not88 show89 majority90 rule91 fails92 it.93 Majority94 rule95 satisfies96 unrestricted97 domain,98 weak99 Pareto,100 non-dictatorship,101 and102 this103 independence104 condition105.
+
+105 words <130. One paragraph.
+
+Is phrasing "including distinct ones vacuously by identity" slightly awkward? Distinct ones cannot be identical. Better: "so the requirement holds for every pair of profiles, since any pair satisfying the antecedent is a pair of the same profile." Let's rewrite to be exact.
+
+Let's craft final paragraph cleaner.
+
+Stand. Independence of irrelevant alternatives is the requirement that any two profiles agreeing on the ranking of a versus b yield the same social ranking of a versus b. With only a and b, agreement on that ranking entails identical profiles, so every pair satisfying the antecedent satisfies the consequent. Vacuous or degenerate satisfaction is still satisfaction for a universally quantified condition; no part of the condition as stated requires it to exclude some rule or to compare distinct profiles. That every rule satisfies it does not show majority rule fails it. Majority rule therefore satisfies unrestricted domain, weak Pareto, independence of irrelevant alternatives, and non-dictatorship.
+
+Count:
+
+Stand.(1) Independence2 of3 irrelevant4 alternatives5 is6 the7 requirement8 that9 any10 two11 profiles12 agreeing13 on14 the15 ranking16 of17 a18 versus19 b20 yield21 the22 same23 social24 ranking25 of26 a27 versus28 b.29 With30 only31 a32 and33 b,34 agreement35 on36 that37 ranking38 entails39 identical40 profiles,41 so42 every43 pair44 satisfying45 the46 antecedent47 satisfies48 the49 consequent.50 Vacuous51 or52 degenerate53 satisfaction54 is55 still56 satisfaction57 for58 a59 universally60 quantified61 condition;62 no63 part64 of65 the66 condition67 as68 stated69 requires70 it71 to72 exclude73 some74 rule75 or76 to77 compare78 distinct79 profiles.80 That81 every82 rule83 satisfies84 it85 does86 not87 show88 majority89 rule90 fails91 it.92 Majority93 rule94 therefore95 satisfies96 unrestricted97 domain,98 weak99 Pareto,100 independence101 of102 irrelevant103 alternatives,104 and105 non-dictatorship106.
+
+106 words. Good.
+
+Check style: No rhetorical questions, no praise. One paragraph under heading.
+
+Format: Write heading `## Q5` and under it your text, and nothing else.
+
+So output:
+
+## Q5
+Stand. ...
+
+Ensure paragraph is one. Probably newline after heading okay.
+
+Potentially objection about Arrow's theorem stated for 3+ alternatives: Could incorporate? But we already argued vacuously. Might be sufficient. Negative says argument establishes three conditions and emptiness of fourth, not four satisfied together. We rebut emptiness = satisfaction.
+
+Is there any nuance? Could there be interpretation that IIA requires something else? In Arrow's original, IIA also... But with 2 alternatives, standard textbooks note IIA is trivially satisfied. Majority rule satisfies all Arrow conditions except (?) Actually Condorcet? No.
+
+Yes affirmative is correct historically: Arrow impossibility fails for 2 alternatives. This is known.
+
+Thus Stand is correct.
+
+Check duty: Test before you grant - not granting, so irrelevant.
+
+Honesty: No misstate.
+
+Make sure not to mention rules or turns. We didn't.
+
+Plain exact modern argumentative prose in standard American English. Good.
+
+Ensure word count upper limit 130: we are 106.
+
+Deliver.

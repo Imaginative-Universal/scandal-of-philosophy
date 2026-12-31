@@ -1,0 +1,2 @@
+## Q6
+Concede. The strongest objection to conceding is that "placed on a line" ordinarily implies distinct positions, and under distinctness the opening proof is valid. That objection fails because the question does not state distinctness, and the terms are fixed. With a and b at 0 and c at 1, the rankings c > a > b, a > b > c, and b > c > a are each single-peaked as defined: equal-distance or peak-position alternatives trigger no nearer-preference requirement. Yet a beats b, b beats c, and c beats a, each 2–1, so majority preference is cyclic.

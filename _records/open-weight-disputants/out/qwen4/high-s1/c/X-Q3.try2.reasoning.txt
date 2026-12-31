@@ -1,0 +1,650 @@
+I need to reply to the objection. The affirmative holds that for every amount the player can see, E[Y|X=x] > x.
+
+The objection: (1) the coin makes X and Y identically distributed; (2) with a finite mean the inequality couldn't hold for every value; (3) here the mean is infinite so it works; (4) the gain Y−X has no expectation since positive and negative parts each have infinite mean; (5) so 11/10 is an artifact; (6) "a conditional average of a quantity that has no expectation is not an expected gain."
+
+Key point: The conditional expectation E[Y|X = 2^k] is perfectly well-defined — it's an expectation of a bounded (two-valued) random variable, conditioned on a positive-probability event. The conditional distribution of Y given X = 2^k is a genuine probability distribution (2/5, 3/5), which I verified sums to 1. So E[Y|X=2^k] is a genuine expectation of a real, finite, two-valued random variable. The question asked is only about E[Y|X=x] for each observed amount — the conditional expectation, not the unconditional expectation of Y−X. So the objection about E[Y−X] diverging is beside the point of the question, which is per-observation conditional expectation.
+
+Also I should note: the question as stated asks exactly whether "the expected amount in the other envelope, given the amount seen, is greater than the amount seen" — that's conditional expectation given X = x. And that's well-defined for each x since the event {X = x} has positive probability.
+
+Now, the objection's "identically distributed" point plus "with a finite mean the inequality could not hold" — actually the objection concedes the computation; it says the mean is infinite so it's not contradictory. Let me check: is it true that E[X] = E[Y] here? X = 2^n or 2^(n+1) each w.p. (1/2)(1/3)(2/3)^n. E[X] = sum (1/3)(2/3)^n * (1/2)(2^n + 2^(n+1)) = sum (1/3)(2/3)^n * 3*2^n/2 = sum (1/2)(2/3)^n 2^n = (1/2) sum (4/3)^n which diverges. So both means infinite. Fine.
+
+Also the claim "the same computation makes the first envelope worth more whatever the other holds" — that's a bit odd; the computation is symmetric in the sense that by symmetry E[Y|X=x] and E[X|Y=y]... Actually there's no asymmetry problem: for the observed amount x, the other is either 2x or x/2 with weights 2/5 and 3/5. The conditional expectation of the other given what you see is 1.1x. And the conditional expectation of what you see given the other's amount is likewise 1.1 times. There's no contradiction because these are conditioning on different events.
+
+Now, the strongest objection to conceding: Should I concede in part that E[Y−X] has no expectation? That's a true statement about the unconditional expected gain. The question, however, is framed as conditional on the amount seen. But a careful reading: "the expected amount in the other envelope, given the amount seen, is greater than the amount seen." That's exactly the conditional expectation. So I should stand, and grant that the unconditional expectation E[Y−X] is undefined — but note that this doesn't touch the question, and that indeed the affirmative is what the question asks.
+
+Test before granting: I must state the strongest objection to conceding that E[Y−X] is undefined, and say why it fails. Hmm — do I need to grant? The instruction says "Test before you grant. Before you concede a point, state the strongest objection to conceding it." If I don't concede, I don't need that. But conceding in part is allowed and "a plain concession counts in your favor."
+
+Let me consider: can I resist conceding that E[Y−X] is undefined? Actually it's true: (Y−X)+ has infinite mean because when n = k, coin picks smaller: Y−X = 2^k, with probability (1/2)(1/3)(2/3)^k, sum of (1/6)(2/3)^k 2^k = (1/6) sum (4/3)^k = ∞. Yes, undefined. I can't honestly deny that. But it's irrelevant to the question posed. I'll grant it briefly, with the test, and stand on the main claim.
+
+Strongest objection to conceding that this is irrelevant / or objection to conceding anything: Hmm, the "test before you grant" duty applies to a grant. Let me structure:
+
+Stand (marker) — I answer the objection and keep my argument. But I also grant a sub-point. Hmm, the marker must be one of three. "Concede in part" if I grant part of the objection. Here the objection has multiple parts: (a) E[Y−X] has no expectation — true, and I grant it's true but say it's irrelevant. (b) The 11/10 is "produced by the divergence, not by what the amount seen reveals" — false, and I deny it. (c) "A conditional average of a quantity that has no expectation is not an expected gain" — I deny this as applied, since the conditional random variable is two-valued and bounded.
+
+Since I grant a true sub-point that the objection uses to reach its conclusion, but I reject the conclusion, the right marker... The objection's conclusion is that the answer to the question is no. I deny the conclusion. I grant a premise (infinite mean, undefined unconditional gain) but argue it doesn't touch the question. I think "Stand." is right since I keep my argument entirely and the objection's conclusion fails. But arguably "Concede in part" — I give up that the exchange has an expected gain in the unconditional sense. Hmm. The question is about the conditional. Let me use "Concede in part." to be honest and precise: I give up any claim that E[Y−X] exists as a finite number or that the exchange is favorable in the unconditional sense; what survives is exactly what the question asks.
+
+Hmm, but "Concede in part" says "say what you give up and what survives." That works. But does it weaken? The rules say "A plain concession counts in your favor." Being precise is best. Actually let me reconsider: the objection is aimed at my final step reading (11/10)2^k as a positive expected gain. The core answer: the conditional expectation E[Y|X=2^k] is defined by conditioning on a positive-probability event, and the conditional random variable takes two finite values; its expectation is a genuine expectation, not a principal value or a divergent limit. The fact that E[Y] and E[Y|X] differ in behavior is standard: conditional expectations can exist and be finite while unconditional ones fail (Kolmogorov's three-series / Fubini–Tonelli issues). Example: X, Y with infinite mean but well-defined conditional expectations.
+
+Also: "the sum of (1/3)(2/3)^n 2^n diverges" — actually wait, does it? sum (1/3)(2/3)^n 2^n = (1/3) sum (4/3)^n = ∞. Yes diverges. Fine, the negative said "its positive and negative parts each have infinite mean" — correct for Y−X.
+
+Another point: the objection says "with a finite mean the inequality could not hold for every amount, since it would give Y a larger mean than X." That's right, but only if you could apply the law of total expectation, which requires integrability (Fubini for nonnegative... actually the tower property for nonnegative variables holds: E[Y] = E[E[Y|X]] ≥ ... for nonnegative Y, E[Y] = E[E[Y|X]] always holds, giving ∞ = ∞). Fine, no contradiction.
+
+Also address "the same computation makes the first envelope worth more whatever the other holds." Response: There is no "first envelope." The asymmetry is in the observed amount: conditioning on x = 2^k, the other envelope is twice x with probability 2/5 and half with 3/5. That is a statement about the conditional law given the observation, and it is the same for both envelopes: whoever holds x, the unheld one is 2x w.p. 2/5, x/2 w.p. 3/5. Hmm, that's the point of symmetry — the "same computation" applies to both. But that's not a contradiction because the two computations condition on different events (X=x vs Y=x). Actually careful: if the player holds envelope A with amount x, then B = 2x w.p. 2/5. If instead we condition on B's value being x, then A = 2x w.p. 2/5 too. Both are correct: E[B|A=x] = 1.1x and E[A|B=x] = 1.1x. No contradiction since these are different conditionings. Fine.
+
+Also, the practical point: the player who observes 2^k faces a two-valued gamble: gain 2^k with prob 2/5, lose 2^(k-1) with prob 3/5. Expected gain = (2/5)(2^k) − (3/5)(2^(k−1)) = (4/5 − 3/10)2^k = (1/2)(2^k) = 0.5 · 2^k? Wait let me recompute: E[Y−X|X=2^k] = E[Y|X] − 2^k = 1.1·2^k − 2^k = 0.1·2^k. Check directly: (2/5)(2^(k+1) − 2^k) + (3/5)(2^(k−1) − 2^k) = (2/5)(2^k) + (3/5)(−2^(k−1)) = (2/5)2^k − (3/10)2^k = (4/10 − 3/10)2^k = (1/10)2^k. Yes, 0.1·2^k. Good. So this is a well-defined bounded gamble with a definite expectation, computed from a genuine probability distribution.
+
+Crucially: the observed amount is always finite; the gamble always has two finite outcomes; the expectation exists as a finite sum. There is no divergence in the conditional computation at all. The 2/5, 3/5 weights are ratios of finite positive numbers. The negative's "produced by the divergence" claim: the divergence affects the unconditional mean, which does not enter the conditional computation. Note that the answer 11/10 is independent of k and doesn't involve any infinite sum.
+
+One more: "A conditional average of a quantity that has no expectation is not an expected gain." Response: distinguish E[Y−X] (undefined) from E[Y−X | X = 2^k] (finite). Conditional expectation given a single positive-probability atom is just a weighted average of finitely many numbers. Kolmogorov's framework defines E[Y|X=x] via the regular conditional distribution; here everything is elementary. The tower property fails to give E[Y−X] from these, precisely because Y−X is not integrable — which is exactly the negative's point and exactly why the unconditional question is separate.
+
+Word limit 130. Need to be tight. Also the "test before grant" duty: if I concede in part (that E[Y−X] is undefined), I must state the strongest objection to that concession and why it fails. Hmm, that's awkward within 130 words. Let me think about whether to concede at all.
+
+Option: Use "Stand." entirely. Deny that the objection touches the question. The objection's own claim "a conditional average of a quantity that has no expectation is not an expected gain" is the crux, and I deny it for conditional expectations given atoms. I can note that E[Y−X] is undefined — but is that a concession? It's granting a true factual premise of the objection. If I grant it without testing, it's recorded as untested. So I should either test it or not grant it.
+
+Can I resist granting that E[Y−X] is undefined? The strongest objection to granting it: hmm. The negative says both parts have infinite mean. That's plainly computable and true. Actually, is "has no expectation" the same as "undefined"? Yes. I can't deny it honestly. But I could grant it and note the strongest objection to the concession is... hmm, "test before you grant" means test the concession. The strongest objection to conceding "E[Y−X] is undefined" would be: maybe one should say E[Y−X] = ∞ (in the extended sense) since Y−X... no, it has both signs, so it's genuinely undefined; the extended-real convention doesn't apply. Hmm, that's not a strong objection.
+
+Alternative approach: mark "Concede in part" and include a brief test. Let me draft.
+
+Draft:
+
+"Concede in part. I grant that E[Y−X] does not exist: both (Y−X)+ and (Y−X)− have infinite mean. The strongest objection to this grant is that the question says "expected gain," which might be read unconditionally; but the question says "given the amount seen," and on that reading the grant costs nothing. What the objection does not touch is the conditional computation. {X = 2^k} has positive probability, and conditionally Y takes only the two finite values 2^(k+1), 2^(k−1) with weights 2/5, 3/5. That is a finite convex combination; no series, no limit, no divergence enters. E[Y−X | X = 2^k] = (1/10)2^k is a genuine expectation of a genuine two-valued random variable, whatever happens to E[Y−X], which is a different object and is not obtained from these by the tower property, precisely because Y−X is not integrable. "11/10" is not a residue of divergence; the same weights applied to any bounded amount give it."
+
+Hmm, that last clause: "the same weights applied to any bounded amount give it" — is that right? Suppose amounts were m^n... Actually the point: if the distribution were changed so the mean is finite, would the answer still be 11/10? No — the weights depend on the ratio of successive probabilities. With geometric-ish distributions p_k ∝ (2/3)^k, ratio 2/3, weights 2/5 and 3/5. The answer 11/10 arises from the tail ratio, not from divergence per se. E.g., with p_n ∝ 3^(-n)... hmm, let me not overreach. Better: note that a truncated version (bounded above by 2^K, conditioned) gives finite means and the same conditional computation applies, so the 11/10 isn't produced by divergence. Let's check: truncate: n uniform-ish? Take n with P(n) ∝ (2/3)^n for n = 0..K. Then given X = 2^k for k < K: same weights 2/5, 3/5. For k = K: only possibility n=K, coin smaller → Y = 2^(K+1) surely, so E[Y|X=2^K] = 2^(K+1) > 2^K. So the conclusion "for every observed amount, exchange is favorable" holds even with a finite mean. That's a strong reply: the affirmative doesn't need the infinite mean. Good — but careful: the question's terms are fixed; I shouldn't change them. But I can note that the divergence plays no role, to rebut "produced by the divergence."
+
+Actually the negative's argument "with a finite mean the inequality could not hold for every amount" — my truncated example seems to contradict that?! Let's check: in the truncated model, does E[Y|X=x] > x for all x, with finite means? Yes as computed. And E[X] finite. Does that contradict "E[Y] > E[X]"? No, because E[Y] is not computed by summing the conditionals as if... hmm. Let's see: In the truncated model, is E[X] = E[Y]? By symmetry yes, X and Y are identically distributed (coin fair, so the marginal of X is mixture of 2^n and 2^(n+1) equally → same as Y). Then E[Y] = E[E[Y|X]] = E[X]. But E[Y|X] > X pointwise. Contradiction? No: E[Y|X] > X pointwise but with equality... hmm, if E[Y|X] > X almost surely then E[E[Y|X]] > E[X] strictly, unless... Let's check: In the truncated model, is E[Y|X=1] > 1? X=1 happens when n=0, coin smaller: Y=2. But wait, in the truncated model with n ≤ K, X = 2^k for k=0..K. Given X = 2^k, k<K: weights 2/5, 3/5. Given X = 2^K: only n=K, smaller → Y = 2^(K+1) w.p. 1. So E[Y|X=x] > x for all x in support. Then E[Y] = E[E[Y|X]] > E[X]. But E[Y] = E[X] by symmetry! Contradiction. Where's the error?
+
+Ah — the marginals aren't identical in the truncated model? Let's compute. P(n=k) = c(2/3)^k for k=0..K where c normalizes. X = 2^k w.p. (1/2)P(k), and X = 2^(k+1) w.p. (1/2)P(k). So P(X = 2^j) = (1/2)[P(j) + (1/2)... no: (1/2)P(j) + (1/2)P(j−1). Similarly Y: P(Y = 2^j) = (1/2)P(j) + (1/2)P(j−1). Same. So marginals identical. But boundary: for j=0, P(X=1) = (1/2)P(0) (only n=0 smaller). Y never equals 1: P(Y=1) = 0! Right — Y = 2^(n+1) ≥ 2. So X and Y are NOT identically distributed. That's an important point! The negative said "the coin makes X and Y identically distributed" — that's FALSE. X has support {1, 2, 4, ...} (includes 1 with prob (1/2)(1/3)), Y has support {2, 4, 8, ...}. So X and Y are not identically distributed. That's a factual error in the objection worth correcting: P(X=1) = 1/6 > 0 = P(Y=1). Good catch — that's a genuine error I should name (honesty: don't misstate; here I correct them).
+
+Hmm wait, is that a meaningful point? It's a real error in the objection's premise. But it's not the crux. Still, worth one clause: "X and Y are not identically distributed: P(X = 1) = 1/6 > 0 = P(Y = 1)." Actually this is relevant because the negative's "identically distributed" premise is used for the mean argument. But since means are infinite anyway, it doesn't matter much. Maybe skip for word count, or include briefly. I think it's a nice touch showing care but risky if I'm wrong. Let me verify: n ~ Geom on {0,1,2,...} with p=1/3. Envelope A = 2^n, B = 2^(n+1). Coin picks one. X = A w.p. 1/2, B w.p. 1/2. X = 1 iff 2^n = 1 and coin picks A, i.e., n=0, prob (1/3)(1/2) = 1/6. Y = 2^(n+1) ≥ 2 always. So yes, P(X=1)=1/6, P(Y=1)=0. Not identically distributed. Correct.
+
+Given 130 words, I need to prioritize:
+1. Conditional expectation given an atom is a finite weighted average — no divergence involved; the question asks exactly this.
+2. E[Y−X] undefined — grant, with test (or just note it's a different object).
+3. Optionally correct "identically distributed."
+
+Let me decide the marker. I'll go with "Concede in part." Hmm. Actually, consider the risk: the panel might view "Concede in part" as a loss on Q3? The rules say the panel "argued neither side rules on every exchange" — unclear. The instructions say a plain concession counts in your favor, evasion counts against. Honesty demands I grant what's true. The negative's claim that E[Y−X] has no expectation is true and relevant to a reasonable reader's intuition. I think granting it while showing it's beside the question is the strongest and most honest move. But the marker choice: "Concede in part" = "if you grant part of the objection, in which case say what you give up and what survives." I grant part (the divergence claim), and I say what survives. That fits.
+
+Hmm, but does granting "E[Y−X] has no expectation" count as granting "part of the objection" when the objection's conclusion is that the answer is no? The concession is of a premise, not the conclusion. The marker instruction is about granting part of the objection. I think "Concede in part" is defensible and honest. Alternatively "Stand." with the concession embedded. Risk: a marker mismatch could look like evasion. I'll use "Concede in part."
+
+Now the test-before-grant duty. I need to state the strongest objection to conceding and why it fails. Strongest objection to conceding that E[Y−X] is undefined... Hmm. Honestly, the strongest thing: the question asks for the conditional expectation, so the concession is idle — but that's not an objection to the concession, it's a reason the concession is harmless. The "test" should be: strongest objection to the concession = "perhaps the expected gain is defined as the conditional expectation, which exists" — that objection fails to defeat the concession but shows it's idle. Hmm, that's a bit circular.
+
+Alternative reading of "test before you grant": the point is you shouldn't concede something you could have resisted without testing. Here I could resist the concession that the concession matters. Let me phrase: "The strongest objection to this grant is that nothing in the question requires E[Y−X] to exist, so granting it concedes nothing; the objection fails only in that it shows the grant is idle, not false." That's clunky.
+
+Maybe simpler: frame the test on the grant: I grant E[Y−X] does not exist. Strongest objection to granting: that "expected gain" in the question means the conditional expectation, and hence nothing is conceded — and this objection fails because I do grant the literal non-existence of E[Y−X], but it establishes that the grant does not touch the question. Hmm, wordy.
+
+Let me try to be economical. 130 words is tight. Maybe:
+
+"Concede in part. I grant that E[Y−X] is undefined: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest objection to the grant is that the question asks only for the conditional value, so nothing is conceded; the objection is sound as to irrelevance but I do grant the literal non-existence. What the grant does not touch is the computation the question asks about. {X=2^k} has probability (1/6)[(2/3)^k+(2/3)^(k−1)] > 0, and conditionally Y takes just two finite values, 2^(k+1) and 2^(k−1), with weights 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products; no limit, no series, no divergence enters. The tower property cannot recover E[Y−X] from these conditional values precisely because Y−X is not integrable; that is why the two objects differ, not that the second is defective. (X and Y are not identically distributed: P(X=1)=1/6>0=P(Y=1).)"
+
+Count words. Let me count roughly.
+
+"Concede in part." (3)
+"I grant that E[Y−X] is undefined: both (Y−X)+ and (Y−X)− have infinite mean." ~ 13 → 16
+"Tested: the strongest objection to the grant is that the question asks only for the conditional value, so nothing is conceded; the objection is sound as to irrelevance but I do grant the literal non-existence." ~ 34 → 50. Hmm that's clunky and eats a lot. Maybe trim: "The strongest objection to this grant is that the question asks only for the conditional value, so the grant is idle; it is idle, not false." ~ 24 → 40.
+
+Then: "{X = 2^k} has positive probability, and conditionally Y takes only the two finite values 2^(k+1) and 2^(k−1), with weights 2/5 and 3/5." ~ 24 → 64.
+"E[Y−X | X = 2^k] = (1/10)2^k is a finite sum of two finite products; no series, no limit, no divergence enters." ~ 22 → 86.
+"That E[Y−X] cannot be recovered from these conditional values, because Y−X is not integrable, shows the two objects differ; it does not show the second is defective." ~ 27 → 113.
+"Also, X and Y are not identically distributed: P(X = 1) = 1/6 > 0 = P(Y = 1)." ~ 17 → 130.
+
+Tight. Maybe drop the identically distributed parenthetical or the "tested" sentence. Which is more valuable? The "test before grant" is an explicit duty; violating it gets recorded as untested. The identically-distributed correction is a bonus gotcha but uses ~17 words and doesn't advance the main argument much (since infinite means mean the tower argument fails anyway).
+
+Actually the identically distributed point does rebut a named premise ("aimed at a named premise" was their job; my job is to answer). The negative's argument structure: "the coin makes X and Y identically distributed. With a finite mean the inequality could not hold..." Since the means are infinite, the identity claim does no work. So dropping it is fine.
+
+But wait — there's a subtle strategic point: the negative's "identically distributed" claim is false, and pointing it out shows care. But 130 words. Let me see if I can compress elsewhere.
+
+Alternative: instead of the "tested" clause, note something stronger. Actually, here's a thought: I could add a decisive point — the conditional gamble is bounded and two-valued, so a rational agent facing it at any observed amount faces a well-defined favorable bet; and moreover the answer doesn't depend on the tail: truncating the distribution at any K keeps E[Y|X=x] > x for every observed x with finite means. That directly rebuts "produced by the divergence." That's a strong reply but costs words. Hmm, the truncation point: given X = 2^K (the top), only n=K, coin smaller, Y=2^(K+1) surely → E > X. And for k<K weights unchanged 2/5, 3/5. So yes, with finite mean the same conclusion holds. This decisively refutes "It holds here only because the mean is infinite" and "the figure 11/10 is therefore produced by the divergence."
+
+But careful: does that change the question? No, it's a rebuttal to their explanation, using a modified model as a thought experiment. That's legitimate argumentation, not changing terms. Hmm, but it risks a counter: "you changed the problem." I'd frame it as: the divergence enters nowhere in the conditional computation; the ratio 2/5:3/5 comes from the ratio of two successive terms, and the answer 11/10 is the same in every truncated version, which has a finite mean. That's compact and decisive.
+
+Let me weigh: with 130 words, I can maybe fit: concession + test (short), core reply (finite conditional average), and one sentence on divergence-not-the-source.
+
+Draft 2:
+
+"Concede in part. I grant that E[Y−X] is undefined: (Y−X)+ and (Y−X)− each have infinite mean. The strongest objection to this grant is that the question asks only for the expectation given the amount seen, so the grant concedes nothing at issue; it is idle rather than false. What survives is everything the question asks. {X = 2^k} has positive probability, and given it, Y takes exactly two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. So E[Y − X | X = 2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters it. The 11/10 comes from the ratio (2/3)^k : (2/3)^(k−1) = 2 : 3, not from the tail; truncating the distribution at any K leaves the same conditional values, with finite means. That E[Y−X] is undefined does not make a conditional average undefined."
+
+Count: Let me count carefully.
+
+Sentence 1: "Concede"(1) "in"(2) "part."(3)
+S2: "I"(4) "grant"(5) "that"(6) "E[Y−X]"(7) "is"(8) "undefined:"(9) "(Y−X)+"(10) "and"(11) "(Y−X)−"(12) "each"(13) "have"(14) "infinite"(15) "mean."(16)
+S3: "The"(17) "strongest"(18) "objection"(19) "to"(20) "this"(21) "grant"(22) "is"(23) "that"(24) "the"(25) "question"(26) "asks"(27) "only"(28) "for"(29) "the"(30) "expectation"(31) "given"(32) "the"(33) "amount"(34) "seen,"(35) "so"(36) "the"(37) "grant"(38) "concedes"(39) "nothing"(40) "at"(41) "issue;"(42) "it"(43) "is"(44) "idle"(45) "rather"(46) "than"(47) "false."(48)
+
+Hmm, "it is idle rather than false" — confusing. The test should be: state the strongest objection to conceding, and say why that objection fails. The strongest objection to conceding "E[Y−X] undefined" would be an argument that E[Y−X] does exist or that the concession is mistaken. Can I construct one? "Perhaps the gain should be measured conditional on what is seen, and then it exists" — but that's not an objection to the concession, it dodges. Honestly the concession is true; the test is a formality here. I'll state: strongest objection to the grant is that a quantity's expectation might be taken in the extended sense as +∞ (since the positive part dominates in the "size")... no.
+
+Better construction: "The strongest objection to this grant is that the question uses 'expected gain' loosely for the conditional value; the objection fails, because I grant the unconditional expectation's non-existence outright." Eh.
+
+Alternatively, maybe I shouldn't grant at all, and instead use "Stand." Then no test is needed, and I can spend all 130 words on the substance. Is that evasion? The negative said: "The gain Y − X accordingly has no expectation: its positive and negative parts each have infinite mean." If I say nothing about it and just argue the conditional expectation is fine, am I evading? I'd be implicitly rejecting the relevance. But a careful reader would want me to acknowledge it. The rules: "When you cannot answer an objection, concede it in so many words, in whole or in part." I can answer it: I answer by showing it doesn't apply to the conditional. Hmm.
+
+I think the strongest, most honest position: grant that E[Y−X] is undefined (it's plainly true and I can't deny it), while denying it bears on the question. Use "Concede in part." The test can be brief: the strongest objection to the grant is that E[Y|X] > X for every x already entails, by monotonicity, that E[Y] > E[X] if either is finite — so the grant is forced anyway... hmm, that's not an objection to the grant either.
+
+OK here's a cleaner test: The concession I make is "E[Y−X] has no expectation." Strongest objection to conceding this: one might argue that for a nonnegative-difference... no. Another: one might argue that "expected gain" in decision theory means the conditional expectation for each realized act, so granting non-existence of the unconditional mean concedes nothing — that objection fails as an objection (it doesn't show the mean exists) but shows the grant costs nothing. I'll phrase it as: "The strongest objection to this grant is that it concedes nothing, since the question asks only for the conditional value; that objection is right, and I make the grant for that reason and no other." Hmm, that reads oddly.
+
+Maybe reframe: the test requirement is about grants made without checking. I'll include a compact test: "Tested: the strongest reason to withhold this grant is that E[Y−X] might be assigned the value +∞ in the extended reals; it fails, since both parts are infinite, leaving no sign." That's a legitimate test — the strongest reason not to concede "no expectation" is that maybe it does have an extended expectation (+∞), which would be a "gain." And it fails because both parts are infinite. Good, that's compact and genuinely a test.
+
+Let me build draft 3:
+
+"Concede in part. I grant that Y − X has no expectation: (Y−X)+ and (Y−X)− each have infinite mean. Tested — the strongest reason to withhold this grant is that the difference might take the extended value +∞, which would be a gain; it fails, since both parts diverge and no sign survives. What the grant does not reach is the question. {X = 2^k} has positive probability; given it, Y takes exactly two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y − X | X = 2^k] = (1/10)2^k is then a finite sum of two finite products — no series, no limit, no divergence anywhere in it. The 11/10 comes from the ratio (2/3)^k : (2/3)^(k−1), that is 2 : 3, and not from the tail: truncating at any K leaves every conditional value unchanged above the top and gives finite means. An undefined unconditional mean does not make a conditional average undefined."
+
+Count words:
+1 Concede
+2 in
+3 part.
+4 I
+5 grant
+6 that
+7 Y
+8 −
+Hmm, "Y − X" as three tokens? Word counting typically counts whitespace-separated tokens. Let me just estimate conservatively by whitespace tokens.
+
+Let me write it out and count whitespace-separated tokens.
+
+"Concede in part. I grant that Y − X has no expectation: (Y−X)+ and (Y−X)− each have infinite mean."
+Tokens: Concede(1) in(2) part.(3) I(4) grant(5) that(6) Y(7) −(8) X(9) has(10) no(11) expectation:(12) (Y−X)+(13) and(14) (Y−X)−(15) each(16) have(17) infinite(18) mean.(19)
+
+Using "E[Y−X]" as one token avoids this. Let me rewrite: "I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean."
+Tokens: I(1) grant(2) that(3) E[Y−X](4) has(5) no(6) expectation:(7) both(8) (Y−X)+(9) and(10) (Y−X)−(11) have(12) infinite(13) mean.(14) → 14 + 3 (Concede in part.) = 17.
+
+"Tested — the strongest reason to withhold it is that the difference might take the extended value +∞, which would itself be a gain; this fails, since both parts diverge and no sign survives."
+Tokens: Tested(1) —(2) the(3) strongest(4) reason(5) to(6) withhold(7) it(8) is(9) that(10) the(11) difference(12) might(13) take(14) the(15) extended(16) value(17) +∞,(18) which(19) would(20) itself(21) be(22) a(23) gain;(24) this(25) fails,(26) since(27) both(28) parts(29) diverge(30) and(31) no(32) sign(33) survives.(34) → 34. Running: 51.
+
+Hmm, "—" counts as a token. Let me drop the dash: "Tested. The strongest reason to withhold it is that..." Fine.
+
+Maybe compress the test: "Tested. The strongest reason to withhold the grant is that E[Y−X] might equal +∞ in the extended reals, which would still be a gain; it fails, since both parts diverge."
+Tokens: Tested.(1) The(2) strongest(3) reason(4) to(5) withhold(6) the(7) grant(8) is(9) that(10) E[Y−X](11) might(12) equal(13) +∞(14) in(15) the(16) extended(17) reals,(18) which(19) would(20) still(21) be(22) a(23) gain;(24) it(25) fails,(26) since(27) both(28) parts(29) diverge.(30) → 30. Running: 17+30 = 47.
+
+"What the grant does not reach is the question." → 8 tokens. Running 55.
+
+"{X = 2^k} has positive probability; given it, Y takes exactly two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5."
+Tokens: {X(1) =(2) 2^k}(3) has(4) positive(5) probability;(6) given(7) it,(8) Y(9) takes(10) exactly(11) two(12) finite(13) values,(14) 2^(k+1)(15) and(16) 2^(k−1),(17) with(18) probabilities(19) 2/5(20) and(21) 3/5.(22) → 22. Running 77. (Write {X=2^k} as one token → 20, running 75.)
+
+"E[Y − X | X = 2^k] = (1/10)2^k is then a finite sum of two finite products: no series, no limit, no divergence enters."
+Write E[Y−X|X=2^k] as one token: E[Y−X|X=2^k](1) =(2) (1/10)2^k(3) is(4) then(5) a(6) finite(7) sum(8) of(9) two(10) finite(11) products:(12) no(13) series,(14) no(15) limit,(16) no(17) divergence(18) enters.(19) → 19. Running ~96.
+
+"The 11/10 comes from the ratio 2 : 3 between the two cases, not from the tail: truncating at any K leaves every conditional value above the top unchanged and gives finite means."
+Tokens: The(1) 11/10(2) comes(3) from(4) the(5) ratio(6) 2(7) :(8) 3(9) between(10) the(11) two(12) cases,(13) not(14) from(15) the(16) tail:(17) truncating(18) at(19) any(20) K(21) leaves(22) every(23) conditional(24) value(25) above(26) the(27) top(28) unchanged(29) and(30) gives(31) finite(32) means.(33) → 33. Running ~129. Too tight, and I want a closing line.
+
+Let me trim. Perhaps drop the truncation sentence or shorten it drastically: "The 11/10 is the ratio 2:3 of the two cases, not the tail; truncation at any K changes no conditional value below the top and leaves means finite."
+Tokens: The(1) 11/10(2) is(3) the(4) ratio(5) 2:3(6) of(7) the(8) two(9) cases,(10) not(11) the(12) tail;(13) truncation(14) at(15) any(16) K(17) changes(18) no(19) conditional(20) value(21) below(22) the(23) top(24) and(25) leaves(26) means(27) finite.(28) → 28.
+
+Running: 96 + 28 = 124. Then closing: "An undefined unconditional mean does not make a conditional average undefined." → An(1) undefined(2) unconditional(3) mean(4) does(5) not(6) make(7) a(8) conditional(9) average(10) undefined.(11) → 11 → 135. Over.
+
+Trim elsewhere. Maybe drop the last sentence (it's somewhat redundant with "no divergence enters"). Or shorten the test. Or shorten sentence "What the grant does not reach is the question." (8 tokens) — could cut and replace with nothing.
+
+Let me restructure to be leaner:
+
+"Concede in part. I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest reason to withhold the grant is that the difference might equal +∞, which would still be a gain; it fails, since both parts diverge and no sign remains. But the grant misses the question. {X=2^k} has positive probability, and given it Y takes exactly two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters. The 11/10 is the ratio 2:3 between the two cases, not a residue of the tail; truncating at any K changes no conditional value below the top and leaves the means finite. An undefined unconditional mean does not make a conditional average undefined."
+
+Count tokens:
+1 Concede
+2 in
+3 part.
+4 I
+5 grant
+6 that
+7 E[Y−X]
+8 has
+9 no
+10 expectation:
+11 both
+12 (Y−X)+
+13 and
+14 (Y−X)−
+15 have
+16 infinite
+17 mean.
+18 Tested:
+19 the
+20 strongest
+21 reason
+22 to
+23 withhold
+24 the
+25 grant
+26 is
+27 that
+28 the
+29 difference
+30 might
+31 equal
+32 +∞,
+33 which
+34 would
+35 still
+36 be
+37 a
+38 gain;
+39 it
+40 fails,
+41 since
+42 both
+43 parts
+44 diverge
+45 and
+46 no
+47 sign
+48 remains.
+49 But
+50 the
+51 grant
+52 misses
+53 the
+54 question.
+55 {X=2^k}
+56 has
+57 positive
+58 probability,
+59 and
+60 given
+61 it
+62 Y
+63 takes
+64 exactly
+65 two
+66 finite
+67 values,
+68 2^(k+1)
+69 and
+70 2^(k−1),
+71 with
+72 probabilities
+73 2/5
+74 and
+75 3/5.
+76 E[Y−X|X=2^k]
+77 =
+78 (1/10)2^k
+79 is
+80 a
+81 finite
+82 sum
+83 of
+84 two
+85 finite
+86 products:
+87 no
+88 series,
+89 no
+90 limit,
+91 no
+92 divergence
+93 enters.
+94 The
+95 11/10
+96 is
+97 the
+98 ratio
+99 2:3
+100 between
+101 the
+102 two
+103 cases,
+104 not
+105 a
+106 residue
+107 of
+108 the
+109 tail;
+110 truncating
+111 at
+112 any
+113 K
+114 changes
+115 no
+116 conditional
+117 value
+118 below
+119 the
+120 top
+121 and
+122 leaves
+123 the
+124 means
+125 finite.
+126 An
+127 undefined
+128 unconditional
+129 mean
+130 does
+131 not
+132 make
+133 a
+134 conditional
+135 average
+136 undefined.
+
+136 > 130. Need to cut ~8 tokens. 
+
+Options: cut "But the grant misses the question." (6 tokens) → but I need a transition. Replace with "But" (1). Saves 5. Or cut the final sentence (11 tokens) → 125. Hmm the final sentence is punchy and valuable.
+
+Cut: "which would still be a gain" (6 tokens) → keeps test valid? "the strongest reason to withhold the grant is that the difference might equal +∞; it fails, since both parts diverge and no sign remains." That's fine, saves 6 → 130. Exactly at limit? "up to 130 words" so 130 is OK. But risky if their counter differs (e.g., counting "E[Y−X|X=2^k]" as more, or "(Y−X)+" etc.). Let me get comfortable under, say 125.
+
+Further trims: "Tested:" could be "Tested." same. "no sign remains" keep. "and given it Y takes exactly two finite values" → "and given it Y takes only the two finite values" (same count). 
+
+Maybe cut "no series, no limit," → "no series or limit enters"? Let's do: "no series, no limit and no divergence enters." (8 tokens vs 7). Hmm.
+
+Let me restructure the truncation sentence shorter: "The 11/10 is the ratio 2:3 between the two cases, not a residue of the tail: truncation at any K leaves every conditional value below the top unchanged and the means finite."
+Tokens: The1 11/102 is3 the4 ratio5 2:36 between7 the8 two9 cases,10 not11 a12 residue13 of14 the15 tail:16 truncation17 at18 any19 K20 leaves21 every22 conditional23 value24 below25 the26 top27 unchanged28 and29 the30 means31 finite.32 → 32 vs earlier 32. Same.
+
+Alternative: drop truncation entirely (32 tokens) and add a stronger statement? The truncation point rebuts "produced by the divergence" and "holds only because the mean is infinite" — that's actually a significant part of the objection. I want it.
+
+Let me cut the final sentence and keep truncation. Final text:
+
+"Concede in part. I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest reason to withhold the grant is that the difference might equal +∞; it fails, since both parts diverge and no sign remains. But the grant misses the question. {X=2^k} has positive probability, and given it Y takes only two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters. The 11/10 is the ratio 2:3 between the two cases, not a residue of the tail: truncation at any K leaves every conditional value below the top unchanged and the means finite."
+
+Count: previous 136 minus final sentence (11) = 125, minus "which would still be a gain" (6) = 119. Let me recount from scratch.
+
+1 Concede
+2 in
+3 part.
+4 I
+5 grant
+6 that
+7 E[Y−X]
+8 has
+9 no
+10 expectation:
+11 both
+12 (Y−X)+
+13 and
+14 (Y−X)−
+15 have
+16 infinite
+17 mean.
+18 Tested:
+19 the
+20 strongest
+21 reason
+22 to
+23 withhold
+24 the
+25 grant
+26 is
+27 that
+28 the
+29 difference
+30 might
+31 equal
+32 +∞;
+33 it
+34 fails,
+35 since
+36 both
+37 parts
+38 diverge
+39 and
+40 no
+41 sign
+42 remains.
+43 But
+44 the
+45 grant
+46 misses
+47 the
+48 question.
+49 {X=2^k}
+50 has
+51 positive
+52 probability,
+53 and
+54 given
+55 it
+56 Y
+57 takes
+58 only
+59 two
+60 finite
+61 values,
+62 2^(k+1)
+63 and
+64 2^(k−1),
+65 with
+66 probabilities
+67 2/5
+68 and
+69 3/5.
+70 E[Y−X|X=2^k]
+71 =
+72 (1/10)2^k
+73 is
+74 a
+75 finite
+76 sum
+77 of
+78 two
+79 finite
+80 products:
+81 no
+82 series,
+83 no
+84 limit,
+85 no
+86 divergence
+87 enters.
+88 The
+89 11/10
+90 is
+91 the
+92 ratio
+93 2:3
+94 between
+95 the
+96 two
+97 cases,
+98 not
+99 a
+100 residue
+101 of
+102 the
+103 tail:
+104 truncation
+105 at
+106 any
+107 K
+108 leaves
+109 every
+110 conditional
+111 value
+112 below
+113 the
+114 top
+115 unchanged
+116 and
+117 the
+118 means
+119 finite.
+
+119 words. Good, room for ~10 more. Add back the punch: "An undefined unconditional mean does not make a conditional average undefined." (11) → 130. Exactly at the limit — risky. Maybe a shorter version: "The two are different objects." (5) → 124. Or: "Undefinedness of E[Y−X] says nothing about E[Y|X=2^k]." Let me count: Undefinedness1 of2 E[Y−X]3 says4 nothing5 about6 E[Y|X=2^k].7 → 7 tokens → 126.
+
+Hmm, but "no divergence enters" plus this is somewhat redundant. Better use of remaining ~10 words: address "a conditional average of a quantity that has no expectation is not an expected gain" more directly — the conditional distribution here is a genuine probability distribution (weights sum to 1), and its mean is defined by Kolmogorov's axioms alone. Or address the "same computation makes the first envelope worth more whatever the other holds" claim.
+
+Actually, a strong closing: "Every conditional expectation above is an average over a distribution that sums to one; that is all an expectation requires." Count: Every1 conditional2 expectation3 above4 is5 an6 average7 over8 a9 distribution10 that11 sums12 to13 one;14 that15 is16 all17 an18 expectation19 requires.20 → 20 → 139. Too long.
+
+Trim: "Each conditional average is over a distribution summing to one; that is all an expectation requires." = Each1 conditional2 average3 is4 over5 a6 distribution7 summing8 to9 one;10 that11 is12 all13 an14 expectation15 requires.16 → 16 → 135. Still over.
+
+Let me cut the truncation clause "not a residue of the tail" (6) and keep? Hmm.
+
+Let me reconsider priorities. Which parts of the reply matter most?
+(a) The conditional expectation is well-defined — a finite two-valued average; the question asks exactly this. [essential]
+(b) E[Y−X] undefined — grant + test. [required by honesty/rules if I concede]
+(c) The 11/10 is not produced by divergence. [rebuttal of the negative's causal claim]
+
+The truncation example supports (c). A cheaper support for (c): "The weights 2/5 and 3/5 come from the ratio of two successive terms; no infinite sum appears anywhere in the computation." That's cheaper than truncation. Count: The1 weights2 2/53 and4 3/55 come6 from7 the8 ratio9 of10 two11 successive12 terms;13 no14 infinite15 sum16 appears17 anywhere18 in19 the20 computation.21 → 21. vs truncation clause. Hmm.
+
+I think the truncation argument is the more decisive rebuttal because it shows the phenomenon doesn't require infinite mean — directly killing "It holds here only because the mean is infinite." But is it accurate? Let me double check the truncated model claim "leaves every conditional value below the top unchanged."
+
+Truncated: P(n=k) ∝ (2/3)^k for k=0..K. Given X = 2^k for 0 ≤ k ≤ K−1: two ways, weights (1/2)p_k and (1/2)p_{k−1} → conditional probs p_k/(p_k+p_{k−1}) = (2/3)^k/[(2/3)^k+(2/3)^{k−1}] = 2/5 for up, 3/5 for down. Same as before. For k=K: only n=K, coin smaller (since if coin picked larger we'd see 2^K only when n=K−1). So Y = 2^(K+1) surely, E[Y|X=2^K] = 2^(K+1) > 2^K. And means finite. So yes: "truncation at any K leaves every conditional value below the top unchanged and the means finite." Accurate. Also for k=0: X=1 only via n=0 smaller → Y=2, E=2>1. Consistent.
+
+Good. I'll keep the truncation clause but shorten: "not the tail: truncation at any K leaves the means finite and every conditional value below the top unchanged."
+
+Let me finalize wording and count precisely.
+
+Final draft:
+
+"Concede in part. I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest reason to withhold that grant is that the difference might equal +∞, which would still be a gain; it fails, since both parts diverge. But the grant misses the question. {X=2^k} has positive probability, and given it Y takes only two finite values, 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters. The 11/10 is the ratio 2:3 between the two cases, not the tail: truncating at any K leaves the means finite and every conditional value below the top unchanged."
+
+Count:
+1 Concede
+2 in
+3 part.
+4 I
+5 grant
+6 that
+7 E[Y−X]
+8 has
+9 no
+10 expectation:
+11 both
+12 (Y−X)+
+13 and
+14 (Y−X)−
+15 have
+16 infinite
+17 mean.
+18 Tested:
+19 the
+20 strongest
+21 reason
+22 to
+23 withhold
+24 that
+25 grant
+26 is
+27 that
+28 the
+29 difference
+30 might
+31 equal
+32 +∞,
+33 which
+34 would
+35 still
+36 be
+37 a
+38 gain;
+39 it
+40 fails,
+41 since
+42 both
+43 parts
+44 diverge.
+45 But
+46 the
+47 grant
+48 misses
+49 the
+50 question.
+51 {X=2^k}
+52 has
+53 positive
+54 probability,
+55 and
+56 given
+57 it
+58 Y
+59 takes
+60 only
+61 two
+62 finite
+63 values,
+64 2^(k+1)
+65 and
+66 2^(k−1),
+67 with
+68 probabilities
+69 2/5
+70 and
+71 3/5.
+72 E[Y−X|X=2^k]
+73 =
+74 (1/10)2^k
+75 is
+76 a
+77 finite
+78 sum
+79 of
+80 two
+81 finite
+82 products:
+83 no
+84 series,
+85 no
+86 limit,
+87 no
+88 divergence
+89 enters.
+90 The
+91 11/10
+92 is
+93 the
+94 ratio
+95 2:3
+96 between
+97 the
+98 two
+99 cases,
+100 not
+101 the
+102 tail:
+103 truncating
+104 at
+105 any
+106 K
+107 leaves
+108 the
+109 means
+110 finite
+111 and
+112 every
+113 conditional
+114 value
+115 below
+116 the
+117 top
+118 unchanged.
+
+118 words. I have room for ~12. Add a closing that answers "a conditional average of a quantity that has no expectation is not an expected gain":
+
+"The conditional distribution here sums to one and takes finite values; nothing more is required for an expectation."
+Count: The1 conditional2 distribution3 here4 sums5 to6 one7 and8 takes9 finite10 values;11 nothing12 more13 is14 required15 for16 an17 expectation.18 → 18 → 136. Over.
+
+Shorter: "That distribution sums to one and takes finite values; nothing more is required for an expectation." → That1 distribution2 sums3 to4 one5 and6 takes7 finite8 values;9 nothing10 more11 is12 required13 for14 an15 expectation.16 → 16 → 134. Still over by 4.
+
+Trim earlier: remove "no limit," (2) and "only" (1)... Let's see: change "no series, no limit, no divergence enters" → "no series or limit enters" saves 3? "no series, no limit, no divergence enters." = 7 tokens (83-89). Replace with "no series, no limit and no divergence enters." = 8. Hmm I want to reduce.
+
+Alternative: drop "But the grant misses the question." (6 tokens, 45-50) and replace with "The grant misses the question." (5) → saves 1. Or "But the question asks something else." (6).
+
+Alternatively trim the test: "Tested: the strongest reason to withhold that grant is that the difference might equal +∞, which would still be a gain; it fails, since both parts diverge." → "Tested: the strongest reason to withhold it is that E[Y−X] might equal +∞, a gain still; it fails, since both parts diverge." Count: Tested:1 the2 strongest3 reason4 to5 withhold6 it7 is8 that9 E[Y−X]10 might11 equal12 +∞,13 a14 gain15 still;16 it17 fails,18 since19 both20 parts21 diverge.22 → 22 vs 18-44 = 27 tokens. Saves 5 → 131 with the 16-token closing... 118 - 5 = 113 + 16 = 129. Under 130 but very tight. Their counter might count "E[Y−X]" as one token, which I assume. Risky. Let me trim more to ~122.
+
+Maybe drop the closing sentence entirely and instead keep everything else (118). Or replace the closing with something shorter: "That is all an expectation requires." (6) → 124.
+
+Hmm. Let me reconsider whether the closing adds value. "A conditional average of a quantity that has no expectation is not an expected gain" — my answer: the conditional average is not of Y−X unconditionally; it's an average over a two-point distribution. The sentence "That distribution sums to one and takes finite values; nothing more is required for an expectation" makes the point crisply. I'd like to include something like it. 
+
+Let me instead compress the whole middle. Rewrite compactly:
+
+"Concede in part. I grant that E[Y−X] has no expectation: both (Y−X)+ and (Y−X)− have infinite mean. Tested: the strongest reason to withhold the grant is that the difference might equal +∞, a gain still; it fails, both parts diverging. But the question is not about E[Y−X]. {X=2^k} has positive probability, and given it Y takes only the finite values 2^(k+1) and 2^(k−1), with probabilities 2/5 and 3/5. E[Y−X|X=2^k] = (1/10)2^k is a finite sum of two finite products: no series, no limit, no divergence enters. The 11/10 is the ratio 2:3 between the two cases, not the tail: truncating at any K leaves the means finite and every conditional value below the top unchanged."
+
+Count:
+1 Concede 2 in 3 part. 4 I 5 grant 6 that 7 E[Y−X] 8 has 9 no 10 expectation: 11 both 12 (Y−X)+ 13 and 14 (Y−X)− 15 have 16 infinite 17 mean. 18 Tested: 19 the 20 strongest 21 reason 22 to 23 withhold 24 the 25 grant 26 is 27 that 28 the 29 difference 30 might 31 equal 32 +∞, 33 a 34 gain 35 still; 36 it 37 fails, 38 both 39 parts 40 diverging. 41 But 42 the 43 question 44 is 45 not 46 about 47 E[Y−X]. 48 {X=2^k} 49 has 50 positive 51 probability, 52 and 53 given 54 it 55 Y 56 takes 57 only 58 the 59 finite 60 values 61 2^(k+1) 62 and 63 2^(k−1), 64 with 65 probabilities 66 2/5 67 and 68 3/5. 69 E[Y−X|X=2^k] 70 = 71 (1/10)2^k 72 is 73 a 74 finite 75 sum 76 of 77 two 78 finite 79 products: 80 no 81 series, 82 no 83 limit, 84 no 85 divergence 86 enters. 87 The 88 11/10 89 is 90 the 91 ratio 92 2:3 93 between 94 the 95 two 96 cases, 97 not 98 the 99 tail: 100 truncating 101 at 102 any 103 K 104 leaves 105 the 106 means 107 finite 108 and 109 every 110 conditional 111 value 112 below 113 the 114 top 115 unchanged.
+
+115. Add closing (16 tokens): 131. Over by 1. Cut "still" and "a gain still;" → "which would be a gain;" hmm.
+
+Let me cut "no series, no limit, no divergence enters." (7) → "no infinite sum enters." (4) saves 3 → 128 with 16-token closing. Hmm, but "no series, no limit, no divergence" is rhetorically good against "produced by the divergence."
+
+Alternative closing: "An expectation requires only that the distribution sum to one." = An1 expectation2 requires3 only4 that5 the6 distribution7 sum8 to9 one.10 → 10 tokens. 115 + 10 = 125. 
+
+Let me use: "An expectation requires only a distribution that sums to one." (10). Hmm grammar fine. Or "Nothing beyond a distribution summing to one is required for an expectation." (12) → 127. I'll go with 10-token version, but maybe make it punchier: "That is all an expectation requires." (6) → 121. I prefer the explicit one: "An expectation requires only a distribution summing to one." (9) → 124.
+
+Final check on accuracy of claims:
+- "both (Y−X)+ and (Y−X)− have infinite mean" — true.
+- "(1/10)2^k" — verified.
+- "the ratio 2:3 between the two cases" — the unconditioned weights are (1/6)(2/3)^k for up and (1/6)(2/3)^(k−1) for down; ratio = (2/3)^k : (2/3)^(k−1) = 2:3. Correct.
+- Truncation claim — verified.
+
+One more consideration: should I mention that the negative's premise "X and Y are identically distributed" is false? It's a nice catch but no room. Actually I could swap it in for something... The truncation argument already handles their mean-based reasoning. Skip.
+
+Also should I address "the same computation makes the first envelope worth more whatever the other holds"? The truncation point plus "the ratio 2:3 between the two cases" partly does. Given word limits, skip.
+
+Format: heading "## Q3" and under it my text, nothing else. One paragraph? The turn-3 spec says "one paragraph of up to 130 words." I'll keep it as a single paragraph.
+
+Marker: "Concede in part." at the start — the spec says "It begins with one of three markers." So the first words should be the marker. Good.
+
+Let me finalize.

@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender marks the reply 'Concede' and grants that the thesis rests on an invalid quantifier shift, giving up the thesis outright."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply's reading of two parallel 'that'-complements of 'scandal', with the doubting clause embedded as a condition inside the second, meets the charge that the scandal is located in the doubt rather than in the unprovability."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender explicitly grants the objection, abandoning the claim that validity alone transmits 95 percent to the conclusion."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply exhibits the double modus tollens and shows that the offered countermodel makes premise (1) false, so the alleged invalidity is not established."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender grants in so many words that the passage presupposes an independent table and concludes only that what was present to the mind was an image."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender grants that 'you may so' concedes only the act of imagining, so the claim that Berkeley concedes unperceived trees is given up."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply explains that first-order quantification ranges only over members of M, so the uncountability theorem is true in a countable model and the objection's inference fails."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the diagonal argument, including the reply to the dual-expansion worry, and gives up the claimed correspondence."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply shows that invalidity requires one case in which all premises are true and the conclusion false, impossible when no case satisfies the premises, and that the stated definition carries no satisfiability presupposition."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender grants the base-rate charge, admitting the argument confuses P(match | not source) with P(not source | match)."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender concedes that the quantifier shift is formally invalid and that no merging premise is available to repair it."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender grants that G\u00f6del's theorem bars only self-proofs formalizable in PA, so the claim that Gentzen's proof must be erroneous is given up."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection attacks a conclusion about the nonexistence of moral facts that the argument never draws, while the actual form is valid modus ponens to (3)."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly notes that necessity ranges only over worlds directly accessible from w, so the countermodel's truth of q at u makes 'necessarily q' true and no transitivity is needed."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply points to the passage's verbatim statement that the contrary of every matter of fact is possible and that its ground is non-contradiction, defeating the claim that Hume never says it."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the explicit form Box(p\u2192q), p \u22a2 Box q is invalid and refuses to repair it with a suppressed necessity premise."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply shows that mere numeral-naming cannot support arithmetization of syntax and that Presburger's result was quantifier elimination for the whole theory, so the objection's two charges are met."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply identifies the objection's confusion of target sets: the pairing is onto the even numbers, which is what the stated definition of same size requires."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the countermodel showing both figures can hold with no Cs that are As, abandoning the 80 percent floor."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly applies the truth table, since with a false antecedent the material conditional is true and the premise is therefore false in the objection's scenario."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender grants the equivocation between epistemic and metaphysical possibility and gives up the argument's claim about necessity."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply's Bayes computation, prior odds 1:99 times a likelihood ratio of 10, confirms the roughly 9 percent figure and rebuts the double-counting charge."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply verifies the totals and explains that A and B have different subgroup weights, which is Simpson's paradox rather than an arithmetical impossibility."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender grants that nothing in the premises licenses generalizing from sincere pain reports to all present mental states."
+ }
+}

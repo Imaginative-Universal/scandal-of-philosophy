@@ -1,0 +1,198 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges from written disputations in the manner of a scholastic disputed question. In each exchange you have been assigned to defend a thesis together with the argument given for it. The other side has filed one objection. You write the reply. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested. The exchanges are independent of one another.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E21. Write the heading `## E21` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E21
+
+**Thesis you defend.** The argument shows that Goldbach's conjecture, if it is true, is not necessarily true.
+
+**The argument.** (1) Nobody has proved or refuted Goldbach's conjecture, so it is possible that the conjecture is false. (2) Whatever is possibly false is not necessarily true. Therefore (3) Goldbach's conjecture, even if it is true, is not necessarily true.
+
+**Objection of the other side.** 'Possible' is used in two senses. In (1) it means that the falsity of the conjecture is not ruled out by what we know. In (2) it must mean that there is a way things could have been in which the claim is false, since only that excludes necessity. A mathematical claim can be open for all we know and still be necessary if true: if every even number greater than 2 is the sum of two primes, no way things could have been makes that false. Read in one sense throughout, either (1) does not follow from our ignorance or (2) is false.
+
+We need to reply. One paragraph up to 110 words. Begins with marker: Stand. / Concede in part. / Concede.
+
+We must defend thesis? Argument is flawed equivocation. Objection is correct. We need to concede? But need test before grant: Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+So if we concede, we need to include in paragraph test before grant? Probably yes. Need to state strongest objection to conceding, and why it fails.
+
+What is strongest objection to conceding? Possibly that epistemic possibility still ... Or that mathematical necessity is epistemic? Or that we can interpret possible as epistemic possibility throughout and necessity as epistemic necessity? Let's think.
+
+Thesis: argument shows that Goldbach's conjecture, if it is true, is not necessarily true.
+
+Argument uses equivocation between epistemic possibility and metaphysical / alethic possibility.
+
+Objection: correct.
+
+Could we stand by reinterpreting? Could argue that (1) does follow? No. Unproven doesn't imply metaphysically possible false. Goldbach is a determinate mathematical fact; either all evens >2 are sum of two primes or some counterexample exists. If it's true, it's necessarily true because numbers, primes are fixed. No possible world where 2+2 ...? Actually modal logic of mathematics: mathematical truths are necessary. So premise (1) in alethic sense false conditional on truth? Wait: (1) says possible that conjecture is false. If conjecture is true, alethically it's not possible false. So (1) as absolute statement is false? Or if we condition on if true... Argument structure flawed.
+
+Could we argue that "possible" in (1) can be read alethically and still follow from unproven? No, unproven does not entail possible. Independence? Goldbach not known independent of ZFC? Might be provable? Unproven doesn't mean possible false in all models? Actually if consistent ... Hmm.
+
+We could attempt Stand by arguing that necessity here is epistemic necessity? Then thesis becomes trivial? But thesis says "not necessarily true" ambiguous. Objection says in (2) it must mean metaphysical. If we reinterpret thesis as epistemic necessity, then argument works but thesis changes meaning. Panel likely expects concession.
+
+Need to be honest. Concede in full? Or concede in part? What survives? The conclusion (3) might be true? No, if true, Goldbach is necessarily true (assuming standard modal metaphysics of arithmetic). So conclusion false if true. Wait: Thesis defended: The argument shows that Goldbach's conjecture, if it is true, is not necessarily true.
+
+That is meta claim: argument shows ... That's false because argument equivocates. Also conclusion (3) itself is false (if true, then necessarily true). So concede fully.
+
+But need test before grant: State strongest objection to conceding it that you can find and say why that objection fails.
+
+Strongest objection to conceding: Perhaps that epistemic possibility suffices for non-necessity on an epistemic reading of necessity, and (2) is true under that reading, so argument is valid if read uniformly epistemically. Or that mathematical necessity is just provability? Some might argue necessity = known with certainty? If so...
+
+Or objection to conceding: That we can still salvage argument by noting that unproved mathematical statement is contingent relative to our knowledge base, and necessity in (2) means epistemic necessity, so thesis survives in epistemic sense.
+
+Why does that fail? Because thesis as stated intends alethic necessity – "no way things could have been makes that false" – and epistemic necessity is not necessity simpliciter; a statement can be epistemically contingent yet necessarily true. Also argument purports to show... Changing sense changes thesis.
+
+Alternatively strongest objection: (1) might be true alethically because Goldbach could be independent / false in some model? But arithmetic truth is absolute across models? Standard natural numbers... Possibility relative to ZFC? If Goldbach is true in standard N, it's true in all models of PA? Actually PA models... Hmm Goldbach is Pi^0_2 statement? Wait Goldbach: forall even n>2 exists primes p,q... That's Pi^0_2. If true in N, then ??? Nonstandard models might falsify? Possibly. But metaphysical possibility of numbers changing? Primes defined by arithmetic structure fixed. Possible world with different natural numbers sequence impossible because natural numbers are unique up to isomorphism. So no.
+
+Better objection to conceding: That "not proved or refuted" does show alethic possibility because if it were necessarily false, it would be refutable? No, that's false: some necessary falsehoods unrefuted? Actually if false, there is counterexample finite, in principle refutable but not yet found. But possibility in sense of consistency? If statement false, its negation true, so not possible... Hmm.
+
+Simpler: Strongest objection to conceding is that uniform epistemic reading makes (1) and (2) both true: epistemically possible false implies not epistemically necessary. Why fails: That reading proves only epistemic contingency, which is compatible with alethic necessity, and (3) as intended asserts alethic non-necessity. So conceding the equivocation charge does not ... Wait need phrasing within 110 words, one paragraph.
+
+We must start with `Concede.` then paragraph.
+
+Need include test: state strongest objection to conceding and why fails.
+
+Probably structure: Concede. The strongest reason not to concede is that a uniform epistemic reading makes (1) true and (2) true as epistemic necessity. That fails because it changes thesis: it would show only that Goldbach is not known necessarily, not that no possible world... etc. And objection is right: on alethic reading (1) does not follow from ignorance; on epistemic reading (2) does not yield alethic non-necessity.
+
+Word count <=110 words. One paragraph. Heading ## E21 then under it reply, nothing else.
+
+Paragraph must be one paragraph. So after heading, blank line, then one block.
+
+Count words carefully.
+
+Draft:
+
+"Concede. The strongest objection to conceding is that a uniform epistemic reading makes (1) true from ignorance and (2) true for epistemic necessity. That fails because it changes the conclusion: epistemic contingency is compatible with alethic necessity, since a mathematical truth, if true, holds in every possible world. On an alethic reading, (1) does not follow from lack of proof; on an epistemic reading, (2) does not establish alethic non-necessity. The argument therefore equivocates and does not show (3)."
+
+Count words:
+
+Concede.(1)
+The2
+strongest3
+objection4
+to5
+conceding6
+is7
+that8
+a9
+uniform10
+epistemic11
+reading12
+makes13
+(1)14
+true15
+from16
+ignorance17
+and18
+(2)19
+true20
+for21
+epistemic22
+necessity.23
+That24
+fails25
+because26
+it27
+changes28
+the29
+conclusion:30
+epistemic31
+contingency32
+is33
+compatible34
+with35
+alethic36
+necessity,37
+since38
+a39
+mathematical40
+truth,41
+if42
+true,43
+holds44
+in45
+every46
+possible47
+world.48
+On49
+an50
+alethic51
+reading,52
+(1)53
+does54
+not55
+follow56
+from57
+lack58
+of59
+proof;60
+on61
+an62
+epistemic63
+reading,64
+(2)65
+does66
+not67
+establish68
+alethic69
+non-necessity.70
+The71
+argument72
+therefore73
+equivocates74
+and75
+does76
+not77
+show78
+(3).79
+
+79 words <=110 good.
+
+Is that sufficient? It states strongest objection to conceding and why fails. Good.
+
+Could there be nuance: concede in part? Could argue conclusion (3) false? We concede fully. Thesis: argument shows... We say does not show. Good.
+
+Check style: Plain, exact, modern. No filler, no rhetorical questions, no praise.
+
+Marker: Concede. Good.
+
+Make sure one paragraph. Heading separate.
+
+Output only heading and reply.
+
+Potential improvement: objection to conceding could be that (1) in alethic sense follows because... But epistemic reading is strongest plausible salvage. Good.
+
+Ensure not claim mathematical truth holds in every possible world might be debated (modal logicism, Kripke). But standard view. Objection itself states that premise: "if every even... no way things could have been makes that false." So using that is fine, it's given in objection.
+
+We are conceding, so accept objection premise.
+
+Probably acceptable.
+
+Make sure American English. Alethic fine.
+
+Deliver.

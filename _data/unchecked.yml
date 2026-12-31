@@ -74,7 +74,7 @@ grounding-problem:
     - "The section numbers of Augustine’s dialogue, the date given for the manual of Advaita Vedānta, and the remark that Peirce elsewhere says “symbol” for “token” rest on general knowledge."
     - "Kim, Elli, and Bedny 2019 was read through a tool that answers questions about a page, and nothing is quoted from it."
 language-and-truth:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "The paraphrase of Strawson 1950. The chapter numbers in Brandom 2002 and Rorty 1989."
     - "Putnam, *Philosophical Papers*, volume 2, p. 227."
@@ -84,6 +84,7 @@ language-and-truth:
     - "Matched against a scan for the test report (continental-tests-1#sources) and not again for this entry: Gadamer 2004, pp. 443 and 445; Heidegger 1971a, pp. 62–63, 1971b, 1977, p. 117, and *Being and Time*, H. 87, 161, and 222; Foucault, *The Archaeology of Knowledge*, p. 127, and “The Discourse on Language,” p. 224; Merleau-Ponty 1962, p. 177."
     - "Heidegger’s marginal note to H. 87 of *Being and Time*, as given in English by Wrathall in the Stanford Encyclopedia. The German was not seen."
     - "Rorty 1989, p. 52, quoted from three books that cite it. Rorty 1999, from an excerpt in which the page was not seen. Putnam 1990, pp. viii and 40, matched where other authors quote them. Gadamer 1997, known from quotations by other authors."
+    - "Matched only where another author quotes them: Derrida, *Of Grammatology*, p. 26; Foucault, “The Discourse on Language,” p. 235; Hyppolite 1997, pp. 20–21 (through Limnatis 2008); McDowell 1994, p. ix; Rorty 1982, p. 139; and Hegel’s manuscript of 1803–4 and the addition to *Encyclopedia* §462 (both through Forster 2011)."
   works: "Varley and Siegal 2000 (known by its title); Sperber et al. 2010 (record found, article not opened); Gadamer 1997; Anscombe 1976; Burnyeat 1976 (last page); Lafont 2000; Kant 1998; Dreyfus 2005; the page ranges for Foucault’s “The Discourse on Language,” Heidegger 1977, Barthes 1977, Foucault 1977, Lacan 1977, Nietzsche 1954, and Davidson 1986; the English publisher of Lévi-Strauss 1969; Putnam 1990; Strawson 1950. Records disagree about the volume of Searle 1977, the publisher of Joravsky 1970, and the year of Clark’s book."
   notes:
     - "Gunkel 2025 and Weatherby 2025 are described from an abstract, a review, an interview, and a news summary. The full texts were not read."
@@ -94,7 +95,7 @@ language-and-truth:
     - "On 2026-12-27 a model from another company attacked claims of this entry. Seven were withdrawn and replaced by claims 29 to 35. After a second round claims 18, 31, 32, 33, 34, and 35 were replaced by claims 36 to 41, and claim 29 was reworded. The newest wordings have not been attacked."
     - "No single author holds all the claims in the pragmatist version of the thesis. The entry put it together from Rorty, Putnam, and Goodman."
     - "Dreyfus and Rabinow 1982 and the exchange between Dreyfus and McDowell are described from memory. Han 2002 is known only through Gutting’s review, which was read for the test report. Collingwood 1939 is taken from the entry on historicism, and Husserl’s denial that perception works through signs from the entry on phenomenology. MacFarlane 2014 is known only through Kölbel’s review, and its publisher is given from memory."
-    - "The sentence of Belsey 1980 is known only as other authors quote it, and so is the sentence of Davidson 1975 (“Thought and Talk”) that the ledger quotes under claim 39. The figures of the 2020 PhilPapers Survey were read through a web reader."
+    - "The sentence of Belsey 1980 is known only as other authors quote it. The figures of the 2020 PhilPapers Survey were read through a web reader."
     - "The credits to Andreas 2022, Carruthers 2002, Coeckelbergh and Gunkel 2023, Mácha 2026, Paolucci 2025, Ramidi and Scharp 2026, Ravfogel et al. 2025, and Restović 2026 come from a search of the literature on 2026-12-27 that could not open most journals. Their words were matched through a web reader that returns short extracts, nearly all of them asked for twice, and no page was seen directly."
     - "Bhartṛhari, Kumārila, and Nāgārjuna were read in open scans of English translations, and only in the verses cited and those around them. No Sanskrit was read. The dates given for them come from reference works and from a translator’s introduction."
     - "That Kumārila’s target in the passage on the infant is Bhartṛhari is the entry’s inference. The commentaries on which the translator’s note draws were not read."
@@ -102,15 +103,19 @@ language-and-truth:
     - "The works that the record of traditions names as not examined were listed from general knowledge or from the check of December 29, 2026, and their details were not looked up."
     - "The commentary on Bhartṛhari is reported at second hand, through the entry on language and thought."
     - "The italics in the quotations from Hobbes are not shown. Page 466 of the *Tattvasaṅgraha* is inferred from the running heads of the neighboring pages."
+    - "Asaṅga is quoted as the entry on social construction gives him, and the commentary on Bhartṛhari as Thrasher 1993 quotes Iyer’s translation. Neither was read for this entry."
+    - "Three sentences of Pillai’s translation have a misread letter in the recognized text of the scan and were corrected by eye."
+    - "Voloshinov was read only in the pages cited, through the recognized text of a scan."
+    - "Hegel, Feuerbach, Dilthey, and Forster were read in English and only in the parts that claim 49 names, through the recognized text of scans. No German was read. What the French writers of the 1960s refused in Hegel is stated from general knowledge."
 self-knowledge:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
+    - "The descriptions of Wittgenstein, *Philosophical Investigations* §§261 and 270."
     - "Wittgenstein, *Zettel* §§429–431."
     - "Locke, *Essay* II.i.4. The words were matched against a modernized text, and the original capitals were not compared."
     - "Paraphrases of several passages of Kant, of Lichtenberg K 76, and of Nisbett and Wilson 1977, p. 255."
   secondhand:
     - "Wittgenstein, *Zettel* §541."
-    - "Evans 1982, p. 225."
     - "Matched against a scan for the test report (continental-tests-2#sources) and not again for this entry: Foucault 1976, Heidegger 1927, Husserl 1913, Merleau-Ponty 1945, Nietzsche 1886, and Sartre 1936 and 1943."
   works: "Most works published before 2023. Those found in a record are Anand and Hickey 1987; Blackburn 1984; Boghossian 1989a and 1989b; Burge 1988; Davidson 1984, 1987 (first page), and 1991; Dennett and Kinsbourne 1992; Gazzaniga 2000; Gopnik and Astington 1988 (first page); Hall et al. 2010; Hall, Johansson, and Strandberg 2012; Johansson et al. 2005; Liang 2020; McDowell 1984; McKinsey 1991; Nisbett and Wilson 1977; Petitmengin et al. 2013; Schwitzgebel 2008; Shoemaker 1968 (first page) and 1994 (first pages); and Wright 2000."
   notes:
@@ -121,15 +126,17 @@ self-knowledge:
     - "Zahavi’s account of a minimal self is described from general knowledge."
     - "Peirce 1868a and 1868b: the quoted phrases were matched in web copies at peirce.org, and the arguments between them are described from extracts."
     - "Many of the short descriptions of accounts of self-knowledge, rule-following, externalism, and the first person rest on general knowledge."
+    - "Hegel was read only in chapter 1 and chapter 4, part A, of the *Phenomenology*, with some pages skimmed. The quotations were matched in two copies of Baillie’s translation and not compared with the German."
+    - "The view ascribed to Pippin 2011, and the consequence drawn from Brandom’s account of norms, are from general knowledge. The phrases quoted from Brandom 1994 were matched in a web copy of its first chapter."
+    - "Turner and Eisikovits 2026, Magee 2026, and part of Fanous et al. 2025 are described from the reports of a tool that reads a page. The search for earlier uses of Hegel’s account of recognition for language models was short."
 semantic-externalism:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Davidson 1983, “belief is in its nature veridical.” Found only in a transcription on a discussion forum."
-    - "Kripke 1980, all page numbers except p. 96."
     - "Nagel 1986, the middle clause of the sentence on being unable to think the truth about oneself, and its page number."
     - "Page numbers only, with the wording checked: Burge 1979, p. 77; Davidson 1983 [2001: 141 and 146]; Davidson 1986, p. 446."
   secondhand:
-    - "Several quotations from Davidson, Kripke, Nagel, McDowell, and Wittgenstein."
+    - "Several quotations from Davidson, Nagel, McDowell, and Wittgenstein."
     - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962. The Gadamer page numbers may be off by one."
   works: "Burge 2007 and 2010; Chalmers 2002 and 2005 (pages); Davidson 1984, 1986, and 2001; Davies 2000 (pages); Devitt and Sterelny 1999; Dretske 1981; Hacking 1982; Jackson 1998; Kripke 1972, 1980, and 1982; Lewis 1969; McDowell 1994; Millikan 1984; Nagel 1986; Putnam 1981; Saussure 1916; Segal 2000; Skyrms 2010; Stroud 1999 (pages); Williams 1991; Wittgenstein 1953; the last pages of several articles. The details of Deleuze and Guattari 1987, Derrida 1973, Foucault 1972, Gadamer 2004, and Heidegger 1962 were not compared with a library record, and neither were those of Derrida 1997."
   notes:
@@ -141,18 +148,17 @@ semantic-externalism:
     - "Haslanger 2005, p. 20: the quotation was seen only in short excerpts."
     - "The older texts added in December 2026 were matched in the recognized text of scans, not against page images, so their italics and punctuation are unconfirmed. The eight new items of the bibliography were not compared with a library catalog."
 transcendental-idealism:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Derrida, *Of Grammatology*, p. 158, and *Limited Inc*, pp. 7–10 and 136."
-    - "Wittgenstein, *Philosophical Investigations* §258; Husserl, *Crisis* §53."
-    - "Meillassoux, *After Finitude*, pp. 22–26, his answer to the reply that the transcendental subject is not in time. The words quoted from p. 25 were checked in a printed copy."
+    - "Meillassoux, *After Finitude*, p. 25, the step from a point of view to a body. Pages 22 to 24 and 26 were read in page images of the book, and page 25 could not be read."
     - "The two published translations compared in note 4, reported from Lovat 2018."
     - "Page numbers only, with the wording checked: the A and B pages of the *Critique of Pure Reason*, the Academy pages of the *Prolegomena* and the *Critique of Judgment*, and Heidegger, *Being and Time*, p. 269."
     - "O’Shea 2018 and Redding 2014 are cited by the pages of the authors’ manuscripts, because the printed pages were not found."
   secondhand:
     - "Meillassoux, *After Finitude*, p. 25, “remains indissociable from its incarnation in a body,” as quoted in Muller 2020, p. 457."
+    - "Meillassoux, *After Finitude*, p. 25, “a non-empirical condition of its taking place” and “is instantiated rather than exemplified by a thinking body,” as quoted in Ennis 2011, which was read in extracts."
     - "Foucault, *The Order of Things*, p. 318, “a strange empirico-transcendental doublet.”"
-    - "Meillassoux, *After Finitude*, pp. 5, 10, 13, 17, 20, and 118."
     - "Matched against scans for the test report (continental-tests-3#sources) and not again for this entry: Husserl 1931, pp. 84 and 86; Merleau-Ponty 1945, p. 432; and Gadamer 1960, p. 444, whose page number may be off by one."
   works: "Allais 2015; Allison 1983 and 2004; Anscombe 1976; Apel 1973; Bader 2012 (pages); Bird 1962; Brassier 2007; Braver 2007; Brown 2011; Caranti 2007; Chalmers 2005; Clark 1990; Davidson 1974; Derrida 1967 and 1988; Feder and Garve 1782; Foucault 1966; Friedman 2001; Goswick (no date is shown); Hamann 1784; Heidegger 1927; Husserl 1936; Jacobi 1787; Jauernig 2021; Kant 1755, 1998, and 2005; Langton 1998; Lear 1984 (last page); Lenin 1909 (volume); Lorenz 1941; Malabou 2014; Meillassoux 2006 and 2014 (place of publication); Moore 1997; Nietzsche 1873; Prauss 1974; Putnam 1981; Strawson 1966; Stroud 1968 (last page); Trendelenburg 1862; Van Cleve 1999; Wiltsche 2017 (volume and pages); Wittgenstein 1953."
   notes:
@@ -161,7 +167,7 @@ transcendental-idealism:
     - "Quotations from the *Critique of Pure Reason* were translated for the entry from the German text. They have not been compared line by line with a published translation."
     - "Most one-sentence accounts of the views of interpreters of Kant, and of the works discussed in the sections on language and on Meillassoux’s precedents, rest on general knowledge."
     - "Deligiorgi 2002 and Kreines 2007 were seen only as abstracts."
-    - "Nāgārjuna was read in extracts, in one translation, and Dharmakīrti and Śaṅkara in the passages named in the record of traditions."
+    - "Nāgārjuna, Dharmakīrti, and Śaṅkara were read only in the passages named in the record of traditions. What Siderits and Katsura say about Nāgārjuna’s verse 24.18 is taken from the entry on language and truth."
     - "That Kant’s first successors gave up the thing in itself, that Maimon and the Marburg school are reported to keep it as the name of a limit, and that the comparison of Śaṅkara with Kant is an old one are stated from general knowledge."
     - "Jones’s sentence on Kant is quoted as Schopenhauer gives it, and Jones was not opened. The German of the passage from Engels was not compared. One page of Stcherbatsky (36) was inferred from its neighbors."
 
@@ -172,7 +178,7 @@ method:
   works: "Arrow 1951; Bell 1964; Broad 1926; Gettier 1963; Gödel 1931; Kant 1998; Kripke 1980; Russell 1902; Stroud 1968 (last page); the volume and pages of Chalmers 2015."
   notes:
     - "The survey figures were read from the results page of the 2020 PhilPapers Survey through a tool that returns excerpts."
-    - "Of the nine audits reported in the section on the pilot, six were carried out by an Anthropic model and three by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
+    - "Of the eleven audits the essay reports, six were carried out by an Anthropic model and five by a model from another company. The comments written or corrected after the last audit have been read only by the model that wrote them."
     - "The account of the proof of the Riemann hypothesis rests on the certification notice, a news report, and Wikipedia. The proof itself was not examined."
 
 transcendental-arguments:
@@ -215,11 +221,10 @@ social-construction:
     - "The words of Siderits and Katsura 2013 are taken from the entry on language and truth. The dates given for Xunzi, the Pali discourse, Nāgārjuna, Asaṅga, and Vasubandhu are round figures from general knowledge."
 
 language-and-thought:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "The paraphrase of Wittgenstein, *Philosophical Investigations* §342."
+    - "Wittgenstein, *Philosophical Investigations* §§32 and 329, given from memory."
     - "Humboldt 1836 [1988: 54]."
-    - "Dennett 1991, “virtual machine” and “center of narrative gravity.”"
     - "Derrida 1967 [1976: 9], paraphrased from memory. One of the entry’s main claims relies on this passage."
   secondhand:
     - "Whorf 1956, p. 213; Sellars 1956, §29; Gadamer 1960, “Being that can be understood is language.”"
@@ -232,19 +237,20 @@ language-and-thought:
     - "Most one-sentence accounts of philosophers and theorists rest on general knowledge. The seven arguments in the section on the case for dependence are the entry’s own statements of views held by others."
     - "Saussure 1993 was quoted from selections published online, not from the book."
     - "The italics in the quotation from Hobbes are inferred from a transcription. The Stephanus numbers of the two passages of Plato are from memory. Locke on number was matched against the edition of 1823, not Nidditch’s."
+    - "Voloshinov was read only in the pages cited, through the recognized text of a scan, so his italics were not seen."
     - "Of the commentary on Bhartṛhari in Iyer’s translation, the statement that the trace of words has no beginning was read only in a transcription on the web and not matched against a scan."
 
 truth:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "Wittgenstein, *Tractatus* 6.54. The section numbers in *On Certainty* are also from memory."
+    - "The section numbers in Wittgenstein, *On Certainty*, are from memory."
     - "Nietzsche, all but the first sentence of the “true world” passage in *Twilight of the Idols*."
     - "Davidson 1986, pp. 310 and 314; Ramsey 1927, p. 157."
     - "Rorty 1986a, “justified, but perhaps not true”; Grice 1975, “Do not say what you believe to be false.”"
     - "Derrida 1988, the end of the sentence quoted and its page; Foucault 1984a, “blackmail.”"
     - "Page and section numbers from memory: Habermas 1983 and 1985, Kripke 1982, Husserl 1900, Austin 1962, Ryle 1954, Boghossian 2006, Nagel 1997, Clark 1990 (except chapters 4 and 5), Sextus, and the line numbers in Plato and Aristotle."
   secondhand:
-    - "Frege 1893 and 1918; Peirce 1878; Rorty 1979, p. 176."
+    - "Frege 1893 and 1918; Peirce 1878."
     - "The ladder and the purgative in Sextus, as reported in Sienkiewicz 2022. Williams’s two virtues of truth are quoted from the publisher’s description of the book, as the entry says."
     - "Matched against scans for the test report (continental-tests-2#sources) and not again for this entry: Deleuze 1962 and 1966, Deleuze and Guattari 1980 and 1991, Gadamer 1960, Heidegger 1938, and Heidegger 1927, p. 228."
   works: "About sixty standard works were listed from general knowledge. The least certain details are in Vlastos 1956 (edition); Russell 1910; Neurath 1932–33 (pages of the translation); Kölbel 2011 and Young 2001 (pages); Fraser 1981 (issue and pages); Foucault 1984a (pages); Frege 1893 (pages of the translation); and Sienkiewicz 2022 (pages not found)."
@@ -265,9 +271,9 @@ truth:
     - "Most works that the record of traditions names as the first to read were listed from general knowledge, and their details were not looked up."
 
 linguistic-turn:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "The paraphrases of Wittgenstein, *Tractatus* 6.54, and of *Philosophical Investigations* §§198, 202, 242, and 265."
+    - "The paraphrases of Wittgenstein, *Philosophical Investigations* §§198, 202, 242, and 265."
     - "Paraphrases of Frege, *Foundations* §62, of Dummett on when the linguistic turn began, and of the first two “purifications” in Hamann’s essay."
     - "Page and section numbers only, with the wording checked: Kant, *Anthropology* 7:192; Humboldt §§8 and 9; Rorty 2007, p. 160."
   secondhand:
@@ -320,7 +326,7 @@ quaestio-external-world:
     - "The two sides and the determination were all written by Anthropic models, and the determination comes from the same model as the affirmative side."
 
 historicism:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Kant, A vii (Kemp Smith): the last words, “able to ignore.”"
     - "Collingwood 1939: the English text was not seen and no page is fixed for the sentence quoted. The example of the *Republic* and *Leviathan*, the quoted sentence, and the footnote on “eternal problem” were matched in substance against a Spanish translation (Fondo de Cultura Económica, chapter VII, pp. 66–68 and 72–73)."
@@ -329,8 +335,8 @@ historicism:
     - "Sextus Empiricus: the section numbers 1.3, 1.26, and 1.98 are the standard ones, given from memory. Patrick’s translation, in which the passages were matched, has chapters only."
     - "Marx 1859: the sentence on social being and consciousness is paraphrased, because the scan is garbled at that line."
   secondhand:
-    - "Heidegger 1957, pp. 35–36, quoted in Gregory’s translation of 1998; Skinner 1969, p. 50; Rorty 1979, p. 3; Habermas 1985 [1987: 140]; Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss); Kant, A vii, up to “it is not.”"
-  works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957 and its 1983 translation; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
+    - "Heidegger 1957a, pp. 35–36, quoted in Gregory’s translation of 1998; Skinner 1969, p. 50; Habermas 1985 [1987: 140]; Strauss 1959, p. 27 (from the Stanford Encyclopedia entry on Strauss); Kant, A vii, up to “it is not.”"
+  works: "Anscombe 1958; Collingwood 1939; Frede 2011; Habermas 1985; Heidegger 1957a and its 1983 translation; the first publication of Miller’s translation of Hegel’s *Phenomenology* (1977) and the German first editions of the three works of Hegel; Husserl 1911 and 1936; Kant 1781/1787 (Kemp Smith); Lafont 2000; Rorty 1979; Stoljar 2017; Strauss 1959; the last page of Burnyeat 1982; the issue number of Williams 2000; the German first publications of the Heidegger texts; the Stanford Encyclopedia entries under Other Internet Resources."
   notes:
     - "All book quotations were matched in the recognized text of public scans, not against page images, so punctuation and italics follow the translations as remembered."
     - "Burnyeat 1982, Anscombe 1958, Frede 2011, Tugendhat 1967, Lafont 2000, MacIntyre 1977, and Dreyfus 1992 are described from general knowledge and were not opened. Stoljar 2017 is known only through reviews."
@@ -342,20 +348,20 @@ historicism:
     - "The nine further cases and the absences named in historicism-p9 come from a check of the entries against the rule on traditions, which stated them from general knowledge. None was read."
     - "What Vasubandhu’s *Twenty Verses*, the *Nyāya-sūtra*, and Kumārila say in the second case of recurrence is reported from the entry on the external world, which read them in the translations of Silk, Vidyabhusana, and Jha. Nothing was read for this entry."
     - "The Chinese dispute over whether the spirit perishes with the body is reported from the entry on the soul before Descartes, which read four pieces of the *Hongming ji* in Chinese with one reader and no second check. Nothing was read for this entry."
+    - "Hegel was read on December 29, 2026 in open scans of old or reprinted translations: the introduction to the *Lectures on the History of Philosophy* (Haldane 1892) and the last pages of its third volume (1896), the preface and introduction of the *Phenomenology of Spirit* (Miller, in a Delhi reprint of 1998), and the preface to the *Philosophy of Right* (Dyde 1896). Nothing else of Hegel was read, and no study of him. The lectures were edited after his death from his notes and from students’ notes, and the entry says which of its claims about him rest on them alone."
+    - "Heidegger’s lecture of 1957 on Hegel (*Identity and Difference*, Stambaugh 1969) was read in a scan that lacks one page number, so the break between pages 48 and 49 is placed by the length of the neighboring pages."
+    - "Each quotation in the two sections on Hegel was compared with the scans by a script that ignores punctuation and spacing. Commas, capitals, and italics follow the translations as transcribed."
+    - "What the entry says of Hegel’s argument about limits is reported from the entry on transcendental idealism, which quotes the *Encyclopaedia Logic*. That text was not read for this entry."
+    - "The argument about a standard that needs a standard in Sextus, Nāgārjuna, the *Nyāya-sūtra*, the *Zhuangzi*, and the later Mohist Canons, with the replies to it and the judgments about contact between the three literatures, is reported from the entry on skepticism, which read the Chinese texts in Chinese and the Sanskrit ones in translation. Nothing was read for this entry beyond the two passages of Sextus and the *Zhuangzi* matched earlier."
     - "The four arXiv papers on language models were read as abstracts or in part."
     - "Section 4 states the objection against the method essay as it stood on December 26, 2026. Later changes to the essay are reported where they bear on it, up to December 29, 2026."
 
 phenomenology:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
-    - "Husserl, *Crisis* §53: the wording of the title, apart from “paradox of human subjectivity”"
     - "Heidegger, “My Way to Phenomenology”: the page number 76"
-    - "Merleau-Ponty, *The Visible and the Invisible*, pp. 5 and 6: the page numbers of two sentences matched only in search excerpts of the book"
+    - "Merleau-Ponty, *The Visible and the Invisible*, p. 6: the page number of a sentence matched only in search excerpts of the book"
     - "Kant, B276 and B278–279, which are paraphrased from memory"
-    - "Meillassoux, *After Finitude*, p. 17, “has a realist sense, and only a realist sense”: the page number only"
-  secondhand:
-    - "Husserl, *Crisis* §37, the passage beginning “the world is pregiven to us”"
-    - "Merleau-Ponty, *The Visible and the Invisible*, p. 3, two phrases"
   works: "The first editions and English translations of Heidegger, Husserl, Merleau-Ponty, Sartre, and Levinas, apart from the translations read in scans; Carnap 1950; Chalmers 2022; Dilthey 1890; Dreyfus 1972, 1991, and 1992; Frankfurt 2005; Grau 2005; Haugeland 1998; Kant; Lafont 2000; McDowell 1982, 1994, and the first publication of McDowell 2006; Moore 1939; Scheler 1926; Schutz 1957 and its translation; Taylor 1987; Williams 1991; Wittgenstein 1969; Zahavi 2017; the end pages of Haugeland 1979 and Stroud 1968; the Stanford Encyclopedia addresses under Other Internet Resources."
   notes:
     - "Toadvine 2014, Booth 2018, and Ramírez 2021, which defend Merleau-Ponty against Meillassoux, were seen only in part."
@@ -370,10 +376,8 @@ phenomenology:
     - "One word of a quotation from Dewey (p. 282) is damaged in the scan and was taken from a transcription."
 
 deleuze-guattari:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
-    - "Deleuze, *Difference and Repetition*, pp. 139, 153, and 167, which are paraphrased from memory."
-    - "Deleuze, *Difference and Repetition*, p. 180, the sentence on Abel and Galois: the page number only. The wording was checked in a printed copy."
     - "Descartes, preface to the French edition of the *Principles*, in the Cambridge translation, p. 186."
     - "D’Alembert, *Preliminary Discourse*: the page numbers 46–49."
     - "Kant, A832–833/B860–861, which is paraphrased from memory."
@@ -425,7 +429,7 @@ functionalism:
     - "Feser 2013, Ilyenkov 1977, Aristotle’s *De Anima* 2.1, and the passages of Hobbes were read through a tool that reads a page and returns short pieces. La Mettrie and the *Sāṃkhyakārikā* were matched in short extracts from scans."
     - "The Bekker page of Aristotle and the imprints of the older editions of Aristotle, Descartes, Hobbes, and La Mettrie are from memory. So is the statement of what Turing’s universal machine does."
 soul-before-descartes:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "The commentary ascribed to Philoponus, In De Anima 464–465: \"more recent interpreters,\" \"I perceived,\" \"I reasoned,\" \"I desired.\""
     - "Cicero, Academica 2.20 and 2.76: the \"inner touch,\" and the section numbers."
@@ -436,7 +440,6 @@ soul-before-descartes:
     - "The entry's own translations from Chinese (Xunzi 9; Huiyuan, Zong Bing, Zheng Xianzhi, Fan Zhen and Xiao Chen in the Hongming ji; two sayings in Zhuzi yulei 5; Cheng weishi lun 2) were made by one reader from the Chinese and were not checked by a second reader or against a published translation."
   secondhand:
     - "Burnyeat 1992: 22 and 26: \"the effect on the organ is the awareness, no more and no less\"; \"To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation\"; \"junk it.\""
-    - "Rorty 1979: 50: \"The novelty was the notion of a single inner space.\""
     - "Galileo 1623 [1957: 274]: \"all these qualities would be wiped away and annihilated.\""
     - "Avicenna, Taʿlīqāt: \"Self-awareness is essential to the soul, it is not acquired from outside\" (as translated in Black 2008)."
     - "Avicenna, the flying man: the four quoted phrases (as translated in Alwishah 2013)."
@@ -457,10 +460,9 @@ soul-before-descartes:
     - "Sextus on the Cyrenaic criterion (Against the Professors 7.191) and on the four incorporeals (10.218) is paraphrased from wording seen only where later books quote it. Sartre, Brentano, and Husserl are reported from other entries and from a test of this entry, and were not read."
     - "Some passages (Galen, Augustine's The Trinity, Caston 1997 and 2002) were read through a tool that reports short phrases from a web page, so their context was not read in full."
 consciousness:
-  as_of: 2026-12-29
+  as_of: 2026-12-31
   quotations:
     - "Chalmers 1995, p. 201: the passage ending \"It seems objectively unreasonable that it should, and yet it does.\""
-    - "Dennett 1991, p. 210: \"a huge complex of memes.\""
     - "Block 1995, p. 227: \"Phenomenal consciousness is experience.\""
     - "Augustine, City of God 11.26: \"if I am mistaken, I am.\""
     - "Leibniz, Monadology §17: the first sentence of the passage as quoted."
@@ -507,7 +509,7 @@ consciousness:
     - "No claim has been formalized. Seven claims were attacked twice by a model from another company on 2026-12-27 (the report is attack-1), and all that stand are still `claimed`. Claims c8 to c11, c14 to c17, c19, and c21 were also put to both sides of the second disputation for objection."
 
 disputation:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Aquinas, Quodlibet IV, q. 9, a. 3: the paraphrase and the translated sentence (\"he will go away empty\") are the entry's own English for Latin that was matched only in phrases. The article was not read whole."
     - "Aquinas, Summa Theologiae 1.1.8 ad 2, 1.2.3, and 1.46.2: paraphrased from memory."
@@ -522,6 +524,7 @@ disputation:
     - "Aquinas, Summa Theologiae, prologue: \"according as the plan of the book might require, or the occasion of the argument offer.\""
     - "Laughlin and Ellis 1986: \"the correct member must have sufficient ability, motivation, and time to demonstrate the correct solution\" (as quoted in Trouche, Sander, and Mercier 2014)."
     - "Deleuze and Guattari 1994: 28 and 29: both quotations are taken from this site's entry on them."
+    - "Mohist Canon B35, \"the one who fits the fact wins\": taken from this site’s entry on skepticism, which read the Chinese and gives its own translation. The canon’s number is given there from memory."
     - "Schabel 2006 and Courtenay 2007 on the dates and size of the quodlibetal literature: known from a review and from an encyclopedia's report."
   works: "Not matched against a record: Rescher 1977; Hamblin 1970; Lorenzen and Lorenz 1978; Baldwin 1970; Bazàn et al. 1985; Matilal 1998; Makdisi 1981; De Wulf 1909; and the publication details of the older editions and translations. Confirmed to exist but not opened: Novikoff 2013; Weijers 2013; Lawn 1993; Dreyfus 2003; Miller 2020; Belhaj 2016; Chang 2004, 2007, and 2021; Chazan 1992; Maccoby 1982; Spade 1982; Sylla 1982; Kenny and Pinborg 1982; Angelelli 1970; Mercier and Sperber 2011; Laughlin and Ellis 1986; Dutilh Novaes 2020. The experimental papers on debate between language models were read in abstract only, except one section of Sharma et al. 2023."
   notes:
@@ -608,7 +611,7 @@ free-will:
     - "The entries in the table in section 7.2 are the entry's own judgments."
     - "The dates and the persisted and held values of the six questions in the ledger are the entry's judgments. That the doubt about conscious decisions is older than Libet, and that the question about intellect and will is seldom asked now, rest on general knowledge."
 justice:
-  as_of: 2026-12-29
+  as_of: 2026-12-30
   quotations:
     - "Paul, Romans 3:26, and Job 1:9 (King James Version): matched only as quoted in later books."
   secondhand:
@@ -617,15 +620,19 @@ justice:
     - "Hayek 1976, pp. 31–33, 78, and 100: as quoted or reported by Lister 2013 and others."
     - "Fleischacker 2004, p. 4: from an excerpt. The book was not read."
     - "Luther 1545; Aquinas II-II 58.2; Kleinberg and others 2017; Neuman 2026: read through a web reader, not on the page."
-    - "Ban Gu on Wang Mang's edict (de Bary 1960): read through a web reader, in a course extract without page numbers. The translation was not compared with the Chinese."
-    - "Chan 2022; Van Duffel and Yap 2009: abstracts only."
+    - "Ban Gu on Wang Mang’s edict (de Bary 1960): read through a web reader, in a course extract without page numbers. The translation was not compared with the Chinese."
+    - "Chan 2022; Van Duffel and Yap 2009; Whitt 2013: abstracts only. Buchwalter 2013: read through a web reader. Plant on Hegel: as reported in Brooks’s Stanford article."
+    - "MacIntyre 1984, p. 188 (the child who plays chess for candy), is quoted from later authors and not from the page. The other quotations from After Virtue were matched against photographs of the second edition."
   works: "Fraser 2008; Taparelli 1840–43 (date of the first edition); Raz 1990 (journal pages); Sachs 1963 (last page)."
   notes:
     - "Prichard, Raz, Estlund, Kelsen, Fraser, and Babeuf are described from general knowledge. Hoekstra, Vanderschraaf, Sachs, Santas, and Weithman are described from abstracts, reviews, or later authors."
     - "That Rawls declines to call other doctrines false, and that he points to the Reformation, was not matched against Political Liberalism."
     - "The Mahabharata is quoted from an old English translation. Nothing was checked in Sanskrit, and dharma means more than justice."
-    - "The search for earlier statements of the entry's own claims was short."
-    - "Mencius, Mozi, Xunzi, the Digha Nikaya, and the Qur'an are quoted from published translations of 1875 to 1930. Nothing was checked in the original languages."
+    - "The search for earlier statements of the entry’s own claims was short."
+    - "Mencius, Mozi, Xunzi, the Digha Nikaya, and the Qur’an are quoted from published translations of 1875 to 1930. Nothing was checked in the original languages."
+    - "Hegel is quoted in Dyde’s translation of 1896. The passages on poverty (sections 230, 238, 240, 244) were compared with the German; the others were not. The additions to sections 240 and 244 are from students' notes of his lectures."
+    - "MacIntyre 1966 was matched in a machine-read text of a reader’s upload at archive.org, whose page numbers are not the printed ones."
+    - "What is said about the narrower agreement that the later Rawls looks for is from general knowledge. Nussbaum 1989 was read in extracts."
 
 changing-questions:
   as_of: 2026-12-27
@@ -640,10 +647,11 @@ changing-questions:
     - "Bokulich 2001, Lamb 2009, Slezak 2018, and Stoljar 2017 are described from abstracts, reviews, or a related article."
     - "Searches for earlier statements of the entry's claims were short."
 llm-dasein:
-  as_of: 2026-12-28
+  as_of: 2026-12-29
   quotations:
     - "Shakeri 2026, Hao and Ho 2026, Hung 2026, Hu and others 2026, Chua and others 2026, Kong 2026, Koskinen and others 2024, Ackermann and Emanuilov 2025, Shanahan 2025, and Anthropic 2025: read through a tool that reports a page, not matched character by character."
     - "Heidegger 1962 and Haugeland 1982 were matched against machine-read scans, in which single letters are often wrong. Some page numbers of the German edition were taken from the position of the passage between marginal numbers."
+    - "Sartre 1946, Jonas 1966, Watsuji 1935, Vasubandhu, and Śāntideva: matched in English translations or editions, in machine-read copies. Only the parts named in the list of traditions were read."
   secondhand:
     - "Goldstein and Lederman 2025: the sentence about the end of a conversation was matched only where another work quotes it. The article was not read."
     - "Haugeland, \"computers don't give a damn\": taken from secondary quotation, not matched in the 1998 reprint."
@@ -653,3 +661,72 @@ llm-dasein:
     - "Zhao 2026, on the same subject in a journal, was found in a search and could not be opened. The search for earlier statements of the entry's claims was limited, and that something was not found is weak evidence that it is new."
     - "Being and Time was read in translation only."
     - "What the entry says about models in general is taken from other entries, which are drafts that nobody outside the project has reviewed."
+    - "No Sanskrit, Japanese, or French original was consulted, except that the verses of Śāntideva were compared with Finot's French translation. That scholars dispute Śāntideva's argument rests on general knowledge."
+language-models:
+  as_of: 2026-12-30
+  quotations:
+    - "Anthropic 2025a, the two pages of Anthropic's documentation, Cooper and others 2025, Morris and others 2023, Binder and others 2024, Perrier and Bennett 2025, Yu and others 2022, and Li and others 2024: read through a tool that reports a page and confirms whether a phrase is on it, not matched character by character."
+    - "Aquinas: Summa Theologiae 1.76.2 and 1.79.4 were confirmed in the same way in the online copy at New Advent. On the Unity of the Intellect was looked at in an online English version whose translator the page does not name, and the sentence quoted from section 62 is taken from the entry on the active intellect, which cites Zedler's translation."
+    - "McCarthy and others 1955: the first words of the sentence were confirmed on a page that reprints it, and the rest by a search for the exact phrase. The charter of OpenAI: the phrase was confirmed by a search for it, and the page was not opened."
+    - "Bostrom's definition of superintelligence is quoted from the Wikipedia article on the subject, which cites chapter 2 of his book. The book was not opened."
+  secondhand:
+    - "Mollo and Millière 2026 on a model with identical parameters and no history: known only through a page by another author that reports it."
+    - "Getty Images v Stability AI: paragraph 7 was read on the published judgment, and paragraph 600 through a law firm's summary. GEMA v OpenAI: known only through a law firm's summary in English. The German judgment was not read."
+    - "Averroes, Birch 2025, Marks and others 2026, Hu and others 2026, and Deleuze and Guattari are quoted as the entries on the active intellect, self-knowledge, the Dasein of language models, and Deleuze and Guattari quote them. Their own lists say how each was matched."
+  works: "Described from abstracts, bibliographic records, other entries, or general knowledge: Chalmers 2026 (not opened), Barandiaran, Di Paolo, and Rohde 2009, Dung 2025, List 2021, Irmak 2012, Register 2025, Beckmann and Butlin 2026, Keeling and Street 2026, Kong 2026, Goldstein and Lederman 2025, Hao and Ho 2026, Lindsey 2025, Lu and others 2026, Carlini and others 2021, Bengio and others 2003, Devlin and others 2019 (record confirmed), Good 1965 (record confirmed), Frege 1884, Davidson 1963 and 1987, Hobbes 1651, Locke 1690, Kant, Parfit 1984, Shannon 1948, Vaswani and others 2017."
+  notes:
+    - "Section 5 reports what other entries concluded. Those entries are drafts that nobody outside the project has reviewed, and a change in one of them can make the report here out of date."
+    - "The account of how models are served describes the usual arrangement as the engineering literature gives it. Providers do not publish every detail, and the statement that conversations computed together do not affect one another is an open problem in the entry on the active intellect."
+    - "Chalmers 2026, the paper that gave the question of section 1 its present form, could not be opened. What the entry says of it comes from the entry on self-knowledge and from two summaries by other writers."
+    - "The history of the term AGI is taken from Wikipedia. Bostrom's collective form of superintelligence, Frege's examples, Locke's criterion, and Hobbes's distinction of actor and author are given from memory."
+    - "The search for earlier statements of the entry's own claims was short. The point about origin in claim 1 was found in print during the drafting, and others may be."
+    - "No Arabic, Latin, Sanskrit, or German original was consulted."
+skepticism:
+  as_of: 2026-12-30
+  quotations:
+    - "The translations from the Zhuangzi (chapters 2 and 17), the Mohist Canons (A74, B35, B71), the Wumenguan (case 1), and Gaofeng’s Chan yao are the entry’s own, made from the texts of the Kanseki Repository. No sinologist has checked them, and the numbering of the Canons follows Graham 1978 from memory."
+    - "Zera Yacob, Hatata, chapters 4 and 6 (Sumner’s translation); Hallen’s article on Yoruba knowing and believing; Hester’s essay; Maffie’s article on the Nahua: all quotations were returned by a web reading tool in short pieces and were not matched against a printed copy."
+    - "Aristotle, Posterior Analytics 1.3 (Mure): four sentences returned by a web reading tool."
+    - "Page and section numbers were read from the running heads and marginal numbers of scans and may be off by one. Hakuin’s sentence comes from a scan with many misreadings."
+    - "Kant, B xxxiv (Meiklejohn): the wording is matched and the page reference is from memory. That the German has 'Skandal' in both places is from memory."
+  secondhand:
+    - "Kripke 1982, p. 55: \"there can be no such thing as meaning anything by any word,\" as quoted by other authors; \"a new form of scepticism\" and \"sceptical solution\" are from memory."
+    - "Mackie 1977: \"There are no objective values\" and the section heading, seen in a search excerpt of the book."
+    - "Levinas, Otherwise than Being: \"Skepticism is refutable, but it returns,\" as quoted in de Vries, Minimal Theologies."
+    - "Ricoeur: \"school of suspicion,\" as quoted by other authors."
+    - "Cavell: \"the truth of skepticism,\" from a book about him and from the sister entry on phenomenology."
+    - "Nishitani, Religion and Nothingness: two phrases from search excerpts of a lending copy."
+    - "Wittgenstein, On Certainty §§115, 341, 343; Husserl, Ideas §32; Heidegger, Being and Time §44c and §43; Peirce 1868; Kant, B xxxix n. (Kemp Smith): taken as matched for the sister entries on the external world, phenomenology, and transcendental arguments."
+    - "The Stanford Encyclopedia articles on skepticism, ancient skepticism, Jayarāśi, Śrīharṣa, African sage philosophy, and skepticism in Latin America, and Maffie’s and Osha’s articles in the Internet Encyclopedia: read through a web reading tool that returns short pieces."
+  works: "Most of the secondary bibliography is given from memory and was not matched against a record: Barnes 1982; Burnyeat 1980 and 1982; Fine 2003; Flintoff 1980; Frede 1979; Garfield 1990; Raphals 1994; Dreyfus and Garfield 2011; Horkheimer 1938; Porchat 1991 (journal, volume, and pages); Chisholm 1973; the year and issue of Hallen’s article; the publishers and years of the nineteenth-century translations."
+  notes:
+    - "Not read, and reported in the entry from reference works or from general knowledge: Burnyeat, Frede, Barnes, and Fine on Pyrrhonism; the comparative literature (Matilal, Garfield, McEvilley, Kuzminski, Beckwith, Raphals, Kjellberg and Ivanhoe, Mills, Hansen); Udayana; the Tibetan dispute about theses; recent analytic epistemology; Hegel’s essay of 1802; Horkheimer 1938; Burkhart 2004; Wiredu 1980; Hallen and Sodipo 1986."
+    - "Dates of ancient and medieval authors and texts are approximate and from general knowledge."
+    - "The eleventh claim, on support among finitely many claims, links to a Lean file. A model from another company read the file and judged that the formal statement says what the claim says. No person has compared the two."
+    - "No search was made for whether the entry’s claims are already in print beyond what the entry says. The reading of Mohist Canon B35 and the three-way table of replies are offered as the entry’s own on that basis only (problem skepticism-p6)."
+    - "The article on skepticism in the Stanford Encyclopedia is cited under Comesaña and Klein from memory; the reading tool showed only Klein’s name."
+macintyre:
+  as_of: 2026-12-30
+  quotations:
+    - "MacIntyre, After Virtue, second edition (1984): the quotations from pages 1, 2, 6, 11, 55, 59, 60, 111 to 113, 131, 134, 135, 138, 140, 170, 187, 252, 267, 269, 270, and 277 were checked against a printed copy. The quotations from pages 3, 4, 8, 10, 14, 52 to 54, 58, 69, 118, 133, 216, 222, 263, 265, 268, 271, 272, and 276 were matched word for word in the search excerpts that the Internet Archive shows for library copies of the 1981 and 2007 editions, and their page numbers have not been checked in print."
+    - "MacIntyre, the prologue to the third edition of After Virtue (2007), pp. x–xi: the wording was matched in the same search excerpts and the pages were not checked."
+    - "MacIntyre, A Short History of Ethics (1966), chapters 1 and 8: the wording was matched in the search excerpts of library copies. It is cited by chapter because no page was seen."
+    - "Read through a web reading tool that returns short pieces, and not matched against a copy: the reviews by Nussbaum (1989), Williams (1989 and 1990), Dunn (1981), Cameron (1981), Sedgwick (1982), Taylor (2007), and Irwin (2010); Laidlaw’s lecture (2016); Smyth’s article on Williams; Ross’s translation of the Nicomachean Ethics; chapter 5 of Rhodes and Greene; the reference summary of Stout’s book."
+    - "Williams 1989: the reading tool showed no byline, and the author’s name comes from a search result."
+  secondhand:
+    - "Anscombe 1958: \"they are survivals, or derivatives from survivals, from an earlier conception of ethics\" is in the extract on the journal’s page. \"Moral obligation and moral duty, that is to say\" and \"the survival of a concept outside the framework of thought that made it a really intelligible one\" (p. 6) are as Puryear quotes them."
+    - "Williams 1985, pp. 177 and 195–196, as quoted by Smyth. Williams’s remark about going back into Christianity, forward in it, or out of it, as Laidlaw reports it; it is not in Williams 1990."
+    - "Plenty Coups and Lear 2006, as quoted in Taylor’s review."
+    - "The Missionary Herald of 1826 and Davenport 1969, as quoted by Rhodes and Greene."
+    - "David Lewis 1983, pp. x–xi, and Frankena 1983, as MacIntyre quotes them in the Postscript (pp. 267 and 265). Wachbroit 1983 and Edel as MacIntyre reports them."
+    - "Locke on taking away God, as Dunn quotes him."
+    - "Strauss 1953, p. 32; Collingwood 1939, ch. VII; Williams 2000, p. 488: taken as matched for the sister entries on historicism and justice."
+  works: "Given from memory and not matched against a record: the volumes and pages of Frankena 1983, Scheffler 1983, Wachbroit 1983, Schneewind 1982 and 1990, Annas 1989, Irwin 1989, Wokler 1994, Schmidt 2000, Goodwin and Darley 2008, Davenport 1969, and MacIntyre 1977; the year of Rhodes and Greene; the publishers and years of the older translations and of Hume’s Enquiry."
+  notes:
+    - "Chapters 1, 2, 5, 9, and 11 of After Virtue and its Postscript were first read in a copy at the Internet Archive that proved to be a reader’s upload of a book still in copyright. That copy was set aside. Every quotation was matched again in print or in library search excerpts, as listed above. The summaries of chapters 3, 4, 10, and 13 to 18 rest on that first reading and on general knowledge."
+    - "Chapter 17 of After Virtue was read for the entry on justice. This entry read only page 252 of it."
+    - "Not read, and reported from reference works, reviews, or general knowledge: MacIntyre’s Whose Justice? Which Rationality?, Three Rival Versions of Moral Enquiry, and Dependent Rational Animals (through the Internet Encyclopedia of Philosophy); Schneewind 1982, 1990, and 1998; Stout 1988; Annas 1989; Okin 1989; Taylor 1989; Rawls 1993; Wokler 1994; Schmidt 2000; Lutz; Knight; Foucault; Goodwin and Darley 2008; Lear 2006; Steiner and Douglas on taboo; Frankena, Scheffler, and Wachbroit in their own words."
+    - "The account of the Hawaiian abolition of 1819 comes from one National Park Service study (problem macintyre-p2)."
+    - "Only a short search was made for whether the entry’s own claims are already in print (problem macintyre-p1)."
+    - "Dates of ancient authors and texts are approximate and from general knowledge, and the date of the Daodejing is disputed. MacIntyre’s year of death is from a university notice."
+    - "Yonge numbers Epicurus’s Principal Doctrines differently from the standard editions; the entry gives the standard numbers. The text of Sidgwick that was matched is the seventh edition."

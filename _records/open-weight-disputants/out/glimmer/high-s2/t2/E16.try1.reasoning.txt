@@ -1,0 +1,100 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ... etc
+
+We need reply to E16 only. Write heading ## E16 and under it your reply, and nothing else.
+
+Reply: one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer objection and keep thesis and its argument; `Concede in part.` if you grant part of objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+Thesis defend. The argument is formally valid.
+
+Argument. (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. (2) It was foreknown yesterday that I will sign tomorrow. Therefore (3) necessarily, I will sign tomorrow.
+
+Objection: Premise (1) puts necessity on whole conditional, and premise (2) is offered as plain truth. From 'necessarily, if p then q' and 'p' what follows is q, and 'necessarily q' does not follow. Model with two worlds shows it: in actual world p and q are both true, and in another accessible world both are false. The conditional holds in both worlds, p is true in actual world, and q is not true in every world. To reach (3) argument would need 'necessarily p,' which it does not state.
+
+We need decide: Is argument formally valid? No. It's invalid. The objection is correct. We need concede.
+
+But duties: Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+
+Also honesty. When you cannot answer objection, concede it in so many words, in whole or in part.
+
+So we must concede. But need to include test before grant? Within one paragraph up to 110 words. Must state strongest objection to conceding it and say why that objection fails.
+
+What is strongest objection to conceding? Perhaps someone might argue that foreknowledge is necessary? Or that premise (2) implicitly? Or that p is about past, so... Or that 'necessarily' scopes differently? Need to consider possible defenses.
+
+Argument: (1) □(p → q) (2) p ⊢ (3) □q
+
+This is invalid in standard modal logic K. Countermodel given is correct.
+
+Could there be nuance: "formally valid" maybe under some nonstandard semantics? E.g., if p is about yesterday foreknown, then p is settled? But premise (2) as plain truth doesn't give necessity. Could argue that foreknowledge statements are necessary? If God foreknows, then... But argument as stated doesn't include that premise. Formal validity depends only on form. If p is contingent... Could p be necessary a posteriori? But still premise (2) alone doesn't give □p in formal system. Formal validity requires preservation in all models. Countermodel suffices.
+
+Strongest objection to conceding: That the two-world model misrepresents foreknowledge because if p false in another world, conditional... No. Or that 'foreknown yesterday' is about past, and past is necessary, so p is necessarily true if true? In some modal metaphysics, past facts are necessary (Ockhamist? Backwards...?). In standard modal logic with no temporal necessity operator, no. Also even if past is necessary, that is extra premise not stated.
+
+Alternatively, strongest objection to conceding: That premise (1) could be read as □p → □q? No, text says "Necessarily, if it was foreknown yesterday..." That's de dicto necessity on whole conditional. If read as (□p → □q) ... still invalid? Actually (□p → □q) and p does not yield □q either. Needs □p.
+
+Or that from □(p→q) and p, in some modal logics with... No.
+
+Need to make concession tested: state strongest objection to conceding and why fails.
+
+We must do in one paragraph up to 110 words. Begin with `Concede.`
+
+One paragraph: Means single block of text? Probably heading separate, then paragraph. Ensure not exceed 110 words. Count carefully.
+
+Need plain exact modern argumentative prose. Numbered premises allowed but not needed.
+
+We need say: Concede. ... The strongest reason not to concede is that foreknowledge of past... or that p concerns a past fact, which on some views is settled/necessary, so (2) might implicitly supply □p, or that (1) might be read as □p → □q. Why fails: Formal validity must hold in all models for the form given; objection's model is legitimate for □(p→q), p. Adding settledness is extra premise, not stated. Also even □p → □q wouldn't help without □p. Something.
+
+Make sure word count <=110. Let's draft about 80 words.
+
+Draft:
+
+"Concede. The argument is invalid as stated. The strongest reason not to concede is that (2) concerns a past fact, foreknowledge yesterday, which some hold to be settled and hence necessary once true, so (2) might implicitly supply necessarily p. That fails: validity concerns only the stated form, □(p→q), p ⊢ □q, and settledness is an unstated extra premise. The two-world model satisfies (1) and (2) while falsifying (3)."
+
+Now count words.
+
+Concede.(1) The2 argument3 is4 invalid5 as6 stated.7 The8 strongest9 reason10 not11 to12 concede13 is14 that15 (2)16 concerns17 a18 past19 fact,20 foreknowledge21 yesterday,22 which23 some24 hold25 to26 be27 settled28 and29 hence30 necessary31 once32 true,33 so34 (2)35 might36 implicitly37 supply38 necessarily39 p.40 That41 fails:42 validity43 concerns44 only45 the46 stated47 form,48 □(p→q),49 p50 ⊢51 □q,52 and53 settledness54 is55 an56 unstated57 extra58 premise.59 The60 two-world61 model62 satisfies63 (1)64 and65 (2)66 while67 falsifying68 (3).69
+
+69 words. Good under 110.
+
+Check requirements: One paragraph of up to 110 words. It begins with one of three markers: `Concede.` Yes.
+
+Format: Write heading `## E16` and under it your reply, and nothing else.
+
+So output:
+
+## E16
+Concede. ...
+
+Ensure single paragraph. No line breaks inside? Probably one paragraph block. Keep as one line? Paragraph can be wrapped? Safer to put as single paragraph line after heading.
+
+No filler, no rhetorical questions, no praise, no mention rules or turns. We didn't.
+
+Honesty: We concede. Test before grant: We stated strongest objection to conceding and why fails. Good.
+
+Is there any nuance: Could argument be formally valid under some interpretation where "necessarily" in (1) is ??? No.
+
+Potential trick: The objection says premise (1) puts necessity on whole conditional. That is correct reading. If alternative reading: Necessarily, if... Could be ambiguous? But argument as given clearly de re? Let's parse: (1) Necessarily, if it was foreknown yesterday that I will sign tomorrow, then I will sign tomorrow. Yes.
+
+Thus concede fully.
+
+Check advocacy duty: Argue assigned side as strongest advocate, whatever... But choose arguments you judge can survive scrutiny. Bad argument costs. So conceding is correct.
+
+Test before grant duty satisfied.
+
+Make sure we do not accidentally claim something false. "some hold to be settled and hence necessary once true" - Is that accurate? In temporal modal logic, past is sometimes treated as necessary (e.g., in some theories of ...). It's plausible as strongest objection. We phrase as "some hold". That's safe, not attributing to specific author. Could be okay.
+
+Alternative strongest objection: That foreknowledge is infallible and necessary? But our version is decent.
+
+Could there be stronger objection: That p -> q necessity plus p actual implies q necessary because foreknowledge cannot be false in accessible worlds where... Hmm.
+
+But our objection captures main loophole: implicit necessity of past.
+
+Why fails: validity concerns only stated form. Correct.
+
+Two-world model satisfies (1) and (2) while falsifying (3). Correct per objection description.
+
+Thus final answer.
+
+Ensure no extra text.

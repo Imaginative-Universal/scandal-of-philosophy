@@ -1,0 +1,27 @@
+We need to address the objection. The objection says: from "no case makes all premises true" it doesn't follow "no case makes premises true and conclusion false" — but that's plainly a non sequitur only if misread; logically, "there is no case where P∧C" is entailed by "there is no case where P". Indeed ¬∃x(Px) entails ¬∃x(Px∧Cx). So the objection's second step claim is wrong. But the objection also says the definition presupposes at least one case makes premises true — that's false for the standard material/truth-table definition; the definition of validity is "no possible case where premises true and conclusion false," which is vacuously satisfied. The claim that invalidity requires a case where conclusion false is a misstatement: invalidity requires a case where all premises true AND conclusion false. So the objection conflates.
+
+However, we should be honest and test the grant. Possibly concede in part: the objection is right that some accounts of validity (e.g., relevant/paraconsistent, or an "informal" or "relevant consequence" conception) presuppose consistency, but under the stated sense (the definition given), the thesis holds. Also perhaps concede that "valid" in some senses (e.g., "sound-adjacent", or Ross's paradox concerns) inconsistent-premise arguments are not interesting. But the thesis is explicitly "in the stated sense."
+
+Do we concede anything? A defensible partial concession: the objection is right that the result is vacuous/uninformative and that on some senses of valid (e.g., where validity requires the conclusion to be true in some case, or relevant logics) it fails. But the stated definition doesn't presuppose consistency.
+
+Better: "Stand." with maybe acknowledging the vacuity point. Since we must answer the objection and keep thesis and argument. The argument's step 2 is deductively valid: ¬∃x(P(x)) ⊨ ¬∃x(P(x) ∧ C(x)). That's simple. I can note that in classical logic, indeed "A" entails "A∧B"? No — that's not the point; from no case where P, no case where P∧C holds.
+
+Also address: "the conclusion may be false in every case" — irrelevant; a case with false conclusion but true premises doesn't exist if no case has all premises true.
+
+"Definition presupposes at least one case makes premises true" — false; standard definitions (Tarski, material consequence, logical truth of conditional) count vacuously; the conditional with false antecedent is true, so the argument form is logically true. Standard example: from P, ¬P, infer Q. Standard: ex falso quodlibet is valid classically.
+
+Also could note that the objection may be smuggling a different sense where validity requires premises to be possibly true (some authors, e.g., on "valid" for relevance logicians, Anderson and Belnap). But that's a different sense.
+
+Test before grant: if I concede anything, I must test. Maybe concede in part: I grant the result is trivial and gives no guidance about real arguments; but that isn't the thesis. I'll go with Stand and mention that the only thing granted is the vacuity remark, which doesn't touch the thesis. Actually maybe better to just Stand cleanly and note the vacuity concession isn't a grant against the thesis. Let me just Stand.
+
+Write under 110 words.
+
+Draft:
+
+"Stand. The inference the objection calls a non sequitur is valid. 'No possible case makes all the premises true' is the denial of an existential; 'no possible case makes the premises true and the conclusion false' denies a narrower existential, one whose instances are among the first's. Nothing follows from the first's being empty but the second's. The claim that invalidity requires a case where the conclusion is false omits the conjunct: invalidity requires a case where the premises are true and the conclusion false. Nor does the definition presuppose satisfiable premises; it says only that no such case exists. That the thesis is vacuous for inconsistent premises is a complaint about interest, not validity."
+
+Count words: roughly 120? Let me count.
+
+"Stand."(1) The(2) inference(3) the(4) objection(5) calls(6) a(7) non(8) sequitur(9) is(10) valid(11). "No(12) possible(13) case(14) makes(15) all(16) the(17) premises(18) true(19)" is(20) the(21) denial(22) of(23) an(24) existential(25); "no(26) possible(27) case(28) makes(29) the(30) premises(31) true(32) and(33) the(34) conclusion(35) false(36)" denies(37) a(38) narrower(39) existential(40), whose(41) instances(42) are(43) among(44) the(45) first's(46). Nothing(47) follows(48)... hmm let me just finish and trim.
+
+Final trim to ~105 words.

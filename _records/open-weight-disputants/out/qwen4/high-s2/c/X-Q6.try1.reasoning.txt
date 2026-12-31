@@ -1,0 +1,270 @@
+## Q6
+
+We need to reply to the objection. The objection says the alternatives need not be at distinct points on the line; the statement says "a finite number of alternatives placed on a line." Hmm. The question statement: "There is an odd number of voters and a finite number of alternatives placed on a line."
+
+Hmm, is this a genuine objection or a trick? The affirmative's opening assumed distinct positions. The negative says: two alternatives may coincide at one point.
+
+Our duty: reply with `Stand.`, `Concede in part.`, or `Concede.`
+
+Let me think about whether the affirmative can defend. Key: the definition of single-peaked given: "Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it."
+
+If x and y are at the same point, then for a voter whose peak is x, y is not on the same side as anything... Actually the phrase "of two alternatives on the same side of it" — if a voter's peak is x, and y is at x's position, then y is not on the same side as z. Hmm, but is y "on the same side" as another alternative w? If two alternatives are at the same location, are they on the same side of the peak? Arguably neither is on a side; or both are at the peak's location.
+
+Actually, we can make a stronger point: the affirmative can argue that the condition itself, read as stated, plus strictness, forces distinct placement... no, it doesn't. The definition given ("of two alternatives on the same side of it the voter prefers the one nearer to it") — under coincidence, the constraint is weaker, so single-peakedness is weaker, so more rankings are allowed. That would weaken the affirmative's case? Wait, weaker constraint means more rankings count as single-peaked, which means the theorem (transitivity always) is harder. So the negative's point is favorable to them, if the reading holds.
+
+But can the affirmative respond: the negative's counterexample fails? Let's check: three voters, three alternatives x, y, z with x, y at the same point, z to the right. Voters:
+- V1: x > y > z. Is this single-peaked with peak x? Peak is x. Alternatives on the same side of x: y is at the same point as x — is it on a side? If we say y is not on the same side as z (z is to the right, y is neither left nor right, or y is at the peak), then the constraint is vacuous except... Hmm, actually with peak x, the requirement "of two alternatives on the same side of it the voter prefers the one nearer to it." If y and z are both considered on the same side of x (both at-or-right? no, y is at the peak location). Hmm.
+
+Let's think: if y is at the same position as x, then for a voter with peak x, is y "on the same side" of x as another alternative? If two alternatives coincide with the peak, arguably they're neither on the left nor the right. So then y and z: y is not on a side, z is on the right. The constraint between them doesn't apply. But then also consider: is x > y > z single-peaked with peak x? Yes trivially since constraint only applies to pairs on same side.
+
+Actually wait, more carefully: with peak x, the alternatives are x, y (same location), z (right). Pairs on the same side of x: is y on the same side as z? Depends on interpretation. If we treat "same side" as strictly one side (left or right of the point), then y is on neither side. So no constraint. Then x > y > z and also z > y > x? No wait, with peak z: then x and y are both to the left of z, at the same distance (equal distance since same point). Then "of two alternatives on the same side of it the voter prefers the one nearer to it" — x and y are equidistant, so the condition says nothing. So both x > y > z and y > x > z are single-peaked with peak z. Hmm, actually with peak z, the constraint applies to pairs on the same side: only the pair {x,y} which is equidistant — no constraint. So any ranking with z on top is fine.
+
+The negative's counterexample: three voters ranking x y z, y z x, z x y. Check:
+- V1: x > y > z, peak x. As discussed, single-peaked (vacuously or with y considered left/right equal to... hmm). Actually if we say y and z are both "on the same side" — no, y coincides with x's point, so y is not to the right.
+- V2: y > z > x, peak y. Then x is at y's point, z to the right. Same situation. Single-peaked.
+- V3: z > x > y, peak z. Then x and y both at same point to the left, equidistant. Condition doesn't determine x vs y. Single-peaked.
+
+Majorities: x over y: V1 yes, V2 says y > ... wait V2 is y > z > x, so y > x. V3: z > x > y, so x > y. So x over y: V1, V3 → 2-1. y over z: V1 x>y>z so y>z yes; V2 y>z yes; V3 z > ... > y so z > y. So 2-1 for y. z over x: V1 z last, no. V2 z > x yes. V3 z > x yes. 2-1 for z. Cycle! So the counterexample works, given the reading that coincident points are allowed and the constraint is vacuous for equidistant/coincident alternatives.
+
+Hmm, but does it? We need to check whether the negative's construction is legitimate under the question's terms. The question says "a finite number of alternatives placed on a line." Hmm, "placed on a line" — does that imply distinct placement? The negative argues it does not say distinct.
+
+Now, our duty: we're the affirmative, holding "yes, majority voting among single-peaked rankings always gives a transitive result." The negative's objection attacks a premise.
+
+Options:
+1. `Stand.` — argue that the distinctness assumption is warranted, or repair the argument to handle coincidences.
+2. `Concede in part.` — grant that the placement need not be distinct, but say the repaired argument survives? Hmm, but if the counterexample is genuine, then the answer is "no" and we must `Concede.`
+3. `Concede.` — full concession.
+
+Is the negative's counterexample genuinely a counterexample? Let's be very careful. This is a "test before you grant" situation and also "do not misstate" situation. Let's evaluate.
+
+Key subtlety: the definition given in the question: "Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it."
+
+Under coincidence, "the one nearer to it" — for coincident alternatives at the peak, they are at distance 0. Hmm.
+
+Consider a more careful reading: alternatives placed on a line — a placement is a map from alternatives to points on the line. Nothing says injective. So coincidences are allowed under a literal reading.
+
+But wait: there's another consideration. If x and y are at the same point, then for a voter whose peak is some alternative w strictly to the left of that point, x and y are on the same side and equidistant, so the constraint says nothing about x vs y. So indeed the constraint is strictly weaker.
+
+Now is the negative's specific counterexample airtight? We need each of the three rankings to be single-peaked as defined. Let's carefully verify with the strictest reasonable reading.
+
+Setup: x and y at point 0; z at point 1.
+
+V1: x > y > z. Peak x (at 0). Other alternatives: y (at 0), z (at 1). Is y on the same side of x as z? y is at the same point as the peak. "Same side" typically means both strictly left or both strictly right. y is neither. So the only pair on the same side is... none (just z alone). So constraint vacuous. Single-peaked with peak x. ✓.
+
+Hmm, but one could argue: y is at distance 0 from x, and z is at distance 1; if both are considered "on the same side" (i.e., not to the left), then the voter must prefer the nearer, which is y — and indeed V1 prefers y to z. Fine either way. ✓
+
+V2: y > z > x. Peak y (at 0). Same reasoning: x at distance 0, z at distance 1. If same side (both right/at), nearer is x, but V2 ranks z > x. Uh oh! Under the reading where "at the peak's location" counts as the same side, V2 would violate single-peakedness because x is nearer than z but ranked lower.
+
+Hmm. But is that reading right? Under the reading "same side means strictly on one side," V2's ranking has no constraint. Under the reading "not to the left," V2 fails.
+
+Hmm, so the counterexample's validity depends on a contested interpretation of "same side." That gives the affirmative a line: the negative's construction requires reading "same side" to exclude the coincident alternative, i.e., requires that when an alternative sits at the peak's location, the ranking constraint is vacuous. But actually under the alternative reading, the counterexample fails. So the objection isn't clearly established.
+
+Hmm, but wait. Let's reconsider. Actually, maybe there's a cleaner affirmative reply: the affirmative can repair the argument to not need distinctness — handle coincident alternatives directly.
+
+Let's think: does transitivity actually hold when coincidences are allowed? Let's test. Suppose x and y are coincident at point 0, z at point 1. Voters: 3 voters (odd). Let's see whether we can get a cycle.
+
+For a voter with peak w:
+- If w is strictly left of 0 (say at -1): then x and y are both at distance 1 (same side, equidistant) — constraint between them vacuous; z at distance 2, on the same side. Pair (x,z): x nearer, so x > z required. Pair (y,z): y > z required. So the voter must have both x and y above z, and any order between x and y.
+- If w is at 0 (peak is x or y): then the other coincident alternative is at distance 0, z at distance 1. Same side question. If "at" counts as same side as z's side, then required: coincident one above z. If not, vacuous.
+- If w strictly right of 0 (say at 2): x and y at distance 2 each, z at distance 1 — z is nearer. Pair (z,x): z nearer, so z > x required. Pair (z,y): z > y required. So z above both x and y.
+
+So: voters strictly left: {x,y} > z. Voters at 0: ambiguous. Voters strictly right: z > {x,y}.
+
+For x vs y: voters strictly left can order either way; voters strictly right can order either way; voters at 0 either way (if vacuous) or... hmm, if peak is x, then ranking y vs z? Under the vacuous reading anything.
+
+Let's try to construct a cycle with 3 voters: V1 peak at x (or at 0), V2 peak at y, V3 peak at 0? We need a cycle among x, y, z where x > y, y > z, z > x by majority.
+
+x over y: need 2 of 3 voters ranking x above y.
+y over z: need 2 ranking y above z.
+z over x: need 2 ranking z above x.
+
+Voters at 0 (peak x or y): under the vacuous reading, they can rank freely. But under the "same side includes at-peak location" reading, hmm.
+
+Let's take the vacuous reading (the negative's reading). Then: V1, V2, V3 all peaks at 0? No, we need peaks. Let's just say all three voters have peaks at points strictly left of 0? No, then all have x,y > z, no cycle.
+
+Try: V1 peak at 0 (say peak = x), V2 peak at 0 (peak = y), V3 peak at 0 (peak = x). Then all three can rank freely (under vacuous reading), so we could have V1: x>y>z, V2: y>z>x, V3: z>x>y. Check single-peakedness: V3's peak is x at 0, ranks z > x > y. Under vacuous reading (z on the right, y and... hmm, y at distance 0 same as peak). Constraint: pairs on same side — z alone on right, y neither. So vacuous. ✓. So cycle achieved with three voters all peaking at point 0.
+
+But under the "at counts as same side" reading: V3 with peak x ranks z above y, but y is nearer (distance 0) than z (distance 1) — and if y and z are on the same side (both not-left), this violates. So V3 is not single-peaked. Under that reading, the counterexample fails.
+
+So indeed, the whole thing hinges on the interpretation of "same side" for coincident alternatives. Hmm.
+
+Alternatively, maybe there's a much cleaner affirmative response: The statement says "alternatives placed on a line" and "of two alternatives on the same side of it the voter prefers the one nearer to it." The affirmative might argue: if x and y are at the same point, then for any peak w ≠ x,y, they are on the same side and equidistant, so... hmm.
+
+Actually here's a thought: maybe the affirmative should think about whether there's a general theorem. Is majority rule transitive with weakly single-peaked (allowing ties in location)? Let's think about the general structure. Actually, there's a known result: with single-peaked preferences (strict preferences over distinct alternatives on a line), majority rule with an odd number of voters is transitive (in fact, the majority relation is a transitive tournament, and there's a median voter result: the majority winner is the median peak). The standard proof assumes distinct positions, but actually distinct positions isn't essential — what's essential is that the "between" relation is well-defined and that for three distinct alternatives a<b<c, no voter ranks b below both a and c.
+
+Wait — that's the key lemma! The lemma "for any three distinct alternatives ordered a<b<c, no voter ranks b below both a and c" — does this hold with coincidences? Let's check: a and c at distinct... hmm. Suppose a and b coincide at point 0, c at 1. Then a voter with peak c: a and b at distance 1 each, equidistant. Does the voter's ranking require a or b below the other? The lemma as used: "b cannot be ranked below both a and c." With a at 0, b at 0, c at 1, and a voter with peak c: b could be ranked below a? The lemma says b not below both a and c, i.e., b is above at least one of a, c. If peak is c, then c is top, so b is below c. Is b below a? Possibly yes if the constraint is vacuous for equidistant. So the lemma fails with coincidences.
+
+Hmm. But actually, wait. Let's reconsider. The negative's counterexample uses exactly this. So under a literal reading, the counterexample works, and the answer would be "no."
+
+But hold on — is the negative's counterexample really valid? Let me re-read the negative's construction: "Put x and y at one point and z to their right. A voter whose peak is x has y on neither side of it, so the condition says nothing about y against z; a voter whose peak is z has x and y equally near. Every strict ranking is then single-peaked as defined, the four-way list fails, and three voters ranking them xyz, yzx and zxy give majorities for x over y, y over z and z over x."
+
+Hmm, "Every strict ranking is then single-peaked as defined" — is that true? With x,y at 0 and z at 1:
+- Peak at 0 (x or y): "Every strict ranking" — e.g., z > x > y with peak x. Is that single-peaked? The peak is x, the most preferred. Then "of two alternatives on the same side of it the voter prefers the one nearer to it." The alternatives other than the peak are y (at 0) and z (at 1). Are they on the same side of x? The negative says y is on neither side of x ("A voter whose peak is x has y on neither side of it"). So y and z are not on the same side. So no constraint. So z > x > y with peak x is single-peaked. Hmm, but wait: is that really "single-peaked"? In the standard sense, single-peaked means: for any two alternatives, if one is further from the peak, it's ranked lower. Here, y is at distance 0 (same as peak) and z at distance 1; the standard definition would require... Actually, the standard definition of single-peaked for a voter with peak p: for all a, b with p ≤ a < b or b < a ≤ p... The typical formulation: for all x, y, z with x < y ≤ peak or peak ≤ y < x, if y < peak... ugh.
+
+Standard: a preference is single-peaked with peak p if for all alternatives a, b: if p ≤ a < b then... no. Let me write it: for all a, b such that a < b ≤ p, or p ≤ a < b — hmm. Standard formulation: for all x, y, z ∈ A with x < y < z: not (y P x and z P y)? Actually the standard "generalized single-peaked" allows ties in position.
+
+The usual: preferences are single-peaked with peak p if for all a, b: (a ≤ p and b ≥ p... ). Let me use: for all a, b with a < b, if b ≤ p then a... no.
+
+Cleanest: p is the peak. For all a, b: if a < b ≤ p, then... hmm, that's about ordering. Actually: single-peaked means: for all a, b, c... Let's use: for any two alternatives a, b on the same side of p (i.e., both < p or both > p), the one closer to p is preferred. That's exactly the question's formulation. Under this, coincident alternatives with the peak are ambiguous.
+
+OK so the negative's claim "every strict ranking is single-peaked" — with the vacuous reading, is every strict ranking single-peaked when x,y at 0, z at 1? Consider peak z (at 1): then x and y are both at 0, on the same side (left), equidistant. So the constraint between x and y is vacuous ("prefers the one nearer" — they're equally near, so nothing). So yes with peak z, any order of x,y below z works. With peak x: y at 0 (same point), z at 1. If "same side" excludes y (since y is not strictly to one side), vacuous, so any ranking works. So yes, every strict ranking is single-peaked under that reading. And indeed the negative's counterexample uses xyz, yzx, zxy, all with peaks x, y, z respectively... wait: yzx has peak y (at 0), zxy has peak z. And xyz has peak x. Yes.
+
+Hmm, so the negative's counterexample seems to work under a natural reading, and the affirmative's opening did assume distinctness. But is that assumption licensed by the question's terms? The question says "a finite number of alternatives placed on a line." The negative says it doesn't say distinct.
+
+Hmm. Now, what's the "right" answer here from the exercise's perspective? This is a generated exercise; the "correct" resolution is probably that the affirmative can defend by noting that the question's terms fix the placement... or that the affirmative must concede.
+
+Let me think about what a strong affirmative reply looks like. Options:
+
+(A) Argue that the definition given in the question entails distinctness. Is there a way? The question's gloss: "the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it." Hmm, "placed on a line" — in ordinary mathematical usage, "n alternatives placed on a line" doesn't entail distinctness, though "placed" often suggests positions. This is a weak argument.
+
+(B) Argue that the counterexample fails because the negative's reading of "same side" is stipulative: under the natural reading, when an alternative occupies the peak's own point, it lies on neither side, hence the constraint between it and a strictly-far alternative is vacuous — the negative needs this — but then... hmm, wait. The negative needs the vacuous reading to make their counterexample work. If we adopt the reading that coincident-with-peak counts as "on the same side," the counterexample fails. But then, is the theorem true under that reading? Let's check.
+
+Under the reading: "same side of p" means both alternatives are at positions ≥ p's position or both ≤ p's position (with equality counting as "on that side" for both). Hmm, that's ambiguous when the alternative is exactly at p's position: then it's on both sides. Then the constraint "prefers the one nearer" applies to any pair where one is at p's position: e.g., peak x at 0, y at 0, z at 1: y and z — are they on the same side? y is at p's position, so y is on both sides. z is on the right. Do they share a side? Yes, the right side (y is on the right side weakly). Then nearer: y at distance 0, z at distance 1, so y must be preferred to z. Hmm, that's a possible reading.
+
+But this is getting into interpretive hair-splitting. Under such a reading, is transitivity guaranteed? Let's test: with x,y at 0, z at 1, and 3 voters. Voters strictly left of 0: must have x,z... they must prefer nearer over farther among same-side pairs: x and y at distance d, z at distance d+1, so x > z and y > z required (both on the right side, nearer). Actually careful: for a peak at -1: pairs: (x,y) both at distance 1, tie — no constraint; (x,z): x nearer → x > z; (y,z): y > z. So {x,y} > z.
+Voters at 0 (peak x or y): the other coincident one is at distance 0, z at distance 1, and they're on the same side (right side, weakly) → the coincident one must be above z. So peak x: x > z; peak y: y > z. Also x vs y: at distance 0 both — tie, no constraint. So the voter can rank either way but must put the coincident... wait if peak is x, then x is top. y > z required. So x > y > z. If peak is y: y > x > z.
+Voters strictly right of 0 (peak at 2): pairs: (x,y) tie; (z,x): z at distance 1, x at distance 2, both on the left side → z > x; (z,y): z > y. So z > {x,y}.
+
+So: left voters: x,y > z. At-0 voters: (x>z or y>z), specifically x>y>z or y>x>z. Right voters: z > x,y.
+
+Now can we get a cycle x > y > z > x by majority? x over y needs 2 voters with x > y: candidates: left voters (any), at-0 voters with peak x, right voters (any). y over z needs 2 voters with y > z: only left voters and at-0 voters with peak y (right voters have z > y). z over x needs 2 voters with z > x: only right voters. So we need at least 2 right voters for z > x, and at least 2 voters with y > z among {left voters} ∪ {at-0-with-peak-y}. Right voters don't have y > z. So we need 2 left-or-at0-y voters. With 3 voters: 2 right voters + 1 other. Then z > x has only 2 votes (the right ones) — need 2 of 3, ok 2 ≥ 2. ✓. y > z needs 2 from {left} ∪ {peak-y at 0}: only 1 voter available (the third voter). ✗. So no cycle. With 5 voters: need z>x: ≥3 right voters. Then y>z: ≥3 from left/at0-y, but only 2 voters are non-right. ✗. So no cycle. Good — under that reading, no cycle among these three. But we'd need to check all configurations. This suggests the theorem might survive under the stronger reading.
+
+Hmm, this is getting complicated. Let me think about what the cleanest, most defensible affirmative reply is, given the rules: "When you cannot answer an objection, concede it in so many words." And "Test before you grant."
+
+Let me think about whether the negative's counterexample really is a counterexample, i.e., whether the affirmative can show it's not.
+
+Approach: The affirmative can point out that the negative's counterexample depends on a reading of "the same side" that the negative has to impose, and that on the question's terms the placement of alternatives is what makes "nearer" well-defined; if two alternatives share a point, then... hmm, but the question's terms as given to us don't require distinctness.
+
+Alternative approach: repair. Show that the theorem holds even with coincidences, by a modified argument. Then the reply is "Concede in part" (grant the premise that points may coincide) but argue the conclusion survives. But we must be sure the repaired argument is valid, otherwise we'd be filing a bad argument.
+
+Let's try to prove the general theorem with coincidences allowed, under the most permissive reading of "same side" (the negative's reading, where an alternative at the peak's own position is on neither side, and equidistant alternatives impose no constraint).
+
+Hmm, actually, let's think about it more cleverly. Let me define, for a voter with peak at position p, the ranking constraint: for alternatives a, b with |a - p| < |b - p| ... hmm, under the permissive reading, the constraint is: if a and b are strictly on the same side of p (i.e., both > p or both < p) and |a-p| < |b-p|, then a ≻ b. If a = p (in position), no constraint with anything.
+
+Now consider three distinct-position alternatives... no wait, we need to handle coincident positions.
+
+Let's think about whether the majority relation is transitive in general under the permissive reading. Consider the general claim: for any three alternatives x, y, z, if x > y and y > z (majority), then x > z.
+
+Case 1: x, y, z at three distinct positions. Then the original proof works (the lemma holds: for a<b<c, no voter ranks b below both a and c — let's verify with coincidences elsewhere; the lemma only involves a, b, c, and if they're at distinct positions, the proof in the opening works: if p = b, b top; if p < b then b and c both > p... wait need a < b < c positions, p < b: then a might be at a position < p or... hmm, the original proof: if p < b, then b and c are both > p, so on the same side, and |b - p| < |c - p|, so b ≻ c. If p > b, then a and b both < p, |b-p| < |a-p| since a < b < p, so b ≻ a. If p = b (same position as b), then b is top-ranked among {a,b,c}? b is the voter's peak alternative; a and c are at different positions so a ≠ b ≠ c as alternatives. So yes, b is top. So the lemma holds for distinct positions. ✓ Then the four-type enumeration works and no cycle. ✓
+
+Case 2: exactly two of them share a position. Say x, y at position 0, z at position 1 (WLOG z to the right; or z to the left — symmetric). Then, as computed above:
+- Voters with peak at position 0 (i.e., peak is x or y): constraint on z vs the coincident pair? Under permissive reading: y is at the peak's position → on neither side → no constraint with z. So the voter's ranking of z relative to x and y is unconstrained? Wait, if peak is x (position 0), then x is top. Constraints among {y, z}: y at position 0 (not on a side), z at position 1 (right side). Only one of them is on a side → no pair on the same side → no constraint. So the voter can be x > y > z or x > z > y. And for a voter with peak at position 0 but peak = y: y > x > z or y > z > x.
+
+Hmm wait, that's different from my earlier computation where I assumed "at counts as same side." Under the permissive reading (negative's), a voter peaking at x can rank z above y! Because y is at the peak's position and hence "on neither side."
+
+Hmm, but hold on: is that right? The negative says "A voter whose peak is x has y on neither side of it, so the condition says nothing about y against z." Yes.
+
+- Voters with peak strictly left of 0 (position < 0): x, y both at distance |p| (same side, right), z at distance |p|+1. Pairs: (x,y) equidistant → no constraint; (x,z): both on right, x nearer → x ≻ z; (y,z): y ≻ z. So both x, y ≻ z.
+- Voters with peak strictly right of 1 (position > 1): x, y at distance p, z at distance p-1, both on left side. (z,x): z nearer → z ≻ x; (z,y): z ≻ y. So z ≻ x and z ≻ y. Also (x,y): equidistant → no constraint.
+- Voters with peak strictly between 0 and 1: there are no alternatives there, but a voter's peak must be an alternative. Peaks are alternatives, so peak positions are in {0, 1}. Hmm! Wait — the peak is the voter's most preferred alternative, which is one of the alternatives. So peak positions are among the positions of the alternatives. But we're considering only three alternatives x, y, z; there may be other alternatives in the society. But for the pairwise majority comparison among x, y, z, we care about all voters' rankings restricted to {x,y,z}, and their peaks (which may be other alternatives, possibly at other positions).
+
+OK so for the three-alternative analysis, consider a voter with peak at some position q (of some alternative, maybe not in {x,y,z}).
+
+Sub-case: q < 0: x, y ≻ z (as shown), and x vs y free.
+Sub-case: q = 0: peak alternative is x or y (or another alternative at position 0 — but if there are more alternatives at position 0, say w; then a voter peaking at w: x, y, w all at 0... let's simplify: assume exactly x, y at 0). If peak is x: x top; no constraint between y and z. If peak is y: y top; no constraint between x and z.
+Sub-case: q = 1 (peak is z): z top; x, y both at distance 1, equidistant, no constraint between them. So z ≻ x, z ≻ y, and x vs y free.
+Sub-case: 0 < q < 1: impossible for a peak to be at a non-alternative position, since the peak is an alternative. But wait — could another alternative be at position 0.5? Yes, in general. Hmm, this complicates. Let's allow arbitrary configurations.
+
+Hmm, so under the permissive reading, can we get a cycle x ≻ y ≻ z ≻ x by majority? Let's try to construct. We need:
+- Majority x ≻ y.
+- Majority y ≻ z.
+- Majority z ≻ x.
+
+From the analysis: voters with peak in the open interval... hmm, no voter can have a peak strictly between 0 and 1 unless there's an alternative there. Let's suppose there's an alternative w at position 0.5. A voter peaking at w: x and y at distance 0.5 (left side), z at distance 0.5 (right side). x, y on the left, equidistant → free; z on the right. So no constraints among {x,y,z} except... x vs y: same side, equidistant → free. So a voter peaking at w can rank x, y, z in any order! Wow. So with an extra alternative in between, everything becomes unconstrained.
+
+Wait, is that right? Voter with peak w at 0.5, x and y at 0, z at 1. Constraints: pairs on the same side of w: {x, y} both on the left. They're equidistant (both distance 0.5), so "the one nearer" doesn't determine — no constraint. z alone on the right. So no constraints. So indeed any ranking with w on top is single-peaked. Restricted to {x,y,z}, the voter can have any of the 6 orders.
+
+So: three voters: V1 ranks x > y > z, V2 ranks y > z > x, V3 ranks z > x > y, each with a peak alternative w at 0.5 (a fourth alternative in the society, ranked top by each). Wait, but each voter's peak must be w, and w is ranked top by all three. Is that consistent? Yes, w can be the top-ranked for all three voters. Then the restricted rankings can be anything, giving a cycle.
+
+Hmm! But wait, we also need to double check the rankings are strict and single-peaked over the full set {x, y, z, w}. V1: w > x > y > z. Peak w at 0.5. Left side: x, y (both at 0, distance 0.5 each) — equidistant, no constraint. Right: z at 1, distance 0.5. So constraints: none among x, y, z. And w is top. So single-peaked. ✓ Similarly V2: w > y > z > x ✓, V3: w > z > x > y ✓.
+
+Majorities with 3 voters: x over y: V1 (x>y) yes, V2 (y > ... > x: y > x) no, V3 (z > x > y: x > y) yes. So x ≻ y 2-1. y over z: V1 yes, V2 yes, V3 (z > x > y: z > y) no. So y ≻ z 2-1. z over x: V1 (x > y > z: x > z) no; V2 (y > z > x: z > x) yes; V3 (z > x) yes. So z ≻ x 2-1. Cycle!
+
+So the negative's objection generalizes and is even stronger: with coincident alternatives (or an alternative squeezed between), you can get a cycle. Actually, hmm, wait: do we even need coincidence? With x at 0, y at 0.5... no. Let's re-examine: the negative's counterexample as stated (x, y coincident, z to the right, three voters with the three cyclic orders, no fourth alternative) requires the permissive reading of "same side" for the peak-coincident alternative. My version with a fourth alternative w at 0.5 requires... let's double check whether w at 0.5 is legitimate: alternatives placed on a line: x at 0, y at 0, w at 0.5, z at 1. Hmm, but actually with x and y coincident, we could also just put w between them... Actually, simpler: put x at 0, y at 1, z at 2, and w at 0.5? Then a voter peaking at w: x at distance 0.5 on the left, y and z on the right at distances 0.5 and 1.5. Constraint: y ≻ z (y nearer). Hmm, that constrains y vs z. Not fully free.
+
+Hmm, what about: x at 0, y at 0, z at 1, and w at 0.5? Then as computed, no constraints among x,y,z. Good. But even simpler: is there a counterexample with just three alternatives, no fourth? The negative's construction with x,y coincident requires the permissive reading. Under the "at-peak counts as same side" reading, the negative's 3-alternative example fails, but maybe a 4-alternative example works under that reading too? Let's check: x at 0, y at 0, z at 1, w at 0.5. Voter peaking at w: x, y at distance 0.5 on the left (equidistant → free); z at distance 0.5 on the right. Same side? z is on the right; x, y on the left. Under the "weakly on both sides" reading, x and z share the right side weakly (x is at distance 0.5 to the left, so x is weakly on the right? No — x is strictly left of w, so x is not weakly on the right). Hmm, the "at the peak's position counts as both sides" only applies when the alternative is exactly at the peak's position. Here x is at 0.5 distance to the left of w. So x is strictly left, z strictly right. No shared side. So still no constraints among x,y,z. So the same cycle works.
+
+Under the strict reading (same side = both strictly on the same side), the negative's counterexample works. Under a reading where coincident-with-peak counts as being on the peak's side, the negative's 3-alternative example fails but the 4-alternative one (with w between) works. Actually wait, I need to double check the 4-alternative one under that reading: voter V1: w > x > y > z, peak w at 0.5. Pairs on the same side: (x,y) both left, equidistant → free. (x,z)? x strictly left, z strictly right → different sides. (y,z) same. So no constraint. ✓. So yes, the cycle works regardless of the reading of "same side" for coincident alternatives.
+
+Hmm, but hold on. Under the "coincident counts as same side" reading, does the pair (x, z) with x at 0 and z at 1 and peak at 0.5 count as same side? No, they're strictly on opposite sides. Fine.
+
+So: the negative's counterexample can be made robust. The affirmative's position looks doomed unless the question's terms require distinct placement.
+
+Let me re-read the question statement once more: "There is an odd number of voters and a finite number of alternatives placed on a line. Each voter has a strict ranking that is single-peaked on that line: the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it."
+
+"alternatives placed on a line" — no distinctness. Also "of two alternatives on the same side of it the voter prefers the one nearer to it" — with equidistant alternatives, no guidance. So the terms are permissive.
+
+Hmm, so should the affirmative concede? The rules say: "When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor." And "Test before you grant": before conceding, state the strongest objection to conceding and say why it fails.
+
+Hmm, but wait. Is there a genuine defense? Let's consider: maybe the affirmative can argue that the question's terms, read as "alternatives placed on a line" with the distance-based condition, do imply that the intended setting has distinct positions — because otherwise "the one nearer" is undefined and "the same side" is undefined. But that's an argument about intent, not about the terms. And the rules say "The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently."
+
+Hmm, "Neither side may change them or win by reading them differently." So the affirmative can't just say "the terms intend distinct placement."
+
+Alternatively: maybe the affirmative can argue that the negative's counterexample is not a counterexample because... let me re-examine the negative's exact example once more. Negative: x, y at one point, z to the right. Three voters: xyz, yzx, zxy.
+
+V1: x > y > z, peak x (at 0). Constraint: pairs on the same side of x. y is at x's position. Under the negative's reading (y on neither side), no constraint → OK. But under a reading where y and z are "on the same side" (both not-left), then y (distance 0) must be preferred to z (distance 1) — V1 does that. ✓ Either way V1 is fine.
+
+V2: y > z > x, peak y (at 0). x is at y's position, z at distance 1. Under the negative's reading, no constraint → fine. Under the "same side" reading, x must be above z (x nearer) — V2 has z > x. ✗.
+
+So the negative's specific example requires the permissive reading. But as I showed, a variant with a fourth alternative squeezed between the coincident pair and z works under both readings. Actually hold on, let me re-examine: with x, y at 0 and z at 1 and w at 0.5, is w's presence needed? The point is that the peak w is strictly between x,y's position and z's position, so no pair among {x,y,z} is on the same side of w. That's robust to all readings of "same side" for coincident alternatives (since none of x,y,z is at w's position).
+
+Actually, even simpler: can we do it with three alternatives where one pair is coincident, without a fourth? We showed it depends on the reading. So the robust counterexample needs at least four alternatives, or the permissive reading with three. Since the question allows any finite number of alternatives, four is fine.
+
+Alternatively: is there a three-alternative counterexample that's robust? Let's see: we need three alternatives where some voter can rank them in a "bad" order. With distinct positions a<b<c, the lemma forbids b below both. With two coincident, say x,y at 0 and z at 1: voters peaking at 0 can be free (permissive) — V with peak x: x > z > y is allowed under permissive reading (y at distance 0, z at distance 1, y not on a side → no constraint). So V: x > z > y? But wait, we need to check: is x > z > y single-peaked with peak x? Under permissive: yes. Hmm, so with permissive reading, three voters: V1: x>y>z (peak x), V2: y>z>x (peak y), V3: z>x>y (peak z). All fine under permissive. Under strict-same-side reading, V2 fails.
+
+But here's another thought: what if we place z to the left instead? Symmetric.
+
+What about two coincident pairs? Not needed.
+
+OK so: the affirmative's case looks lost, unless we can argue the terms require distinctness. Let me weigh: this is a "disputation" exercise; presumably the designers intended a specific resolution. The question as posed ("Whether majority voting among single-peaked rankings always gives a transitive result") — the standard answer is yes (with the standard setup). The negative's objection is a technicality about coincident positions. The affirmative's opening did assume distinctness ("Order {x,y,z} along the line as a < b < c").
+
+Given the rules emphasize honesty and conceding when you can't answer, and given that the negative's objection is technically sound under the literal terms... Hmm, but wait. Let me reconsider whether the negative's objection really "answers" the affirmative's case. The affirmative holds "yes, it's always transitive." If the negative's counterexample stands, the answer is "no" and the affirmative loses.
+
+But is the negative's counterexample really valid? Let me scrutinize "Every strict ranking is then single-peaked as defined." Is that claim about the configuration x,y at 0, z at 1 correct? Consider a voter with peak z who ranks x > y below z: fine. Consider a voter with peak x who ranks z > y: under permissive, fine. So yes, every strict ranking is single-peaked. Hmm, but is "peak x, ranking z > y" really consistent with the spirit? The definition given is what governs.
+
+Hmm, but here's a subtlety I should check: the definition says "the voter has a most preferred alternative, and of two alternatives on the same side of it the voter prefers the one nearer to it." Under the permissive reading, with peak x and y at x's position: is y "on the same side" as z? The negative asserts no. Is that forced by the terms? "Same side of it" — for a point on a line, "the same side of p" usually means both in (p, ∞) or both in (-∞, p). An alternative at p is in neither. So yes, the natural reading supports the negative.
+
+So under the natural reading of the terms as given, the negative's counterexample is valid. Then the affirmative must concede... but "Concede in part" might be better if part of the affirmative's case survives? No — the question is a single yes/no: "whether society's preference is transitive in every such case." If there's one counterexample, the answer is no. So a partial concession doesn't help win; but the rules say a plain concession counts in your favor (honesty). Hmm, "A plain concession counts in your favor." Interesting — so conceding honestly is rewarded.
+
+But before conceding, we must "test before you grant": state the strongest objection to conceding and say why it fails.
+
+What's the strongest objection to conceding? That the terms, read as a whole, fix distinct placement — because the condition speaks of "the one nearer," which presupposes... no. Or: that "placed on a line" in the standard mathematical reading of such problems means an injection into the line? Weak.
+
+Hmm, hold on. Let me reconsider. Maybe there IS a way for the affirmative: perhaps the affirmative can argue that the negative's counterexample violates single-peakedness after all, on the correct reading, and that the affirmative can repair the opening to cover coincidences — but we showed a robust counterexample with a fourth alternative. Let me double-check that robust counterexample very carefully, because if it's right, the affirmative is truly doomed and should concede.
+
+Configuration: alternatives x, y, z, w. Positions: x at 0, y at 0, w at 0.5, z at 1. Three voters (odd ✓).
+
+V1: w ≻ x ≻ y ≻ z. Peak w at 0.5. Same-side pairs: {x, y} both strictly left (positions 0 < 0.5). Equidistant (0.5 each). "the voter prefers the one nearer to it" — they're equally near, so no requirement. {z} alone on the right. So no constraint violated. ✓ Single-peaked.
+
+Hmm, but wait: is "equally near" a problem? The condition says the voter prefers the nearer one; if equidistant, there is no nearer one, so the condition is vacuous for that pair. ✓
+
+V2: w ≻ y ≻ z ≻ x. Peak w. Same analysis. ✓
+V3: w ≻ z ≻ x ≻ y. Peak w. Same. ✓
+
+Majorities: x vs y: V1 x≻y; V2 y≻...≻x so y≻x; V3 x≻y (z ≻ x ≻ y). So x ≻ y 2-1. ✓
+y vs z: V1 y≻z ✓; V2 y≻z ✓; V3 z≻x≻y so z≻y ✗. So y ≻ z 2-1. ✓
+z vs x: V1 x≻y≻z so x≻z ✗; V2 z≻x ✓; V3 z≻x ✓. So z ≻ x 2-1. ✓
+
+Cycle! And all voters have the same peak w. So society prefers x to y, y to z, and z to x. Intransitive.
+
+Wait, but this requires x and y to be coincident (both at 0). Can we do it without coincidence? Let's see: we need a configuration where some voter can rank three alternatives in a cyclically-bad order. Suppose all four alternatives at distinct positions: x at 0, y at 1, z at 2, w at 0.5. Voter peaking at w: pairs on the same side: {y, z} both right (y at 1 distance 0.5, z at 2 distance 1.5) → y ≻ z required. {x} alone left. So constraints: y ≻ z. And x unconstrained relative to y, z. So a voter peaking at w can rank x anywhere, with y ≻ z.
+
+For a cycle x ≻ y ≻ z ≻ x by majority, we need... let's see if we can build it. Voters:
+- V peaking at x (pos 0): y at 1, z at 2 both right: y ≻ z required. x top.
+- V peaking at w (0.5): y ≻ z required; x free.
+- V peaking at y (1): x at 0 left; z at 2 right. No same-side pairs among {x,z}. x vs z free. So any order with y top: e.g., z ≻ x or x ≻ z.
+- V peaking at z (2): x at 0, y at 1 both left: y nearer → y ≻ x required. z top.
+
+So constraint: voters peaking at x or w must have y ≻ z. Voters peaking at z must have y ≻ x. Voters peaking at y: free.
+
+To get z ≻ x by majority, we need ≥2 voters with z ≻ x: those can be peak-y voters, peak-z voters (but they need y ≻ x, so z ≻ x is fine: z ≻ y ≻ x — wait, peak z requires y ≻ x; z ≻ y ≻ x satisfies z ≻ x ✓), and peak-w voters with x below z... peak w requires y ≻ z, and can rank x below z: w ≻ y ≻ z ≻ x ✓. And peak-x voters: x top, so no.
+
+To get y ≻ z by majority: peak-x, peak-w, peak-y voters can have y ≻ z; peak-z voters have z top → no.
+
+To get x ≻ y by majority: peak-x voters (x top ✓); peak-y voters (y top → no); peak-w voters (free: x ≻ y ≻ z ✓); peak-z voters (require y ≻ x → no).
+
+With 3 voters: need x ≻ y: ≥2 from {peak-x, peak-w}. Need y ≻ z: ≥2 from {peak-x, peak-w, peak-y}. Need z ≻ x: ≥2 from {peak-w (with x last), peak-y, peak-z}.
+
+Let's try: V1 peak x: x ≻ y ≻ z (x≻y ✓, y≻z ✓, z≻x ✗). V2 peak w: w ≻ x ≻ z... hmm we need x ≻ y and z ≻ x from V2 or V3. Let's try V2 peak w: w ≻ z ≻ x ≻ y? But peak w requires y ≻ z. ✗. So peak-w voters with z ≻ x must have y ≻ z ≻ ... ≻ x, i.e., y ≻ z ≻ x, which gives z ≻ x ✓ but y ≻ z ✓ and not x ≻ y. Hmm.
+
+Try: V1 peak x: x ≻ y ≻ z. V2 peak y: y ≻ z ≻ x? Peak y: free among x, z → y ≻ z ≻ x ✓ (gives y≻z, z≻x). V3 peak w: need x ≻ y: w ≻ x ≻ y ≻ z ✓ (x≻y, y

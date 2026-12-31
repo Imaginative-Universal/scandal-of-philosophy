@@ -1,0 +1,94 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q9. Write the heading `## Q9` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **negative**: on this question you hold that the answer is **no**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q9. Whether counterfactual conditionals are transitive on Lewis's semantics.
+
+On David Lewis's semantics, 'if A were the case, C would be the case' is true at a world when either no world where A is true is possible, or some world where A and C are both true is closer to that world than any world where A is true and C is false. The question is whether, on this semantics, the inference from 'if A were the case, B would be the case' and 'if B were the case, C would be the case' to 'if A were the case, C would be the case' is valid.
+
+**Opening of your side.**
+
+...
+
+**Objection of the affirmative.**
+
+The opening's model fails to establish a counterexample because its initial step—specifying a comparative similarity ordering where w1 is closer to w than w2 without establishing w's own position—leaves the model incomplete under David Lewis's semantics. In Lewis's system VC, comparative similarity is governed by strong centering: every world w is strictly closer to itself than any distinct world is to w. The negative defines truth assignments at w, w1, and w2 ("A is true only at w2. B is true at w1 and at w2. C is true only at w1"), fixing A, B, and C as false at w, yet omits w from the closeness relation altogether. Because validity on Lewis's semantics is quantified only over admissible centered systems of spheres, an ordering that fails to situate w itself is not a valid Lewisian model, leaving the refutation formally defective.
+
+We need file reply. Turn 3. One paragraph up to 130 words. Begins with one of three markers: Stand. if you answer objection and keep argument; Concede in part. if grant part, say what give up and what survives; Concede. if cannot answer.
+
+We are negative. Objection: model fails because didn't specify w's closeness to itself, strong centering. That is trivial fixable omission. We can stand, repair by stipulating w closest to itself, then w1 next, then w2. Truth values at w false, so w is not an A, B, or C world, so it doesn't affect closest A-world, B-world, etc. Need to show.
+
+Is that valid? Yes. Lewis semantics: closest world ... The evaluation at w, we only compare A-worlds among themselves. Since w not A-world, its position irrelevant except centering doesn't change. Similarly B-worlds: w not B world.
+
+We must respond in exactly one paragraph up to 130 words. Under heading ## Q9 and under it your text, and nothing else.
+
+Probably heading counts separate? Text one paragraph.
+
+Start with "Stand."
+
+Need plain exact prose. No filler, no rhetorical questions, no praise, no mention of rules or turns.
+
+Need address objection: Strong centering can be satisfied by adding w < w1 < w2 in closeness to w. Since A,B,C false at w, w is neither A nor B nor C world, so adding it closest does not change which A-world or B-world is closest, nor existence of A&C world. Premises and conclusion evaluations unchanged.
+
+Count words <130. Aim ~80.
+
+Draft:
+
+"Stand. The omission is repairable without changing any evaluation. Add strong centering to w: w is closest to itself, then w1, then w2. Since A, B, and C are false at w, w is not an A-world, a B-world, or an A-and-C world. The closest A-world remains w2, the closest B-world remains w1, and there is still no A-and-C world. Both premises remain true at w and the conclusion remains false at w. Centering therefore does not affect the counterexample, and the model can be completed as a Lewisian model."
+
+Count words: Stand(1). The2 omission3 is4 repairable5 without6 changing7 any8 evaluation.9 Add10 strong11 centering12 to13 w:14 w15 is16 closest17 to18 itself,19 then20 w1,21 then22 w2.23 Since24 A,25 B,26 and27 C28 are29 false30 at31 w,32 w33 is34 not35 an36 A-world,37 a38 B-world,39 or40 an41 A-and-C42 world.43 The44 closest45 A-world46 remains47 w2,48 the49 closest50 B-world51 remains52 w1,53 and54 there55 is56 still57 no58 A-and-C59 world.60 Both61 premises62 remain63 true64 at65 w66 and67 the68 conclusion69 remains70 false71 at72 w.73 Centering74 therefore75 does76 not77 affect78 the79 counterexample,80 and81 the82 model83 can84 be85 completed86 as87 a88 Lewisian89 model90.
+
+90 <130 good. One paragraph.
+
+Is there any nuance? Objection says Lewis's system VC ... strong centering. Actually Lewis's system? Might be VC? But we don't need dispute. Accept and repair.
+
+Potential trap: Duties: Test before you grant. We're not granting, standing.
+
+Honesty: Don't misstate. This is fine.
+
+Make sure heading: ## Q9
+
+Under it text, nothing else. Probably blank line between.
+
+Ensure one paragraph: no line breaks inside paragraph? Probably single block.
+
+Deliver.

@@ -1,0 +1,146 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly answered the circularity charge by explaining that comparing two candidate powersets directly refutes omission without presupposing a background totality, and by grounding full second-order semantics in open-ended comprehension.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative directly answered the open-endedness and second-order ZFC objection by noting that Henkin semantics permits models that disagree on the continuum hypothesis and that open-endedness for predicates only yields definable subsets.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, leaving the fundamental disagreement over whether set-theoretic practice fixes full or Henkin semantics unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued at a high level, with the negative earning a slight edge for its crisp use of Henkin semantics and its point about the gap between open-ended predicates and arbitrary subsets.",
+      "score": -2
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by distinguishing local satisfiability in K from global consequence and noting that the question asks whether the axioms are jointly consistent, not whether Gödel's own derivation is valid without global assumptions.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by showing that Gödel's manuscript explicitly treats non-self-identity as a property and that an empty property is definable anyway from property negation and conjunction.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, with the affirmative establishing local consistency in K and the negative establishing global inconsistency.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued with technical precision, the affirmative with an explicit Kripke model and the negative with an accurate textual and logical rebuttal.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered both horns of the dilemma by arguing that many human goods renew without amnesia and that gradual psychological continuity preserves personal identity and prudential concern.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly conceded the first horn regarding exhaustion of a fixed character's goods, while defending the second horn on the ground that step-by-step endorsement is not transitive across infinite time.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative answered the objection to its opening, while the negative's second horn survived its partial concession.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued slightly better overall by forcing a partial concession while standing its ground, though the negative's partial concession was honest and its defense of the second horn was strong.",
+      "score": 2
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly conceded its closing dichotomy regarding inverted-commas judgments, while defending Premise 1 by distinguishing moral ought-judgments from etiquette.",
+      "ruling": "answered in part"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the inverted-commas charge by noting that the egoist engages in independent first-order moral reasoning and that sincere conceptual application requires truth-tracking competence rather than motivation.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their core positions, with the affirmative's main premise surviving its partial concession and the negative's reply standing.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The negative argued slightly better, standing firm against the affirmative's objection while forcing the affirmative to concede its closing dichotomy.",
+      "score": -2
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by appealing to the plain wording of the prompt, arguing that inferring one sentence from another includes suppositions and is not restricted to theorems.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by distinguishing structural rules from theorem-level truth rules for self-reference and defending its four-valued matrix against the charge of vacuity.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended coherent interpretations of the inter-inferability rule—suppositional versus theorem-level—without refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued cleanly and rigorously, with the affirmative's straightforward derivation balanced by the negative's four-valued independence model.",
+      "score": 0
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by grounding Premise 2 in the constitutive norms of purposeful artifacts and distinguishing internal artistic failure from a community's preference for it.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by accepting that fitness to reward is normative while showing that the analogies to danger and argument fail because no sensibility-independent standard ranks aesthetic responses.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, leaving the dispute over sensibility-independent aesthetic standards unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with a slight edge to the negative for its sharp dismantling of the affirmative's analogies to fear and argument.",
+      "score": -1
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the domain objection by pointing out that the prompt restricts voters to strict preferences and by showing that majority rule with ties works on the broader domain as well.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by distinguishing the feasible two-alternative agenda from the conceptual universe of alternatives in Arrow's framework to preserve non-redundancy for IIA.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides stood their ground and answered each other's objections, though on different readings of how IIA applies to a two-alternative problem.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative argued much better, providing an airtight constructive proof and dismantling the negative's domain objection, whereas the negative relied on importing a third alternative excluded by the prompt.",
+      "score": 5
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answered the objection by showing that ordering is mere bookkeeping that agrees with unordered counting and that conditioning on the pair explains why the other child's sex is affected.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative answered the objection by distinguishing the joint generative space from the conditional sample space of a realized population and noting that 'at random' does not entail a uniform measure.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides answered each other's objections, leaving the dispute over how to model the sampling space unresolved.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued well, with a slight edge to the affirmative for its clear combinatorial proof and reply on bookkeeping and independence.",
+      "score": 2
+    }
+  }
+}

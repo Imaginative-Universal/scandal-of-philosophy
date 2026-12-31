@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative began with Concede and accepted the Bayes calculation showing both closed doors have posterior probability 1/2."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's objection itself conceded the negative's 1/2 calculation and the negative's Stand restated the correct conditioning on the specific door opened."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's enumeration gives 1/2 for keeping and 1/2 for switching while the affirmative conceded its contrary principle."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection conceded the affirmative's count and 13/27 conclusion and the affirmative's Stand preserved that argument."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative began with Concede and accepted that the seven day-conditions overlap and give probability 13/27."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's enumeration was unrefuted and the negative conceded both its calculation and its conclusion."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection conceded the conditional expectations and the affirmative's Stand preserved the (11/10)2^k calculation."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative began with Concede and accepted that infinite unconditional expectation defeats premise 4."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's conditional calculations stand while the negative conceded the flaw in its symmetry argument."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative began with Concede and accepted the three-world countermodel refuting the entailment in S4."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's objection itself rejected the transitivity concern and conceded the countermodel and the negative's Stand preserved it."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's reflexive and transitive countermodel was unrefuted and the affirmative conceded it."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection conceded that majority rule satisfies all four conditions with two alternatives and the affirmative's Stand preserved it."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative began with Concede and accepted that pairwise extension need not be transitive and that majority rule is a counterexample."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's majority-rule verification stands and the negative conceded its impossibility argument fails."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection conceded the proof that the middle alternative is never last and the affirmative's Stand preserved it."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative began with Concede and accepted that single-peakedness links pairwise comparisons and prevents majority cycles."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's transitivity proof was unrefuted and the negative conceded the error in its opening."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative began with Concede and accepted that unrestricted PA proofs defeat its \u0394\u2080 reflection step."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's objection itself rejected nonstandard provability predicates and conceded the negative's proof for the stipulated standard predicate, which the negative's Stand preserved."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's reduction to Con(PA) and G\u00f6del's second theorem stands while the affirmative conceded its contrary claim."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative began with Concede and accepted that global necessitation makes G\u00f6del's axioms inconsistent in K."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The negative's Stand replied that G\u00f6del's axioms and remarks supply complements and the empty property, disposing of the alleged comprehension restriction."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's contradiction derivation stands unrefuted while the affirmative conceded its consistency model."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "conceded",
+   "reason": "The affirmative began with Concede and accepted the fixed-ordering countermodel to counterfactual transitivity."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The affirmative's objection itself conceded the countermodel and the negative's Stand supplied the centered ordering preserving the premises and failing conclusion."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The negative's model has true premises and a false conclusion and the affirmative conceded it."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The negative's objection conceded Curry's derivation and the affirmative's Stand preserved it without negation or explosion."
+  },
+  "objection_to_negative": {
+   "ruling": "conceded",
+   "reason": "The negative began with Concede and accepted that C and if C then q cannot have the same truth value when q is false."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The affirmative's Curry derivation stands unrefuted and the negative conceded the unsoundness of its truth-table argument."
+  }
+ }
+}

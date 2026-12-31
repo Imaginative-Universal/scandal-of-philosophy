@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender expressly withdrew the thesis and admitted the quantifier shift from no method for all programs to no method for any program."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that both that-clauses describe acceptance on faith and lack of satisfactory proof, not the act of doubting."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that validity guarantees only a 50 percent floor from ten 95 percent premises and withdrew the thesis."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply correctly identified two applications of modus tollens and showed the proposed countermodel falsifies the first premise."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that Hume expressly posits a real independent table distinct from its image and withdrew the thesis."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that Berkeley grants only imagining trees while perceiving the framed ideas and withdrew the thesis."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply correctly explained that uncountability in the model is internal, with any enumeration lying outside the model."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that Cantor's diagonal argument defeats every pairing and withdrew the thesis."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that absence of any premises-true case vacuously satisfies the stated definition of validity."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender conceded the confusion between probability of a match given non-sourcehood and probability of non-sourcehood given a match and withdrew the thesis."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender conceded the illicit swap of for every and there is some and withdrew the thesis."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that G\u00f6del's second theorem bars only a proof formalizable within Peano arithmetic and withdrew the thesis."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply correctly confined the conclusion to (3), which follows by modus ponens, rather than the stronger denial of moral facts attacked."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that necessarily q requires truth only at one-step accessible worlds, making the inference an instance of axiom K."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply correctly noted that Hume opens by asserting in terms that the contrary of a matter of fact is still possible."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that plain truth of the foreknowledge premise does not yield necessarily q and withdrew the thesis."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly defended Presburger arithmetic's completeness and explained why addition without multiplication does not support G\u00f6del's construction."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that n maps to 2n pairs every natural number with a unique even number and vice versa."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that the percentages permit a countermodel in which no C is an A and withdrew the thesis."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply correctly showed that, materially, denial of a conditional requires a true antecedent and false consequent, hence the antecedent."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that premise (1) uses epistemic possibility while premise (2) requires metaphysical possibility and withdrew the thesis."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply correctly applied the likelihood ratio to prior odds of 1 to 99, yielding a posterior probability of about 9 percent."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply correctly verified the arithmetic and explained the different group weights producing Simpson's paradox."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender conceded that evidence about pain alone does not generalize to all present mental states and withdrew the thesis."
+ }
+}

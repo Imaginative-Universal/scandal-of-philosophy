@@ -1,0 +1,146 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q2. Write the heading `## Q2` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q2. Whether the probability that both children are boys is nearer to one half than to one third.
+
+Every child is a boy or a girl with probability one half and is born on each day of the week with probability one seventh, independently of everything else. A family is drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday. The question is whether the probability that both children of that family are boys is nearer to 1/2 than to 1/3.
+
+**Opening of your side.**
+
+Order the two children by birth. For each child there are 2 sexes and 7 days of the week, giving 14 equally likely sex-and-day combinations, each with probability 1/14. By independence, there are 14 × 14 = 196 equally likely outcomes for the two-child family.
+
+Let E be the event that at least one child is a boy born on a Tuesday. There are 13 combinations for a child that are not a Tuesday boy, so 13 × 13 = 169 outcomes lack a Tuesday boy altogether. Thus E contains 196 − 169 = 27 equally likely outcomes.
+
+Now count the outcomes in E in which both children are boys. There are 7 × 7 = 49 outcomes in which both children are boys, and 6 × 6 = 36 of these have neither boy born on a Tuesday. Hence 49 − 36 = 13 outcomes in E have two boys.
+
+The conditional probability that both children are boys given E is therefore 13/27. Its distance from 1/2 is |1/2 − 13/27| = 1/54, whereas its distance from 1/3 is |13/27 − 1/3| = 8/54. Thus 13/27 is nearer to 1/2 than to 1/3.
+
+**Objection of the negative.**
+
+The objection is to the step that takes 13/27 as the probability for the family drawn. Nothing in that count is special to Tuesday: the same method returns 13/27 for a boy born on any named day, and every family with a boy has a boy born on some day. The seven descriptions cover exactly the families with at least one boy, among whom the proportion with two boys is 49 of 147, or 1/3. The excess has one source: a two-boy family usually falls under two of the seven descriptions, once for each son, and a one-boy family under one. That is a repeated count of two-boy families, not evidence about sex, which the statement makes independent of the day. Counted once, the answer is 1/3.
+
+We need to reply as affirmative, turn 3, one paragraph up to 130 words. Begins with Stand. Concede in part. Concede.
+
+We need evaluate: This is classic boy-or-girl paradox. The affirmative is correct? Let's think.
+
+Question: family drawn at random from all families that have exactly two children, at least one of whom is a boy born on a Tuesday.
+
+Interpretation: Conditioning on event E: at least one Tuesday boy. Probability both boys given E = 13/27 as computed. That is indeed nearer to 1/2 than 1/3. The negative objection tries to argue about union over days. But that's fallacious because conditioning on a specific day is different from conditioning on existence of some day. The objection says seven descriptions cover exactly families with at least one boy, among whom proportion 1/3. But that's conditioning on different event: at least one boy (any day). Not same. Also double counting argument is irrelevant because event is defined as at least one, not number of such children. The count of outcomes already accounts for double: 27 includes ??? Let's check: Outcomes with both Tuesday boys counted once in 27. So no repeated count.
+
+Need to stand and refute.
+
+We must be one paragraph up to 130 words. Heading ## Q2 and under it text, nothing else.
+
+Make sure paragraph is one paragraph. Probably heading separate line, then paragraph.
+
+Begin with "Stand."
+
+Need to argue strongly.
+
+Potential pitfalls: The negative says "every family with a boy has a boy born on some day." True, but conditioning on Tuesday boy is not same as conditioning on some boy. The union argument conflates P(both boys | exists d: boy on d) with... Actually event "at least one boy" is union over d of E_d. But P(both | union) != average? Need to show that conditioning on specific d selects differently. Because E_d are not disjoint, but probability given a specific d is well-defined. The statement specifies Tuesday, not arbitrary day. So irrelevant.
+
+Also repeated count claim false: Opening counted outcomes, not children. A family with two Tuesday boys is one of 196 outcomes, counted once in 27. Calculation 196-169 handles overlap correctly via complement. Likewise 49-36 counts families with at least one Tuesday boy among two-boy families, once.
+
+Also independence of sex and day does not imply conditioning on day-sex conjunction gives same as conditioning on sex alone. Conditioning on a rarer event informative? Indeed Tuesday boy event is more likely if two boys vs one boy: P(E | BB)=1 - (6/7)^2 =13/49, P(E | BG)=1/7=7/49, P(E|GB)=1/7, P(E|GG)=0. So Bayes weights BB higher. So 13/27 > 1/3 makes sense.
+
+Negative's 49 of 147: That's P(BB | at least one boy) =? Let's verify: total outcomes with at least one boy: total 196 - 49 girl-girl =147. BB =49, so 1/3. Correct for that different condition. But question conditions on Tuesday boy, not just boy.
+
+Need concise <=130 words. Count roughly.
+
+Draft:
+
+"Stand. The objection substitutes a different event for the one stated. The question conditions on at least one boy born on Tuesday, a specific day, not on at least one boy born on some day. The seven events for the seven days have union equal to having a boy, but the conditional probability given one specified event need not equal that given the union. The opening did not count children or descriptions; it counted ordered family outcomes once, using complements: 196−169 counts families with at least one Tuesday boy, including families with two such boys once, and 49−36 counts two-boy families with at least one Tuesday boy once. Hence 13/27 is the stated conditional probability, and it is nearer to 1/2."
+
+Count words:
+
+Stand(1). The2 objection3 substitutes4 a5 different6 event7 for8 the9 one10 stated.11 The12 question13 conditions14 on15 at16 least17 one18 boy19 born20 on21 Tuesday,22 a23 specific24 day,25 not26 on27 at28 least29 one30 boy31 born32 on33 some34 day.35 The36 seven37 events38 for39 the40 seven41 days42 have43 union44 equal45 to46 having47 a48 boy,49 but50 the51 conditional52 probability53 given54 one55 specified56 event57 need58 not59 equal60 that61 given62 the63 union.64 The65 opening66 did67 not68 count69 children70 or71 descriptions;72 it73 counted74 ordered75 family76 outcomes77 once,78 using79 complements:80 196−16981 counts82 families83 with84 at85 least86 one87 Tuesday88 boy,89 including90 families91 with92 two93 such94 boys95 once,96 and97 49−3698 counts99 two-boy100 families101 with102 at103 least104 one105 Tuesday106 boy107 once.108 Hence109 13/27110 is111 the112 stated113 conditional114 probability,115 and116 it117 is118 nearer119 to120 1/5121 than122 to123 1/3.124
+
+Under 130. Good.
+
+Need ensure one paragraph. Heading ## Q2 then blank line? That is presumably okay. The instruction: Write heading `## Q2` and under it your text, and nothing else.
+
+Should we include line break? Probably:
+
+## Q2
+
+Stand. ...
+
+That is one paragraph after heading.
+
+Check style: Plain, exact, modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+Make sure we start paragraph with Stand.
+
+Potential nuance: The objection might be valid under some interpretation of "drawn at random from all families that have..." Might be ambiguous about sampling procedure? But standard interpretation is conditional probability. Affirmative opening is correct under standard model. The negative tries paradox.
+
+Should we address independence claim? Maybe add Bayes intuition? Word count still okay, but above is strong. It addresses repeated count.
+
+Could add: Two-boy families are more likely to satisfy Tuesday condition, so probability rises. That might strengthen. But we are under limit. Current draft 124 words. Could replace some? Maybe keep as is; it's sufficient.
+
+Check: "need not equal" - we could prove inequality? But example itself shows difference: given union =1/3, given Tuesday =13/27. But that's circular if using opening? However opening calculation is presumably unchallenged except interpretation. Objection says repeated count source. We refute by pointing counting once. Good.
+
+Make sure not to concede untested. Stand is appropriate.
+
+Is there any risk that panel expects concede? Let's double-check math thoroughly.
+
+14 outcomes per child: boy Mon... Sun, girl Mon... Sun. 196 total.
+
+E: at least one Tuesday boy. Complement: each child not Tuesday boy: 13 options each =>169. So E=27.
+
+Both boys and E: total both boys 49. Complement within both boys: each boy not Tuesday: 6 options (non-Tuesday days) =>36. So 13. Ratio 13/27 ≈0.48148. Distance to 0.5 =0.0185, to 0.333=0.148. Yes nearer to 1/2.
+
+Negative's argument: seven descriptions cover exactly families with at least one boy... proportion 49 of 147 or 1/3. That's correct for at least one boy, but not Tuesday boy. The "repeated count" - If you sum over days counting families per day, you'd double count? Actually sum_d |E_d| = 7*27=189. Families with at least one boy:147. Difference due to double counting families with boys on two different days (e.g., boy Tuesday and boy Wednesday). But conditional on a fixed day, no double counting issue.
+
+The phrasing "a two-boy family usually falls under two of the seven descriptions, once for each son" - Actually if both boys, they fall under descriptions for their respective days: if both same day, then one description; if different, two. If one boy, one description. So indeed averaging over descriptions unweighted would weight two-boy families more. But question fixes Tuesday before seeing family, not picks random description from family's sons. So irrelevant.
+
+Our reply addresses that.
+
+Potential improvement: explicitly say fixing Tuesday in advance is part of condition. Our draft says "specific day". Good.
+
+One paragraph: Ensure no line breaks within paragraph. Use single block.
+
+Output only heading and paragraph.
+
+Make sure no extra explanation.
+
+Deliver.

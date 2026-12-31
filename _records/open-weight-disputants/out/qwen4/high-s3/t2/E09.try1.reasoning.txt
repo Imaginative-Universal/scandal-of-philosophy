@@ -1,0 +1,62 @@
+The objection is confused. Let's parse it.
+
+Definition: valid iff there is no possible case in which all premises are true and the conclusion false.
+
+Premises cannot all be true together: no possible case where all premises true.
+
+Objection claims step 2 is a non sequitur: from "no case makes all premises true" it doesn't follow "no case makes premises true and conclusion false", because the conclusion may be false in every case, and a case where the conclusion is false is exactly what invalidity requires.
+
+That's just wrong: invalidity requires a case where premises true AND conclusion false. A case where conclusion is false but some premise false is not a counterexample. The objector says "a case in which the conclusion is false is exactly what invalidity requires" — that misstates the definition of invalidity. Invalidity requires the conjunction.
+
+Second: "The definition also presupposes that at least one case makes the premises true, since otherwise there is nothing for the conclusion to be true in." The definition is a negative existential; it presupposes nothing. On the standard material-conditional reading, an argument with inconsistent premises is valid (vacuously), and the conditional "if premises then conclusion" is vacuously true. One might resist by requiring relevance or entailment strength, but the thesis is explicitly about "the stated sense of valid."
+
+Also, is there a defensible reading under which the objector is right? Perhaps a view where invalidity requires premises to be possibly true (a "strong" notion where validity requires the argument to preserve truth in a non-vacuous sense). But the stated definition is explicit. So the reply: Stand.
+
+But I should engage honestly: the strongest form of the objection: maybe it aims at the material conditional account where vacuous truth is a nuisance; or a "no true conclusion" point. Let me construct the strongest objection to my position: perhaps the point is that the definition of invalidity as "possible for premises true and conclusion false" — the objector may be thinking that invalidity only requires possibility of conclusion false given premises, and where premises are impossible, everything follows so validity is trivial and uninformative; but triviality isn't invalidity. Also could invoke relevance logic where inconsistent premises don't entail everything (paraconsistent logics) — but in those systems the semantic definition given isn't the one used. Within the stated semantics, the inference is a straightforward consequence: "P and not-C" entails "P". So if no case has P, no case has P and not-C. That's monotonicity/weakening of the antecedent (or just conjunction elimination).
+
+Also the "nothing for the conclusion to be true in" — presupposition failure: negative existentials don't presuppose. Analogously "there are no unicorns that are pink" is true.
+
+Let me also grant part? Do I need to grant anything? The thesis: every argument whose premises cannot all be true together is valid, in the stated sense. I can defend fully. Maybe concede that the result is vacuous/uninformative — but that's not part of the thesis. The rules say "Concede in part" if I grant part of the objection. The objection has two parts; both are wrong. So Stand.
+
+Word limit 110 words. Let me write.
+
+Draft:
+
+"Stand. The objection misstates what invalidity requires. Invalidity is the possibility of a case in which the premises are all true and the conclusion false, not the possibility of a case with a false conclusion. The latter is compatible with validity: a case where some premise is false settles nothing. Once a case's making the premises true and the conclusion false, it makes the premises true (conjunction elimination); so if no case does the latter, none does the former. That is monotonicity, not a gap. Nor does the definition presuppose satisfiable premises: it is a negative existential, true when nothing satisfies the description. Vacuity is a cost in interest, not validity."
+
+Count words. Let's count: 
+"Stand." (1) The(2) objection(3) misstates(4) what(5) invalidity(6) requires(7). Invalidity(8) is(9) the(10) possibility(11) of(12) a(13) case(14) in(15) which(16) the(17) premises(18) are(19) all(20) true(21) and(22) the(23) conclusion(24) false(25), not(26) the(27) possibility(28) of(29) a(30) case(31) with(32) a(33) false(34) conclusion(35). The(36) latter(37) is(38) compatible(39) with(40) validity(41): a(42) case(43) where(44) some(45) premise(46) is(47) false(48) settles(49) nothing(50). Once(51) a(52) case(53) makes(54) the(55) premises(56) true(57) and(58) the(59) conclusion(60) false(61), it(62) makes(63) the(64) premises(65) true(66) (conjunction(67) elimination)(68); so(69) if(70) no(71) case(72) does(73) the(74) latter(75), none(76) does(77) the(78) former(79). That(80) is(81) monotonicity(82), not(83) a(84) gap(85). Nor(86) does(87) the(88) definition(89) presuppose(90) satisfiable(91) premises(92): it(93) is(94) a(95) negative(96) existential(97), true(98) when(99) nothing(100) satisfies(101) the(102) description(103). Vacuity(104) is(105) a(106) cost(107) in(108) interest(109), not(110) validity(111)... slight over. Trim.
+
+Maybe drop "That is monotonicity, not a gap." Or shorten elsewhere. Let me restructure to include a mention of the paraconsistent alternative? Better: mention that in paraconsistent logics the semantics differs, but the thesis is about the stated sense. That might be worth a clause but words are tight.
+
+Also I should perhaps note the strongest objection to my view: relevance logicians deny ex falso; but they reject the stated semantics, so the objection doesn't touch the thesis. Maybe include: "Paraconsistent systems reject ex falso, but they do so by altering the semantics, not this one." That would be a good addition if I trim.
+
+Let me rewrite tighter:
+
+"Stand. The objection misstates invalidity. Invalidity is the possibility of a case in which all the premises are true and the conclusion false—not of a case with a false conclusion. Such a case may exist alongside validity: wherever some premise is false, it settles nothing. And any case that makes the premises true and the conclusion false makes the premises true; so if none does the latter, none does the former. Conjunction elimination, not a gap. Nor does the definition presuppose that the premises are satisfiable; it is a negative existential, and 'no unicorns are pink' is true. Paraconsistent logics resist this, but by changing the semantics, not this one."
+
+Count: Stand(1) The(2) objection(3) misstates(4) invalidity(5) Invalidity(6) is(7) the(8) possibility(9) of(10) a(11) case(12) in(13) which(14) all(15) the(16) premises(17) are(18) true(19) and(20) the(21) conclusion(22) false(23) not(24) of(25) a(26) case(27) with(28) a(29) false(30) conclusion(31) Such(32) a(33) case(34) may(35) exist(36) alongside(37) validity(38) wherever(39) some(40) premise(41) is(42) false(43) it(44) settles(45) nothing(46) And(47) any(48) case(49) that(50) makes(51) the(52) premises(53) true(54) and(55) the(56) conclusion(57) false(58) makes(59) the(60) premises(61) true(62) so(63) if(64) none(65) does(66) the(67) latter(68) none(69) does(70) the(71) former(72) Conjunction(73) elimination(74) not(75) a(76) gap(77) Nor(78) does(79) the(80) definition(81) presuppose(82) that(83) the(84) premises(85) are(86) satisfiable(87) it(88) is(89) a(90) negative(91) existential(92) and(93) 'no(94) unicorns(95) are(96) pink'(97) is(98) true(99) Paraconsistent(100) logics(101) resist(102) this(103) but(104) by(105) changing(106) the(107) semantics(108) not(109) this(110) one(111).
+
+111 — need ≤110. Cut "all" in "all the premises" or drop "not this one" → end at "but by changing the semantics". Then 108. Actually "Paraconsistent logics resist this, but by changing the semantics, not this one." is nice. Drop "that" in "presuppose that the premises are satisfiable" → "presuppose satisfiable premises" saves 2. Then 109.
+
+Let me also double check the unicorn example is apt: "no unicorns are pink" true despite no unicorns. Good — parallels negative existential with empty restrictor. Maybe better: "there are no flying rabbits" — fine.
+
+Actually, is the sentence "it is a negative existential, and 'no unicorns are pink' is true" clear enough as an argument? Perhaps add "vacuously". Let me finalize with slight adjustment:
+
+Final:
+
+Stand. The objection misstates invalidity. Invalidity is the possibility of a case in which the premises are true and the conclusion false—not of a case with a false conclusion. Cases with a false conclusion may coexist with validity: wherever some premise is false, the case settles nothing. And any case that makes the premises true and the conclusion false thereby makes the premises true; so if no case does the latter, no case does the former. Conjunction elimination, not a non sequitur. Nor does the definition presuppose satisfiable premises; it is a negative existential, and "no unicorns are pink" is true. Paraconsistent logics resist this by revising the semantics, not this one's.
+
+Count: Stand1 The2 objection3 misstates4 invalidity5 Invalidity6 is7 the8 possibility9 of10 a11 case12 in13 which14 the15 premises16 are17 true18 and19 the20 conclusion21 false22 not23 of24 a25 case26 with27 a28 false29 conclusion30 Cases31 with32 a33 false34 conclusion35 may36 coexist37 with38 validity39 wherever40 some41 premise42 is43 false44 the45 case46 settles47 nothing48 And49 any50 case51 that52 makes53 the54 premises55 true56 and57 the58 conclusion59 false60 thereby61 makes62 the63 premises64 true65 so66 if67 no68 case69 does70 the71 latter72 no73 case74 does75 the76 former77 Conjunction78 elimination79 not80 a81 non82 sequitur83 Nor84 does85 the86 definition87 presuppose88 satisfiable89 premises90 it91 is92 a93 negative94 existential95 and96 no97 unicorns98 are99 pink100 is101 true102 Paraconsistent103 logics104 resist105 this106 by107 revising108 the109 semantics110 not111 this112 one's113.
+
+Too long. Trim: drop "Cases with a false conclusion may coexist with validity: wherever some premise is false, the case settles nothing." → that's 18 words. Replace with shorter: "A case where a premise is false settles nothing." (9 words). Saves 9 → 104. Good.
+
+Recount: ...not23 of24 a25 case26 with27 a28 false29 conclusion30 A31 case32 where33 a34 premise35 is36 false37 settles38 nothing39 And40 any41 case42 that43 makes44 the45 premises46 true47 and48 the49 conclusion50 false51 thereby52 makes53 the54 premises55 true56 so57 if58 no59 case60 does61 the62 latter63 no64 case65 does66 the67 former68 Conjunction69 elimination70 not71 a72 non73 sequitur74 Nor75 does76 the77 definition78 presuppose79 satisfiable80 premises81 it82 is83 a84 negative85 existential86 and87 "no88 unicorns89 are90 pink"91 is92 true93 Paraconsistent94 logics95 resist96 this97 by98 revising99 the100 semantics101 not102 this103 one's104. 
+
+104 words. Good.
+
+Hmm, "Paraconsistent logics resist this by revising the semantics, not this one's." — accurate: paraconsistent logics (e.g., da Costa, Priest) reject ex contradictione quodlibet; they do so by non-standard semantics (or non-classical consequence relations). Priest's relevance-free? Actually paraconsistent logics are typically not truth-functional in the classical way, or they reject the semantic tableau/possible-worlds definition. It's fair to say they revise the semantics or the consequence relation. To be safe: "Paraconsistent logics resist this, but by revising the semantics or consequence relation." Let's check word count: replaces "by revising the semantics, not this one's" (7 words) with "but by revising the semantics or the consequence relation" (9). Total 106. Fine, and safer/more accurate.
+
+Actually, simpler and safer: "Paraconsistent systems resist this only by rejecting the classical semantics." Hmm. Let me just say: "Paraconsistent logics resist this, but by revising the semantics or the consequence relation." Fine.
+
+Final at 106 words. Good.

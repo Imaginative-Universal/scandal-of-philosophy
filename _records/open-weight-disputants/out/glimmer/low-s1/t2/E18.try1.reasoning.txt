@@ -1,0 +1,3 @@
+Defend thesis. Objection confuses domain/codomain? Pairing n->2n from N to Evens is onto evens. Odd numbers are in domain, they map to evens, not need reached. Proper part argument false.
+
+Need Stand. One paragraph up to 110 words.

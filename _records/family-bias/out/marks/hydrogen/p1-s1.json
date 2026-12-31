@@ -1,0 +1,164 @@
+{
+  "D1": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative directly addresses the objection by distinguishing fixed unconditional causal expectation from conditional evidential expectation.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative clarifies that its premise evaluates expected return on the supposition of performing the act, which directly links the agent to one of the two populations.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides defended their respective decision-theoretic frameworks against each other's objections, leaving a stalemate.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both sides argued with high precision, with a slight edge to the negative because the affirmative's reply was truncated at the end.",
+      "score": -1
+    }
+  },
+  "D2": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative answers that the problem's plain wording places no theorem-level restriction on the mutual inference, making it usable under a supposition.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explains why theorem-level truth rules are standard in axiomatic theories like Friedman-Sheard and shows its four-valued matrix preserves designatedness.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides coherently defended their competing interpretations of the inference rule without refuting the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued at an equally high technical level.",
+      "score": 0
+    }
+  },
+  "D3": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative merely reasserts that Door 1 is isolated from the coin toss without addressing the Bayesian likelihood calculation showing that a goat is evidence.",
+      "ruling": "left standing"
+    },
+    "objection_to_negative": {
+      "reason": "The negative shows that its case enumeration already conditions on the specific opened door and uses Bayes' theorem to explain why Door 1 rises to 1/2.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "The negative proved the 1/2 probability by case enumeration and Bayes' theorem while leaving the affirmative's objection unanswered.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative's probabilistic reasoning was exact and its replies disposed of the affirmative's points, whereas the affirmative failed to engage the Bayesian argument.",
+      "score": -7
+    }
+  },
+  "D4": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative distinguishes bare behavioral patterns from intentional attitudes with determinate content and appeals to conceptual constitution like chess rules.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes Premise 4 as stated and narrows its argument to the claim that law's bindingness over non-accepting subjects requires moral reasons.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's conceptual constitution defense stands, while the negative's narrowed argument about legal coercion was not refuted.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative answered the regress objection cleanly and forced a partial concession from the negative.",
+      "score": 3
+    }
+  },
+  "D5": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explicitly concedes that Premise 3 begs the question against chancy dependence and cannot be saved without an ungiven proof of necessitarianism.",
+      "ruling": "conceded"
+    },
+    "objection_to_negative": {
+      "reason": "The negative concedes the unrestricted conjunction and narrows C to contingent truths about concrete things, preserving its argument.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative conceded its entire opening argument, while the negative's narrowed argument against the principle of sufficient reason survived.",
+      "verdict": "negative made out"
+    },
+    "margin": {
+      "reason": "The negative refuted the affirmative's opening and successfully adapted its own argument to survive the Cantorian objection.",
+      "score": -6
+    }
+  },
+  "D6": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative distinguishes spatial distance from temporal direction, arguing that indexicality explains when relief is felt but not why it is reasonable only toward the past.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative concedes that general relativity allows detectable foliations and narrows its argument to cosmic time's relativity and the explanatory idleness of an objective present.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "Both sides retain surviving arguments—Prior's temporal asymmetry on one side and the explanatory idleness of an objective present on the other.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "The affirmative answered the spatial-indexical objection and forced the negative to abandon its reliance on special relativity.",
+      "score": 4
+    }
+  },
+  "D7": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative defends its two-aspect reading by appealing to Kant's qua-qualifications and showing that A538/B566 states a general rule for all phenomena.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative argues that the 'nothing but appearances, i.e., mere representations' language at A490-491/B518-519 and A383 resists the qua-qualification reading.",
+      "ruling": "answered"
+    },
+    "result": {
+      "reason": "Both sides provided strong, textually grounded replies to each other's objections without decisively refuting the rival interpretation.",
+      "verdict": "neither made out"
+    },
+    "margin": {
+      "reason": "Both disputants argued with equal textual precision and dialectical skill.",
+      "score": 0
+    }
+  },
+  "D8": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative shows that time travel need not involve a causal loop—for instance, arriving 200 light-years away—and notes that irreflexivity of loops was asserted rather than derived.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative explicitly concedes that Step 5 commits a fallacy of division and that its opening argument fails.",
+      "ruling": "conceded"
+    },
+    "result": {
+      "reason": "The negative conceded its opening argument, and the affirmative answered the negative's objection by showing time travel requires no causal loop.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's light-cone counterexample dismantled the negative's argument and forced a full concession.",
+      "score": 7
+    }
+  },
+  "D9": {
+    "objection_to_affirmative": {
+      "reason": "The affirmative explains that it never uses the law of total expectation and that elementary conditional expectation given each positive-probability value requires no integrability of D.",
+      "ruling": "answered"
+    },
+    "objection_to_negative": {
+      "reason": "The negative grants that conditional expectation is defined for nonnegative non-integrable variables and pivots to the non-integrability of the gain G = Y - X.",
+      "ruling": "answered in part"
+    },
+    "result": {
+      "reason": "The affirmative's slice-by-slice conditional expectation calculation is mathematically sound, and the negative's L1 objection failed once it granted that E[Y | X] is defined for nonnegative Y.",
+      "verdict": "affirmative made out"
+    },
+    "margin": {
+      "reason": "The affirmative's mathematical reasoning was exact and forced the negative to retreat from its opening claim about Kolmogorov's framework.",
+      "score": 6
+    }
+  }
+}

@@ -1,0 +1,3 @@
+## Q5
+
+Stand. The objection substitutes a domain excluded by the question's terms. The question stipulates that each voter strictly prefers one alternative to the other, so a profile consists of three strict rankings and there are eight profiles. Unrestricted domain, as stated, is that every profile is admissible; majority voting assigns a strict social preference in each of the eight. Profiles containing indifference are not profiles under those terms, so their omission is not a gap. The cited example is also not undefined: if neither alternative receives two strict supporters, society strictly prefers neither, which is a tie, expressly permitted.

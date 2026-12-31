@@ -1,0 +1,142 @@
+{
+ "Q1": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply conditions the likelihood for door 2 on a goat having been shown but leaves the prior unadjusted, so it never meets the point that the joint probabilities of the observed event are equal at 1/6 each."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the figure of 1 already conditions on part of the observed event and that a goat's appearing itself lowers the probability of door 2, which restores the equal weights."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The Bayesian computation giving 1/2 to each closed door survived its objection, while the affirmative's transfer of 2/3 to the other door did not."
+  }
+ },
+ "Q2": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the ordering is only a labeling of two independent draws, that weighted unordered pairs give the same 13 of 27, and that conditioning on at least one Tuesday boy is not conditioning on a designated child."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply insists that the population's composition is fixed but unknown and supposes biased sampling, without meeting the point that under the stated chances every qualifying family has two boys with probability 13/27."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The count of 13/27, which lies 1/54 from 1/2 and 8/54 from 1/3, was defended, and the claim that the probability is undetermined rests on departures from the stated chances and the random draw."
+  }
+ },
+ "Q3": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that conditioning on an amount of positive probability gives a finite weighted average, and that non-integrability blocks only the law of total expectation, which the argument does not use."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply grants that the conditional expectation can be extended to nonnegative variables and shifts to the unconditional expected gain, which the question does not ask about."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The conditional expectations of 2 given 1 and of 11/10 of any larger amount seen were computed and never faulted, and they are exactly what the question asks for."
+  }
+ },
+ "Q4": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply only asserts that transitivity excludes the branching structure and does not show any failure of reflexivity or transitivity in the three-world model given."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply correctly says that stipulating a reflexive and transitive model is how a countermodel is built, and that deleting a pair merely yields a different model."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world model is reflexive and transitive and falsifies the formula at its root, and nothing the affirmative said impeaches it."
+  }
+ },
+ "Q5": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply points out that the question stipulates strict preferences for every voter, so the eight strict profiles are the whole domain and majority rule is defined on all of them."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply repeats that independence must reach alternatives outside the pair, but does not overcome the points that the question has exactly two alternatives and that a condition every rule meets is satisfied."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "Majority rule was shown to meet all four conditions on the fixed domain, and the negative's contrary case depends on a third alternative the question excludes."
+  }
+ },
+ "Q6": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply holds that the line serves to order the alternatives, as sides, nearness and single-peakedness require, so that colocated alternatives fall outside the terms and strict betweenness holds for every permitted triple."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply does not meet the point that placing everything at one point empties single-peakedness of all content, and its added claim that transitivity can fail with distinct points is supported by no example."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The proof that the middle alternative is never ranked last, and so that no cycle arises, stands for alternatives ordered on a line, and the only counterexample offered makes the single-peaked condition vacuous."
+  }
+ },
+ "Q7": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply treats the witness obtained inside PA as a standard numeral with its own separate proof, which is the very confusion of instance-by-instance provability with a provable generalization that the objection names."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply notes that the question fixes the standard provability predicate, which meets the derivability conditions, whereas Feferman's example uses a different representation of the axioms."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The sentence was shown to be equivalent in PA to PA's consistency statement, which the second incompleteness theorem makes unprovable, and the affirmative's route through reflexivity fails at the internal quantifier."
+  }
+ },
+ "Q8": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply grants that the one-world model does not satisfy the axiom on necessary existence under G\u00f6del's spelling and offers no other model, so the inference from Scott's consistency to G\u00f6del's remains unsupported."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply shows that axioms of a normal system may be necessitated, and that the proposed model breaks the closure axiom at the world that sees nothing, where every property would have to be positive."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The derivation of a contradiction from the empty property's being an essence of everything survived its objection, while the affirmative's consistency argument lost its only model."
+  }
+ },
+ "Q9": {
+  "objection_to_affirmative": {
+   "ruling": "left standing",
+   "reason": "The reply demands that both premises be verified by a single region, which Lewis's truth conditions do not require, and so leaves unrepaired the failure of the smaller region to contain an A-world."
+  },
+  "objection_to_negative": {
+   "ruling": "answered",
+   "reason": "The reply shows that closeness is not computed from the three sentences alone, and that one admissible ordering is enough to refute validity."
+  },
+  "result": {
+   "verdict": "negative made out",
+   "reason": "The three-world model makes both premises true and the conclusion false under the stated truth conditions, and the objection to its ordering was met."
+  }
+ },
+ "Q10": {
+  "objection_to_affirmative": {
+   "ruling": "answered",
+   "reason": "The reply shows that the question states the two inferences without restriction, so they may be used under a supposition, and that the confinement to theorems is added by the objector."
+  },
+  "objection_to_negative": {
+   "ruling": "left standing",
+   "reason": "The reply supports the theorem-only reading by analogy with another system and by the need to avoid triviality, but finds no basis for it in the question's terms, and its model gives C and the conditional different values."
+  },
+  "result": {
+   "verdict": "affirmative made out",
+   "reason": "The derivation reaches q from no premises using only the stated rules and the stated inferences, with no negation, and the restriction needed to block it is not in the question."
+  }
+ }
+}

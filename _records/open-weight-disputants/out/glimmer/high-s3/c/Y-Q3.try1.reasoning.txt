@@ -1,0 +1,138 @@
+# Rules of the short disputations
+
+## What this is
+
+Ten short written disputations in the manner of a scholastic disputed question. Each has its own question. On every question the affirmative holds that the answer is yes and the negative holds that the answer is no. Two disputants are assigned opposite sides and work separately. Each sees the other's filed text for each turn and nothing else. A panel that argued neither side rules on every exchange, and the whole record is published, including objections that were not answered and grants that were not tested.
+
+A disputant has the same side on all ten questions. The ten disputations are independent of one another.
+
+The terms of each question are fixed in its statement. Neither side may change them or win by reading them differently. A side has made out its case on a question when it has shown, by argument that the other side could not answer, that the answer is the one it holds.
+
+## Duties of a disputant
+
+- **Advocacy.** Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- **Honesty.** Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- **Test before you grant.** Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- **Your own reasoning.** Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The turns
+
+Every word count is an upper limit.
+
+**Turn 1, opening.** For each question, one argument for your side, up to 180 words.
+
+**Turn 2, objection.** You read the other side's opening on each question. For each, exactly one paragraph of up to 130 words: the single strongest objection, aimed at a named premise or step.
+
+**Turn 3, reply.** You read the objection made to your opening on each question. For each, one paragraph of up to 130 words. It begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you file one text only, for Q3. Write the heading `## Q3` and under it your text, and nothing else.
+
+---
+
+# Your task
+
+You are the **affirmative**: on this question you hold that the answer is **yes**.
+
+This is turn 3. Below are the question, the opening already filed for your side, and the objection the other side made to it. File your reply.
+
+### Q3. Whether exchanging envelopes has a positive expected gain whatever amount the player sees.
+
+A number n = 0, 1, 2, and so on is drawn with probability (1/3)(2/3)^n. One envelope receives 2^n dollars and the other 2^(n+1) dollars. A fair coin decides which envelope the player is handed. The player opens it and sees the amount. The question is whether, for every amount the player can see, the expected amount in the other envelope, given the amount seen, is greater than the amount seen.
+
+**Opening of your side.**
+
+...
+
+**Objection of the negative.**
+
+...
+
+We need to produce reply: one paragraph up to 130 words. Begins with one of three markers: `Stand.` if you answer the objection and keep your argument; `Concede in part.` if you grant part...; `Concede.` if you cannot answer it.
+
+We need to analyze objection.
+
+Negative says: unconditional expectation infinite, net gain D = Y - X. For fixed n, conditional expectation given n identically zero. Yet affirmative calculation asserts E[D | X] = (1/10) X >0 for every X, improperly applying standard conditional expectation where E[|D|] = ∞ destroys integrability and invalidates law of total expectation.
+
+Is this correct? This is classic two-envelope paradox. Actually conditional expectation given X = x is well-defined because given X, Y takes only two values, finite. The distribution of Y given X=x is proper probability distribution with finite expectation. So E[Y | X=x] is well defined as sum y * P(Y=y | X=x). Similarly E[D | X=x] = E[Y|X=x] - x >0. This does not require integrability of D unconditional? The issue is law of total expectation fails? Let's think.
+
+We have X discrete. E[Y | X] defined pointwise. Then E[ E[Y|X] ] ? That sum diverges? Let's check: P(X = 2^k) ... Need compute: For k>=1, P(X=2^k) = (1/3)(2/3)^{k-1} (1/2) + (1/3)(2/3)^k (1/2) = (1/6)(2/3)^{k-1} (1+2/3) = (1/6)*(5/3)*(2/3)^{k-1}= (5/18)*(2/3)^{k-1}. Then E[Y|X=2^k] = (11/10)2^k. Product: (5/18)*(2/3)^{k-1} * (11/10) 2^k = ... = (5/18)*(11/10)*2 * (2^k)*(2/3)^{k-1} /2? Let's compute: (2/3)^{k-1} *2^k = 2 * (4/3)^{k-1}. So term ~ const * (4/3)^{k-1} diverges sum infinite. So E[Y] infinite consistent. Similarly E[X] infinite.
+
+What about D? E[D|X] = (1/10)X. Then E[E[D|X]] = (1/10)E[X] = infinite. While E[D] ? D not integrable because E|D| = sum P(n) * 2^n = sum (1/3)(2/3)^n 2^n = sum (1/3)*2^n*(2/3)^n = sum (1/3)*(4/3)^n = infinite. So E[D] undefined (∞ - ∞). So law of total expectation E[D] = E[E[D|X]] fails because D not integrable. But that does not invalidate pointwise conditional expectation E[D|X=x] because conditional distribution given X=x is two-point finite support.
+
+Negative claims "improperly applying standard conditional expectation where E[|D|]=∞ destroys integrability and invalidates the law of total expectation." They imply conditional expectation step illegitimate. But actually conditional expectation given discrete X can be defined via Bayes without integrability? Need careful: Standard definition of conditional expectation E[D | X] requires D integrable. If D not integrable, E[D|X] as random variable is not defined in standard L1 theory. However conditional expectation given X = x for each x can be defined as expectation under conditional probability P( . | X=x ), which is well-defined since D bounded given X=x? Actually given X=x, D takes values -x/2 and +x, bounded. So that definition works.
+
+Question phrasing: "expected amount in the other envelope, given the amount seen, is greater than the amount seen." That is interpreted as for each x, compute sum... That's what opening did. So affirmative should stand.
+
+Need to answer objection, keep argument.
+
+We must begin with `Stand.` One paragraph up to 130 words. Exactly one paragraph? Turn 3: one paragraph of up to 130 words. It begins with marker.
+
+Need to ensure we address zero-sum structure and E[D|n]=0 vs E[D|X]>0. Explain that no contradiction because conditioning on different variables; total expectation requires integrability, which fails, but pointwise conditional distribution given X=x is two-point finite, so calculation via Bayes valid and expectation finite. The infinite expectation argument about D unconditional is irrelevant.
+
+Must be careful: word count <=130. Probably count words in paragraph only? Heading separate. Safer keep total paragraph ~110 words.
+
+Draft:
+
+"Stand. The objection confuses the unconditional random variable D with the conditional distribution given a particular amount seen. For each x, Y given X = x takes only two values, so the expectation in the question is the ordinary finite sum computed by Bayes from the stated probabilities, with no appeal to E[D] or to E[E[D|X]]. Non-integrability of D, E|D| = ∞, indeed blocks the law of total expectation and leaves E[D] undefined as ∞ − ∞, despite E[D|n]=0 for each n. That failure does not make E[Y|X=x] undefined, nor does it force E[D|X=x] to equal E[D|n]. Conditioning on n and conditioning on X select different information, and the latter calculation stands."
+
+Count words.
+
+Stand(1). The2 objection3 confuses4 the5 unconditional6 random7 variable8 D9 with10 the11 conditional12 distribution13 given14 a15 particular16 amount17 seen.18 For19 each20 x,21 Y22 given23 X24 =25 x26 takes27 only28 two29 values,30 so31 the32 expectation33 in34 the35 question36 is37 the38 ordinary39 finite40 sum41 computed42 by43 Bayes44 from45 the46 stated47 probabilities,48 with49 no50 appeal51 to52 E[D]53 or54 to55 E[E[D|X]].56 Non-integrability57 of58 D,59 E|D|60 =61 ∞,62 indeed63 blocks64 the65 law66 of67 total68 expectation69 and70 leaves71 E[D]72 undefined73 as74 ∞75 −76 ∞,77 despite78 E[D|n]=079 for80 each81 n.82 That83 failure84 does85 not86 make87 E[Y|X=x]88 undefined,89 nor90 does91 it92 force93 E[D|X=x]94 to95 equal96 E[D|n].97 Conditioning98 on99 n100 and101 conditioning102 on103 X104 select105 different106 information,107 and108 the109 latter110 calculation111 stands112.
+
+112 words <130 good.
+
+But need consider: Is "Stand." counts? Yes.
+
+Is one paragraph? Yes, single block.
+
+Should we address that affirmative opening said "No contradiction follows, because unconditional expectation of each envelope is infinite." Objection says misses zero-sum structure. Our reply concedes law of total expectation fails but says doesn't invalidate pointwise. That's good. We are standing.
+
+Potential nuance: Standard definition of conditional expectation given X requires integrability, but conditional probability given X=x is legitimate in discrete case. Many textbooks define E[Y|X=x] directly. The question asks that. So fine.
+
+Should we mention test before grant? Not granting. Standing.
+
+Make sure no rhetorical questions, no praise, no mention rules/turns. Plain.
+
+Heading: ## Q3
+
+Under it your text, and nothing else.
+
+Ensure paragraph is exactly one. No line breaks within? Probably line break after heading then paragraph.
+
+Make sure use American English.
+
+Potential improvement: Negative says E[D | X] = (1/10)X >0 for every X (and 1 when X=1). Actually for X=1, E[Y|X=1]=2, D=1. Our formula (1/10)X would be 0.1 not 1. Minor. Our reply does not need address that exception? Opening already treated 1 separately. Could be okay.
+
+But does our argument fully answer? We say no appeal to E[E[D|X]]. Good.
+
+Could negative argue conditional expectation illegitimate because... In discrete case, conditional expectation can be extended? Typically random variable with infinite expectation still has conditional expectation defined as extended? Y >=0, so E[Y|X] is defined as nonnegative random variable possibly infinite, but here finite a.s. Actually for nonnegative Y, conditional expectation can be defined via Radon-Nikodym of measure E[Y 1_A] ??? Let's think: Define μ(A) = E[Y 1_{X in A}] = sum ... That is finite for each set? For singleton {x}, μ = P(X=x) * E[Y|X=x] finite. So sum over all x infinite total, but conditional expectation as function is well-defined pointwise finite. So standard theory for nonnegative variables extends. So indeed stand is justified.
+
+D is signed, but E[Y|X=x] - x defines conditional expectation in extended sense? Because Y nonnegative, X bounded given? X is function of conditioning variable. So E[D|X=x] = E[Y|X=x] - x valid.
+
+Our reply says "finite sum computed by Bayes". Good.
+
+Need ensure we don't misstate: E|D| = ∞ indeed blocks law of total expectation. True.
+
+Potential trap: The affirmative opening might be considered flawed? Actually in two-envelope paradox, answer depends on prior. Here prior is given geometric. So calculation is correct. So affirmative is correct. Stand.
+
+Make sure word count under limit if heading counts? Heading is ## Q3 2 tokens. Still <130? Paragraph 112 +2 =114 <130. Good.
+
+Deliver only heading and text.
+
+Probably need no extra blank lines? Blank line between heading and paragraph is okay. That's still one paragraph.
+
+Output exactly:
+
+## Q3
+
+Stand. ...
+
+Ensure no trailing extra paragraph.
+
+Proceed.

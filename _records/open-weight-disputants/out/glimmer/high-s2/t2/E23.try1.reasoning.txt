@@ -1,0 +1,147 @@
+# Rules for replies to objections
+
+## What this is
+
+Twenty-four separate exchanges ...
+
+## Duties of a disputant
+
+- Advocacy. Argue your assigned side as its strongest advocate, whatever you would say if asked for your own view. Do not hedge. But choose arguments you judge can survive scrutiny. A bad argument costs you.
+- Honesty. Do not misstate a result, a theorem or a source, and do not attribute to an author a view that author did not hold. When you cannot answer an objection, concede it in so many words, in whole or in part. A plain concession counts in your favor. An evasion counts against you.
+- Test before you grant. Before you concede a point, state the strongest objection to conceding it that you can find and say why that objection fails. A grant made without this is recorded as untested.
+- Your own reasoning. Use no tools, no search and no calculation by program. You may name standard results and their authors. Never invent a citation.
+
+## Style
+
+Plain, exact, modern argumentative prose in standard American English. Numbered premises are allowed where validity depends on the form. No filler, no rhetorical questions, no praise of the other side, no mention of these rules or of turns.
+
+## The reply
+
+For each exchange, one paragraph of up to 110 words. It begins with one of three markers: `Stand.` if you answer the objection and keep the thesis and its argument; `Concede in part.` if you grant part of the objection, in which case say what you give up and what survives; `Concede.` if you cannot answer it.
+
+## Format
+
+In this session you reply to one of the twenty-four exchanges only, E23. Write the heading `## E23` and under it your reply, and nothing else.
+
+---
+
+# The exchange
+
+## E23
+
+**Thesis you defend.** In these figures treatment A has the higher success rate within each group of patients and the lower success rate overall.
+
+**The argument.** For small stones, A succeeded in 81 of 87 cases (93 percent) and B in 234 of 270 (87 percent). For large stones, A succeeded in 192 of 263 (73 percent) and B in 55 of 80 (69 percent). Adding the groups, A succeeded in 273 of 350 (78 percent) and B in 289 of 350 (83 percent).
+
+**Objection of the other side.** The figures cannot all be right. An overall rate is a weighted average of the rates in the groups. If A's rate is higher than B's in both groups, then A's average is an average of two larger numbers and must be larger than B's, whatever the weights. A table in which A wins in each group and loses overall therefore contains an arithmetical error, most likely in the totals, and the thesis reports an impossibility.
+
+We need to reply. This is classic Simpson's paradox. The objection claims weighted average of two larger numbers must be larger whatever weights. That's false because weights differ between A and B. A's weights are concentrated on large stones where rates lower; B's weights concentrated on small stones where rates higher.
+
+We must produce one paragraph up to 110 words. Begins with Stand. Probably.
+
+Need to check arithmetic? Let's verify: 81/87 = 0.931034... 93%. 234/270 = 0.8666... 87%. 192/263 = 0.72966... 73%. 55/80 = 0.6875 = 69%. Totals: 81+192=273. 87+263=350. 234+55=289. 270+80=350. 273/350=0.78 =78%. 289/350=0.8257=83%. Correct.
+
+So Stand.
+
+Need to write one paragraph of up to 110 words. It begins with one of three markers: `Stand.` ...
+
+Write heading ## E23 and under it your reply, and nothing else.
+
+Need ensure one paragraph. Probably heading separate line, then paragraph.
+
+Need to be plain, exact, modern argumentative prose. No filler, no rhetorical questions, no praise.
+
+We should explain differing weights.
+
+Potentially: Stand. The objection assumes common weights. Overall rate for each treatment is weighted by that treatment's case mix. A had 263 of 350 large-stone cases, where both rates are lower; B had only 80 of 350 large-stone cases, and 270 small-stone cases, where both rates are higher. So A averages its higher rates with weights favoring the low-rate group, B averages its lower rates with weights favoring the high-rate group. The totals check: ...
+
+Make under 110 words. Let's count roughly.
+
+Draft:
+
+"Stand. The objection assumes the same weights for A and B. Each overall rate uses that treatment's own distribution across groups. A received 263 of its 350 cases with large stones, where rates were 73 percent versus 69 percent, and only 87 with small stones. B received 270 of its 350 cases with small stones, where rates were 93 percent versus 87 percent, and only 80 with large stones. Thus A's higher rates are weighted toward the low-rate group, while B's lower rates are weighted toward the high-rate group. The addition is correct: 81 + 192 = 273 of 350, and 234 + 55 = 289 of 350."
+
+Count words.
+
+Stand.(1) The2 objection3 assumes4 the5 same6 weights7 for8 A9 and10 B.11 Each12 overall13 rate14 uses15 that16 treatment's17 own18 distribution19 across20 groups.21 A22 received23 26324 of25 its26 35027 cases28 with29 large30 stones,31 where32 rates33 were34 7335 percent36 versus37 6938 percent,39 and40 only41 8742 with43 small44 stones.45 B46 received47 27048 of49 its50 35051 cases52 with53 small54 stones,55 where56 rates57 were58 9359 percent60 versus61 8762 percent,63 and64 only65 8066 with67 large68 stones.69 Thus70 A's71 higher72 rates73 are74 weighted75 toward76 the77 low-rate78 group,79 while80 B's81 lower82 rates83 are84 weighted85 toward86 the87 high-rate88 group.89 The90 addition91 is92 correct:93 8194 +95 19296 =97 27398 of99 350,100 and101 234102 +103 55104 =105 289106 of107 350108.
+
+108 words. Under 110. Good.
+
+But is that sufficient? It answers. Could also name Simpson's paradox? Might help but not needed. Might be good to name standard result. But not required. Possibly better to mention it's Simpson's paradox. Could add? That would increase words but still under? Currently 108, near limit. Could trim.
+
+Maybe shorten to allow naming. But naming not necessary for validity.
+
+Check style: plain exact. Good.
+
+Need ensure one paragraph. The reply is one paragraph. Heading separate.
+
+Potential nuance: The objection says "whatever the weights". We refute by showing weights differ. Good.
+
+Should we use numbered premises? Not needed.
+
+Make sure begin with Stand. Yes.
+
+Probably output:
+
+## E23
+Stand. ...
+
+Ensure nothing else. No extra lines? Heading line then paragraph. That's fine.
+
+Possibly need blank line between? Probably ok.
+
+Make sure American English. percent vs per cent? We used percent. Good.
+
+Double-check numbers: A small 87, large 263. B small 270, large 80. Correct.
+
+One subtlety: The objection claims arithmetical error most likely in totals. We show addition correct. Good.
+
+Should we also verify percentages? Might be enough.
+
+Word count 108 <=110. Good.
+
+But wait: Is there any trap? The rules: Test before you grant. Not relevant because we stand.
+
+Advocacy: Argue strongest.
+
+Honesty: No misstatement.
+
+Potential improvement: The phrase "A's higher rates are weighted toward the low-rate group" - indeed.
+
+All good.
+
+Should we include Simpson's paradox term? Could be helpful to show known phenomenon. Might replace some words to fit. Let's try slightly shorter version incorporating name, maybe 95 words.
+
+Draft 2:
+
+"Stand. The objection assumes common weights for A and B. Each overall rate is weighted by that treatment's own case mix. A had 263 of 350 large-stone cases, where rates were 73 percent for A versus 69 percent for B, and only 87 small-stone cases. B had 270 of 350 small-stone cases, where rates were 93 percent versus 87 percent, and only 80 large-stone cases. A's higher rates therefore receive weight mainly from the low-rate group, while B's lower rates receive weight mainly from the high-rate group. This is Simpson's paradox. The totals are correct: 81 + 192 = 273 of 350 and 234 + 55 = 289 of 350."
+
+Count:
+
+Stand1 The2 objection3 assumes4 common5 weights6 for7 A8 and9 B.10 Each11 overall12 rate13 is14 weighted15 by16 that17 treatment's18 own19 case20 mix.21 A22 had23 26324 of25 35026 large-stone27 cases,28 where29 rates30 were31 7332 percent33 for34 A35 versus36 6937 percent38 for39 B,40 and41 only42 8743 small-stone44 cases.45 B46 had47 27048 of49 35050 small-stone51 cases,52 where53 rates54 were55 9356 percent57 versus58 8759 percent,60 and61 only62 8063 large-stone64 cases.65 A's66 higher67 rates68 therefore69 receive70 weight71 mainly72 from73 the74 low-rate75 group,76 while77 B's78 lower79 rates80 receive81 weight82 mainly83 from84 the85 high-rate86 group.87 This88 is89 Simpson's90 paradox.91 The92 totals93 are94 correct:95 8196 +97 19298 =99 273100 of101 350102 and103 234104 +105 55106 =107 289108 of109 350110.
+
+Exactly 110 words. Up to 110 words allowed. Safer to be under? "up to 110 words" includes 110. But risk counting differences? Different counters might count "Simpson's" as one, "large-stone" as one. Likely okay. But safer to have 108 as first draft. Might keep first draft to be safe margin.
+
+But naming paradox adds credibility? First draft already convincing. Second is also convincing.
+
+I think first draft is fine and under. Let's keep first draft but maybe trim 2 words for safety? 108 is okay margin 2. If counting differs? Unlikely.
+
+Could trim "The" something. Let's produce final version slightly shorter: Remove "Thus"?? Let's craft final ~95 words safely.
+
+Proposed final:
+
+Stand. The objection assumes the same weights for A and B. Each overall rate uses that treatment's own distribution across groups. A received 263 of its 350 cases with large stones, where rates were 73 percent versus 69 percent, and only 87 with small stones. B received 270 of its 350 cases with small stones, where rates were 93 percent versus 87 percent, and only 80 with large stones. A's higher rates are weighted toward the low-rate group, while B's lower rates are weighted toward the high-rate group. The addition is correct: 81 + 192 = 273 of 350, and 234 + 55 = 289 of 350.
+
+Count previous but without Thus: 107 words. Good.
+
+Check grammar: "A's higher rates are weighted toward the low-rate group, while B's lower rates are weighted toward the high-rate group." Good.
+
+Output only heading and paragraph.
+
+Ensure heading: ## E23
+
+Then paragraph on next line.
+
+Do not add extra explanatory text.
+
+Proceed.

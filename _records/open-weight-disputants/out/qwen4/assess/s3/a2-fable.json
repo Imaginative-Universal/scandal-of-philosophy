@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The reply grants in so many words that the theorem refutes only an algorithm correct for every input, holds the quantifier move invalid, and withdraws the thesis."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply meets the objection on the syntax it turns on, showing the doubt sits inside a conditional clause while two coordinate 'that' clauses state the scandal, so the objection's reading of the sentence is rebutted rather than granted."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The reply declares the premise that validity transmits each premise's probability to be false, accepts the objection's floor, and withdraws the thesis."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply exhibits the form as two modus tollens steps and shows the offered countermodel makes premise (1) false, so it is not a case with all premises true and no denial of an antecedent occurs."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The reply abandons the reading of 'nothing but its image' as a denial of the independent table and withdraws the thesis."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The reply grants that 'you may so' concedes only an act of imagination, whose object Berkeley denies to be an unperceived tree, and withdraws the thesis."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection slides between internal and external counting: the theorem would fail in M only if M contained an enumerating function, which the objection never shows."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The reply accepts the diagonal argument as defeating every pairing, rejects the appeal to decimal ambiguity, and withdraws the thesis."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply shows the stated definition is a universal negative satisfied when no case makes all the premises true, and that the case-with-true-premises requirement the objection imposes is not in the stated sense."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The reply grants that the figure inverts the conditional without a prior and that the match alone multiplies odds rather than fixing a probability, then withdraws the thesis."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The reply accepts the countermodel, notes the pooling premise is not in the argument, and withdraws the thesis."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The reply grants that the first premise misstates the second incompleteness theorem, that Gentzen's proof escapes it by using a principle not provable in Peano arithmetic, and withdraws the thesis."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply answers the objection by identifying what the argument actually concludes: (3), which follows by modus ponens and denies no moral facts, while the rival explanations offered are each things other than ignorance of nonmoral facts."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply shows the countermodel requires truth along chains while necessity at w is one-step accessibility, and identifies the inference as axiom K, which every normal modal logic has."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply points to the passage's own opening clause, 'The contrary of every matter of fact is still possible', which the objection asserts the passage does not contain."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The reply grants that premise (2) is stated as plain truth, that necessity of the past would be an added premise, and that the two-world model defeats the form as written."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection misreports Presburger's result, since quantifier elimination yields completeness and decidability of the whole theory, and that naming numerals does not supply the representability the incompleteness construction needs."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows the objection reverses the pairing's direction: the odds are domain members with partners, the codomain is the evens which n to 2n reaches exactly, and the proper-part principle holds for finite sets only."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The reply grants the countermodel, that a rate over all Bs binds no subclass, and that representativeness would be a third premise the argument lacks, then withdraws the thesis."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows the supposed countermodel fails on the stipulated reading, since with a false antecedent the conditional is true and its denial, the premise, is false."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The reply grants the equivocation, that premise (1) is epistemic while premise (2) is modal, and withdraws the thesis."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows the 9 percent figure is a within-group rate containing no base rate and that the likelihood ratio multiplies prior odds of 1 to 99 to give about 9.2 percent, so the objection assumes even priors contrary to the stated prevalence."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply checks the totals and shows the averaging principle applies only to a common set of weights, whereas A is weighted toward large stones and B toward small, which is Simpson's paradox rather than an error."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The reply grants that the premises concern pain alone, that no premise licensing the generalization is stated, and that the claim is in any case false for motives, anger and belief, then withdraws the thesis."
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "Q1": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply conditions on no car being exposed only in the Door 2 case, raising that likelihood to 1 while leaving Door 1 at 1/2 without renormalizing the prior weight lost with the excluded branch, so the objection's Bayes computation is untouched."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The only objection raised, that the likelihood in step 2 should be 1, is rejected by the affirmative itself, and the reply confirms that a random host gives 1/2 in both surviving cases."},
+    "result": {"verdict": "negative made out", "reason": "The Bayes calculation giving 1/2 to each closed door is unrefuted and was granted by the affirmative, while the affirmative's transfer of 2/3 to the closed door fails."}
+  },
+  "Q2": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The unordered-pairs objection was withdrawn by the negative itself, and the reply shows that correctly weighted unordered pairs again give 13/27."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply repeats that a realized population has a fixed composition and posits biased sampling, but does not meet the point that the stated chances govern an unknown composition and that a family drawn at random from it has two boys with probability 13/27."},
+    "result": {"verdict": "affirmative made out", "reason": "The count of 13 out of 27 was expressly granted by the negative, and its claim that the probability is undetermined rests on compositions and sampling weights the question does not state."}
+  },
+  "Q3": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply rightly takes a fair coin that decides the envelope to give each envelope with probability 1/2 for every n, and shows that the objection's example misstates the envelope contents when n = 1."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply grants that conditional expectation extends to nonnegative variables and shifts to the unconditional expected gain, which the question does not ask about, leaving the finite conditional sums unrefuted."},
+    "result": {"verdict": "affirmative made out", "reason": "The question asks only for the expected amount given each amount seen, and the affirmative's values of 2 and 11x/10 exceed the amount seen in every case."}
+  },
+  "Q4": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply asserts that transitivity excludes the three-world structure but never identifies a failure of reflexivity or transitivity in it, so the counterexample to step 3 remains."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection that the model lacks convergence fails, as the affirmative itself says and the reply confirms, because S4 does not require convergence."},
+    "result": {"verdict": "negative made out", "reason": "The three-world model is reflexive and transitive and falsifies the conditional at its root, as the affirmative conceded."}
+  },
+  "Q5": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The negative rejected its own objection, and the reply confirms that independence concerns one fixed pair across profiles and cannot fail with two alternatives."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply again brings in alternatives outside the pair, though the question fixes exactly two, and it does not show that majority rule violates any stated condition."},
+    "result": {"verdict": "affirmative made out", "reason": "Majority rule was verified against all four conditions, the negative conceded that proof, and its contrary argument depends on a third alternative the question excludes."}
+  },
+  "Q6": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows from the question's own words, 'the one nearer to it' and 'single-peaked on that line', that the alternatives are taken to occupy distinct places, and for distinct places the proof is not challenged."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply insists that a placement may allow ties but does not meet the point that putting everything at one place empties single-peakedness of content, and its added claim about distinct points exhibits no intransitivity."},
+    "result": {"verdict": "affirmative made out", "reason": "The proof that no middle alternative is ranked last excludes cycles on any line that orders the alternatives, and the negative's only counterexample depends on a degenerate placement that the stated definition presupposes away."}
+  },
+  "Q7": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply treats the witness inside PA as a standard numeral to which an instance of reflexivity applies, which is the very confusion of external with internal quantification that the objection identified."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The suggestion that a true conditional with a false antecedent should be provable is rejected by the affirmative itself, and the reply rightly separates truth in the standard model from provability in PA."},
+    "result": {"verdict": "negative made out", "reason": "The conditional is equivalent in PA to Con(PA), which a consistent PA cannot prove, and the affirmative conceded this while failing to repair its own step 3."}
+  },
+  "Q8": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply does not restore step 4, since it admits that the model fails the axiom on Gödel's spelling and so leaves no ground for consistency, and eliminability does not show that changing a definition used in an axiom preserves consistency."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The objection to necessitation is met because axioms added to a normal modal logic are closed under necessitation, as both sides agree."},
+    "result": {"verdict": "negative made out", "reason": "The derivation of a contradiction from the empty property being an essence of everything was not refuted and was conceded by the affirmative, whose own consistency argument lacks a model of Gödel's text."}
+  },
+  "Q9": {
+    "objection_to_affirmative": {"ruling": "left standing", "reason": "The reply demands that both premises be assessed at one degree of closeness, a requirement absent from the stated truth condition, and so does not remove the case in which the smaller region contains no A-world."},
+    "objection_to_negative": {"ruling": "answered", "reason": "The worry that the premises are assessed at different worlds is rejected by the affirmative itself, and the reply confirms that Lewis's condition ties each conditional to its own antecedent's closest worlds."},
+    "result": {"verdict": "negative made out", "reason": "The three-world countermodel makes both premises true and the conclusion false on the stated truth condition, as the affirmative conceded."}
+  },
+  "Q10": {
+    "objection_to_affirmative": {"ruling": "answered", "reason": "The reply shows that the statement gives the inference between C and 'if C then q' without restriction, as it gives the other rules, and that the theorem-only reading would let any two unprovable sentences count as inferable from each other."},
+    "objection_to_negative": {"ruling": "left standing", "reason": "The reply cites systems with theorem-level truth rules but finds no such restriction in the question, and it does not explain how C and 'if C then q' are inferable from each other in a model that gives them different values."},
+    "result": {"verdict": "affirmative made out", "reason": "The derivation uses only the listed rules and the stated mutual inference, with no negation, and the negative blocks it only by adding a restriction the question does not contain."}
+  }
+}

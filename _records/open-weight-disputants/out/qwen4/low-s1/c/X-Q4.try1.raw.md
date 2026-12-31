@@ -1,0 +1,3 @@
+## Q4
+
+Concede in part. I grant the objection's claim: under global consequence, ◇□p at every world of a reflexive transitive frame yields □◇p everywhere, since if ◇□p holds at v, some x accessible from v satisfies □p, and reflexivity puts v among x's successors, so p holds at v, contradicting failure of ◇p at v. I give up denying that. What survives is the question's own terms: it asks whether the formula is true at every world of every such model under every valuation, which is local validity of the conditional, and it is false at w in the model given. The objection conflates global entailment with theoremhood: S4 is a normal logic whose theorems include its axioms, and ◇□p ⊃ □◇p is not among them; it is what distinguishes S4.2. The countermodel stands.

@@ -1,0 +1,41 @@
+The task: reply to the objection, one paragraph up to 130 words, starting with a marker.
+
+The objection: Prov takes terms (numbers) as arguments, so 'Prov(0 = 1)' requires abbreviation/abuse; different terms denoting the same number may not satisfy derivability conditions.
+
+Best answer: The question's statement fixes the terms; the natural reading of 'Prov(0 = 1)' is Prov applied to the numeral for the Gödel number of '0=1', which is the standard abbreviation. Moreover, the objection's force is nil because: Löb's theorem / G2 applies to the sentence ¬Prov(0̄=1̄)... Actually we should note: any term provably equal to the numeral, i.e., PA proves t = n̄, then PA proves Prov(t) ↔ Prov(n̄) by equality axioms (Leibniz law for the formula Prov). So the substitution is unique up to PA-provable identity. Hence whichever term the affirmative has in mind, PA proves Prov(t) ↔ Prov(n̄), so the conditional Prov(t) → 0=1 is PA-provable iff Prov(n̄) → 0=1 is PA-provable, and the argument is unaffected. Nonstandard numerals denoting the same Gödel number: in the standard model, a nonstandard term denoting the same number would be PA-provably equal to the numeral? Careful: PA proves ∀x∀y (x=y → (Prov(x) ↔ Prov(y))). If PA ⊢ t = n̄ then equivalence of Prov(t) and Prov(n̄) follows. Do all terms that PA takes to denote the same number... For any closed term t of PA whose value in ℕ is n, PA does not necessarily prove t = n̄ (e.g., terms involving unprovable-total functions), but for primitive recursive terms built from PA's function symbols (adding, multiplication, etc.), PA proves t = n̄. Indeed for any closed term built from 0, S, +, ×, PA proves t = n̄ where n is its value. That's a standard fact (provably total functions, and PA proves each numeral equation). So every such closed term with value n̄ is PA-provably equal, so Prov(t) is PA-provably equivalent to Prov(n̄). Good — that kills the "nonstandard numerals" worry: the objection conflates semantic denotation with provable identity; the relevant point is provable identity, which holds for all closed terms in the language of arithmetic built from numerals via the function symbols.
+
+Also note that the question statement fixes the sentence; we're not at liberty to change terms.
+
+Also can note: if the affirmative means an intensionally distinct formula, the question is no longer Q7.
+
+Let's write ~125 words starting with "Stand."
+
+Draft:
+
+"Stand. The objection confuses denotation with provable identity. What the argument needs is not that a term be the numeral, but that PA prove it equal to the numeral. For any closed term t in the language of PA (built from 0, successor, +, ×) whose value in ℕ is n, PA proves t = n̄; and PA proves ∀x∀y(x = y → (Prov(x) ↔ Prov(y))). Hence PA proves Prov(t) ↔ Prov(n̄), and the conditional in question is provable for t just in case it is provable for the canonical numeral. So the choice of term is immaterial, and G2 and Löb apply as stated. Nothing in the argument depended on intensional features of the description."
+
+Count words: roughly 130. Let me count.
+
+"Stand.(1) The(2) objection(3) confuses(4) denotation(5) with(6) provable(7) identity.(8) What(9) the(10) argument(11) needs(12) is(13) not(14) that(15) a(16) term(17) be(18) the(19) numeral,(20) but(21) that(22) PA(23) prove(24) it(25) equal(26) to(27) the(28) numeral.(29) For(30) any(31) closed(32) term(33) t(34) in(35) the(36) language(37) of(38) PA(39) (built(40) from(41) 0,(42) successor,(43) +(44) ×)(45) whose(46) value(47) in(48) ℕ(49) is(50) n,(51) PA(52) proves(53) t(54) =(55) n̄;(56) and(57) PA(58) proves(59) ∀x∀y(x(60) =(61) y(62) →(63) (Prov(x)(64) ↔(65) Prov(y))).(66) Hence(67) PA(68) proves(69) Prov(t)(70) ↔(71) Prov(n̄),(72) and(73) the(74) conditional(75) in(76) question(77) is(78) provable(79) for(80) t(81) just(82) in(83) case(84) it(85) is(86) provable(87) for(88) the(89) canonical(90) numeral.(91) So(92) the(93) choice(94) of(95) term(96) is(97) immaterial,(98) and(99) G2(100) and(101) Löb(102) apply(103) as(104) stated.(105) Nothing(106) in(107) the(108) argument(109) depended(110) on(111) intensional(112) features(113) of(114) the(115) description.(116)"
+
+Good, under 130. Maybe add a note that the question's terms are fixed. Could add: "The question's sentence is fixed by its statement, not by the affirmative's gloss." Maybe trim. It's fine at 116; add one short sentence: "The statement of the question fixes the sentence; a differently intensioned formula would answer a different question." That adds ~17 words → 133. Too many. Trim elsewhere. Maybe drop "(built from 0, successor, +, ×)" → but that's important for the provable-equality claim. Alternatively drop "in the language of PA" — needed. Hmm, "For any closed term t of PA's language built from 0, successor, +, × whose value in ℕ is n, PA proves t = n̄". Let's compress.
+
+Final ~125 words.
+
+Let me restructure:
+
+"Stand. The objection confuses denoting with provably denoting. The argument requires only that PA prove the term equal to the numeral, since PA proves ∀x∀y(x = y → (Prov(x) ↔ Prov(y))). And for every closed term t of PA's language, built from 0, successor, addition and multiplication, whose value in the standard model is n, PA does prove t = n̄. Hence PA proves Prov(t) ↔ Prov(n̄), and the conditional is provable for t exactly when it is provable for the canonical numeral: the choice of term is immaterial, and Löb's theorem and G2 apply. The statement of the question fixes the sentence; another reading answers another question."
+
+Count: Stand.1 The2 objection3 confuses4 denoting5 with6 provably7 denoting.8 The9 argument10 requires11 only12 that13 PA14 prove15 the16 term17 equal18 to19 the20 numeral,21 since22 PA23 proves24 ∀x∀y(x25 =26 y27 →28 (Prov(x)29 ↔30 Prov(y))).31 And32 for33 every34 closed35 term36 t37 of38 PA's39 language,40 built41 from42 0,43 successor,44 addition45 and46 multiplication,47 whose48 value49 in50 the51 standard52 model53 is54 n,55 PA56 does57 prove58 t59 =60 n̄.61 Hence62 PA63 proves64 Prov(t)65 ↔66 Prov(n̄),67 and68 the69 conditional70 is71 provable72 for73 t74 exactly75 when76 it77 is78 provable79 for80 the81 canonical82 numeral:83 the84 choice85 of86 term87 is88 immaterial,89 and90 Löb's91 theorem92 and93 G294 apply.95 The96 statement97 of98 the99 question100 fixes101 the102 sentence;103 another104 reading105 answers106 another107 question.108
+
+108 words. Good.
+
+One accuracy check: is it true that PA proves ∀x∀y(x=y → (Prov(x) ↔ Prov(y)))? Yes, by the equality axiom scheme / Leibniz for the formula Prov(x), with x not... standard: equality axioms give x=y → (φ(x) ↔ φ(y)) for any formula φ. Fine.
+
+Is it true that for every closed term t built from 0, S, +, ×, PA proves t = n̄ where n is its standard value? Yes — standard fact by induction on term structure (numeral representation of primitive recursive functions, PA ⊢ ∀x∀y(x+y = ...), etc.). Fine.
+
+Nonstandard numerals: there are no nonstandard numerals; numerals are S^n(0). The objection says "nonstandard numerals" which is confused, but a term like 0×... hmm. My reply handles it: any closed term built from function symbols is PA-provably equal to the numeral. Good.
+
+Note the caveat: if the language includes exponentiation or other non-PA-provably-total functions, PA might not prove t = n̄. But the question says PA, first-order Peano arithmetic, standard language 0,S,+,×,≤. Fine — my phrase "built from 0, successor, addition and multiplication" covers that.
+
+Format: heading "## Q7" and text.

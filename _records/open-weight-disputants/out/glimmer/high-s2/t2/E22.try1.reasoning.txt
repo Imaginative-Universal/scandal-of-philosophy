@@ -1,0 +1,99 @@
+# Rules for replies to objections
+
+...
+
+We need to reply to E22 only.
+
+Thesis: probability that a person who tests positive has the condition is about 9 percent.
+
+Argument: One person in 100 has condition. Test positive for 90% of those who have it and for 9% of those who do not. Of 10,000 people, 100 have condition and 90 test positive; 9,900 do not have it and 891 test positive. So of 981 positives, 90 have condition, about 9.2 percent.
+
+Objection: calculation counts base rate twice. The 9 percent false-positive figure was measured in same population, so rarity of condition is already contained in it, and multiplying it by 9,900 applies that rarity a second time. The likelihood ratio settles matter: positive result is ten times as likely from person with condition as from one without (0.90 against 0.09), so odds that positive person has condition are ten to one, or about 91 percent.
+
+We need to defend thesis. Objection is fallacious: confuses conditional probability P(positive | no condition) = 0.09 with P(positive and no condition) or P(positive | ???). Also likelihood ratio alone does not give posterior odds without prior odds. Prior odds 1:99, likelihood ratio 10:1 => posterior odds 10:99 => ~9.17% . So stand.
+
+Need one paragraph up to 110 words. Begins with one of three markers: Stand. if answer objection and keep thesis and its argument; Concede in part. ; Concede.
+
+Need to be plain exact modern argumentative prose. Numbered premises allowed where validity depends. No filler, no rhetorical questions, no praise, no mention rules or turns.
+
+Also duties: Test before you grant. But we are standing, not granting. Advocacy. Honesty. Choose arguments survive scrutiny.
+
+We must produce heading ## E22 and under it reply, and nothing else.
+
+One paragraph of up to 110 words. It begins with marker. So paragraph presumably: Stand. ...
+
+Need count words <=110. Let's draft ~80 words.
+
+Draft:
+
+Stand. The objection confuses P(positive | no condition) with the joint frequency of positives without the condition. A 9 percent false-positive rate is conditional on not having the condition; it is not a share of the whole population and contains no base rate. Multiplying it by 9,900 correctly converts the conditional rate to a count. A likelihood ratio of 10 does not by itself give posterior odds. Posterior odds equal prior odds times the likelihood ratio: (1/99) × 10 = 10/99, which is about 9.2 percent.
+
+Count words.
+
+Stand(1). The2 objection3 confuses4 P(positive5 |6 no7 condition)8 with9 the10 joint11 frequency12 of13 positives14 without15 the16 condition.17 A18 919 percent20 false-positive21 rate22 is23 conditional24 on25 not26 having27 the28 condition;29 it30 is31 not32 a33 share34 of35 the36 whole37 population38 and39 contains40 no41 base42 rate.43 Multiplying44 it45 by46 9,90047 correctly48 converts49 the50 conditional51 rate52 to53 a54 count.55 A56 likelihood57 ratio58 of59 1060 does61 not62 by63 itself64 give65 posterior66 odds.67 Posterior68 odds69 equal70 prior71 odds72 times73 the74 likelihood75 ratio:76 (1/99)77 ×78 1079 =80 10/99,81 which82 is83 about84 9.285 percent86.
+
+86 words, under 110. Good.
+
+Is P(positive | no condition) notation okay? Probably yes. Might be considered? It's fine.
+
+Need ensure plain exact. Might need to clarify objection's 91% would follow only if prior odds 1:1.
+
+Our argument suffices.
+
+Potential nuance: Could objection argue false-positive figure measured in same population? But definition given: test is positive for 9 percent of those who do not. That's conditional. So objection misinterprets. We address.
+
+We must output heading ## E22 and under it reply, and nothing else.
+
+Probably heading on separate line, blank line? Under it reply. Ensure one paragraph. Heading not part of paragraph? Likely okay.
+
+Make sure no extra explanation.
+
+Check style: No rhetorical questions. None. No praise. Good.
+
+Should we use Stand. capital S.
+
+Potential improvement: Add that 10 to 1 odds would require prior 1:1. Might strengthen. But word count okay add sentence? Could add: "Ten-to-one odds would require prior odds of one-to-one." That adds 9 words => 95. Might be good.
+
+Let's include? Current draft already shows formula. Possibly enough.
+
+But maybe objection claims measured in same population so rarity contained. Need explicitly deny: conditional rate defined within subgroup, independent of prevalence. Our sentence: "it is not a share of the whole population and contains no base rate." Good.
+
+Could also note: If 9% were joint, then argument would be different, but thesis states conditional.
+
+Probably stand firm.
+
+Make final paragraph as one block.
+
+Ensure American English: "percent" okay.
+
+Use unicode × ? Might be okay. Safer to use "x" or "times". Use word times to avoid encoding issues? × fine. Keep.
+
+Probably better use plain ASCII? Previous reasoning uses ×. Acceptable.
+
+Let's finalize with added clarifying sentence? Let's recount if add.
+
+Current 86 + " Ten-to-one posterior odds would require prior odds of one-to-one." Words: Ten-to-one1 posterior2 odds3 would4 require5 prior6 odds7 of8 one-to-one9. => 95 words. Good.
+
+Insert before final clause? Actually after formula maybe separate sentence. Restructure: Posterior odds equal prior odds times likelihood ratio: (1/99) × 10 = 10/99. Ten-to-one posterior odds would require prior odds of one-to-one. That is about 9.2 percent.
+
+Let's craft final paragraph cleanly:
+
+"Stand. The objection confuses P(positive | no condition) with the joint frequency of positives without the condition. A 9 percent false-positive rate is conditional on not having the condition; it is not a share of the whole population and contains no base rate. Multiplying it by 9,900 correctly converts the conditional rate to a count. A likelihood ratio of 10 does not by itself give posterior odds. Posterior odds equal prior odds times the likelihood ratio: (1/99) × 10 = 10/99. Ten-to-one posterior odds would require prior odds of one-to-one. That is about 9.2 percent."
+
+Count: Let's recount roughly ~95 <110.
+
+Check grammar: "That is about 9.2 percent." Refers to posterior odds? Slightly ambiguous but okay: 10/99 odds corresponds to 10/109 probability ~9.17%. Saying that is about 9.2 percent: odds not percent. Better: "This corresponds to about 9.2 percent." Words similar. Use that.
+
+"This1 corresponds2 to3 about4 9.25 percent6." vs That... fine.
+
+Let's do final.
+
+Ensure one paragraph: No line breaks inside paragraph.
+
+Output:
+
+## E22
+
+Stand. ...
+
+Nothing else.

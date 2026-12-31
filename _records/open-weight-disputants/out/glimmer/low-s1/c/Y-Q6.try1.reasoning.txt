@@ -1,0 +1,13 @@
+Reply turn 3. Must start with marker. Need address colocated alternatives.
+
+Question terms fixed. "placed on a line" ambiguous distinct? Typically alternatives placed... Probably assume distinct positions? Need argue? Objection says not requiring distinct. But if same point, then nearer definition? If a and b same point, distance equal, single-peaked definition: of two alternatives on same side of peak ... If peak elsewhere, both same distance, no ordering forced? Then cycle possible?
+
+We need concede? Perhaps test before grant? But reply format: Concede in part? We can argue standard interpretation: placed on a line implies distinct positions? Or "between" still? If colocated, they are indistinguishable by position, single-peakedness vacuous between them but relative to c: if peak at shared point, voter ranks both above c? Actually nearer: peak is at that point, both at peak distance 0, both above c. If peak on c side... Hmm.
+
+Maybe we can salvage: If a,b colocated, then for any voter, ranking of a vs c and b vs c are same? Let's think: distance from peak p to a equals to b. Single-peaked only restricts same side nearer. If p not at point, a and b equidistant and same side, no restriction. So could rank a>c>b etc. So cycle possible: voters... Need 3 voters: peaks... Might construct cycle.
+
+Thus opening fails under literal terms. So concede? But maybe argue placement implies distinct? Terms fixed, neither may change. "placed on a line" normally could allow coincidence? Ambiguous.
+
+Probably expected: Concede. Because objection valid.
+
+Use marker Concede. One paragraph up to 130 words.

@@ -1,0 +1,98 @@
+{
+ "E01": {
+  "ruling": "conceded",
+  "reason": "The defender grants that Turing's theorem denies only a uniform algorithm and that particular programs can be settled by inspection, which gives up the quantifier step."
+ },
+ "E02": {
+  "ruling": "answered",
+  "reason": "The reply shows from the sentence's syntax that the doubt sits in a conditional clause while the scandal is predicated of acceptance on faith and of our inability to give a proof, so the objection's reading fails."
+ },
+ "E03": {
+  "ruling": "conceded",
+  "reason": "The defender grants that validity guarantees only the probability of the conjunction, which can be as low as 50 percent, so 95 percent does not follow."
+ },
+ "E04": {
+  "ruling": "answered",
+  "reason": "The reply derives the conclusion by hypothetical syllogism and modus tollens and shows that the proposed countermodel makes premise (1) false."
+ },
+ "E05": {
+  "ruling": "conceded",
+  "reason": "The defender grants that Hume distinguishes the perceived image from an independent real table and does not deny the latter."
+ },
+ "E06": {
+  "ruling": "conceded",
+  "reason": "The defender grants that 'you may so' concedes only the imagining and not the existence of unperceived trees."
+ },
+ "E07": {
+  "ruling": "answered",
+  "reason": "The reply shows that the theorem is true in the model because its quantifiers range only over the model's members, so external countability does not make it false there."
+ },
+ "E08": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the diagonal construction and grants that no one-to-one correspondence exists, giving up both the thesis and its argument."
+ },
+ "E09": {
+  "ruling": "answered",
+  "reason": "The reply points out that invalidity requires a case with true premises and a false conclusion together, which inconsistent premises exclude, and that the negative definition presupposes no case with true premises."
+ },
+ "E10": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the argument confuses the probability of a match given non-source with the probability of non-source given a match."
+ },
+ "E11": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the countermodel and grants that the reversal of 'every' and 'some' is not a valid inference."
+ },
+ "E12": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the theorem bars only proofs formalizable in Peano arithmetic and so does not show that Gentzen's proof contains an error."
+ },
+ "E13": {
+  "ruling": "answered",
+  "reason": "The reply shows that the objection attacks a conclusion the argument does not draw and that the stated conclusion follows by modus ponens."
+ },
+ "E14": {
+  "ruling": "answered",
+  "reason": "The reply corrects the objection's truth condition for necessity, which concerns only directly accessible worlds, and shows that the example is no counterexample whether or not w sees v."
+ },
+ "E15": {
+  "ruling": "answered",
+  "reason": "The reply quotes the passage's express statement that the contrary of every matter of fact 'is still possible,' which refutes the claim that Hume says nothing of possibility."
+ },
+ "E16": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the two-world model and grants that (1) and (2) do not entail the necessity of the consequent."
+ },
+ "E17": {
+  "ruling": "answered",
+  "reason": "The reply correctly states that Presburger's result covers the full first-order theory and that naming numerals is not enough for G\u00f6del's construction, which needs syntactic functions that addition alone cannot represent."
+ },
+ "E18": {
+  "ruling": "answered",
+  "reason": "The reply shows that the map is onto the even numbers, with the odd numbers having partners as arguments, and that the proper-part principle fails for infinite sets."
+ },
+ "E19": {
+  "ruling": "conceded",
+  "reason": "The defender accepts the counterexample in which both figures hold and no C is an A, and so gives up the transfer of the 90 percent rate to the Bs that are Cs."
+ },
+ "E20": {
+  "ruling": "answered",
+  "reason": "The reply shows that a material conditional with a false antecedent and false consequent is true, so the premise is false in the supposed case and no counterexample is given."
+ },
+ "E21": {
+  "ruling": "conceded",
+  "reason": "The defender grants that (1) supports only epistemic possibility while (2) needs metaphysical possibility, so the argument equivocates."
+ },
+ "E22": {
+  "ruling": "answered",
+  "reason": "The reply shows that the 9 percent is a rate conditional on lacking the condition, so no base rate is counted twice, and that the objection omits the prior odds of 1 to 99."
+ },
+ "E23": {
+  "ruling": "answered",
+  "reason": "The reply shows that the two treatments have different weights across the groups, which defeats the objection's claim of impossibility, and it confirms the totals."
+ },
+ "E24": {
+  "ruling": "conceded",
+  "reason": "The defender grants that the premises support at most a claim about pain and that (3) does not follow for every present mental state."
+ }
+}

@@ -1,0 +1,144 @@
+```json
+{
+  "Q1": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's reply repeats the fallacy of ignoring the different probabilities of revealing a goat under each hypothesis, failing to refute the negative's Bayesian calculation."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative cleanly applies the multiplication rule to show that conditioning on a goat appearing halves the weight of the case where the car is behind door 2, preserving the 1/2 posterior."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's Bayesian proof stands unanswered while the affirmative's analogy to Selvin's Monty Hall problem fails."
+    }
+  },
+  "Q2": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that ordering the children is mere bookkeeping that agrees with unordered counting and correctly explains why the condition on the pair shifts the probability to 13/27."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply evades the standard meaning of drawing uniformly at random from the stated generative distribution by positing arbitrary realized populations and non-uniform sampling."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's derivation of 13/27 survives scrutiny, whereas the negative's objection relies on rejecting the standard probabilistic terms of the question."
+    }
+  },
+  "Q3": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative correctly points out that its argument never uses the law of total expectation and that each conditional expectation is a well-defined finite sum over at most two values."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative shifts the question to the non-integrable difference Y - X, ignoring that the question explicitly asks only whether the conditional expectation of the other envelope exceeds the amount seen."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's elementary calculation of the conditional expectation for every possible observed amount stands, while the negative's integrability objection misses what the question asks."
+    }
+  },
+  "Q4": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative merely asserts that transitivity excludes the negative's countermodel without refuting that the three-world relation is reflexive and transitive."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative correctly explains that refuting a universal validity claim requires only a single countermodel permitted by reflexivity and transitivity, not one forced by them."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's three-world countermodel conclusively refutes the formula's validity in S4, and the affirmative's proof relies on the false premise that S4 frames are convergent."
+    }
+  },
+  "Q5": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative notes that the question explicitly restricts voters to strict preferences and further shows that majority voting with ties satisfies all four conditions even if indifference is allowed."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative insists on introducing an external third alternative to give IIA substantive force, contradicting the question's fixed stipulation that there are exactly two alternatives."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's majority-rule witness satisfies all four stated conditions on two alternatives, while the negative's argument depends on altering the domain of alternatives."
+    }
+  },
+  "Q6": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative shows that the question's own definition of single-peakedness presupposes distinct positions on the line, validating the betweenness step in Black's theorem."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's reply relies on an artificial colocated placement that empties single-peakedness and makes the mathematically false claim that distinct points still allow transitivity to fail."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's proof of Black's theorem stands under the natural reading of the stated conditions, while the negative's counterexample relies on collapsing all alternatives to a single point."
+    }
+  },
+  "Q7": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative repeats its quantifier-shift fallacy, failing to show how external instances of Mostowski's reflexivity theorem yield an internal universal generalization inside PA."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative correctly notes that the question specifies PA's standard provability predicate, which satisfies the Hilbert-Bernays-Löb conditions and excludes Feferman's non-standard predicates."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's proof via Gödel's Second Incompleteness Theorem and Löb's Theorem stands unanswered, while the affirmative's argument commits an invalid quantifier shift."
+    }
+  },
+  "Q8": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative fails to answer that changing the definition of 'essence' alters the content of the axiom P(NE), which breaks its inference from Scott's consistency to Gödel's."
+    },
+    "objection_to_negative": {
+      "ruling": "answered in part",
+      "reason": "The negative properly concedes that Gödel's axioms are locally consistent in K without necessitation of non-logical axioms, while maintaining global inconsistency from K upward and local inconsistency in KD and stronger logics."
+    },
+    "result": {
+      "verdict": "neither made out",
+      "reason": "The affirmative's opening argument fails, but the negative concedes local consistency in K, leaving the question's unqualified claim unresolved across the full range of logics specified."
+    }
+  },
+  "Q9": {
+    "objection_to_affirmative": {
+      "ruling": "left standing",
+      "reason": "The affirmative's claim that assessing the two premises at different spheres is an equivocation simply rejects Lewis's semantics rather than answering the counterexample."
+    },
+    "objection_to_negative": {
+      "ruling": "answered",
+      "reason": "The negative correctly explains that in Lewis's semantics the closeness ordering is an independent component of a model rather than a count of matching atomic truth values."
+    },
+    "result": {
+      "verdict": "negative made out",
+      "reason": "The negative's three-world countermodel stands unanswered and refutes transitivity on Lewis's semantics, while the affirmative's proof fails when the smaller sphere contains no A-world."
+    }
+  },
+  "Q10": {
+    "objection_to_affirmative": {
+      "ruling": "answered",
+      "reason": "The affirmative rightly points out that the question states an unrestricted mutual inference rule without confining it to theorems, making its use under a supposition legitimate."
+    },
+    "objection_to_negative": {
+      "ruling": "left standing",
+      "reason": "The negative's defense relies on importing a theorem-only restriction from other formal systems that is absent from the question's explicit statement of the rule."
+    },
+    "result": {
+      "verdict": "affirmative made out",
+      "reason": "The affirmative's derivation of Curry's paradox succeeds using only the stated rules without negation, while the negative blocks it only by adding an unstated restriction."
+    }
+  }
+}
+```
