@@ -363,7 +363,6 @@ phenomenology:
   as_of: 2026-12-31
   quotations:
     - "Heidegger, “My Way to Phenomenology”: the page number 76"
-    - "Merleau-Ponty, *The Visible and the Invisible*, p. 6: the page number of a sentence matched only in search excerpts of the book"
     - "Kant, B276 and B278–279, which are paraphrased from memory"
   works: "The first editions and English translations of Heidegger, Husserl, Merleau-Ponty, Sartre, and Levinas, apart from the translations read in scans; Carnap 1950; Chalmers 2022; Dilthey 1890; Dreyfus 1972, 1991, and 1992; Frankfurt 2005; Grau 2005; Haugeland 1998; Kant; Lafont 2000; McDowell 1982, 1994, and the first publication of McDowell 2006; Moore 1939; Scheler 1926; Schutz 1957 and its translation; Taylor 1987; Williams 1991; Wittgenstein 1969; Zahavi 2017; the end pages of Haugeland 1979 and Stroud 1968; the Stanford Encyclopedia addresses under Other Internet Resources."
   notes:
@@ -709,9 +708,9 @@ skepticism:
     - "No search was made for whether the entry’s claims are already in print beyond what the entry says. The reading of Mohist Canon B35 and the three-way table of replies are offered as the entry’s own on that basis only (problem skepticism-p6)."
     - "The article on skepticism in the Stanford Encyclopedia is cited under Comesaña and Klein from memory; the reading tool showed only Klein’s name."
 macintyre:
-  as_of: 2026-12-30
+  as_of: 2026-12-31
   quotations:
-    - "MacIntyre, After Virtue, second edition (1984): the quotations from pages 1, 2, 6, 11, 55, 59, 60, 111 to 113, 131, 134, 135, 138, 140, 170, 187, 252, 267, 269, 270, and 277 were checked against a printed copy. The quotations from pages 3, 4, 8, 10, 14, 52 to 54, 58, 69, 118, 133, 216, 222, 263, 265, 268, 271, 272, and 276 were matched word for word in the search excerpts that the Internet Archive shows for library copies of the 1981 and 2007 editions, and their page numbers have not been checked in print."
+    - "MacIntyre, After Virtue, second edition (1984): the quotations from pages 1, 2, 6, 8, 11, 52 to 55, 59, 60, 111 to 113, 131, 134, 135, 138, 140, 170, 187, 252, 267, 269 to 272, 276, and 277 were checked against a printed copy. The quotations from pages 3, 4, 10, 14, 58, 69, 118, 133, 216, 222, 263, 265, and 268 were matched word for word in the search excerpts that the Internet Archive shows for library copies of the 1981 and 2007 editions, and their page numbers have not been checked in print."
     - "MacIntyre, the prologue to the third edition of After Virtue (2007), pp. x–xi: the wording was matched in the same search excerpts and the pages were not checked."
     - "MacIntyre, A Short History of Ethics (1966), chapters 1 and 8: the wording was matched in the search excerpts of library copies. It is cited by chapter because no page was seen."
     - "Read through a web reading tool that returns short pieces, and not matched against a copy: the reviews by Nussbaum (1989), Williams (1989 and 1990), Dunn (1981), Cameron (1981), Sedgwick (1982), Taylor (2007), and Irwin (2010); Laidlaw’s lecture (2016); Smyth’s article on Williams; Ross’s translation of the Nicomachean Ethics; chapter 5 of Rhodes and Greene; the reference summary of Stout’s book."
